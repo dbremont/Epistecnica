@@ -79563,7 +79563,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Restore the What Is a Policy Instrument definition, the operative-instrument index and the Action Typology; demote Policy Type to a section and link the problem directory."
+    "summary": "Restore the What Is a Policy Instrument definition, the operative-instrument index and the Action Typology; demote Policy Type to a section and link the problem directory.",
+    "commit": "4cc59df60d82ed9eaa565e9678fa5344b059ccb8",
+    "before": "d2240f9b273ce6d7ee57899875ab3677f24f1363"
    }
   ]
  },
