@@ -79626,7 +79626,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Index the structural transformation, technology indigenization, trade integration and monetary authority coverage notes."
+    "summary": "Index the structural transformation, technology indigenization, trade integration and monetary authority coverage notes.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d",
+    "before": "b3bf23800337118858a0d13abaf399cbe3e9af2a"
    }
   ]
  },
@@ -152017,7 +152019,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Add the Property Registry section, a general registry for any property, beside the secured transactions registry."
+    "summary": "Add the Property Registry section, a general registry for any property, beside the secured transactions registry.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d",
+    "before": "b3bf23800337118858a0d13abaf399cbe3e9af2a"
    }
   ]
  },
@@ -152199,7 +152203,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note for the industry entry, value-chain upgrading and industrial deepening instruments."
+    "summary": "Create the family note for the industry entry, value-chain upgrading and industrial deepening instruments.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d"
    }
   ]
  },
@@ -152209,7 +152214,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the note for the technology indigenization instrument."
+    "summary": "Create the note for the technology indigenization instrument.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d"
    }
   ]
  },
@@ -152219,7 +152225,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note for the GVC integration, trade agreement and commercial diplomacy instruments."
+    "summary": "Create the family note for the GVC integration, trade agreement and commercial diplomacy instruments.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d"
    }
   ]
  },
@@ -152229,7 +152236,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the note for the monetary authority instrument."
+    "summary": "Create the note for the monetary authority instrument.",
+    "commit": "a8a9a1b63a0ee7ca1e1cfbdf7436fd49df38dc8d"
    }
   ]
  }
