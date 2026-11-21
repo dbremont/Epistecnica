@@ -78403,7 +78403,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -79270,7 +79272,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -81095,7 +81099,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -86185,7 +86191,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -95941,7 +95949,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -95992,7 +96002,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move the research system into the research instrument shelf and retitle it Research System."
+    "summary": "Move the research system into the research instrument shelf and retitle it Research System.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927"
    }
   ]
  },
@@ -100059,7 +100070,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -151638,7 +151651,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Link the Research System note from the branch master."
+    "summary": "Link the Research System note from the branch master.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
