@@ -79556,7 +79556,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Link the education and finance branches and retarget the Finance link to finance/readme.md."
+    "summary": "Link the education and finance branches and retarget the Finance link to finance/readme.md.",
+    "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236",
+    "before": "84b1c5e2084713d86f0092d069d0e23f7fae2b9f"
    }
   ]
  },
@@ -80167,7 +80169,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move into the finance branch as its master note."
+    "summary": "Move into the finance branch as its master note.",
+    "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
    }
   ]
  },
@@ -80475,7 +80478,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move into the education branch and rename to match the Firm Education Center title."
+    "summary": "Move into the education branch and rename to match the Firm Education Center title.",
+    "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
    }
   ]
  },
@@ -151342,6 +151346,28 @@
     "summary": "Retarget the Action Instrument and Locus Instrumentorum references to the consolidated shelf readme.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f",
     "before": "8d1022fdf4b2168e52aa55dab1a7f9ad7ad6430b"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/education/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Add the education branch master: instruments that form the human actor, with the center and program notes.",
+    "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/education/firm-education-program.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Add the Firm Education Program note beside the center, with program cases and references.",
+    "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
    }
   ]
  }
