@@ -79619,7 +79619,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Index the sectoral investment organizations note."
+    "summary": "Index the sectoral investment organizations note.",
+    "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb",
+    "before": "4c8c31ab89ee9210b0468cb215aa66555e8f92e0"
    }
   ]
  },
@@ -151945,7 +151947,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Add the Industry Association instrument section."
+    "summary": "Add the Industry Association instrument section.",
+    "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb",
+    "before": "4c8c31ab89ee9210b0468cb215aa66555e8f92e0"
    }
   ]
  },
@@ -151961,7 +151965,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Add the Cluster Representative Association instrument section."
+    "summary": "Add the Cluster Representative Association instrument section.",
+    "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb",
+    "before": "4c8c31ab89ee9210b0468cb215aa66555e8f92e0"
    }
   ]
  },
@@ -151977,7 +151983,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Add the Industry Policy Research Institute instrument section."
+    "summary": "Add the Industry Policy Research Institute instrument section.",
+    "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb",
+    "before": "4c8c31ab89ee9210b0468cb215aa66555e8f92e0"
    }
   ]
  },
@@ -152163,7 +152171,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note for the three sectoral investment organizations."
+    "summary": "Create the family note for the three sectoral investment organizations.",
+    "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb"
    }
   ]
  }
