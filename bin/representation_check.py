@@ -34,6 +34,10 @@ NOTES = REPO / "src" / "corpus" / "notes"
 # A missing covering note is a hard error: every atlas instrument must be
 # covered by a corpus note or by a section of a family note.
 COVERAGE_STRICT = True
+REGIMES = {
+    "public", "private", "public-private", "nonprofit",
+    "industry-led", "tripartite", "intergovernmental",
+}
 REP = REPO / "src" / "corpus" / "notes" / "social" / "representation"
 POLITY = REPO / "src" / "corpus" / "notes" / "social" / "collective" / "polity" / "data.json"
 
@@ -124,6 +128,11 @@ def check_instrument_coverage() -> tuple[int, int]:
     missing = 0
     for instrument in atlas.get("instruments", []):
         iid = instrument.get("id")
+        regime = instrument.get("regime")
+        if regime not in REGIMES:
+            errors.append(
+                f"collective-action-atlas: instrument {iid!r} has invalid regime {regime!r}"
+            )
         note = instrument.get("note")
         if not note:
             missing += 1

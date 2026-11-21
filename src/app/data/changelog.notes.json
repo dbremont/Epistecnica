@@ -79615,6 +79615,11 @@
     "summary": "Index the coverage family notes and the four named notes.",
     "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7",
     "before": "28d5a25a0f3a4bf490588adf73cb5624c0418985"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Index the sectoral investment organizations note."
    }
   ]
  },
@@ -151936,6 +151941,11 @@
     "kind": "create",
     "summary": "Create the Industry Association instrument note covering its atlas entries.",
     "commit": "2c796144b417a15d22a5ec7611f51d0cef2cdd5a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add the Industry Association instrument section."
    }
   ]
  },
@@ -151947,6 +151957,11 @@
     "kind": "create",
     "summary": "Create the Cluster Representative Association instrument note covering its atlas entries.",
     "commit": "2c796144b417a15d22a5ec7611f51d0cef2cdd5a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add the Cluster Representative Association instrument section."
    }
   ]
  },
@@ -151958,6 +151973,11 @@
     "kind": "create",
     "summary": "Create the Policy Research Institute instrument note covering its atlas entries.",
     "commit": "2c796144b417a15d22a5ec7611f51d0cef2cdd5a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add the Industry Policy Research Institute instrument section."
    }
   ]
  },
@@ -152134,6 +152154,16 @@
     "kind": "create",
     "summary": "Create the family note covering its atlas instruments.",
     "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/sectoral-investment-organizations.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note for the three sectoral investment organizations."
    }
   ]
  }

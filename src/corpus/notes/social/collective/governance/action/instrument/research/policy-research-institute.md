@@ -14,6 +14,16 @@ tags: [note, social]
 
 **Atlas.** [Policy Research Institute · #210](/corpus/notes/social/representation/collective-action-instruments.html#instrument/210)
 
+## Industry Policy Research Institute
+
+> A research institute dedicated to the study of industry and industrial policy, producing sector studies, competitiveness diagnostics and policy options for government and firms.
+
+**Mechanism.** Researchers and sector specialists conduct applied studies, convene firms and publish policy recommendations.
+
+**Problems addressed.** —
+
+**Atlas.** [Industry Policy Research Institute · #326](/corpus/notes/social/representation/collective-action-instruments.html#instrument/326)
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

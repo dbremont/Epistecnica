@@ -160,6 +160,19 @@
     "section": {
      "type": "string",
      "description": "Heading of the section inside note that covers this instrument; empty when the note itself is the cover."
+    },
+    "regime": {
+     "type": "string",
+     "enum": [
+      "public",
+      "private",
+      "public-private",
+      "nonprofit",
+      "industry-led",
+      "tripartite",
+      "intergovernmental"
+     ],
+     "description": "The institutional regime of the body that constitutes, owns or governs the instrument."
     }
    },
    "required": [
@@ -171,7 +184,8 @@
     "icon",
     "caseStudies",
     "note",
-    "noteTitle"
+    "noteTitle",
+    "regime"
    ],
    "additionalProperties": false
   },

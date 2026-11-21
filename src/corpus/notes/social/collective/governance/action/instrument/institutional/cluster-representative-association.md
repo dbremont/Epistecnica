@@ -14,6 +14,16 @@ tags: [note, social]
 
 **Atlas.** [Industrial Cluster Management Organization · #56](/corpus/notes/social/representation/collective-action-instruments.html#instrument/56)
 
+## Cluster Representative Association
+
+> The body through which the firms and institutions of a cluster speak and act together, coordinating shared infrastructure, skills, marketing and relations with government.
+
+**Mechanism.** Cluster members constitute a representative association with a secretariat and working groups that plan and deliver shared actions.
+
+**Problems addressed.** —
+
+**Atlas.** [Cluster Representative Association · #325](/corpus/notes/social/representation/collective-action-instruments.html#instrument/325)
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

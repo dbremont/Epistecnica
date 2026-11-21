@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "A policy problem-instrument map derived from Ohno's Learning to Industrialize and grounded in the public-action problem shelf. Eighteen root domains, their systems and concrete problems, and the instruments that answer them.",
-    "version": 15
+    "version": 16
   },
   "problems": [
     {
@@ -3175,7 +3175,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Continuous Improvement"
+      "section": "Continuous Improvement",
+      "regime": "private"
     },
     {
       "id": 2,
@@ -3197,7 +3198,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Enterprise Diagnosis"
+      "section": "Enterprise Diagnosis",
+      "regime": "public"
     },
     {
       "id": 3,
@@ -3219,7 +3221,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Credit Guarantee System"
+      "section": "Credit Guarantee System",
+      "regime": "public-private"
     },
     {
       "id": 4,
@@ -3241,7 +3244,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Two-Step Loan"
+      "section": "Two-Step Loan",
+      "regime": "public"
     },
     {
       "id": 5,
@@ -3263,7 +3267,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investment Incentive"
+      "section": "Investment Incentive",
+      "regime": "public"
     },
     {
       "id": 6,
@@ -3285,7 +3290,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Industrial Park"
+      "section": "Industrial Park",
+      "regime": "public"
     },
     {
       "id": 7,
@@ -3307,7 +3313,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Technical and Vocational Education and Training"
+      "section": "Technical and Vocational Education and Training",
+      "regime": "public"
     },
     {
       "id": 8,
@@ -3329,7 +3336,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Policy Dialogue"
+      "section": "Policy Dialogue",
+      "regime": "public"
     },
     {
       "id": 9,
@@ -3351,7 +3359,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Human Resource Development Fund"
+      "section": "Human Resource Development Fund",
+      "regime": "public"
     },
     {
       "id": 10,
@@ -3373,7 +3382,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Anchor Firm Attraction"
+      "section": "Anchor Firm Attraction",
+      "regime": "public"
     },
     {
       "id": 11,
@@ -3395,7 +3405,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Supplier Development Program"
+      "section": "Supplier Development Program",
+      "regime": "public"
     },
     {
       "id": 12,
@@ -3417,7 +3428,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Export Processing Zone"
+      "section": "Export Processing Zone",
+      "regime": "public"
     },
     {
       "id": 13,
@@ -3439,7 +3451,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Policy Learning Unit"
+      "section": "Policy Learning Unit",
+      "regime": "public"
     },
     {
       "id": 14,
@@ -3461,7 +3474,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Technical Extension Service"
+      "section": "Technical Extension Service",
+      "regime": "public"
     },
     {
       "id": 15,
@@ -3483,7 +3497,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "SME Credit Information System"
+      "section": "SME Credit Information System",
+      "regime": "public"
     },
     {
       "id": 16,
@@ -3505,7 +3520,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "One-Stop Investment and Administrative Service"
+      "section": "One-Stop Investment and Administrative Service",
+      "regime": "public"
     },
     {
       "id": 17,
@@ -3527,7 +3543,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Industrial Infrastructure Provision"
+      "section": "Industrial Infrastructure Provision",
+      "regime": "public-private"
     },
     {
       "id": 18,
@@ -3549,7 +3566,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Industrial Cluster Development"
+      "section": "Industrial Cluster Development",
+      "regime": "public"
     },
     {
       "id": 19,
@@ -3571,7 +3589,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Trade Logistics Improvement"
+      "section": "Trade Logistics Improvement",
+      "regime": "public"
     },
     {
       "id": 20,
@@ -3593,7 +3612,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Industrial Master Plan"
+      "section": "Industrial Master Plan",
+      "regime": "public"
     },
     {
       "id": 21,
@@ -3615,7 +3635,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Business Law and Regulatory Reform"
+      "section": "Business Law and Regulatory Reform",
+      "regime": "public"
     },
     {
       "id": 22,
@@ -3637,7 +3658,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Quality Control Circle"
+      "section": "Quality Control Circle",
+      "regime": "private"
     },
     {
       "id": 23,
@@ -3659,7 +3681,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Public-Private Policy Council"
+      "section": "Public-Private Policy Council",
+      "regime": "public-private"
     },
     {
       "id": 24,
@@ -3681,7 +3704,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Skill Certification"
+      "section": "Skill Certification",
+      "regime": "public"
     },
     {
       "id": 25,
@@ -3703,7 +3727,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Development Financial Institution"
+      "section": "Development Financial Institution",
+      "regime": "public"
     },
     {
       "id": 26,
@@ -3725,7 +3750,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Equipment Leasing"
+      "section": "Equipment Leasing",
+      "regime": "private"
     },
     {
       "id": 27,
@@ -3747,7 +3773,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Targeted FDI Marketing"
+      "section": "Targeted FDI Marketing",
+      "regime": "public"
     },
     {
       "id": 28,
@@ -3769,7 +3796,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Technology Transfer Program"
+      "section": "Technology Transfer Program",
+      "regime": "public"
     },
     {
       "id": 29,
@@ -3791,7 +3819,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Export Promotion"
+      "section": "Export Promotion",
+      "regime": "public"
     },
     {
       "id": 30,
@@ -3813,7 +3842,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Local Supplier Database"
+      "section": "Local Supplier Database",
+      "regime": "public"
     },
     {
       "id": 31,
@@ -3825,7 +3855,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Agricultural Extension System"
+      "section": "Agricultural Extension System",
+      "regime": "public"
     },
     {
       "id": 32,
@@ -3837,7 +3868,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Agricultural Research Institute"
+      "section": "Agricultural Research Institute",
+      "regime": "public"
     },
     {
       "id": 33,
@@ -3849,7 +3881,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/industry-research-institute.md",
       "noteTitle": "Industry Research Institute",
-      "section": ""
+      "section": "",
+      "regime": "public"
     },
     {
       "id": 34,
@@ -3861,7 +3894,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Metrology Institute"
+      "section": "National Metrology Institute",
+      "regime": "public"
     },
     {
       "id": 35,
@@ -3873,7 +3907,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Testing Laboratory"
+      "section": "National Testing Laboratory",
+      "regime": "public"
     },
     {
       "id": 36,
@@ -3885,7 +3920,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Industrial Technology Center"
+      "section": "Industrial Technology Center",
+      "regime": "public"
     },
     {
       "id": 37,
@@ -3897,7 +3933,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Capital Equipment Development Program"
+      "section": "Capital Equipment Development Program",
+      "regime": "public"
     },
     {
       "id": 38,
@@ -3909,7 +3946,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Technology Acquisition Office"
+      "section": "Technology Acquisition Office",
+      "regime": "public"
     },
     {
       "id": 39,
@@ -3921,7 +3959,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Technology Licensing Program"
+      "section": "Technology Licensing Program",
+      "regime": "public"
     },
     {
       "id": 40,
@@ -3933,7 +3972,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Venture Capital Fund"
+      "section": "National Venture Capital Fund",
+      "regime": "public"
     },
     {
       "id": 41,
@@ -3945,7 +3985,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Export Credit Agency"
+      "section": "Export Credit Agency",
+      "regime": "public"
     },
     {
       "id": 42,
@@ -3957,7 +3998,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Export Market Intelligence Service"
+      "section": "Export Market Intelligence Service",
+      "regime": "public"
     },
     {
       "id": 43,
@@ -3969,7 +4011,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "National Competition Authority"
+      "section": "National Competition Authority",
+      "regime": "public"
     },
     {
       "id": 44,
@@ -3981,7 +4024,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Corporate Restructuring Facility"
+      "section": "Corporate Restructuring Facility",
+      "regime": "public"
     },
     {
       "id": 45,
@@ -3993,7 +4037,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Bankruptcy and Insolvency Administration"
+      "section": "Bankruptcy and Insolvency Administration",
+      "regime": "public"
     },
     {
       "id": 46,
@@ -4005,7 +4050,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Industrial Consolidation Program"
+      "section": "Industrial Consolidation Program",
+      "regime": "public"
     },
     {
       "id": 47,
@@ -4017,7 +4063,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Public Procurement Innovation Program"
+      "section": "Public Procurement Innovation Program",
+      "regime": "public"
     },
     {
       "id": 48,
@@ -4029,7 +4076,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Strategic Infrastructure Fund"
+      "section": "Strategic Infrastructure Fund",
+      "regime": "public"
     },
     {
       "id": 49,
@@ -4041,7 +4089,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "National Industrial Information System"
+      "section": "National Industrial Information System",
+      "regime": "public"
     },
     {
       "id": 50,
@@ -4053,7 +4102,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
-      "section": "Technology Foresight Unit"
+      "section": "Technology Foresight Unit",
+      "regime": "public"
     },
     {
       "id": 51,
@@ -4065,7 +4115,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "University Technology Transfer Office"
+      "section": "University Technology Transfer Office",
+      "regime": "public"
     },
     {
       "id": 52,
@@ -4077,7 +4128,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Industrial Design Center"
+      "section": "Industrial Design Center",
+      "regime": "public"
     },
     {
       "id": 53,
@@ -4089,7 +4141,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Quality Infrastructure"
+      "section": "National Quality Infrastructure",
+      "regime": "public"
     },
     {
       "id": 54,
@@ -4101,7 +4154,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Research Equipment Program"
+      "section": "Research Equipment Program",
+      "regime": "public"
     },
     {
       "id": 55,
@@ -4113,7 +4167,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
-      "section": "Productivity Observatory"
+      "section": "Productivity Observatory",
+      "regime": "public"
     },
     {
       "id": 56,
@@ -4125,7 +4180,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/institutional/cluster-representative-association.md",
       "noteTitle": "Cluster Representative Association",
-      "section": ""
+      "section": "",
+      "regime": "industry-led"
     },
     {
       "id": 57,
@@ -4137,7 +4193,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Agricultural Credit and Insurance System"
+      "section": "Agricultural Credit and Insurance System",
+      "regime": "public"
     },
     {
       "id": 58,
@@ -4149,7 +4206,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "National Skills Forecasting System"
+      "section": "National Skills Forecasting System",
+      "regime": "public"
     },
     {
       "id": 59,
@@ -4161,7 +4219,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Digital Transformation Extension Program"
+      "section": "Digital Transformation Extension Program",
+      "regime": "public"
     },
     {
       "id": 60,
@@ -4173,7 +4232,8 @@
       "caseStudies": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Urban Development Corporation"
+      "section": "Urban Development Corporation",
+      "regime": "public"
     },
     {
       "id": 76,
@@ -4186,7 +4246,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Export Credit Insurance"
+      "section": "Export Credit Insurance",
+      "regime": "public"
     },
     {
       "id": 77,
@@ -4199,7 +4260,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Political Risk Insurance"
+      "section": "Political Risk Insurance",
+      "regime": "public-private"
     },
     {
       "id": 78,
@@ -4212,7 +4274,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Trade Credit Insurance"
+      "section": "Trade Credit Insurance",
+      "regime": "private"
     },
     {
       "id": 79,
@@ -4225,7 +4288,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Investment Guarantee"
+      "section": "Investment Guarantee",
+      "regime": "public-private"
     },
     {
       "id": 80,
@@ -4238,7 +4302,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Export Factoring Facility"
+      "section": "Export Factoring Facility",
+      "regime": "public"
     },
     {
       "id": 81,
@@ -4251,7 +4316,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Forfaiting Facility"
+      "section": "Forfaiting Facility",
+      "regime": "public"
     },
     {
       "id": 82,
@@ -4264,7 +4330,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Mutual Guarantee Association"
+      "section": "Mutual Guarantee Association",
+      "regime": "industry-led"
     },
     {
       "id": 83,
@@ -4277,7 +4344,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Catastrophe Risk Pool"
+      "section": "Catastrophe Risk Pool",
+      "regime": "public"
     },
     {
       "id": 84,
@@ -4290,7 +4358,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Infrastructure Guarantee Facility"
+      "section": "Infrastructure Guarantee Facility",
+      "regime": "public"
     },
     {
       "id": 85,
@@ -4303,7 +4372,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "First-Loss Guarantee Facility"
+      "section": "First-Loss Guarantee Facility",
+      "regime": "public"
     },
     {
       "id": 86,
@@ -4316,7 +4386,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
       "noteTitle": "Insurance and Risk",
-      "section": "Reinsurance Facility"
+      "section": "Reinsurance Facility",
+      "regime": "public-private"
     },
     {
       "id": 87,
@@ -4329,7 +4400,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Trade Finance Guarantee"
+      "section": "Trade Finance Guarantee",
+      "regime": "public"
     },
     {
       "id": 88,
@@ -4342,7 +4414,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Three-Step Loan (Mother Fund)"
+      "section": "Three-Step Loan (Mother Fund)",
+      "regime": "public"
     },
     {
       "id": 89,
@@ -4355,7 +4428,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Sovereign Wealth Fund"
+      "section": "Sovereign Wealth Fund",
+      "regime": "public"
     },
     {
       "id": 90,
@@ -4368,7 +4442,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Secured Transactions Registry"
+      "section": "Secured Transactions Registry",
+      "regime": "public"
     },
     {
       "id": 91,
@@ -4381,7 +4456,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Diaspora Investment Fund"
+      "section": "Diaspora Investment Fund",
+      "regime": "public"
     },
     {
       "id": 92,
@@ -4394,7 +4470,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Project Preparation Facility"
+      "section": "Project Preparation Facility",
+      "regime": "public"
     },
     {
       "id": 93,
@@ -4407,7 +4484,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Municipal Development Fund"
+      "section": "Municipal Development Fund",
+      "regime": "public"
     },
     {
       "id": 94,
@@ -4420,7 +4498,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Infrastructure Bond"
+      "section": "Infrastructure Bond",
+      "regime": "public"
     },
     {
       "id": 95,
@@ -4433,7 +4512,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Mezzanine Finance Facility"
+      "section": "Mezzanine Finance Facility",
+      "regime": "public"
     },
     {
       "id": 96,
@@ -4446,7 +4526,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Syndicated Loan Facility"
+      "section": "Syndicated Loan Facility",
+      "regime": "private"
     },
     {
       "id": 97,
@@ -4459,7 +4540,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Blended Finance Facility"
+      "section": "Blended Finance Facility",
+      "regime": "public-private"
     },
     {
       "id": 98,
@@ -4472,7 +4554,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Trade Single Window"
+      "section": "Trade Single Window",
+      "regime": "public"
     },
     {
       "id": 99,
@@ -4485,7 +4568,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Bonded Warehouse"
+      "section": "Bonded Warehouse",
+      "regime": "public"
     },
     {
       "id": 100,
@@ -4498,7 +4582,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Free Port"
+      "section": "Free Port",
+      "regime": "public"
     },
     {
       "id": 101,
@@ -4511,7 +4596,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Authorized Economic Operator Program"
+      "section": "Authorized Economic Operator Program",
+      "regime": "public"
     },
     {
       "id": 102,
@@ -4524,7 +4610,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Export Consortium"
+      "section": "Export Consortium",
+      "regime": "public-private"
     },
     {
       "id": 103,
@@ -4537,7 +4624,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Export Market Development Grant"
+      "section": "Export Market Development Grant",
+      "regime": "public"
     },
     {
       "id": 104,
@@ -4550,7 +4638,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Trade Mission Program"
+      "section": "Trade Mission Program",
+      "regime": "public"
     },
     {
       "id": 105,
@@ -4563,7 +4652,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Trade Fair Pavilion"
+      "section": "Trade Fair Pavilion",
+      "regime": "public"
     },
     {
       "id": 106,
@@ -4576,7 +4666,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Export Incubator"
+      "section": "Export Incubator",
+      "regime": "public"
     },
     {
       "id": 107,
@@ -4589,7 +4680,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investment Promotion Agency"
+      "section": "Investment Promotion Agency",
+      "regime": "public"
     },
     {
       "id": 108,
@@ -4602,7 +4694,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Special Economic Zone"
+      "section": "Special Economic Zone",
+      "regime": "public"
     },
     {
       "id": 109,
@@ -4615,7 +4708,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investor Aftercare Program"
+      "section": "Investor Aftercare Program",
+      "regime": "public"
     },
     {
       "id": 110,
@@ -4628,7 +4722,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investment Ombudsman"
+      "section": "Investment Ombudsman",
+      "regime": "public"
     },
     {
       "id": 111,
@@ -4641,7 +4736,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Cluster Accelerator"
+      "section": "Cluster Accelerator",
+      "regime": "public"
     },
     {
       "id": 112,
@@ -4654,7 +4750,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Common Facility Centre"
+      "section": "Common Facility Centre",
+      "regime": "public"
     },
     {
       "id": 113,
@@ -4667,7 +4764,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Cluster Fund"
+      "section": "Cluster Fund",
+      "regime": "public"
     },
     {
       "id": 114,
@@ -4680,7 +4778,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Cluster Marketing Program"
+      "section": "Cluster Marketing Program",
+      "regime": "public"
     },
     {
       "id": 115,
@@ -4693,7 +4792,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Industrial Symbiosis Network"
+      "section": "Industrial Symbiosis Network",
+      "regime": "industry-led"
     },
     {
       "id": 116,
@@ -4706,7 +4806,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Cluster Skills Centre"
+      "section": "Cluster Skills Centre",
+      "regime": "public"
     },
     {
       "id": 117,
@@ -4719,7 +4820,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Supplier Cluster Network"
+      "section": "Supplier Cluster Network",
+      "regime": "industry-led"
     },
     {
       "id": 118,
@@ -4732,7 +4834,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Cluster Observatory"
+      "section": "Cluster Observatory",
+      "regime": "public"
     },
     {
       "id": 119,
@@ -4745,7 +4848,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Research Fund"
+      "section": "National Research Fund",
+      "regime": "public"
     },
     {
       "id": 120,
@@ -4758,7 +4862,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Competitive Research Grant Program"
+      "section": "Competitive Research Grant Program",
+      "regime": "public"
     },
     {
       "id": 121,
@@ -4771,7 +4876,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Research Endowment"
+      "section": "Research Endowment",
+      "regime": "nonprofit"
     },
     {
       "id": 122,
@@ -4784,7 +4890,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Laboratory"
+      "section": "National Laboratory",
+      "regime": "public"
     },
     {
       "id": 123,
@@ -4797,7 +4904,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Contract Research Organization"
+      "section": "Contract Research Organization",
+      "regime": "private"
     },
     {
       "id": 124,
@@ -4810,7 +4918,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Proof-of-Concept Fund"
+      "section": "Proof-of-Concept Fund",
+      "regime": "public"
     },
     {
       "id": 125,
@@ -4823,7 +4932,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Prototyping Centre"
+      "section": "Prototyping Centre",
+      "regime": "public"
     },
     {
       "id": 126,
@@ -4836,7 +4946,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Testbed Facility"
+      "section": "Testbed Facility",
+      "regime": "public"
     },
     {
       "id": 127,
@@ -4849,7 +4960,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Living Lab"
+      "section": "Living Lab",
+      "regime": "public"
     },
     {
       "id": 128,
@@ -4862,7 +4974,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Pilot Line"
+      "section": "Pilot Line",
+      "regime": "public"
     },
     {
       "id": 129,
@@ -4875,7 +4988,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Demonstration Plant"
+      "section": "Demonstration Plant",
+      "regime": "public"
     },
     {
       "id": 130,
@@ -4888,7 +5002,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Technology Readiness Fund"
+      "section": "Technology Readiness Fund",
+      "regime": "public"
     },
     {
       "id": 131,
@@ -4901,7 +5016,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Research Voucher"
+      "section": "Research Voucher",
+      "regime": "public"
     },
     {
       "id": 132,
@@ -4914,7 +5030,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Science and Technology Park"
+      "section": "Science and Technology Park",
+      "regime": "public"
     },
     {
       "id": 133,
@@ -4927,7 +5044,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Industrial PhD Program"
+      "section": "Industrial PhD Program",
+      "regime": "public-private"
     },
     {
       "id": 134,
@@ -4940,7 +5058,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Doctoral Scholarship Program"
+      "section": "Doctoral Scholarship Program",
+      "regime": "public"
     },
     {
       "id": 135,
@@ -4953,7 +5072,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Postdoctoral Fellowship Program"
+      "section": "Postdoctoral Fellowship Program",
+      "regime": "public"
     },
     {
       "id": 136,
@@ -4966,7 +5086,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Research Chair Program"
+      "section": "Research Chair Program",
+      "regime": "public"
     },
     {
       "id": 137,
@@ -4979,7 +5100,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Industrial Research Fellowship"
+      "section": "Industrial Research Fellowship",
+      "regime": "public"
     },
     {
       "id": 138,
@@ -4992,7 +5114,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Researcher Secondment Program"
+      "section": "Researcher Secondment Program",
+      "regime": "public"
     },
     {
       "id": 139,
@@ -5005,7 +5128,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Joint University–Industry Appointment"
+      "section": "Joint University–Industry Appointment",
+      "regime": "public"
     },
     {
       "id": 140,
@@ -5018,7 +5142,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Academic Sabbatical in Industry"
+      "section": "Academic Sabbatical in Industry",
+      "regime": "public"
     },
     {
       "id": 141,
@@ -5031,7 +5156,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Industry Sabbatical in Academia"
+      "section": "Industry Sabbatical in Academia",
+      "regime": "public"
     },
     {
       "id": 142,
@@ -5044,7 +5170,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Knowledge Transfer Partnership"
+      "section": "Knowledge Transfer Partnership",
+      "regime": "public"
     },
     {
       "id": 143,
@@ -5057,7 +5184,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Embedded Researcher Scheme"
+      "section": "Embedded Researcher Scheme",
+      "regime": "public"
     },
     {
       "id": 144,
@@ -5070,7 +5198,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Visiting Researcher Program"
+      "section": "Visiting Researcher Program",
+      "regime": "public"
     },
     {
       "id": 145,
@@ -5083,7 +5212,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Researcher Exchange Network"
+      "section": "Researcher Exchange Network",
+      "regime": "public"
     },
     {
       "id": 146,
@@ -5096,7 +5226,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Brain Circulation Scheme"
+      "section": "Brain Circulation Scheme",
+      "regime": "public"
     },
     {
       "id": 147,
@@ -5109,7 +5240,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Return Scientist Program"
+      "section": "Return Scientist Program",
+      "regime": "public"
     },
     {
       "id": 148,
@@ -5122,7 +5254,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Practitioner-in-Residence"
+      "section": "Practitioner-in-Residence",
+      "regime": "public"
     },
     {
       "id": 149,
@@ -5135,7 +5268,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Academic Entrepreneur-in-Residence"
+      "section": "Academic Entrepreneur-in-Residence",
+      "regime": "public"
     },
     {
       "id": 150,
@@ -5148,7 +5282,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Technology Transfer Fellowship"
+      "section": "Technology Transfer Fellowship",
+      "regime": "public"
     },
     {
       "id": 151,
@@ -5161,7 +5296,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Cooperative Research Centre"
+      "section": "Cooperative Research Centre",
+      "regime": "public"
     },
     {
       "id": 152,
@@ -5174,7 +5310,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Industry Doctoral Training Centre"
+      "section": "Industry Doctoral Training Centre",
+      "regime": "public"
     },
     {
       "id": 153,
@@ -5187,7 +5324,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Graduate Industrial Placement"
+      "section": "Graduate Industrial Placement",
+      "regime": "public"
     },
     {
       "id": 154,
@@ -5200,7 +5338,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Apprenticeship Program"
+      "section": "Apprenticeship Program",
+      "regime": "public"
     },
     {
       "id": 155,
@@ -5213,7 +5352,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "National Qualifications Framework"
+      "section": "National Qualifications Framework",
+      "regime": "public"
     },
     {
       "id": 156,
@@ -5226,7 +5366,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Skills Development Levy"
+      "section": "Skills Development Levy",
+      "regime": "public"
     },
     {
       "id": 157,
@@ -5239,7 +5380,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Instructor Exchange Program"
+      "section": "Instructor Exchange Program",
+      "regime": "public"
     },
     {
       "id": 158,
@@ -5252,7 +5394,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Labor Market Information System"
+      "section": "Labor Market Information System",
+      "regime": "public"
     },
     {
       "id": 159,
@@ -5265,7 +5408,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Vocational Training Voucher"
+      "section": "Vocational Training Voucher",
+      "regime": "public"
     },
     {
       "id": 160,
@@ -5278,7 +5422,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Business Incubator"
+      "section": "Business Incubator",
+      "regime": "public"
     },
     {
       "id": 161,
@@ -5291,7 +5436,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/startup-accelerator.md",
       "noteTitle": "Startup Accelerator",
-      "section": ""
+      "section": "",
+      "regime": "private"
     },
     {
       "id": 162,
@@ -5304,7 +5450,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Matching Grant Scheme"
+      "section": "Matching Grant Scheme",
+      "regime": "public-private"
     },
     {
       "id": 163,
@@ -5317,7 +5464,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Voucher"
+      "section": "Innovation Voucher",
+      "regime": "public"
     },
     {
       "id": 164,
@@ -5330,7 +5478,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "R&D Tax Credit"
+      "section": "R&D Tax Credit",
+      "regime": "public"
     },
     {
       "id": 165,
@@ -5343,7 +5492,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Regulatory Sandbox"
+      "section": "Regulatory Sandbox",
+      "regime": "public"
     },
     {
       "id": 166,
@@ -5356,7 +5506,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Challenge Prize"
+      "section": "Challenge Prize",
+      "regime": "public"
     },
     {
       "id": 167,
@@ -5369,7 +5520,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Management Extension Service"
+      "section": "Management Extension Service",
+      "regime": "public"
     },
     {
       "id": 168,
@@ -5382,7 +5534,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Business Development Service Voucher"
+      "section": "Business Development Service Voucher",
+      "regime": "public"
     },
     {
       "id": 169,
@@ -5395,7 +5548,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Mentoring Program"
+      "section": "Mentoring Program",
+      "regime": "public"
     },
     {
       "id": 170,
@@ -5408,7 +5562,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Open Innovation Platform"
+      "section": "Open Innovation Platform",
+      "regime": "public"
     },
     {
       "id": 171,
@@ -5421,7 +5576,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Accreditation Body"
+      "section": "National Accreditation Body",
+      "regime": "public"
     },
     {
       "id": 172,
@@ -5434,7 +5590,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Certification Body"
+      "section": "Certification Body",
+      "regime": "public"
     },
     {
       "id": 173,
@@ -5447,7 +5604,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Calibration Laboratory"
+      "section": "Calibration Laboratory",
+      "regime": "public"
     },
     {
       "id": 174,
@@ -5460,7 +5618,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Product Certification Scheme"
+      "section": "Product Certification Scheme",
+      "regime": "public"
     },
     {
       "id": 175,
@@ -5473,7 +5632,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Standards Development Program"
+      "section": "Standards Development Program",
+      "regime": "public"
     },
     {
       "id": 176,
@@ -5486,7 +5646,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Quality Award"
+      "section": "National Quality Award",
+      "regime": "public"
     },
     {
       "id": 177,
@@ -5499,7 +5660,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Intellectual Property Office"
+      "section": "Intellectual Property Office",
+      "regime": "public"
     },
     {
       "id": 178,
@@ -5512,7 +5674,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Patent Information Service"
+      "section": "Patent Information Service",
+      "regime": "public"
     },
     {
       "id": 179,
@@ -5525,7 +5688,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Sectoral Regulatory Agency"
+      "section": "Sectoral Regulatory Agency",
+      "regime": "public"
     },
     {
       "id": 180,
@@ -5538,7 +5702,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Consumer Protection Agency"
+      "section": "Consumer Protection Agency",
+      "regime": "public"
     },
     {
       "id": 181,
@@ -5551,7 +5716,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Delivery Unit"
+      "section": "Delivery Unit",
+      "regime": "public"
     },
     {
       "id": 182,
@@ -5564,7 +5730,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
-      "section": "Regulatory Impact Assessment"
+      "section": "Regulatory Impact Assessment",
+      "regime": "public"
     },
     {
       "id": 183,
@@ -5577,7 +5744,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Land Bank"
+      "section": "Land Bank",
+      "regime": "public"
     },
     {
       "id": 184,
@@ -5590,7 +5758,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Infrastructure Concession Program"
+      "section": "Infrastructure Concession Program",
+      "regime": "public"
     },
     {
       "id": 185,
@@ -5603,7 +5772,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Public Asset Management Company"
+      "section": "Public Asset Management Company",
+      "regime": "public"
     },
     {
       "id": 186,
@@ -5616,7 +5786,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Commercial Court"
+      "section": "Commercial Court",
+      "regime": "public"
     },
     {
       "id": 187,
@@ -5629,7 +5800,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Commercial Arbitration Center"
+      "section": "Commercial Arbitration Center",
+      "regime": "private"
     },
     {
       "id": 188,
@@ -5642,7 +5814,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Digital Identity System"
+      "section": "Digital Identity System",
+      "regime": "public"
     },
     {
       "id": 189,
@@ -5655,7 +5828,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Open Data Portal"
+      "section": "Open Data Portal",
+      "regime": "public"
     },
     {
       "id": 190,
@@ -5668,7 +5842,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/agricultural-instruments.md",
       "noteTitle": "Agricultural Instruments",
-      "section": "Contract Farming Scheme"
+      "section": "Contract Farming Scheme",
+      "regime": "public"
     },
     {
       "id": 191,
@@ -5681,7 +5856,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Agro-Processing Zone"
+      "section": "Agro-Processing Zone",
+      "regime": "public"
     },
     {
       "id": 192,
@@ -5694,7 +5870,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Cold Chain Facility"
+      "section": "Cold Chain Facility",
+      "regime": "public"
     },
     {
       "id": 193,
@@ -5707,7 +5884,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Warehouse Receipt System"
+      "section": "Warehouse Receipt System",
+      "regime": "public"
     },
     {
       "id": 194,
@@ -5720,7 +5898,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Industrial Utility Corridor"
+      "section": "Industrial Utility Corridor",
+      "regime": "public"
     },
     {
       "id": 195,
@@ -5733,7 +5912,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Dedicated Power Facility"
+      "section": "Dedicated Power Facility",
+      "regime": "public-private"
     },
     {
       "id": 196,
@@ -5746,7 +5926,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Dry Port"
+      "section": "Dry Port",
+      "regime": "public"
     },
     {
       "id": 197,
@@ -5759,7 +5940,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Manufacturing Process Engineering Service"
+      "section": "Manufacturing Process Engineering Service",
+      "regime": "public"
     },
     {
       "id": 198,
@@ -5772,7 +5954,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Tooling and Precision Manufacturing Centre"
+      "section": "Tooling and Precision Manufacturing Centre",
+      "regime": "public"
     },
     {
       "id": 199,
@@ -5785,7 +5968,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Total Productive Maintenance Program"
+      "section": "Total Productive Maintenance Program",
+      "regime": "public"
     },
     {
       "id": 200,
@@ -5798,7 +5982,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Quality Management Advisory Service"
+      "section": "Quality Management Advisory Service",
+      "regime": "public"
     },
     {
       "id": 201,
@@ -5811,7 +5996,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Technology Absorption Laboratory"
+      "section": "Technology Absorption Laboratory",
+      "regime": "public"
     },
     {
       "id": 202,
@@ -5824,7 +6010,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Lean Production Program"
+      "section": "Lean Production Program",
+      "regime": "public"
     },
     {
       "id": 203,
@@ -5837,7 +6024,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Supply Chain Synchronization Program"
+      "section": "Supply Chain Synchronization Program",
+      "regime": "public"
     },
     {
       "id": 204,
@@ -5850,7 +6038,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Cleaner Production Centre"
+      "section": "Cleaner Production Centre",
+      "regime": "public"
     },
     {
       "id": 205,
@@ -5863,7 +6052,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
-      "section": "Industrial Energy Audit Program"
+      "section": "Industrial Energy Audit Program",
+      "regime": "public"
     },
     {
       "id": 206,
@@ -5876,7 +6066,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Engineering Advisory Service"
+      "section": "Engineering Advisory Service",
+      "regime": "public"
     },
     {
       "id": 207,
@@ -5889,7 +6080,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Equipment Maintenance Service"
+      "section": "Equipment Maintenance Service",
+      "regime": "public"
     },
     {
       "id": 208,
@@ -5902,7 +6094,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Supplier Capability Certification"
+      "section": "Supplier Capability Certification",
+      "regime": "public"
     },
     {
       "id": 209,
@@ -5915,7 +6108,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Sector Applied Engineering Centre"
+      "section": "Sector Applied Engineering Centre",
+      "regime": "public"
     },
     {
       "id": 210,
@@ -5928,7 +6122,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/policy-research-institute.md",
       "noteTitle": "Policy Research Institute",
-      "section": ""
+      "section": "",
+      "regime": "nonprofit"
     },
     {
       "id": 211,
@@ -5941,7 +6136,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Joint Public–Industry Policy Institute"
+      "section": "Joint Public–Industry Policy Institute",
+      "regime": "public-private"
     },
     {
       "id": 212,
@@ -5954,7 +6150,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/industry-association.md",
       "noteTitle": "Industry Association",
-      "section": "Industry Policy and Advocacy Institute"
+      "section": "Industry Policy and Advocacy Institute",
+      "regime": "industry-led"
     },
     {
       "id": 213,
@@ -5967,7 +6164,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Sovereign Development Loan"
+      "section": "Sovereign Development Loan",
+      "regime": "public"
     },
     {
       "id": 214,
@@ -5980,7 +6178,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Project Finance"
+      "section": "Project Finance",
+      "regime": "public"
     },
     {
       "id": 215,
@@ -5993,7 +6192,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Credit Line to Banks"
+      "section": "Credit Line to Banks",
+      "regime": "public"
     },
     {
       "id": 216,
@@ -6006,7 +6206,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Co-Investment Fund"
+      "section": "Co-Investment Fund",
+      "regime": "public-private"
     },
     {
       "id": 217,
@@ -6019,7 +6220,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
       "noteTitle": "Credit and Guarantee",
-      "section": "Soft Loan"
+      "section": "Soft Loan",
+      "regime": "public"
     },
     {
       "id": 218,
@@ -6032,7 +6234,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "State Equity Participation"
+      "section": "State Equity Participation",
+      "regime": "public"
     },
     {
       "id": 219,
@@ -6045,7 +6248,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Project Fund"
+      "section": "National Project Fund",
+      "regime": "public"
     },
     {
       "id": 220,
@@ -6058,7 +6262,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Long-Term Industrial Credit"
+      "section": "Long-Term Industrial Credit",
+      "regime": "public"
     },
     {
       "id": 221,
@@ -6071,7 +6276,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Universal Savings Mobilization"
+      "section": "Universal Savings Mobilization",
+      "regime": "public"
     },
     {
       "id": 222,
@@ -6084,7 +6290,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Fund-of-Funds"
+      "section": "National Fund-of-Funds",
+      "regime": "public"
     },
     {
       "id": 223,
@@ -6097,7 +6304,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Municipal Guidance Fund"
+      "section": "Municipal Guidance Fund",
+      "regime": "public"
     },
     {
       "id": 224,
@@ -6110,7 +6318,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Sector-Specific Fund-of-Funds"
+      "section": "Sector-Specific Fund-of-Funds",
+      "regime": "public"
     },
     {
       "id": 225,
@@ -6123,7 +6332,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Government Guidance Fund"
+      "section": "Government Guidance Fund",
+      "regime": "public-private"
     },
     {
       "id": 226,
@@ -6136,7 +6346,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Public–Private Co-Investment Fund"
+      "section": "Public–Private Co-Investment Fund",
+      "regime": "public-private"
     },
     {
       "id": 227,
@@ -6149,7 +6360,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Cluster Mother Fund"
+      "section": "Cluster Mother Fund",
+      "regime": "public"
     },
     {
       "id": 228,
@@ -6162,7 +6374,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Industrial Group Financing"
+      "section": "Industrial Group Financing",
+      "regime": "public"
     },
     {
       "id": 229,
@@ -6175,7 +6388,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Foreign Buyer Credit"
+      "section": "Foreign Buyer Credit",
+      "regime": "public"
     },
     {
       "id": 230,
@@ -6188,7 +6402,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Production Subsidy"
+      "section": "Production Subsidy",
+      "regime": "public"
     },
     {
       "id": 231,
@@ -6201,7 +6416,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Accelerated Depreciation"
+      "section": "Accelerated Depreciation",
+      "regime": "public"
     },
     {
       "id": 232,
@@ -6214,7 +6430,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Production Linked Incentive"
+      "section": "Production Linked Incentive",
+      "regime": "public"
     },
     {
       "id": 233,
@@ -6227,7 +6444,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Duty Drawback Scheme"
+      "section": "Duty Drawback Scheme",
+      "regime": "public"
     },
     {
       "id": 234,
@@ -6240,7 +6458,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Set-Aside Program"
+      "section": "Set-Aside Program",
+      "regime": "public"
     },
     {
       "id": 235,
@@ -6253,7 +6472,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Cluster and Industrial Park Finance"
+      "section": "Cluster and Industrial Park Finance",
+      "regime": "public"
     },
     {
       "id": 236,
@@ -6266,7 +6486,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Cluster and Supply-Chain Finance"
+      "section": "Cluster and Supply-Chain Finance",
+      "regime": "private"
     },
     {
       "id": 237,
@@ -6279,7 +6500,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Supply Chain Resilience Program"
+      "section": "Supply Chain Resilience Program",
+      "regime": "public"
     },
     {
       "id": 238,
@@ -6292,7 +6514,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Supplier Diversity Program"
+      "section": "Supplier Diversity Program",
+      "regime": "public"
     },
     {
       "id": 239,
@@ -6305,7 +6528,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Inventory Management Program"
+      "section": "Inventory Management Program",
+      "regime": "public"
     },
     {
       "id": 240,
@@ -6318,7 +6542,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Cluster Charter"
+      "section": "Cluster Charter",
+      "regime": "public"
     },
     {
       "id": 241,
@@ -6331,7 +6556,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Thematic Working Group"
+      "section": "Thematic Working Group",
+      "regime": "public"
     },
     {
       "id": 242,
@@ -6344,7 +6570,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Additionality Testing"
+      "section": "Additionality Testing",
+      "regime": "public"
     },
     {
       "id": 243,
@@ -6357,7 +6584,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
-      "section": "Cost per Outcome"
+      "section": "Cost per Outcome",
+      "regime": "public"
     },
     {
       "id": 244,
@@ -6370,7 +6598,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Composition Reporting"
+      "section": "Composition Reporting",
+      "regime": "public"
     },
     {
       "id": 245,
@@ -6383,7 +6612,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Sunset Clauses"
+      "section": "Sunset Clauses",
+      "regime": "public"
     },
     {
       "id": 246,
@@ -6396,7 +6626,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Prize Questions"
+      "section": "Prize Questions",
+      "regime": "public"
     },
     {
       "id": 247,
@@ -6409,7 +6640,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Tech-Scouting Mission"
+      "section": "Tech-Scouting Mission",
+      "regime": "public"
     },
     {
       "id": 248,
@@ -6422,7 +6654,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Scenario-Planning Workshop"
+      "section": "Scenario-Planning Workshop",
+      "regime": "public"
     },
     {
       "id": 249,
@@ -6435,7 +6668,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Hub"
+      "section": "Innovation Hub",
+      "regime": "public"
     },
     {
       "id": 250,
@@ -6448,7 +6682,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Startup Ecosystem"
+      "section": "Startup Ecosystem",
+      "regime": "public"
     },
     {
       "id": 251,
@@ -6461,7 +6696,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Applied Research Institute"
+      "section": "Applied Research Institute",
+      "regime": "public"
     },
     {
       "id": 252,
@@ -6474,7 +6710,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Research and Technology Organization"
+      "section": "Research and Technology Organization",
+      "regime": "public"
     },
     {
       "id": 253,
@@ -6487,7 +6724,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "National Innovation Agency"
+      "section": "National Innovation Agency",
+      "regime": "public"
     },
     {
       "id": 254,
@@ -6500,7 +6738,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "SME Development Agency"
+      "section": "SME Development Agency",
+      "regime": "public"
     },
     {
       "id": 255,
@@ -6513,7 +6752,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Technology Commercialization Agency"
+      "section": "Technology Commercialization Agency",
+      "regime": "public"
     },
     {
       "id": 256,
@@ -6526,7 +6766,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Advanced Research Projects Agency"
+      "section": "Advanced Research Projects Agency",
+      "regime": "public"
     },
     {
       "id": 257,
@@ -6539,7 +6780,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Disruptive Innovation Agency"
+      "section": "Disruptive Innovation Agency",
+      "regime": "public"
     },
     {
       "id": 258,
@@ -6552,7 +6794,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Corporate Research Laboratory"
+      "section": "Corporate Research Laboratory",
+      "regime": "private"
     },
     {
       "id": 259,
@@ -6565,7 +6808,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "National Technology Mission"
+      "section": "National Technology Mission",
+      "regime": "public"
     },
     {
       "id": 260,
@@ -6578,7 +6822,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Research Data Repository"
+      "section": "Research Data Repository",
+      "regime": "public"
     },
     {
       "id": 261,
@@ -6591,7 +6836,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Agricultural Innovation Program"
+      "section": "Agricultural Innovation Program",
+      "regime": "public"
     },
     {
       "id": 262,
@@ -6604,7 +6850,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/agricultural-instruments.md",
       "noteTitle": "Agricultural Instruments",
-      "section": "Farm Science Centre"
+      "section": "Farm Science Centre",
+      "regime": "public"
     },
     {
       "id": 263,
@@ -6617,7 +6864,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Digital Innovation Centre"
+      "section": "Digital Innovation Centre",
+      "regime": "public"
     },
     {
       "id": 264,
@@ -6630,7 +6878,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Technology Transfer Brokerage"
+      "section": "Technology Transfer Brokerage",
+      "regime": "private"
     },
     {
       "id": 265,
@@ -6643,7 +6892,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Small Business Innovation Research Program"
+      "section": "Small Business Innovation Research Program",
+      "regime": "public"
     },
     {
       "id": 266,
@@ -6656,7 +6906,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "National Productivity Organization"
+      "section": "National Productivity Organization",
+      "regime": "public"
     },
     {
       "id": 267,
@@ -6669,7 +6920,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Trade and Investment Promotion Agency"
+      "section": "Trade and Investment Promotion Agency",
+      "regime": "public"
     },
     {
       "id": 268,
@@ -6682,7 +6934,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "High-Risk Research Program"
+      "section": "High-Risk Research Program",
+      "regime": "public"
     },
     {
       "id": 269,
@@ -6695,7 +6948,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Fund"
+      "section": "Innovation Fund",
+      "regime": "public"
     },
     {
       "id": 270,
@@ -6708,7 +6962,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Stage-Gate Funding"
+      "section": "Stage-Gate Funding",
+      "regime": "public"
     },
     {
       "id": 271,
@@ -6721,7 +6976,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Mission-Oriented Grant"
+      "section": "Mission-Oriented Grant",
+      "regime": "public"
     },
     {
       "id": 272,
@@ -6734,7 +6990,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Pre-Commercial Procurement"
+      "section": "Pre-Commercial Procurement",
+      "regime": "public"
     },
     {
       "id": 273,
@@ -6747,7 +7004,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Lead Customer Program"
+      "section": "Lead Customer Program",
+      "regime": "public"
     },
     {
       "id": 274,
@@ -6760,7 +7018,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "IP Brokerage Platform"
+      "section": "IP Brokerage Platform",
+      "regime": "public"
     },
     {
       "id": 275,
@@ -6773,7 +7032,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Joint Development Agreement"
+      "section": "Joint Development Agreement",
+      "regime": "private"
     },
     {
       "id": 276,
@@ -6786,7 +7046,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Precompetitive Research Consortium"
+      "section": "Precompetitive Research Consortium",
+      "regime": "public-private"
     },
     {
       "id": 277,
@@ -6799,7 +7060,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "State Holding Company"
+      "section": "State Holding Company",
+      "regime": "public"
     },
     {
       "id": 278,
@@ -6812,7 +7074,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "State-Owned Enterprise Reform Program"
+      "section": "State-Owned Enterprise Reform Program",
+      "regime": "public"
     },
     {
       "id": 279,
@@ -6825,7 +7088,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "National Development Plan"
+      "section": "National Development Plan",
+      "regime": "public"
     },
     {
       "id": 280,
@@ -6838,7 +7102,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Defence Offset Program"
+      "section": "Defence Offset Program",
+      "regime": "public"
     },
     {
       "id": 281,
@@ -6851,7 +7116,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Local Assembly Program"
+      "section": "Local Assembly Program",
+      "regime": "public"
     },
     {
       "id": 282,
@@ -6864,7 +7130,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Model Factory"
+      "section": "Model Factory",
+      "regime": "public"
     },
     {
       "id": 283,
@@ -6877,7 +7144,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Chartered Trading Company"
+      "section": "Chartered Trading Company",
+      "regime": "public-private"
     },
     {
       "id": 284,
@@ -6890,7 +7158,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "High-Throughput Experimentation Facility"
+      "section": "High-Throughput Experimentation Facility",
+      "regime": "public"
     },
     {
       "id": 285,
@@ -6903,7 +7172,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Regional Development Agency"
+      "section": "Regional Development Agency",
+      "regime": "public"
     },
     {
       "id": 286,
@@ -6916,7 +7186,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Productivity Center"
+      "section": "Productivity Center",
+      "regime": "public"
     },
     {
       "id": 287,
@@ -6934,7 +7205,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/firm-education-center.md",
       "noteTitle": "Firm Education Center",
-      "section": ""
+      "section": "",
+      "regime": "public"
     },
     {
       "id": 288,
@@ -6952,7 +7224,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
-      "section": "Firm R&D Capacity Program"
+      "section": "Firm R&D Capacity Program",
+      "regime": "public"
     },
     {
       "id": 289,
@@ -6970,7 +7243,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Technology Transfer Subsidy"
+      "section": "Technology Transfer Subsidy",
+      "regime": "public"
     },
     {
       "id": 290,
@@ -6988,7 +7262,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "STEM Education Program"
+      "section": "STEM Education Program",
+      "regime": "public"
     },
     {
       "id": 291,
@@ -7006,7 +7281,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Master Artisan Program"
+      "section": "Master Artisan Program",
+      "regime": "public"
     },
     {
       "id": 292,
@@ -7024,7 +7300,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "IP Licensing Reform"
+      "section": "IP Licensing Reform",
+      "regime": "public"
     },
     {
       "id": 293,
@@ -7042,7 +7319,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Technology Transfer Requirement"
+      "section": "Technology Transfer Requirement",
+      "regime": "public"
     },
     {
       "id": 294,
@@ -7060,7 +7338,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Local Content Requirement"
+      "section": "Local Content Requirement",
+      "regime": "public"
     },
     {
       "id": 295,
@@ -7078,7 +7357,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Point System"
+      "section": "Innovation Point System",
+      "regime": "public"
     },
     {
       "id": 296,
@@ -7096,7 +7376,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investor Information Portal"
+      "section": "Investor Information Portal",
+      "regime": "public"
     },
     {
       "id": 297,
@@ -7114,7 +7395,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Investor Transparency Registry"
+      "section": "Investor Transparency Registry",
+      "regime": "public"
     },
     {
       "id": 298,
@@ -7132,7 +7414,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Lead Agency Designation"
+      "section": "Lead Agency Designation",
+      "regime": "public"
     },
     {
       "id": 299,
@@ -7150,7 +7433,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "Talent Attraction Program"
+      "section": "Talent Attraction Program",
+      "regime": "public"
     },
     {
       "id": 300,
@@ -7168,7 +7452,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Business Linkage Program"
+      "section": "Business Linkage Program",
+      "regime": "public"
     },
     {
       "id": 301,
@@ -7186,7 +7471,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Import Substitution Program"
+      "section": "Import Substitution Program",
+      "regime": "public"
     },
     {
       "id": 302,
@@ -7204,7 +7490,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "FDI–Local Firm Integration Incentive"
+      "section": "FDI–Local Firm Integration Incentive",
+      "regime": "public-private"
     },
     {
       "id": 303,
@@ -7222,7 +7509,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Cluster Quality Index"
+      "section": "Cluster Quality Index",
+      "regime": "public"
     },
     {
       "id": 304,
@@ -7240,7 +7528,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
       "noteTitle": "Cluster Instruments",
-      "section": "Subcontracting Linkage Program"
+      "section": "Subcontracting Linkage Program",
+      "regime": "public"
     },
     {
       "id": 305,
@@ -7258,7 +7547,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Leapfrogging Program"
+      "section": "Leapfrogging Program",
+      "regime": "public"
     },
     {
       "id": 306,
@@ -7276,7 +7566,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Supply–Demand Matching Laboratory"
+      "section": "Supply–Demand Matching Laboratory",
+      "regime": "public"
     },
     {
       "id": 307,
@@ -7294,7 +7585,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/industry-association.md",
       "noteTitle": "Industry Association",
-      "section": "Industry Association Support Program"
+      "section": "Industry Association Support Program",
+      "regime": "public"
     },
     {
       "id": 308,
@@ -7312,7 +7604,8 @@
       ],
       "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
-      "section": "Factory Rental Scheme"
+      "section": "Factory Rental Scheme",
+      "regime": "public"
     },
     {
       "id": 309,
@@ -7330,7 +7623,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Workforce Services Support Program"
+      "section": "Workforce Services Support Program",
+      "regime": "public"
     },
     {
       "id": 310,
@@ -7348,7 +7642,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Export Working Capital Facility"
+      "section": "Export Working Capital Facility",
+      "regime": "public"
     },
     {
       "id": 311,
@@ -7366,7 +7661,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/export-finance.md",
       "noteTitle": "Export Finance",
-      "section": "Export Loan"
+      "section": "Export Loan",
+      "regime": "public"
     },
     {
       "id": 312,
@@ -7384,7 +7680,8 @@
       ],
       "note": "social/collective/governance/action/instrument/education/firm-education-program.md",
       "noteTitle": "Firm Education Program",
-      "section": ""
+      "section": "",
+      "regime": "public"
     },
     {
       "id": 313,
@@ -7402,7 +7699,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Grant"
+      "section": "Innovation Grant",
+      "regime": "public"
     },
     {
       "id": 314,
@@ -7420,7 +7718,8 @@
       ],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Business Excellence Award"
+      "section": "Business Excellence Award",
+      "regime": "public"
     },
     {
       "id": 315,
@@ -7438,7 +7737,8 @@
       ],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Enterprise Registry"
+      "section": "Enterprise Registry",
+      "regime": "public"
     },
     {
       "id": 316,
@@ -7456,7 +7756,8 @@
       ],
       "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
-      "section": "Reverse Trade Fair"
+      "section": "Reverse Trade Fair",
+      "regime": "public"
     },
     {
       "id": 317,
@@ -7474,7 +7775,8 @@
       ],
       "note": "social/collective/governance/action/instrument/finance/development-finance.md",
       "noteTitle": "Development Finance",
-      "section": "Pioneer Bank"
+      "section": "Pioneer Bank",
+      "regime": "public"
     },
     {
       "id": 318,
@@ -7487,7 +7789,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
       "noteTitle": "Regulation and Governance",
-      "section": "Public-Private Partnership Program"
+      "section": "Public-Private Partnership Program",
+      "regime": "public-private"
     },
     {
       "id": 319,
@@ -7500,7 +7803,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Industry–Academia Collaboration Program"
+      "section": "Industry–Academia Collaboration Program",
+      "regime": "public"
     },
     {
       "id": 320,
@@ -7513,7 +7817,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Cross-Sector Collaboration Program"
+      "section": "Cross-Sector Collaboration Program",
+      "regime": "public"
     },
     {
       "id": 321,
@@ -7526,7 +7831,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "International Research Collaboration Program"
+      "section": "International Research Collaboration Program",
+      "regime": "public"
     },
     {
       "id": 322,
@@ -7539,7 +7845,8 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Innovation Consortium"
+      "section": "Innovation Consortium",
+      "regime": "public-private"
     },
     {
       "id": 323,
@@ -7552,7 +7859,92 @@
       "references": [],
       "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Supply Chain Information Platform"
+      "section": "Supply Chain Information Platform",
+      "regime": "public"
+    },
+    {
+      "id": 324,
+      "name": "Industry Association",
+      "description": "A standing membership organization through which firms in one sector articulate common interests, coordinate action and represent themselves to government, buyers and the public.",
+      "mechanism": "Members pool dues and staff a secretariat that supplies representation, information, training and collective services to its firms.",
+      "hue": "#4682B4",
+      "icon": "🏢",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/industry-association.md",
+      "noteTitle": "Industry Association",
+      "section": "Industry Association",
+      "regime": "industry-led"
+    },
+    {
+      "id": 325,
+      "name": "Cluster Representative Association",
+      "description": "The body through which the firms and institutions of a cluster speak and act together, coordinating shared infrastructure, skills, marketing and relations with government.",
+      "mechanism": "Cluster members constitute a representative association with a secretariat and working groups that plan and deliver shared actions.",
+      "hue": "#2E8B57",
+      "icon": "🤝",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/cluster-representative-association.md",
+      "noteTitle": "Cluster Representative Association",
+      "section": "Cluster Representative Association",
+      "regime": "industry-led"
+    },
+    {
+      "id": 326,
+      "name": "Industry Policy Research Institute",
+      "description": "A research institute dedicated to the study of industry and industrial policy, producing sector studies, competitiveness diagnostics and policy options for government and firms.",
+      "mechanism": "Researchers and sector specialists conduct applied studies, convene firms and publish policy recommendations.",
+      "hue": "#DAA520",
+      "icon": "📊",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/policy-research-institute.md",
+      "noteTitle": "Policy Research Institute",
+      "section": "Industry Policy Research Institute",
+      "regime": "nonprofit"
+    },
+    {
+      "id": 327,
+      "name": "Sectoral Equity Investment Venture Capital",
+      "description": "A venture-capital vehicle with a sectoral mandate that takes equity stakes in firms of one sector, typically at an early or growth stage.",
+      "mechanism": "A fund raises capital from public and private investors and invests equity, with sector specialists supplying governance and follow-on support.",
+      "hue": "#9370DB",
+      "icon": "📈",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/sectoral-investment-organizations.md",
+      "noteTitle": "Sectoral Investment Organizations",
+      "section": "Sectoral Equity Investment Venture Capital",
+      "regime": "public-private"
+    },
+    {
+      "id": 328,
+      "name": "Sectoral Investment Debt Organization",
+      "description": "An institution that supplies debt finance to firms of one sector, using a sectoral mandate and specialist assessment of that sector’s cash flows.",
+      "mechanism": "The organization raises funds and lends on terms adapted to the sector, often with public backing or a sectoral development remit.",
+      "hue": "#20B2AA",
+      "icon": "🏦",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/sectoral-investment-organizations.md",
+      "noteTitle": "Sectoral Investment Organizations",
+      "section": "Sectoral Investment Debt Organization",
+      "regime": "public"
+    },
+    {
+      "id": 329,
+      "name": "Sectoral Universal Investment Organization",
+      "description": "An institution that provides both equity and debt under one sectoral mandate, combining investment and lending for firms of one sector.",
+      "mechanism": "A single organization raises capital, takes equity positions and extends loans, applying one sectoral thesis across the capital structure.",
+      "hue": "#FF8C00",
+      "icon": "💼",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/sectoral-investment-organizations.md",
+      "noteTitle": "Sectoral Investment Organizations",
+      "section": "Sectoral Universal Investment Organization",
+      "regime": "public"
     }
   ],
   "relationships": [

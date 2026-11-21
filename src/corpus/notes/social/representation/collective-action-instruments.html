@@ -55,6 +55,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .chips{display:flex;flex-wrap:wrap;gap:.28rem}
 .chip{display:inline-block;white-space:nowrap;font-family:var(--font-mono);font-size:.53rem;letter-spacing:.05em;padding:.14rem .45rem;border:1px solid var(--border-medium);border-radius:999px;color:var(--text-secondary)}
 .chip.gold{border-color:var(--accent-gold);color:var(--accent-gold)}
+.regime-filter{display:flex;flex-wrap:wrap;gap:.3rem;margin:0 0 .8rem}
+.regime-filter button{background:transparent;border:1px solid var(--border-medium);border-radius:999px;padding:.18rem .55rem;font-family:var(--font-mono);font-size:.56rem;letter-spacing:.05em;color:var(--text-secondary);cursor:pointer}
+.regime-filter button:hover{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.regime-filter button.active{border-color:var(--accent-gold);color:var(--accent-gold)}
 .btn{background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.28rem .55rem;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 .btn:hover{border-color:var(--accent-cyan);color:var(--accent-cyan)}
 .detail-head{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}
@@ -157,6 +161,7 @@ table.cmp td.val .chips{margin-top:.2rem}
             <input type="search" id="libSearch" placeholder="Search instruments…" autocomplete="off">
             <span class="hint" id="libCount"></span>
         </div>
+        <div class="regime-filter" id="regimeFilter"></div>
         <div class="grid" id="libGrid"></div>
         <details class="detail-group sources" id="sourcesPanel">
             <summary>Atlas references · <span id="sourcesCount">0</span></summary>
@@ -168,6 +173,7 @@ table.cmp td.val .chips{margin-top:.2rem}
         <div class="detail-head">
             <button type="button" class="btn" id="detailBack">← library</button>
             <span class="chip" id="detailKind"></span>
+            <span class="chip" id="detailRegime"></span>
         </div>
         <div id="detailBody"></div>
     </section>
@@ -209,7 +215,11 @@ table.cmp td.val .chips{margin-top:.2rem}
     "use strict";
     var MAX = 4;
     var S = { instruments: [], problems: [], rels: [], references: [], view: "library", q: "", compareQ: "",
-        detail: null, selected: [], byId: {} };
+        regime: "", detail: null, selected: [], byId: {} };
+    var REGIME_LABELS = { public: "Public", private: "Private", "public-private": "Public-private",
+        nonprofit: "Nonprofit", "industry-led": "Industry-led", tripartite: "Tripartite",
+        intergovernmental: "Intergovernmental" };
+    function regimeLabel(v) { return REGIME_LABELS[v] || v || "—"; }
 
     function $(sel) { return document.querySelector(sel); }
     function esc(s) {
@@ -279,9 +289,26 @@ table.cmp td.val .chips{margin-top:.2rem}
         else renderCompare();
     }
 
+    function renderRegimeFilter() {
+        var counts = {};
+        S.instruments.forEach(function (i) { counts[i.regime] = (counts[i.regime] || 0) + 1; });
+        var keys = Object.keys(REGIME_LABELS).filter(function (k) { return counts[k]; });
+        var host = $("#regimeFilter");
+        host.innerHTML = '<button type="button" data-regime="" class="' + (S.regime ? "" : "active") + '">All · ' + S.instruments.length + '</button>' +
+            keys.map(function (k) {
+                return '<button type="button" data-regime="' + esc(k) + '" class="' + (S.regime === k ? "active" : "") + '">' +
+                    regimeLabel(k) + ' · ' + counts[k] + '</button>';
+            }).join('');
+        Array.prototype.forEach.call(host.querySelectorAll("button"), function (b) {
+            b.addEventListener("click", function () { S.regime = b.getAttribute("data-regime"); renderLibrary(); });
+        });
+    }
+
     function renderLibrary() {
+        renderRegimeFilter();
         var q = S.q.toLowerCase();
         var list = S.instruments.filter(function (i) {
+            if (S.regime && i.regime !== S.regime) return false;
             if (!q) return true;
             var hay = [i.name, i.description, i.mechanism];
             relsFor(i.id).forEach(function (r) { hay.push(r.outcome || "", (r.actors || []).join(" ")); });
@@ -311,6 +338,7 @@ table.cmp td.val .chips{margin-top:.2rem}
         var i = insById(S.detail);
         if (!i) { S.view = "library"; setHash("library"); render(); return; }
         $("#detailKind").textContent = "Instrument";
+        $("#detailRegime").textContent = "Regime · " + regimeLabel(i.regime);
         var rs = relsFor(i.id);
         var html = '<div class="detail-header"><div class="top"><span class="icontile" style="background:' + esc(i.hue || "#666") + ';width:2rem;height:2rem;font-size:1rem">' + esc(i.icon || "?") + '</span>' +
             '<div><div class="detail-name">' + esc(i.name) + '</div></div></div>' +
@@ -378,6 +406,7 @@ table.cmp td.val .chips{margin-top:.2rem}
         }
         tbl.innerHTML = "<thead><tr><th>Field</th>" + cols.map(function (i) { return "<th>" + esc(i.name) + "</th>"; }).join("") + "</tr></thead><tbody>" +
             row("Description", function (i) { return i.description; }) +
+            row("Regime", function (i) { return regimeLabel(i.regime); }) +
             row("Mechanism", function (i) { return i.mechanism; }) +
             row("Actors", actorsOf) +
             row("Expected outcome", outcomesOf) +
