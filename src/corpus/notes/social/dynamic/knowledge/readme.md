@@ -11,7 +11,7 @@ tags: [note, social, knowledge]
 ## Members
 
 - [Knowledge System](/view.html?p=notes/social/dynamic/knowledge/knowledge-system.md) — the inventory: the disciplinary areas a knowledge system draws on, and the `Technology / Know-how / Know-what` composition.
-- [Research System](/view.html?p=notes/social/dynamic/knowledge/research-system.md) — the Knowledge Production System: recursive interaction units and the layered mechanisms of validation, reproduction and symbolic control over truth claims.
+- [Research System](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md) — the Knowledge Production System: recursive interaction units and the layered mechanisms of validation, reproduction and symbolic control over truth claims.
 
 ## Neighbours
 

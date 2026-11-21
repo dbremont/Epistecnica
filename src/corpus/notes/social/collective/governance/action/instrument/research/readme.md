@@ -4,7 +4,9 @@ tags: [note, social]
 
 # Research
 
-> The research branch of the instrument shelf: the instruments filed by the technical activity they carry out. The activity vocabulary follows [Technical Element](/view.html?p=notes/technica/meta/technical-element.md) and [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md); the instruments themselves live in the [collective-action instrument catalog](/corpus/notes/social/representation/collective-action-instruments.html).
+> The research branch of the instrument shelf: the instruments filed by the technical activity they carry out.
+>
+> The system-level companion is [Research System](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md). The activity vocabulary follows [Technical Element](/view.html?p=notes/technica/meta/technical-element.md) and [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md); the instruments themselves live in the [collective-action instrument catalog](/corpus/notes/social/representation/collective-action-instruments.html).
 
 ## Basic Technical Research
 

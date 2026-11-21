@@ -10,4 +10,4 @@ The enterprise lab is the institutional form in which industrial research become
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
 - [An Essay on Enterprise Research Labs](/view.html?p=notes/technica/general/breviarium/an-essay-on-enterprise-research-labs.md)
-- [Research](/view.html?p=notes/social/dynamic/knowledge/research-system.md)
+- [Research](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md)

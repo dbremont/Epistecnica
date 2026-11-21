@@ -40590,5 +40590,25 @@
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
    }
   ]
+ },
+ {
+  "file_path": "documents/books/rosenbloom-spencer-1996-engines-of-innovation.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "documents/papers/mazzoleni-nelson-2007-public-research-institutions-economic-catch-up.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
+   }
+  ]
  }
 ]

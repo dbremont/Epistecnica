@@ -78399,6 +78399,11 @@
     "summary": "Retarget the spin-offs link after its move to the research instrument shelf.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
     "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
@@ -79261,6 +79266,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
@@ -81081,6 +81091,11 @@
     "summary": "Retarget the Basic Research System and Talent Attraction links after their moves.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
     "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
@@ -86166,6 +86181,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
@@ -95917,11 +95937,16 @@
     "kind": "feat",
     "summary": "Add the knowledge shelf entry point: knowledge read as a social system, its Knowledge System inventory and its Research System production side, with the research facet and research folder as neighbours.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/knowledge/research-system.md",
+  "file_path": "social/collective/governance/action/instrument/research/research-system.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -95963,6 +95988,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move the research system into the research instrument shelf and retitle it Research System."
    }
   ]
  },
@@ -100025,6 +100055,11 @@
     "kind": "feat",
     "summary": "New facet note: the Technical facet of social reality — its mechanism, its boundaries against the Scientific and Innovation facets, the vocabulary that parses it, and where its elements live in the corpus.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  },
@@ -151599,6 +151634,11 @@
     "summary": "Retarget the technical research system link after its move to social/meta.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
     "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Link the Research System note from the branch master."
    }
   ]
  },

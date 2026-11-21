@@ -84,7 +84,7 @@ That is the case for state-sponsored technical research: not to replace the mark
 - Nelson, R. R. (1959). The simple economics of basic scientific research. *Journal of Political Economy*, 67(3), 297–306.
 - Mazzucato, M. (2013). *The Entrepreneurial State: Debunking Public vs. Private Sector Myths*. Anthem Press.
 - Mowery, D. C., & Rosenberg, N. (2000). *Paths of Innovation: Technological Change in 20th-Century America*. Cambridge University Press.
-- [Research System](/view.html?p=notes/social/dynamic/knowledge/research-system.md)
+- [Research System](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md)
 - [Talent Attraction](/view.html?p=notes/social/collective/governance/action/instrument/research/talent-attraction.md)
 - [Basic Research System](/view.html?p=notes/social/meta/basic-research-system.md)
 - [An Essay on Technical Research](/view.html?p=notes/miscellanea/unclassified/an-essay-on-technical-research.md)
