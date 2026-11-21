@@ -79622,6 +79622,11 @@
     "summary": "Index the sectoral investment organizations note.",
     "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb",
     "before": "4c8c31ab89ee9210b0468cb215aa66555e8f92e0"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Index the structural transformation, technology indigenization, trade integration and monetary authority coverage notes."
    }
   ]
  },
@@ -152008,6 +152013,11 @@
     "kind": "create",
     "summary": "Create the family note covering its atlas instruments.",
     "commit": "e7dfad7bf358c81570cd3866b1d52d0bd3550f73"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add the Property Registry section, a general registry for any property, beside the secured transactions registry."
    }
   ]
  },
@@ -152180,6 +152190,46 @@
     "kind": "create",
     "summary": "Create the family note for the three sectoral investment organizations.",
     "commit": "f845649cb4e7d5e28241772fcc7ef287b1ee21cb"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/production/structural-transformation.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note for the industry entry, value-chain upgrading and industrial deepening instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/technology-indigenization.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the note for the technology indigenization instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/market/trade-integration.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note for the GVC integration, trade agreement and commercial diplomacy instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/monetary-authority.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the note for the monetary authority instrument."
    }
   ]
  }

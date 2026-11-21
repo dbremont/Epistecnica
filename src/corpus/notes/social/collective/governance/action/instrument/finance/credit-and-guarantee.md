@@ -116,6 +116,17 @@ tags: [note, social]
 **Atlas.** [Soft Loan · #217](/corpus/notes/social/representation/collective-action-instruments.html#instrument/217)
 
 
+## Property Registry
+
+> A general registry of property rights — immovable, movable and intellectual — that makes ownership verifiable and assets usable as collateral.
+
+**Mechanism.** A public registry records titles, encumbrances and security interests under a unique property identifier, with digital access and interoperability with courts, tax and credit systems. It generalises the secured-transactions registry from movable assets to any property.
+
+**Problems addressed.** [Collateral Constraints](/corpus/notes/social/representation/collective-action-atlas.html?v=20&sel=1) · [Weak Credit Information](/corpus/notes/social/representation/collective-action-atlas.html?v=21&sel=1) · [Lack of Long-Term Industrial Finance](/corpus/notes/social/representation/collective-action-atlas.html?v=22&sel=1) · [SME Finance Gap](/corpus/notes/social/representation/collective-action-atlas.html?v=23&sel=1)
+
+**Atlas.** [Property Registry · #339](/corpus/notes/social/representation/collective-action-instruments.html#instrument/339)
+
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

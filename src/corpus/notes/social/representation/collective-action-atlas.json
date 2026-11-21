@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "A policy problem-instrument map derived from Ohno's Learning to Industrialize and grounded in the public-action problem shelf. Eighteen root domains, their systems and concrete problems, and the instruments that answer them.",
-    "version": 17
+    "version": 18
   },
   "problems": [
     {
@@ -7973,6 +7973,175 @@
       "noteTitle": "Enterprise Development Services",
       "section": "Firm Defusion",
       "regime": "public"
+    },
+    {
+      "id": 332,
+      "name": "Industry Entry Program",
+      "description": "A program that deliberately creates a new industry by selecting a target, landing or incubating anchor firms, acquiring the technology, building the supplier base and opening the market.",
+      "mechanism": "A sector team with a budget negotiates conditional incentives with anchor firms, ties support to technology transfer, local sourcing and export milestones, and coordinates infrastructure, skills and supplier development until the industry stands.",
+      "hue": "#2E8B57",
+      "icon": "🏭",
+      "caseStudies": [
+        {
+          "label": "Singapore EDB",
+          "note": "Targeted new industries with anchor investment, infrastructure, skills and supplier development to build sectors from scratch."
+        },
+        {
+          "label": "Ireland IDA",
+          "note": "Attracted foreign firms into pharmaceuticals and ICT and built local supplier and skill bases around them."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/structural-transformation.md",
+      "noteTitle": "Structural Transformation",
+      "section": "Industry Entry Program",
+      "regime": "public-private"
+    },
+    {
+      "id": 333,
+      "name": "Technology Indigenization Program",
+      "description": "A sequenced program that turns imported technology into local capability and ownership: acquire, absorb, adapt, localize and design.",
+      "mechanism": "Firm-level contracts audit the technology, fund licensing or reverse engineering, embed engineers in the foreign source, qualify local suppliers, and pay on localization and design milestones, with public procurement as lead customer.",
+      "hue": "#4682B4",
+      "icon": "🔬",
+      "caseStudies": [
+        {
+          "label": "Taiwan ITRI",
+          "note": "Acquired, adapted and localized foreign technology, then spun off firms that became global leaders in semiconductors and machinery."
+        },
+        {
+          "label": "Korean machinery reverse engineering",
+          "note": "Korean firms dismantled and reproduced imported machinery, then improved it, building domestic capital-goods capability."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-indigenization.md",
+      "noteTitle": "Technology Indigenization",
+      "section": "Technology Indigenization Program",
+      "regime": "public"
+    },
+    {
+      "id": 334,
+      "name": "Global Value Chain Integration Program",
+      "description": "Helps domestic firms enter global value chains and move from low-value supplier positions to design, services and lead-firm roles.",
+      "mechanism": "Buyer-standard certification, lead-firm matchmaking, export incubators, GVC diagnostics and supplier upgrading, with support conditional on moving up the chain rather than staying in assembly.",
+      "hue": "#20B2AA",
+      "icon": "🌐",
+      "caseStudies": [
+        {
+          "label": "Vietnam supplier upgrading",
+          "note": "Linked domestic suppliers to foreign lead firms and upgraded them to meet buyer standards and move into higher-value tasks."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-integration.md",
+      "noteTitle": "Trade Integration",
+      "section": "Global Value Chain Integration Program",
+      "regime": "public-private"
+    },
+    {
+      "id": 335,
+      "name": "Trade Agreement Program",
+      "description": "Negotiates and implements trade agreements and market-access arrangements that open foreign markets and reduce border and regulatory barriers.",
+      "mechanism": "A trade-negotiation unit works on tariffs, rules of origin, mutual recognition, services and investment; implementing agencies align customs, standards and regulation, and use dispute settlement when access is blocked.",
+      "hue": "#1E90FF",
+      "icon": "🤝",
+      "caseStudies": [
+        {
+          "label": "ASEAN trade agreements",
+          "note": "Regional agreements reduced tariffs and rules-of-origin frictions, integrating members into regional production networks."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-integration.md",
+      "noteTitle": "Trade Integration",
+      "section": "Trade Agreement Program",
+      "regime": "intergovernmental"
+    },
+    {
+      "id": 336,
+      "name": "Commercial Diplomacy Program",
+      "description": "A permanent overseas commercial network that opens doors, gathers market intelligence and defends commercial interests abroad.",
+      "mechanism": "Commercial officers in embassies and consulates, market intelligence, buyer matchmaking, trade missions, dispute advocacy and investment promotion, coordinated with the trade-agreement and export-promotion functions.",
+      "hue": "#FF8C00",
+      "icon": "🏛️",
+      "caseStudies": [
+        {
+          "label": "KOTRA",
+          "note": "Korea's trade promotion network places commercial officers abroad to win buyers, investment and market access."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-integration.md",
+      "noteTitle": "Trade Integration",
+      "section": "Commercial Diplomacy Program",
+      "regime": "intergovernmental"
+    },
+    {
+      "id": 337,
+      "name": "Value-Chain Upgrading Program",
+      "description": "Moves firms and sectors from assembly and raw processing to design, branding, services and ownership.",
+      "mechanism": "Value-chain diagnostics identify the upgrade path; matching grants fund design, branding, certification and capital equipment; lead firms mentor suppliers; support shifts contract manufacturers toward own-design and own-brand production.",
+      "hue": "#2E8B57",
+      "icon": "📈",
+      "caseStudies": [
+        {
+          "label": "Taiwan design centres",
+          "note": "Design and branding support moved firms from contract manufacturing to own-design and own-brand production."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/structural-transformation.md",
+      "noteTitle": "Structural Transformation",
+      "section": "Value-Chain Upgrading Program",
+      "regime": "public-private"
+    },
+    {
+      "id": 338,
+      "name": "Industrial Deepening Program",
+      "description": "Builds domestic production of intermediate goods, machinery and specialised suppliers so that firms source more of the value chain locally.",
+      "mechanism": "Maps missing intermediates and capital goods, targets their production, qualifies suppliers with lead firms, and combines technology, finance, land and public procurement to bring them to scale.",
+      "hue": "#CD853F",
+      "icon": "⚙️",
+      "caseStudies": [
+        {
+          "label": "Korea's heavy-chemical drive",
+          "note": "Targeted intermediates and capital goods built domestic machinery and materials supply."
+        }
+      ],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/structural-transformation.md",
+      "noteTitle": "Structural Transformation",
+      "section": "Industrial Deepening Program",
+      "regime": "public-private"
+    },
+    {
+      "id": 339,
+      "name": "Property Registry",
+      "description": "A general registry of property rights — immovable, movable and intellectual — that makes ownership verifiable and assets usable as collateral.",
+      "mechanism": "A public registry records titles, encumbrances and security interests under a unique property identifier, with digital access and interoperability with courts, tax and credit systems.",
+      "hue": "#4682B4",
+      "icon": "📜",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "noteTitle": "Credit and Guarantee",
+      "section": "Property Registry",
+      "regime": "public"
+    },
+    {
+      "id": 340,
+      "name": "Monetary Authority",
+      "description": "A central monetary authority that issues money, sets the policy rate, supervises the payment and banking system and acts as lender of last resort.",
+      "mechanism": "A statutory mandate, an independent policy committee, open-market operations, payment-system oversight and bank supervision, with fiscal discipline as the boundary.",
+      "hue": "#FFD700",
+      "icon": "🏦",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/monetary-authority.md",
+      "noteTitle": "Monetary Authority",
+      "section": "",
+      "regime": "public"
     }
   ],
   "relationships": [
@@ -9652,25 +9821,6 @@
       "implementation": "Insolvency law, specialized courts and asset markets."
     },
     {
-      "problem": 213,
-      "instrument": 46,
-      "role": "primary",
-      "strength": 4,
-      "name": "Facilitates mergers, acquisitions and the achievement of minimum viable firm size.",
-      "conditions": [
-        "Institutional capacity"
-      ],
-      "functions": [
-        "Facilitates mergers, acquisitions and the achievement of minimum viable firm size."
-      ],
-      "actors": [
-        "Consolidation program",
-        "Sub-scale firms"
-      ],
-      "outcome": "Firms reach minimum viable size",
-      "implementation": "Matchmaking, valuation support and competition clearance."
-    },
-    {
       "problem": 224,
       "instrument": 47,
       "role": "primary",
@@ -9945,21 +10095,6 @@
       "implementation": "Land assembly, transport coordination and metropolitan governance."
     },
     {
-      "problem": 213,
-      "instrument": 330,
-      "role": "primary",
-      "strength": 4,
-      "name": "Combines sub-scale firms into viable entities.",
-      "conditions": [
-        "Owners willing to combine",
-        "Legal and financing framework"
-      ],
-      "functions": [
-        "Reaching minimum viable scale",
-        "Consolidating capacity"
-      ]
-    },
-    {
       "problem": 237,
       "instrument": 331,
       "role": "primary",
@@ -9972,6 +10107,902 @@
       "functions": [
         "Releasing trapped assets",
         "Transitioning workers"
+      ]
+    },
+    {
+      "problem": 217,
+      "instrument": 332,
+      "role": "primary",
+      "strength": 5,
+      "name": "Creates new sectors through targeted entry",
+      "conditions": [
+        "Sector selection capacity",
+        "Anchor firm commitment"
+      ],
+      "functions": [
+        "Establishing a new industry",
+        "Diversifying the production base"
+      ]
+    },
+    {
+      "problem": 115,
+      "instrument": 332,
+      "role": "primary",
+      "strength": 5,
+      "name": "Forms new industries",
+      "conditions": [
+        "Political commitment",
+        "Anchor investment"
+      ],
+      "functions": [
+        "New industry formation"
+      ]
+    },
+    {
+      "problem": 52,
+      "instrument": 332,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Shifts the structure of production",
+      "conditions": [
+        "Sector targeting"
+      ],
+      "functions": [
+        "Structural change"
+      ]
+    },
+    {
+      "problem": 54,
+      "instrument": 332,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Broadens the production base",
+      "conditions": [
+        "Investment in new activities"
+      ],
+      "functions": [
+        "Diversification"
+      ]
+    },
+    {
+      "problem": 51,
+      "instrument": 332,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Moves production into higher-value activities",
+      "conditions": [
+        "Higher-value target sector"
+      ],
+      "functions": [
+        "Value-added upgrading"
+      ]
+    },
+    {
+      "problem": 125,
+      "instrument": 333,
+      "role": "primary",
+      "strength": 5,
+      "name": "Builds local technological independence",
+      "conditions": [
+        "Foreign technology access",
+        "Engineering talent"
+      ],
+      "functions": [
+        "Localizing technology",
+        "Design capability"
+      ]
+    },
+    {
+      "problem": 227,
+      "instrument": 333,
+      "role": "primary",
+      "strength": 5,
+      "name": "Reduces critical technology dependence",
+      "conditions": [
+        "Critical technology identified"
+      ],
+      "functions": [
+        "Technology sovereignty"
+      ]
+    },
+    {
+      "problem": 10,
+      "instrument": 333,
+      "role": "primary",
+      "strength": 5,
+      "name": "Raises firms' ability to absorb technology",
+      "conditions": [
+        "Firm-level contracts",
+        "Engineer placement"
+      ],
+      "functions": [
+        "Absorption and adaptation"
+      ]
+    },
+    {
+      "problem": 14,
+      "instrument": 333,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Raises local absorptive capacity",
+      "conditions": [
+        "Supplier qualification"
+      ],
+      "functions": [
+        "Local capability"
+      ]
+    },
+    {
+      "problem": 146,
+      "instrument": 333,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Converts foreign acquisition into local capability",
+      "conditions": [
+        "Licensing or JV"
+      ],
+      "functions": [
+        "Technology acquisition"
+      ]
+    },
+    {
+      "problem": 145,
+      "instrument": 334,
+      "role": "primary",
+      "strength": 5,
+      "name": "Integrates firms into global value chains",
+      "conditions": [
+        "Buyer standards",
+        "Lead-firm links"
+      ],
+      "functions": [
+        "GVC entry"
+      ]
+    },
+    {
+      "problem": 247,
+      "instrument": 334,
+      "role": "primary",
+      "strength": 5,
+      "name": "Moves firms out of low-value GVC positions",
+      "conditions": [
+        "Upgrading commitment"
+      ],
+      "functions": [
+        "Value-chain upgrading"
+      ]
+    },
+    {
+      "problem": 144,
+      "instrument": 334,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Deepens international trade integration",
+      "conditions": [
+        "Export readiness"
+      ],
+      "functions": [
+        "Market integration"
+      ]
+    },
+    {
+      "problem": 113,
+      "instrument": 334,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Diversifies exports",
+      "conditions": [
+        "New buyer relationships"
+      ],
+      "functions": [
+        "Export diversification"
+      ]
+    },
+    {
+      "problem": 53,
+      "instrument": 334,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Increases domestic value capture",
+      "conditions": [
+        "Design and services tasks"
+      ],
+      "functions": [
+        "Value capture"
+      ]
+    },
+    {
+      "problem": 144,
+      "instrument": 335,
+      "role": "primary",
+      "strength": 5,
+      "name": "Opens foreign markets through agreements",
+      "conditions": [
+        "Negotiating authority",
+        "Domestic implementation"
+      ],
+      "functions": [
+        "Market access"
+      ]
+    },
+    {
+      "problem": 246,
+      "instrument": 335,
+      "role": "primary",
+      "strength": 5,
+      "name": "Removes market-access barriers",
+      "conditions": [
+        "Rules-of-origin and mutual recognition"
+      ],
+      "functions": [
+        "Barrier removal"
+      ]
+    },
+    {
+      "problem": 148,
+      "instrument": 335,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Backs economic diplomacy with binding rules",
+      "conditions": [
+        "Trade negotiation unit"
+      ],
+      "functions": [
+        "Commercial agreements"
+      ]
+    },
+    {
+      "problem": 148,
+      "instrument": 336,
+      "role": "primary",
+      "strength": 5,
+      "name": "Provides the commercial arm of economic diplomacy",
+      "conditions": [
+        "Overseas network"
+      ],
+      "functions": [
+        "Market intelligence",
+        "Buyer matchmaking"
+      ]
+    },
+    {
+      "problem": 250,
+      "instrument": 336,
+      "role": "primary",
+      "strength": 5,
+      "name": "Strengthens commercial diplomacy",
+      "conditions": [
+        "Commercial officers abroad"
+      ],
+      "functions": [
+        "Commercial advocacy"
+      ]
+    },
+    {
+      "problem": 246,
+      "instrument": 336,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Advocates against market-access barriers",
+      "conditions": [
+        "Dispute advocacy"
+      ],
+      "functions": [
+        "Barrier removal"
+      ]
+    },
+    {
+      "problem": 149,
+      "instrument": 336,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Connects diaspora networks to commercial opportunities",
+      "conditions": [
+        "Diaspora contacts"
+      ],
+      "functions": [
+        "Diaspora linkages"
+      ]
+    },
+    {
+      "problem": 51,
+      "instrument": 337,
+      "role": "primary",
+      "strength": 5,
+      "name": "Moves activity into higher-value tasks",
+      "conditions": [
+        "Value-chain diagnostics"
+      ],
+      "functions": [
+        "Value-added upgrading"
+      ]
+    },
+    {
+      "problem": 53,
+      "instrument": 337,
+      "role": "primary",
+      "strength": 5,
+      "name": "Captures more value at home",
+      "conditions": [
+        "Design and branding support"
+      ],
+      "functions": [
+        "Ownership and brands"
+      ]
+    },
+    {
+      "problem": 55,
+      "instrument": 337,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Raises productivity in traditional activities",
+      "conditions": [
+        "Upgrading path"
+      ],
+      "functions": [
+        "Productivity"
+      ]
+    },
+    {
+      "problem": 247,
+      "instrument": 337,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Upgrades the position in global value chains",
+      "conditions": [
+        "Lead-firm mentorship"
+      ],
+      "functions": [
+        "GVC upgrading"
+      ]
+    },
+    {
+      "problem": 110,
+      "instrument": 338,
+      "role": "primary",
+      "strength": 5,
+      "name": "Deepens domestic production",
+      "conditions": [
+        "Missing-intermediate map"
+      ],
+      "functions": [
+        "Industrial deepening"
+      ]
+    },
+    {
+      "problem": 212,
+      "instrument": 338,
+      "role": "primary",
+      "strength": 5,
+      "name": "Creates domestic intermediate-goods production",
+      "conditions": [
+        "Targeted production"
+      ],
+      "functions": [
+        "Intermediate supply"
+      ]
+    },
+    {
+      "problem": 11,
+      "instrument": 338,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Builds supporting industries",
+      "conditions": [
+        "Supplier qualification"
+      ],
+      "functions": [
+        "Supporting industries"
+      ]
+    },
+    {
+      "problem": 54,
+      "instrument": 338,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Broadens the production base",
+      "conditions": [
+        "Capital-goods production"
+      ],
+      "functions": [
+        "Diversification"
+      ]
+    },
+    {
+      "problem": 20,
+      "instrument": 339,
+      "role": "primary",
+      "strength": 5,
+      "name": "Makes any property usable as collateral",
+      "conditions": [
+        "Title registration",
+        "Digital access"
+      ],
+      "functions": [
+        "Collateral"
+      ]
+    },
+    {
+      "problem": 21,
+      "instrument": 339,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Improves credit information through property records",
+      "conditions": [
+        "Interoperability with credit systems"
+      ],
+      "functions": [
+        "Information"
+      ]
+    },
+    {
+      "problem": 22,
+      "instrument": 339,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Supports long-term industrial finance",
+      "conditions": [
+        "Enforceable security interests"
+      ],
+      "functions": [
+        "Long-term finance"
+      ]
+    },
+    {
+      "problem": 23,
+      "instrument": 339,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Closes the SME finance gap",
+      "conditions": [
+        "Property-based collateral"
+      ],
+      "functions": [
+        "SME credit"
+      ]
+    },
+    {
+      "problem": 45,
+      "instrument": 340,
+      "role": "primary",
+      "strength": 5,
+      "name": "Supplies the monetary and payments foundation",
+      "conditions": [
+        "Statutory mandate",
+        "Policy independence"
+      ],
+      "functions": [
+        "Monetary stability"
+      ]
+    },
+    {
+      "problem": 130,
+      "instrument": 340,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Steers capital allocation through monetary conditions",
+      "conditions": [
+        "Policy rate",
+        "Bank supervision"
+      ],
+      "functions": [
+        "Capital allocation"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 160,
+      "role": "primary",
+      "strength": 5,
+      "name": "Incubates new firms",
+      "conditions": [
+        "Entrepreneur pipeline"
+      ],
+      "functions": [
+        "Firm formation"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 161,
+      "role": "primary",
+      "strength": 5,
+      "name": "Accelerates firm creation",
+      "conditions": [
+        "Viable business models"
+      ],
+      "functions": [
+        "Firm growth"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 40,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Funds new and growing firms",
+      "conditions": [
+        "Risk capital"
+      ],
+      "functions": [
+        "Venture formation"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 124,
+      "role": "secondary",
+      "strength": 4,
+      "name": "De-risks the earliest firm stage",
+      "conditions": [
+        "Proof of concept"
+      ],
+      "functions": [
+        "Firm formation"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 250,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Sustains an ecosystem of new firms",
+      "conditions": [
+        "Founder networks"
+      ],
+      "functions": [
+        "Firm formation"
+      ]
+    },
+    {
+      "problem": 213,
+      "instrument": 315,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Makes firm entry formal and cheap",
+      "conditions": [
+        "Digital registration"
+      ],
+      "functions": [
+        "Firm entry"
+      ]
+    },
+    {
+      "problem": 36,
+      "instrument": 46,
+      "role": "primary",
+      "strength": 4,
+      "name": "Consolidates firms to viable scale",
+      "conditions": [
+        "Fragmented capacity"
+      ],
+      "functions": [
+        "Minimum viable scale"
+      ]
+    },
+    {
+      "problem": 36,
+      "instrument": 330,
+      "role": "primary",
+      "strength": 4,
+      "name": "Merges firms to reach viable scale",
+      "conditions": [
+        "Willing owners"
+      ],
+      "functions": [
+        "Minimum viable scale"
+      ]
+    },
+    {
+      "problem": 10,
+      "instrument": 201,
+      "role": "primary",
+      "strength": 5,
+      "name": "Provides a facility for reverse engineering and absorption",
+      "conditions": [
+        "Engineering staff"
+      ],
+      "functions": [
+        "Technology absorption"
+      ]
+    },
+    {
+      "problem": 10,
+      "instrument": 14,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Extends technical capability to firms",
+      "conditions": [
+        "Extension officers"
+      ],
+      "functions": [
+        "Absorption"
+      ]
+    },
+    {
+      "problem": 10,
+      "instrument": 28,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Transfers technology into firms",
+      "conditions": [
+        "Licensing"
+      ],
+      "functions": [
+        "Technology transfer"
+      ]
+    },
+    {
+      "problem": 10,
+      "instrument": 36,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Supports industrial experimentation",
+      "conditions": [
+        "Engineering support"
+      ],
+      "functions": [
+        "Absorption"
+      ]
+    },
+    {
+      "problem": 121,
+      "instrument": 253,
+      "role": "primary",
+      "strength": 5,
+      "name": "Leads the national innovation system",
+      "conditions": [
+        "System mandate"
+      ],
+      "functions": [
+        "Technological innovation"
+      ]
+    },
+    {
+      "problem": 121,
+      "instrument": 269,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Funds innovation at scale",
+      "conditions": [
+        "Funding capacity"
+      ],
+      "functions": [
+        "Innovation"
+      ]
+    },
+    {
+      "problem": 121,
+      "instrument": 164,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Incentivizes private R&D",
+      "conditions": [
+        "Tax administration"
+      ],
+      "functions": [
+        "R&D investment"
+      ]
+    },
+    {
+      "problem": 121,
+      "instrument": 313,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Grants innovation projects",
+      "conditions": [
+        "Project selection"
+      ],
+      "functions": [
+        "Innovation"
+      ]
+    },
+    {
+      "problem": 121,
+      "instrument": 130,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Matures technology toward use",
+      "conditions": [
+        "Readiness milestones"
+      ],
+      "functions": [
+        "Commercialization"
+      ]
+    },
+    {
+      "problem": 126,
+      "instrument": 119,
+      "role": "primary",
+      "strength": 5,
+      "name": "Funds frontier research",
+      "conditions": [
+        "Competitive allocation"
+      ],
+      "functions": [
+        "Frontier research"
+      ]
+    },
+    {
+      "problem": 126,
+      "instrument": 268,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Backs high-risk research",
+      "conditions": [
+        "Risk tolerance"
+      ],
+      "functions": [
+        "Frontier research"
+      ]
+    },
+    {
+      "problem": 126,
+      "instrument": 256,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Runs mission-style research agencies",
+      "conditions": [
+        "Mission mandate"
+      ],
+      "functions": [
+        "Frontier research"
+      ]
+    },
+    {
+      "problem": 126,
+      "instrument": 121,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Endows long-horizon research",
+      "conditions": [
+        "Endowment capital"
+      ],
+      "functions": [
+        "Research autonomy"
+      ]
+    },
+    {
+      "problem": 126,
+      "instrument": 122,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Provides national laboratory capability",
+      "conditions": [
+        "Large facilities"
+      ],
+      "functions": [
+        "Frontier research"
+      ]
+    },
+    {
+      "problem": 128,
+      "instrument": 249,
+      "role": "primary",
+      "strength": 5,
+      "name": "Acts as an innovation hub",
+      "conditions": [
+        "Anchor institutions"
+      ],
+      "functions": [
+        "Ecosystem"
+      ]
+    },
+    {
+      "problem": 128,
+      "instrument": 132,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Houses firms and research together",
+      "conditions": [
+        "Serviced space"
+      ],
+      "functions": [
+        "Ecosystem"
+      ]
+    },
+    {
+      "problem": 128,
+      "instrument": 151,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Links university and industry research",
+      "conditions": [
+        "Joint programmes"
+      ],
+      "functions": [
+        "Collaboration"
+      ]
+    },
+    {
+      "problem": 128,
+      "instrument": 322,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Connects firms in innovation consortia",
+      "conditions": [
+        "Shared agenda"
+      ],
+      "functions": [
+        "Collaboration"
+      ]
+    },
+    {
+      "problem": 128,
+      "instrument": 51,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Moves university technology into firms",
+      "conditions": [
+        "Transfer office"
+      ],
+      "functions": [
+        "Commercialization"
+      ]
+    },
+    {
+      "problem": 142,
+      "instrument": 167,
+      "role": "primary",
+      "strength": 5,
+      "name": "Extends management capability to firms",
+      "conditions": [
+        "Management experts"
+      ],
+      "functions": [
+        "Management capability"
+      ]
+    },
+    {
+      "problem": 142,
+      "instrument": 2,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Diagnoses management problems",
+      "conditions": [
+        "Diagnostic service"
+      ],
+      "functions": [
+        "Management diagnosis"
+      ]
+    },
+    {
+      "problem": 142,
+      "instrument": 169,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Mentors managers",
+      "conditions": [
+        "Experienced mentors"
+      ],
+      "functions": [
+        "Management capability"
+      ]
+    },
+    {
+      "problem": 142,
+      "instrument": 312,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Trains firm managers",
+      "conditions": [
+        "Training delivery"
+      ],
+      "functions": [
+        "Management capability"
+      ]
+    },
+    {
+      "problem": 137,
+      "instrument": 290,
+      "role": "secondary",
+      "strength": 4,
+      "name": "Builds foundational STEM capability",
+      "conditions": [
+        "School system"
+      ],
+      "functions": [
+        "Foundational education"
       ]
     }
   ],
