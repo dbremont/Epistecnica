@@ -78396,7 +78396,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the spin-offs link after its move to the research instrument shelf."
+    "summary": "Retarget the spin-offs link after its move to the research instrument shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
+    "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
    }
   ]
  },
@@ -81076,7 +81078,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the Basic Research System and Talent Attraction links after their moves."
+    "summary": "Retarget the Basic Research System and Talent Attraction links after their moves.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
+    "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
    }
   ]
  },
@@ -96021,7 +96025,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the fuller learning-by-doing and learning-curve note from the research shelf."
+    "summary": "Absorb the fuller learning-by-doing and learning-curve note from the research shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
+    "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
    }
   ]
  },
@@ -96866,7 +96872,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -96924,7 +96931,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -96945,7 +96953,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -96966,7 +96975,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -96987,7 +96997,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97008,7 +97019,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97029,7 +97041,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97050,7 +97063,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97071,7 +97085,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97092,7 +97107,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97113,7 +97129,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97134,7 +97151,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97155,7 +97173,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97176,7 +97195,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97228,7 +97248,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97249,7 +97270,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97270,7 +97292,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97371,7 +97394,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Add shelf pointers to the research instruments, problems and systems after the research shelf reclassification."
+    "summary": "Add shelf pointers to the research instruments, problems and systems after the research shelf reclassification.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
+    "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
    }
   ]
  },
@@ -97392,7 +97417,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -97413,7 +97439,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic research shelf into its owning shelf."
+    "summary": "Move out of the dynamic research shelf into its owning shelf.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
    }
   ]
  },
@@ -151569,7 +151596,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the technical research system link after its move to social/meta."
+    "summary": "Retarget the technical research system link after its move to social/meta.",
+    "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2",
+    "before": "7633bff55c1ec0c9d6b500a78d18d41c06ab9bba"
    }
   ]
  },
