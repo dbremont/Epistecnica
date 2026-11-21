@@ -79559,6 +79559,11 @@
     "summary": "Link the education and finance branches and retarget the Finance link to finance/readme.md.",
     "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236",
     "before": "84b1c5e2084713d86f0092d069d0e23f7fae2b9f"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Restore the What Is a Policy Instrument definition, the operative-instrument index and the Action Typology; demote Policy Type to a section and link the problem directory."
    }
   ]
  },
