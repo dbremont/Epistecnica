@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "A policy problem-instrument map derived from Ohno's Learning to Industrialize and grounded in the public-action problem shelf. Eighteen root domains, their systems and concrete problems, and the instruments that answer them.",
-    "version": 14
+    "version": 15
   },
   "problems": [
     {
@@ -6569,6 +6569,66 @@
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/technology/tecno-productive-policy-toolbox.md"
         }
       ]
+    },
+    {
+      "id": 318,
+      "name": "Public-Private Partnership Program",
+      "description": "A program framing joint public-private delivery of infrastructure or services.",
+      "mechanism": "Government supplies funding, infrastructure and regulatory support while businesses contribute expertise, resources and market insight.",
+      "hue": "#6E6A8A",
+      "icon": "🤝",
+      "caseStudies": [],
+      "references": []
+    },
+    {
+      "id": 319,
+      "name": "Industry–Academia Collaboration Program",
+      "description": "A program funding joint research, knowledge exchange and talent development between firms and universities.",
+      "mechanism": "Partnerships give firms access to research and graduates and give academics problems, data and routes to application.",
+      "hue": "#4E7A8C",
+      "icon": "🎓",
+      "caseStudies": [],
+      "references": []
+    },
+    {
+      "id": 320,
+      "name": "Cross-Sector Collaboration Program",
+      "description": "A program brokering partnerships among firms from different sectors.",
+      "mechanism": "It moves knowledge and complementary expertise across industry boundaries, enabling technology transfer, diversification and new markets.",
+      "hue": "#6B8CAA",
+      "icon": "🔀",
+      "caseStudies": [],
+      "references": []
+    },
+    {
+      "id": 321,
+      "name": "International Research Collaboration Program",
+      "description": "A program funding joint research and standardisation work with foreign partners.",
+      "mechanism": "Cross-border projects and standards networks give domestic actors access to global talent, technology and markets.",
+      "hue": "#6B8CAA",
+      "icon": "🌍",
+      "caseStudies": [],
+      "references": []
+    },
+    {
+      "id": 322,
+      "name": "Innovation Consortium",
+      "description": "An alliance of firms and research bodies pooling resources around a technological domain.",
+      "mechanism": "Members share costs and risks of joint R&D and commercialisation, accelerating innovation in fields like advanced manufacturing, clean energy or biotechnology.",
+      "hue": "#4E7A8C",
+      "icon": "🧪",
+      "caseStudies": [],
+      "references": []
+    },
+    {
+      "id": 323,
+      "name": "Supply Chain Information Platform",
+      "description": "A shared platform through which supply-chain partners exchange data on demand, capacity and quality.",
+      "mechanism": "Common information and standards let suppliers, manufacturers and distributors coordinate and build resilience.",
+      "hue": "#B8860B",
+      "icon": "📡",
+      "caseStudies": [],
+      "references": []
     }
   ],
   "relationships": [
