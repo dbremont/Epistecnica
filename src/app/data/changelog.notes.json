@@ -79552,6 +79552,11 @@
     "kind": "refactor",
     "summary": "Consolidate the action-instrument, Locus Instrumentorum and policy-type masters into one shelf readme; retarget links to it.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Link the education and finance branches and retarget the Finance link to finance/readme.md."
    }
   ]
  },
@@ -80127,7 +80132,7 @@
   ]
  },
  {
-  "file_path": "social/collective/governance/action/instrument/finance.md",
+  "file_path": "social/collective/governance/action/instrument/finance/readme.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -80158,6 +80163,11 @@
     "kind": "move",
     "summary": "Flatten the policy shelf: move from instrument/policy/ to the instrument root.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move into the finance branch as its master note."
    }
   ]
  },
@@ -80429,7 +80439,7 @@
   ]
  },
  {
-  "file_path": "social/collective/governance/action/instrument/production/productivity-promotion-center.md",
+  "file_path": "social/collective/governance/action/instrument/education/firm-education-center.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -80461,6 +80471,11 @@
     "summary": "Rewrite as the Firm Education Center note: definition, problems, evaluation, cases and operational stages.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f",
     "before": "8d1022fdf4b2168e52aa55dab1a7f9ad7ad6430b"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move into the education branch and rename to match the Firm Education Center title."
    }
   ]
  },

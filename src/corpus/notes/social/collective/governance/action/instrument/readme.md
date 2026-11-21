@@ -13,5 +13,7 @@ tags: [note, social]
 - [Protectionism](/view.html?p=notes/social/collective/governance/action/instrument/protectionism.md)
 - [Tarrifs](/view.html?p=notes/social/collective/governance/action/instrument/tarrif.md)
 - [Upgrading](/view.html?p=notes/social/collective/governance/action/instrument/upgrading.md)
-- [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance.md)
+- [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance/readme.md)
+
+> Branches: [Education](/view.html?p=notes/social/collective/governance/action/instrument/education/readme.md) — instruments that form the human actor; [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance/readme.md) — how productive activity is financed.
 
