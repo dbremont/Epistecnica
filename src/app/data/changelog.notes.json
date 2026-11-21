@@ -79566,6 +79566,11 @@
     "summary": "Restore the What Is a Policy Instrument definition, the operative-instrument index and the Action Typology; demote Policy Type to a section and link the problem directory.",
     "commit": "4cc59df60d82ed9eaa565e9678fa5344b059ccb8",
     "before": "d2240f9b273ce6d7ee57899875ab3677f24f1363"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Link the research branch and retarget the tecno-productive toolbox to the instrument root."
    }
   ]
  },
@@ -80599,7 +80604,7 @@
   ]
  },
  {
-  "file_path": "social/collective/governance/action/instrument/technology/tecno-productive-policy-toolbox.md",
+  "file_path": "social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -80624,6 +80629,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move the toolbox out of technology/ to the instrument shelf root."
    }
   ]
  },
@@ -151385,6 +151395,11 @@
     "kind": "create",
     "summary": "Add the education branch master: instruments that form the human actor, with the center and program notes.",
     "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root."
    }
   ]
  },
@@ -151396,6 +151411,55 @@
     "kind": "create",
     "summary": "Add the Firm Education Program note beside the center, with program cases and references.",
     "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Add the research branch entry note: instruments filed by the technical activity they carry."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md",
+  "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/action/public/instrumentation/technology/tecno-productive-policy-toolbox.md as part of renaming instrumentation to instrument.",
+    "commit": "17006429196e46b2916ac73cfe2e88a3e808f862"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Move into the koinomia domain shelf and retarget links.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "refactor",
+    "summary": "Move with the koinomia -> collective shelf rename.",
+    "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
+    "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move the toolbox out of technology/ to the instrument shelf root."
    }
   ]
  }

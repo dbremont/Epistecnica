@@ -27,4 +27,4 @@ tags: [note, social]
 ## References
 
 - [Firm Education Center](/view.html?p=notes/social/collective/governance/action/instrument/education/firm-education-center.md)
-- [Tecno-Productive Policy Toolbox](/view.html?p=notes/social/collective/governance/action/instrument/technology/tecno-productive-policy-toolbox.md)
+- [Tecno-Productive Policy Toolbox](/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md)

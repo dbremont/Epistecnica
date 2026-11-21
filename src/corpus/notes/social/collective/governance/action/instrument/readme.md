@@ -2,24 +2,20 @@
 tags: [note, social]
 ---
 
-# What Is a Policy Instrument?
+# Collective Action Instrument
 
 > A **policy instrument** (or **collective social action instrument**) is an institutionalized mechanism that embodies a specific capacity (*potency*) for social action. It is established, maintained, or activated through an authoritative body and, when enacted, produces a particular form of action capable of influencing or transforming social conditions.
 
-Examples include channeling investment toward strategic industries, supporting technological development, protecting domestic industries from external competition, mobilizing productive resources, and establishing thresholds or restrictions on economic activity.
+> Examples include channeling investment toward strategic industries, supporting technological development, protecting domestic industries from external competition, mobilizing productive resources, and establishing thresholds or restrictions on economic activity.
 
-> The general concept — the means an agent deploys to carry out an action — is [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md). This shelf holds its operative reading: `Action Instrument` in the Technic layer, the means wielded by agencies to steer, monitor and enforce organized action.
-
-> Sibling branches: [Action Guidance](/view.html?p=notes/social/dynamic/action/guidance/) orients subsequent action; Action Organization arranges actions into coordinated wholes. What orients or arranges — strategies, policies, plans, programs, frameworks, theories, models — lives there or in Epistemica, not here. Only operative means stay.
-
-## Operative Instruments
+## Instrument Space
 
 - Staffing the agency: [Selection](/view.html?p=notes/social/collective/governance/action/instrument/bureaucracy/selection.md), [Monetary Compensation](/view.html?p=notes/social/collective/governance/action/instrument/bureaucracy/compensation.md), [Director Appointment](/view.html?p=notes/social/collective/governance/action/instrument/general/src/director-appointment-process.md)
 - Recognition and incentives: [Recognition Systems](/view.html?p=notes/social/collective/governance/action/instrument/general/src/recognition.md), [Incentive](/view.html?p=notes/social/collective/governance/action/instrument/incentive/incentive.md), [Mechanism Design](/view.html?p=notes/social/collective/governance/action/instrument/incentive/mechanism.md), [Market Design](/view.html?p=notes/social/collective/governance/action/instrument/market/market-design.md)
 - Diffusion and extension: [Firm Education Center](/view.html?p=notes/social/collective/governance/action/instrument/education/firm-education-center.md), [Firm Education Program](/view.html?p=notes/social/collective/governance/action/instrument/education/firm-education-program.md), [Pilot Plant](/view.html?p=notes/social/collective/governance/action/instrument/production/pilot-plant.md), [Accelerators](/view.html?p=notes/social/collective/governance/action/instrument/production/startup-accelerator.md), [Protofabrica](/view.html?p=notes/social/collective/governance/action/instrument/production/protofabrica.md)
 - Monitoring instruments: [Evaluation](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/evaluation.md), [National Accounts](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/sna.md), [National Wealth](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/wealth.md), [Quality Index](/view.html?p=notes/social/collective/governance/action/instrument/production/quality-index.md)
 - Coordination means: [Communication](/view.html?p=notes/social/collective/governance/action/instrument/communication/communication.md), [Institutional Design](/view.html?p=notes/social/collective/governance/action/instrument/institutional/institutional-design.md), [General Tools](/view.html?p=notes/social/collective/governance/action/instrument/general/unclassified-tools.md)
-- Branches: [Education](/view.html?p=notes/social/collective/governance/action/instrument/education/readme.md) — instruments that form the human actor; [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance/readme.md) — how productive activity is financed; [Production](/view.html?p=notes/social/collective/governance/action/instrument/production/) — means of producing; [Technology](/view.html?p=notes/social/collective/governance/action/instrument/technology/tecno-productive-policy-toolbox.md) — the tecno-productive toolbox.
+- Branches: [Education](/view.html?p=notes/social/collective/governance/action/instrument/education/readme.md) — instruments that form the human actor; [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance/readme.md) — how productive activity is financed; [Production](/view.html?p=notes/social/collective/governance/action/instrument/production/) — means of producing; [Technology](/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md) — the tecno-productive toolbox; [Research](/view.html?p=notes/social/collective/governance/action/instrument/research/readme.md) — the instruments of technical research.
 - Companion shelf: [Problem](/view.html?p=notes/social/collective/governance/action/problem/readme.md) — the social conditions that instruments are deployed against; the problem directory is filed alongside this one under [Action](/view.html?p=notes/social/collective/governance/action/readme.md).
 
 ## Action Typology
@@ -52,6 +48,12 @@ Type-level policy courses: kinds of policy distinguished by means and posture. F
 - [Tarrif](/view.html?p=notes/social/collective/governance/action/instrument/tarrif.md)
 - [Upgrading](/view.html?p=notes/social/collective/governance/action/instrument/upgrading.md)
 - [Finance](/view.html?p=notes/social/collective/governance/action/instrument/finance/readme.md)
+
+## QA
+
+### Is a Policy an Instrument?
+
+> A **policy is an intentional element of action**, expressing an intention, direction, or desired course of intervention. An **instrument is a more concrete embodiment of action**: an institutionalized mechanism that establishes a specific capacity to intervene in and produce change in social or economic reality. An instrument may embody a policy intention, but it goes beyond expressing intent by providing the means through which intervention can actually take place.
 
 ## References
 
