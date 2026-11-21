@@ -88,6 +88,8 @@ tags: [note, social]
 | United Kingdom | Manufacturing Advisory Service (MAS) | Publicly supported manufacturing extension program (historical). | Applied manufacturing and operational-management education. | Regional advisors delivered enterprise assessments, Lean training, technical instruction and implementation support. |
 | Finland | Joint Purchase Training (Yhteishankintakoulutus) | Publicly supported employer-organized training mechanism. | Company-specific occupational and technical education. | Employers and public employment authorities jointly organize and finance training for existing employees and new hires. |
 
+Other extension and diffusion programs in the same family: Canada's Industrial Technology Assistance Service (ITAC); Make UK (formerly EEF); Industry-University Cooperative Research Centers (IUCRCs); US Small Business Development Centers (SBDCs); Singapore Productivity Centre (SGPC); Vietnam Productivity Institute (VNPI); the US SBIR and STTR programs; JETRO Technology Tie-Up Programs; CSIRO SME Connect (Australia); and Instituto SENAI de Inovação and IEL (Brazil).
+
 ## What are the differences between these cases?
 
 | Comparative dimension | China PPC | US MEP | Japan Kosetsushi | Colombia CNP | UK MAS |

@@ -80351,6 +80351,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "delete",
+    "summary": "Remove the note: it is a list of firm-education and extension bodies, now folded into education/firm-education-center.md."
    }
   ]
  },
@@ -80380,6 +80385,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "delete",
+    "summary": "Remove the note: manufacturing extension is a firm-education case, already carried by education/firm-education-center.md."
    }
   ]
  },
@@ -80480,6 +80490,11 @@
     "kind": "move",
     "summary": "Move into the education branch and rename to match the Firm Education Center title.",
     "commit": "48bf0da5d1a2b0877c201a8ffc1ec9ffa04c8236"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Preserve the extension and diffusion programs named in the retired production notes as a companion list."
    }
   ]
  },
