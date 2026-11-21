@@ -79570,7 +79570,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Link the research branch and retarget the tecno-productive toolbox to the instrument root."
+    "summary": "Link the research branch and retarget the tecno-productive toolbox to the instrument root.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904",
+    "before": "360568b272a55033e991abbbd55a533f3ffeec04"
    }
   ]
  },
@@ -80633,7 +80635,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move the toolbox out of technology/ to the instrument shelf root."
+    "summary": "Move the toolbox out of technology/ to the instrument shelf root.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904"
    }
   ]
  },
@@ -151399,7 +151402,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root."
+    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904",
+    "before": "360568b272a55033e991abbbd55a533f3ffeec04"
    }
   ]
  },
@@ -151415,7 +151420,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root."
+    "summary": "Retarget the tecno-productive toolbox link after its move to the instrument root.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904",
+    "before": "360568b272a55033e991abbbd55a533f3ffeec04"
    }
   ]
  },
@@ -151425,7 +151432,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Add the research branch entry note: instruments filed by the technical activity they carry."
+    "summary": "Add the research branch entry note: instruments filed by the technical activity they carry.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904"
    }
   ]
  },
@@ -151459,7 +151467,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move the toolbox out of technology/ to the instrument shelf root."
+    "summary": "Move the toolbox out of technology/ to the instrument shelf root.",
+    "commit": "8558dc9e5ee690cf675a817963762b89ce497904"
    }
   ]
  }
