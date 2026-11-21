@@ -29392,7 +29392,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -77754,7 +77756,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -80092,7 +80096,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -80392,7 +80398,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -83894,7 +83902,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -83953,7 +83963,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -89082,7 +89094,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -95104,7 +95118,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728"
    }
   ]
  },
@@ -95226,7 +95241,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -95290,7 +95307,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728"
    }
   ]
  },
@@ -95413,7 +95431,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -96499,7 +96519,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -96634,7 +96656,8 @@
    {
     "date": "2026-11-21",
     "kind": "move",
-    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728"
    }
   ]
  },
@@ -96702,7 +96725,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -96904,7 +96929,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -96983,7 +97010,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -97015,7 +97044,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -97189,7 +97220,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -97401,7 +97434,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -148974,7 +149009,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -151832,7 +151869,8 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728"
    }
   ]
  },
@@ -151848,7 +151886,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  },
@@ -151875,7 +151915,9 @@
    {
     "date": "2026-11-21",
     "kind": "merge",
-    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+    "summary": "Absorb the duplicate/adjacent note from its former shelf.",
+    "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
+    "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
  }
