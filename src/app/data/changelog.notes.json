@@ -79612,7 +79612,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Index the coverage family notes and the four named notes."
+    "summary": "Index the coverage family notes and the four named notes.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7",
+    "before": "28d5a25a0f3a4bf490588adf73cb5624c0418985"
    }
   ]
  },
@@ -152086,7 +152088,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note covering its atlas instruments."
+    "summary": "Create the family note covering its atlas instruments.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
    }
   ]
  },
@@ -152096,7 +152099,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note covering its atlas instruments."
+    "summary": "Create the family note covering its atlas instruments.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
    }
   ]
  },
@@ -152106,7 +152110,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note covering its atlas instruments."
+    "summary": "Create the family note covering its atlas instruments.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
    }
   ]
  },
@@ -152116,7 +152121,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note covering its atlas instruments."
+    "summary": "Create the family note covering its atlas instruments.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
    }
   ]
  },
@@ -152126,7 +152132,8 @@
    {
     "date": "2026-11-21",
     "kind": "create",
-    "summary": "Create the family note covering its atlas instruments."
+    "summary": "Create the family note covering its atlas instruments.",
+    "commit": "d340d21bfdadca07cb9fd9206cc423edc01c26d7"
    }
   ]
  }
