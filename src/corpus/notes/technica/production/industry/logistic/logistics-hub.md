@@ -56,7 +56,7 @@ Three mechanisms connect the node to the economy around it, and they are the one
 
 | **Concept** | **Relation** |
 | --- | --- |
-| [Commerce](/view.html?p=notes/social/dynamic/trade/commerce.md) | The distribution activity a hub serves and enables |
+| [Commerce](/view.html?p=notes/social/dynamic/trade/commerce-economic-activity.md) | The distribution activity a hub serves and enables |
 | [Trade](/view.html?p=notes/social/dynamic/trade/trade.md) | The exchange the hub makes cheap by compressing distance |
 | [Exchange](/view.html?p=notes/social/dynamic/trade/exchange.md) | The transaction layer; a hub reduces the logistics cost of each one |
 | [Colocation](/view.html?p=notes/social/relation/economic/colocation.md) | The agglomeration the node produces around itself |
@@ -72,5 +72,5 @@ Three mechanisms connect the node to the economy around it, and they are the one
 - Sheffi, Y. (2012). *Logistics clusters: The impact of logistics clusters on business and regional growth*. MIT Press. — the agglomeration argument, and the evidence for value added at nodes
 - Rodrigue, J.-P., Comtois, C., & Slack, B. (2017). *The geography of transport systems* (4th ed.). Routledge. — the reference text for the typology and the measures
 - [Logistics](https://en.wikipedia.org/wiki/Logistics) · [Distribution centre](https://en.wikipedia.org/wiki/Distribution_centre) · [Transshipment](https://en.wikipedia.org/wiki/Transshipment)
-- [Commerce](/view.html?p=notes/social/dynamic/trade/commerce.md) · [Trade](/view.html?p=notes/social/dynamic/trade/trade.md) — the activities the hub serves
+- [Commerce](/view.html?p=notes/social/dynamic/trade/commerce-economic-activity.md) · [Trade](/view.html?p=notes/social/dynamic/trade/trade.md) — the activities the hub serves
 - [Colocation](/view.html?p=notes/social/relation/economic/colocation.md) · [Cluster](/view.html?p=notes/social/collective/governance/action/problem/production/cluster/cluster.md) — the agglomeration mechanisms

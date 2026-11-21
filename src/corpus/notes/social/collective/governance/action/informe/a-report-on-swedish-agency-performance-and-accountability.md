@@ -181,5 +181,5 @@ The result is a system that audits financial regularity comprehensively, audits 
 - [Public Inquiry](/view.html?p=notes/social/collective/governance/actor/type/public-inquiry.md)
 - [Royal Commission](/view.html?p=notes/social/collective/governance/actor/type/royal-commission.md)
 - [Report](/view.html?p=notes/social/collective/governance/action/informe/report.md)
-- [Audit](/view.html?p=notes/social/dynamic/audit.md)
+- [Audit](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/audit.md)
 - [An Essay on the Swedish Model of Economic and Technological Development (1940–1980)](/view.html?p=notes/social/collective/governance/action/informe/an-essay-on-the-swedish-model-of-economic-and-technological-development-1940-1980.md)

@@ -22,7 +22,7 @@ Behavior is a series of events and transformations over time ([Behavior](/view.h
 | **Imitation** | Reproducing another's act | Tarde's laws of imitation, social learning |
 | **Coordination** | Aligning actions without a common purpose | Schelling's meeting problem |
 | **Collective action** | Joint action for a public good | Ostrom's common-pool resources |
-| **[Herding](/view.html?p=notes/social/dynamic/behavior/herd-behavior.md) / cascades** | Following others' observed choices | Informational cascades, bank runs, fashions |
+| **[Herding](/view.html?p=notes/social/dynamic/behavior/herding-behavior.md) / cascades** | Following others' observed choices | Informational cascades, bank runs, fashions |
 | **Social exchange** | Behavior as the trading of rewards and costs | Homans, Blau, Coleman |
 | **Norm-following** | Acting as the norm requires, under sanction | Bicchieri, Elster |
 | **Exit and voice** | Responding to decline by leaving or protesting | [Hirschman's framework](/view.html?p=notes/social/dynamic/behavior/exit-voice-loyalty.md) |

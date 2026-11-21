@@ -14,3 +14,14 @@ tags: [note, social, behavior, human, unfinished]
 ## Provenance
 
 - Notion export: `Modelo/Human/Behavioral/Conceptual Model Behavioral/Herding Behavior 1bbc0f5171ec80e2a347c0ab81997fa5.md`
+
+## Also called herd behavior
+
+: 13
+
+> …
+> 
+
+## References
+
+- https://en.wikipedia.org/wiki/Herd_behavior

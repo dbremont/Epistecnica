@@ -68,6 +68,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .detail-group ul{list-style:none}
 .detail-group li{font-size:.78rem;color:var(--text-secondary);padding:.15rem 0 .15rem .9rem;position:relative}
 .detail-group li::before{content:"";position:absolute;left:.15rem;top:.6rem;width:.3rem;height:.3rem;border-radius:50%;background:var(--text-ghost)}
+.ref-link{color:var(--accent-gold);text-decoration:none;border-bottom:1px solid var(--border-subtle)}
+.ref-link:hover{border-bottom-color:var(--accent-gold)}
+.sources{margin-top:1.2rem}
+.sources summary{cursor:pointer;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);list-style:none}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary::before{content:"▸ ";color:var(--text-ghost)}
+.sources[open] summary::before{content:"▾ "}
 .problist{display:flex;flex-direction:column;gap:.35rem}
 .problink{display:block;border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:.45rem .6rem;background:var(--bg-card);font-size:.76rem;color:var(--text-secondary)}
 .problink:hover{border-color:var(--border-strong)}
@@ -151,6 +158,10 @@ table.cmp td.val .chips{margin-top:.2rem}
             <span class="hint" id="libCount"></span>
         </div>
         <div class="grid" id="libGrid"></div>
+        <details class="detail-group sources" id="sourcesPanel">
+            <summary>Atlas references · <span id="sourcesCount">0</span></summary>
+            <div id="sourcesList"></div>
+        </details>
     </section>
 
     <section id="view-detail" hidden>
@@ -197,7 +208,7 @@ table.cmp td.val .chips{margin-top:.2rem}
 (function () {
     "use strict";
     var MAX = 4;
-    var S = { instruments: [], problems: [], rels: [], view: "library", q: "", compareQ: "",
+    var S = { instruments: [], problems: [], rels: [], references: [], view: "library", q: "", compareQ: "",
         detail: null, selected: [], byId: {} };
 
     function $(sel) { return document.querySelector(sel); }
@@ -214,6 +225,21 @@ table.cmp td.val .chips{margin-top:.2rem}
         return out.join(" › ");
     }
     function complete(ins) { var rs = relsFor(ins.id); return rs.length && rs.every(function (r) { return r.outcome && r.implementation; }); }
+
+    function refList(refs, empty) {
+        if (!refs || !refs.length) return '<p>' + esc(empty) + '</p>';
+        return '<ul>' + refs.map(function (r) {
+            var label = esc(r.label || r.url || '');
+            var url = r.url ? esc(r.url) : '';
+            return '<li class="ref">' + (url ? '<a class="ref-link" href="' + url + '">' + label + '</a>' : label) + '</li>';
+        }).join('') + '</ul>';
+    }
+
+    function renderSources() {
+        var refs = S.references || [];
+        $("#sourcesCount").textContent = refs.length;
+        $("#sourcesList").innerHTML = refList(refs, 'No bibliography recorded.');
+    }
 
     function setHash(h) { if (location.hash !== "#" + h) history.replaceState(null, "", "#" + h); }
     function applyHash() {
@@ -278,6 +304,7 @@ table.cmp td.val .chips{margin-top:.2rem}
             '<div><div class="detail-name">' + esc(i.name) + '</div></div></div>' +
             '<p class="detail-summary">' + esc(i.description || "") + '</p></div>';
         html += '<div class="detail-group"><h3>Mechanism</h3><p>' + esc(i.mechanism || "—") + '</p></div>';
+        html += '<div class="detail-group"><h3>References</h3>' + refList(i.references, 'No references recorded for this instrument.') + '</div>';
         var actors = {}, outcomes = [], impls = [];
         rs.forEach(function (r) {
             (r.actors || []).forEach(function (a) { actors[a] = true; });
@@ -367,7 +394,9 @@ table.cmp td.val .chips{margin-top:.2rem}
         S.instruments = data.instruments;
         S.problems = data.problems;
         S.rels = data.relationships;
+        S.references = data.references || [];
         S.instruments.forEach(function (i) { S.byId[String(i.id)] = i; });
+        renderSources();
         applyHash();
         render();
     }).catch(function (err) {

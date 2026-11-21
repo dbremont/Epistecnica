@@ -2,7 +2,7 @@
 tags: [note, social]
 ---
 
-# Corrupcion
+# Corruption
 
 : 10
 

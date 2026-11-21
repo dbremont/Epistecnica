@@ -16,6 +16,10 @@ The public-organization store is checked the same way but its drift is
 reported as warnings: it predates this checker and its profiles name elements
 and values the systems catalogue no longer carries.
 
+The collective-action atlas owns a store-level ``references`` bibliography:
+every instrument/problem reference label must be registered there, with a
+unique non-empty label and an optional string URL.
+
 Part of ``make check``.
 """
 
@@ -32,6 +36,7 @@ GOV_SYSTEMS = REP / "gov-wide-administration-comparative-system-representation.j
 GOV_PROFILES = REP / "government_representation.json"
 ORG_SYSTEMS = REP / "public-organization-characterization-systems.json"
 ORG_PROFILES = REP / "public-organization-representation.json"
+ATLAS = REP / "collective-action-atlas.json"
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -71,6 +76,40 @@ def system_index(data: dict, strict: bool) -> dict[str, dict]:
             if not element.get("value_set"):
                 report(strict, f"system {name}: element {element_name!r} has no value set")
     return index
+
+
+def check_atlas_references() -> int:
+    """Validate the atlas bibliography and every reference it is used by."""
+    atlas = load(ATLAS)
+    refs = atlas.get("references")
+    if not isinstance(refs, list) or not refs:
+        errors.append("collective-action-atlas: no store-level references section")
+        return 0
+    labels: set[str] = set()
+    for ref in refs:
+        if not isinstance(ref, dict):
+            errors.append("collective-action-atlas: a bibliography entry is not an object")
+            continue
+        label = ref.get("label")
+        if not isinstance(label, str) or not label.strip():
+            errors.append("collective-action-atlas: a bibliography entry has no label")
+            continue
+        if label in labels:
+            errors.append(f"collective-action-atlas: duplicate reference {label!r}")
+        labels.add(label)
+        url = ref.get("url")
+        if url is not None and not isinstance(url, str):
+            errors.append(f"collective-action-atlas: reference {label!r} has a non-string url")
+    for kind in ("instruments", "problems"):
+        for entry in atlas.get(kind, []):
+            for ref in entry.get("references", []):
+                label = ref.get("label")
+                if label not in labels:
+                    errors.append(
+                        f"collective-action-atlas: {kind} {entry.get('id')!r} cites "
+                        f"unregistered reference {label!r}"
+                    )
+    return len(labels)
 
 
 def check_profiles(
@@ -165,6 +204,8 @@ def main() -> int:
                 f"has invalid confidence {confidence!r}"
             )
 
+    n_refs = check_atlas_references()
+
     for warning in warnings:
         print(f"[representation] warning: {warning}")
     for error in errors:
@@ -174,7 +215,8 @@ def main() -> int:
         return 1
     print(
         f"[representation] ok: {n_countries} government(s), {n_assignments} assignment(s); "
-        f"{n_orgs} organization(s), {n_org_assignments} assignment(s)"
+        f"{n_orgs} organization(s), {n_org_assignments} assignment(s); "
+        f"atlas {n_refs} reference(s)"
         + (f"; {len(warnings)} warning(s)" if warnings else "")
     )
     return 0

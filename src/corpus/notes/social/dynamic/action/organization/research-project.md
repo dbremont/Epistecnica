@@ -1,7 +1,7 @@
 ---
 tags: [note, social, unfinished]
 ---
-# Project
+# Research Project
 
 > ...
 

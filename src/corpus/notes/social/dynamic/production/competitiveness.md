@@ -32,7 +32,7 @@ The argument against taking productivity as the measure of economic performance 
 Two consequences follow, and they are the reason the concept earns a note:
 
 - **A productive system can be a failing system.** The classic cases are not inefficiency but efficiency in the wrong place — a highly productive plant making a product that is being displaced, a sector whose output per worker keeps rising while its share of value falls. The series looks healthy while the position erodes.
-- **Catching up is not the same as improving.** Raising productivity toward the frontier is *imitation* of a technique already in use elsewhere; competitiveness is the capability that lets a system go past imitation into the development of techniques of its own. The distinction is why the development literature separates *technological capability* from *efficiency* — see [Upgrading](/view.html?p=notes/social/dynamic/production/upgrading.md).
+- **Catching up is not the same as improving.** Raising productivity toward the frontier is *imitation* of a technique already in use elsewhere; competitiveness is the capability that lets a system go past imitation into the development of techniques of its own. The distinction is why the development literature separates *technological capability* from *efficiency* — see [Upgrading](/view.html?p=notes/social/collective/governance/action/instrument/upgrading.md).
 
 Productivity remains indispensable: without it, competitiveness becomes a slogan that cannot be measured at all. What it cannot do is carry the whole question.
 
@@ -54,7 +54,7 @@ The note therefore uses the term in the capability sense, and against the trade-
 | --- | --- |
 | [Productivity](/view.html?p=notes/social/observation/state/productivity.md) | The narrower measure: output per input within a technique — a component of competitiveness, not its rival |
 | [Efficiency](/view.html?p=notes/social/observation/state/efficiency.md) | The static sibling: doing the given thing with the least waste |
-| [Upgrading](/view.html?p=notes/social/dynamic/production/upgrading.md) | The process through which competitiveness is actually built — technological, organizational and product capability |
+| [Upgrading](/view.html?p=notes/social/collective/governance/action/instrument/upgrading.md) | The process through which competitiveness is actually built — technological, organizational and product capability |
 | [Production](/view.html?p=notes/social/dynamic/production/production.md) | The activity whose capacity competitiveness names |
 | [Spillover](/view.html?p=notes/social/dynamic/production/spillover.md) | One channel by which technique crosses into a system that did not create it |
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena in which a position is held or lost, and the reason the concept cannot be defined without reference to it |
@@ -70,5 +70,5 @@ The note therefore uses the term in the capability sense, and against the trade-
 - Fagerberg, J. (1988). International competitiveness. *The Economic Journal*, 98(391), 355–374. — the concept surveyed, and the warning that it means different things at different levels
 - [Competitiveness](https://en.wikipedia.org/wiki/Competition_(economics)) · [Productivity](https://en.wikipedia.org/wiki/Productivity)
 - [Productivity](/view.html?p=notes/social/observation/state/productivity.md) · [Efficiency](/view.html?p=notes/social/observation/state/efficiency.md) — the narrower measures
-- [Upgrading](/view.html?p=notes/social/dynamic/production/upgrading.md) — how the capacity is built
+- [Upgrading](/view.html?p=notes/social/collective/governance/action/instrument/upgrading.md) — how the capacity is built
 - [Production](/view.html?p=notes/social/dynamic/production/production.md) — the shelf this note belongs to

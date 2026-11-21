@@ -4,7 +4,7 @@ tags: [note, social, actor, public-organization, audit, accountability, united-s
 
 # Government Accountability Office
 
-> The **Government Accountability Office** (**GAO**) is the audit institution of the **United States Congress**: an agency of the legislative branch that examines how the federal government spends money, whether its programmes work, and where they are at risk of failure. It is the [audit](/view.html?p=notes/social/dynamic/audit.md) type in its **legislative** form — the counterpart to the collegial, court-shaped supreme audit institutions of continental Europe.
+> The **Government Accountability Office** (**GAO**) is the audit institution of the **United States Congress**: an agency of the legislative branch that examines how the federal government spends money, whether its programmes work, and where they are at risk of failure. It is the [audit](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/audit.md) type in its **legislative** form — the counterpart to the collegial, court-shaped supreme audit institutions of continental Europe.
 
 ## What it is
 
@@ -18,7 +18,7 @@ tags: [note, social, actor, public-organization, audit, accountability, united-s
 
 ## Three products, not one
 
-> The GAO is the clearest case of an audit institution producing **three different things**, and the corpus's [audit](/view.html?p=notes/social/dynamic/audit.md) note names only two:
+> The GAO is the clearest case of an audit institution producing **three different things**, and the corpus's [audit](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/audit.md) note names only two:
 >
 > | Product | The question it answers |
 > | --- | --- |
@@ -42,7 +42,7 @@ tags: [note, social, actor, public-organization, audit, accountability, united-s
 
 - [Government Accountability Office — Wikipedia](https://en.wikipedia.org/wiki/Government_Accountability_Office)
 - [GAO — website](https://www.gao.gov/)
-- [Audit](/view.html?p=notes/social/dynamic/audit.md) — the type: elements, types and independence parameters
+- [Audit](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/audit.md) — the type: elements, types and independence parameters
 - [Netherlands Court of Audit](/view.html?p=notes/social/collective/governance/actor/instance/administration/netherlands-court-of-audit.md) — the collegial contrast
 - [United States](/view.html?p=notes/social/collective/polity/instance/usa/united-states-of-america-usa.md) — the polity it audits
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the institutional form

@@ -26,13 +26,20 @@
    "items": {
     "$ref": "#/$defs/relationship"
    }
+  },
+  "references": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/reference"
+   }
   }
  },
  "required": [
   "meta",
   "problems",
   "instruments",
-  "relationships"
+  "relationships",
+  "references"
  ],
  "additionalProperties": false,
  "$defs": {

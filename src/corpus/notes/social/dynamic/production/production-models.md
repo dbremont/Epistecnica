@@ -2,7 +2,7 @@
 tags: [note, social]
 ---
 
-# Production
+# Production Models
 
 > **Vanguard**:  **Productive** Model + **Research** Model + **Business** Model + **Foreign Trade** Models.
 

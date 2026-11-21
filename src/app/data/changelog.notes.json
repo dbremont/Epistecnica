@@ -29388,6 +29388,11 @@
     "summary": "The essay now links the Audit type note as the concept behind its questions.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -77745,6 +77750,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -80078,6 +80088,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
    }
   ]
  },
@@ -80357,6 +80372,27 @@
     "kind": "move",
     "summary": "Flatten the policy shelf: move from instrument/policy/ to the instrument root.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f"
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/economic/upgrading.md. Move into the dynamic process shelves as the economic shelf was distributed."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/economic/activity/production/change/upgrading.md into the flat economic shelf: the activity/ and dynamics/ branches were dissolved."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/activity/economic/production/change/upgrading.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
    }
   ]
  },
@@ -83854,6 +83890,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -83908,6 +83949,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -89032,6 +89078,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -95010,7 +95061,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/audit.md",
+  "file_path": "social/collective/governance/action/instrument/evaluation/audit.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -95049,6 +95100,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
    }
   ]
  },
@@ -95166,6 +95222,11 @@
     "kind": "refactor",
     "summary": "Move from the human behavioral conceptual model into the social behavior shelf.",
     "commit": "1aee1a28fd819b8e7e0c35161bb4021d12e4cd2a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
    }
   ]
  },
@@ -95199,7 +95260,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/behavior/incentive-structure.md",
+  "file_path": "social/collective/governance/action/instrument/incentive/incentive-structure.md",
   "logs": [
    {
     "date": "2026-11-06",
@@ -95225,6 +95286,11 @@
     "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
     "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
     "before": "5285610687d79b35606dbaf2c97f981376febad4"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
    }
   ]
  },
@@ -95343,6 +95409,11 @@
     "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
     "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
     "before": "5285610687d79b35606dbaf2c97f981376febad4"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -96424,6 +96495,11 @@
     "kind": "create",
     "summary": "New note and a new `performance/` directory on the production shelf: the measures of what a production system achieves, as distinct from how it is organised (scheme/), how it changes (change/) or how it is represented (representation/). The note states the case that productivity falls short: productivity is output per unit of input inside a technique, so it is silent on whether the technique is the one worth using, and a system can maximise it inside one that is already obsolete. Competitiveness is the broader capacity to develop, adopt and deploy techniques — ordered with productivity rather than opposed to it, one measuring the return on a given way of doing things and the other whether the system can change the way it does them. Table of the two measures side by side (object, question, horizon, assumption, blind spot, failure mode), then the two consequences that earn the note: a productive system can be a failing one, and catching up is not the same as improving. Krugman's 1994 objection is answered rather than ignored — it lands against the market-share reading and much less well against the capability reading, which is not zero-sum and which his own alternative, productivity growth, cannot express. A closing note records that \"competitivity\" is not standard English and that the standard term is used, while the coinage is kept because it says the capacity more sharply than the worn-smooth standard word does.",
     "commit": "673916c0138482f891f48bf50de194a14bd9d865"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -96537,7 +96613,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/production/phenomenology.md",
+  "file_path": "social/meta/phenomenology.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96554,6 +96630,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/production/phenomenology/phenomenology.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic shelf into the shelf that owns this kind of social element."
    }
   ]
  },
@@ -96617,6 +96698,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/production/scheme/production.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -96814,6 +96900,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -96888,6 +96979,11 @@
     "summary": "Declare the note as the Dynamical element note of the Dynamic shelf, note the sibling Action note and say where the shelf files its change notes.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -96915,6 +97011,11 @@
     "kind": "move",
     "summary": "Move out of the dynamic research shelf into its owning shelf.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -97084,6 +97185,11 @@
     "kind": "move",
     "summary": "Move out of the dynamic research shelf into its owning shelf.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
    }
   ]
  },
@@ -97291,6 +97397,11 @@
     "kind": "move",
     "summary": "Move out of the dynamic research shelf into its owning shelf.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -148859,6 +148970,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget links and/or retitle after the social-shelf reclassification."
    }
   ]
  },
@@ -151689,6 +151805,77 @@
     "kind": "move",
     "summary": "Move the toolbox out of technology/ to the instrument shelf root.",
     "commit": "8558dc9e5ee690cf675a817963762b89ce497904"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/incentive/incentive.md",
+  "logs": [
+   {
+    "date": "2026-11-06",
+    "kind": "refactor",
+    "summary": "Move from the retired human section into nature/human/.",
+    "commit": "fab0498c05ed48d8060d683139f4fb4f5c724054"
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "move",
+    "summary": "Move from nature/life/organism/human/behavioral/conceptual-model-behavioral/incentive.md: the shelf moved.",
+    "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "refactor",
+    "summary": "Move from the human behavioral conceptual model into the social behavior shelf.",
+    "commit": "1aee1a28fd819b8e7e0c35161bb4021d12e4cd2a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/relation/economic/return.md",
+  "logs": [
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Move with the social corpus clean-up.",
+    "commit": "4332ddfa2bfba4e94cb1a58d8cd5d49a8fbbe84a"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/relation/social-relation.md",
+  "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "edit",
+    "summary": "Retarget the links after the state shelf moved to social/observation/ and the economic shelf was distributed into the dynamic process shelves."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "edit",
+    "summary": "Retarget the links after the economic shelf was flattened (activity/ and dynamics/ dissolved)."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "edit",
+    "summary": "Repair the Social Interaction link: the interaction note moved with the economic activity tree to dynamic/economic/activity/interaction/.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
+    "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the duplicate/adjacent note from its former shelf."
    }
   ]
  }
