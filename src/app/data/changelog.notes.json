@@ -80355,7 +80355,9 @@
    {
     "date": "2026-11-21",
     "kind": "delete",
-    "summary": "Remove the note: it is a list of firm-education and extension bodies, now folded into education/firm-education-center.md."
+    "summary": "Remove the note: it is a list of firm-education and extension bodies, now folded into education/firm-education-center.md.",
+    "commit": "fff70aa5025f2fcd32e5f6c5ada6e6dc8f983c9d",
+    "before": "dfd21cf073dd4ac93bbbeac9d0e7f02b7f1f0e17"
    }
   ]
  },
@@ -80389,7 +80391,9 @@
    {
     "date": "2026-11-21",
     "kind": "delete",
-    "summary": "Remove the note: manufacturing extension is a firm-education case, already carried by education/firm-education-center.md."
+    "summary": "Remove the note: manufacturing extension is a firm-education case, already carried by education/firm-education-center.md.",
+    "commit": "fff70aa5025f2fcd32e5f6c5ada6e6dc8f983c9d",
+    "before": "dfd21cf073dd4ac93bbbeac9d0e7f02b7f1f0e17"
    }
   ]
  },
@@ -80494,7 +80498,9 @@
    {
     "date": "2026-11-21",
     "kind": "edit",
-    "summary": "Preserve the extension and diffusion programs named in the retired production notes as a companion list."
+    "summary": "Preserve the extension and diffusion programs named in the retired production notes as a companion list.",
+    "commit": "fff70aa5025f2fcd32e5f6c5ada6e6dc8f983c9d",
+    "before": "dfd21cf073dd4ac93bbbeac9d0e7f02b7f1f0e17"
    }
   ]
  },
