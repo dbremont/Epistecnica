@@ -29409,6 +29409,13 @@
     "summary": "Retarget the research-system link to the knowledge shelf.",
     "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0",
     "before": "eb58074e266c62111d3d061ac6cc0698cffebb53"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -38015,6 +38022,13 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the research-system link after its move to the instrument shelf.",
+    "commit": "95d8a155da5906e57429cc0e50df52078542b927",
+    "before": "6743dcd2f07077b8eb31e32c4b157cbacf2c4145"
    }
   ]
  },
@@ -40588,26 +40602,6 @@
     "kind": "chore",
     "summary": "prune duplicate -2 docs, add math/physics references, refresh indexes",
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
-   }
-  ]
- },
- {
-  "file_path": "documents/books/rosenbloom-spencer-1996-engines-of-innovation.md",
-  "logs": [
-   {
-    "date": "2026-11-21",
-    "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
-   }
-  ]
- },
- {
-  "file_path": "documents/papers/mazzoleni-nelson-2007-public-research-institutions-economic-catch-up.md",
-  "logs": [
-   {
-    "date": "2026-11-21",
-    "kind": "edit",
-    "summary": "Retarget the research-system link after its move to the instrument shelf."
    }
   ]
  }
