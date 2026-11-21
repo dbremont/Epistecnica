@@ -26,9 +26,14 @@ Part of ``make check``.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+NOTES = REPO / "src" / "corpus" / "notes"
+# Batches 1-3 report instruments without a covering note; the final batch
+# flips this to True so a missing cover becomes a hard error.
+COVERAGE_STRICT = False
 REP = REPO / "src" / "corpus" / "notes" / "social" / "representation"
 POLITY = REPO / "src" / "corpus" / "notes" / "social" / "collective" / "polity" / "data.json"
 
@@ -110,6 +115,40 @@ def check_atlas_references() -> int:
                         f"unregistered reference {label!r}"
                     )
     return len(labels)
+
+
+def check_instrument_coverage() -> tuple[int, int]:
+    """Every atlas instrument must name a corpus note (and section) that covers it."""
+    atlas = load(ATLAS)
+    covered = 0
+    missing = 0
+    for instrument in atlas.get("instruments", []):
+        iid = instrument.get("id")
+        note = instrument.get("note")
+        if not note:
+            missing += 1
+            if COVERAGE_STRICT:
+                errors.append(
+                    f"collective-action-atlas: instrument {iid!r} ({instrument.get('name')!r}) "
+                    "has no covering note"
+                )
+            continue
+        path = NOTES / note
+        if not note.endswith(".md") or not path.is_file():
+            errors.append(
+                f"collective-action-atlas: instrument {iid!r} names missing note {note!r}"
+            )
+            continue
+        section = instrument.get("section")
+        if section:
+            text = path.read_text(encoding="utf-8")
+            if not re.search(r"^#{2,4}\s+" + re.escape(section) + r"\s*$", text, re.M):
+                errors.append(
+                    f"collective-action-atlas: instrument {iid!r} names section {section!r} "
+                    f"which is not in {note!r}"
+                )
+        covered += 1
+    return covered, missing
 
 
 def check_profiles(
@@ -205,6 +244,11 @@ def main() -> int:
             )
 
     n_refs = check_atlas_references()
+    n_covered, n_uncovered = check_instrument_coverage()
+    if n_uncovered:
+        warnings.append(
+            f"collective-action-atlas: {n_uncovered} instrument(s) still have no covering note"
+        )
 
     for warning in warnings:
         print(f"[representation] warning: {warning}")
@@ -216,7 +260,7 @@ def main() -> int:
     print(
         f"[representation] ok: {n_countries} government(s), {n_assignments} assignment(s); "
         f"{n_orgs} organization(s), {n_org_assignments} assignment(s); "
-        f"atlas {n_refs} reference(s)"
+        f"atlas {n_refs} reference(s), {n_covered} instrument(s) covered"
         + (f"; {len(warnings)} warning(s)" if warnings else "")
     )
     return 0

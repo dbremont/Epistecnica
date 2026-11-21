@@ -151920,5 +151920,45 @@
     "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/institutional/industry-association.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the Industry Association instrument note covering its atlas entries."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/institutional/cluster-representative-association.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the Cluster Representative Association instrument note covering its atlas entries."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/policy-research-institute.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the Policy Research Institute instrument note covering its atlas entries."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/industry-research-institute.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the Industry Research Institute instrument note covering its atlas entries."
+   }
+  ]
  }
 ]

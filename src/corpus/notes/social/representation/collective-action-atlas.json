@@ -3750,7 +3750,9 @@
       "mechanism": "Conduct applied research and solve industrial technical problems.",
       "hue": "#2F4F4F",
       "icon": "🔬",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/industry-research-institute.md",
+      "section": ""
     },
     {
       "id": 34,
@@ -3957,7 +3959,9 @@
       "mechanism": "Coordinate firms, universities, infrastructure and suppliers within clusters.",
       "hue": "#2E8B57",
       "icon": "🔗",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/institutional/cluster-representative-association.md",
+      "section": ""
     },
     {
       "id": 57,
@@ -4853,7 +4857,9 @@
       "hue": "#C9956C",
       "icon": "⚡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/startup-accelerator.md",
+      "section": ""
     },
     {
       "id": 162,
@@ -5343,7 +5349,9 @@
       "hue": "#6E6A8A",
       "icon": "📚",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/policy-research-institute.md",
+      "section": ""
     },
     {
       "id": 211,
@@ -5363,7 +5371,9 @@
       "hue": "#6E6A8A",
       "icon": "📣",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/industry-association.md",
+      "section": "Industry Policy and Advocacy Institute"
     },
     {
       "id": 213,
@@ -6118,7 +6128,9 @@
           "label": "Productivity Promotion Center",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/education/firm-education-center.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/firm-education-center.md",
+      "section": ""
     },
     {
       "id": 288,
@@ -6418,7 +6430,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/industry-association.md",
+      "section": "Industry Association Support Program"
     },
     {
       "id": 308,
@@ -6493,7 +6507,9 @@
           "label": "Productivity Promotion Center",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/education/firm-education-center.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/firm-education-program.md",
+      "section": ""
     },
     {
       "id": 313,

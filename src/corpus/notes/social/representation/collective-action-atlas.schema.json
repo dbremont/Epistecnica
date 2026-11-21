@@ -148,6 +148,14 @@
      "items": {
       "$ref": "#/$defs/reference"
      }
+    },
+    "note": {
+     "type": "string",
+     "description": "Corpus-relative path of the note (or family note) that covers this instrument."
+    },
+    "section": {
+     "type": "string",
+     "description": "Heading of the section inside note that covers this instrument; empty when the note itself is the cover."
     }
    },
    "required": [
