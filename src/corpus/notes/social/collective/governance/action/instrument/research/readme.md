@@ -79,4 +79,4 @@ tags: [note, social]
 - [Technical Element](/view.html?p=notes/technica/meta/technical-element.md)
 - [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md)
 - [Research — problem shelf](/view.html?p=notes/social/collective/governance/action/problem/research/research.md)
-- [Technical Research System](/view.html?p=notes/social/dynamic/research/technical-research-system.md)
+- [Technical Research System](/view.html?p=notes/social/meta/technical-research-system.md)

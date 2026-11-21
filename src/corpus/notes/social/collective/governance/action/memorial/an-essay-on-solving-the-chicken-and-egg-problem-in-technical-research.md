@@ -85,8 +85,8 @@ That is the case for state-sponsored technical research: not to replace the mark
 - Mazzucato, M. (2013). *The Entrepreneurial State: Debunking Public vs. Private Sector Myths*. Anthem Press.
 - Mowery, D. C., & Rosenberg, N. (2000). *Paths of Innovation: Technological Change in 20th-Century America*. Cambridge University Press.
 - [Research System](/view.html?p=notes/social/dynamic/knowledge/research-system.md)
-- [Talent Attraction](/view.html?p=notes/social/dynamic/research/talent-attraction.md)
-- [Basic Research System](/view.html?p=notes/social/dynamic/research/basic-research-system.md)
+- [Talent Attraction](/view.html?p=notes/social/collective/governance/action/instrument/research/talent-attraction.md)
+- [Basic Research System](/view.html?p=notes/social/meta/basic-research-system.md)
 - [An Essay on Technical Research](/view.html?p=notes/miscellanea/unclassified/an-essay-on-technical-research.md)
 - [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md)
 - [Technical Element](/view.html?p=notes/technica/meta/technical-element.md)

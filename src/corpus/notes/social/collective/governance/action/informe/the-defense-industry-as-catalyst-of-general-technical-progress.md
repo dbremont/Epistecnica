@@ -156,7 +156,7 @@ A defense industry passes when it forces competence (P1), anchors a cluster (P2)
 - [Defense Industry](/view.html?p=notes/technica/production/industry/defense/readme.md) — the industry's technologies, products, and actors
 - [Defense Systems](/view.html?p=notes/technica/production/industry/defense-systems.md) — the technical ensemble read as a `Production Technical System`
 - [Cluster](/view.html?p=notes/social/collective/governance/action/problem/production/cluster/cluster.md) — the industrial cluster, from Marshall's district to Porter's competitive advantage
-- [Spin-offs](/view.html?p=notes/social/dynamic/research/interactions/spin-offs.md) — the transmission mechanism between research and production
+- [Spin-offs](/view.html?p=notes/social/collective/governance/action/instrument/research/spin-offs.md) — the transmission mechanism between research and production
 - [Firm Clustering](/view.html?p=notes/epistemica/singular/industry/method/firm-clustering.md) — the empirical reading of cluster formation
 - [Economic Complexity](/view.html?p=notes/epistemica/complexity/economic-complexity.md) — capability accumulation and the product space
 - [Productive Policy](/view.html?p=notes/social/collective/governance/action/instrument/productive-policy.md) — the policy frame the test belongs to

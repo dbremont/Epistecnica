@@ -39,6 +39,14 @@ Readable secondarily as an epistemic pursuit (its product is warranted belief, j
 | `Activity` `(→ Part)` Science `(→ Component)` Social Role | Grouping: expectation-tags scientific participants occupy. |
 | `Activity` `(→ Part)` Science `(→ Component)` Social Role `(→ Component)` Scientist | Role producing, assessing, and carrying warranted knowledge within the family. |
 
+## Shelf pointers
+
+The research activity stays here; the means and the failures it meets are filed on the neighbouring shelves:
+
+- Means: [Research instruments](/view.html?p=notes/social/collective/governance/action/instrument/research/readme.md), [Education instruments](/view.html?p=notes/social/collective/governance/action/instrument/education/readme.md), [Research grants](/view.html?p=notes/social/collective/governance/action/instrument/research/research-grant.md), [Contract research](/view.html?p=notes/social/collective/governance/action/instrument/research/contract-research.md), [Licensing](/view.html?p=notes/social/collective/governance/action/instrument/research/licensing.md).
+- Failures and problems: [Research problems](/view.html?p=notes/social/collective/governance/action/problem/research/research.md), [Valley of Death](/view.html?p=notes/social/collective/governance/action/problem/research/valley-of-death.md).
+- Dynamics and systems: [Dynamics of the Research Facet](/view.html?p=notes/social/dynamic/research/dynamics-of-the-research-facet.md), [Basic Research System](/view.html?p=notes/social/meta/basic-research-system.md), [Technical Research System](/view.html?p=notes/social/meta/technical-research-system.md).
+
 ## References
 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

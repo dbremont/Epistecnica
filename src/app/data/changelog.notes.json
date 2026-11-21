@@ -78392,6 +78392,11 @@
     "summary": "Retarget the Productive Policy link to the flattened instrument path.",
     "commit": "0bd1f5be50b684aae26f5e4031afa4d73b05785f",
     "before": "8d1022fdf4b2168e52aa55dab1a7f9ad7ad6430b"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the spin-offs link after its move to the research instrument shelf."
    }
   ]
  },
@@ -81067,6 +81072,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the Basic Research System and Talent Attraction links after their moves."
    }
   ]
  },
@@ -95996,6 +96006,22 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/learning/learning.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/research/action/learning.md into the flattened research shelf (intersection/ and the single-note dimension dirs are gone)."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/activity/research/action/learning.md. Move up from activity/research/ as part of flattening the activity/ layer.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "merge",
+    "summary": "Absorb the fuller learning-by-doing and learning-curve note from the research shelf."
    }
   ]
  },
@@ -96819,7 +96845,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/research/basic-research-system.md",
+  "file_path": "social/meta/basic-research-system.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -96836,6 +96862,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/intersection/basic-research-system/scientific-research-system.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
@@ -96877,7 +96908,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/commercialization.md",
+  "file_path": "social/collective/governance/action/instrument/research/commercialization.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96889,11 +96920,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/commercialization.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/contract-research.md",
+  "file_path": "social/collective/governance/action/instrument/research/contract-research.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96905,11 +96941,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/contract-research.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/equipment-sale.md",
+  "file_path": "social/collective/governance/action/instrument/research/equipment-sale.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96921,11 +96962,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/equipment-sale.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/funding/research-grant.md",
+  "file_path": "social/collective/governance/action/instrument/research/research-grant.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96937,11 +96983,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/funding/research-grant.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/interaction-models.md",
+  "file_path": "social/dynamic/action/guidance/interaction-models.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96953,11 +97004,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/interaction-models.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/licensing.md",
+  "file_path": "social/collective/governance/action/instrument/research/licensing.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96969,11 +97025,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/licensing.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/membership.md",
+  "file_path": "social/collective/governance/action/instrument/research/membership.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -96985,11 +97046,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/membership.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/seminar.md",
+  "file_path": "social/collective/governance/action/instrument/education/seminar.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97001,11 +97067,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/seminar.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/spin-offs.md",
+  "file_path": "social/collective/governance/action/instrument/research/spin-offs.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97017,11 +97088,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/spin-offs.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/subscription.md",
+  "file_path": "social/collective/governance/action/instrument/research/subscription.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97033,11 +97109,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/subscription.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/technology-licensing.md",
+  "file_path": "social/collective/governance/action/instrument/research/technology-licensing.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97049,11 +97130,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/technology-licensing.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/training.md",
+  "file_path": "social/collective/governance/action/instrument/education/training.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97065,11 +97151,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/training.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/interactions/workshop.md",
+  "file_path": "social/collective/governance/action/instrument/education/workshop.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97081,6 +97172,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/interaction/workshop.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
@@ -97116,7 +97212,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/research/project.md",
+  "file_path": "social/dynamic/action/organization/research-project.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97128,11 +97224,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/dynamical/project.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/relations/collaboration.md",
+  "file_path": "social/dynamic/interaction/collaborative-partnership.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97144,11 +97245,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/relation/collaboration.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/relations/open-innovation.md",
+  "file_path": "social/collective/governance/action/instrument/research/open-innovation.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97160,6 +97266,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/relation/open-innovation.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
@@ -97187,6 +97298,11 @@
     "summary": "References now link Engines of Innovation on the end of the corporate central research lab.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add shelf pointers to the research instruments and the valley-of-death problem."
    }
   ]
  },
@@ -97251,11 +97367,16 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Add shelf pointers to the research instruments, problems and systems after the research shelf reclassification."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/talent-attraction.md",
+  "file_path": "social/collective/governance/action/instrument/research/talent-attraction.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97267,11 +97388,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/intersection/hr/talent-attraction.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/research/valley-of-death.md",
+  "file_path": "social/collective/governance/action/problem/research/valley-of-death.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -97283,6 +97409,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/research/dynamical/phenomena/valley-of-death.md. Move up from activity/research/ as part of flattening the activity/ layer.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "move",
+    "summary": "Move out of the dynamic research shelf into its owning shelf."
    }
   ]
  },
@@ -151434,6 +151565,11 @@
     "kind": "create",
     "summary": "Add the research branch entry note: instruments filed by the technical activity they carry.",
     "commit": "8558dc9e5ee690cf675a817963762b89ce497904"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Retarget the technical research system link after its move to social/meta."
    }
   ]
  },

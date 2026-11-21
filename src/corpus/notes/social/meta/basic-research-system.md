@@ -92,8 +92,8 @@ The research university couples knowledge production with the reproduction of re
 ## Related Notes
 
 - [Science](/view.html?p=notes/social/dynamic/research/science.md)
-- [Valley of Death](/view.html?p=notes/social/dynamic/research/valley-of-death.md)
-- [Project](/view.html?p=notes/social/dynamic/research/project.md)
+- [Valley of Death](/view.html?p=notes/social/collective/governance/action/problem/research/valley-of-death.md)
+- [Project](/view.html?p=notes/social/social/dynamic/action/organization/research-project.md)
 
 ## References
 
