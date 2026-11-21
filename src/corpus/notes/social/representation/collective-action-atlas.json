@@ -3254,7 +3254,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investment Incentive"
     },
     {
       "id": 6,
@@ -3273,7 +3275,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Industrial Park"
     },
     {
       "id": 7,
@@ -3349,7 +3353,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Anchor Firm Attraction"
     },
     {
       "id": 11,
@@ -3389,7 +3395,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Export Processing Zone"
     },
     {
       "id": 13,
@@ -3467,7 +3475,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "One-Stop Investment and Administrative Service"
     },
     {
       "id": 17,
@@ -3486,7 +3496,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Industrial Infrastructure Provision"
     },
     {
       "id": 18,
@@ -3505,7 +3517,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Industrial Cluster Development"
     },
     {
       "id": 19,
@@ -3524,7 +3538,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Trade Logistics Improvement"
     },
     {
       "id": 20,
@@ -3682,7 +3698,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Targeted FDI Marketing"
     },
     {
       "id": 28,
@@ -3722,7 +3740,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Export Promotion"
     },
     {
       "id": 30,
@@ -3857,7 +3877,9 @@
       "mechanism": "Identifies foreign markets, demand, competitors and opportunities.",
       "hue": "#00CED1",
       "icon": "🔎",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Export Market Intelligence Service"
     },
     {
       "id": 43,
@@ -4029,7 +4051,9 @@
       "mechanism": "Coordinates metropolitan infrastructure and productive urban development.",
       "hue": "#A9A9A9",
       "icon": "🏙",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Urban Development Corporation"
     },
     {
       "id": 76,
@@ -4295,7 +4319,9 @@
       "hue": "#2E6F95",
       "icon": "🪟",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Trade Single Window"
     },
     {
       "id": 99,
@@ -4305,7 +4331,9 @@
       "hue": "#2E6F95",
       "icon": "📦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Bonded Warehouse"
     },
     {
       "id": 100,
@@ -4315,7 +4343,9 @@
       "hue": "#2E6F95",
       "icon": "⚓",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Free Port"
     },
     {
       "id": 101,
@@ -4325,7 +4355,9 @@
       "hue": "#2E6F95",
       "icon": "✅",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Authorized Economic Operator Program"
     },
     {
       "id": 102,
@@ -4335,7 +4367,9 @@
       "hue": "#2E6F95",
       "icon": "🚢",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Export Consortium"
     },
     {
       "id": 103,
@@ -4355,7 +4389,9 @@
       "hue": "#2E6F95",
       "icon": "🧭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Trade Mission Program"
     },
     {
       "id": 105,
@@ -4365,7 +4401,9 @@
       "hue": "#2E6F95",
       "icon": "🎪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Trade Fair Pavilion"
     },
     {
       "id": 106,
@@ -4375,7 +4413,9 @@
       "hue": "#2E6F95",
       "icon": "🌱",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Export Incubator"
     },
     {
       "id": 107,
@@ -4385,7 +4425,9 @@
       "hue": "#9B7EB0",
       "icon": "📣",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investment Promotion Agency"
     },
     {
       "id": 108,
@@ -4395,7 +4437,9 @@
       "hue": "#9B7EB0",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Special Economic Zone"
     },
     {
       "id": 109,
@@ -4405,7 +4449,9 @@
       "hue": "#9B7EB0",
       "icon": "🔁",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investor Aftercare Program"
     },
     {
       "id": 110,
@@ -4415,7 +4461,9 @@
       "hue": "#9B7EB0",
       "icon": "⚖️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investment Ombudsman"
     },
     {
       "id": 111,
@@ -4425,7 +4473,9 @@
       "hue": "#7BA388",
       "icon": "🚀",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Cluster Accelerator"
     },
     {
       "id": 112,
@@ -4455,7 +4505,9 @@
       "hue": "#7BA388",
       "icon": "📢",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Cluster Marketing Program"
     },
     {
       "id": 115,
@@ -4465,7 +4517,9 @@
       "hue": "#7BA388",
       "icon": "♻️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Industrial Symbiosis Network"
     },
     {
       "id": 116,
@@ -4485,7 +4539,9 @@
       "hue": "#7BA388",
       "icon": "🔗",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Supplier Cluster Network"
     },
     {
       "id": 118,
@@ -4495,7 +4551,9 @@
       "hue": "#7BA388",
       "icon": "🔭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Cluster Observatory"
     },
     {
       "id": 119,
@@ -4637,7 +4695,9 @@
       "hue": "#4E7A8C",
       "icon": "🛰️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Science and Technology Park"
     },
     {
       "id": 133,
@@ -5155,7 +5215,9 @@
       "hue": "#6E6A8A",
       "icon": "🗺️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Land Bank"
     },
     {
       "id": 184,
@@ -5165,7 +5227,9 @@
       "hue": "#6E6A8A",
       "icon": "🛤️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Infrastructure Concession Program"
     },
     {
       "id": 185,
@@ -5185,7 +5249,9 @@
       "hue": "#6E6A8A",
       "icon": "⚖️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Commercial Court"
     },
     {
       "id": 187,
@@ -5195,7 +5261,9 @@
       "hue": "#6E6A8A",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Commercial Arbitration Center"
     },
     {
       "id": 188,
@@ -5215,7 +5283,9 @@
       "hue": "#6E6A8A",
       "icon": "🗃️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Open Data Portal"
     },
     {
       "id": 190,
@@ -5225,7 +5295,9 @@
       "hue": "#7C8B3A",
       "icon": "🌾",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/agricultural-instruments.md",
+      "section": "Contract Farming Scheme"
     },
     {
       "id": 191,
@@ -5235,7 +5307,9 @@
       "hue": "#7C8B3A",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Agro-Processing Zone"
     },
     {
       "id": 192,
@@ -5245,7 +5319,9 @@
       "hue": "#7C8B3A",
       "icon": "❄️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Cold Chain Facility"
     },
     {
       "id": 193,
@@ -5265,7 +5341,9 @@
       "hue": "#8A6E4B",
       "icon": "🔌",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Industrial Utility Corridor"
     },
     {
       "id": 195,
@@ -5275,7 +5353,9 @@
       "hue": "#8A6E4B",
       "icon": "⚡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Dedicated Power Facility"
     },
     {
       "id": 196,
@@ -5285,7 +5365,9 @@
       "hue": "#8A6E4B",
       "icon": "🚛",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Dry Port"
     },
     {
       "id": 197,
@@ -5365,7 +5447,9 @@
       "hue": "#A0522D",
       "icon": "🔗",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Supply Chain Synchronization Program"
     },
     {
       "id": 204,
@@ -5489,7 +5573,9 @@
       "hue": "#B8860B",
       "icon": "🏗️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Project Finance"
     },
     {
       "id": 215,
@@ -5685,7 +5771,9 @@
       "hue": "#C9956C",
       "icon": "📈",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Production Linked Incentive"
     },
     {
       "id": 233,
@@ -5777,7 +5865,9 @@
       "hue": "#7BA388",
       "icon": "📜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Cluster Charter"
     },
     {
       "id": 241,
@@ -5787,7 +5877,9 @@
       "hue": "#7BA388",
       "icon": "💬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Thematic Working Group"
     },
     {
       "id": 242,
@@ -5817,7 +5909,9 @@
       "hue": "#6E6A8A",
       "icon": "🔍",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Composition Reporting"
     },
     {
       "id": 245,
@@ -5827,7 +5921,9 @@
       "hue": "#6E6A8A",
       "icon": "⏳",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Sunset Clauses"
     },
     {
       "id": 246,
@@ -5997,7 +6093,9 @@
       "hue": "#6B8CAA",
       "icon": "🚜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/agricultural-instruments.md",
+      "section": "Farm Science Centre"
     },
     {
       "id": 263,
@@ -6051,7 +6149,9 @@
       "hue": "#6B8CAA",
       "icon": "🌐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Trade and Investment Promotion Agency"
     },
     {
       "id": 268,
@@ -6193,7 +6293,9 @@
       "hue": "#6E6A8A",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Local Assembly Program"
     },
     {
       "id": 282,
@@ -6215,7 +6317,9 @@
       "hue": "#8A6E4B",
       "icon": "⛵",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Chartered Trading Company"
     },
     {
       "id": 284,
@@ -6401,7 +6505,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investor Information Portal"
     },
     {
       "id": 297,
@@ -6416,7 +6522,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Investor Transparency Registry"
     },
     {
       "id": 298,
@@ -6446,7 +6554,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "Talent Attraction Program"
     },
     {
       "id": 300,
@@ -6461,7 +6571,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Business Linkage Program"
     },
     {
       "id": 301,
@@ -6476,7 +6588,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Import Substitution Program"
     },
     {
       "id": 302,
@@ -6491,7 +6605,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/investment-promotion.md",
+      "section": "FDI–Local Firm Integration Incentive"
     },
     {
       "id": 303,
@@ -6506,7 +6622,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Cluster Quality Index"
     },
     {
       "id": 304,
@@ -6521,7 +6639,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+      "section": "Subcontracting Linkage Program"
     },
     {
       "id": 305,
@@ -6583,7 +6703,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+      "section": "Factory Rental Scheme"
     },
     {
       "id": 309,
@@ -6709,7 +6831,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/market/trade-promotion.md",
+      "section": "Reverse Trade Fair"
     },
     {
       "id": 317,

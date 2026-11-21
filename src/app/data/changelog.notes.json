@@ -152019,5 +152019,55 @@
     "commit": "e7dfad7bf358c81570cd3866b1d52d0bd3550f73"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/market/investment-promotion.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/market/trade-promotion.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/production/agricultural-instruments.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/production/cluster-instruments.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/production/zones-and-infrastructure.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
  }
 ]
