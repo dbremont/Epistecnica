@@ -3172,7 +3172,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Continuous Improvement"
     },
     {
       "id": 2,
@@ -3191,7 +3193,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Enterprise Diagnosis"
     },
     {
       "id": 3,
@@ -3229,7 +3233,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Two-Step Loan"
     },
     {
       "id": 5,
@@ -3362,7 +3368,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Supplier Development Program"
     },
     {
       "id": 12,
@@ -3419,7 +3427,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Technical Extension Service"
     },
     {
       "id": 15,
@@ -3571,7 +3581,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Quality Control Circle"
     },
     {
       "id": 23,
@@ -3628,7 +3640,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Development Financial Institution"
     },
     {
       "id": 26,
@@ -3647,7 +3661,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Equipment Leasing"
     },
     {
       "id": 27,
@@ -3685,7 +3701,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapters 4-5). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Technology Transfer Program"
     },
     {
       "id": 29,
@@ -3723,7 +3741,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Local Supplier Database"
     },
     {
       "id": 31,
@@ -3788,7 +3808,9 @@
       "mechanism": "Supports domestic machinery and equipment production.",
       "hue": "#8B4513",
       "icon": "🏭",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Capital Equipment Development Program"
     },
     {
       "id": 38,
@@ -3824,7 +3846,9 @@
       "mechanism": "Provides financing and guarantees for exporters.",
       "hue": "#20B2AA",
       "icon": "🚢",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Export Credit Agency"
     },
     {
       "id": 42,
@@ -3851,7 +3875,9 @@
       "mechanism": "Facilitates restructuring of viable but financially distressed firms.",
       "hue": "#A0522D",
       "icon": "♻",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Corporate Restructuring Facility"
     },
     {
       "id": 45,
@@ -3860,7 +3886,9 @@
       "mechanism": "Facilitates orderly exit and reallocation of productive assets.",
       "hue": "#8B0000",
       "icon": "⚖",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Bankruptcy and Insolvency Administration"
     },
     {
       "id": 46,
@@ -3869,7 +3897,9 @@
       "mechanism": "Facilitates mergers, acquisitions and the achievement of minimum viable firm size.",
       "hue": "#CD853F",
       "icon": "🤝",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Industrial Consolidation Program"
     },
     {
       "id": 47,
@@ -3988,7 +4018,9 @@
       "mechanism": "Helps firms adopt software, automation and digital production systems.",
       "hue": "#00BFFF",
       "icon": "💻",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Digital Transformation Extension Program"
     },
     {
       "id": 60,
@@ -4007,7 +4039,9 @@
       "hue": "#8B3A3A",
       "icon": "🛡️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Export Credit Insurance"
     },
     {
       "id": 77,
@@ -4017,7 +4051,9 @@
       "hue": "#8B3A3A",
       "icon": "🌍",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Political Risk Insurance"
     },
     {
       "id": 78,
@@ -4027,7 +4063,9 @@
       "hue": "#8B3A3A",
       "icon": "📄",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Trade Credit Insurance"
     },
     {
       "id": 79,
@@ -4037,7 +4075,9 @@
       "hue": "#8B3A3A",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Investment Guarantee"
     },
     {
       "id": 80,
@@ -4047,7 +4087,9 @@
       "hue": "#8B3A3A",
       "icon": "💵",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Export Factoring Facility"
     },
     {
       "id": 81,
@@ -4057,7 +4099,9 @@
       "hue": "#8B3A3A",
       "icon": "🧾",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Forfaiting Facility"
     },
     {
       "id": 82,
@@ -4067,7 +4111,9 @@
       "hue": "#8B3A3A",
       "icon": "🤲",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Mutual Guarantee Association"
     },
     {
       "id": 83,
@@ -4077,7 +4123,9 @@
       "hue": "#8B3A3A",
       "icon": "🌪️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Catastrophe Risk Pool"
     },
     {
       "id": 84,
@@ -4087,7 +4135,9 @@
       "hue": "#8B3A3A",
       "icon": "🏗️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Infrastructure Guarantee Facility"
     },
     {
       "id": 85,
@@ -4097,7 +4147,9 @@
       "hue": "#8B3A3A",
       "icon": "🪙",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "First-Loss Guarantee Facility"
     },
     {
       "id": 86,
@@ -4107,7 +4159,9 @@
       "hue": "#8B3A3A",
       "icon": "♻️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+      "section": "Reinsurance Facility"
     },
     {
       "id": 87,
@@ -4117,7 +4171,9 @@
       "hue": "#8B3A3A",
       "icon": "🏦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Trade Finance Guarantee"
     },
     {
       "id": 88,
@@ -4147,7 +4203,9 @@
       "hue": "#B8860B",
       "icon": "📚",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Secured Transactions Registry"
     },
     {
       "id": 91,
@@ -4167,7 +4225,9 @@
       "hue": "#B8860B",
       "icon": "📐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Project Preparation Facility"
     },
     {
       "id": 93,
@@ -4187,7 +4247,9 @@
       "hue": "#B8860B",
       "icon": "📈",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Infrastructure Bond"
     },
     {
       "id": 95,
@@ -4197,7 +4259,9 @@
       "hue": "#B8860B",
       "icon": "🪜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Mezzanine Finance Facility"
     },
     {
       "id": 96,
@@ -4207,7 +4271,9 @@
       "hue": "#B8860B",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Syndicated Loan Facility"
     },
     {
       "id": 97,
@@ -4217,7 +4283,9 @@
       "hue": "#B8860B",
       "icon": "🧩",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Blended Finance Facility"
     },
     {
       "id": 98,
@@ -4477,7 +4545,9 @@
       "hue": "#4E7A8C",
       "icon": "🧪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Contract Research Organization"
     },
     {
       "id": 124,
@@ -4847,7 +4917,9 @@
       "hue": "#C9956C",
       "icon": "🐣",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Business Incubator"
     },
     {
       "id": 161,
@@ -4919,7 +4991,9 @@
       "hue": "#C9956C",
       "icon": "🧑‍💼",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Management Extension Service"
     },
     {
       "id": 168,
@@ -4939,7 +5013,9 @@
       "hue": "#C9956C",
       "icon": "🧑‍🏫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Mentoring Program"
     },
     {
       "id": 170,
@@ -5219,7 +5295,9 @@
       "hue": "#A0522D",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Manufacturing Process Engineering Service"
     },
     {
       "id": 198,
@@ -5229,7 +5307,9 @@
       "hue": "#A0522D",
       "icon": "🔩",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Tooling and Precision Manufacturing Centre"
     },
     {
       "id": 199,
@@ -5239,7 +5319,9 @@
       "hue": "#A0522D",
       "icon": "🛠️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Total Productive Maintenance Program"
     },
     {
       "id": 200,
@@ -5249,7 +5331,9 @@
       "hue": "#A0522D",
       "icon": "📐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Quality Management Advisory Service"
     },
     {
       "id": 201,
@@ -5269,7 +5353,9 @@
       "hue": "#A0522D",
       "icon": "📉",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Lean Production Program"
     },
     {
       "id": 203,
@@ -5289,7 +5375,9 @@
       "hue": "#A0522D",
       "icon": "♻️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Cleaner Production Centre"
     },
     {
       "id": 205,
@@ -5309,7 +5397,9 @@
       "hue": "#A0522D",
       "icon": "🧑‍🔧",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Engineering Advisory Service"
     },
     {
       "id": 207,
@@ -5319,7 +5409,9 @@
       "hue": "#A0522D",
       "icon": "🔧",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Equipment Maintenance Service"
     },
     {
       "id": 208,
@@ -5339,7 +5431,9 @@
       "hue": "#A0522D",
       "icon": "🧰",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Sector Applied Engineering Centre"
     },
     {
       "id": 210,
@@ -5383,7 +5477,9 @@
       "hue": "#B8860B",
       "icon": "🏦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Sovereign Development Loan"
     },
     {
       "id": 214,
@@ -5403,7 +5499,9 @@
       "hue": "#B8860B",
       "icon": "🔁",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Credit Line to Banks"
     },
     {
       "id": 216,
@@ -5423,7 +5521,9 @@
       "hue": "#B8860B",
       "icon": "💧",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+      "section": "Soft Loan"
     },
     {
       "id": 218,
@@ -5433,7 +5533,9 @@
       "hue": "#B8860B",
       "icon": "📊",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "State Equity Participation"
     },
     {
       "id": 219,
@@ -5453,7 +5555,9 @@
       "hue": "#B8860B",
       "icon": "⏳",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Long-Term Industrial Credit"
     },
     {
       "id": 221,
@@ -5463,7 +5567,9 @@
       "hue": "#B8860B",
       "icon": "💰",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Universal Savings Mobilization"
     },
     {
       "id": 222,
@@ -5533,7 +5639,9 @@
       "hue": "#B8860B",
       "icon": "🔗",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Industrial Group Financing"
     },
     {
       "id": 229,
@@ -5543,7 +5651,9 @@
       "hue": "#C9956C",
       "icon": "🚢",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Foreign Buyer Credit"
     },
     {
       "id": 230,
@@ -5563,7 +5673,9 @@
       "hue": "#C9956C",
       "icon": "📉",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Accelerated Depreciation"
     },
     {
       "id": 232,
@@ -5583,7 +5695,9 @@
       "hue": "#C9956C",
       "icon": "🧾",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Duty Drawback Scheme"
     },
     {
       "id": 234,
@@ -5603,7 +5717,9 @@
       "hue": "#7BA388",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Cluster and Industrial Park Finance"
     },
     {
       "id": 236,
@@ -5613,7 +5729,9 @@
       "hue": "#7BA388",
       "icon": "🔗",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Cluster and Supply-Chain Finance"
     },
     {
       "id": 237,
@@ -5623,7 +5741,9 @@
       "hue": "#7BA388",
       "icon": "🛡️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Supply Chain Resilience Program"
     },
     {
       "id": 238,
@@ -5633,7 +5753,9 @@
       "hue": "#7BA388",
       "icon": "🧺",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Supplier Diversity Program"
     },
     {
       "id": 239,
@@ -5643,7 +5765,9 @@
       "hue": "#7BA388",
       "icon": "📦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Inventory Management Program"
     },
     {
       "id": 240,
@@ -5893,7 +6017,9 @@
       "hue": "#6B8CAA",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Technology Transfer Brokerage"
     },
     {
       "id": 265,
@@ -5913,7 +6039,9 @@
       "hue": "#6B8CAA",
       "icon": "📊",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "National Productivity Organization"
     },
     {
       "id": 267,
@@ -6023,7 +6151,9 @@
       "hue": "#6E6A8A",
       "icon": "🏦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "State Holding Company"
     },
     {
       "id": 278,
@@ -6073,7 +6203,9 @@
       "hue": "#8A6E4B",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Model Factory"
     },
     {
       "id": 283,
@@ -6113,7 +6245,9 @@
       "hue": "#C9956C",
       "icon": "📈",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Productivity Center"
     },
     {
       "id": 287,
@@ -6145,7 +6279,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "section": "Firm R&D Capacity Program"
     },
     {
       "id": 289,
@@ -6477,7 +6613,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Export Working Capital Facility"
     },
     {
       "id": 311,
@@ -6492,7 +6630,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/export-finance.md",
+      "section": "Export Loan"
     },
     {
       "id": 312,
@@ -6584,7 +6724,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/finance/development-finance.md",
+      "section": "Pioneer Bank"
     },
     {
       "id": 318,

@@ -151964,5 +151964,55 @@
     "commit": "2c796144b417a15d22a5ec7611f51d0cef2cdd5a"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/credit-and-guarantee.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/development-finance.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/export-finance.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/finance/insurance-and-risk.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
  }
 ]
