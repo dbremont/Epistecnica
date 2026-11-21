@@ -165,7 +165,8 @@
     "mechanism",
     "hue",
     "icon",
-    "caseStudies"
+    "caseStudies",
+    "note"
    ],
    "additionalProperties": false
   },

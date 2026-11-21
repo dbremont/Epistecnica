@@ -31,9 +31,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 NOTES = REPO / "src" / "corpus" / "notes"
-# Batches 1-3 report instruments without a covering note; the final batch
-# flips this to True so a missing cover becomes a hard error.
-COVERAGE_STRICT = False
+# A missing covering note is a hard error: every atlas instrument must be
+# covered by a corpus note or by a section of a family note.
+COVERAGE_STRICT = True
 REP = REPO / "src" / "corpus" / "notes" / "social" / "representation"
 POLITY = REPO / "src" / "corpus" / "notes" / "social" / "collective" / "polity" / "data.json"
 

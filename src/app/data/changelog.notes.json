@@ -79608,6 +79608,11 @@
     "summary": "Link the research branch and retarget the tecno-productive toolbox to the instrument root.",
     "commit": "8558dc9e5ee690cf675a817963762b89ce497904",
     "before": "360568b272a55033e991abbbd55a533f3ffeec04"
+   },
+   {
+    "date": "2026-11-21",
+    "kind": "edit",
+    "summary": "Index the coverage family notes and the four named notes."
    }
   ]
  },
@@ -152072,6 +152077,56 @@
     "kind": "create",
     "summary": "Create the family note covering its atlas instruments.",
     "commit": "e07d763f08d5f94a8c3df8816b389e40dc6284d1"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/research/innovation-funding.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "create",
+    "summary": "Create the family note covering its atlas instruments."
    }
   ]
  }

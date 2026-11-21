@@ -3214,7 +3214,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Credit Guarantee System"
     },
     {
       "id": 4,
@@ -3296,7 +3298,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 5). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Technical and Vocational Education and Training"
     },
     {
       "id": 8,
@@ -3315,7 +3319,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 6). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Policy Dialogue"
     },
     {
       "id": 9,
@@ -3334,7 +3340,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 5). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Human Resource Development Fund"
     },
     {
       "id": 10,
@@ -3416,7 +3424,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 7). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Policy Learning Unit"
     },
     {
       "id": 14,
@@ -3456,7 +3466,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 4). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "SME Credit Information System"
     },
     {
       "id": 16,
@@ -3559,7 +3571,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 6). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Industrial Master Plan"
     },
     {
       "id": 21,
@@ -3578,7 +3592,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 3). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Business Law and Regulatory Reform"
     },
     {
       "id": 22,
@@ -3618,7 +3634,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 6). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Public-Private Policy Council"
     },
     {
       "id": 24,
@@ -3637,7 +3655,9 @@
         {
           "label": "Ohno, K. (2013). Learning to industrialize: From given growth to policy-aided value creation (Chapter 5). Routledge."
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Skill Certification"
     },
     {
       "id": 25,
@@ -3772,7 +3792,9 @@
       "mechanism": "Transfers agronomic and technological knowledge to producers.",
       "hue": "#556B2F",
       "icon": "🌾",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Agricultural Extension System"
     },
     {
       "id": 32,
@@ -3781,7 +3803,9 @@
       "mechanism": "Develop improved crops, production techniques and agricultural technologies.",
       "hue": "#6B8E23",
       "icon": "🔬",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Agricultural Research Institute"
     },
     {
       "id": 33,
@@ -3801,7 +3825,9 @@
       "mechanism": "Develops measurement standards and calibration capabilities.",
       "hue": "#4682B4",
       "icon": "📏",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Metrology Institute"
     },
     {
       "id": 35,
@@ -3810,7 +3836,9 @@
       "mechanism": "Provide industrial testing and certification.",
       "hue": "#5F9EA0",
       "icon": "🧪",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Testing Laboratory"
     },
     {
       "id": 36,
@@ -3819,7 +3847,9 @@
       "mechanism": "Support prototyping, engineering and industrial experimentation.",
       "hue": "#708090",
       "icon": "🛠",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Industrial Technology Center"
     },
     {
       "id": 37,
@@ -3839,7 +3869,9 @@
       "mechanism": "Identifies and negotiates acquisition of strategic foreign technologies.",
       "hue": "#1E90FF",
       "icon": "🌐",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Technology Acquisition Office"
     },
     {
       "id": 39,
@@ -3848,7 +3880,9 @@
       "mechanism": "Facilitates acquisition and commercialization of external technologies.",
       "hue": "#4169E1",
       "icon": "📜",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Technology Licensing Program"
     },
     {
       "id": 40,
@@ -3857,7 +3891,9 @@
       "mechanism": "Finances innovative companies and technology ventures.",
       "hue": "#9370DB",
       "icon": "💰",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Venture Capital Fund"
     },
     {
       "id": 41,
@@ -3888,7 +3924,9 @@
       "mechanism": "Investigates monopolies, cartels and anticompetitive conduct.",
       "hue": "#B22222",
       "icon": "⚖",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "National Competition Authority"
     },
     {
       "id": 44,
@@ -3930,7 +3968,9 @@
       "mechanism": "Uses government demand to stimulate domestic technological development.",
       "hue": "#DAA520",
       "icon": "📦",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Public Procurement Innovation Program"
     },
     {
       "id": 48,
@@ -3939,7 +3979,9 @@
       "mechanism": "Finances long-term infrastructure projects.",
       "hue": "#696969",
       "icon": "🏗",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Strategic Infrastructure Fund"
     },
     {
       "id": 49,
@@ -3948,7 +3990,9 @@
       "mechanism": "Collects information on firms, capabilities, suppliers and industrial gaps.",
       "hue": "#2F4F4F",
       "icon": "📊",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "National Industrial Information System"
     },
     {
       "id": 50,
@@ -3957,7 +4001,9 @@
       "mechanism": "Identifies emerging technologies and future industrial opportunities.",
       "hue": "#6A5ACD",
       "icon": "🔮",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+      "section": "Technology Foresight Unit"
     },
     {
       "id": 51,
@@ -3966,7 +4012,9 @@
       "mechanism": "Commercialize university research and facilitate licensing.",
       "hue": "#7B68EE",
       "icon": "🎓",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "University Technology Transfer Office"
     },
     {
       "id": 52,
@@ -3975,7 +4023,9 @@
       "mechanism": "Support product design, engineering design and prototyping.",
       "hue": "#C71585",
       "icon": "🎨",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Industrial Design Center"
     },
     {
       "id": 53,
@@ -3984,7 +4034,9 @@
       "mechanism": "Integrates standards, accreditation, testing and metrology.",
       "hue": "#008B8B",
       "icon": "✅",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Quality Infrastructure"
     },
     {
       "id": 54,
@@ -3993,7 +4045,9 @@
       "mechanism": "Finances advanced scientific and technical equipment.",
       "hue": "#483D8B",
       "icon": "🔬",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Research Equipment Program"
     },
     {
       "id": 55,
@@ -4002,7 +4056,9 @@
       "mechanism": "Measures and investigates productivity across firms and sectors.",
       "hue": "#3CB371",
       "icon": "📈",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+      "section": "Productivity Observatory"
     },
     {
       "id": 56,
@@ -4022,7 +4078,9 @@
       "mechanism": "Finances agricultural investment and distributes production risks.",
       "hue": "#8FBC8F",
       "icon": "🌿",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Agricultural Credit and Insurance System"
     },
     {
       "id": 58,
@@ -4031,7 +4089,9 @@
       "mechanism": "Anticipates future occupational and technical skill requirements.",
       "hue": "#00FA9A",
       "icon": "📋",
-      "caseStudies": []
+      "caseStudies": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "National Skills Forecasting System"
     },
     {
       "id": 59,
@@ -4207,7 +4267,9 @@
       "hue": "#B8860B",
       "icon": "🏛️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Three-Step Loan (Mother Fund)"
     },
     {
       "id": 89,
@@ -4217,7 +4279,9 @@
       "hue": "#B8860B",
       "icon": "💎",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Sovereign Wealth Fund"
     },
     {
       "id": 90,
@@ -4239,7 +4303,9 @@
       "hue": "#B8860B",
       "icon": "✈️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Diaspora Investment Fund"
     },
     {
       "id": 92,
@@ -4261,7 +4327,9 @@
       "hue": "#B8860B",
       "icon": "🏙️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Municipal Development Fund"
     },
     {
       "id": 94,
@@ -4379,7 +4447,9 @@
       "hue": "#2E6F95",
       "icon": "🌐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Export Market Development Grant"
     },
     {
       "id": 104,
@@ -4485,7 +4555,9 @@
       "hue": "#7BA388",
       "icon": "🛠️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Common Facility Centre"
     },
     {
       "id": 113,
@@ -4495,7 +4567,9 @@
       "hue": "#7BA388",
       "icon": "🪙",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Cluster Fund"
     },
     {
       "id": 114,
@@ -4529,7 +4603,9 @@
       "hue": "#7BA388",
       "icon": "🎓",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Cluster Skills Centre"
     },
     {
       "id": 117,
@@ -4563,7 +4639,9 @@
       "hue": "#4E7A8C",
       "icon": "💰",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Research Fund"
     },
     {
       "id": 120,
@@ -4573,7 +4651,9 @@
       "hue": "#4E7A8C",
       "icon": "📝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Competitive Research Grant Program"
     },
     {
       "id": 121,
@@ -4583,7 +4663,9 @@
       "hue": "#4E7A8C",
       "icon": "🏛️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Research Endowment"
     },
     {
       "id": 122,
@@ -4593,7 +4675,9 @@
       "hue": "#4E7A8C",
       "icon": "🔬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Laboratory"
     },
     {
       "id": 123,
@@ -4615,7 +4699,9 @@
       "hue": "#4E7A8C",
       "icon": "💡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Proof-of-Concept Fund"
     },
     {
       "id": 125,
@@ -4625,7 +4711,9 @@
       "hue": "#4E7A8C",
       "icon": "⚙️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Prototyping Centre"
     },
     {
       "id": 126,
@@ -4635,7 +4723,9 @@
       "hue": "#4E7A8C",
       "icon": "🧫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Testbed Facility"
     },
     {
       "id": 127,
@@ -4645,7 +4735,9 @@
       "hue": "#4E7A8C",
       "icon": "🏘️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Living Lab"
     },
     {
       "id": 128,
@@ -4655,7 +4747,9 @@
       "hue": "#4E7A8C",
       "icon": "🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Pilot Line"
     },
     {
       "id": 129,
@@ -4665,7 +4759,9 @@
       "hue": "#4E7A8C",
       "icon": "🏗️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Demonstration Plant"
     },
     {
       "id": 130,
@@ -4675,7 +4771,9 @@
       "hue": "#4E7A8C",
       "icon": "📶",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Technology Readiness Fund"
     },
     {
       "id": 131,
@@ -4685,7 +4783,9 @@
       "hue": "#4E7A8C",
       "icon": "🎫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Research Voucher"
     },
     {
       "id": 132,
@@ -4707,7 +4807,9 @@
       "hue": "#6B8CAA",
       "icon": "🎓",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Industrial PhD Program"
     },
     {
       "id": 134,
@@ -4717,7 +4819,9 @@
       "hue": "#6B8CAA",
       "icon": "📜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Doctoral Scholarship Program"
     },
     {
       "id": 135,
@@ -4727,7 +4831,9 @@
       "hue": "#6B8CAA",
       "icon": "🧑‍🔬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Postdoctoral Fellowship Program"
     },
     {
       "id": 136,
@@ -4737,7 +4843,9 @@
       "hue": "#6B8CAA",
       "icon": "👑",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Research Chair Program"
     },
     {
       "id": 137,
@@ -4747,7 +4855,9 @@
       "hue": "#6B8CAA",
       "icon": "🧑‍🏭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Industrial Research Fellowship"
     },
     {
       "id": 138,
@@ -4757,7 +4867,9 @@
       "hue": "#6B8CAA",
       "icon": "🔀",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Researcher Secondment Program"
     },
     {
       "id": 139,
@@ -4767,7 +4879,9 @@
       "hue": "#6B8CAA",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Joint University–Industry Appointment"
     },
     {
       "id": 140,
@@ -4777,7 +4891,9 @@
       "hue": "#6B8CAA",
       "icon": "🏢",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Academic Sabbatical in Industry"
     },
     {
       "id": 141,
@@ -4787,7 +4903,9 @@
       "hue": "#6B8CAA",
       "icon": "🏫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Industry Sabbatical in Academia"
     },
     {
       "id": 142,
@@ -4797,7 +4915,9 @@
       "hue": "#6B8CAA",
       "icon": "🌉",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Knowledge Transfer Partnership"
     },
     {
       "id": 143,
@@ -4807,7 +4927,9 @@
       "hue": "#6B8CAA",
       "icon": "🪑",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Embedded Researcher Scheme"
     },
     {
       "id": 144,
@@ -4817,7 +4939,9 @@
       "hue": "#6B8CAA",
       "icon": "🚪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Visiting Researcher Program"
     },
     {
       "id": 145,
@@ -4827,7 +4951,9 @@
       "hue": "#6B8CAA",
       "icon": "🕸️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Researcher Exchange Network"
     },
     {
       "id": 146,
@@ -4837,7 +4963,9 @@
       "hue": "#6B8CAA",
       "icon": "🌐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Brain Circulation Scheme"
     },
     {
       "id": 147,
@@ -4847,7 +4975,9 @@
       "hue": "#6B8CAA",
       "icon": "🏠",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Return Scientist Program"
     },
     {
       "id": 148,
@@ -4857,7 +4987,9 @@
       "hue": "#6B8CAA",
       "icon": "💼",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Practitioner-in-Residence"
     },
     {
       "id": 149,
@@ -4867,7 +4999,9 @@
       "hue": "#6B8CAA",
       "icon": "🚀",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Academic Entrepreneur-in-Residence"
     },
     {
       "id": 150,
@@ -4877,7 +5011,9 @@
       "hue": "#6B8CAA",
       "icon": "📤",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Technology Transfer Fellowship"
     },
     {
       "id": 151,
@@ -4887,7 +5023,9 @@
       "hue": "#6B8CAA",
       "icon": "🧭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Cooperative Research Centre"
     },
     {
       "id": 152,
@@ -4897,7 +5035,9 @@
       "hue": "#6B8CAA",
       "icon": "🧑‍🎓",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Industry Doctoral Training Centre"
     },
     {
       "id": 153,
@@ -4907,7 +5047,9 @@
       "hue": "#6B8CAA",
       "icon": "🧳",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Graduate Industrial Placement"
     },
     {
       "id": 154,
@@ -4917,7 +5059,9 @@
       "hue": "#C47D8A",
       "icon": "🔧",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Apprenticeship Program"
     },
     {
       "id": 155,
@@ -4927,7 +5071,9 @@
       "hue": "#C47D8A",
       "icon": "🪜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "National Qualifications Framework"
     },
     {
       "id": 156,
@@ -4937,7 +5083,9 @@
       "hue": "#C47D8A",
       "icon": "📊",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Skills Development Levy"
     },
     {
       "id": 157,
@@ -4947,7 +5095,9 @@
       "hue": "#C47D8A",
       "icon": "🔄",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Instructor Exchange Program"
     },
     {
       "id": 158,
@@ -4957,7 +5107,9 @@
       "hue": "#C47D8A",
       "icon": "📉",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Labor Market Information System"
     },
     {
       "id": 159,
@@ -4967,7 +5119,9 @@
       "hue": "#C47D8A",
       "icon": "🎟️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Vocational Training Voucher"
     },
     {
       "id": 160,
@@ -5001,7 +5155,9 @@
       "hue": "#C9956C",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Matching Grant Scheme"
     },
     {
       "id": 163,
@@ -5011,7 +5167,9 @@
       "hue": "#C9956C",
       "icon": "🎫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Voucher"
     },
     {
       "id": 164,
@@ -5021,7 +5179,9 @@
       "hue": "#C9956C",
       "icon": "🧾",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "R&D Tax Credit"
     },
     {
       "id": 165,
@@ -5031,7 +5191,9 @@
       "hue": "#C9956C",
       "icon": "🧪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Regulatory Sandbox"
     },
     {
       "id": 166,
@@ -5041,7 +5203,9 @@
       "hue": "#C9956C",
       "icon": "🏆",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Challenge Prize"
     },
     {
       "id": 167,
@@ -5063,7 +5227,9 @@
       "hue": "#C9956C",
       "icon": "🧮",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Business Development Service Voucher"
     },
     {
       "id": 169,
@@ -5085,7 +5251,9 @@
       "hue": "#C9956C",
       "icon": "💬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Open Innovation Platform"
     },
     {
       "id": 171,
@@ -5095,7 +5263,9 @@
       "hue": "#5C8A72",
       "icon": "✔️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Accreditation Body"
     },
     {
       "id": 172,
@@ -5105,7 +5275,9 @@
       "hue": "#5C8A72",
       "icon": "📋",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Certification Body"
     },
     {
       "id": 173,
@@ -5115,7 +5287,9 @@
       "hue": "#5C8A72",
       "icon": "📏",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Calibration Laboratory"
     },
     {
       "id": 174,
@@ -5125,7 +5299,9 @@
       "hue": "#5C8A72",
       "icon": "🏷️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Product Certification Scheme"
     },
     {
       "id": 175,
@@ -5135,7 +5311,9 @@
       "hue": "#5C8A72",
       "icon": "📘",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Standards Development Program"
     },
     {
       "id": 176,
@@ -5145,7 +5323,9 @@
       "hue": "#5C8A72",
       "icon": "🥇",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Quality Award"
     },
     {
       "id": 177,
@@ -5155,7 +5335,9 @@
       "hue": "#5C8A72",
       "icon": "©️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Intellectual Property Office"
     },
     {
       "id": 178,
@@ -5165,7 +5347,9 @@
       "hue": "#5C8A72",
       "icon": "🔎",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Patent Information Service"
     },
     {
       "id": 179,
@@ -5175,7 +5359,9 @@
       "hue": "#6E6A8A",
       "icon": "🏛️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Sectoral Regulatory Agency"
     },
     {
       "id": 180,
@@ -5185,7 +5371,9 @@
       "hue": "#6E6A8A",
       "icon": "🛒",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Consumer Protection Agency"
     },
     {
       "id": 181,
@@ -5195,7 +5383,9 @@
       "hue": "#6E6A8A",
       "icon": "🎯",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Delivery Unit"
     },
     {
       "id": 182,
@@ -5205,7 +5395,9 @@
       "hue": "#6E6A8A",
       "icon": "📊",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+      "section": "Regulatory Impact Assessment"
     },
     {
       "id": 183,
@@ -5239,7 +5431,9 @@
       "hue": "#6E6A8A",
       "icon": "🏦",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Public Asset Management Company"
     },
     {
       "id": 186,
@@ -5273,7 +5467,9 @@
       "hue": "#6E6A8A",
       "icon": "🪪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Digital Identity System"
     },
     {
       "id": 189,
@@ -5331,7 +5527,9 @@
       "hue": "#7C8B3A",
       "icon": "📜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Warehouse Receipt System"
     },
     {
       "id": 194,
@@ -5425,7 +5623,9 @@
       "hue": "#A0522D",
       "icon": "🔬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Technology Absorption Laboratory"
     },
     {
       "id": 202,
@@ -5471,7 +5671,9 @@
       "hue": "#A0522D",
       "icon": "⚡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+      "section": "Industrial Energy Audit Program"
     },
     {
       "id": 206,
@@ -5505,7 +5707,9 @@
       "hue": "#A0522D",
       "icon": "✅",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Supplier Capability Certification"
     },
     {
       "id": 209,
@@ -5539,7 +5743,9 @@
       "hue": "#6E6A8A",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Joint Public–Industry Policy Institute"
     },
     {
       "id": 212,
@@ -5597,7 +5803,9 @@
       "hue": "#B8860B",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Co-Investment Fund"
     },
     {
       "id": 217,
@@ -5631,7 +5839,9 @@
       "hue": "#B8860B",
       "icon": "🎯",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Project Fund"
     },
     {
       "id": 220,
@@ -5665,7 +5875,9 @@
       "hue": "#B8860B",
       "icon": "🪆",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Fund-of-Funds"
     },
     {
       "id": 223,
@@ -5675,7 +5887,9 @@
       "hue": "#B8860B",
       "icon": "🏙️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Municipal Guidance Fund"
     },
     {
       "id": 224,
@@ -5685,7 +5899,9 @@
       "hue": "#B8860B",
       "icon": "🔬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Sector-Specific Fund-of-Funds"
     },
     {
       "id": 225,
@@ -5695,7 +5911,9 @@
       "hue": "#B8860B",
       "icon": "🧭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Government Guidance Fund"
     },
     {
       "id": 226,
@@ -5705,7 +5923,9 @@
       "hue": "#B8860B",
       "icon": "🧩",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Public–Private Co-Investment Fund"
     },
     {
       "id": 227,
@@ -5715,7 +5935,9 @@
       "hue": "#B8860B",
       "icon": "🌱",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Cluster Mother Fund"
     },
     {
       "id": 228,
@@ -5749,7 +5971,9 @@
       "hue": "#C9956C",
       "icon": "💵",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Production Subsidy"
     },
     {
       "id": 231,
@@ -5795,7 +6019,9 @@
       "hue": "#C9956C",
       "icon": "📋",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Set-Aside Program"
     },
     {
       "id": 235,
@@ -5889,7 +6115,9 @@
       "hue": "#6E6A8A",
       "icon": "🧪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Additionality Testing"
     },
     {
       "id": 243,
@@ -5899,7 +6127,9 @@
       "hue": "#6E6A8A",
       "icon": "📐",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/evaluation/monitoring-and-evaluation.md",
+      "section": "Cost per Outcome"
     },
     {
       "id": 244,
@@ -5933,7 +6163,9 @@
       "hue": "#4E7A8C",
       "icon": "🏅",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Prize Questions"
     },
     {
       "id": 247,
@@ -5943,7 +6175,9 @@
       "hue": "#4E7A8C",
       "icon": "🔭",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Tech-Scouting Mission"
     },
     {
       "id": 248,
@@ -5953,7 +6187,9 @@
       "hue": "#4E7A8C",
       "icon": "🗺️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Scenario-Planning Workshop"
     },
     {
       "id": 249,
@@ -5963,7 +6199,9 @@
       "hue": "#4E7A8C",
       "icon": "💡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Hub"
     },
     {
       "id": 250,
@@ -5973,7 +6211,9 @@
       "hue": "#4E7A8C",
       "icon": "🌱",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Startup Ecosystem"
     },
     {
       "id": 251,
@@ -5983,7 +6223,9 @@
       "hue": "#4E7A8C",
       "icon": "🔬",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Applied Research Institute"
     },
     {
       "id": 252,
@@ -5993,7 +6235,9 @@
       "hue": "#4E7A8C",
       "icon": "🧪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Research and Technology Organization"
     },
     {
       "id": 253,
@@ -6003,7 +6247,9 @@
       "hue": "#4E7A8C",
       "icon": "🏛️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "National Innovation Agency"
     },
     {
       "id": 254,
@@ -6013,7 +6259,9 @@
       "hue": "#4E7A8C",
       "icon": "🏢",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "SME Development Agency"
     },
     {
       "id": 255,
@@ -6023,7 +6271,9 @@
       "hue": "#4E7A8C",
       "icon": "🚀",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Technology Commercialization Agency"
     },
     {
       "id": 256,
@@ -6033,7 +6283,9 @@
       "hue": "#4E7A8C",
       "icon": "🎯",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Advanced Research Projects Agency"
     },
     {
       "id": 257,
@@ -6043,7 +6295,9 @@
       "hue": "#4E7A8C",
       "icon": "⚡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Disruptive Innovation Agency"
     },
     {
       "id": 258,
@@ -6053,7 +6307,9 @@
       "hue": "#4E7A8C",
       "icon": "🧫",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Corporate Research Laboratory"
     },
     {
       "id": 259,
@@ -6063,7 +6319,9 @@
       "hue": "#4E7A8C",
       "icon": "🛰️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "National Technology Mission"
     },
     {
       "id": 260,
@@ -6073,7 +6331,9 @@
       "hue": "#4E7A8C",
       "icon": "🗄️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Research Data Repository"
     },
     {
       "id": 261,
@@ -6083,7 +6343,9 @@
       "hue": "#6B8CAA",
       "icon": "🌾",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Agricultural Innovation Program"
     },
     {
       "id": 262,
@@ -6105,7 +6367,9 @@
       "hue": "#6B8CAA",
       "icon": "💻",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Digital Innovation Centre"
     },
     {
       "id": 264,
@@ -6127,7 +6391,9 @@
       "hue": "#6B8CAA",
       "icon": "📜",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Small Business Innovation Research Program"
     },
     {
       "id": 266,
@@ -6161,7 +6427,9 @@
       "hue": "#B8860B",
       "icon": "🎲",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "High-Risk Research Program"
     },
     {
       "id": 269,
@@ -6171,7 +6439,9 @@
       "hue": "#B8860B",
       "icon": "💰",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Fund"
     },
     {
       "id": 270,
@@ -6181,7 +6451,9 @@
       "hue": "#B8860B",
       "icon": "🚪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Stage-Gate Funding"
     },
     {
       "id": 271,
@@ -6191,7 +6463,9 @@
       "hue": "#B8860B",
       "icon": "🎯",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Mission-Oriented Grant"
     },
     {
       "id": 272,
@@ -6201,7 +6475,9 @@
       "hue": "#B8860B",
       "icon": "🛒",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Pre-Commercial Procurement"
     },
     {
       "id": 273,
@@ -6211,7 +6487,9 @@
       "hue": "#7BA388",
       "icon": "🛍️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Lead Customer Program"
     },
     {
       "id": 274,
@@ -6221,7 +6499,9 @@
       "hue": "#7BA388",
       "icon": "⚖️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "IP Brokerage Platform"
     },
     {
       "id": 275,
@@ -6231,7 +6511,9 @@
       "hue": "#7BA388",
       "icon": "📄",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Joint Development Agreement"
     },
     {
       "id": 276,
@@ -6241,7 +6523,9 @@
       "hue": "#7BA388",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Precompetitive Research Consortium"
     },
     {
       "id": 277,
@@ -6263,7 +6547,9 @@
       "hue": "#6E6A8A",
       "icon": "🔧",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "State-Owned Enterprise Reform Program"
     },
     {
       "id": 279,
@@ -6273,7 +6559,9 @@
       "hue": "#6E6A8A",
       "icon": "🗺️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "National Development Plan"
     },
     {
       "id": 280,
@@ -6283,7 +6571,9 @@
       "hue": "#6E6A8A",
       "icon": "🛡️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Defence Offset Program"
     },
     {
       "id": 281,
@@ -6329,7 +6619,9 @@
       "hue": "#8A6E4B",
       "icon": "⚗️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "High-Throughput Experimentation Facility"
     },
     {
       "id": 285,
@@ -6339,7 +6631,9 @@
       "hue": "#8A6E4B",
       "icon": "🗺️",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Regional Development Agency"
     },
     {
       "id": 286,
@@ -6400,7 +6694,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Technology Transfer Subsidy"
     },
     {
       "id": 290,
@@ -6415,7 +6711,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "STEM Education Program"
     },
     {
       "id": 291,
@@ -6430,7 +6728,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Master Artisan Program"
     },
     {
       "id": 292,
@@ -6445,7 +6745,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "IP Licensing Reform"
     },
     {
       "id": 293,
@@ -6460,7 +6762,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Technology Transfer Requirement"
     },
     {
       "id": 294,
@@ -6475,7 +6779,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Local Content Requirement"
     },
     {
       "id": 295,
@@ -6490,7 +6796,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Point System"
     },
     {
       "id": 296,
@@ -6539,7 +6847,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Lead Agency Designation"
     },
     {
       "id": 299,
@@ -6656,7 +6966,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Leapfrogging Program"
     },
     {
       "id": 306,
@@ -6671,7 +6983,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Supply–Demand Matching Laboratory"
     },
     {
       "id": 307,
@@ -6720,7 +7034,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/education/skills-and-placements.md",
+      "section": "Workforce Services Support Program"
     },
     {
       "id": 310,
@@ -6786,7 +7102,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Grant"
     },
     {
       "id": 314,
@@ -6801,7 +7119,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Business Excellence Award"
     },
     {
       "id": 315,
@@ -6816,7 +7136,9 @@
           "label": "Tecno Productive Policy Toolbox",
           "url": "/view.html?p=notes/social/collective/governance/action/instrument/tecno-productive-policy-toolbox.md"
         }
-      ]
+      ],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Enterprise Registry"
     },
     {
       "id": 316,
@@ -6860,7 +7182,9 @@
       "hue": "#6E6A8A",
       "icon": "🤝",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/institutional/regulation-and-governance.md",
+      "section": "Public-Private Partnership Program"
     },
     {
       "id": 319,
@@ -6870,7 +7194,9 @@
       "hue": "#4E7A8C",
       "icon": "🎓",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Industry–Academia Collaboration Program"
     },
     {
       "id": 320,
@@ -6880,7 +7206,9 @@
       "hue": "#6B8CAA",
       "icon": "🔀",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Cross-Sector Collaboration Program"
     },
     {
       "id": 321,
@@ -6890,7 +7218,9 @@
       "hue": "#6B8CAA",
       "icon": "🌍",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "International Research Collaboration Program"
     },
     {
       "id": 322,
@@ -6900,7 +7230,9 @@
       "hue": "#4E7A8C",
       "icon": "🧪",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/innovation-funding.md",
+      "section": "Innovation Consortium"
     },
     {
       "id": 323,
@@ -6910,7 +7242,9 @@
       "hue": "#B8860B",
       "icon": "📡",
       "caseStudies": [],
-      "references": []
+      "references": [],
+      "note": "social/collective/governance/action/instrument/research/technology-infrastructure.md",
+      "section": "Supply Chain Information Platform"
     }
   ],
   "relationships": [
