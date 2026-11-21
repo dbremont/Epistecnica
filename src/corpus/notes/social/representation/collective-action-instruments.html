@@ -304,7 +304,6 @@ table.cmp td.val .chips{margin-top:.2rem}
             '<div><div class="detail-name">' + esc(i.name) + '</div></div></div>' +
             '<p class="detail-summary">' + esc(i.description || "") + '</p></div>';
         html += '<div class="detail-group"><h3>Mechanism</h3><p>' + esc(i.mechanism || "—") + '</p></div>';
-        html += '<div class="detail-group"><h3>References</h3>' + refList(i.references, 'No references recorded for this instrument.') + '</div>';
         var actors = {}, outcomes = [], impls = [];
         rs.forEach(function (r) {
             (r.actors || []).forEach(function (a) { actors[a] = true; });
@@ -321,6 +320,7 @@ table.cmp td.val .chips{margin-top:.2rem}
                 '<span class="path">' + esc(p ? pathOf(p) : "") + '</span>' +
                 '<span class="rel">' + esc(r.role) + " · " + r.strength + "/5 · " + esc(r.name) + '</span></a>';
         }).join("") : '<p>No problem recorded.</p>') + '</div></div>';
+        html += '<div class="detail-group"><h3>References</h3>' + refList(i.references, 'No references recorded for this instrument.') + '</div>';
         $("#detailBody").innerHTML = html;
     }
 
