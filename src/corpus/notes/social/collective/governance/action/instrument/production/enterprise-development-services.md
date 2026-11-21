@@ -358,6 +358,26 @@ tags: [note, social]
 **Atlas.** [Firm R&D Capacity Program · #288](/corpus/notes/social/representation/collective-action-instruments.html#instrument/288)
 
 
+## Firm Merging
+
+> Combines two or more firms into one entity to reach minimum viable scale, consolidate capacity or create a larger competitor.
+
+**Mechanism.** Owners exchange or combine equity through merger or acquisition; legal, financial and regulatory work clears the transaction.
+
+**Problems addressed.** [Weak Firm Formation and Growth](/corpus/notes/social/representation/collective-action-atlas.html?v=213&sel=1)
+
+**Atlas.** [Firm Merging · #330](/corpus/notes/social/representation/collective-action-instruments.html#instrument/330)
+
+## Firm Defusion
+
+> Assisted exit for a firm that cannot reach viable size or state: an orderly death process that winds it down, settles obligations and releases assets, workers and capabilities when rescue or restructuring is not viable.
+
+**Mechanism.** A public exit facility, insolvency practitioner or restructuring body guides the firm through liquidation, asset transfer and worker transition, offering help with the death rather than forcing survival.
+
+**Problems addressed.** [Assets Trapped in Unviable Firms](/corpus/notes/social/representation/collective-action-atlas.html?v=237&sel=1)
+
+**Atlas.** [Firm Defusion · #331](/corpus/notes/social/representation/collective-action-instruments.html#instrument/331)
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "A policy problem-instrument map derived from Ohno's Learning to Industrialize and grounded in the public-action problem shelf. Eighteen root domains, their systems and concrete problems, and the instruments that answer them.",
-    "version": 16
+    "version": 17
   },
   "problems": [
     {
@@ -7945,6 +7945,34 @@
       "noteTitle": "Sectoral Investment Organizations",
       "section": "Sectoral Universal Investment Organization",
       "regime": "public"
+    },
+    {
+      "id": 330,
+      "name": "Firm Merging",
+      "description": "Combines two or more firms into one entity to reach minimum viable scale, consolidate capacity or create a larger competitor.",
+      "mechanism": "Owners exchange or combine equity through merger or acquisition; legal, financial and regulatory work clears the transaction.",
+      "hue": "#4682B4",
+      "icon": "🔀",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "noteTitle": "Enterprise Development Services",
+      "section": "Firm Merging",
+      "regime": "private"
+    },
+    {
+      "id": 331,
+      "name": "Firm Defusion",
+      "description": "Assisted exit for a firm that cannot reach viable size or state: an orderly death process that winds it down, settles obligations and releases assets, workers and capabilities when rescue or restructuring is not viable.",
+      "mechanism": "A public exit facility, insolvency practitioner or restructuring body guides the firm through liquidation, asset transfer and worker transition, offering help with the death rather than forcing survival.",
+      "hue": "#CD5C5C",
+      "icon": "⚰️",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/action/instrument/production/enterprise-development-services.md",
+      "noteTitle": "Enterprise Development Services",
+      "section": "Firm Defusion",
+      "regime": "public"
     }
   ],
   "relationships": [
@@ -9915,6 +9943,36 @@
       ],
       "outcome": "Productive urban development",
       "implementation": "Land assembly, transport coordination and metropolitan governance."
+    },
+    {
+      "problem": 213,
+      "instrument": 330,
+      "role": "primary",
+      "strength": 4,
+      "name": "Combines sub-scale firms into viable entities.",
+      "conditions": [
+        "Owners willing to combine",
+        "Legal and financing framework"
+      ],
+      "functions": [
+        "Reaching minimum viable scale",
+        "Consolidating capacity"
+      ]
+    },
+    {
+      "problem": 237,
+      "instrument": 331,
+      "role": "primary",
+      "strength": 4,
+      "name": "Provides an orderly exit for firms with no viable alternative.",
+      "conditions": [
+        "No viable restructuring path",
+        "Exit assistance capacity"
+      ],
+      "functions": [
+        "Releasing trapped assets",
+        "Transitioning workers"
+      ]
     }
   ],
   "references": [
