@@ -231,7 +231,7 @@ table.cmp td.val .chips{margin-top:.2rem}
         if (i.note) {
             var anchor = i.section ? '#sec-' + i.section.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : '';
             refs.unshift({
-                label: 'Corpus note' + (i.section ? ' — ' + i.section : ''),
+                label: 'Corpus - ' + (i.noteTitle || i.note.split('/').pop().replace(/\.md$/, '').replace(/-/g, ' ')),
                 url: '/view.html?p=notes/' + i.note + anchor
             });
         }

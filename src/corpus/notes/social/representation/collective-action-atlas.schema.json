@@ -153,6 +153,10 @@
      "type": "string",
      "description": "Corpus-relative path of the note (or family note) that covers this instrument."
     },
+    "noteTitle": {
+     "type": "string",
+     "description": "Title of the covering corpus note."
+    },
     "section": {
      "type": "string",
      "description": "Heading of the section inside note that covers this instrument; empty when the note itself is the cover."
@@ -166,7 +170,8 @@
     "hue",
     "icon",
     "caseStudies",
-    "note"
+    "note",
+    "noteTitle"
    ],
    "additionalProperties": false
   },

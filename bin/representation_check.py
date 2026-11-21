@@ -139,9 +139,16 @@ def check_instrument_coverage() -> tuple[int, int]:
                 f"collective-action-atlas: instrument {iid!r} names missing note {note!r}"
             )
             continue
+        text = path.read_text(encoding="utf-8")
+        title = re.search(r"^#\s+(.+)$", text, re.M)
+        title = title.group(1).strip() if title else ""
+        if instrument.get("noteTitle") != title:
+            errors.append(
+                f"collective-action-atlas: instrument {iid!r} names note title "
+                f"{instrument.get('noteTitle')!r}, but {note!r} is titled {title!r}"
+            )
         section = instrument.get("section")
         if section:
-            text = path.read_text(encoding="utf-8")
             if not re.search(r"^#{2,4}\s+" + re.escape(section) + r"\s*$", text, re.M):
                 errors.append(
                     f"collective-action-atlas: instrument {iid!r} names section {section!r} "
