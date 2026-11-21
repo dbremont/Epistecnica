@@ -70,8 +70,6 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .detail-group li::before{content:"";position:absolute;left:.15rem;top:.6rem;width:.3rem;height:.3rem;border-radius:50%;background:var(--text-ghost)}
 .ref-link{color:var(--accent-gold);text-decoration:none;border-bottom:1px solid var(--border-subtle)}
 .ref-link:hover{border-bottom-color:var(--accent-gold)}
-.detail-note{font-size:.74rem;margin:.1rem 0 0}
-.detail-note a{color:var(--accent-copper);text-decoration:none;border-bottom:1px solid var(--border-subtle)}
 .sources{margin-top:1.2rem}
 .sources summary{cursor:pointer;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);list-style:none}
 .sources summary::-webkit-details-marker{display:none}
@@ -228,6 +226,18 @@ table.cmp td.val .chips{margin-top:.2rem}
     }
     function complete(ins) { var rs = relsFor(ins.id); return rs.length && rs.every(function (r) { return r.outcome && r.implementation; }); }
 
+    function instrumentRefs(i) {
+        var refs = (i.references || []).slice();
+        if (i.note) {
+            var anchor = i.section ? '#sec-' + i.section.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : '';
+            refs.unshift({
+                label: 'Corpus note' + (i.section ? ' — ' + i.section : ''),
+                url: '/view.html?p=notes/' + i.note + anchor
+            });
+        }
+        return refs;
+    }
+
     function refList(refs, empty) {
         if (!refs || !refs.length) return '<p>' + esc(empty) + '</p>';
         return '<ul>' + refs.map(function (r) {
@@ -305,11 +315,6 @@ table.cmp td.val .chips{margin-top:.2rem}
         var html = '<div class="detail-header"><div class="top"><span class="icontile" style="background:' + esc(i.hue || "#666") + ';width:2rem;height:2rem;font-size:1rem">' + esc(i.icon || "?") + '</span>' +
             '<div><div class="detail-name">' + esc(i.name) + '</div></div></div>' +
             '<p class="detail-summary">' + esc(i.description || "") + '</p></div>';
-        if (i.note) {
-            var anchor = i.section ? '#sec-' + i.section.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : '';
-            html += '<p class="detail-note"><a href="/view.html?p=notes/' + esc(i.note) + anchor + '">Corpus note →' +
-                (i.section ? ' ' + esc(i.section) : '') + '</a></p>';
-        }
         html += '<div class="detail-group"><h3>Mechanism</h3><p>' + esc(i.mechanism || "—") + '</p></div>';
         var actors = {}, outcomes = [], impls = [];
         rs.forEach(function (r) {
@@ -327,7 +332,7 @@ table.cmp td.val .chips{margin-top:.2rem}
                 '<span class="path">' + esc(p ? pathOf(p) : "") + '</span>' +
                 '<span class="rel">' + esc(r.role) + " · " + r.strength + "/5 · " + esc(r.name) + '</span></a>';
         }).join("") : '<p>No problem recorded.</p>') + '</div></div>';
-        html += '<div class="detail-group"><h3>References</h3>' + refList(i.references, 'No references recorded for this instrument.') + '</div>';
+        html += '<div class="detail-group"><h3>References</h3>' + refList(instrumentRefs(i), 'No references recorded for this instrument.') + '</div>';
         $("#detailBody").innerHTML = html;
     }
 
