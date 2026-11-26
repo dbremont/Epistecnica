@@ -2,11 +2,9 @@
 tags: [note, discovery]
 ---
 
-# Mapping
-
+# Network Mapping
 
 > How to **map a network**? How to list all **devices in the networks**?
-> 
 
 ## Formulation
 

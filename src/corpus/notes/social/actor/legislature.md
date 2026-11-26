@@ -87,4 +87,5 @@ The type is also not uniform in structure: a **unicameral** and a **bicameral** 
 - [Rule](/view.html?p=notes/social/dynamic/action/guidance/rule.md) (the normative form a statute carries)
 - [Charter](/view.html?p=notes/social/dynamic/action/organization/charter.md) (the instrument through which a legislature's own warrant is conferred)
 - [Social Role](/view.html?p=notes/social/synontic/role.md) (the representative, presiding officer, and member roles)
+- [Representative](/view.html?p=notes/social/collective/governance/actor/representative.md) (the representative figures and their administrative loads)
 - [Board](/view.html?p=notes/social/actor/board.md) (the collegial-body contrast: governance of an organization, not rule-making for a polity)

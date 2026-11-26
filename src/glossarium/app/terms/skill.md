@@ -9,6 +9,6 @@ Skill is the human counterpart of technical competence: competence names the cap
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Skill (note)](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/skill.md)
+- [Skill (note)](/view.html?p=notes/nature/life/organism/human/cognitive/skill.md)
 - [Technical Competence](/glossarium/?t=technical-competence)
 - [Craft](/glossarium/?t=craft)

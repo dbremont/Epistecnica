@@ -1,54 +1,69 @@
 ---
-tags: [note, social, unfinished]
+tags: [note, social, economics, feedback, cybernetics]
 ---
+
 # Feedback
 
-> **Feedback** can be thought of as a type of signal in economics and other fields. In complex systems, feedback is a signal that conveys information about the impact of an action or decision on the system as a whole. Feedback can be positive or negative, depending on whether the impact of an action or decision amplifies or dampens the behavior of the system.
->
+> **Feedback** is the signal that carries the effect of an action back to the actor — the information that an action had a consequence. It can be positive (amplifying) or negative (correcting). Feedback is the signal; the [feedback loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) is the circuit that carries it.
 
-> In **economics**, feedback is an important signal that helps to regulate the behavior of economic actors. For example, if a firm raises its prices, it may receive feedback in the form of reduced demand from consumers, which can lead the firm to lower its prices again. Similarly, if a government implements a new policy, it may receive feedback in the form of changes in economic indicators like inflation or employment, which can help to refine the policy over time.
->
+> In **economics**, feedback is the signal that regulates the behaviour of economic actors. A firm that raises its price meets reduced demand and lowers it again; a government that changes policy reads the movement in inflation or employment and refines the policy. In complex systems, feedback is what makes an action and its consequence a single object rather than two events.
 
-- Feedback:  Less demand; less production, less demand.
-- How to manage this feedback loops?
-- How to keep the complex economic systems in steady path?
-- …
+## Signals
 
-| **Category** | **Signal System/Feedback Mechanism** | **Description** | **Implications** |
-| --- | --- | --- | --- |
-| **Signal Systems** | **Prices** | Communicate information about the relative scarcity of goods and services and consumer willingness to pay. | Higher prices indicate higher demand or lower supply, while lower prices indicate lower demand or higher supply. |
-|  | **Interest Rates** | Communicate information about the availability of credit and the demand for funds. | Higher interest rates indicate higher demand for funds or lower supply, while lower interest rates indicate lower demand for funds or higher supply. |
-|  | **Stock Prices** | Communicate information about a company's financial health and prospects. | Higher stock prices indicate investor optimism about future earnings potential, while lower stock prices indicate the opposite. |
-|  | **Wages** | Communicate information about the demand for labor and the scarcity of specific skills. | Higher wages indicate higher demand for specific skills or lower supply, while lower wages indicate lower demand or higher supply. |
-|  | **Advertising** | Communicates information about the quality and attributes of a product or service. | Effective advertising can differentiate a product from its competitors, build brand recognition, and increase demand. |
-| **Feedback Mechanisms** | **Increasing Returns** | Economic processes where the rate of return increases as the quantity produced increases. | This leads to economies of scale, where larger production volumes reduce the average cost per unit. |
-|  | **Diminishing Returns** | Economic principle where the rate of return decreases as more input is added to production. | Results in reduced efficiency and increased costs when too many resources are allocated to a single production factor. |
-|  | **Profit Mechanism** | Firms adjust production and pricing decisions based on profitability. | High profits incentivize increased production and higher prices, while low profits incentivize decreased output and lower prices. |
-|  | **Market Feedback** | The behavior of other market actors influences economic decisions. | Positive consumer feedback can increase demand and higher prices for popular products. |
-|  | **Policy Feedback** | Evaluates the impact of economic policies and adjusts them accordingly. | Feedback on policy effectiveness can lead to adjustments, such as modifying a policy to reduce income inequality based on its initial impact assessment. |
+| Signal | What it communicates | Reading |
+| --- | --- | --- |
+| **Prices** | Relative scarcity and willingness to pay | Higher price: more demand or less supply |
+| **Interest rates** | Availability of credit and demand for funds | Higher rate: more demand for funds or less supply |
+| **Stock prices** | Expectations about a firm's prospects | Higher price: optimism about future earnings |
+| **Wages** | Demand for labour and scarcity of skills | Higher wage: more demand for a skill or less supply |
+| **Advertising** | Quality and attributes of a product | Effective advertising differentiates and builds demand |
 
+## Feedback mechanisms
 
-## Positive Feedback
+| Mechanism | Description | Implication |
+| --- | --- | --- |
+| **Increasing returns** | The rate of return rises with the quantity produced | Economies of scale; winner-takes-most |
+| **Diminishing returns** | The rate of return falls as more input is added | Over-allocation of a factor raises unit cost |
+| **Profit mechanism** | Firms adjust output and price on profitability | High profit invites entry and expansion; low profit invites exit |
+| **Market feedback** | Behaviour of other actors informs the decision | Popularity raises demand and price — or invites imitation |
+| **Policy feedback** | Evaluation of a policy adjusts the next iteration | A policy can be refined — or locked in by its own beneficiaries |
 
-> **Positive feedback is** a self-reinforcing mechanism that amplifies or accelerates a process. In the economy, **positive feedback** can lead to both positive and negative outcomes.
-> 
-- **Network effects**: The value of a product or service increases as more people use it, leading to a positive feedback loop. For example, social media platforms become more valuable as more users join, leading to more content, engagement, and network effects.
-- **Economies of scale**: As a company produces more units of a product, it can spread fixed costs over a larger number of units, leading to lower per-unit costs and increased profitability.
-- **Innovation**: As companies invest in research and development, they can develop new products or improve existing ones, leading to increased market share, profits, and growth.
-- **Investment**: As investors see positive returns on their investments, they may be more likely to invest in similar opportunities, leading to more investment and increased economic activity.
-- **Consumer confidence**: As consumers become more confident in the economy and their financial situation, they may increase their spending, leading to increased demand and economic growth.
-- **Learning effects**: As workers become more experienced and efficient, they can produce more units in less time and with fewer errors, leading to cost savings and increased profitability.
-- **Investment Feedback**: When a company invests in new technology or expands its operations, it can lead to increased profits and revenues, which can then be reinvested to further expand the business, leading to a reinforcing cycle of investment and growth.
-- **Human Capital Feedback**: When employees gain new skills and knowledge, they become more productive, which can lead to increased wages and better job opportunities, which in turn can incentivize more people to acquire new skills, leading to a reinforcing cycle of human capital development and economic growth.
-- **Credit Feedback**: When lending is easy and interest rates are low, it can lead to increased borrowing and spending, which can stimulate economic activity and further lower interest rates, leading to a reinforcing cycle of credit expansion and economic growth.
-- **Economic growth**: As an economy grows, it can generate positive spillover effects, such as increased investment, improved infrastructure, and higher productivity, which can lead to further growth.
-- **Innovation**: As companies invest in new technologies and processes, they can create new products and services that generate further demand and growth.
-- **Financial leverage**: As companies borrow money to invest in new projects or expand operations, they can generate higher profits, which can lead to further borrowing and investment.
+## Positive feedback
 
-## Negative Feedback
+A **positive feedback** loop amplifies: the output reinforces the input. In the economy it can be benign or catastrophic, and the same structure produces both.
 
-> ...
+- **Network effects** — the product becomes more valuable as more people use it.
+- **Economies of scale** — larger output lowers unit cost, which permits larger output.
+- **Learning and human capital** — skill raises productivity, which funds more skill.
+- **Investment and credit feedback** — returns invite investment, investment raises returns, and cheap credit reinforces the cycle.
+- **Consumer confidence and growth** — spending raises income, income raises spending.
+- **Financial leverage** — profit permits borrowing, borrowing permits investment, investment raises profit.
+
+The same loop, in reverse, is a bank run, a currency collapse or a panic: positive feedback is a direction, not a value judgement.
+
+## Negative feedback
+
+A **negative feedback** loop corrects: the output moves away from the reference and the loop pushes it back. A thermostat, a governor, a firm cutting price when demand falls, a central bank reacting to inflation. It is the mechanism of stability — and, when it corrects every deviation, the mechanism of stagnation.
+
+Homeostasis is the biological form: body temperature, blood glucose, and the organisational equivalents — a culture that corrects deviations before they become visible, or a bureaucracy that corrects them before they become learning.
+
+## Feedback loops
+
+All complex systems carry both signs at once: A causes B, B influences A, and higher-order effects follow from the continual movement of the loop. A homeostatic system brings A back into line through an opposite change in B; a **runaway feedback loop** makes the output its own catalyst, as in autocatalysis.
+
+Three idioms model the loop:
+
+- **Control theory** — sensor, controller, actuator, plant; gain, phase, stability. See [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) and [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md).
+- **System dynamics** — stocks and flows with delays; the idiom for policy resistance and overshoot.
+- **Agent-based modelling** — agents responding to local signals; the idiom for heterogeneity and emergence.
+
+The structural companion to this note is [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md): the circuit, its gain and delay, and the way an incentive system runs the loop through a measure that the agent can game.
 
 ## References
 
-- ...
+- [Feedback — Wikipedia](https://en.wikipedia.org/wiki/Feedback)
+- Cinquin, O., & Demongeot, J. (2002). Positive and negative feedback: Striking a balance between necessary antagonists. *Journal of Theoretical Biology*, 216(2), 229–241.
+- Mitrophanov, A. Y., & Groisman, E. A. (2008). Positive feedback in cellular control systems. *BioEssays*, 30(6), 542–555.
+- Sterman, J. D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. Irwin/McGraw-Hill.
+- [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) — the structure this note gives a vocabulary to
+- [Incentive](/view.html?p=notes/epistemica/mechanism/incentive.md) — the action → feedback pair in an organisation

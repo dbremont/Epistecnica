@@ -1,13 +1,154 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # Netherlands
 
-> ...
+> This profile records Netherlands as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
 
-Here's a detailed table summarizing key periods and developments in the economic history of the Netherlands:
+**What is this collective?** The profile records Netherlands as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Netherlands | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Ministry of Finance (Ministerie van Financiën), De Nederlandsche Bank (DNB), Netherlands Bureau for Economic Policy Analysis (CPB), Statistics Netherlands (CBS), Netherlands Authority for the Financial Markets (AFM), and 8 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Finance (Ministerie van Financiën) | Ministry | Role: Oversees fiscal policy, budgeting, taxation, and public finances. | Established: 1798; Leader: Sigrid Kaag; Parent: Government of the Netherlands |
+| De Nederlandsche Bank (DNB) | Bank | Role: Central bank responsible for monetary policy, financial stability, and issuing currency. | Established: 1814; Leader: Klaas Knot; Parent: Independent institution |
+| Netherlands Bureau for Economic Policy Analysis (CPB) | Public Agency | Role: Provides economic analysis and forecasts, advises on economic policy. | Established: 1945; Leader: Pieter Hasekamp; Parent: Ministry of Economic Affairs and Climate Policy |
+| Statistics Netherlands (CBS) | Public Agency | Role: National statistical agency responsible for collecting and analyzing economic data. | Established: 1899; Leader: Tjark Tjin-A-Tsoi; Parent: Ministry of Economic Affairs and Climate Policy |
+| Netherlands Authority for the Financial Markets (AFM) | Public Agency | Role: Regulates financial markets, ensures fair and transparent market practices. | Established: 2002; Leader: Laura van Geest; Parent: Independent |
+| Netherlands Enterprise Agency (RVO) | Public Agency | Role: Supports businesses, promotes innovation, and facilitates international trade. | Established: 2014; Leader: Rinke Zonneveld; Parent: Ministry of Economic Affairs and Climate Policy |
+| Social and Economic Council (SER) | Council | Role: Advises the government on social and economic policy, fosters consensus between employers and employees. | Established: 1950; Leader: Mariëtte Hamer; Parent: Independent |
+| Invest-NL | Public Agency | Role: Promotes and finances sustainable and innovative projects, supports startups and scale-ups. | Established: 2020; Leader: Wouter Bos; Parent: Independent |
+| Netherlands Foreign Investment Agency (NFIA) | Public Agency | Role: Attracts foreign investment to the Netherlands, supports international businesses in establishing operations. | Established: 1978; Leader: Jeroen Nijland; Parent: Ministry of Economic Affairs and Climate Policy |
+| Dutch Innovation Council (NIRIA) | Council | Role: Promotes innovation and research, advises on technology policy and innovation strategy. | Established: 2004; Leader: Ineke Dezentjé Hamming-Bluemink; Parent: Ministry of Economic Affairs and Climate Policy |
+| Council of State (Raad van State) | Council | Role: Advises on legislation and governance, functions as the highest administrative court. | Established: 1531; Leader: Thom de Graaf; Parent: Government of the Netherlands |
+| Central Planning Bureau (Centraal Planbureau, CPB) | Public Agency | Role: Provides independent economic analysis and policy recommendations. | Established: 1945; Leader: Pieter Hasekamp; Parent: Ministry of Economic Affairs and Climate Policy |
+| Chamber of Commerce (Kamer van Koophandel, KvK) | Public Agency | Role: Supports businesses, manages the business register, and promotes entrepreneurship. | Established: 1921; Leader: Claudia Zuiderwijk; Parent: Independent |
+
+This table provides an overview of significant economic statecraft institutions in the Netherlands, highlighting their establishment dates, leadership, parent organizations, and key roles and functions. These institutions play crucial roles in shaping the Netherlands' economic policies, supporting innovation, and fostering economic growth.
+
+## Production Facet
+
+**What does the collective produce?** The profile records 11 elements — Agriculture and Horticulture, Energy, Manufacturing, Trade and Logistics, Financial Services, and 6 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Agriculture and Horticulture | Industry | Key Characteristics: Advanced agricultural techniques, significant horticulture industry, high productivity; Contribution to GDP: Moderate (~1.6%); Notable Aspects: Known for efficient farming, major exporter of flowers, vegetables, and dairy products |
+| Energy | Industry | Key Characteristics: Natural gas production, renewable energy initiatives, energy trade; Contribution to GDP: Significant (~5%); Notable Aspects: One of the largest natural gas producers in Europe, leading in wind energy development |
+| Manufacturing | Industry | Key Characteristics: High-tech manufacturing, machinery, chemicals, and food processing; Contribution to GDP: Significant (~12%); Notable Aspects: Strong industrial base, home to multinational companies like Philips and DSM |
+| Trade and Logistics | Industry | Key Characteristics: Major international trade hub, advanced logistics infrastructure, port of Rotterdam; Contribution to GDP: Significant (~15%); Notable Aspects: Rotterdam is the largest port in Europe, key gateway for goods entering and leaving Europe |
+| Financial Services | Industry | Key Characteristics: Robust banking, insurance, and pension funds sector; Contribution to GDP: Significant (~7%); Notable Aspects: Amsterdam is a major financial center, strong regulatory environment |
+| Information and Communication Technology (ICT) | Industry | Key Characteristics: Development of software, hardware, and telecommunications services; Contribution to GDP: Growing (~4%); Notable Aspects: Increasing investment in digital infrastructure, strong startup ecosystem |
+| Health and Life Sciences | Industry | Key Characteristics: Advanced medical research, pharmaceuticals, and biotechnology; Contribution to GDP: Growing (~4%); Notable Aspects: Leading in innovative healthcare solutions, strong academic-industry collaboration |
+| Creative Industries | Industry | Key Characteristics: Media, design, fashion, and cultural heritage industries; Contribution to GDP: Moderate (~3%); Notable Aspects: Known for innovative design and media companies, vibrant cultural scene |
+| Tourism | Industry | Key Characteristics: Rich cultural heritage, diverse attractions, significant international tourism; Contribution to GDP: Moderate (~4%); Notable Aspects: Popular destinations include Amsterdam, historical cities, and coastal areas |
+| Construction | Industry | Key Characteristics: Infrastructure development, residential and commercial construction; Contribution to GDP: Moderate (~5%); Notable Aspects: Strong focus on sustainable building practices, urban development projects |
+| Water Management | Industry | Key Characteristics: Expertise in flood control, water purification, and sustainable water solutions; Contribution to GDP: Not directly measured but highly influential; Notable Aspects: Global leader in water management technology, extensive experience in dealing with sea-level rise |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 17 elements — Leiden University, University of Groningen, University of Amsterdam (UvA), Utrecht University, Royal Netherlands Academy of Arts and Sciences (KNAW), and 12 more. The table sets out each with its type and description.
+
+> Here's the table of key Research and Development (R&D) actors in the Netherlands, ordered by their establishment years:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Leiden University | University | Established: 1575; Leader: Annetje Ottow; Parent: Independent; Focus: Multidisciplinary research, particularly strong in humanities and sciences. |
+| University of Groningen | University | Established: 1614; Leader: Jouke de Vries; Parent: Independent; Focus: Multidisciplinary research and education. |
+| University of Amsterdam (UvA) | University | Established: 1632; Leader: Geert ten Dam; Parent: Independent; Focus: Multidisciplinary research across various fields. |
+| Utrecht University | University | Established: 1636; Leader: Anton Pijpers; Parent: Independent; Focus: Multidisciplinary research, strong in life sciences and sustainability. |
+| Royal Netherlands Academy of Arts and Sciences (KNAW) | Research Institute | Established: 1808; Leader: Ineke Sluiter; Parent: Independent; Focus: Promotes scientific and scholarly research, advises on research policy. |
+| Technical University of Delft (TU Delft) | University | Established: 1842; Leader: Tim van der Hagen; Parent: Independent; Focus: Engineering, technology, and applied sciences research. |
+| Wageningen University & Research (WUR) | University | Established: 1918; Leader: Sjoukje Heimovaara; Parent: Independent; Focus: Agricultural sciences, food technology, and environmental sciences. |
+| Radboud University | University | Established: 1923; Leader: Daniël Wigboldus; Parent: Independent; Focus: Multidisciplinary research, with a focus on health and life sciences. |
+| TNO (Netherlands Organisation for Applied Scientific Research) | Research Institute | Established: 1932; Leader: Paul de Krom; Parent: Independent, partly funded by the government; Focus: Applied research and innovation in a wide range of sectors, including health, defense, and energy. |
+| AMOLF (Institute for Atomic and Molecular Physics) | Research Institute | Established: 1949; Leader: Huib Bakker; Parent: Netherlands Organisation for Scientific Research (NWO); Focus: Fundamental and applied research in physics and materials science. |
+| Netherlands Organisation for Scientific Research (NWO) | Research Institute | Established: 1950; Leader: Marcel Levi; Parent: Ministry of Education, Culture, and Science; Focus: Funds and supports scientific research in various disciplines. |
+| Eindhoven University of Technology (TU/e) | University | Established: 1956; Leader: Robert-Jan Smits; Parent: Independent; Focus: Engineering, technology, and applied sciences research. |
+| University of Twente (UT) | University | Established: 1961; Leader: Vinod Subramaniam; Parent: Independent; Focus: Engineering, technology, and social sciences research. |
+| SRON (Netherlands Institute for Space Research) | Research Institute | Established: 1983; Leader: Michael Wise; Parent: Netherlands Organisation for Scientific Research (NWO); Focus: Space and astrophysics research. |
+| Maastricht University | University | Established: 1976; Leader: Rianne Letschert; Parent: Independent; Focus: Multidisciplinary research with a focus on health, economics, and social sciences. |
+| Deltares | Research Institute | Established: 2008; Leader: Kees Nederhoff; Parent: Independent, partly funded by the government; Focus: Applied research in water and subsurface management. |
+| Holland High Tech | Research Institute | — |
+
+This table lists the significant R&D actors in the Netherlands in chronological order based on their establishment years, leadership, parent organizations, and primary research focuses.
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 7 elements — Mercantilist Policies, Reconstruction and Modernization, Industrial Diversification and High-Tech Development, Privatization and Deregulation, Innovation Policy and Knowledge Economy, and 2 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Mercantilist Policies | Policy | Period: **Golden Age (17th Century)**; Implementation Year: 1600s; Key Aspects: Promoted trade, shipping, and colonial expansion; protective tariffs; Impact and Notes: Established the Dutch Republic as a major trading power, expanded colonial reach, wealth accumulation |
+| Reconstruction and Modernization | Policy | Period: **Post-WWII (1945-1960s)**; Implementation Year: 1945-1960s; Key Aspects: Focused on rebuilding infrastructure, modernizing industries, and economic recovery; Impact and Notes: Rapid economic growth, increased industrial production, improved living standards |
+| Industrial Diversification and High-Tech Development | Policy | Period: **1960s-1970s**; Implementation Year: 1960s-1970s; Key Aspects: Encouraged diversification into high-tech industries, R&D investment; Impact and Notes: Growth in high-tech sectors, increased innovation, and international competitiveness |
+| Privatization and Deregulation | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduced state intervention, privatized state-owned enterprises; Impact and Notes: Enhanced efficiency and competitiveness, growth in private sector investment |
+| Innovation Policy and Knowledge Economy | Policy | Period: **1990s**; Implementation Year: 1990s; Key Aspects: Promoted innovation, investment in education and R&D, development of knowledge-intensive industries; Impact and Notes: Strengthened knowledge economy, increased technological advancements, boosted global innovation rankings |
+| Sustainable Development and Green Technology | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Focused on sustainability, renewable energy, and environmental technologies; Impact and Notes: Leadership in sustainability, growth in green technology sector, reduced carbon footprint |
+| Smart Industry and Digitalization | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Emphasis on digital transformation, Industry 4.0, smart manufacturing; Impact and Notes: Enhanced productivity, competitiveness in global markets, leadership in digital innovation |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | Period | Key Events and Developments |
 | --- | --- |
@@ -22,92 +163,7 @@ Here's a detailed table summarizing key periods and developments in the economic
 
 This table provides an overview of significant periods and milestones in the economic history of the Netherlands, highlighting the evolution from a major trading hub in the 16th century to a modern, diversified economy integrated into the European Union.
 
-## Economic Statecraft Institutions
-
-Here's a detailed table summarizing key economic statecraft institutions in the Netherlands, including their establishment dates, leaders, parent organizations, and key roles and functions:
-
-| Institution | Established | Defunct Date | President/Leader | Parent Organization | Key Roles and Functions |
-| --- | --- | --- | --- | --- | --- |
-| **Ministry of Finance (Ministerie van Financiën)** | 1798 | N/A | Sigrid Kaag | Government of the Netherlands | Oversees fiscal policy, budgeting, taxation, and public finances. |
-| **De Nederlandsche Bank (DNB)** | 1814 | N/A | Klaas Knot | Independent institution | Central bank responsible for monetary policy, financial stability, and issuing currency. |
-| **Netherlands Bureau for Economic Policy Analysis (CPB)** | 1945 | N/A | Pieter Hasekamp | Ministry of Economic Affairs and Climate Policy | Provides economic analysis and forecasts, advises on economic policy. |
-| **Statistics Netherlands (CBS)** | 1899 | N/A | Tjark Tjin-A-Tsoi | Ministry of Economic Affairs and Climate Policy | National statistical agency responsible for collecting and analyzing economic data. |
-| **Netherlands Authority for the Financial Markets (AFM)** | 2002 | N/A | Laura van Geest | Independent | Regulates financial markets, ensures fair and transparent market practices. |
-| **Netherlands Enterprise Agency (RVO)** | 2014 | N/A | Rinke Zonneveld | Ministry of Economic Affairs and Climate Policy | Supports businesses, promotes innovation, and facilitates international trade. |
-| **Social and Economic Council (SER)** | 1950 | N/A | Mariëtte Hamer | Independent | Advises the government on social and economic policy, fosters consensus between employers and employees. |
-| **Invest-NL** | 2020 | N/A | Wouter Bos | Independent | Promotes and finances sustainable and innovative projects, supports startups and scale-ups. |
-| **Netherlands Foreign Investment Agency (NFIA)** | 1978 | N/A | Jeroen Nijland | Ministry of Economic Affairs and Climate Policy | Attracts foreign investment to the Netherlands, supports international businesses in establishing operations. |
-| **Dutch Innovation Council (NIRIA)** | 2004 | N/A | Ineke Dezentjé Hamming-Bluemink | Ministry of Economic Affairs and Climate Policy | Promotes innovation and research, advises on technology policy and innovation strategy. |
-| **Council of State (Raad van State)** | 1531 | N/A | Thom de Graaf | Government of the Netherlands | Advises on legislation and governance, functions as the highest administrative court. |
-| **Central Planning Bureau (Centraal Planbureau, CPB)** | 1945 | N/A | Pieter Hasekamp | Ministry of Economic Affairs and Climate Policy | Provides independent economic analysis and policy recommendations. |
-| **Chamber of Commerce (Kamer van Koophandel, KvK)** | 1921 | N/A | Claudia Zuiderwijk | Independent | Supports businesses, manages the business register, and promotes entrepreneurship. |
-
-This table provides an overview of significant economic statecraft institutions in the Netherlands, highlighting their establishment dates, leadership, parent organizations, and key roles and functions. These institutions play crucial roles in shaping the Netherlands' economic policies, supporting innovation, and fostering economic growth.
-
-## R&D Actors
-
-> Here's the table of key Research and Development (R&D) actors in the Netherlands, ordered by their establishment years:
-> 
-
-| Institution | Established | Defunct Date | President/Leader | Parent Organization | Primary Focus Areas |
-| --- | --- | --- | --- | --- | --- |
-| **Leiden University** | 1575 | N/A | Annetje Ottow | Independent | Multidisciplinary research, particularly strong in humanities and sciences. |
-| **University of Groningen** | 1614 | N/A | Jouke de Vries | Independent | Multidisciplinary research and education. |
-| **University of Amsterdam (UvA)** | 1632 | N/A | Geert ten Dam | Independent | Multidisciplinary research across various fields. |
-| **Utrecht University** | 1636 | N/A | Anton Pijpers | Independent | Multidisciplinary research, strong in life sciences and sustainability. |
-| **Royal Netherlands Academy of Arts and Sciences (KNAW)** | 1808 | N/A | Ineke Sluiter | Independent | Promotes scientific and scholarly research, advises on research policy. |
-| **Technical University of Delft (TU Delft)** | 1842 | N/A | Tim van der Hagen | Independent | Engineering, technology, and applied sciences research. |
-| **Wageningen University & Research (WUR)** | 1918 | N/A | Sjoukje Heimovaara | Independent | Agricultural sciences, food technology, and environmental sciences. |
-| **Radboud University** | 1923 | N/A | Daniël Wigboldus | Independent | Multidisciplinary research, with a focus on health and life sciences. |
-| **TNO (Netherlands Organisation for Applied Scientific Research)** | 1932 | N/A | Paul de Krom | Independent, partly funded by the government | Applied research and innovation in a wide range of sectors, including health, defense, and energy. |
-| **AMOLF (Institute for Atomic and Molecular Physics)** | 1949 | N/A | Huib Bakker | Netherlands Organisation for Scientific Research (NWO) | Fundamental and applied research in physics and materials science. |
-| **Netherlands Organisation for Scientific Research (NWO)** | 1950 | N/A | Marcel Levi | Ministry of Education, Culture, and Science | Funds and supports scientific research in various disciplines. |
-|  |  |  |  |  |  |
-| **Eindhoven University of Technology (TU/e)** | 1956 | N/A | Robert-Jan Smits | Independent | Engineering, technology, and applied sciences research. |
-| **University of Twente (UT)** | 1961 | N/A | Vinod Subramaniam | Independent | Engineering, technology, and social sciences research. |
-| **SRON (Netherlands Institute for Space Research)** | 1983 | N/A | Michael Wise | Netherlands Organisation for Scientific Research (NWO) | Space and astrophysics research. |
-| **Maastricht University** | 1976 | N/A | Rianne Letschert | Independent | Multidisciplinary research with a focus on health, economics, and social sciences. |
-| **Deltares** | 2008 | N/A | Kees Nederhoff | Independent, partly funded by the government | Applied research in water and subsurface management. |
-| **Holland High Tech** |  |  |  |  |  |
-
-This table lists the significant R&D actors in the Netherlands in chronological order based on their establishment years, leadership, parent organizations, and primary research focuses.
-
-## Industrial Policy
-
-> Here is a table summarizing key aspects of the Netherlands' industrial policies over time:
-> 
-
-| Period | Policy/Initiative | Implementation Year | Key Aspects | Impact and Notes |
-| --- | --- | --- | --- | --- |
-| **Golden Age (17th Century)** | **Mercantilist Policies** | 1600s | Promoted trade, shipping, and colonial expansion; protective tariffs | Established the Dutch Republic as a major trading power, expanded colonial reach, wealth accumulation |
-| **Post-WWII (1945-1960s)** | **Reconstruction and Modernization** | 1945-1960s | Focused on rebuilding infrastructure, modernizing industries, and economic recovery | Rapid economic growth, increased industrial production, improved living standards |
-| **1960s-1970s** | **Industrial Diversification and High-Tech Development** | 1960s-1970s | Encouraged diversification into high-tech industries, R&D investment | Growth in high-tech sectors, increased innovation, and international competitiveness |
-| **1980s** | **Privatization and Deregulation** | 1980s | Reduced state intervention, privatized state-owned enterprises | Enhanced efficiency and competitiveness, growth in private sector investment |
-| **1990s** | **Innovation Policy and Knowledge Economy** | 1990s | Promoted innovation, investment in education and R&D, development of knowledge-intensive industries | Strengthened knowledge economy, increased technological advancements, boosted global innovation rankings |
-| **2000s** | **Sustainable Development and Green Technology** | 2000s | Focused on sustainability, renewable energy, and environmental technologies | Leadership in sustainability, growth in green technology sector, reduced carbon footprint |
-| **2010s-Present** | **Smart Industry and Digitalization** | 2010s-Present | Emphasis on digital transformation, Industry 4.0, smart manufacturing | Enhanced productivity, competitiveness in global markets, leadership in digital innovation |
-
-## Economic Sectors
-
-Here is a table summarizing vital economic sectors in the Netherlands, including their characteristics and contributions to the economy:
-
-| Economic Sector | Key Characteristics | Contribution to GDP | Notable Aspects |
-| --- | --- | --- | --- |
-| **Agriculture and Horticulture** | Advanced agricultural techniques, significant horticulture industry, high productivity | Moderate (~1.6%) | Known for efficient farming, major exporter of flowers, vegetables, and dairy products |
-| **Energy** | Natural gas production, renewable energy initiatives, energy trade | Significant (~5%) | One of the largest natural gas producers in Europe, leading in wind energy development |
-| **Manufacturing** | High-tech manufacturing, machinery, chemicals, and food processing | Significant (~12%) | Strong industrial base, home to multinational companies like Philips and DSM |
-| **Trade and Logistics** | Major international trade hub, advanced logistics infrastructure, port of Rotterdam | Significant (~15%) | Rotterdam is the largest port in Europe, key gateway for goods entering and leaving Europe |
-| **Financial Services** | Robust banking, insurance, and pension funds sector | Significant (~7%) | Amsterdam is a major financial center, strong regulatory environment |
-| **Information and Communication Technology (ICT)** | Development of software, hardware, and telecommunications services | Growing (~4%) | Increasing investment in digital infrastructure, strong startup ecosystem |
-| **Health and Life Sciences** | Advanced medical research, pharmaceuticals, and biotechnology | Growing (~4%) | Leading in innovative healthcare solutions, strong academic-industry collaboration |
-| **Creative Industries** | Media, design, fashion, and cultural heritage industries | Moderate (~3%) | Known for innovative design and media companies, vibrant cultural scene |
-| **Tourism** | Rich cultural heritage, diverse attractions, significant international tourism | Moderate (~4%) | Popular destinations include Amsterdam, historical cities, and coastal areas |
-| **Construction** | Infrastructure development, residential and commercial construction | Moderate (~5%) | Strong focus on sustainable building practices, urban development projects |
-| **Water Management** | Expertise in flood control, water purification, and sustainable water solutions | Not directly measured but highly influential | Global leader in water management technology, extensive experience in dealing with sea-level rise |
-
-## Economic Statesman
-
-Here's a table summarizing key Dutch economic statecraft strategists and their contributions over time:
+### Economic Statesman
 
 | Period | Strategist/Policy Maker | Role/Position | Key Contributions and Policies | Impact and Notes |
 | --- | --- | --- | --- | --- |

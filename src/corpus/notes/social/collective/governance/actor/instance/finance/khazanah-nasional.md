@@ -23,8 +23,8 @@ It invests as an owner, not as a fund of funds: it takes positions in companies 
 - [State Holding and Investment Company](/view.html?p=notes/social/actor/finance.md) — the finance-actor kind it belongs to.
 - [Federal Holding and Investment Company](/view.html?p=notes/social/collective/governance/actor/instance/finance/federal-holding-and-investment-company.md) — the Belgian counterpart.
 - [Government Pension Fund of Norway](/view.html?p=notes/social/collective/governance/actor/instance/finance/government-pension-fund-of-norway.md) — the resource-revenue sovereign fund.
-- [Investment](/view.html?p=notes/social/collective/governance/action/problem/finance/investment.md) — the allocation decision behind it.
-- [State Finance](/view.html?p=notes/social/collective/governance/action/problem/state/finance/state-finance.md) — the fiscal envelope it draws on.
+- [Investment](/view.html?p=notes/social/collective/governance/domain/finance/investment.md) — the allocation decision behind it.
+- [State Finance](/view.html?p=notes/social/collective/governance/domain/finance/state-finance.md) — the fiscal envelope it draws on.
 
 ## References
 

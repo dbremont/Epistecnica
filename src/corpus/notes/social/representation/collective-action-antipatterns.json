@@ -1,0 +1,3360 @@
+{
+  "meta": {
+    "title": "Atlas of Collective Action Pathology and Antipattern",
+    "description": "A diagnostic atlas in two halves. The antipatterns are causes: recurring, tempting responses to collective-action problems that tend to be ineffective and counterproductive. The pathologies are consequences: the recurring conditions a collective system develops as a result. Each antipattern is linked to the problems it answers, the remedies that refactor it, and the failure modes and cases it produces; each pathology names the antipatterns that produce it and the signs by which it is recognised.",
+    "version": 5,
+    "definition": "An antipattern is a common response to a recurring problem that is usually ineffective and risks being highly counterproductive.",
+    "origin": "The term is adapted from software engineering (Brown et al., 1998). In collective action, the code is the rule-and-role system; the refactoring is institutional redesign.",
+    "pathologyDefinition": "A pathology is the recurring condition a collective system develops as a consequence of an antipattern: the state of the body, as distinct from the response that produced it. It is diagnosed from its signs, traced back to the antipatterns that cause it, and treated by refactoring those causes."
+  },
+  "families": [
+    {
+      "id": "coordination",
+      "name": "Coordination",
+      "definition": "Who decides, who acts and how contributions to a shared outcome are elicited."
+    },
+    {
+      "id": "incentive",
+      "name": "Incentive",
+      "definition": "How behavior is motivated, measured and rewarded, and how rents are distributed."
+    },
+    {
+      "id": "information",
+      "name": "Information",
+      "definition": "How knowledge, evidence, signals and learning flow through the system."
+    },
+    {
+      "id": "organization",
+      "name": "Organization",
+      "definition": "How authority, responsibility and institutions persist, reproduce and drift."
+    },
+    {
+      "id": "temporal",
+      "name": "Temporal",
+      "definition": "How time, sequence, commitment and patience are handled."
+    },
+    {
+      "id": "scale",
+      "name": "Scale & Context",
+      "definition": "How solutions travel across contexts, grow and cope with interdependence."
+    },
+    {
+      "id": "firm-scale",
+      "name": "Firm & Scale",
+      "definition": "The size, viability and consolidation of firms, and the support that keeps them below or above the viability threshold."
+    },
+    {
+      "id": "techno-productive",
+      "name": "Techno-Productive Policy",
+      "definition": "The design and delivery of industrial, technology and innovation policy: instruments, protection, FDI, clusters and absorptive capability."
+    }
+  ],
+  "phases": [
+    {
+      "id": "design",
+      "name": "Design",
+      "definition": "Framing the problem, setting rules, building the coalition and choosing the instrument."
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery",
+      "definition": "Turning a design into an operational plan, capacity and first outputs."
+    },
+    {
+      "id": "operation",
+      "name": "Operation",
+      "definition": "Running the routine, maintaining the system and reproducing capability."
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "definition": "Measuring, learning and correcting course."
+    },
+    {
+      "id": "scale",
+      "name": "Scale",
+      "definition": "Replicating, diffusing or expanding beyond the initial site."
+    }
+  ],
+  "pathologies": [
+    {
+      "id": "drift",
+      "name": "Drift",
+      "definition": "The decision never lands: the programme continues without one, and the absence of a decision becomes the policy.",
+      "signs": [
+        "Meetings recur without a decision record.",
+        "The same question returns under new names.",
+        "Work proceeds on provisional terms that are never confirmed.",
+        "Deadlines pass without a decision having been taken."
+      ],
+      "course": "The provisional arrangement hardens; when the failure comes, no one can point to the decision that produced it.",
+      "antipatternIds": [
+        "design-by-committee",
+        "consensus-veto",
+        "bikeshedding",
+        "buck-passing",
+        "groupthink",
+        "pilotitis"
+      ],
+      "sources": [
+        "tsebelis-2002",
+        "parkinson-1957"
+      ]
+    },
+    {
+      "id": "accountability-void",
+      "name": "Accountability Void",
+      "definition": "Authority over the outcome is spread so widely that no actor can be held responsible for it.",
+      "signs": [
+        "Each participant can name the others' responsibilities but not their own.",
+        "No one signs the decision that matters.",
+        "Failure produces a review of process rather than a finding.",
+        "The body that decides is not the body that answers for the result."
+      ],
+      "course": "Remedies replace the missing owner — more reporting, more review, more coordination — and the diffusion persists.",
+      "antipatternIds": [
+        "design-by-committee",
+        "consensus-veto",
+        "buck-passing",
+        "information-silo",
+        "cost-plus-reimbursement"
+      ],
+      "sources": [
+        "wilson-1989",
+        "jensen-meckling-1976"
+      ]
+    },
+    {
+      "id": "delivery-gap",
+      "name": "Delivery Gap",
+      "definition": "The rule, plan or announcement exists; the change in behaviour that it requires does not.",
+      "signs": [
+        "The policy is cited in documents but not in operating routines.",
+        "Field staff cannot describe what changed for them.",
+        "Outputs are counted where outcomes are claimed.",
+        "The same reform is relaunched under a new name."
+      ],
+      "course": "The gap is bridged on paper by new plans and new indicators, and the organisation learns that the announcement is the deliverable.",
+      "antipatternIds": [
+        "principal-agent-drift",
+        "cargo-cult-adoption",
+        "information-silo",
+        "buck-passing",
+        "reform-by-announcement",
+        "capacity-blind-design",
+        "one-size-fits-all",
+        "instrument-toolbox-fallacy",
+        "innovation-equals-rd-subsidy",
+        "local-content-without-capability",
+        "technology-import-fetishism",
+        "stakeholder-theater"
+      ],
+      "sources": [
+        "pressman-1973",
+        "pritchett-2013"
+      ]
+    },
+    {
+      "id": "fiscal-entrapment",
+      "name": "Fiscal Entrapment",
+      "definition": "A recurring transfer becomes the policy, because ending it costs more politically than funding it indefinitely.",
+      "signs": [
+        "Budget lines carry the programme's name for longer than its purpose.",
+        "Recapitalisation recurs without a new mandate.",
+        "Exit costs are never estimated.",
+        "The beneficiary's survival becomes the justification for the transfer."
+      ],
+      "course": "The transfer crowds out the adjustment it was meant to finance, and the budget becomes the reform.",
+      "antipatternIds": [
+        "principal-agent-drift",
+        "rent-capture",
+        "short-termism",
+        "goal-displacement",
+        "white-elephant",
+        "just-in-time-dogma",
+        "non-viable-firm-support",
+        "size-bracket-fallacy",
+        "soft-budget-constraint",
+        "viability-blind-diagnosis",
+        "consolidation-taboo",
+        "small-is-beautiful",
+        "credit-first-sme-policy",
+        "protection-without-sunset",
+        "investment-incentive-race",
+        "cost-plus-reimbursement"
+      ],
+      "sources": [
+        "alesina-tabellini-1990",
+        "kornai-1986"
+      ]
+    },
+    {
+      "id": "distortion",
+      "name": "Distortion",
+      "definition": "Behaviour and measurement bend toward the indicator rather than the goal the indicator was meant to track.",
+      "signs": [
+        "The metric improves while the outcome does not.",
+        "Managers can explain the score but not the result.",
+        "Data is produced for the reporting line rather than the decision.",
+        "New measures are gamed within one cycle."
+      ],
+      "course": "The organisation optimises the number, then loses the ability to tell whether the goal was met.",
+      "antipatternIds": [
+        "metric-fixation",
+        "perverse-incentive",
+        "false-precision",
+        "goal-displacement",
+        "survival-metric",
+        "viability-blind-diagnosis",
+        "innovation-equals-rd-subsidy",
+        "cost-plus-reimbursement"
+      ],
+      "sources": [
+        "goodhart-1975",
+        "campbell-1979",
+        "muller-2018"
+      ]
+    },
+    {
+      "id": "capability-atrophy",
+      "name": "Capability Atrophy",
+      "definition": "The capability the policy was meant to build is not built, or is lost, while the form of the activity remains.",
+      "signs": [
+        "Engineers cannot modify the licensed process.",
+        "The successor platform has to buy the same technology again.",
+        "Training happens without work to apply it to.",
+        "The organisation keeps the ceremony and loses the skill."
+      ],
+      "course": "Dependence deepens; the next generation of the technology costs as much to import as the first.",
+      "antipatternIds": [
+        "short-termism",
+        "cargo-cult-adoption",
+        "incubator-real-estate",
+        "innovation-equals-rd-subsidy",
+        "protection-without-sunset",
+        "local-content-without-capability",
+        "technology-import-fetishism"
+      ],
+      "sources": [
+        "lall-1992",
+        "bell-pavitt-1993"
+      ]
+    },
+    {
+      "id": "capture",
+      "name": "Capture",
+      "definition": "The rule comes to serve the actor it was meant to regulate, and the incumbent's survival becomes the programme's purpose.",
+      "signs": [
+        "The regulator's staff and the regulated share a career path.",
+        "Eligibility rules fit the incumbent's cost structure.",
+        "Reform proposals are drafted with the beneficiaries.",
+        "Competition is described as a risk to the programme."
+      ],
+      "course": "Entry stops, the transfer persists, and the rule that was to discipline the incumbent now protects it.",
+      "antipatternIds": [
+        "unmanaged-commons",
+        "rent-capture",
+        "iron-law-of-oligarchy",
+        "credit-first-sme-policy",
+        "protection-without-sunset",
+        "investment-incentive-race",
+        "local-content-without-capability"
+      ],
+      "sources": [
+        "krueger-1974",
+        "hellman-2000",
+        "michels-1911"
+      ]
+    },
+    {
+      "id": "sub-scale-lock-in",
+      "name": "Sub-Scale Lock-In",
+      "definition": "The sector settles at a size or structure below viability and cannot consolidate upward.",
+      "signs": [
+        "Firms survive below minimum efficient scale on transfers.",
+        "Consolidation is politically impossible.",
+        "Entry is subsidised but exit is not.",
+        "Productivity gaps persist across the cohort."
+      ],
+      "course": "The sector reproduces its own sub-scale equilibrium: each rescue raises the cost of the consolidation that would end it.",
+      "antipatternIds": [
+        "rent-capture",
+        "non-viable-firm-support",
+        "size-bracket-fallacy",
+        "soft-budget-constraint",
+        "survival-metric",
+        "consolidation-taboo",
+        "small-is-beautiful",
+        "credit-first-sme-policy",
+        "scale-up-fallacy"
+      ],
+      "sources": [
+        "hsieh-olken-2014",
+        "caballero-2008"
+      ]
+    },
+    {
+      "id": "stranded-capital",
+      "name": "Stranded Capital",
+      "definition": "Sunk investment sits without a user, and the loss is carried rather than resolved.",
+      "signs": [
+        "Capacity exists without a customer.",
+        "Maintenance is funded while use is not.",
+        "The asset's book value survives the demand case.",
+        "The site is kept because closing it would certify the loss."
+      ],
+      "course": "The asset absorbs maintenance and political attention, and the loss is paid in instalments.",
+      "antipatternIds": [
+        "white-elephant",
+        "incubator-real-estate",
+        "instrument-toolbox-fallacy",
+        "false-precision"
+      ],
+      "sources": [
+        "flyvbjerg-2014",
+        "easterly-2001"
+      ]
+    },
+    {
+      "id": "exclusion",
+      "name": "Exclusion",
+      "definition": "The costs of the arrangement fall on those who were not party to it.",
+      "signs": [
+        "Benefits are visible in the capital and the costs in the periphery.",
+        "The rule was negotiated among producers only.",
+        "Compensation is promised but not budgeted.",
+        "Those affected learn of the decision after it is made."
+      ],
+      "course": "Consent is withdrawn where it is cheapest to withdraw it, and the programme loses the cooperation it needs to work.",
+      "antipatternIds": [
+        "one-size-fits-all",
+        "non-viable-firm-support",
+        "size-bracket-fallacy",
+        "small-is-beautiful",
+        "investment-incentive-race"
+      ],
+      "sources": [
+        "arnstein-1969",
+        "hirschman-1970"
+      ]
+    },
+    {
+      "id": "fragility",
+      "name": "Fragility",
+      "definition": "The system runs without buffer, so a single failure propagates.",
+      "signs": [
+        "One supplier, one route, one plant.",
+        "Inventory is treated as waste.",
+        "Recovery plans assume the primary system keeps working.",
+        "A local shock becomes a system outage."
+      ],
+      "course": "The first shock that exceeds the buffer arrives, and the system pays the cost of the buffer it saved, with interest.",
+      "antipatternIds": [
+        "bikeshedding",
+        "short-termism",
+        "single-point-of-failure",
+        "just-in-time-dogma"
+      ],
+      "sources": [
+        "sheffi-2005",
+        "oecd-2023"
+      ]
+    },
+    {
+      "id": "legitimacy-deficit",
+      "name": "Legitimacy Deficit",
+      "definition": "The arrangement loses the consent it depends on: people comply less and believe less.",
+      "signs": [
+        "Compliance is formal and minimal.",
+        "Cynicism is expressed before the proposal is read.",
+        "Turnout, uptake or participation falls.",
+        "The programme is defended by procedure rather than result."
+      ],
+      "course": "The next reform starts from lower trust, so it must be enforced rather than argued, which costs more and works less.",
+      "antipatternIds": [
+        "stakeholder-theater",
+        "free-rider-default",
+        "principal-agent-drift",
+        "metric-fixation",
+        "perverse-incentive",
+        "goal-displacement",
+        "iron-law-of-oligarchy",
+        "reform-by-announcement",
+        "white-elephant",
+        "scale-up-fallacy"
+      ],
+      "sources": [
+        "hirschman-1970",
+        "porter-1995"
+      ]
+    },
+    {
+      "id": "learning-failure",
+      "name": "Learning Failure",
+      "definition": "The system cannot update: error is not detected, or is detected and not acted on.",
+      "signs": [
+        "Post-mortems repeat the previous post-mortem.",
+        "Dissenting assessments are absent from the record.",
+        "Success is declared at the pilot.",
+        "The same failure recurs in a new programme."
+      ],
+      "course": "Each cycle costs what the last one cost, and the organisation's model of the problem drifts further from the problem.",
+      "antipatternIds": [
+        "groupthink",
+        "pilotitis",
+        "cargo-cult-adoption"
+      ],
+      "sources": [
+        "janis-1972",
+        "feynman-1974"
+      ]
+    },
+    {
+      "id": "exhaustion",
+      "name": "Exhaustion",
+      "definition": "The organisations and people asked to deliver are consumed faster than they are replaced.",
+      "signs": [
+        "Vacancies are filled by rotation rather than recruitment.",
+        "The same staff carry delivery and reporting.",
+        "Reform fatigue is expressed as compliance.",
+        "Capacity is measured by headcount, not by available attention."
+      ],
+      "course": "Delivery slows, the remaining staff absorb the load, and the organisation loses the people who understood the work.",
+      "antipatternIds": [
+        "capacity-blind-design",
+        "reform-by-announcement"
+      ],
+      "sources": [
+        "andrews-2017",
+        "wilson-1989"
+      ]
+    },
+    {
+      "id": "underprovision",
+      "name": "Underprovision",
+      "definition": "The good is not produced at the level the problem requires, because each actor's share of the cost exceeds its share of the benefit.",
+      "signs": [
+        "Contributions are below the stated need.",
+        "The largest beneficiaries contribute least.",
+        "Monitoring is promised and not funded.",
+        "Provision is met by exhortation."
+      ],
+      "course": "The shortfall is absorbed by the most committed members, who eventually reduce their contribution or exit.",
+      "antipatternIds": [
+        "free-rider-default"
+      ],
+      "sources": [
+        "olson-1965",
+        "ostrom-1990"
+      ]
+    },
+    {
+      "id": "depletion",
+      "name": "Depletion",
+      "definition": "The resource is used faster than it regenerates, because no one owns the stock.",
+      "signs": [
+        "Yields fall while effort rises.",
+        "Access is open and exclusion is unenforced.",
+        "The stock is measured only after a crisis.",
+        "Users discount the future at the rate of their need."
+      ],
+      "course": "The resource crosses a threshold, and the cost of restoration exceeds the value of what was taken.",
+      "antipatternIds": [
+        "unmanaged-commons"
+      ],
+      "sources": [
+        "hardin-1968",
+        "ostrom-1990"
+      ]
+    },
+    {
+      "id": "rising-player-elimination",
+      "name": "Rising-Player Elimination",
+      "definition": "The policy keeps the incumbents relevant by removing the players that would have displaced them: entry is screened, capital is directed to the established, and the challenger is merged, starved or licensed away.",
+      "signs": [
+        "Screening rewards the applicant's sales rank and its record of past licences.",
+        "New entry is permitted only where it does not displace an incumbent.",
+        "Finance reaches the entrant through an incumbent's balance sheet, or not at all.",
+        "\"Excessive competition\" is named as the problem to be cured.",
+        "The leaders gain share while the productivity gap between leaders and the rest widens."
+      ],
+      "course": "The field keeps its big players and loses the process that would have replaced them; the adjustment the policy deferred arrives later, as a crisis of the incumbents rather than as turnover among them.",
+      "antipatternIds": [
+        "rent-capture",
+        "protection-without-sunset",
+        "soft-budget-constraint",
+        "survival-metric",
+        "credit-first-sme-policy",
+        "non-viable-firm-support"
+      ],
+      "sources": [
+        "johnson-1982",
+        "okazaki-kiyota-2003",
+        "caballero-2008"
+      ]
+    }
+  ],
+  "antipatterns": [
+    {
+      "id": "design-by-committee",
+      "name": "Design by Committee",
+      "family": "coordination",
+      "phase": "design",
+      "definition": "A cross-cutting decision is assigned to a broad committee with no single owner, so everyone has a voice and no one has the authority to decide.",
+      "aliases": [
+        "committee design",
+        "design by consensus"
+      ],
+      "context": "A programme spans ministries, agencies, firms or community groups, and no existing body owns the outcome.",
+      "temptingResponse": "Give every stakeholder a seat and seek a decision everyone can live with.",
+      "whyItFails": [
+        "Diffuse authority makes the committee unable to choose among competing objectives.",
+        "Every member can block, so the lowest-common-denominator option wins.",
+        "Meetings and consensus replace execution and accountability."
+      ],
+      "symptoms": [
+        "Repeated meetings with no decision record.",
+        "The same issues return under new names.",
+        "No one can say who owns the outcome.",
+        "The committee grows as a substitute for a decision."
+      ],
+      "consequences": [
+        "Delay and drift.",
+        "Weak, lowest-common-denominator design.",
+        "Accountability diffused when delivery fails."
+      ],
+      "refactorings": [
+        "Name one accountable lead with a clear mandate.",
+        "Publish the decision rule: who decides, who advises, who is informed.",
+        "Separate consultation from decision rights.",
+        "Timebox the design and force a documented choice."
+      ],
+      "instrumentIds": [
+        298,
+        181
+      ],
+      "problemIds": [
+        25,
+        5
+      ],
+      "failureModeIds": [
+        "coordination-failure",
+        "implementation-gap"
+      ],
+      "caseIds": [
+        "fifth-generation"
+      ],
+      "relatedIds": [
+        "buck-passing",
+        "consensus-veto",
+        "stakeholder-theater"
+      ],
+      "sources": [
+        "brown-1998",
+        "brooks-1975"
+      ]
+    },
+    {
+      "id": "stakeholder-theater",
+      "name": "Stakeholder Theater",
+      "family": "coordination",
+      "phase": "design",
+      "definition": "Consultation is staged for legitimacy while the real decision rights stay elsewhere.",
+      "aliases": [
+        "consultation theater",
+        "participation theater"
+      ],
+      "context": "A policy affects organized interests and needs public legitimacy.",
+      "temptingResponse": "Run consultations, workshops and listening sessions, then decide inside the ministry.",
+      "whyItFails": [
+        "Participants learn that voice does not imply influence.",
+        "Expectations are raised and then disappointed.",
+        "The design misses local knowledge that only participants hold.",
+        "Trust erodes for the next consultation."
+      ],
+      "symptoms": [
+        "The same groups are consulted repeatedly with no visible change.",
+        "No minutes, no decision log, no feedback on what changed.",
+        "Consultation happens after the design is fixed.",
+        "Stakeholders describe the process as a formality."
+      ],
+      "consequences": [
+        "Cynicism and resistance.",
+        "Weak uptake and compliance.",
+        "Legitimacy deficit."
+      ],
+      "refactorings": [
+        "Publish what changed and why.",
+        "Give stakeholders a real role in a bounded decision.",
+        "Separate consultation from co-decision and say which is which.",
+        "Close the loop in public."
+      ],
+      "instrumentIds": [
+        8,
+        23
+      ],
+      "problemIds": [
+        27,
+        49
+      ],
+      "failureModeIds": [
+        "political-capture",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "design-by-committee",
+        "consensus-veto",
+        "information-silo"
+      ],
+      "sources": [
+        "arnstein-1969",
+        "hirschman-1970"
+      ]
+    },
+    {
+      "id": "free-rider-default",
+      "name": "Free-Rider Default",
+      "family": "coordination",
+      "phase": "operation",
+      "definition": "A collective good is expected to be produced by voluntary contributions without rules, monitoring or selective incentives.",
+      "aliases": [
+        "voluntarism trap"
+      ],
+      "context": "A shared resource, association, standard or public good requires many actors to contribute.",
+      "temptingResponse": "Appeal to shared purpose and assume that everyone will do their part.",
+      "whyItFails": [
+        "Non-contributors cannot be excluded from the benefit.",
+        "Contribution is costly and often invisible.",
+        "Voluntary monitoring is weak.",
+        "The most committed contributors exhaust first."
+      ],
+      "symptoms": [
+        "A few actors do most of the work.",
+        "Contributions are not recorded or recognized.",
+        "Free riding is visible but unaddressed.",
+        "The collective body loses capacity."
+      ],
+      "consequences": [
+        "Underprovision.",
+        "Resentment and exit.",
+        "The collective good collapses or is taken over by a few."
+      ],
+      "refactorings": [
+        "Define membership and contribution rules.",
+        "Monitor and publicize contributions.",
+        "Use selective incentives or sanctions.",
+        "Nest governance at the scale of the resource."
+      ],
+      "instrumentIds": [
+        324,
+        240
+      ],
+      "problemIds": [
+        25,
+        49
+      ],
+      "failureModeIds": [
+        "coordination-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "unmanaged-commons",
+        "principal-agent-drift",
+        "iron-law-of-oligarchy"
+      ],
+      "sources": [
+        "olson-1965",
+        "ostrom-1990"
+      ]
+    },
+    {
+      "id": "unmanaged-commons",
+      "name": "Unmanaged Commons",
+      "family": "coordination",
+      "phase": "operation",
+      "definition": "A shared resource is opened to all users without boundaries, use rules, monitoring or conflict resolution.",
+      "aliases": [
+        "open-access trap",
+        "tragedy of the commons"
+      ],
+      "context": "A resource is shared by multiple users and is subtractable.",
+      "temptingResponse": "Keep access open and rely on users' restraint.",
+      "whyItFails": [
+        "No boundary means no one knows who is a legitimate user.",
+        "Appropriation rules are absent.",
+        "Monitoring and sanctions are absent.",
+        "Conflicts have no forum."
+      ],
+      "symptoms": [
+        "Overuse, congestion or depletion.",
+        "New users arrive without limit.",
+        "Users blame each other.",
+        "No one is responsible for maintenance."
+      ],
+      "consequences": [
+        "Resource degradation.",
+        "Conflict.",
+        "Privatization or state takeover as a late response."
+      ],
+      "refactorings": [
+        "Define boundaries and authorized users.",
+        "Set appropriation and maintenance rules.",
+        "Monitor and sanction.",
+        "Create a conflict-resolution forum."
+      ],
+      "instrumentIds": [
+        240,
+        324
+      ],
+      "problemIds": [
+        153,
+        118
+      ],
+      "failureModeIds": [
+        "coordination-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "free-rider-default",
+        "single-point-of-failure",
+        "just-in-time-dogma"
+      ],
+      "sources": [
+        "hardin-1968",
+        "ostrom-1990"
+      ]
+    },
+    {
+      "id": "consensus-veto",
+      "name": "Consensus Veto",
+      "family": "coordination",
+      "phase": "design",
+      "definition": "A group adopts unanimity or near-unanimity as the decision rule for a diverse coalition.",
+      "aliases": [
+        "unanimity trap"
+      ],
+      "context": "A coalition includes actors with different objectives and credible exit options.",
+      "temptingResponse": "Require everyone's agreement to preserve the coalition.",
+      "whyItFails": [
+        "Any dissenter can block.",
+        "The status quo is privileged.",
+        "The coalition converges on the lowest common denominator.",
+        "Hard choices are postponed."
+      ],
+      "symptoms": [
+        "Endless deliberation.",
+        "Small blockers hold the agenda.",
+        "Decisions are postponed or watered down.",
+        "The coalition avoids its core objective."
+      ],
+      "consequences": [
+        "Drift and delay.",
+        "Weak commitments.",
+        "Coalition collapse after exhaustion."
+      ],
+      "refactorings": [
+        "Adopt a clear decision rule: majority, supermajority or lead agency.",
+        "Separate reversible and irreversible decisions.",
+        "Create an escalation path.",
+        "Let dissenters opt out of specific commitments, not the whole programme."
+      ],
+      "instrumentIds": [
+        298,
+        181
+      ],
+      "problemIds": [
+        25,
+        5
+      ],
+      "failureModeIds": [
+        "coordination-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "design-by-committee",
+        "stakeholder-theater",
+        "bikeshedding"
+      ],
+      "sources": [
+        "tsebelis-2002",
+        "olson-1965"
+      ]
+    },
+    {
+      "id": "bikeshedding",
+      "name": "Bikeshedding",
+      "family": "coordination",
+      "phase": "delivery",
+      "definition": "A group spends disproportionate time on trivial, visible issues and defers the hard, consequential ones.",
+      "aliases": [
+        "law of triviality",
+        "Parkinson's law of triviality"
+      ],
+      "context": "A complex programme has easy-to-discuss details and difficult structural choices.",
+      "temptingResponse": "Resolve the easy items first and leave the hard ones for later.",
+      "whyItFails": [
+        "Easy items are visible and low-cost to debate.",
+        "Hard items require expertise and trade-offs.",
+        "Agenda time is consumed by the trivial.",
+        "The hard choices are made late or by default."
+      ],
+      "symptoms": [
+        "Long debates about names, formats or furniture.",
+        "Hard decisions are repeatedly deferred.",
+        "The agenda is full but the critical path is untouched.",
+        "Subgroups avoid the contested issue."
+      ],
+      "consequences": [
+        "Delay.",
+        "Poor sequencing.",
+        "Critical decisions made under pressure."
+      ],
+      "refactorings": [
+        "Triage by consequence, not by ease.",
+        "Timebox low-stakes items.",
+        "Put the hard decision first with the right experts.",
+        "Record decisions and owners."
+      ],
+      "instrumentIds": [
+        181,
+        298
+      ],
+      "problemIds": [
+        25,
+        26
+      ],
+      "failureModeIds": [
+        "implementation-gap"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "design-by-committee",
+        "consensus-veto",
+        "goal-displacement"
+      ],
+      "sources": [
+        "parkinson-1957",
+        "brown-1998"
+      ]
+    },
+    {
+      "id": "principal-agent-drift",
+      "name": "Principal-Agent Drift",
+      "family": "incentive",
+      "phase": "operation",
+      "definition": "A principal delegates delivery to agents but leaves their incentives, information and discretion misaligned.",
+      "aliases": [
+        "agency drift",
+        "delegation gap"
+      ],
+      "context": "Delivery is delegated to agencies, firms, local governments or professionals.",
+      "temptingResponse": "Appoint competent agents, give them broad mandates and trust professional judgment.",
+      "whyItFails": [
+        "Agents have their own objectives and constraints.",
+        "Principals cannot observe effort or local information.",
+        "Broad mandates blur accountability.",
+        "Sanctions are weak or late."
+      ],
+      "symptoms": [
+        "Targets drift from the stated goal.",
+        "Agents blame the centre; the centre blames agents.",
+        "Hidden effort or hidden costs.",
+        "Performance data is controlled by the agent."
+      ],
+      "consequences": [
+        "Implementation gap.",
+        "Fiscal leakage.",
+        "Loss of public trust."
+      ],
+      "refactorings": [
+        "Write outcome contracts with measurable milestones.",
+        "Monitor with independent data.",
+        "Align rewards and sanctions.",
+        "Reduce information asymmetry with transparency."
+      ],
+      "instrumentIds": [
+        278,
+        185,
+        243
+      ],
+      "problemIds": [
+        25,
+        26
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "political-capture",
+        "fiscal-drain"
+      ],
+      "caseIds": [
+        "british-leyland"
+      ],
+      "relatedIds": [
+        "metric-fixation",
+        "rent-capture",
+        "buck-passing"
+      ],
+      "sources": [
+        "jensen-meckling-1976",
+        "moe-1984"
+      ]
+    },
+    {
+      "id": "metric-fixation",
+      "name": "Metric Fixation",
+      "family": "incentive",
+      "phase": "evaluation",
+      "definition": "A single metric becomes the target, and actors optimize the number rather than the outcome it was meant to represent.",
+      "aliases": [
+        "Goodhart's law",
+        "Campbell's law",
+        "KPI tunneling"
+      ],
+      "context": "Performance must be measured across heterogeneous activities.",
+      "temptingResponse": "Choose one clear KPI and manage against it.",
+      "whyItFails": [
+        "The metric is a proxy, not the goal.",
+        "Actors can game the proxy.",
+        "Unmeasured dimensions are neglected.",
+        "Goodhart and Campbell dynamics set in."
+      ],
+      "symptoms": [
+        "The metric improves while service quality falls.",
+        "Cherry-picking, cream-skimming or gaming.",
+        "Unmeasured work is abandoned.",
+        "Data is contested."
+      ],
+      "consequences": [
+        "Distorted behavior.",
+        "Measurement failure.",
+        "Loss of legitimacy."
+      ],
+      "refactorings": [
+        "Use a balanced set of measures.",
+        "Audit the measure and its gaming surface.",
+        "Combine quantitative and qualitative evidence.",
+        "Review goals, not only indicators."
+      ],
+      "instrumentIds": [
+        242,
+        243,
+        244
+      ],
+      "problemIds": [
+        26,
+        5
+      ],
+      "failureModeIds": [
+        "measurement-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "false-precision",
+        "perverse-incentive",
+        "goal-displacement"
+      ],
+      "sources": [
+        "campbell-1979",
+        "goodhart-1975",
+        "muller-2018"
+      ]
+    },
+    {
+      "id": "perverse-incentive",
+      "name": "Perverse Incentive",
+      "family": "incentive",
+      "phase": "design",
+      "definition": "A reward is attached to a proxy that diverges from the desired behavior, so actors pursue the reward and produce the opposite of the goal.",
+      "aliases": [
+        "rewarding A while hoping for B"
+      ],
+      "context": "A principal wants more of a behavior that is hard to observe directly.",
+      "temptingResponse": "Pay for the nearest measurable proxy.",
+      "whyItFails": [
+        "The proxy can be satisfied without the goal.",
+        "Actors discover loopholes.",
+        "The reward selects for gaming rather than capability."
+      ],
+      "symptoms": [
+        "Unintended behavior increases.",
+        "Loopholes are exploited.",
+        "The measure improves but the goal does not.",
+        "Actors ask how to satisfy the metric, not the mission."
+      ],
+      "consequences": [
+        "Perverse outcomes.",
+        "Erosion of trust.",
+        "Higher enforcement costs."
+      ],
+      "refactorings": [
+        "Test the incentive against the goal.",
+        "Use multiple measures and audits.",
+        "Add sunset and review.",
+        "Reward outcomes with qualitative verification."
+      ],
+      "instrumentIds": [
+        245,
+        242
+      ],
+      "problemIds": [
+        5,
+        26
+      ],
+      "failureModeIds": [
+        "rent-capture",
+        "measurement-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "metric-fixation",
+        "rent-capture",
+        "goal-displacement"
+      ],
+      "sources": [
+        "kerr-1975",
+        "merton-1936"
+      ]
+    },
+    {
+      "id": "rent-capture",
+      "name": "Rent Capture",
+      "family": "incentive",
+      "phase": "operation",
+      "definition": "Public support creates rents that organized incumbents capture, turning the instrument into a barrier to the capability it was meant to build.",
+      "aliases": [
+        "regulatory capture",
+        "policy capture"
+      ],
+      "context": "The state allocates licences, subsidies, protection or procurement.",
+      "temptingResponse": "Work with the organized incumbents who can deliver and lobby.",
+      "whyItFails": [
+        "Benefits are concentrated; costs are diffuse.",
+        "Incumbents shape the rules.",
+        "Entry and performance tests are weakened.",
+        "Support becomes an entitlement."
+      ],
+      "symptoms": [
+        "Lobbying rises with support.",
+        "Licences become scarce assets.",
+        "Performance milestones are not enforced.",
+        "New entrants are excluded."
+      ],
+      "consequences": [
+        "Rent capture.",
+        "Stagnation.",
+        "Fiscal drain."
+      ],
+      "refactorings": [
+        "Competitive allocation.",
+        "Transparency and public registries.",
+        "Sunset clauses and performance tests.",
+        "Protect entry and contestability."
+      ],
+      "instrumentIds": [
+        245,
+        242,
+        120
+      ],
+      "problemIds": [
+        25,
+        214
+      ],
+      "failureModeIds": [
+        "rent-capture",
+        "political-capture",
+        "infant-industry-without-discipline"
+      ],
+      "caseIds": [
+        "license-raj",
+        "proton",
+        "venezuela-oil-isi"
+      ],
+      "relatedIds": [
+        "perverse-incentive",
+        "principal-agent-drift",
+        "iron-law-of-oligarchy"
+      ],
+      "sources": [
+        "krueger-1974",
+        "hellman-2000"
+      ]
+    },
+    {
+      "id": "short-termism",
+      "name": "Short-Termism",
+      "family": "temporal",
+      "phase": "operation",
+      "definition": "Actors discount future costs and benefits so heavily that they consume capacity, defer maintenance and avoid long-horizon investments.",
+      "aliases": [
+        "political discounting"
+      ],
+      "context": "Political cycles, budget pressure or quarterly performance create short horizons.",
+      "temptingResponse": "Prioritize quick, visible wins and defer the slow work.",
+      "whyItFails": [
+        "Maintenance and capability compound over time.",
+        "Deferred costs return larger.",
+        "Long-horizon projects lose sponsors.",
+        "The state loses absorptive capacity."
+      ],
+      "symptoms": [
+        "Deferred maintenance.",
+        "Thin reserves.",
+        "No multi-year plan.",
+        "Visible launches crowd out upkeep."
+      ],
+      "consequences": [
+        "Fiscal drain.",
+        "Fragility.",
+        "Loss of capability."
+      ],
+      "refactorings": [
+        "Multi-year plans and budgets.",
+        "Maintenance and reserve lines.",
+        "Sunset and review cycles.",
+        "Publish long-horizon indicators."
+      ],
+      "instrumentIds": [
+        279,
+        245
+      ],
+      "problemIds": [
+        118,
+        220
+      ],
+      "failureModeIds": [
+        "fiscal-drain",
+        "no-buffer"
+      ],
+      "caseIds": [
+        "habsburg-spain"
+      ],
+      "relatedIds": [
+        "goal-displacement",
+        "just-in-time-dogma",
+        "capacity-blind-design"
+      ],
+      "sources": [
+        "alesina-tabellini-1990",
+        "hirschman-1970"
+      ]
+    },
+    {
+      "id": "groupthink",
+      "name": "Groupthink",
+      "family": "information",
+      "phase": "design",
+      "definition": "A cohesive group suppresses dissent and converges on a shared illusion of agreement, so alternatives are not tested.",
+      "aliases": [
+        "consensus conformity"
+      ],
+      "context": "A leadership team or expert panel faces a consequential decision under pressure.",
+      "temptingResponse": "Value harmony, speed and a united front.",
+      "whyItFails": [
+        "Dissent is costly.",
+        "Outside views are filtered.",
+        "The group overestimates its competence.",
+        "No alternative is seriously tested."
+      ],
+      "symptoms": [
+        "Rapid agreement.",
+        "No devil's advocate.",
+        "Outside critics are dismissed.",
+        "The same small group validates itself."
+      ],
+      "consequences": [
+        "Poor decisions.",
+        "Surprise failures.",
+        "Erosion of learning."
+      ],
+      "refactorings": [
+        "Assign a red team or devil's advocate.",
+        "Use pre-mortems and independent review.",
+        "Invite outside experts with dissent rights.",
+        "Record alternatives and assumptions."
+      ],
+      "instrumentIds": [
+        210,
+        8
+      ],
+      "problemIds": [
+        5,
+        25
+      ],
+      "failureModeIds": [
+        "planning-failure"
+      ],
+      "caseIds": [
+        "fifth-generation"
+      ],
+      "relatedIds": [
+        "false-precision",
+        "information-silo",
+        "design-by-committee"
+      ],
+      "sources": [
+        "janis-1972",
+        "sunstein-hastie-2015"
+      ]
+    },
+    {
+      "id": "cargo-cult-adoption",
+      "name": "Cargo-Cult Adoption",
+      "family": "information",
+      "phase": "design",
+      "definition": "A successful practice is copied in its visible form without the institutions, capabilities and context that made it work.",
+      "aliases": [
+        "copy-paste policy",
+        "best-practice transplantation"
+      ],
+      "context": "A policy or programme succeeded elsewhere and is promoted as a model.",
+      "temptingResponse": "Import the blueprint, the org chart and the ritual.",
+      "whyItFails": [
+        "The visible form is separable from the function.",
+        "Local capabilities and institutions differ.",
+        "The model's tacit knowledge is not transferred.",
+        "Failure is attributed to insufficient fidelity."
+      ],
+      "symptoms": [
+        "The model is cited but not understood.",
+        "Study tours substitute for adaptation.",
+        "The same blueprint fails in different contexts.",
+        "Rituals are adopted without outcomes."
+      ],
+      "consequences": [
+        "Copy-paste failure.",
+        "Partial reform.",
+        "Wasted resources."
+      ],
+      "refactorings": [
+        "Diagnose the function, not the form.",
+        "Adapt through experiments.",
+        "Transfer capability, not only documents.",
+        "Pilot and compare."
+      ],
+      "instrumentIds": [
+        13,
+        20,
+        201
+      ],
+      "problemIds": [
+        24,
+        10
+      ],
+      "failureModeIds": [
+        "copy-paste",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "one-size-fits-all",
+        "pilotitis",
+        "capacity-blind-design"
+      ],
+      "sources": [
+        "feynman-1974",
+        "scott-1998",
+        "andrews-2017"
+      ]
+    },
+    {
+      "id": "pilotitis",
+      "name": "Pilotitis",
+      "family": "temporal",
+      "phase": "scale",
+      "definition": "An organization responds to uncertainty by launching one pilot after another without a scale, stop or institutionalization decision.",
+      "aliases": [
+        "pilot trap",
+        "endless pilots"
+      ],
+      "context": "A policy is uncertain and donors or leaders reward visible experimentation.",
+      "temptingResponse": "Run another pilot to learn more.",
+      "whyItFails": [
+        "Pilots are shielded from routine constraints.",
+        "No scale criteria or budget exist.",
+        "Learning is not cumulative.",
+        "Pilots become permanent enclaves."
+      ],
+      "symptoms": [
+        "Pilot after pilot.",
+        "No scale-up decision.",
+        "Pilot success does not change the core.",
+        "Pilot staff become a separate caste."
+      ],
+      "consequences": [
+        "Stagnation.",
+        "Wasted learning.",
+        "Reform without delivery."
+      ],
+      "refactorings": [
+        "Set scale and stop criteria before the pilot.",
+        "Integrate pilots into the core budget and routines.",
+        "Use stage gates.",
+        "Publish what was learned and what changed."
+      ],
+      "instrumentIds": [
+        270,
+        129,
+        128
+      ],
+      "problemIds": [
+        5,
+        26
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "scale-up-fallacy",
+        "cargo-cult-adoption",
+        "reform-by-announcement"
+      ],
+      "sources": [
+        "andrews-2017",
+        "pritchett-2013"
+      ]
+    },
+    {
+      "id": "false-precision",
+      "name": "False Precision",
+      "family": "information",
+      "phase": "evaluation",
+      "definition": "A dashboard or model presents precise numbers without a causal model, uncertainty range or theory of change.",
+      "aliases": [
+        "measurement theater",
+        "dashboard fallacy"
+      ],
+      "context": "Decision-makers demand evidence and a single version of the truth.",
+      "temptingResponse": "Aggregate many indicators into a precise score.",
+      "whyItFails": [
+        "Precision is confused with accuracy.",
+        "The causal model is hidden.",
+        "Uncertainty is suppressed.",
+        "The numbers are not actionable."
+      ],
+      "symptoms": [
+        "Many indicators, no theory of change.",
+        "Scores change without explanation.",
+        "Data quality is unknown.",
+        "Decisions cite the number, not the mechanism."
+      ],
+      "consequences": [
+        "False confidence.",
+        "Misallocation.",
+        "Measurement failure."
+      ],
+      "refactorings": [
+        "State the causal model.",
+        "Use few measures with uncertainty.",
+        "Publish data quality.",
+        "Link indicators to decisions."
+      ],
+      "instrumentIds": [
+        356,
+        55,
+        243
+      ],
+      "problemIds": [
+        26,
+        5
+      ],
+      "failureModeIds": [
+        "measurement-failure"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "metric-fixation",
+        "groupthink",
+        "information-silo"
+      ],
+      "sources": [
+        "porter-1995",
+        "campbell-1979"
+      ]
+    },
+    {
+      "id": "information-silo",
+      "name": "Information Silo",
+      "family": "information",
+      "phase": "operation",
+      "definition": "Each unit owns its data and systems, so no one can assemble a shared view of the problem.",
+      "aliases": [
+        "data silo",
+        "stovepipe"
+      ],
+      "context": "Multiple agencies, firms or levels of government must act on the same reality.",
+      "temptingResponse": "Let each unit manage its own information system.",
+      "whyItFails": [
+        "No shared identifiers exist.",
+        "Duplication and contradiction multiply.",
+        "Blind spots appear at the seams.",
+        "Repeated requests burden front-line staff."
+      ],
+      "symptoms": [
+        "Incompatible systems.",
+        "Repeated data requests.",
+        "No shared registry.",
+        "Different numbers for the same thing."
+      ],
+      "consequences": [
+        "Visibility failure.",
+        "Coordination failure.",
+        "Poor targeting."
+      ],
+      "refactorings": [
+        "Common identifiers and registry.",
+        "Interoperability standards.",
+        "Open data and shared platforms.",
+        "Data governance with a lead."
+      ],
+      "instrumentIds": [
+        189,
+        315,
+        323
+      ],
+      "problemIds": [
+        25,
+        335
+      ],
+      "failureModeIds": [
+        "visibility-failure",
+        "coordination-failure"
+      ],
+      "caseIds": [
+        "covid-ppe-shortage",
+        "semiconductor-shortage"
+      ],
+      "relatedIds": [
+        "false-precision",
+        "buck-passing",
+        "single-point-of-failure"
+      ],
+      "sources": [
+        "wilson-1989"
+      ]
+    },
+    {
+      "id": "goal-displacement",
+      "name": "Goal Displacement",
+      "family": "organization",
+      "phase": "operation",
+      "definition": "The means of an organization become its ends, so activity and ritual are defended after the original purpose is gone.",
+      "aliases": [
+        "ritualism",
+        "means-end inversion"
+      ],
+      "context": "A program, agency or procedure has persisted beyond its founding rationale.",
+      "temptingResponse": "Keep the organization busy and funded; activity proves value.",
+      "whyItFails": [
+        "Activity is easier to measure than purpose.",
+        "Staff defend the unit.",
+        "The original goal is forgotten.",
+        "Reform is resisted."
+      ],
+      "symptoms": [
+        "Activity counts replace outcomes.",
+        "No sunset or review.",
+        "The unit cannot say what it is for.",
+        "Ritual compliance increases."
+      ],
+      "consequences": [
+        "Fiscal drain.",
+        "Measurement failure.",
+        "Loss of legitimacy."
+      ],
+      "refactorings": [
+        "Outcome reviews and sunset clauses.",
+        "Reauthorize against purpose.",
+        "Publish what would make the unit unnecessary.",
+        "Reward exit and reallocation."
+      ],
+      "instrumentIds": [
+        245,
+        243
+      ],
+      "problemIds": [
+        5,
+        26
+      ],
+      "failureModeIds": [
+        "measurement-failure",
+        "fiscal-drain"
+      ],
+      "caseIds": [
+        "british-leyland"
+      ],
+      "relatedIds": [
+        "metric-fixation",
+        "iron-law-of-oligarchy",
+        "short-termism"
+      ],
+      "sources": [
+        "merton-1940",
+        "michels-1911"
+      ]
+    },
+    {
+      "id": "iron-law-of-oligarchy",
+      "name": "Iron Law of Oligarchy",
+      "family": "organization",
+      "phase": "operation",
+      "definition": "A participatory organization centralizes power as it grows, and the leadership reproduces itself while the membership loses effective control.",
+      "aliases": [
+        "oligarchization"
+      ],
+      "context": "A movement, association or cooperative scales beyond face-to-face participation.",
+      "temptingResponse": "Professionalize the secretariat and centralize decisions for efficiency.",
+      "whyItFails": [
+        "Coordination costs rise with scale.",
+        "Leaders control information and resources.",
+        "Membership participation declines.",
+        "Accountability mechanisms weaken."
+      ],
+      "symptoms": [
+        "Leadership self-perpetuates.",
+        "Meetings become ritual.",
+        "Membership declines.",
+        "Decisions are made outside the formal body."
+      ],
+      "consequences": [
+        "Oligarchy.",
+        "Loss of member voice.",
+        "Legitimacy crisis."
+      ],
+      "refactorings": [
+        "Term limits and rotation.",
+        "Transparency and member control.",
+        "Subsidiarity and federated structures.",
+        "Independent audit."
+      ],
+      "instrumentIds": [
+        307,
+        240
+      ],
+      "problemIds": [
+        49,
+        25
+      ],
+      "failureModeIds": [
+        "political-capture"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "free-rider-default",
+        "rent-capture",
+        "goal-displacement"
+      ],
+      "sources": [
+        "michels-1911"
+      ]
+    },
+    {
+      "id": "buck-passing",
+      "name": "Buck-Passing",
+      "family": "organization",
+      "phase": "delivery",
+      "definition": "A cross-cutting problem is assigned to a coordination body without authority, budget or a single accountable owner.",
+      "aliases": [
+        "responsibility diffusion",
+        "coordination theater"
+      ],
+      "context": "The problem spans ministries or agencies and no single unit owns it.",
+      "temptingResponse": "Create a coordination committee or task force.",
+      "whyItFails": [
+        "The committee can coordinate but not decide.",
+        "Participants retain their home loyalties.",
+        "No one is accountable for delivery.",
+        "Handoffs multiply."
+      ],
+      "symptoms": [
+        "Circular handoffs.",
+        "Meetings without decisions.",
+        "Everyone assumes someone else owns it.",
+        "Escalation is the only decision path."
+      ],
+      "consequences": [
+        "Coordination failure.",
+        "Implementation gap.",
+        "Delay."
+      ],
+      "refactorings": [
+        "Name a lead agency with authority and budget.",
+        "Publish a responsibility map.",
+        "Create an escalation and dispute-resolution rule.",
+        "Give the lead a delivery unit."
+      ],
+      "instrumentIds": [
+        298,
+        181
+      ],
+      "problemIds": [
+        25,
+        26
+      ],
+      "failureModeIds": [
+        "coordination-failure",
+        "implementation-gap"
+      ],
+      "caseIds": [
+        "covid-ppe-shortage"
+      ],
+      "relatedIds": [
+        "design-by-committee",
+        "information-silo",
+        "capacity-blind-design"
+      ],
+      "sources": [
+        "wilson-1989",
+        "pressman-1973"
+      ]
+    },
+    {
+      "id": "reform-by-announcement",
+      "name": "Reform by Announcement",
+      "family": "organization",
+      "phase": "delivery",
+      "definition": "A reform is announced as accomplished before an operational plan, budget, capacity or feedback system exists.",
+      "aliases": [
+        "announcement fallacy",
+        "policy theater"
+      ],
+      "context": "Political pressure demands visible action.",
+      "temptingResponse": "Announce the reform, launch a campaign and declare success.",
+      "whyItFails": [
+        "Announcement is not implementation.",
+        "No operational plan or budget exists.",
+        "Front-line capacity is unchanged.",
+        "Feedback is suppressed because the reform is already done."
+      ],
+      "symptoms": [
+        "Press release before design.",
+        "No delivery plan or budget.",
+        "No baseline or monitoring.",
+        "Front-line staff learn from the news."
+      ],
+      "consequences": [
+        "Implementation gap.",
+        "Cynicism.",
+        "Reform fatigue."
+      ],
+      "refactorings": [
+        "Publish an implementation plan.",
+        "Stage the rollout.",
+        "Fund delivery capacity.",
+        "Monitor and report against a baseline."
+      ],
+      "instrumentIds": [
+        181,
+        279
+      ],
+      "problemIds": [
+        26,
+        5
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "great-leap-forward"
+      ],
+      "relatedIds": [
+        "pilotitis",
+        "capacity-blind-design",
+        "stakeholder-theater"
+      ],
+      "sources": [
+        "pressman-1973",
+        "andrews-2017"
+      ]
+    },
+    {
+      "id": "capacity-blind-design",
+      "name": "Capacity-Blind Design",
+      "family": "organization",
+      "phase": "design",
+      "definition": "A policy is designed to an ideal specification without assessing the delivery capacity, skills, systems and time required to execute it.",
+      "aliases": [
+        "capacity blindness",
+        "paper policy"
+      ],
+      "context": "An ambitious reform is drafted by central designers.",
+      "temptingResponse": "Design the best policy on paper; capacity can be built later.",
+      "whyItFails": [
+        "Delivery capacity is a binding constraint.",
+        "Timelines are unrealistic.",
+        "Procurement and data systems are missing.",
+        "Front-line discretion fills the gap."
+      ],
+      "symptoms": [
+        "No staffing or skills plan.",
+        "No procurement or data plan.",
+        "Deadlines set before capacity.",
+        "Implementation relies on heroic effort."
+      ],
+      "consequences": [
+        "Implementation gap.",
+        "Partial reform.",
+        "Burnout."
+      ],
+      "refactorings": [
+        "Assess capacity first.",
+        "Phase the rollout.",
+        "Invest in delivery systems.",
+        "Use problem-driven iteration."
+      ],
+      "instrumentIds": [
+        13,
+        181,
+        7
+      ],
+      "problemIds": [
+        26,
+        3
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "reform-by-announcement",
+        "cargo-cult-adoption",
+        "scale-up-fallacy"
+      ],
+      "sources": [
+        "pressman-1973",
+        "andrews-2017"
+      ]
+    },
+    {
+      "id": "white-elephant",
+      "name": "White Elephant",
+      "family": "scale",
+      "phase": "delivery",
+      "definition": "A prestige project proceeds without anchor demand, operating capability or complementary infrastructure.",
+      "aliases": [
+        "monument bias",
+        "prestige project"
+      ],
+      "context": "Visibility and political prestige favor a flagship investment.",
+      "temptingResponse": "Build the monument; demand and capability will follow.",
+      "whyItFails": [
+        "No anchor customer exists.",
+        "No operator or maintenance capability exists.",
+        "Complementary infrastructure is missing.",
+        "Costs are sunk before learning."
+      ],
+      "symptoms": [
+        "Cost overruns before first output.",
+        "No committed buyers.",
+        "No O&M plan.",
+        "Scope is redesigned repeatedly."
+      ],
+      "consequences": [
+        "Stranded asset.",
+        "Fiscal drain.",
+        "Loss of legitimacy."
+      ],
+      "refactorings": [
+        "Start from demand and downstream users.",
+        "Phase and prove one line.",
+        "Contract O&M from the start.",
+        "Publish independent cost and schedule audits."
+      ],
+      "instrumentIds": [
+        92,
+        270,
+        129
+      ],
+      "problemIds": [
+        34,
+        7
+      ],
+      "failureModeIds": [
+        "white-elephant",
+        "scale-mismatch",
+        "fiscal-drain"
+      ],
+      "caseIds": [
+        "ajaokuta-steel",
+        "iptn-aircraft",
+        "british-leyland",
+        "namc-ys11"
+      ],
+      "relatedIds": [
+        "scale-up-fallacy",
+        "short-termism",
+        "capacity-blind-design"
+      ],
+      "sources": [
+        "flyvbjerg-2014",
+        "easterly-2001"
+      ]
+    },
+    {
+      "id": "one-size-fits-all",
+      "name": "One-Size-Fits-All",
+      "family": "scale",
+      "phase": "design",
+      "definition": "A single policy design is applied uniformly across heterogeneous places, sectors or populations.",
+      "aliases": [
+        "uniformity trap",
+        "best-practice uniformity"
+      ],
+      "context": "A policy must travel across diverse contexts.",
+      "temptingResponse": "Standardize the design to ensure fairness and control.",
+      "whyItFails": [
+        "Contexts differ in capability, demand and institutions.",
+        "Uniform rules create poor fit.",
+        "Local actors work around the rules.",
+        "Variation is treated as non-compliance."
+      ],
+      "symptoms": [
+        "Low uptake in some places.",
+        "Informal adaptation.",
+        "Uniform targets ignore local constraints.",
+        "Success in one place, failure in another."
+      ],
+      "consequences": [
+        "Partial reform.",
+        "Copy-paste failure.",
+        "Inequality."
+      ],
+      "refactorings": [
+        "Segment by context.",
+        "Allow bounded adaptation.",
+        "Use local experiments.",
+        "Compare outcomes across contexts."
+      ],
+      "instrumentIds": [
+        13,
+        285
+      ],
+      "problemIds": [
+        24,
+        25
+      ],
+      "failureModeIds": [
+        "copy-paste",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "ujamaa-state-farms",
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "cargo-cult-adoption",
+        "scale-up-fallacy",
+        "capacity-blind-design"
+      ],
+      "sources": [
+        "scott-1998",
+        "andrews-2017"
+      ]
+    },
+    {
+      "id": "scale-up-fallacy",
+      "name": "Scale-Up Fallacy",
+      "family": "scale",
+      "phase": "scale",
+      "definition": "A successful pilot is assumed to replicate at scale without a different delivery model, capacity or cost structure.",
+      "aliases": [
+        "pilot-to-scale illusion",
+        "linear scaling"
+      ],
+      "context": "A pilot shows results and pressure grows to scale.",
+      "temptingResponse": "Replicate the pilot everywhere.",
+      "whyItFails": [
+        "Pilot conditions are not routine conditions.",
+        "Capacity does not scale linearly.",
+        "Costs and quality change.",
+        "Context variation is ignored."
+      ],
+      "symptoms": [
+        "Pilot results do not hold.",
+        "Quality drops.",
+        "Costs rise.",
+        "Local adaptations are suppressed."
+      ],
+      "consequences": [
+        "Implementation gap.",
+        "Scale mismatch.",
+        "Loss of trust."
+      ],
+      "refactorings": [
+        "Design the scale model explicitly.",
+        "Invest in delivery capacity.",
+        "Stage the rollout.",
+        "Keep adaptation and learning."
+      ],
+      "instrumentIds": [
+        270,
+        128
+      ],
+      "problemIds": [
+        26,
+        5
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "scale-mismatch"
+      ],
+      "caseIds": [
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "pilotitis",
+        "one-size-fits-all",
+        "white-elephant"
+      ],
+      "sources": [
+        "andrews-2017",
+        "pritchett-2013"
+      ]
+    },
+    {
+      "id": "single-point-of-failure",
+      "name": "Single Point of Failure",
+      "family": "scale",
+      "phase": "operation",
+      "definition": "A critical input, route, system or supplier is concentrated in one node with no qualified substitute or contingency.",
+      "aliases": [
+        "concentration risk"
+      ],
+      "context": "Efficiency or convenience favors a single source.",
+      "temptingResponse": "Use the cheapest or most convenient single supplier, port or platform.",
+      "whyItFails": [
+        "No redundancy exists.",
+        "A local disruption becomes systemic.",
+        "Substitutes cannot be qualified quickly.",
+        "Recovery is slow."
+      ],
+      "symptoms": [
+        "One supplier or country.",
+        "No alternate route.",
+        "No buffer.",
+        "Concentration is invisible until disruption."
+      ],
+      "consequences": [
+        "Single-source failure.",
+        "Chokepoint failure.",
+        "Shortage."
+      ],
+      "refactorings": [
+        "Map dependencies.",
+        "Qualify second sources.",
+        "Hold strategic buffers.",
+        "Stress-test scenarios."
+      ],
+      "instrumentIds": [
+        361,
+        360,
+        359
+      ],
+      "problemIds": [
+        334,
+        338,
+        335
+      ],
+      "failureModeIds": [
+        "single-source",
+        "chokepoint",
+        "visibility-failure"
+      ],
+      "caseIds": [
+        "german-gas-dependence",
+        "rare-earth-controls",
+        "suez-canal-blockage"
+      ],
+      "relatedIds": [
+        "just-in-time-dogma",
+        "information-silo",
+        "unmanaged-commons"
+      ],
+      "sources": [
+        "sheffi-2005",
+        "oecd-2023"
+      ]
+    },
+    {
+      "id": "just-in-time-dogma",
+      "name": "Just-in-Time Dogma",
+      "family": "scale",
+      "phase": "operation",
+      "definition": "Inventory and buffers are minimized everywhere in the name of efficiency, so a small shock becomes a shortage.",
+      "aliases": [
+        "lean dogma",
+        "bufferless efficiency"
+      ],
+      "context": "Cost pressure and lean management favor low inventory.",
+      "temptingResponse": "Run lean everywhere and rely on suppliers to deliver just in time.",
+      "whyItFails": [
+        "No buffer exists for shocks.",
+        "Supply chains are interdependent.",
+        "Recovery takes time.",
+        "Efficiency gains are privatized; fragility is socialized."
+      ],
+      "symptoms": [
+        "Low inventories everywhere.",
+        "No strategic reserve.",
+        "Frequent expediting.",
+        "Minor disruptions cascade."
+      ],
+      "consequences": [
+        "No-buffer failure.",
+        "Chokepoint failure.",
+        "Fiscal and social cost."
+      ],
+      "refactorings": [
+        "Risk-based buffers.",
+        "Strategic reserves.",
+        "Diversify suppliers.",
+        "Stress-test the chain."
+      ],
+      "instrumentIds": [
+        360,
+        237
+      ],
+      "problemIds": [
+        336,
+        220
+      ],
+      "failureModeIds": [
+        "no-buffer",
+        "chokepoint"
+      ],
+      "caseIds": [
+        "covid-ppe-shortage",
+        "semiconductor-shortage",
+        "german-gas-dependence"
+      ],
+      "relatedIds": [
+        "single-point-of-failure",
+        "short-termism",
+        "unmanaged-commons"
+      ],
+      "sources": [
+        "sheffi-2005",
+        "baldwin-2016"
+      ]
+    },
+    {
+      "id": "non-viable-firm-support",
+      "name": "Non-Viable Firm Support",
+      "family": "firm-scale",
+      "phase": "operation",
+      "definition": "Recurrent public support keeps firms below their minimum viable size alive without a credible path to the threshold, converting a scale or coordination problem into a permanent transfer.",
+      "aliases": [
+        "subsistence firm support",
+        "evergreen SME support"
+      ],
+      "context": "A firm is below the bundle of scale, capability, capital, demand access and coordination required to reproduce itself without support.",
+      "temptingResponse": "Bridge the next quarter with credit, guarantees, grants or procurement, and count the firm as saved.",
+      "whyItFails": [
+        "Marginal support buys another quarter of the same equilibrium, not a new trajectory.",
+        "The binding axis — scale, capability, capital, demand or coordination — is not changed.",
+        "Recurring support weakens the firm's own adjustment and the creditors' incentive to restructure.",
+        "The agency's survival metric makes exit look like failure."
+      ],
+      "symptoms": [
+        "The same firms return for recapitalization.",
+        "Survival is reported as success; viability, value added and consolidation are not.",
+        "No merger, exit or scale plan accompanies the support.",
+        "Creditors and owners wait for the next disbursement."
+      ],
+      "consequences": [
+        "Permanent fiscal transfer.",
+        "Sub-scale equilibrium reproduced.",
+        "Resources withheld from viable firms and new entry."
+      ],
+      "refactorings": [
+        "Diagnose the binding axis with a viability scorecard.",
+        "Tie bridge finance to consolidation or capability milestones.",
+        "Facilitate mergers and shared services that reach the threshold.",
+        "Fund orderly exit and worker transition where no path exists.",
+        "Reward viable firms and completed consolidations, not firms kept alive."
+      ],
+      "instrumentIds": [
+        254,
+        3,
+        330,
+        44,
+        45
+      ],
+      "problemIds": [
+        36,
+        8,
+        23,
+        213
+      ],
+      "failureModeIds": [
+        "scale-mismatch",
+        "fiscal-drain",
+        "rent-capture",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "proton",
+        "british-leyland",
+        "ajaokuta-steel",
+        "namc-ys11"
+      ],
+      "relatedIds": [
+        "size-bracket-fallacy",
+        "soft-budget-constraint",
+        "viability-blind-diagnosis",
+        "survival-metric",
+        "consolidation-taboo"
+      ],
+      "sources": [
+        "kornai-1986",
+        "marwell-oliver-1993",
+        "granovetter-1978"
+      ]
+    },
+    {
+      "id": "size-bracket-fallacy",
+      "name": "Size-Bracket Fallacy",
+      "family": "firm-scale",
+      "phase": "design",
+      "definition": "Firm size is treated as a continuous micro/small/medium bracket rather than a viability threshold, so every sub-scale firm becomes eligible for support.",
+      "aliases": [
+        "SME bracket fallacy",
+        "size-as-continuum"
+      ],
+      "context": "Policy classifies firms by employee or revenue brackets and treats the bracket as the diagnosis.",
+      "temptingResponse": "Define small and medium by headcount or turnover, then target support to the bracket.",
+      "whyItFails": [
+        "The bracket says nothing about the binding axis.",
+        "A firm can be above the bracket and still below minimum viable size.",
+        "Every firm is a little small, so every disbursement can be justified.",
+        "The threshold is sector-specific and dynamic; the bracket is static."
+      ],
+      "symptoms": [
+        "Eligibility is based on headcount, not viability.",
+        "Firms above the bracket are excluded despite a scale gap.",
+        "The same instrument is applied across unrelated sectors.",
+        "No scorecard distinguishes shock, scale, capability and coordination gaps."
+      ],
+      "consequences": [
+        "Misallocation.",
+        "Permanent support to sub-scale firms.",
+        "Viable firms and new entrants crowded out."
+      ],
+      "refactorings": [
+        "Replace the bracket with a viability scorecard.",
+        "Score scale, capability, capital, demand and coordination.",
+        "Make the threshold sector-specific and revisable.",
+        "Separate statistical classification from eligibility for support."
+      ],
+      "instrumentIds": [
+        254,
+        356,
+        315
+      ],
+      "problemIds": [
+        36,
+        8,
+        213
+      ],
+      "failureModeIds": [
+        "scale-mismatch",
+        "measurement-failure"
+      ],
+      "caseIds": [
+        "proton",
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "non-viable-firm-support",
+        "viability-blind-diagnosis",
+        "survival-metric"
+      ],
+      "sources": [
+        "hsieh-olken-2014",
+        "kornai-1986"
+      ]
+    },
+    {
+      "id": "soft-budget-constraint",
+      "name": "Soft Budget Constraint",
+      "family": "firm-scale",
+      "phase": "operation",
+      "definition": "Expected support removes the exit and merger discipline, so the firm adjusts to the budget rather than to the market.",
+      "aliases": [
+        "evergreen support",
+        "bailout equilibrium"
+      ],
+      "context": "The state or a public agency is expected to absorb losses, guarantees or recapitalization.",
+      "temptingResponse": "Keep the firm alive; stopping now would waste what has already been spent.",
+      "whyItFails": [
+        "Losses do not bind, so the firm does not adjust.",
+        "Owners and creditors wait for the next rescue.",
+        "The merger and exit options lose their urgency.",
+        "The fiscal cost compounds."
+      ],
+      "symptoms": [
+        "Repeated recapitalization or guarantee rollover.",
+        "Losses are covered by budget transfers.",
+        "No credible exit or merger deadline.",
+        "Managers optimize for survival, not viability."
+      ],
+      "consequences": [
+        "Fiscal drain.",
+        "Zombie firms.",
+        "Resources trapped in unviable activity."
+      ],
+      "refactorings": [
+        "Set a hard budget constraint and a support sunset.",
+        "Make support conditional on restructuring milestones.",
+        "Separate the diagnostic unit from the disbursement unit.",
+        "Fund exit and transition explicitly."
+      ],
+      "instrumentIds": [
+        254,
+        3,
+        44,
+        45,
+        185
+      ],
+      "problemIds": [
+        36,
+        23,
+        118
+      ],
+      "failureModeIds": [
+        "fiscal-drain",
+        "rent-capture",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "british-leyland",
+        "venezuela-oil-isi",
+        "namc-ys11"
+      ],
+      "relatedIds": [
+        "non-viable-firm-support",
+        "survival-metric",
+        "credit-first-sme-policy",
+        "rent-capture"
+      ],
+      "sources": [
+        "kornai-1986",
+        "caballero-2008"
+      ]
+    },
+    {
+      "id": "viability-blind-diagnosis",
+      "name": "Viability-Blind Diagnosis",
+      "family": "firm-scale",
+      "phase": "design",
+      "definition": "One instrument is applied to four different situations — temporary shock, scale gap, capability gap and coordination gap — because the agency cannot tell them apart.",
+      "aliases": [
+        "one-instrument diagnosis",
+        "gap blindness"
+      ],
+      "context": "Firms in difficulty ask for help, but the agency's signals are lagging and confounded.",
+      "temptingResponse": "Use the standard instrument — credit, training or guarantee — for every firm in difficulty.",
+      "whyItFails": [
+        "A shock needs a bridge; a scale gap needs a change of size.",
+        "Capability support cannot fix a firm with no viable market position.",
+        "Financing a coordination deadlock preserves the deadlock.",
+        "The firm reports information selected by its interest in continued support."
+      ],
+      "symptoms": [
+        "The same instrument is used for all distressed firms.",
+        "No diagnosis of the binding axis.",
+        "Adverse selection: the weakest firms ask first.",
+        "Support continues without a path to viability."
+      ],
+      "consequences": [
+        "Misdiagnosis.",
+        "Wasted support.",
+        "Viable adjustment postponed."
+      ],
+      "refactorings": [
+        "Use a shared diagnostic scorecard.",
+        "Publish the decision rule and evidence requirements.",
+        "Separate diagnosis from disbursement.",
+        "Match the instrument to the gap."
+      ],
+      "instrumentIds": [
+        254,
+        2,
+        356,
+        55
+      ],
+      "problemIds": [
+        36,
+        8,
+        10,
+        25
+      ],
+      "failureModeIds": [
+        "scale-mismatch",
+        "measurement-failure",
+        "implementation-gap"
+      ],
+      "caseIds": [
+        "proton",
+        "malaysia-biovalley"
+      ],
+      "relatedIds": [
+        "size-bracket-fallacy",
+        "non-viable-firm-support",
+        "survival-metric"
+      ],
+      "sources": [
+        "kornai-1986",
+        "oecd-sme-2023"
+      ]
+    },
+    {
+      "id": "survival-metric",
+      "name": "Survival Metric",
+      "family": "firm-scale",
+      "phase": "evaluation",
+      "definition": "The support agency measures firms kept alive, disbursements or jobs maintained, rather than viable firms, value added or completed consolidations.",
+      "aliases": [
+        "portfolio-preservation metric",
+        "survival-as-success"
+      ],
+      "context": "The agency's budget and reputation depend on its portfolio surviving.",
+      "temptingResponse": "Count firms assisted, loans guaranteed and jobs maintained.",
+      "whyItFails": [
+        "Survival is compatible with permanent sub-scale equilibrium.",
+        "The metric rewards disbursement, not viability.",
+        "Exit looks like failure, so the agency avoids it.",
+        "Firms learn to optimize for the metric."
+      ],
+      "symptoms": [
+        "Reports lead with firms assisted and jobs maintained.",
+        "No measure of viability, value added or consolidation.",
+        "The agency resists exit and merger.",
+        "Support is renewed without a threshold test."
+      ],
+      "consequences": [
+        "Metric fixation.",
+        "Fiscal drain.",
+        "Adverse selection."
+      ],
+      "refactorings": [
+        "Measure value added per unit of support.",
+        "Measure survival of viable firms and completed consolidations.",
+        "Publish exit and transition outcomes.",
+        "Separate diagnostic and disbursement functions."
+      ],
+      "instrumentIds": [
+        254,
+        243,
+        244,
+        242
+      ],
+      "problemIds": [
+        36,
+        5,
+        26
+      ],
+      "failureModeIds": [
+        "measurement-failure",
+        "fiscal-drain",
+        "rent-capture"
+      ],
+      "caseIds": [
+        "proton",
+        "british-leyland"
+      ],
+      "relatedIds": [
+        "metric-fixation",
+        "non-viable-firm-support",
+        "soft-budget-constraint"
+      ],
+      "sources": [
+        "campbell-1979",
+        "oecd-sme-2023"
+      ]
+    },
+    {
+      "id": "consolidation-taboo",
+      "name": "Consolidation Taboo",
+      "family": "firm-scale",
+      "phase": "design",
+      "definition": "Fragmentation is defended as diversity and mergers are treated as failure, so no matchmaking, valuation, due diligence or fast competition review is provided.",
+      "aliases": [
+        "merger avoidance",
+        "fragmentation romanticism"
+      ],
+      "context": "Many firms are below minimum viable size, but consolidation is politically and culturally resisted.",
+      "temptingResponse": "Keep the firms independent and support each one separately.",
+      "whyItFails": [
+        "Each owner bears the private cost of merging; the benefit is shared.",
+        "No standard valuation or due-diligence path exists.",
+        "Competition review is slow or hostile to consolidation.",
+        "The sub-scale structure is reproduced."
+      ],
+      "symptoms": [
+        "Mergers are described as failure or loss of identity.",
+        "No matchmaking or valuation support.",
+        "Competition review delays viable combinations.",
+        "Fragmented ownership persists."
+      ],
+      "consequences": [
+        "Scale mismatch.",
+        "Persistent sub-scale firms.",
+        "Wasted support."
+      ],
+      "refactorings": [
+        "Offer merger facilitation, valuation and due diligence.",
+        "Use a fast competition review for combinations that do not harm rivalry.",
+        "Condition support on a consolidation plan where solo viability is absent.",
+        "Protect worker and owner transition."
+      ],
+      "instrumentIds": [
+        330,
+        331,
+        43,
+        44,
+        45
+      ],
+      "problemIds": [
+        36,
+        213,
+        214
+      ],
+      "failureModeIds": [
+        "scale-mismatch",
+        "coordination-failure",
+        "rent-capture"
+      ],
+      "caseIds": [
+        "proton",
+        "british-leyland",
+        "ajaokuta-steel"
+      ],
+      "relatedIds": [
+        "non-viable-firm-support",
+        "small-is-beautiful",
+        "soft-budget-constraint"
+      ],
+      "sources": [
+        "marwell-oliver-1993",
+        "hsieh-olken-2014"
+      ]
+    },
+    {
+      "id": "small-is-beautiful",
+      "name": "Small-Is-Beautiful",
+      "family": "firm-scale",
+      "phase": "design",
+      "definition": "Smallness is romanticized, so public money protects lifestyle, family or niche firms without asking whether the state should subsidize the choice.",
+      "aliases": [
+        "smallness romanticism",
+        "subsistence-enterprise romanticism"
+      ],
+      "context": "Small firms are treated as intrinsically good, and their survival is treated as a public goal.",
+      "temptingResponse": "Protect the small firm because smallness is humane, local and diverse.",
+      "whyItFails": [
+        "The legitimacy of a size choice is not a case for subsidy.",
+        "Many small firms are below viability and cannot reproduce themselves.",
+        "Protection can trap owners and workers in low-return activity.",
+        "The opportunity cost falls on viable firms and new entry."
+      ],
+      "symptoms": [
+        "Smallness is used as the justification for support.",
+        "No viability test; survival is the goal.",
+        "Niche and lifestyle firms are subsidized indefinitely.",
+        "Exit is treated as a cultural loss."
+      ],
+      "consequences": [
+        "Permanent support.",
+        "Low productivity.",
+        "Misallocation."
+      ],
+      "refactorings": [
+        "Separate the legitimacy of smallness from the subsidy case.",
+        "Offer transition support rather than indefinite survival support.",
+        "Protect workers and owners, not the legal form.",
+        "Make the viability threshold explicit."
+      ],
+      "instrumentIds": [
+        254,
+        160,
+        161
+      ],
+      "problemIds": [
+        36,
+        213,
+        8
+      ],
+      "failureModeIds": [
+        "scale-mismatch",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "proton"
+      ],
+      "relatedIds": [
+        "size-bracket-fallacy",
+        "non-viable-firm-support",
+        "consolidation-taboo"
+      ],
+      "sources": [
+        "schumacher-1973",
+        "hsieh-olken-2014"
+      ]
+    },
+    {
+      "id": "credit-first-sme-policy",
+      "name": "Credit-First SME Policy",
+      "family": "firm-scale",
+      "phase": "delivery",
+      "definition": "Credit guarantees and subsidized loans become the default instrument for every firm problem, including scale and coordination gaps.",
+      "aliases": [
+        "credit-first policy",
+        "guarantee-driven lending"
+      ],
+      "context": "SME policy is organized around access to finance.",
+      "temptingResponse": "Guarantee the loan or subsidize the rate and count the firm as supported.",
+      "whyItFails": [
+        "Credit does not change scale, capability, demand access or coordination.",
+        "Guarantees shift risk to the public balance sheet.",
+        "Lenders lend to the guarantee, not to viability.",
+        "Recurring guarantees create a soft budget constraint."
+      ],
+      "symptoms": [
+        "Credit guarantees dominate the instrument mix.",
+        "Loans are rolled over or guaranteed again.",
+        "No viability or consolidation condition.",
+        "Public contingent liabilities grow."
+      ],
+      "consequences": [
+        "Fiscal risk.",
+        "Sub-scale survival.",
+        "Rent capture by lenders and incumbents."
+      ],
+      "refactorings": [
+        "Use credit only where the binding axis is finance.",
+        "Condition guarantees on viability and milestones.",
+        "Combine with merger, shared services or exit support.",
+        "Measure value added, not loan volume."
+      ],
+      "instrumentIds": [
+        3,
+        4,
+        15,
+        25,
+        44,
+        45
+      ],
+      "problemIds": [
+        23,
+        36,
+        8
+      ],
+      "failureModeIds": [
+        "fiscal-drain",
+        "scale-mismatch",
+        "rent-capture"
+      ],
+      "caseIds": [
+        "proton",
+        "british-leyland"
+      ],
+      "relatedIds": [
+        "non-viable-firm-support",
+        "soft-budget-constraint",
+        "survival-metric"
+      ],
+      "sources": [
+        "kornai-1986",
+        "caballero-2008",
+        "oecd-sme-2023"
+      ]
+    },
+    {
+      "id": "incubator-real-estate",
+      "name": "Incubator Real Estate",
+      "family": "techno-productive",
+      "phase": "delivery",
+      "definition": "Buildings, parks and incubators are treated as innovation policy before firms, demand and services exist.",
+      "aliases": [
+        "science-park real estate",
+        "innovation real estate"
+      ],
+      "context": "A region wants an innovation ecosystem and starts with a building.",
+      "temptingResponse": "Build the incubator, science park or innovation hub and expect firms to arrive.",
+      "whyItFails": [
+        "Real estate is not an ecosystem.",
+        "No anchor demand, services or supplier network.",
+        "Occupancy becomes the metric, not firm viability.",
+        "The building is a sunk cost before learning."
+      ],
+      "symptoms": [
+        "Occupancy is reported as success.",
+        "Few firms, weak services, no anchor demand.",
+        "The park is a property project with an innovation label.",
+        "Tenants are selected for filling space, not viability."
+      ],
+      "consequences": [
+        "White elephant.",
+        "Wasted public investment.",
+        "Weak innovation outcomes."
+      ],
+      "refactorings": [
+        "Start from firms, demand and services.",
+        "Use existing space before building.",
+        "Tie occupancy to viability and milestones.",
+        "Measure firm outcomes, not square metres."
+      ],
+      "instrumentIds": [
+        160,
+        161,
+        6,
+        132,
+        249,
+        18
+      ],
+      "problemIds": [
+        213,
+        36,
+        11,
+        25
+      ],
+      "failureModeIds": [
+        "white-elephant",
+        "scale-mismatch",
+        "copy-paste"
+      ],
+      "caseIds": [
+        "malaysia-biovalley",
+        "ajaokuta-steel"
+      ],
+      "relatedIds": [
+        "instrument-toolbox-fallacy",
+        "one-size-fits-all",
+        "white-elephant"
+      ],
+      "sources": [
+        "scott-1998",
+        "porter-1998"
+      ]
+    },
+    {
+      "id": "instrument-toolbox-fallacy",
+      "name": "Instrument Toolbox Fallacy",
+      "family": "techno-productive",
+      "phase": "design",
+      "definition": "A long list of instruments substitutes for diagnosis, sequencing and identification of the binding constraint.",
+      "aliases": [
+        "toolbox fallacy",
+        "instrument inventory"
+      ],
+      "context": "A government adopts an industrial or innovation policy as a menu of instruments.",
+      "temptingResponse": "Adopt every instrument that successful countries used: clusters, incubators, tax credits, PPPs, export promotion.",
+      "whyItFails": [
+        "Instruments are not a strategy.",
+        "The binding constraint is not identified.",
+        "Instruments interact and substitute for one another.",
+        "Sequencing and capacity are ignored."
+      ],
+      "symptoms": [
+        "The policy is a list of instruments.",
+        "No diagnosis or prioritization.",
+        "Every ministry has its own instrument.",
+        "Evaluation measures activity, not the binding constraint."
+      ],
+      "consequences": [
+        "Implementation gap.",
+        "Copy-paste failure.",
+        "Wasted resources."
+      ],
+      "refactorings": [
+        "Diagnose the binding constraint first.",
+        "Choose the smallest instrument set that addresses it.",
+        "Sequence by capability and demand.",
+        "Publish what will not be done."
+      ],
+      "instrumentIds": [
+        20,
+        13,
+        21,
+        298,
+        243,
+        244
+      ],
+      "problemIds": [
+        5,
+        25,
+        26
+      ],
+      "failureModeIds": [
+        "implementation-gap",
+        "copy-paste",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "malaysia-biovalley",
+        "proton"
+      ],
+      "relatedIds": [
+        "viability-blind-diagnosis",
+        "incubator-real-estate",
+        "reform-by-announcement"
+      ],
+      "sources": [
+        "rodrik-2007",
+        "andrews-2017"
+      ]
+    },
+    {
+      "id": "innovation-equals-rd-subsidy",
+      "name": "Innovation Equals R&D Subsidy",
+      "family": "techno-productive",
+      "phase": "design",
+      "definition": "Innovation policy is reduced to R&D grants, tax credits and patent counts, ignoring absorption, diffusion, demand, management and standards.",
+      "aliases": [
+        "R&D substitution",
+        "patent-count innovation"
+      ],
+      "context": "A government wants an innovation policy and reaches for R&D subsidies.",
+      "temptingResponse": "Fund R&D, count patents and treat the innovation system as solved.",
+      "whyItFails": [
+        "Most capability is absorbed through production, suppliers and demand.",
+        "R&D grants can fund activity without commercialization.",
+        "Patent counts measure output, not capability or diffusion.",
+        "Management, standards and demand are left out."
+      ],
+      "symptoms": [
+        "R&D spending and patents are the headline targets.",
+        "No diffusion, absorption or commercialization measure.",
+        "Firms cannot use the research.",
+        "Innovation policy is disconnected from production."
+      ],
+      "consequences": [
+        "Technology dependence.",
+        "Measurement failure.",
+        "Weak diffusion."
+      ],
+      "refactorings": [
+        "Define innovation as capability in use.",
+        "Fund absorption, diffusion and demand.",
+        "Use stage-gate and commercialization milestones.",
+        "Measure adoption and value added, not only patents."
+      ],
+      "instrumentIds": [
+        119,
+        120,
+        163,
+        164,
+        33,
+        201
+      ],
+      "problemIds": [
+        10,
+        121,
+        223,
+        128
+      ],
+      "failureModeIds": [
+        "technology-dependence",
+        "measurement-failure",
+        "copy-paste"
+      ],
+      "caseIds": [
+        "malaysia-biovalley",
+        "fifth-generation"
+      ],
+      "relatedIds": [
+        "metric-fixation",
+        "cargo-cult-adoption",
+        "technology-import-fetishism"
+      ],
+      "sources": [
+        "lall-1992",
+        "bell-pavitt-1993",
+        "griliches-1990"
+      ]
+    },
+    {
+      "id": "protection-without-sunset",
+      "name": "Protection Without Sunset",
+      "family": "techno-productive",
+      "phase": "operation",
+      "definition": "Infant-industry protection has no performance test, export milestone or exit.",
+      "aliases": [
+        "permanent infant industry",
+        "protection without discipline"
+      ],
+      "context": "A domestic industry is protected to allow it to catch up.",
+      "temptingResponse": "Protect the industry until it is strong enough.",
+      "whyItFails": [
+        "Protection becomes an entitlement.",
+        "No performance test or sunset exists.",
+        "Domestic prices rise and quality stagnates.",
+        "Rents are captured by incumbents."
+      ],
+      "symptoms": [
+        "Protection has no end date.",
+        "No export, quality or productivity milestone.",
+        "Domestic prices exceed import prices.",
+        "New entrants are excluded."
+      ],
+      "consequences": [
+        "Infant industry without discipline.",
+        "Rent capture.",
+        "Fiscal drain."
+      ],
+      "refactorings": [
+        "Attach sunset and performance tests.",
+        "Use export, quality and productivity milestones.",
+        "Keep entry and competition open.",
+        "Publish the cost of protection."
+      ],
+      "instrumentIds": [
+        245,
+        242,
+        301,
+        294,
+        43
+      ],
+      "problemIds": [
+        36,
+        214,
+        10
+      ],
+      "failureModeIds": [
+        "infant-industry-without-discipline",
+        "rent-capture",
+        "political-capture"
+      ],
+      "caseIds": [
+        "license-raj",
+        "argentine-isi",
+        "proton"
+      ],
+      "relatedIds": [
+        "rent-capture",
+        "soft-budget-constraint",
+        "local-content-without-capability"
+      ],
+      "sources": [
+        "amsden-1989",
+        "wade-1990",
+        "chang-2002"
+      ]
+    },
+    {
+      "id": "investment-incentive-race",
+      "name": "Investment Incentive Race",
+      "family": "techno-productive",
+      "phase": "design",
+      "definition": "FDI is attracted with escalating subsidies and incentives without linkage, absorption or cost-benefit discipline.",
+      "aliases": [
+        "FDI subsidy race",
+        "incentive competition"
+      ],
+      "context": "Regions compete for mobile investment.",
+      "temptingResponse": "Offer tax holidays, land, infrastructure and grants to win the investor.",
+      "whyItFails": [
+        "Incentives are competed away across jurisdictions.",
+        "The investor may produce an enclave with few linkages.",
+        "The fiscal cost exceeds the benefit.",
+        "No absorption or upgrading requirement."
+      ],
+      "symptoms": [
+        "Incentives rise with each bid.",
+        "No linkage or local content plan.",
+        "The project is footloose.",
+        "Cost-benefit analysis is absent."
+      ],
+      "consequences": [
+        "Enclave growth.",
+        "Fiscal drain.",
+        "Rent capture."
+      ],
+      "refactorings": [
+        "Set a regional incentive ceiling.",
+        "Require linkage, training and absorption plans.",
+        "Publish cost-benefit and additionality tests.",
+        "Prefer aftercare and supplier development."
+      ],
+      "instrumentIds": [
+        5,
+        27,
+        107,
+        109,
+        302,
+        300
+      ],
+      "problemIds": [
+        2,
+        15,
+        249,
+        214
+      ],
+      "failureModeIds": [
+        "enclave-growth",
+        "rent-capture",
+        "fiscal-drain",
+        "political-capture"
+      ],
+      "caseIds": [
+        "mexico-maquiladora",
+        "proton",
+        "china-solar-boom"
+      ],
+      "relatedIds": [
+        "local-content-without-capability",
+        "protection-without-sunset",
+        "rent-capture"
+      ],
+      "sources": [
+        "oman-2000",
+        "amsden-1989"
+      ]
+    },
+    {
+      "id": "local-content-without-capability",
+      "name": "Local Content Without Capability",
+      "family": "techno-productive",
+      "phase": "delivery",
+      "definition": "Local sourcing is mandated without supplier development, certification and quality upgrading.",
+      "aliases": [
+        "local content mandate",
+        "supplier mandate"
+      ],
+      "context": "A government wants local value capture from FDI or procurement.",
+      "temptingResponse": "Require a share of local inputs by law.",
+      "whyItFails": [
+        "Local suppliers may not meet quality, cost or delivery standards.",
+        "Mandates create rents and low-quality local monopolies.",
+        "Lead firms evade or absorb the cost.",
+        "No capability transfer to suppliers."
+      ],
+      "symptoms": [
+        "Local content targets rise without supplier capability.",
+        "Quality problems or price premiums.",
+        "Lead firms import disguised inputs.",
+        "No supplier development program."
+      ],
+      "consequences": [
+        "Rent capture.",
+        "Technology dependence.",
+        "Partial reform."
+      ],
+      "refactorings": [
+        "Pair mandates with supplier development.",
+        "Certify and upgrade local suppliers.",
+        "Phase targets with capability milestones.",
+        "Publish quality and cost data."
+      ],
+      "instrumentIds": [
+        294,
+        11,
+        30,
+        208,
+        300,
+        304
+      ],
+      "problemIds": [
+        11,
+        12,
+        10,
+        53
+      ],
+      "failureModeIds": [
+        "rent-capture",
+        "technology-dependence",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "mexico-maquiladora",
+        "proton",
+        "venezuela-oil-isi"
+      ],
+      "relatedIds": [
+        "protection-without-sunset",
+        "investment-incentive-race",
+        "technology-import-fetishism"
+      ],
+      "sources": [
+        "tordo-2013",
+        "rodrik-2007"
+      ]
+    },
+    {
+      "id": "technology-import-fetishism",
+      "name": "Technology-Import Fetishism",
+      "family": "techno-productive",
+      "phase": "operation",
+      "definition": "Frontier equipment and turnkey plants are bought as a substitute for absorptive capability; leapfrogging is assumed.",
+      "aliases": [
+        "turnkey fallacy",
+        "leapfrogging illusion"
+      ],
+      "context": "A latecomer wants the frontier technology without the capability to use it.",
+      "temptingResponse": "Buy the most advanced equipment and import the turnkey plant.",
+      "whyItFails": [
+        "Equipment without capability becomes a black box.",
+        "Engineers cannot modify, maintain or improve the process.",
+        "Spare parts and platforms remain foreign.",
+        "The capability gap reopens."
+      ],
+      "symptoms": [
+        "Turnkey plants and imported equipment dominate.",
+        "No local design, maintenance or process engineering.",
+        "Licences renew without local absorption.",
+        "Leapfrogging is claimed but not measured."
+      ],
+      "consequences": [
+        "Technology dependence.",
+        "Defensive modernization.",
+        "Partial reform."
+      ],
+      "refactorings": [
+        "Buy capability with the equipment.",
+        "Fund absorption, maintenance and process engineering.",
+        "Use staged local design and supplier development.",
+        "Measure local capability, not just installed capacity."
+      ],
+      "instrumentIds": [
+        28,
+        33,
+        201,
+        38,
+        39,
+        337
+      ],
+      "problemIds": [
+        10,
+        222,
+        227,
+        125
+      ],
+      "failureModeIds": [
+        "technology-dependence",
+        "copy-paste",
+        "partial-reform"
+      ],
+      "caseIds": [
+        "iptn-aircraft",
+        "fifth-generation",
+        "china-solar-boom"
+      ],
+      "relatedIds": [
+        "innovation-equals-rd-subsidy",
+        "cargo-cult-adoption",
+        "protection-without-sunset"
+      ],
+      "sources": [
+        "lall-1992",
+        "bell-pavitt-1993",
+        "amsden-1989"
+      ]
+    },
+    {
+      "id": "cost-plus-reimbursement",
+      "name": "Cost-Plus Reimbursement",
+      "family": "incentive",
+      "phase": "delivery",
+      "definition": "The buyer reimburses the supplier's documented costs plus a fixed fee, so the supplier's revenue is invariant to whether a cost was necessary.",
+      "aliases": [
+        "cost-plus contracting",
+        "cost-plus pricing",
+        "cost reimbursement"
+      ],
+      "context": "Complex procurement, research funding or service contracts where the buyer cannot fully specify the deliverable in advance and cannot audit every cost.",
+      "temptingResponse": "Pay the supplier what it costs plus a fair margin: the price is provably cost-based and no one can accuse the buyer of underpaying.",
+      "whyItFails": [
+        "Revenue rises with every admissible cost, so economising earns nothing.",
+        "Gold-plating and padded overheads are rational: each added cost returns with a fee on top.",
+        "An audit can test whether a cost was incurred, not whether it was necessary.",
+        "The buyer pays for inputs, never for the output the contract was meant to buy.",
+        "The leanest supplier is the one least able to compete."
+      ],
+      "symptoms": [
+        "Unit costs drift up while the delivered quantity is flat.",
+        "Line items multiply: more cost categories, not better outputs.",
+        "Change orders appear whenever the scope is fixed.",
+        "Proposed savings reappear elsewhere as new cost items.",
+        "Auditors argue about allocation keys rather than value."
+      ],
+      "consequences": [
+        "Cost inflation and gold-plating funded by the buyer.",
+        "Weak incentive to shorten schedules or innovate.",
+        "Audit burden substituting for accountability.",
+        "Overruns that settle into a soft budget for the programme."
+      ],
+      "refactorings": [
+        "Move to fixed-price or target-cost contracts with shared pain and gain.",
+        "Benchmark the cost base against independent references before award.",
+        "Pay per output and outcome, not per input.",
+        "Publish unit costs and cost breakdowns for comparison.",
+        "Cap reimbursable categories; justify and approve new ones."
+      ],
+      "instrumentIds": [
+        47,
+        232,
+        272
+      ],
+      "problemIds": [
+        26,
+        5
+      ],
+      "failureModeIds": [
+        "fiscal-drain",
+        "rent-capture"
+      ],
+      "caseIds": [],
+      "relatedIds": [
+        "principal-agent-drift",
+        "rent-capture",
+        "soft-budget-constraint",
+        "white-elephant"
+      ],
+      "sources": [
+        "laffont-tirole-1993",
+        "williamson-1985",
+        "flyvbjerg-2014"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "brown-1998",
+      "label": "Brown, W. J., Malveau, R. C., McCormick, H. W., & Mowbray, T. J. (1998). AntiPatterns: Refactoring Software, Architectures, and Projects in Crisis. Wiley."
+    },
+    {
+      "id": "brooks-1975",
+      "label": "Brooks, F. P. (1975). The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley."
+    },
+    {
+      "id": "arnstein-1969",
+      "label": "Arnstein, S. R. (1969). A Ladder of Citizen Participation. Journal of the American Institute of Planners, 35(4), 216–224."
+    },
+    {
+      "id": "olson-1965",
+      "label": "Olson, M. (1965). The Logic of Collective Action: Public Goods and the Theory of Groups. Harvard University Press."
+    },
+    {
+      "id": "ostrom-1990",
+      "label": "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press."
+    },
+    {
+      "id": "hardin-1968",
+      "label": "Hardin, G. (1968). The Tragedy of the Commons. Science, 162(3859), 1243–1248."
+    },
+    {
+      "id": "tsebelis-2002",
+      "label": "Tsebelis, G. (2002). Veto Players: How Political Institutions Work. Princeton University Press."
+    },
+    {
+      "id": "parkinson-1957",
+      "label": "Parkinson, C. N. (1957). Parkinson's Law and Other Studies in Administration. Houghton Mifflin."
+    },
+    {
+      "id": "jensen-meckling-1976",
+      "label": "Jensen, M. C., & Meckling, W. H. (1976). Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure. Journal of Financial Economics, 3(4), 305–360."
+    },
+    {
+      "id": "moe-1984",
+      "label": "Moe, T. M. (1984). The New Economics of Organization. American Journal of Political Science, 28(4), 739–777."
+    },
+    {
+      "id": "campbell-1979",
+      "label": "Campbell, D. T. (1979). Assessing the Impact of Planned Social Change. Evaluation and Program Planning, 2(1), 67–90."
+    },
+    {
+      "id": "goodhart-1975",
+      "label": "Goodhart, C. (1975). Problems of Monetary Management: The U.K. Experience. Reserve Bank of Australia."
+    },
+    {
+      "id": "muller-2018",
+      "label": "Muller, J. Z. (2018). The Tyranny of Metrics. Princeton University Press."
+    },
+    {
+      "id": "kerr-1975",
+      "label": "Kerr, S. (1975). On the Folly of Rewarding A, While Hoping for B. Academy of Management Journal, 18(4), 769–783."
+    },
+    {
+      "id": "merton-1936",
+      "label": "Merton, R. K. (1936). The Unanticipated Consequences of Purposive Social Action. American Sociological Review, 1(6), 894–904."
+    },
+    {
+      "id": "krueger-1974",
+      "label": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291–303."
+    },
+    {
+      "id": "hellman-2000",
+      "label": "Hellman, J., Jones, G., & Kaufmann, D. (2000). Seize the State, Seize the Day: State Capture, Corruption, and Influence in Transition. World Bank Policy Research Working Paper 2444."
+    },
+    {
+      "id": "alesina-tabellini-1990",
+      "label": "Alesina, A., & Tabellini, G. (1990). A Positive Theory of Fiscal Deficits and Government Debt. Review of Economic Studies, 57(3), 403–414."
+    },
+    {
+      "id": "janis-1972",
+      "label": "Janis, I. L. (1972). Victims of Groupthink: A Psychological Study of Foreign-Policy Decisions and Fiascoes. Houghton Mifflin."
+    },
+    {
+      "id": "sunstein-hastie-2015",
+      "label": "Sunstein, C. R., & Hastie, R. (2015). Wiser: Getting Beyond Groupthink to Make Groups Smarter. Harvard Business Review Press."
+    },
+    {
+      "id": "feynman-1974",
+      "label": "Feynman, R. P. (1974). Cargo Cult Science. Caltech Commencement Address."
+    },
+    {
+      "id": "scott-1998",
+      "label": "Scott, J. C. (1998). Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed. Yale University Press."
+    },
+    {
+      "id": "andrews-2017",
+      "label": "Andrews, M., Pritchett, L., & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press."
+    },
+    {
+      "id": "pritchett-2013",
+      "label": "Pritchett, L., Woolcock, M., & Andrews, M. (2013). Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation. Journal of Development Studies, 49(1), 1–18."
+    },
+    {
+      "id": "porter-1995",
+      "label": "Porter, T. M. (1995). Trust in Numbers: The Pursuit of Objectivity in Science and Public Life. Princeton University Press."
+    },
+    {
+      "id": "wilson-1989",
+      "label": "Wilson, J. Q. (1989). Bureaucracy: What Government Agencies Do and Why They Do It. Basic Books."
+    },
+    {
+      "id": "merton-1940",
+      "label": "Merton, R. K. (1940). Bureaucratic Structure and Personality. Social Forces, 18(4), 560–568."
+    },
+    {
+      "id": "michels-1911",
+      "label": "Michels, R. (1911). Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy. English translation, 1915."
+    },
+    {
+      "id": "pressman-1973",
+      "label": "Pressman, J. L., & Wildavsky, A. (1973). Implementation: How Great Expectations in Washington Are Dashed in Oakland. University of California Press."
+    },
+    {
+      "id": "flyvbjerg-2014",
+      "label": "Flyvbjerg, B. (2014). What You Should Know About Megaprojects and Why: An Overview. Project Management Journal, 45(2), 6–19."
+    },
+    {
+      "id": "easterly-2001",
+      "label": "Easterly, W. (2001). The Elusive Quest for Growth: Economists' Adventures and Misadventures in the Tropics. MIT Press."
+    },
+    {
+      "id": "sheffi-2005",
+      "label": "Sheffi, Y. (2005). The Resilient Enterprise: Overcoming Vulnerability for Competitive Advantage. MIT Press."
+    },
+    {
+      "id": "oecd-2023",
+      "label": "OECD. (2023). Supply Chain Resilience: A Policy Toolkit. OECD Publishing."
+    },
+    {
+      "id": "baldwin-2016",
+      "label": "Baldwin, R. (2016). The Great Convergence: Information Technology and the New Globalization. Harvard University Press."
+    },
+    {
+      "id": "hirschman-1970",
+      "label": "Hirschman, A. O. (1970). Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States. Harvard University Press."
+    },
+    {
+      "id": "kornai-1986",
+      "label": "Kornai, J. (1986). The Soft Budget Constraint. Kyklos, 39(1), 3–30."
+    },
+    {
+      "id": "caballero-2008",
+      "label": "Caballero, R. J., Hoshi, T., & Kashyap, A. K. (2008). Zombie Lending and Depressed Restructuring in Japan. American Economic Review, 98(5), 1943–1977."
+    },
+    {
+      "id": "marwell-oliver-1993",
+      "label": "Marwell, G., & Oliver, P. (1993). The Critical Mass in Collective Action: A Micro-Social Theory. Cambridge University Press."
+    },
+    {
+      "id": "granovetter-1978",
+      "label": "Granovetter, M. (1978). Threshold Models of Collective Behavior. American Journal of Sociology, 83(6), 1420–1443."
+    },
+    {
+      "id": "hsieh-olken-2014",
+      "label": "Hsieh, C.-T., & Olken, B. A. (2014). The Missing 'Missing Middle' of the Size Distribution of Firms. Journal of Economic Perspectives, 28(4), 3–24."
+    },
+    {
+      "id": "schumacher-1973",
+      "label": "Schumacher, E. F. (1973). Small Is Beautiful: A Study of Economics as if People Mattered. Blond & Briggs."
+    },
+    {
+      "id": "amsden-1989",
+      "label": "Amsden, A. H. (1989). Asia's Next Giant: South Korea and Late Industrialization. Oxford University Press."
+    },
+    {
+      "id": "wade-1990",
+      "label": "Wade, R. (1990). Governing the Market: Economic Theory and the Role of Government in East Asian Industrialization. Princeton University Press."
+    },
+    {
+      "id": "chang-2002",
+      "label": "Chang, H.-J. (2002). Kicking Away the Ladder: Development Strategy in Historical Perspective. Anthem Press."
+    },
+    {
+      "id": "lall-1992",
+      "label": "Lall, S. (1992). Technological Capabilities and Industrialization. World Development, 20(2), 165–186."
+    },
+    {
+      "id": "bell-pavitt-1993",
+      "label": "Bell, M., & Pavitt, K. (1993). Technological Accumulation and Industrial Growth: Contrasts Between Developed and Developing Countries. Industrial and Corporate Change, 2(2), 157–210."
+    },
+    {
+      "id": "rodrik-2007",
+      "label": "Rodrik, D. (2007). Normalizing Industrial Policy. Commission on Growth and Development Working Paper 3."
+    },
+    {
+      "id": "oman-2000",
+      "label": "Oman, C. (2000). Policy Competition for Foreign Direct Investment: A Study of Competition among Governments to Attract FDI. OECD Development Centre."
+    },
+    {
+      "id": "tordo-2013",
+      "label": "Tordo, S., Warner, M., Manzano, O., & Anouti, Y. (2013). Local Content Policies in the Oil and Gas Sector. World Bank."
+    },
+    {
+      "id": "griliches-1990",
+      "label": "Griliches, Z. (1990). Patent Statistics as Economic Indicators: A Survey. Journal of Economic Literature, 28(4), 1661–1707."
+    },
+    {
+      "id": "oecd-sme-2023",
+      "label": "OECD. (2023). SME and Entrepreneurship Outlook 2023. OECD Publishing."
+    },
+    {
+      "id": "porter-1998",
+      "label": "Porter, M. E. (1998). Clusters and the New Economics of Competition. Harvard Business Review, 76(6), 77–90."
+    },
+    {
+      "id": "laffont-tirole-1993",
+      "label": "Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press."
+    },
+    {
+      "id": "williamson-1985",
+      "label": "Williamson, O. E. (1985). The Economic Institutions of Capitalism. Free Press."
+    },
+    {
+      "id": "johnson-1982",
+      "label": "Johnson, C. (1982). MITI and the Japanese Miracle: The Growth of Industrial Policy, 1925–1975. Stanford University Press."
+    },
+    {
+      "id": "okazaki-kiyota-2003",
+      "label": "Okazaki, T., & Kiyota, K. (2003). Japan's Technology Acquisition Management Policy and Corporate Performance. RIETI Research & Review, 012.",
+      "url": "https://www.rieti.go.jp/en/papers/research-review/012.html"
+    }
+  ]
+}

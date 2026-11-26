@@ -1,0 +1,1778 @@
+{
+  "meta": {
+    "title": "Atlas of Failure Action",
+    "description": "A sourced catalogue of policies, programs, initiatives, firms and projects that failed or underperformed, structured by failure mode and linked to the instruments and problems of the Atlas of Collective Action.",
+    "version": 6
+  },
+  "types": [
+    {
+      "id": "policy",
+      "name": "Policy",
+      "definition": "A doctrine or rule regime: import substitution, export-led growth, licensing, local-content rules."
+    },
+    {
+      "id": "program",
+      "name": "Program",
+      "definition": "A multi-project budgeted effort: an industrial drive, a state-enterprise expansion, a rural development campaign."
+    },
+    {
+      "id": "initiative",
+      "name": "Initiative",
+      "definition": "A time-bound campaign or coordinated push with a named goal."
+    },
+    {
+      "id": "firm",
+      "name": "Firm",
+      "definition": "A specific enterprise: a state-owned company, a national champion, a protected monopolist."
+    },
+    {
+      "id": "project",
+      "name": "Project",
+      "definition": "A single investment: a steel complex, a techno-city, a port, a plant."
+    },
+    {
+      "id": "institution",
+      "name": "Institution",
+      "definition": "An agency or body: a development bank, a research institute, an extension service."
+    },
+    {
+      "id": "law",
+      "name": "Law",
+      "definition": "A statute or regulation: a licensing act, a tariff law, a local-content rule."
+    },
+    {
+      "id": "fund",
+      "name": "Fund",
+      "definition": "A financing vehicle: a loan guarantee, a sovereign fund, a venture fund."
+    },
+    {
+      "id": "zone",
+      "name": "Zone",
+      "definition": "A spatial intervention: an export processing zone, a science park, a cluster."
+    },
+    {
+      "id": "mission",
+      "name": "Mission",
+      "definition": "A technology mission: a fifth-generation computer, a moon shot, an ARPA-style programme."
+    },
+    {
+      "id": "partnership",
+      "name": "Partnership",
+      "definition": "A public-private arrangement: a PPP, a joint venture, a co-investment vehicle."
+    },
+    {
+      "id": "instrument",
+      "name": "Instrument",
+      "definition": "A generic tool: a tariff, a subsidy, a procurement rule, a tax credit."
+    }
+  ],
+  "modes": [
+    {
+      "id": "rent-capture",
+      "name": "Rent Capture",
+      "definition": "Support is captured by incumbents and converted into rents rather than capability.",
+      "warningSigns": [
+        "Licences or subsidies become scarce assets",
+        "Lobbying intensity rises with support",
+        "Performance milestones are not enforced"
+      ]
+    },
+    {
+      "id": "white-elephant",
+      "name": "White Elephant",
+      "definition": "A prestige project proceeds without demand, capability or complementary infrastructure.",
+      "warningSigns": [
+        "No anchor customer",
+        "No operator capability",
+        "Cost overruns before first output"
+      ]
+    },
+    {
+      "id": "fiscal-drain",
+      "name": "Fiscal Drain",
+      "definition": "Recurrent costs and losses exceed the state's fiscal capacity.",
+      "warningSigns": [
+        "Budget transfers cover operating losses",
+        "Contingent liabilities grow",
+        "Maintenance is deferred"
+      ]
+    },
+    {
+      "id": "implementation-gap",
+      "name": "Implementation Gap",
+      "definition": "The state lacks the administrative capacity to deliver the policy as designed.",
+      "warningSigns": [
+        "Repeated delays",
+        "Coordination meetings replace decisions",
+        "Field staff lack authority"
+      ]
+    },
+    {
+      "id": "infant-industry-without-discipline",
+      "name": "Infant Industry Without Discipline",
+      "definition": "Protection becomes permanent because no export or performance test is enforced.",
+      "warningSigns": [
+        "Protection has no sunset",
+        "Domestic prices exceed import prices",
+        "Export milestones are absent"
+      ]
+    },
+    {
+      "id": "coordination-failure",
+      "name": "Coordination Failure",
+      "definition": "Complementary investments do not arrive together, so the project cannot function.",
+      "warningSigns": [
+        "Plant without power",
+        "Factory without suppliers",
+        "Port without roads"
+      ]
+    },
+    {
+      "id": "technology-dependence",
+      "name": "Technology Dependence",
+      "definition": "The technology is imported without absorption, so capability never localizes.",
+      "warningSigns": [
+        "Licences renew without local design",
+        "Engineers cannot modify the process",
+        "Spare parts and platforms remain foreign"
+      ]
+    },
+    {
+      "id": "dutch-disease",
+      "name": "Dutch Disease",
+      "definition": "Resource rents appreciate the currency and crowd out tradable industry.",
+      "warningSigns": [
+        "Real exchange rate appreciation",
+        "Manufacturing share falls",
+        "Resource revenue dominates the budget"
+      ]
+    },
+    {
+      "id": "scale-mismatch",
+      "name": "Scale Mismatch",
+      "definition": "The project is too large or too small for the available market and capability.",
+      "warningSigns": [
+        "Minimum efficient scale exceeds domestic demand",
+        "Exports are assumed rather than contracted",
+        "Capacity utilization stays low"
+      ]
+    },
+    {
+      "id": "political-capture",
+      "name": "Political Capture",
+      "definition": "The policy serves political coalitions rather than the stated development goal.",
+      "warningSigns": [
+        "Appointments reward loyalty",
+        "Losses are socialized",
+        "Evaluation is suppressed"
+      ]
+    },
+    {
+      "id": "measurement-failure",
+      "name": "Measurement Failure",
+      "definition": "The programme cannot tell success from failure, so it cannot correct itself.",
+      "warningSigns": [
+        "No baseline",
+        "No independent evaluation",
+        "Outputs counted instead of outcomes"
+      ]
+    },
+    {
+      "id": "copy-paste",
+      "name": "Copy-Paste Policy",
+      "definition": "A policy is transplanted without the institutions and conditions that made it work elsewhere.",
+      "warningSigns": [
+        "The model is cited but its conditions are not",
+        "Local capability is assumed",
+        "The reform is announced before it is sequenced"
+      ]
+    },
+    {
+      "id": "single-source",
+      "name": "Single-Source Dependence",
+      "definition": "A critical input comes from one supplier or country, with no qualified substitute.",
+      "warningSigns": [
+        "One supplier or country dominates",
+        "No qualified second source",
+        "No buffer or substitution plan"
+      ]
+    },
+    {
+      "id": "chokepoint",
+      "name": "Chokepoint Failure",
+      "definition": "A port, strait, border or corridor is a single point of failure.",
+      "warningSigns": [
+        "A large share of flows passes one node",
+        "No alternative route",
+        "The node has no redundancy"
+      ]
+    },
+    {
+      "id": "no-buffer",
+      "name": "No Buffer",
+      "definition": "No reserves exist, so a disruption becomes a shortage.",
+      "warningSigns": [
+        "Just-in-time everywhere",
+        "No strategic stockpile",
+        "No release rules"
+      ]
+    },
+    {
+      "id": "sanctions-exposure",
+      "name": "Sanctions and Export-Control Exposure",
+      "definition": "Legal and political controls can cut off supply or market access.",
+      "warningSigns": [
+        "Critical inputs from a sanctioned or rival jurisdiction",
+        "No compliance capacity",
+        "No allied alternative"
+      ]
+    },
+    {
+      "id": "visibility-failure",
+      "name": "Visibility Failure",
+      "definition": "The state and firms cannot see tiers, inventories, chokepoints or origin until a shortage exposes them.",
+      "warningSigns": [
+        "No tier mapping",
+        "No inventory data",
+        "No origin traceability"
+      ]
+    },
+    {
+      "id": "enclave-growth",
+      "name": "Enclave Growth",
+      "definition": "Growth in foreign-owned export sectors with few domestic linkages, coexisting with stagnation in the rest of the economy.",
+      "warningSigns": [
+        "Export sector grows while domestic suppliers do not",
+        "Foreign ownership dominates the dynamic sector",
+        "Wages and productivity diverge",
+        "Infrastructure serves the enclave only"
+      ]
+    },
+    {
+      "id": "planning-failure",
+      "name": "Planning Failure",
+      "definition": "Central allocation cannot process dispersed information; output targets produce shortages, quality neglect and suppressed innovation.",
+      "warningSigns": [
+        "Output targets replace demand",
+        "Soft budget constraints",
+        "Shortages alongside surpluses",
+        "Prices suppressed",
+        "No exit or entry"
+      ]
+    },
+    {
+      "id": "defensive-modernization",
+      "name": "Defensive Modernization",
+      "definition": "Importing military and technical hardware without institutional reform; the capability gap reopens.",
+      "warningSigns": [
+        "Arsenals and shipyards without legal reform",
+        "Technology imported but not absorbed",
+        "Military reform without fiscal or administrative reform",
+        "The gap reopens after the first generation"
+      ]
+    },
+    {
+      "id": "concession-debt",
+      "name": "Concession and Debt",
+      "definition": "Financing modernization through foreign concessions and loans; fiscal dependency and loss of sovereignty.",
+      "warningSigns": [
+        "Concessions for infrastructure and minerals",
+        "Foreign debt rising",
+        "Budget dependent on foreign lenders",
+        "Sovereignty traded for finance"
+      ]
+    },
+    {
+      "id": "partial-reform",
+      "name": "Partial Reform",
+      "definition": "Technical or legal change without the complementary institutions; the reform cannot take root.",
+      "warningSigns": [
+        "Legal reform without enforcement",
+        "Technology without skills",
+        "New agencies without budget or authority",
+        "Reform stops at the capital"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "ajaokuta-steel",
+      "name": "Ajaokuta Steel Complex",
+      "type": "project",
+      "country": "Nigeria",
+      "region": "West Africa",
+      "period": "1979–",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [37, 332],
+      "problemIds": [115, 217],
+      "modes": ["white-elephant", "fiscal-drain", "implementation-gap", "coordination-failure"],
+      "summary": "A massive integrated steel complex meant to anchor Nigerian industrialization; it never reached integrated production.",
+      "whatHappened": "The complex was built with foreign contractors, repeatedly redesigned and delayed, and left incomplete. Nigeria continued to import much of its steel while the plant consumed capital and maintenance budgets.",
+      "whyItFailed": [
+        "No anchor demand or downstream steel-using sector was in place",
+        "Raw-material, power and transport logistics were not coordinated with the plant",
+        "Project management and contract disputes repeatedly reset the schedule",
+        "Operating capability was not built alongside the facility"
+      ],
+      "warningSigns": [
+        "Cost overruns before first output",
+        "No operator or maintenance plan",
+        "No committed domestic buyers",
+        "Repeated redesign of plant scope"
+      ],
+      "lessons": [
+        "Start from demand and downstream users, not from the plant",
+        "Phase the investment and prove one line before scaling",
+        "Contract operations and maintenance from the start",
+        "Publish independent cost and schedule audits"
+      ],
+      "debate": "Defenders argue Nigeria's resource base justified a steel complex; critics argue the failure was execution and sequencing, not the idea of steel.",
+      "sources": [
+        { "label": "World Bank. (1994). Nigeria: Structural Adjustment Program — Policies, Implementation, and Impact. World Bank." },
+        { "label": "Easterly, W. (2001). The Elusive Quest for Growth. MIT Press." }
+      ]
+    },
+    {
+      "id": "license-raj",
+      "name": "License Raj",
+      "type": "policy",
+      "country": "India",
+      "region": "South Asia",
+      "period": "1947–1991",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [21, 301, 294],
+      "problemIds": [41, 213],
+      "modes": ["rent-capture", "implementation-gap", "infant-industry-without-discipline"],
+      "summary": "Industrial licensing, import controls and public-sector reservation restricted entry, scale and diversification for four decades.",
+      "whatHappened": "Firms needed licences to expand, diversify or import. Capacity licensing created shortages alongside idle capacity, and the system generated rents for incumbents and administrators. Liberalization began in 1991.",
+      "whyItFailed": [
+        "Planners could not process the information needed to allocate capacity",
+        "Licences became scarce assets and rent sources",
+        "Entry and scale were restricted in the name of planning",
+        "Export discipline was weak and domestic competition was limited"
+      ],
+      "warningSigns": [
+        "Long approval queues",
+        "Capacity shortages alongside excess capacity",
+        "Low export intensity",
+        "Licences traded as assets"
+      ],
+      "lessons": [
+        "Use rule-based regulation with automatic entry",
+        "Put sunset clauses on restrictions",
+        "Protect competition while correcting market failures",
+        "Measure outcomes, not approvals"
+      ],
+      "debate": "Some credit the licence regime with building industrial breadth; the mainstream view is that it suppressed productivity and was dismantled too slowly.",
+      "sources": [
+        { "label": "Bhagwati, J., & Desai, P. (1970). India: Planning for Industrialization. Oxford University Press." },
+        { "label": "Panagariya, A. (2008). India: The Emerging Giant. Oxford University Press." }
+      ]
+    },
+    {
+      "id": "argentine-isi",
+      "name": "Argentine Import-Substitution Industrialization",
+      "type": "policy",
+      "country": "Argentina",
+      "region": "South America",
+      "period": "1940s–1980s",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [301, 5, 230],
+      "problemIds": [51, 54],
+      "modes": ["rent-capture", "fiscal-drain", "infant-industry-without-discipline"],
+      "summary": "Protection behind tariffs and quotas built domestic industry, but without export discipline or fiscal stability.",
+      "whatHappened": "ISI produced initial growth and industrial employment, then stagnation, recurring balance-of-payments crises and inflation. Productivity and exports lagged, and protection became a permanent feature.",
+      "whyItFailed": [
+        "Protection had no performance or export test",
+        "Fiscal deficits and monetary financing produced stop-go cycles",
+        "Rent capture by protected incumbents",
+        "Real exchange-rate appreciation penalized exporters"
+      ],
+      "warningSigns": [
+        "Protection without sunset",
+        "Domestic prices above import prices",
+        "Recurring fiscal deficits",
+        "Low and falling export intensity"
+      ],
+      "lessons": [
+        "Tie protection to export and productivity milestones",
+        "Keep macroeconomic stability as a condition",
+        "Use competition and a credible sunset",
+        "Build export capability while protecting the domestic market"
+      ],
+      "debate": "ISI did create industrial capacity and employment; the dispute is whether the failure was the strategy or its fiscal and political implementation.",
+      "sources": [
+        { "label": "Díaz Alejandro, C. F. (1970). Essays on the Economic History of the Argentine Republic. Yale University Press." },
+        { "label": "Baer, W. (1972). Import Substitution and Industrialization in Latin America. Latin American Research Review." }
+      ]
+    },
+    {
+      "id": "ujamaa-state-farms",
+      "name": "Ujamaa and State Farms",
+      "type": "program",
+      "country": "Tanzania",
+      "region": "East Africa",
+      "period": "1967–1985",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [31, 277, 230],
+      "problemIds": [106, 208],
+      "modes": ["implementation-gap", "fiscal-drain", "political-capture", "copy-paste"],
+      "summary": "Villagization and state farms aimed at socialist rural development; agricultural output stagnated and food imports rose.",
+      "whatHappened": "Rural populations were resettled into villages, state farms were created, and marketing boards and price controls managed output. Yields and marketed output fell, and the state absorbed losses.",
+      "whyItFailed": [
+        "Incentives and local knowledge were subordinated to administrative targets",
+        "State farms had weak management and soft budget constraints",
+        "Resettlement disrupted production systems",
+        "Price controls reduced farmer incomes"
+      ],
+      "warningSigns": [
+        "Falling yields after resettlement",
+        "State-farm losses covered by the budget",
+        "Food imports rising",
+        "Farmer resistance and exit"
+      ],
+      "lessons": [
+        "Pilot before national scale-up",
+        "Use prices and local knowledge rather than administrative targets",
+        "Keep hard budget constraints on state farms",
+        "Build extension and input supply before resettlement"
+      ],
+      "debate": "Ujamaa also expanded schooling and rural services; the agricultural failure is widely accepted, but the social gains are part of the balance.",
+      "sources": [
+        { "label": "Hyden, G. (1980). Beyond Ujamaa in Tanzania. University of California Press." },
+        { "label": "World Bank. (1983). Tanzania: Agricultural Sector Report. World Bank." }
+      ]
+    },
+    {
+      "id": "nkrumah-state-enterprises",
+      "name": "Nkrumah's State Enterprise Drive",
+      "type": "program",
+      "country": "Ghana",
+      "region": "West Africa",
+      "period": "1957–1966",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [277, 278, 218],
+      "problemIds": [57, 213],
+      "modes": ["white-elephant", "fiscal-drain", "political-capture"],
+      "summary": "A large state-enterprise programme financed by cocoa surpluses; many projects became loss-making liabilities.",
+      "whatHappened": "State enterprises were created across manufacturing, farming and construction. Many operated below capacity, required budget support and contributed to a foreign-exchange crisis.",
+      "whyItFailed": [
+        "Projects were selected politically rather than commercially",
+        "Management appointments rewarded loyalty",
+        "Soft budget constraints hid losses",
+        "No exit or performance contracts"
+      ],
+      "warningSigns": [
+        "Operating losses covered by the budget",
+        "Political appointments to management",
+        "No performance contracts",
+        "Foreign-exchange reserves falling"
+      ],
+      "lessons": [
+        "Hard budget constraints and performance contracts",
+        "Sunset and exit rules for state enterprises",
+        "Independent appraisal before investment",
+        "Separate political and managerial authority"
+      ],
+      "debate": "The state-enterprise drive also built infrastructure and social services; the fiscal and managerial failure is the narrower lesson.",
+      "sources": [
+        { "label": "Killick, T. (1978). Development Economics in Action: A Study of Economic Policies in Ghana. Heinemann." },
+        { "label": "World Bank. (1984). Ghana: Policies and Program for Adjustment. World Bank." }
+      ]
+    },
+    {
+      "id": "proton",
+      "name": "Proton",
+      "type": "firm",
+      "country": "Malaysia",
+      "region": "Southeast Asia",
+      "period": "1983–",
+      "outcome": "mixed",
+      "confidence": "medium",
+      "instrumentIds": [332, 301, 230],
+      "problemIds": [222, 51],
+      "modes": ["infant-industry-without-discipline", "technology-dependence", "scale-mismatch"],
+      "summary": "A national car project protected by tariffs; it built domestic assembly but struggled to become globally competitive without continued support.",
+      "whatHappened": "Proton assembled foreign platforms behind tariff protection, developed some design capability and exported in small volumes, but remained dependent on partners and domestic protection for viability.",
+      "whyItFailed": [
+        "The domestic market was below minimum efficient scale",
+        "Protection lacked a credible export deadline",
+        "Supplier and engineering capability were thin",
+        "Platform technology remained foreign"
+      ],
+      "warningSigns": [
+        "Domestic prices above regional prices",
+        "Low export share",
+        "Repeated protection extensions",
+        "Dependence on foreign platforms"
+      ],
+      "lessons": [
+        "Set export milestones and sunset protection",
+        "Build supplier capability before assembly scale",
+        "Use regional market access as the scale condition",
+        "Invest in design capability, not only assembly"
+      ],
+      "debate": "Proton created employment and some engineering capability; critics argue the cost per job and per unit of capability was high.",
+      "sources": [
+        { "label": "Doner, R. F. (1991). Driving a Bargain: Automobile Industrialization and Japanese Firms in Southeast Asia. University of California Press." },
+        { "label": "Rasiah, R. (2009). Malaysia's National Car Project. In Industrial Policy in East Asia." }
+      ]
+    },
+    {
+      "id": "iptn-aircraft",
+      "name": "IPTN Aircraft Programme",
+      "type": "firm",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "period": "1976–1998",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [332, 37, 259],
+      "problemIds": [115, 217],
+      "modes": ["white-elephant", "scale-mismatch", "technology-dependence", "fiscal-drain"],
+      "summary": "A state aircraft manufacturer built under Habibie; it collapsed after the 1997 financial crisis.",
+      "whatHappened": "IPTN produced licensed and indigenous aircraft with heavy state support. The market was too small, the technology remained dependent on foreign partners, and the crisis ended the programme.",
+      "whyItFailed": [
+        "The domestic market could not support aircraft development",
+        "Technology was licensed rather than absorbed",
+        "State support hid the cost of the programme",
+        "The 1997 crisis removed the fiscal cushion"
+      ],
+      "warningSigns": [
+        "No firm export orders",
+        "Cost per aircraft above market price",
+        "Repeated state recapitalization",
+        "Political sponsorship as the main demand"
+      ],
+      "lessons": [
+        "Do not enter a global oligopoly without a niche and a customer",
+        "Treat technology transfer as a learning contract",
+        "Demand commercial orders before scaling",
+        "Plan for fiscal shocks"
+      ],
+      "debate": "The programme trained engineers and created aerospace capability; the commercial failure is not disputed.",
+      "sources": [
+        { "label": "McKendrick, D. (1992). Obeying the Market? The Political Economy of Industrial Policy in Indonesia. World Development." },
+        { "label": "Hill, H. (2000). The Indonesian Economy. Cambridge University Press." }
+      ]
+    },
+    {
+      "id": "plan-calcul",
+      "name": "Plan Calcul",
+      "type": "initiative",
+      "country": "France",
+      "region": "Western Europe",
+      "period": "1966–1975",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [332, 38, 259],
+      "problemIds": [227, 125],
+      "modes": ["technology-dependence", "scale-mismatch", "coordination-failure"],
+      "summary": "A state plan to build a French computer industry against IBM; it did not produce a durable competitor.",
+      "whatHappened": "The state merged computer firms, funded a national champion and supported a mainframe line. The champion remained dependent on American technology and was eventually restructured into a European joint venture.",
+      "whyItFailed": [
+        "The domestic market was too small for mainframe economics",
+        "The technology was licensed and the component base was foreign",
+        "The state champion lacked commercial discipline",
+        "European fragmentation prevented scale"
+      ],
+      "warningSigns": [
+        "Licensed technology under a national label",
+        "No export market",
+        "Repeated recapitalization",
+        "Fragmented European demand"
+      ],
+      "lessons": [
+        "Build on a real technology base, not a label",
+        "Secure a market large enough for the economics",
+        "Use European collaboration for scale",
+        "Set commercial milestones, not only technical ones"
+      ],
+      "debate": "Plan Calcul trained a generation of engineers and contributed to French computing capability; the commercial failure is the lesson.",
+      "sources": [
+        { "label": "Cohen, E. (1992). Le Plan Calcul. In The Development of Large Technical Systems." },
+        { "label": "Flamm, K. (1987). Targeting the Computer. Brookings Institution." }
+      ]
+    },
+    {
+      "id": "british-leyland",
+      "name": "British Leyland",
+      "type": "firm",
+      "country": "United Kingdom",
+      "region": "Western Europe",
+      "period": "1968–1986",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [278, 218, 230],
+      "problemIds": [9, 55],
+      "modes": ["political-capture", "fiscal-drain", "implementation-gap", "measurement-failure"],
+      "summary": "A state-owned carmaker created by merger; repeated bailouts did not restore competitiveness.",
+      "whatHappened": "British Leyland was nationalized after merger, received large state support and was progressively restructured, sold and broken up. Quality, productivity and industrial relations remained weak.",
+      "whyItFailed": [
+        "Merging weak firms did not create a strong one",
+        "State support was not tied to credible restructuring milestones",
+        "Management and labour incentives were misaligned",
+        "Political interference delayed closures and investment decisions"
+      ],
+      "warningSigns": [
+        "Repeated bailouts without milestones",
+        "Falling market share",
+        "Quality and productivity gaps",
+        "Changing ownership without fixing operations"
+      ],
+      "lessons": [
+        "Tie support to restructuring milestones",
+        "Fix operations before changing ownership",
+        "Use independent performance benchmarks",
+        "Plan for managed exit if the firm cannot compete"
+      ],
+      "debate": "Some argue the state kept the firm alive longer than the market would have; others argue the alternative was mass unemployment in a region with few alternatives.",
+      "sources": [
+        { "label": "Wilks, S. (1997). The State and the Automotive Industry: British Leyland. Policy Press." },
+        { "label": "National Audit Office. (1986). The Rover Group: Sale of Leyland Trucks. National Audit Office." }
+      ]
+    },
+    {
+      "id": "fifth-generation",
+      "name": "Fifth Generation Computer Project",
+      "type": "mission",
+      "country": "Japan",
+      "region": "East Asia",
+      "period": "1982–1992",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [259, 256, 268],
+      "problemIds": [126, 228],
+      "modes": ["technology-dependence", "scale-mismatch", "measurement-failure"],
+      "summary": "A national mission to leapfrog to parallel logic computing; it did not produce the expected commercial breakthrough.",
+      "whatHappened": "The project concentrated resources on a technology bet and produced prototypes and research capacity, but the market moved to commodity microprocessors and the mission's architecture did not become a platform.",
+      "whyItFailed": [
+        "The mission bet on one architecture before the market converged",
+        "The software and applications ecosystem was thin",
+        "Success was measured by prototypes rather than adoption",
+        "The commercial route was not defined"
+      ],
+      "warningSigns": [
+        "No clear commercial customer",
+        "Prototype metrics replacing adoption metrics",
+        "Ecosystem and software lagging",
+        "Competing standards outside the mission"
+      ],
+      "lessons": [
+        "Define the adoption path, not only the technical target",
+        "Fund several approaches and kill weak ones early",
+        "Measure commercial take-up, not prototypes",
+        "Connect the mission to users and standards"
+      ],
+      "debate": "The project trained researchers and left capability; the commercial failure is the standard lesson.",
+      "sources": [
+        { "label": "Feigenbaum, E. A., & McCorduck, P. (1983). The Fifth Generation. Addison-Wesley." },
+        { "label": "OECD. (1992). Technology and the Economy: The Key Relationships. OECD." }
+      ]
+    },
+    {
+      "id": "namc-ys11",
+      "name": "Nihon Aircraft Manufacturing Corporation (YS-11)",
+      "type": "partnership",
+      "country": "Japan",
+      "region": "East Asia",
+      "period": "1957–1983",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [259, 276, 332, 218, 47],
+      "problemIds": [34, 214, 217, 252],
+      "modes": ["white-elephant", "fiscal-drain", "scale-mismatch", "measurement-failure"],
+      "summary": "A MITI-brokered consortium of seven manufacturers, 54 per cent state-owned, that built Japan's only post-war airliner and dissolved in debt.",
+      "whatHappened": "MITI identified a domestic requirement for a DC-3 replacement and in 1957 encouraged the aircraft industry to collaborate; the partnership was formalised as NAMC in 1959 with the government holding 54 per cent and subsidies guaranteed. The YS-11 flew in 1962, entered service in 1964 and reached a production run of 182 aircraft. Sales never covered costs: losses accumulated from the late 1960s, debt reached $600 million, production ended in 1973 with the last delivery to the Maritime Self-Defence Force, the jet successor was abandoned as unaffordable, and NAMC was dissolved on 23 March 1983 carrying ¥36 billion of debt.",
+      "whyItFailed": [
+        "No committed customer: domestic demand was assumed rather than contracted, airlines bought foreign types, and export sales never materialised",
+        "Cost risk sat with the project vehicle, not the partners, who were guaranteed a profit on every aircraft and had no incentive to contain costs",
+        "The consortium allocated workshares rather than forming a firm; some partners treated it as staff training and rotated engineers in and out",
+        "The engine, avionics and pressurisation were imported or copied without a plan to absorb them, so the next platform was unaffordable",
+        "No commercial organisation existed: the partners had never sold an airliner and lacked marketing, route-economics and support capability",
+        "Performance criteria were set by government rather than operators, so operating costs and cabin configuration were neglected"
+      ],
+      "warningSigns": [
+        "Cost overruns before the first delivery",
+        "Exports assumed in the business plan but not contracted",
+        "Partners guaranteed a profit regardless of cost",
+        "Engineers rotated through the project as training",
+        "No airline sales or support staff",
+        "Debt concentrated in a paper company with no assets"
+      ],
+      "lessons": [
+        "A consortium is a supply-side instrument: without a committed lead customer it produces aircraft, not a business",
+        "Place cost risk where the cost decisions are — with the partners, not the project vehicle",
+        "Pair technology import with an absorption plan, or the second platform is unaffordable",
+        "Build the commercial organisation — sales, support, route economics — alongside the engineering one",
+        "Confine joint work to the pre-competitive layer and let the firms compete on the product"
+      ],
+      "debate": "Defenders note that the YS-11 was Japan's only post-war airliner to enter service, that it trained a generation of aerospace engineers, and that the later MRJ/SpaceJet repeated the demand problem with a larger budget. The commercial failure is not disputed.",
+      "sources": [
+        { "label": "Nihon Aircraft Manufacturing Corporation. Wikipedia.", "url": "https://en.wikipedia.org/wiki/Nihon_Aircraft_Manufacturing_Corporation" },
+        { "label": "Mercado, S. C. (1995). The YS-11 Project and Japan's Aerospace Potential. JPRI Occasional Paper No. 5." },
+        { "label": "Odagiri, H., & Gotō, A. (1996). Technology and Industrial Development in Japan. Clarendon Press." }
+      ]
+    },
+    {
+      "id": "china-solar-boom",
+      "name": "China's Solar Manufacturing Boom",
+      "type": "program",
+      "country": "China",
+      "region": "East Asia",
+      "period": "2000s–2010s",
+      "outcome": "mixed",
+      "confidence": "medium",
+      "instrumentIds": [232, 5, 229],
+      "problemIds": [220, 118],
+      "modes": ["rent-capture", "scale-mismatch", "coordination-failure"],
+      "summary": "Local-government support and export finance built a huge solar manufacturing base, then overcapacity and trade backlash followed.",
+      "whatHappened": "Local governments provided land, credit and subsidies; firms scaled module production for export. Prices fell and capacity overshot demand, producing losses, consolidation and anti-dumping actions abroad.",
+      "whyItFailed": [
+        "Local governments competed to build the same capacity",
+        "Support rewarded output rather than profitability",
+        "Demand was assumed to grow faster than it did",
+        "Trade backlash was not priced into the strategy"
+      ],
+      "warningSigns": [
+        "Every region targeting the same sector",
+        "Capacity announcements outpacing demand",
+        "Firms losing money at full output",
+        "Foreign trade actions accumulating"
+      ],
+      "lessons": [
+        "Coordinate local competition to avoid duplicate capacity",
+        "Tie support to profitability and innovation, not only output",
+        "Diversify markets and anticipate trade policy",
+        "Plan consolidation and exit before the crisis"
+      ],
+      "debate": "The boom created a world-scale solar industry and lowered costs; the failure was the coordination and overcapacity, not the sector choice.",
+      "sources": [
+        { "label": "OECD. (2016). China's Industrial Policy and the Global Solar Industry. OECD." },
+        { "label": "IEA. (2017). Renewables 2017. International Energy Agency." }
+      ]
+    },
+    {
+      "id": "mexico-maquiladora",
+      "name": "Mexico's Maquiladora Model",
+      "type": "policy",
+      "country": "Mexico",
+      "region": "North America",
+      "period": "1965–",
+      "outcome": "mixed",
+      "confidence": "medium",
+      "instrumentIds": [12, 281, 294],
+      "problemIds": [247, 53],
+      "modes": ["technology-dependence", "coordination-failure", "copy-paste"],
+      "summary": "Export assembly built employment and exports, but upgrading into design and domestic linkages remained limited.",
+      "whatHappened": "Export processing zones and local-assembly rules attracted foreign assembly plants. Employment and exports grew, but domestic supplier linkages, design and R&D remained thin.",
+      "whyItFailed": [
+        "The model rewarded assembly, not upgrading",
+        "Local supplier capability was not built",
+        "Technology transfer was shallow",
+        "The enclave model limited domestic linkages"
+      ],
+      "warningSigns": [
+        "Low domestic value added",
+        "Few local suppliers",
+        "Assembly wages stagnant",
+        "Design and R&D staying abroad"
+      ],
+      "lessons": [
+        "Tie zone incentives to local sourcing and upgrading",
+        "Build supplier development before scale",
+        "Measure domestic value added, not only exports",
+        "Plan the transition from assembly to design"
+      ],
+      "debate": "The maquiladora model created jobs and exports; critics argue it trapped the economy in low-value assembly.",
+      "sources": [
+        { "label": "Gallagher, K. P. (2005). Free Trade and the Environment: Mexico, NAFTA, and Beyond. Stanford University Press." },
+        { "label": "UNCTAD. (2002). World Investment Report 2002. UNCTAD." }
+      ]
+    },
+    {
+      "id": "venezuela-oil-isi",
+      "name": "Venezuela's Oil-Funded Import Substitution",
+      "type": "policy",
+      "country": "Venezuela",
+      "region": "South America",
+      "period": "1970s–1990s",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [301, 89, 230],
+      "problemIds": [32, 255],
+      "modes": ["dutch-disease", "rent-capture", "fiscal-drain"],
+      "summary": "Oil revenues financed protected industry and consumption; manufacturing competitiveness fell as the currency appreciated.",
+      "whatHappened": "Oil windfalls funded subsidies, state enterprises and protected manufacturing. The real exchange rate appreciated, imports rose, and non-oil exports stagnated. The model collapsed with the oil price and the debt crisis.",
+      "whyItFailed": [
+        "Resource rents appreciated the currency and penalized non-oil tradables",
+        "Protection and subsidies were not tied to productivity or export milestones",
+        "State enterprises and subsidies created fiscal commitments",
+        "Rents were captured by coalitions around the state"
+      ],
+      "warningSigns": [
+        "Real exchange rate appreciation",
+        "Manufacturing share falling",
+        "Non-oil exports stagnant",
+        "Resource revenue dominating the budget"
+      ],
+      "lessons": [
+        "Sterilize or save resource rents",
+        "Keep the real exchange rate competitive for tradables",
+        "Tie support to export and productivity milestones",
+        "Build a non-resource export base before the boom ends"
+      ],
+      "debate": "Oil raised real incomes and funded social programmes; the industrial failure is the narrower lesson.",
+      "sources": [
+        { "label": "Di John, J. (2009). From Windfall to Curse? Oil and Industrialization in Venezuela. Penn State University Press." },
+        { "label": "Hausmann, R., & Rigobón, R. (2003). An Alternative Interpretation of the 'Resource Curse'. NBER Working Paper." }
+      ]
+    },
+    {
+      "id": "malaysia-biovalley",
+      "name": "Malaysia's BioValley",
+      "type": "zone",
+      "country": "Malaysia",
+      "region": "Southeast Asia",
+      "period": "2005–",
+      "outcome": "failure",
+      "confidence": "medium",
+      "instrumentIds": [18, 132, 5],
+      "problemIds": [115, 217],
+      "modes": ["white-elephant", "coordination-failure", "copy-paste", "measurement-failure"],
+      "summary": "A biotech cluster built with public investment; it did not attract the expected firms, R&D and commercial output.",
+      "whatHappened": "BioValley Malaysia built infrastructure and incentives for biotech firms. Occupancy, research activity and commercial output lagged the targets, and the cluster was restructured.",
+      "whyItFailed": [
+        "The research base and biotech firm pipeline were thin",
+        "Infrastructure was built before anchor tenants",
+        "The cluster model was copied without the supporting ecosystem",
+        "Success was measured by construction and announcements, not commercial output"
+      ],
+      "warningSigns": [
+        "Buildings before tenants",
+        "No anchor research institute or lead firm",
+        "Targets measured in investment, not products",
+        "Talent and suppliers missing"
+      ],
+      "lessons": [
+        "Build on existing research capability",
+        "Anchor tenants first, infrastructure second",
+        "Measure commercial and research output",
+        "Phase the cluster and stop if anchors do not arrive"
+      ],
+      "debate": "Some biotech firms and training capacity emerged; the cluster targets were not met.",
+      "sources": [
+        { "label": "Yusuf, S., & Nabeshima, K. (2009). Tiger Economies Under Threat. World Bank." },
+        { "label": "OECD. (2013). Innovation in Southeast Asia. OECD." }
+      ]
+    },
+    {
+      "id": "solyndra-loan-guarantee",
+      "name": "Solyndra Loan Guarantee",
+      "type": "fund",
+      "country": "United States",
+      "region": "North America",
+      "period": "2009–2011",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [130, 216],
+      "problemIds": [132, 234],
+      "modes": ["scale-mismatch", "measurement-failure", "political-capture"],
+      "summary": "A federal loan guarantee to a solar manufacturer; the firm failed and the guarantee was lost.",
+      "whatHappened": "The Department of Energy guaranteed a large loan to Solyndra. Falling solar prices and the firm's cost structure made the product uncompetitive; the firm went bankrupt in 2011.",
+      "whyItFailed": [
+        "The cost per watt could not compete with falling market prices",
+        "Demand and price assumptions were too optimistic",
+        "Political timelines pressed the review",
+        "The guarantee had limited recovery value"
+      ],
+      "warningSigns": [
+        "Cost per watt above market",
+        "Prices falling faster than the business plan",
+        "No credible path to competitiveness",
+        "Political pressure to announce"
+      ],
+      "lessons": [
+        "Stress-test against rapid price declines",
+        "Stage guarantees against technical milestones",
+        "Use independent technology and market review",
+        "Price the recovery value honestly"
+      ],
+      "debate": "The loan guarantee programme had successes; Solyndra is one failure, not proof that the whole programme failed.",
+      "sources": [
+        { "label": "GAO. (2011). DOE Loan Guarantees: Further Actions Are Needed to Improve Oversight. Government Accountability Office." },
+        { "label": "U.S. Department of Energy. (2011). Solyndra Loan Guarantee. Department of Energy." }
+      ]
+    },
+    {
+      "id": "india-fera",
+      "name": "India's Foreign Exchange Regulation Act",
+      "type": "law",
+      "country": "India",
+      "region": "South Asia",
+      "period": "1973–1993",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [21, 294],
+      "problemIds": [41, 246],
+      "modes": ["rent-capture", "implementation-gap", "copy-paste"],
+      "summary": "Foreign-exchange controls and forced dilution restricted foreign firms and imports, deterring FDI and technology.",
+      "whatHappened": "FERA required foreign companies to dilute ownership and restricted foreign-exchange transactions. Many multinationals exited, FDI stayed low, and the regime generated rents and delays until liberalization in 1991–93.",
+      "whyItFailed": [
+        "The rules raised the cost of foreign investment and technology",
+        "Discretion created rents and delays",
+        "The regime assumed the state could allocate foreign exchange better than the market",
+        "It deterred the FDI the country needed"
+      ],
+      "warningSigns": [
+        "Foreign firms exiting",
+        "Low FDI inflows",
+        "Black-market foreign exchange",
+        "Long approval delays"
+      ],
+      "lessons": [
+        "Use rule-based foreign-investment rules",
+        "Sunset restrictive regimes",
+        "Separate national-security review from routine investment",
+        "Measure FDI and technology inflow, not controls"
+      ],
+      "debate": "The law protected domestic ownership in some sectors; the cost in FDI and technology was high.",
+      "sources": [
+        { "label": "Panagariya, A. (2008). India: The Emerging Giant. Oxford University Press." },
+        { "label": "Bhagwati, J. (1993). India in Transition. Oxford University Press." }
+      ]
+    },
+    {
+      "id": "covid-ppe-shortage",
+      "name": "COVID-19 PPE Shortage",
+      "type": "policy",
+      "country": "Global",
+      "region": "Global",
+      "period": "2020",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [360, 361, 359],
+      "problemIds": [336, 334, 335],
+      "modes": ["single-source", "no-buffer", "visibility-failure"],
+      "summary": "Personal protective equipment ran short because production was concentrated, buffers were thin and visibility was poor.",
+      "whatHappened": "PPE production was concentrated in a few countries. Just-in-time hospital purchasing held little inventory, export restrictions appeared, and buyers could not see tiered supply. Shortages hit health workers first.",
+      "whyItFailed": [
+        "Production was concentrated in a few exporting countries",
+        "Hospitals and governments held thin buffers",
+        "Buyers lacked visibility into tiers and capacity",
+        "Export restrictions worsened the shortage"
+      ],
+      "warningSigns": [
+        "One region dominates production",
+        "Low hospital inventory",
+        "No central stockpile",
+        "No supplier mapping"
+      ],
+      "lessons": [
+        "Hold strategic reserves of critical medical goods",
+        "Qualify second sources",
+        "Map tiered supply and capacity",
+        "Coordinate export rules before a crisis"
+      ],
+      "debate": "The shortage was global and fast; the lesson is preparedness, not that any single country failed alone.",
+      "sources": [
+        { "label": "World Health Organization. (2020). COVID-19 Supply Chain System. WHO." },
+        { "label": "OECD. (2020). The Face Mask Global Value Chain. OECD." }
+      ]
+    },
+    {
+      "id": "semiconductor-shortage",
+      "name": "2021 Semiconductor Shortage",
+      "type": "policy",
+      "country": "Global",
+      "region": "Global",
+      "period": "2020–2023",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [359, 361, 362],
+      "problemIds": [334, 338, 227],
+      "modes": ["single-source", "chokepoint", "no-buffer"],
+      "summary": "A few fabs and packaging nodes supplied the world; a demand surge and disruption stopped car and electronics production.",
+      "whatHappened": "Semiconductor capacity was concentrated in a few firms and geographies. Demand surged during the pandemic, fabs were full, and a fire and drought hit packaging and substrates. Automakers cut orders early, then could not get chips.",
+      "whyItFailed": [
+        "Advanced logic and packaging were concentrated in a few nodes",
+        "Just-in-time supply chains held little inventory",
+        "Firms lacked visibility into tiered supply",
+        "Demand forecasts and ordering behavior amplified the shock"
+      ],
+      "warningSigns": [
+        "A few firms control critical nodes",
+        "No second source for advanced chips",
+        "No buffer inventory",
+        "Demand volatility without coordination"
+      ],
+      "lessons": [
+        "Map semiconductor tiers and chokepoints",
+        "Fund domestic or allied capacity",
+        "Qualify second sources and packaging",
+        "Coordinate demand signals"
+      ],
+      "debate": "The shortage was partly a demand shock; the concentration and lack of buffers made it worse.",
+      "sources": [
+        { "label": "U.S. Department of Commerce. (2021). 100-Day Supply Chain Review. Department of Commerce." },
+        { "label": "OECD. (2022). The Semiconductor Supply Chain. OECD." }
+      ]
+    },
+    {
+      "id": "suez-canal-blockage",
+      "name": "Suez Canal Blockage",
+      "type": "project",
+      "country": "Egypt",
+      "region": "Middle East",
+      "period": "2021",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [19, 366],
+      "problemIds": [337, 118],
+      "modes": ["chokepoint", "no-buffer"],
+      "summary": "A container ship blocked the Suez Canal for six days, disrupting a large share of Europe–Asia trade.",
+      "whatHappened": "The Ever Given grounded in the canal, stopping traffic. Ships rerouted around the Cape of Good Hope, adding days and cost. Retailers and manufacturers faced delays and empty shelves.",
+      "whyItFailed": [
+        "A large share of trade passed through one narrow node",
+        "No rapid alternative route",
+        "Inventories were too thin to absorb the delay",
+        "Contingency planning was limited"
+      ],
+      "warningSigns": [
+        "A high share of flows uses one chokepoint",
+        "No contingency route",
+        "Thin inventories",
+        "No early-warning monitoring"
+      ],
+      "lessons": [
+        "Map chokepoints and alternate routes",
+        "Hold buffers for critical goods",
+        "Monitor shipping and port stress",
+        "Plan rerouting and modal alternatives"
+      ],
+      "debate": "The blockage was short and unusual; the systemic lesson is concentration and thin buffers.",
+      "sources": [
+        { "label": "Lloyd's List. (2021). Suez Canal Blockage. Lloyd's List." },
+        { "label": "UNCTAD. (2021). Review of Maritime Transport. UNCTAD." }
+      ]
+    },
+    {
+      "id": "german-gas-dependence",
+      "name": "German Gas Dependence",
+      "type": "policy",
+      "country": "Germany",
+      "region": "Western Europe",
+      "period": "2000s–2022",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [360, 361, 362],
+      "problemIds": [334, 340, 220],
+      "modes": ["single-source", "sanctions-exposure", "political-capture"],
+      "summary": "Germany built deep dependence on Russian gas; the 2022 war exposed the lack of alternatives and buffers.",
+      "whatHappened": "Cheap pipeline gas displaced other sources. Storage and alternative terminals were limited. After the invasion of Ukraine, supply was cut and prices spiked; Germany scrambled for LNG, storage and demand reduction.",
+      "whyItFailed": [
+        "One supplier dominated a critical input",
+        "Alternative infrastructure and suppliers were not built",
+        "Storage and long-term contracts were insufficient",
+        "Political and commercial ties discouraged diversification"
+      ],
+      "warningSigns": [
+        "One supplier above half of imports",
+        "No LNG or alternative route",
+        "Low storage",
+        "Political resistance to diversification"
+      ],
+      "lessons": [
+        "Cap single-supplier shares",
+        "Build alternative infrastructure and storage",
+        "Stress-test sanctions scenarios",
+        "Separate commercial ties from security policy"
+      ],
+      "debate": "Cheap gas supported industry for years; the failure was the failure to diversify before the shock.",
+      "sources": [
+        { "label": "International Energy Agency. (2022). Germany's Gas Supply. IEA." },
+        { "label": "Bundesnetzagentur. (2022). Gas Supply Report. Bundesnetzagentur." }
+      ]
+    },
+    {
+      "id": "rare-earth-controls",
+      "name": "China's Rare-Earth Export Controls",
+      "type": "policy",
+      "country": "China",
+      "region": "East Asia",
+      "period": "2010–",
+      "outcome": "mixed",
+      "confidence": "medium",
+      "instrumentIds": [363, 365, 361],
+      "problemIds": [334, 340, 227],
+      "modes": ["sanctions-exposure", "single-source"],
+      "summary": "China used export controls on rare earths as leverage; importers faced price spikes and supply uncertainty.",
+      "whatHappened": "China restricted rare-earth exports in 2010 and later tightened controls on critical minerals. Prices spiked, Japan and others diversified, and new mines and processing capacity were funded outside China.",
+      "whyItFailed": [
+        "Processing was concentrated in one country",
+        "Importers had no alternative supply",
+        "Stockpiles and substitution were limited",
+        "Legal and political exposure was not priced"
+      ],
+      "warningSigns": [
+        "One country dominates processing",
+        "No stockpile",
+        "No substitution plan",
+        "Export controls used as leverage"
+      ],
+      "lessons": [
+        "Stockpile and diversify critical minerals",
+        "Fund processing outside the dominant supplier",
+        "Invest in substitution and recycling",
+        "Coordinate with allies"
+      ],
+      "debate": "The controls accelerated diversification outside China, so the long-run effect was mixed.",
+      "sources": [
+        { "label": "International Energy Agency. (2023). Critical Minerals Market Review. IEA." },
+        { "label": "USGS. (2023). Mineral Commodity Summaries. U.S. Geological Survey." }
+      ]
+    },
+    {
+      "id": "ukraine-grain-corridor",
+      "name": "Ukraine Grain Corridor",
+      "type": "partnership",
+      "country": "Ukraine",
+      "region": "Eastern Europe",
+      "period": "2022–",
+      "outcome": "partial",
+      "confidence": "medium",
+      "instrumentIds": [19, 366],
+      "problemIds": [337, 220],
+      "modes": ["chokepoint", "coordination-failure"],
+      "summary": "The Black Sea corridor restored some grain exports but remained fragile and politically contingent.",
+      "whatHappened": "The war closed Black Sea ports and blocked grain exports. A UN- and Turkey-brokered corridor allowed some shipments, but attacks and uncertainty kept volumes below normal.",
+      "whyItFailed": [
+        "A single corridor and a few ports carried the flow",
+        "The agreement was politically contingent",
+        "Insurance and shipping risk remained high",
+        "Alternative land routes were costly and limited"
+      ],
+      "warningSigns": [
+        "One corridor",
+        "Political dependence",
+        "High insurance costs",
+        "No diversified route"
+      ],
+      "lessons": [
+        "Build multiple export routes",
+        "Use insurance and guarantees",
+        "Coordinate with allies and international bodies",
+        "Plan for political rupture"
+      ],
+      "debate": "The corridor did restore exports; the failure is its fragility and limited volume, not its existence.",
+      "sources": [
+        { "label": "United Nations. (2022). Black Sea Grain Initiative. United Nations." },
+        { "label": "FAO. (2022). Food Outlook. Food and Agriculture Organization." }
+      ]
+    },
+    {
+      "id": "vargas-modernization",
+      "name": "Vargas Modernization",
+      "type": "program",
+      "country": "Brazil",
+      "region": "South America",
+      "period": "1930–1945, 1951–1954",
+      "outcome": "mixed",
+      "confidence": "high",
+      "instrumentIds": [301, 277, 218, 25, 230],
+      "problemIds": [51, 54, 222, 57],
+      "modes": ["rent-capture", "fiscal-drain", "infant-industry-without-discipline", "political-capture"],
+      "summary": "State-led industrialization built steel, oil and finance, but protection without discipline and fiscal dominance produced inflation and crisis.",
+      "whatHappened": "Vargas centralized the state, created state enterprises such as Volta Redonda steel and Petrobras, founded BNDES, and used import substitution and labour legislation to drive industrialization. The industrial base grew, but inflation, political crisis and exclusion undermined the model; Vargas took his own life in 1954.",
+      "whyItFailed": [
+        "Protection had no export or performance test",
+        "State enterprises and subsidies created fiscal commitments",
+        "Inflation and political instability undermined investment",
+        "Labour corporatism and political exclusion limited feedback"
+      ],
+      "warningSigns": [
+        "Protection without sunset",
+        "Inflation rising",
+        "State-enterprise losses",
+        "Political crisis and polarization"
+      ],
+      "lessons": [
+        "Tie protection to export and productivity milestones",
+        "Keep hard budget constraints on state enterprises",
+        "Make macroeconomic stability a condition",
+        "Build inclusive bargaining and feedback"
+      ],
+      "debate": "Vargas built the industrial base and labour protections; the failure is the fiscal and political model, not industrialization itself.",
+      "sources": [
+        { "label": "Baer, W. (2001). The Brazilian Economy: Growth and Development. Praeger." },
+        { "label": "Skidmore, T. E. (1967). Politics in Brazil, 1930–1964. Oxford University Press." },
+        { "label": "Abreu, M. de P. (1990). A Ordem do Progresso. Campus." }
+      ]
+    },
+    {
+      "id": "porfirian-modernization",
+      "name": "Porfirian Modernization",
+      "type": "policy",
+      "country": "Mexico",
+      "region": "North America",
+      "period": "1876–1911",
+      "outcome": "mixed",
+      "confidence": "high",
+      "instrumentIds": [48, 5, 10],
+      "problemIds": [32, 53, 54, 220],
+      "modes": ["enclave-growth", "political-capture", "technology-dependence", "fiscal-drain"],
+      "summary": "Railways, mining and export agriculture grew under foreign investment, but domestic linkages, wages and political inclusion lagged; the model ended in revolution.",
+      "whatHappened": "Porfirio Díaz opened Mexico to foreign capital, built railways, promoted export agriculture and mining, and stabilized public finances. Growth was real but concentrated in foreign-owned enclaves; land concentration, labour repression and political exclusion fuelled inequality. The Mexican Revolution ended the regime in 1911.",
+      "whyItFailed": [
+        "Growth was concentrated in foreign-owned export enclaves",
+        "Domestic suppliers and wages did not keep pace",
+        "Political exclusion blocked feedback and reform",
+        "The model depended on foreign capital and export prices"
+      ],
+      "warningSigns": [
+        "Export enclaves with few domestic linkages",
+        "Foreign ownership of the dynamic sector",
+        "Rising inequality and labour repression",
+        "No domestic supplier base"
+      ],
+      "lessons": [
+        "Link infrastructure and exports to domestic suppliers",
+        "Spread the gains through wages and public goods",
+        "Build political inclusion and feedback",
+        "Diversify exports and reduce foreign dependence"
+      ],
+      "debate": "The Porfiriato modernized infrastructure and exports; the failure was distribution, dependence and political closure, not growth itself.",
+      "sources": [
+        { "label": "Coatsworth, J. H. (1981). Growth Against Development: The Economic Impact of Railroads in Porfirian Mexico. Northern Illinois University Press." },
+        { "label": "Haber, S. (1989). Industry and Underdevelopment: The Industrialization of Mexico, 1890–1940. Stanford University Press." },
+        { "label": "Meyer, M. C., & Sherman, W. L. (1995). The Course of Mexican History. Oxford University Press." }
+      ]
+    },
+    {
+      "id": "soviet-modernization",
+      "name": "Soviet Modernization",
+      "type": "program",
+      "country": "Soviet Union",
+      "region": "Eurasia",
+      "period": "1928–1991",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [20, 277, 230, 259, 344],
+      "problemIds": [9, 51, 57, 211],
+      "modes": ["planning-failure", "measurement-failure", "political-capture", "fiscal-drain"],
+      "summary": "Central planning mobilized heavy industry and defense, but produced chronic shortages, poor quality and stagnation.",
+      "whatHappened": "Five-year plans, collectivization and state ownership directed resources to heavy industry and defense. Consumer goods, agriculture, quality and innovation lagged; the system stagnated and collapsed in 1991.",
+      "whyItFailed": [
+        "Central planners could not process dispersed information",
+        "Output targets rewarded quantity and hid quality",
+        "Soft budget constraints kept unviable firms alive",
+        "Prices were suppressed and private initiative was restricted"
+      ],
+      "warningSigns": [
+        "Output targets replacing demand",
+        "Shortages alongside surpluses",
+        "Quality complaints and hidden inflation",
+        "No exit for failing firms"
+      ],
+      "lessons": [
+        "Use prices and competition to allocate",
+        "Impose hard budget constraints",
+        "Measure quality and innovation, not only output",
+        "Allow entry and exit"
+      ],
+      "debate": "The Soviet model achieved rapid industrialization and victory in the Second World War; the long-run failure is an information and incentive failure.",
+      "sources": [
+        { "label": "Kornai, J. (1992). The Socialist System: The Political Economy of Communism. Princeton University Press." },
+        { "label": "Allen, R. C. (2003). Farm to Factory: A Reinterpretation of the Soviet Industrial Revolution. Princeton University Press." },
+        { "label": "Kotkin, S. (2001). Armageddon Averted: The Soviet Collapse, 1970–2000. Oxford University Press." }
+      ]
+    },
+    {
+      "id": "great-leap-forward",
+      "name": "Mao's Great Leap Forward",
+      "type": "program",
+      "country": "China",
+      "region": "East Asia",
+      "period": "1958–1962",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [20, 230, 277],
+      "problemIds": [106, 208, 9, 57],
+      "modes": ["planning-failure", "political-capture", "measurement-failure", "implementation-gap"],
+      "summary": "Forced collectivization and backyard steel targets produced famine and waste.",
+      "whatHappened": "Communes, backyard furnaces and exaggerated output targets diverted labour from harvests and broke the statistical system. Famine followed in 1959–61.",
+      "whyItFailed": [
+        "Political targets replaced agronomic and industrial capability",
+        "False reporting suppressed feedback",
+        "Labour and resources were misallocated",
+        "Dissent and correction were blocked"
+      ],
+      "warningSigns": [
+        "Exaggerated targets",
+        "False reporting",
+        "Labour diverted from harvest",
+        "No independent data"
+      ],
+      "lessons": [
+        "Never suppress feedback",
+        "Pilot before national scale-up",
+        "Protect agriculture and independent statistics",
+        "Separate political targets from operational plans"
+      ],
+      "debate": "Weather contributed, but the policy and information failure is widely accepted.",
+      "sources": [
+        { "label": "Yang, D. L. (1996). Calamity and Reform in China. Stanford University Press." },
+        { "label": "Dikötter, F. (2010). Mao's Great Famine. Bloomsbury." }
+      ]
+    },
+    {
+      "id": "peron-argentina",
+      "name": "Perón's Argentina",
+      "type": "program",
+      "country": "Argentina",
+      "region": "South America",
+      "period": "1946–1955",
+      "outcome": "mixed",
+      "confidence": "high",
+      "instrumentIds": [301, 230, 277, 5],
+      "problemIds": [51, 57, 50, 54],
+      "modes": ["rent-capture", "fiscal-drain", "political-capture", "infant-industry-without-discipline"],
+      "summary": "Protection and transfers funded industrialization and consumption, but fiscal deficits and inflation ended in crisis.",
+      "whatHappened": "Perón expanded import substitution, nationalized key assets, raised wages and controlled prices. Reserves were depleted, inflation rose and the 1955 coup ended the programme.",
+      "whyItFailed": [
+        "Fiscal dominance and price controls",
+        "Protection without export discipline",
+        "Rents captured by protected interests",
+        "Macro instability undermined investment"
+      ],
+      "warningSigns": [
+        "Reserves falling",
+        "Inflation rising",
+        "Price controls and shortages",
+        "Fiscal deficits"
+      ],
+      "lessons": [
+        "Keep macroeconomic stability",
+        "Tie protection to export milestones",
+        "Avoid price controls as a substitute for adjustment",
+        "Build a broad export base"
+      ],
+      "debate": "Perón expanded industrial employment and social rights; the fiscal and inflationary failure is the narrower lesson.",
+      "sources": [
+        { "label": "Rock, D. (1987). Argentina 1516–1987: From Spanish Colonization to Alfonsín. University of California Press." },
+        { "label": "Gerchunoff, P., & Llach, L. (2018). El ciclo de la ilusión y el desencanto. Crítica." }
+      ]
+    },
+    {
+      "id": "velasco-peru",
+      "name": "Velasco's Peru",
+      "type": "program",
+      "country": "Peru",
+      "region": "South America",
+      "period": "1968–1975",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [277, 218, 301, 294],
+      "problemIds": [51, 57, 54, 53],
+      "modes": ["political-capture", "fiscal-drain", "coordination-failure", "rent-capture"],
+      "summary": "A military reformist government nationalized and expanded state industry; fiscal crisis ended the model.",
+      "whatHappened": "Velasco expropriated assets, created state enterprises and pushed import substitution with worker participation. Investment fell, losses rose, inflation and debt crisis followed.",
+      "whyItFailed": [
+        "Expropriation deterred private investment",
+        "State enterprises operated with soft budgets",
+        "Fiscal deficits and external borrowing grew",
+        "Political isolation reduced feedback"
+      ],
+      "warningSigns": [
+        "Expropriation and capital flight",
+        "State-enterprise losses",
+        "Inflation and reserves falling",
+        "Investment collapsing"
+      ],
+      "lessons": [
+        "Protect property and investment",
+        "Keep hard budget constraints",
+        "Sequence reforms and build coalitions",
+        "Measure outcomes, not expropriation"
+      ],
+      "debate": "The reforms redistributed land and expanded the state; the fiscal and investment failure is the narrower lesson.",
+      "sources": [
+        { "label": "Thorp, R., & Bertram, G. (1978). Peru 1890–1977: Growth and Policy in an Open Economy. Macmillan." },
+        { "label": "FitzGerald, E. V. K. (1979). The Political Economy of Peru 1956–78. Cambridge University Press." }
+      ]
+    },
+    {
+      "id": "cuba-sugar-harvest",
+      "name": "Cuba's 1970 Sugar Harvest",
+      "type": "mission",
+      "country": "Cuba",
+      "region": "Caribbean",
+      "period": "1970",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [230, 20, 277],
+      "problemIds": [106, 9, 57],
+      "modes": ["white-elephant", "political-capture", "measurement-failure", "planning-failure"],
+      "summary": "A political target of ten million tons; the harvest fell short and the economy paid the cost.",
+      "whatHappened": "The state mobilized labour and resources for a ten-million-ton harvest. The target was missed, other sectors were neglected, and the economy was disrupted.",
+      "whyItFailed": [
+        "The target exceeded operational capability",
+        "Labour and resources were diverted from other sectors",
+        "Feedback and correction were suppressed",
+        "Success was measured by a political number"
+      ],
+      "warningSigns": [
+        "Target without capacity",
+        "Mass mobilization",
+        "Neglect of other sectors",
+        "No independent evaluation"
+      ],
+      "lessons": [
+        "Set targets from capability",
+        "Pilot and phase",
+        "Protect other sectors",
+        "Use independent evaluation"
+      ],
+      "debate": "The harvest did rise compared with previous years, but the target and the mobilization cost were a failure.",
+      "sources": [
+        { "label": "Mesa-Lago, C. (1978). Cuba in the 1970s. University of New Mexico Press." },
+        { "label": "Pérez-Stable, M. (1993). The Cuban Revolution: Origins, Course and Legacy. Oxford University Press." }
+      ]
+    },
+    {
+      "id": "corfo-chile",
+      "name": "CORFO and Chilean Industrialization",
+      "type": "institution",
+      "country": "Chile",
+      "region": "South America",
+      "period": "1939–1970s",
+      "outcome": "mixed",
+      "confidence": "medium",
+      "instrumentIds": [25, 20, 301],
+      "problemIds": [51, 54, 57],
+      "modes": ["rent-capture", "fiscal-drain", "political-capture", "copy-paste"],
+      "summary": "A development agency built industry and infrastructure, but import substitution and political cycles eroded its impact.",
+      "whatHappened": "CORFO financed industry, energy and infrastructure and helped create new sectors. Import substitution and political instability limited export discipline and productivity, and the model ended in the 1973 crisis.",
+      "whyItFailed": [
+        "Protection lacked export discipline",
+        "Rents were captured by protected interests",
+        "Fiscal and political cycles disrupted strategy",
+        "The agency's mandate was overloaded"
+      ],
+      "warningSigns": [
+        "Protection without sunset",
+        "Political turnover in leadership",
+        "Fiscal pressures",
+        "Low export intensity"
+      ],
+      "lessons": [
+        "Give the agency a focused mandate",
+        "Tie support to export and productivity milestones",
+        "Insulate technical decisions from political cycles",
+        "Measure outcomes independently"
+      ],
+      "debate": "CORFO helped build Chilean industry and infrastructure; the failure is the broader ISI model, not the agency alone.",
+      "sources": [
+        { "label": "Ffrench-Davis, R. (2002). Economic Reforms in Chile: From Dictatorship to Democracy. University of Michigan Press." },
+        { "label": "Palma, J. G. (1978). Dependency and Development in Latin America. Yale University Press." }
+      ]
+    },
+    {
+      "id": "muhammad-ali-egypt",
+      "name": "Muhammad Ali's Egypt",
+      "type": "program",
+      "country": "Egypt",
+      "region": "North Africa",
+      "period": "1805–1848",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [277, 301, 20, 230],
+      "problemIds": [51, 54, 57, 227],
+      "modes": ["defensive-modernization", "fiscal-drain", "technology-dependence", "political-capture"],
+      "summary": "State monopolies and military industry modernized Egypt, but the model could not survive external pressure and fiscal limits.",
+      "whatHappened": "Muhammad Ali created state monopolies, textile factories, arsenals and a modern army. The reforms were financed by state control of agriculture and trade; after military defeat and British pressure, the monopoly system was dismantled and the industrial base declined.",
+      "whyItFailed": [
+        "Military and industrial reform outran the fiscal and administrative base",
+        "State monopolies suppressed private initiative",
+        "External military and diplomatic pressure forced dismantling",
+        "Technology was imported without a deep local knowledge base"
+      ],
+      "warningSigns": [
+        "State monopolies financing the army",
+        "Industry dependent on state orders",
+        "Foreign pressure on the model",
+        "No private export base"
+      ],
+      "lessons": [
+        "Build fiscal and administrative capacity before the big push",
+        "Allow private firms to grow alongside state industry",
+        "Do not finance modernization on a narrow export base",
+        "Treat technology transfer as learning, not purchase"
+      ],
+      "debate": "The reforms did create a modern army and some industry; the failure is the model's fiscal and external fragility.",
+      "sources": [
+        { "label": "Marsot, A. L. al-S. (1984). Egypt in the Reign of Muhammad Ali. Cambridge University Press." },
+        { "label": "Issawi, C. (1966). The Economic History of the Middle East 1800–1914. University of Chicago Press." }
+      ]
+    },
+    {
+      "id": "qing-self-strengthening",
+      "name": "Qing Self-Strengthening Movement",
+      "type": "program",
+      "country": "China",
+      "region": "East Asia",
+      "period": "1861–1895",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [38, 277, 20],
+      "problemIds": [227, 211, 57, 51],
+      "modes": ["defensive-modernization", "partial-reform", "technology-dependence", "political-capture"],
+      "summary": "Arsenals, shipyards and railways were built without legal and administrative reform; the gap reopened and Japan won in 1895.",
+      "whatHappened": "The Qing built arsenals, shipyards and modern enterprises after defeats by Britain and France. Reform stopped short of the civil service, law and fiscal system; the Beiyang Fleet was defeated by Japan in 1895.",
+      "whyItFailed": [
+        "Technical reform without institutional reform",
+        "Provincial patronage fragmented the effort",
+        "The fiscal system could not sustain modern forces",
+        "Technology was imported without a broad knowledge base"
+      ],
+      "warningSigns": [
+        "Arsenals without legal reform",
+        "Provincial fragmentation",
+        "Fiscal weakness",
+        "The gap reopens after the first generation"
+      ],
+      "lessons": [
+        "Reform institutions, not only hardware",
+        "Centralize fiscal capacity",
+        "Build broad technical education",
+        "Measure capability against the frontier, not against the previous generation"
+      ],
+      "debate": "The movement created modern industry and a fleet; the failure is that partial reform could not close the institutional gap.",
+      "sources": [
+        { "label": "Wright, M. C. (1957). The Last Stand of Chinese Conservatism: The T'ung-Chih Restoration, 1862–1874. Stanford University Press." },
+        { "label": "Fairbank, J. K., & Reischauer, E. O. (1960). East Asia: The Great Tradition. Houghton Mifflin." }
+      ]
+    },
+    {
+      "id": "ottoman-tanzimat",
+      "name": "Ottoman Tanzimat",
+      "type": "program",
+      "country": "Ottoman Empire",
+      "region": "Middle East",
+      "period": "1839–1876",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [21, 25, 301],
+      "problemIds": [41, 57, 51],
+      "modes": ["partial-reform", "concession-debt", "fiscal-drain"],
+      "summary": "Legal and administrative reform without industrial capability; foreign debt and bankruptcy followed.",
+      "whatHappened": "The Tanzimat introduced legal equality, property rights and administrative reform, but did not build an industrial base. Foreign loans financed reform and infrastructure; debt service and bankruptcy followed.",
+      "whyItFailed": [
+        "Legal reform without industrial and fiscal capability",
+        "Foreign borrowing financed consumption and infrastructure",
+        "The state could not tax or regulate effectively",
+        "Great-power pressure limited policy space"
+      ],
+      "warningSigns": [
+        "Foreign debt rising",
+        "Reform without a productive base",
+        "Tax administration weak",
+        "Great-power conditionality"
+      ],
+      "lessons": [
+        "Sequence fiscal and productive capacity with legal reform",
+        "Avoid foreign debt for non-productive spending",
+        "Build tax administration",
+        "Protect policy space in negotiations"
+      ],
+      "debate": "The Tanzimat expanded rights and administration; the industrial and fiscal failure is the narrower lesson.",
+      "sources": [
+        { "label": "Owen, R. (1981). The Middle East in the World Economy 1800–1914. Methuen." },
+        { "label": "Quataert, D. (2000). The Ottoman Empire, 1700–1922. Cambridge University Press." }
+      ]
+    },
+    {
+      "id": "qajar-iran",
+      "name": "Qajar Iran's Modernization",
+      "type": "policy",
+      "country": "Iran",
+      "region": "Middle East",
+      "period": "1870s–1900s",
+      "outcome": "failure",
+      "confidence": "medium",
+      "instrumentIds": [107, 48, 89],
+      "problemIds": [32, 57, 41],
+      "modes": ["concession-debt", "political-capture", "partial-reform"],
+      "summary": "Concessions and foreign loans financed modernization; sovereignty and capability leaked away.",
+      "whatHappened": "The Qajar state granted concessions in tobacco, oil, banking and infrastructure to foreign interests and borrowed abroad. Revenue and control leaked away; the tobacco protest and constitutional revolution exposed the model.",
+      "whyItFailed": [
+        "Concessions transferred control of key sectors",
+        "Foreign loans financed consumption and prestige projects",
+        "The state could not tax or administer effectively",
+        "Modernization lacked a domestic industrial base"
+      ],
+      "warningSigns": [
+        "Concessions in strategic sectors",
+        "Foreign debt rising",
+        "Weak tax administration",
+        "Popular backlash against concessions"
+      ],
+      "lessons": [
+        "Limit concessions in strategic sectors",
+        "Build tax and administrative capacity",
+        "Use foreign capital for productive capability",
+        "Protect sovereignty in contracts"
+      ],
+      "debate": "Some infrastructure and oil capacity were built; the failure is the loss of control and the absence of domestic capability.",
+      "sources": [
+        { "label": "Abrahamian, E. (1982). Iran Between Two Revolutions. Princeton University Press." },
+        { "label": "Keddie, N. R. (1966). Religion and Rebellion in Iran. Frank Cass." }
+      ]
+    },
+    {
+      "id": "ahmad-bey-tunisia",
+      "name": "Ahmad Bey's Tunisia",
+      "type": "program",
+      "country": "Tunisia",
+      "region": "North Africa",
+      "period": "1837–1855",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [277, 301, 230],
+      "problemIds": [57, 51, 54],
+      "modes": ["defensive-modernization", "fiscal-drain", "concession-debt"],
+      "summary": "Military and industrial reform outran the fiscal base; debt and colonization followed.",
+      "whatHappened": "Ahmad Bey built a modern army, schools and manufactures, financed by taxes and loans. The fiscal base could not sustain the effort; debt and European pressure led to the French protectorate in 1881.",
+      "whyItFailed": [
+        "Military and industrial reform outran the tax base",
+        "Foreign loans financed deficits",
+        "The domestic economy was too narrow",
+        "External pressure limited policy space"
+      ],
+      "warningSigns": [
+        "Military spending above revenue",
+        "Foreign borrowing",
+        "Narrow export base",
+        "European pressure"
+      ],
+      "lessons": [
+        "Match reform to fiscal capacity",
+        "Build the tax base before the army",
+        "Avoid foreign debt for recurrent spending",
+        "Sequence reform"
+      ],
+      "debate": "The reforms created schools and administration; the fiscal and external failure is the lesson.",
+      "sources": [
+        { "label": "Brown, L. C. (1974). The Tunisia of Ahmad Bey, 1837–1855. Princeton University Press." }
+      ]
+    },
+    {
+      "id": "habsburg-spain",
+      "name": "Habsburg Spain",
+      "type": "policy",
+      "country": "Spain",
+      "region": "Western Europe",
+      "period": "16th–17th century",
+      "outcome": "failure",
+      "confidence": "high",
+      "instrumentIds": [89, 301],
+      "problemIds": [32, 57, 54],
+      "modes": ["dutch-disease", "rent-capture", "fiscal-drain", "political-capture"],
+      "summary": "Silver rents, Dutch disease and confiscation weakened industry and fiscal capacity.",
+      "whatHappened": "American silver flowed into the Habsburg treasury and raised prices. Industry and agriculture lost competitiveness, fiscal administration remained weak, and repeated confiscations and debt undermined private investment. Spain declined relative to England and the Dutch Republic.",
+      "whyItFailed": [
+        "Silver inflows appreciated the real exchange rate",
+        "Rents were captured by the crown and elites",
+        "Fiscal administration was weak and arbitrary",
+        "Confiscations and debt undermined property and investment"
+      ],
+      "warningSigns": [
+        "Resource inflows and price inflation",
+        "Manufacturing decline",
+        "Arbitrary taxation and confiscation",
+        "Debt defaults"
+      ],
+      "lessons": [
+        "Sterilize or invest resource rents",
+        "Protect property and fiscal predictability",
+        "Build a broad tax base",
+        "Use rents to build productive capability"
+      ],
+      "debate": "Silver funded a global empire; the relative industrial and fiscal decline is the narrower lesson.",
+      "sources": [
+        { "label": "Elliott, J. H. (1963). Imperial Spain 1469–1716. Penguin." },
+        { "label": "Yun-Casalilla, B. (2019). The Rise of Fiscal States: A Global History, 1500–1914. Cambridge University Press." }
+      ]
+    }
+  ],
+  "references": [
+    { "label": "World Bank. (1994). Nigeria: Structural Adjustment Program — Policies, Implementation, and Impact. World Bank." },
+    { "label": "Easterly, W. (2001). The Elusive Quest for Growth. MIT Press." },
+    { "label": "Bhagwati, J., & Desai, P. (1970). India: Planning for Industrialization. Oxford University Press." },
+    { "label": "Panagariya, A. (2008). India: The Emerging Giant. Oxford University Press." },
+    { "label": "Díaz Alejandro, C. F. (1970). Essays on the Economic History of the Argentine Republic. Yale University Press." },
+    { "label": "Hyden, G. (1980). Beyond Ujamaa in Tanzania. University of California Press." },
+    { "label": "Killick, T. (1978). Development Economics in Action: A Study of Economic Policies in Ghana. Heinemann." },
+    { "label": "Doner, R. F. (1991). Driving a Bargain: Automobile Industrialization and Japanese Firms in Southeast Asia. University of California Press." },
+    { "label": "Hill, H. (2000). The Indonesian Economy. Cambridge University Press." },
+    { "label": "Flamm, K. (1987). Targeting the Computer. Brookings Institution." },
+    { "label": "Wilks, S. (1997). The State and the Automotive Industry: British Leyland. Policy Press." },
+    { "label": "Feigenbaum, E. A., & McCorduck, P. (1983). The Fifth Generation. Addison-Wesley." },
+    { "label": "OECD. (2016). China's Industrial Policy and the Global Solar Industry. OECD." },
+    { "label": "Gallagher, K. P. (2005). Free Trade and the Environment: Mexico, NAFTA, and Beyond. Stanford University Press." },
+    { "label": "Di John, J. (2009). From Windfall to Curse? Oil and Industrialization in Venezuela. Penn State University Press." },
+    { "label": "Hausmann, R., & Rigobón, R. (2003). An Alternative Interpretation of the 'Resource Curse'. NBER Working Paper." },
+    { "label": "Yusuf, S., & Nabeshima, K. (2009). Tiger Economies Under Threat. World Bank." },
+    { "label": "OECD. (2013). Innovation in Southeast Asia. OECD." },
+    { "label": "GAO. (2011). DOE Loan Guarantees: Further Actions Are Needed to Improve Oversight. Government Accountability Office." },
+    { "label": "U.S. Department of Energy. (2011). Solyndra Loan Guarantee. Department of Energy." },
+    { "label": "Bhagwati, J. (1993). India in Transition. Oxford University Press." },
+    { "label": "World Health Organization. (2020). COVID-19 Supply Chain System. World Health Organization." },
+    { "label": "OECD. (2020). The Face Mask Global Value Chain. OECD." },
+    { "label": "U.S. Department of Commerce. (2021). 100-Day Supply Chain Review. Department of Commerce." },
+    { "label": "OECD. (2022). The Semiconductor Supply Chain. OECD." },
+    { "label": "Lloyd's List. (2021). Suez Canal Blockage. Lloyd's List." },
+    { "label": "UNCTAD. (2021). Review of Maritime Transport. UNCTAD." },
+    { "label": "International Energy Agency. (2022). Germany's Gas Supply. IEA." },
+    { "label": "Bundesnetzagentur. (2022). Gas Supply Report. Bundesnetzagentur." },
+    { "label": "International Energy Agency. (2023). Critical Minerals Market Review. IEA." },
+    { "label": "USGS. (2023). Mineral Commodity Summaries. U.S. Geological Survey." },
+    { "label": "United Nations. (2022). Black Sea Grain Initiative. United Nations." },
+    { "label": "FAO. (2022). Food Outlook. Food and Agriculture Organization." },
+    { "label": "Baer, W. (2001). The Brazilian Economy: Growth and Development. Praeger." },
+    { "label": "Skidmore, T. E. (1967). Politics in Brazil, 1930–1964. Oxford University Press." },
+    { "label": "Abreu, M. de P. (1990). A Ordem do Progresso. Campus." },
+    { "label": "Coatsworth, J. H. (1981). Growth Against Development: The Economic Impact of Railroads in Porfirian Mexico. Northern Illinois University Press." },
+    { "label": "Haber, S. (1989). Industry and Underdevelopment: The Industrialization of Mexico, 1890–1940. Stanford University Press." },
+    { "label": "Meyer, M. C., & Sherman, W. L. (1995). The Course of Mexican History. Oxford University Press." },
+    { "label": "Kornai, J. (1992). The Socialist System: The Political Economy of Communism. Princeton University Press." },
+    { "label": "Allen, R. C. (2003). Farm to Factory: A Reinterpretation of the Soviet Industrial Revolution. Princeton University Press." },
+    { "label": "Kotkin, S. (2001). Armageddon Averted: The Soviet Collapse, 1970–2000. Oxford University Press." },
+    { "label": "Yang, D. L. (1996). Calamity and Reform in China. Stanford University Press." },
+    { "label": "Dikötter, F. (2010). Mao's Great Famine. Bloomsbury." },
+    { "label": "Rock, D. (1987). Argentina 1516–1987: From Spanish Colonization to Alfonsín. University of California Press." },
+    { "label": "Gerchunoff, P., & Llach, L. (2018). El ciclo de la ilusión y el desencanto. Crítica." },
+    { "label": "Thorp, R., & Bertram, G. (1978). Peru 1890–1977: Growth and Policy in an Open Economy. Macmillan." },
+    { "label": "FitzGerald, E. V. K. (1979). The Political Economy of Peru 1956–78. Cambridge University Press." },
+    { "label": "Mesa-Lago, C. (1978). Cuba in the 1970s. University of New Mexico Press." },
+    { "label": "Pérez-Stable, M. (1993). The Cuban Revolution: Origins, Course and Legacy. Oxford University Press." },
+    { "label": "Ffrench-Davis, R. (2002). Economic Reforms in Chile: From Dictatorship to Democracy. University of Michigan Press." },
+    { "label": "Palma, J. G. (1978). Dependency and Development in Latin America. Yale University Press." },
+    { "label": "Marsot, A. L. al-S. (1984). Egypt in the Reign of Muhammad Ali. Cambridge University Press." },
+    { "label": "Issawi, C. (1966). The Economic History of the Middle East 1800–1914. University of Chicago Press." },
+    { "label": "Wright, M. C. (1957). The Last Stand of Chinese Conservatism: The T'ung-Chih Restoration, 1862–1874. Stanford University Press." },
+    { "label": "Fairbank, J. K., & Reischauer, E. O. (1960). East Asia: The Great Tradition. Houghton Mifflin." },
+    { "label": "Owen, R. (1981). The Middle East in the World Economy 1800–1914. Methuen." },
+    { "label": "Quataert, D. (2000). The Ottoman Empire, 1700–1922. Cambridge University Press." },
+    { "label": "Abrahamian, E. (1982). Iran Between Two Revolutions. Princeton University Press." },
+    { "label": "Keddie, N. R. (1966). Religion and Rebellion in Iran. Frank Cass." },
+    { "label": "Brown, L. C. (1974). The Tunisia of Ahmad Bey, 1837–1855. Princeton University Press." },
+    { "label": "Elliott, J. H. (1963). Imperial Spain 1469–1716. Penguin." },
+    { "label": "Yun-Casalilla, B. (2019). The Rise of Fiscal States: A Global History, 1500–1914. Cambridge University Press." }
+  ]
+}

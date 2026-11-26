@@ -4,98 +4,165 @@ tags: [note, social]
 
 # Brazil
 
-Tags: Observatorio
-ID: PRO-1333
-L: 6
-Status: Not started
-
 > A Country with **many instruments**; but without an strategy. Many players; Without a Game Plan.
-> 
 
 > A Country with difficulties with **Identity** and discuss it’s fundamentals problems; a **Nearsighted** Elite.
-> 
 
-## History
+## Overview
+
+**What is this collective?** The profile records Brazil as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Brazil | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 22 elements — Steel Manufacturing, Energy, Pulp and Paper, Banking and Financial Services, Mining and Metals, and 17 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Steel Manufacturing | Firm | Company Name: **Gerdau**; Founded: 1901; Key Products/Services: Steel products, long steel; Leader: Gustavo Werneck |
+| Energy | Firm | Company Name: **CPFL Energia**; Founded: 1912; Key Products/Services: Electricity distribution, renewable energy; Leader: Gustavo Estrella |
+| Pulp and Paper | Firm | Company Name: **Suzano**; Founded: 1924; Key Products/Services: Pulp, paper products, renewable materials; Leader: Walter Schalka |
+| Banking and Financial Services | Firm | Company Name: **Itaú Unibanco**; Founded: 1924 (Itaú), 1945 (Unibanco), merged in 2008; Key Products/Services: Banking, insurance, financial services; Leader: Milton Maluhy Filho |
+| Mining and Metals | Firm | Company Name: **Vale**; Founded: 1942; Key Products/Services: Iron ore, nickel, logistics; Leader: Eduardo Bartolomeo |
+| Steel Manufacturing | Firm | Company Name: **CSN (Companhia Siderúrgica Nacional)**; Founded: 1941; Key Products/Services: Steel products, mining, logistics; Leader: Benjamin Steinbruch |
+| Banking and Financial Services | Firm | Company Name: **Banco Bradesco**; Founded: 1943; Key Products/Services: Banking, insurance, financial services; Leader: Octavio de Lazari Jr. |
+| Oil and Gas | Firm | Company Name: **Petrobras**; Founded: 1953; Key Products/Services: Petroleum, natural gas, energy production; Leader: Jean Paul Prates |
+| Food Processing | Firm | Company Name: **JBS**; Founded: 1953; Key Products/Services: Meat processing, food products; Leader: Gilberto Tomazoni |
+| Retail | Firm | Company Name: **Magazine Luiza**; Founded: 1957; Key Products/Services: Consumer electronics, home appliances; Leader: Frederico Trajano |
+| Electrical Equipment | Firm | Company Name: **WEG Industries**; Founded: 1961; Key Products/Services: Electric motors, automation solutions; Leader: Harry Schmelzer Jr. |
+| Aerospace | Firm | Company Name: **Embraer**; Founded: 1969; Key Products/Services: Aircraft manufacturing, aerospace engineering; Leader: Francisco Gomes Neto |
+| Cosmetics | Firm | Company Name: **Natura &Co**; Founded: 1969; Key Products/Services: Personal care, beauty products; Leader: Fábio Barbosa |
+| Software | Firm | Company Name: **Totvs**; Founded: 1983; Key Products/Services: Enterprise software, ERP solutions; Leader: Dennis Herszkowicz |
+| Beverages | Firm | Company Name: **Ambev**; Founded: 1999; Key Products/Services: Beer, soft drinks, non-alcoholic beverages; Leader: Jean Jereissati |
+| Chemicals | Firm | Company Name: **Braskem**; Founded: 2002; Key Products/Services: Petrochemicals, plastics, biopolymers; Leader: Roberto Simões |
+| Software | Firm | Company Name: **Xero**; Founded: 2006; Key Products/Services: Cloud-based accounting software; Leader: Sukhinder Singh Cassidy |
+| Biotechnology | Firm | Company Name: **LanzaTech**; Founded: 2005; Key Products/Services: Sustainable fuels and chemical production; Leader: Jennifer Holmgren |
+| Defense | Firm | Company Name: Engesa (Engenheiros Especializados S.A.); Founded: 1963; Defunct: 1993; Key Products/Services: Military vehicles, defense systems |
+| Automotive | Firm | Company Name: Gurgel (Gurgel Motores); Founded: 1969; Defunct: 1996; Key Products/Services: Compact cars, electric vehicles, off-road vehicles |
+| Consumer Electronics | Firm | Company Name: **Gradiente (Industrial de Eletrônica S.A.)**; Founded: 1964; Defunct: 2008 (bankruptcy declared, the brand still exists); Key Products/Services: Audio and video equipment, home electronics |
+| Telecommunications | Firm | Company Name: Telebrás (Telecomunicações Brasileiras S.A.); Founded: 1972; Defunct: 1998 (restructured); Key Products/Services: Telephony services, telecommunications infrastructure |
+
+This table includes some of Brazil's prominent industrial and technology enterprises from the 1800s onwards, highlighting their foundation year, defunct date (if applicable), industry, essential products or services, and current CEO or equivalent leader.
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Instituto Butantan, Oswaldo Cruz Foundation (Fiocruz), Brazilian Agricultural Research Corporation (Embrapa), Institute of Technological Research (IPT), National Institute for Space Research (INPE), and 10 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Instituto Butantan | Research Institute | Founded: 1901; Parent: São Paulo State Government; Role: Biomedical research, vaccine production; Focus: Immunology, infectious diseases, vaccines |
+| Oswaldo Cruz Foundation (Fiocruz) | Organization | Founded: 1900; Parent: Brazilian Ministry of Health; Role: Biomedical research, public health; Focus: Health research, infectious diseases |
+| Brazilian Agricultural Research Corporation (Embrapa) | Research Institute | Founded: 1973; Parent: Brazilian Ministry of Agriculture; Role: Agricultural research; Focus: Agriculture, biotechnology, sustainability |
+| Institute of Technological Research (IPT) | Research Institute | Founded: 1899; Parent: São Paulo State Government; Role: Applied research, technology development; Focus: Engineering, industrial technology |
+| National Institute for Space Research (INPE) | Research Institute | Founded: 1961; Parent: Brazilian Ministry of Science, Technology and Innovation; Role: Space research, satellite development; Focus: Space technology, climate studies |
+| National Institute of Amazonian Research (INPA) | Research Institute | Founded: 1952; Parent: Brazilian Ministry of Science, Technology and Innovation; Role: Environmental research, Amazon studies; Focus: Biodiversity, ecology, environmental science |
+| Brazilian Center for Research in Physics (CBPF) | Research Institute | Founded: 1949; Parent: Brazilian Ministry of Science, Technology and Innovation; Role: Theoretical and experimental physics; Focus: Physics, materials science |
+| Institute for Pure and Applied Mathematics (IMPA) | Research Institute | Founded: 1952; Parent: Brazilian Ministry of Science, Technology and Innovation; Role: Mathematical research; Focus: Mathematics, applied mathematics |
+| Brazilian Synchrotron Light Laboratory (LNLS) | Research Institute | Founded: 1987; Parent: Brazilian Center for Research in Energy and Materials (CNPEM); Role: Synchrotron light research; Focus: Physics, materials science, chemistry |
+| University of São Paulo (USP) | University | Founded: 1934; Parent: Independent; Role: Higher education, research; Focus: Multidisciplinary research |
+| Federal University of Rio de Janeiro (UFRJ) | University | Founded: 1920; Parent: Independent; Role: Higher education, research; Focus: Multidisciplinary research |
+| State University of Campinas (UNICAMP) | University | Founded: 1966; Parent: Independent; Role: Higher education, research; Focus: Multidisciplinary research |
+| National Institute of Technology (INT) | Research Institute | Founded: 1921; Parent: Brazilian Ministry of Science, Technology and Innovation; Role: Technological innovation, applied research; Focus: Engineering, industrial processes |
+| Empresa Brasileira de Pesquisa e Inovação Industrial | Research Institute | Founded: 2013 |
+| Empresa Brasileira de Pesquisa e Inovação Industrial (EMBRAPII) | Research Institute | Founded: 2013; Parent: Brazilian Federal Government (coordinated with MCTI; operates in partnership with SENAI and research institutions); Role: Funding and coordination of applied industrial R&D; public–private collaboration; Focus: Industrial innovation, applied engineering, manufacturing technologies, digital industry, energy, materials |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the history?
 
 - Colony?
 - Monarchy?
 - Republic?
 
-## Sociology
+### What is the social structure?
 
 - Catholic Culture?
 - Protestant Culture
 - African Culture
 
-## Modernization Models
+### Modernization Models
 
 - Portuguese Empire
 - Empire of Brazil
 - Getulio Vargas / Corporatism 1930-1980
 - National Consumerism (PT)
     - Utilizing Natural Resources - Channeling Those Riches to Increase the Population's Consumption Capacity.
-    - **Failure**: Is it possible and scalable with a kilo of rocks/soy/... to buy a kilo of a computer?
 - Natural Resources → Increase Productive Capacities
     - Not Attempting
 - Financials and Fiscalists / Decrease State / Liberals
     - Understanding that with only abstract and goal-oriented policies, a soy-exporting country can become a country that exports products with high technological content.
     - Companies do not invest in places where a **financial religion mantra** is followed; they invest where they see enough productive and economic vigor such that their investments are fertile. (E.g., Investments in China).
 
-## R&D Actors
-
-Here is a table summarizing some notable research and development (R&D) actors in Brazil from the 1800s onwards, including their foundation year, defunct date (if applicable), parent organization, roles, and key focus areas:
-
-| **Organization** | **Foundation Year** | **Defunct Date** | **Parent Organization** | **Roles** | **Key Focus Areas** |
-| --- | --- | --- | --- | --- | --- |
-| **Instituto Butantan** | 1901 | N/A | São Paulo State Government | Biomedical research, vaccine production | Immunology, infectious diseases, vaccines |
-| **Oswaldo Cruz Foundation (Fiocruz)** | 1900 | N/A | Brazilian Ministry of Health | Biomedical research, public health | Health research, infectious diseases |
-| **Brazilian Agricultural Research Corporation (Embrapa)** | 1973 | N/A | Brazilian Ministry of Agriculture | Agricultural research | Agriculture, biotechnology, sustainability |
-| **Institute of Technological Research (IPT)** | 1899 | N/A | São Paulo State Government | Applied research, technology development | Engineering, industrial technology |
-| **National Institute for Space Research (INPE)** | 1961 | N/A | Brazilian Ministry of Science, Technology and Innovation | Space research, satellite development | Space technology, climate studies |
-| **National Institute of Amazonian Research (INPA)** | 1952 | N/A | Brazilian Ministry of Science, Technology and Innovation | Environmental research, Amazon studies | Biodiversity, ecology, environmental science |
-| **Brazilian Center for Research in Physics (CBPF)** | 1949 | N/A | Brazilian Ministry of Science, Technology and Innovation | Theoretical and experimental physics | Physics, materials science |
-| **Institute for Pure and Applied Mathematics (IMPA)** | 1952 | N/A | Brazilian Ministry of Science, Technology and Innovation | Mathematical research | Mathematics, applied mathematics |
-| **Brazilian Synchrotron Light Laboratory (LNLS)** | 1987 | N/A | Brazilian Center for Research in Energy and Materials (CNPEM) | Synchrotron light research | Physics, materials science, chemistry |
-| **University of São Paulo (USP)** | 1934 | N/A | Independent | Higher education, research | Multidisciplinary research |
-| **Federal University of Rio de Janeiro (UFRJ)** | 1920 | N/A | Independent | Higher education, research | Multidisciplinary research |
-| **State University of Campinas (UNICAMP)** | 1966 | N/A | Independent | Higher education, research | Multidisciplinary research |
-| **National Institute of Technology (INT)** | 1921 | N/A | Brazilian Ministry of Science, Technology and Innovation | Technological innovation, applied research | Engineering, industrial processes |
-| Empresa Brasileira de Pesquisa e Inovação Industrial | 2013 | N/A |  |  |  |
-| **Empresa Brasileira de Pesquisa e Inovação Industrial (EMBRAPII)** | 2013                | N/A              | Brazilian Federal Government (coordinated with MCTI; operates in partnership with SENAI and research institutions) | Funding and coordination of applied industrial R&D; public–private collaboration | Industrial innovation, applied engineering, manufacturing technologies, digital industry, energy, materials |
-
-
-## Enterprises
-
-Here is a table summarizing notable industrial and technology enterprises in Brazil from the 1800s onwards, including their foundation year, defunct date (if applicable), industry, key products or services, and current CEO or equivalent leader:
-
-| **Company Name** | **Foundation Year** | **Defunct Date** | **Industry** | **Key Products/Services** | **CEO/Leader** |
-| --- | --- | --- | --- | --- | --- |
-| **Gerdau** | 1901 | N/A | Steel Manufacturing | Steel products, long steel | Gustavo Werneck |
-| **CPFL Energia** | 1912 | N/A | Energy | Electricity distribution, renewable energy | Gustavo Estrella |
-| **Suzano** | 1924 | N/A | Pulp and Paper | Pulp, paper products, renewable materials | Walter Schalka |
-| **Itaú Unibanco** | 1924 (Itaú), 1945 (Unibanco), merged in 2008 | N/A | Banking and Financial Services | Banking, insurance, financial services | Milton Maluhy Filho |
-| **Vale** | 1942 | N/A | Mining and Metals | Iron ore, nickel, logistics | Eduardo Bartolomeo |
-| **CSN (Companhia Siderúrgica Nacional)** | 1941 | N/A | Steel Manufacturing | Steel products, mining, logistics | Benjamin Steinbruch |
-| **Banco Bradesco** | 1943 | N/A | Banking and Financial Services | Banking, insurance, financial services | Octavio de Lazari Jr. |
-| **Petrobras** | 1953 | N/A | Oil and Gas | Petroleum, natural gas, energy production | Jean Paul Prates |
-| **JBS** | 1953 | N/A | Food Processing | Meat processing, food products | Gilberto Tomazoni |
-| **Magazine Luiza** | 1957 | N/A | Retail | Consumer electronics, home appliances | Frederico Trajano |
-| **WEG Industries** | 1961 | N/A | Electrical Equipment | Electric motors, automation solutions | Harry Schmelzer Jr. |
-| **Embraer** | 1969 | N/A | Aerospace | Aircraft manufacturing, aerospace engineering | Francisco Gomes Neto |
-| **Natura &Co** | 1969 | N/A | Cosmetics | Personal care, beauty products | Fábio Barbosa |
-| **Totvs** | 1983 | N/A | Software | Enterprise software, ERP solutions | Dennis Herszkowicz |
-| **Ambev** | 1999 | N/A | Beverages | Beer, soft drinks, non-alcoholic beverages | Jean Jereissati |
-| **Braskem** | 2002 | N/A | Chemicals | Petrochemicals, plastics, biopolymers | Roberto Simões |
-| **Xero** | 2006 | N/A | Software | Cloud-based accounting software | Sukhinder Singh Cassidy |
-| **LanzaTech** | 2005 | N/A | Biotechnology | Sustainable fuels and chemical production | Jennifer Holmgren |
-| Engesa (Engenheiros Especializados S.A.) | 1963 | 1993 | Defense | Military vehicles, defense systems |  |
-| Gurgel (Gurgel Motores) | 1969 | 1996 | Automotive | Compact cars, electric vehicles, off-road vehicles |  |
-| **Gradiente (Industrial de Eletrônica S.A.)** | 1964 | 2008 (bankruptcy declared, the brand still exists) | Consumer Electronics | Audio and video equipment, home electronics |  |
-| Telebrás (Telecomunicações Brasileiras S.A.) | 1972 | 1998 (restructured) | Telecommunications | Telephony services, telecommunications infrastructure |  |
-
-This table includes some of Brazil's prominent industrial and technology enterprises from the 1800s onwards, highlighting their foundation year, defunct date (if applicable), industry, essential products or services, and current CEO or equivalent leader.
-
-## Exports
+### What is the trade profile?
 
 - Bonelli, Regis. "Productivity, growth and industrial exports in Brazil." (1994).
 - Teitel, Simon, and Francisco E. Thoumi. "From import substitution to exports: the manufacturing exports experience of Argentina and Brazil." Economic Development and Cultural Change 34.3 (1986): 455-490.
@@ -103,23 +170,21 @@ This table includes some of Brazil's prominent industrial and technology enterpr
 ### Corporatism 1930-1980
 
 > 1930-1980 Growth → 1980 - Actual Collapse.
-> 
 - Bustelo, Pablo. "La industrialización en América Latina y el Este de Ásia: una comparación entre Brasil y Taiwán, 1930-1980." *La industria en períodos de transición* 2.2 (1992).
 - Lopes, Sérgio. "El papel de las instituciones en el proceso de industrialización y crecimiento económico en Brasil (1930-1980).”
 
-## Legal System
+### What is the legal system?
 
 - "In Brazil - If a citizen lends to another at an interest rate higher than 20% annually, it is a crime. But if financial institutions do it, it's not.”
 - …
 
-## Lava Jato
+### Lava Jato
 
 > Complicated case with mix interest - outside justice;  if members of companys are corrupt you attach them; not the companys themselves.
-> 
 
 - [Othon Luiz Pinheiro da Silva](https://en.wikipedia.org/wiki/Othon_Pinheiro_da_Silva):  Nuclear Engineer - Was arrested again by the Federal Police in an offshoot of Operation Car Wash, named Pripyat, which investigates corruption in Eletrobras.
 
-## Commodities
+### Commodities
 
 - -- Brazil and Cofee ---
 O estudo recente do Radar Tecnológico do Instituto Nacional de Propriedade Industrial (INPI), em parceria com o Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo (Ifes), trouxe o Mapeamento dos pedidos de patentes sobre tecnologias relacionadas ao café em todo o mundo. Através dos dados, fica claro o posicionamento dos países na Cadeia Global de Valor e como o Brasil se posiciona em camadas inferiores, menos desenvolvidas e menos lucrativas. Os dez principais países que solicitaram patentes de base tecnológica para o café nos últimos anos não são produtores de café, mas produzem máquinas, embalagens e bebidas à base de café. A China detém a maior quantidade, com mais de 18 mil pedidos de patentes em todo o mundo, seguida pelos EUA, com quase 15 mil pedidos, ambos países com forte política industrial e de desenvolvimento tecnológico. No entanto, o Brasil, o maior produtor mundial de café, fica apenas em 16º lugar no ranking das patentes de tecnologia para o produto. O Brasil ainda está preso à história de décadas atrás, com uma política comercial pautada na exportação de commodities, somada a baixos incentivos e alta taxação para a indústria nacional. Ao manter sua posição inferior na CGV, o Brasil serve de alicerce para o desenvolvimento de indústrias estrangeiras, que o utilizam como elo de abastecimento. A baixa complexidade econômica brasileira fica evidente quando analisamos os números do estudo do Radar Tecnológico. Há pouca diversificação diante do potencial produtivo do insumo que possuímos. Isso se ratifica ao observarmos os estados brasileiros: Minas Gerais (89), o maior produtor nacional do grão de café, não é o maior solicitante de patentes de tecnologia para o produto. Em vez disso, é São Paulo (215), que há décadas abandonou o café como indutor de sua economia e, através de sua industrialização, permitiu uma maior diversificação produtiva e desenvolvimento econômico.

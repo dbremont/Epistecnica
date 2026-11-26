@@ -6,18 +6,126 @@ tags: [note, social]
 
 > The United Arab Emirates (UAE) is a federation of seven emirates on the southeastern edge of the Arabian Peninsula, strategically positioned at the crossroads of Asia, Europe, and Africa. Since its founding in 1971, the UAE has transformed from a primarily subsistence-based economy into a globally connected, diversified economy driven by hydrocarbons, finance, trade, tourism, and advanced technology. The country combines ambitious state-led development strategies with a vision-driven approach to innovation, sustainability, and human capital development, positioning itself as a regional hub for business, science, and technology.
 
-## Meta
+## Overview
 
-| Field              | Description                                      |
-| ------------------ | ------------------------------------------------ |
-| **Country Name**   | United Arab Emirates                             |
-| **Tags**           | Economic Diversification, Rentier State, Gulf Development, Innovation Policy |
-| **Profile ID**     | UAE-2025-01                                      |
-| **Status**         | In Progress                                      |
+**What is this collective?** The profile records United Arab Emirates (UAE) as a polity; the table gives the identity entry that the sections below expand.
 
-## 📜 Economic History
+| Element | Type | Description |
+| --- | --- | --- |
+| United Arab Emirates (UAE) | Polity | Collective under study. |
 
-**Guiding Questions:**
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 5 elements — Ministry of Economy (MoE), Central Bank of the UAE (CBUAE), Abu Dhabi Department of Economic Development (ADDED), Dubai Department of Economy and Tourism (DET), UAE National Competitiveness Council. The table sets out each with its type and description and context. - What are the main economic governance bodies? - How centralized or decentralized is economic policy? - How are finance, trade, and innovation coordinated? - Are institutions independent or politically controlled?
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Economy (MoE) | Ministry | Description: Oversees economic policy, SMEs, IP, and competitiveness | Established: 1971; Leader (as of 2025): Abdulla bin Touq Al Marri; Parent: UAE Federal Government |
+| Central Bank of the UAE (CBUAE) | Bank | Description: Monetary policy, banking regulation, financial stability | Established: 1980; Leader (as of 2025): Khaled Mohamed Balama; Parent: UAE Federal Government |
+| Abu Dhabi Department of Economic Development (ADDED) | Public Agency | Description: Drives industrial and investment policy in Abu Dhabi | Established: 2019; Parent: Government of Abu Dhabi |
+| Dubai Department of Economy and Tourism (DET) | Public Agency | Description: Manages Dubai’s economic strategy & tourism | Established: 2023 (restructured); Parent: Government of Dubai |
+| UAE National Competitiveness Council | Council | Description: Coordinates national competitiveness initiatives | Established: 2010; Parent: Office of the Prime Minister |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 7 elements — Oil & Gas, Financial Services, Trade & Logistics, Tourism & Real Estate, Renewables & Cleantech, and 2 more. The table sets out each with its type and description. - What are the dominant productive sectors? - Which sectors are export-oriented or import-dependent? - How diversified or concentrated is the economy? - Are there emerging high-value sectors?
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Oil & Gas | Industry | Description: Crude oil, LNG; operated by ADNOC, ENOC; Technical Mastery: High upstream/downstream integration; GDP contribution: ~30% (varies with price) |
+| Financial Services | Industry | Description: Banking, wealth management, fintech (DIFC as regional hub); Technical Mastery: Advanced regulatory tech; growing fintech; GDP contribution: ~12% |
+| Trade & Logistics | Industry | Description: Ports (Jebel Ali), airports (DXB), re-export hub; Technical Mastery: World-class infrastructure & automation; GDP contribution: ~14% |
+| Tourism & Real Estate | Industry | Description: Luxury tourism, MICE, property development; Technical Mastery: High service sophistication; GDP contribution: ~12% |
+| Renewables & Cleantech | Industry | Description: Masdar City, solar (Noor Abu Dhabi), green hydrogen; Technical Mastery: Medium-high; rapidly scaling; GDP contribution: ~2–3% (growing fast) |
+| Advanced Manufacturing | Industry | Description: Aerospace (Strata), semiconductors (G42, AIQ), defense; Technical Mastery: High in niche areas; GDP contribution: ~10% (target: 25% by 2031) |
+| AI & Digital Economy | Industry | Description: Government AI integration, data centers, cloud computing; Technical Mastery: Strategic focus area; GDP contribution: Estimated ~5% (expanding) |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Khalifa University, Technology Innovation Institute (TII), UAE Space Agency, Dubai Future Foundation. The table sets out each with its type and description. - What are the major centers of scientific and technological production? - How is R&D funded (public, private, international)? - Is there strong academia–industry collaboration? - What are the country’s flagship scientific domains?
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) | University | Description: Graduate research university focused on AI; Established: 2019; Parent: UAE Government |
+| Khalifa University | University | Description: Leading STEM research university (energy, aerospace, AI); Established: 2007; Parent: Abu Dhabi Government |
+| Technology Innovation Institute (TII) | Research Institute | Description: Applied research in AI, quantum, autonomous systems; Established: 2020; Parent: Abu Dhabi’s Advanced Technology Research Council (ATRC) |
+| UAE Space Agency | Research Institute | Description: Oversees national space program (e.g., Mars Mission); Established: 2014; Parent: UAE Cabinet |
+| Dubai Future Foundation | Organization | Description: Drives foresight, innovation labs, and government prototyping; Established: 2016; Parent: Dubai Government |
+
+*R&D is primarily publicly funded through sovereign wealth funds (e.g., Mubadala, ADQ) with increasing private-sector partnerships.*
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records 5 elements — Institute of Applied Technology (IAT), UAE University, Khalifa University (merged from KUSTAR, UOS, HCT), AI Camps & National Program for Coders, Emirati Talent Competitiveness Council. The table sets out each with its type and description. - Which institutions were responsible for technical and vocational education? - How was scientific education structured? - What policies influenced access to technical/scientific education? - How did education contribute to national human capital?
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Institute of Applied Technology (IAT) | Training Program | Year: 1976; Area: Vocational Training; Description: Launched to develop Emirati technical workforce in engineering and IT |
+| UAE University | University | Year: 1993; Area: Higher Education; Description: First national university; expanded STEM programs in 2000s |
+| Khalifa University (merged from KUSTAR, UOS, HCT) | University | Year: 2003; Area: Elite STEM; Description: Integrated technical and research education under national strategy |
+| AI Camps & National Program for Coders | Training Program | Year: 2017; Area: AI & Digital Skills; Description: Government-led upskilling initiatives targeting youth |
+| Emirati Talent Competitiveness Council | Training Program | Year: 2021; Area: Future Skills; Description: Focus on employability, private-sector alignment, and Emiratization |
+
+*Emphasis on "Emiratization" — policies to increase UAE nationals in private and technical sectors — shapes curriculum design and scholarship allocation.*
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 4 elements — 1970s–1990s, 2000s, 2010–2020, 2021–Present. The table sets out each with its type and description. - How did the country promote or protect its industries? - Was industrialization state-led or market-driven? - What incentives exist for investment and innovation? - What sectors were targeted for development?
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 1970s–1990s | Policy | Hydrocarbon-led development; minimal industrial policy beyond oil |
+| 2000s | Policy | Creation of free zones (JAFZA, KIZAD); logistics and light manufacturing hubs; FDI-friendly regulations |
+| 2010–2020 | Policy | “Operation 300bn” industrial strategy (launched 2021 but rooted in earlier planning); focus on advanced manufacturing, food security, and defense |
+| 2021–Present | Policy | UAE Industrial Strategy “Operation 300bn”; In-Country Value (ICV) program; National AI Strategy 2031; Net Zero by 2050; sovereign investment in semiconductors, renewables, and space |
+
+*Industrial policy is state-led but executed through public-private partnerships and sovereign wealth vehicles.*
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 - What were the key drivers of economic growth in each period?
 - What transitions occurred (agrarian → industrial → service-based)?
@@ -29,26 +137,7 @@ tags: [note, social]
 | 1990s–2010                                 | Oil diversification; logistics hubs  | Growing institutional capacity; port & aviation tech | Economic free zones; foreign direct investment (FDI) incentives | Neoliberalism blended with state capitalism |
 | 2010–Present                               | Services, tourism, finance, renewables | Advanced digital & clean-tech integration | AI, space, and green tech as policy priorities | Vision-driven planning (e.g., UAE Vision 2021, Centennial 2071) |
 
-## 🏛️ Economic Institution Space
-
-**Guiding Questions:**
-
-- What are the main economic governance bodies?
-- How centralized or decentralized is economic policy?
-- How are finance, trade, and innovation coordinated?
-- Are institutions independent or politically controlled?
-
-| Institution                     | Description                                                  | Established | Defunct Date | Leader (as of 2025)      | Parent Organization       |
-| ------------------------------- | ------------------------------------------------------------| ----------- | ------------ | ------------------------ | ------------------------- |
-| Ministry of Economy (MoE)       | Oversees economic policy, SMEs, IP, and competitiveness     | 1971        | —            | Abdulla bin Touq Al Marri | UAE Federal Government    |
-| Central Bank of the UAE (CBUAE) | Monetary policy, banking regulation, financial stability    | 1980        | —            | Khaled Mohamed Balama    | UAE Federal Government    |
-| Abu Dhabi Department of Economic Development (ADDED) | Drives industrial and investment policy in Abu Dhabi | 2019        | —            | —                        | Government of Abu Dhabi   |
-| Dubai Department of Economy and Tourism (DET) | Manages Dubai’s economic strategy & tourism                | 2023 (restructured) | —      | —                        | Government of Dubai       |
-| UAE National Competitiveness Council | Coordinates national competitiveness initiatives         | 2010        | —            | —                        | Office of the Prime Minister |
-
-## 💰 Financial Actor Space
-
-**Guiding Questions:**
+### What is the financial system?
 
 - Which are the financial actors in the UAE?  
 - What is their role in the economy?
@@ -72,81 +161,6 @@ tags: [note, social]
 | **Dubai SME**                        | Public Development Agency   | Government body under Dubai Economy that supports SME growth through funding access, incubation, and policy.                                   | 2002        | —            | Enabler of entrepreneurship and small business development in Dubai |
 | **e& (formerly Etisalat)**           | Telecom + Digital Finance   | Offers digital banking via "Liv." and fintech investments; expanding into digital financial services.                                            | 1976        | —            | Drives digital financial inclusion and fintech innovation |
 | **UAE Exchange / Unimoni**           | Payment & Remittance Firm   | Major remittance and foreign exchange provider; critical for expatriate financial flows.                                                         | 1980s       | — (rebranded)| Facilitates cross-border payments; key in remittance economy |
-
-## 🔬 R&D Institution Space
-
-**Guiding Questions:**
-
-- What are the major centers of scientific and technological production?
-- How is R&D funded (public, private, international)?
-- Is there strong academia–industry collaboration?
-- What are the country’s flagship scientific domains?
-
-| Actor                          | Description                                                  | Established | Defunct Date | Parent Organization       |
-| ------------------------------ | ------------------------------------------------------------| ----------- | ------------ | ------------------------- |
-| Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) | Graduate research university focused on AI                 | 2019        | —            | UAE Government            |
-| Khalifa University             | Leading STEM research university (energy, aerospace, AI)    | 2007        | —            | Abu Dhabi Government      |
-| Technology Innovation Institute (TII) | Applied research in AI, quantum, autonomous systems       | 2020        | —            | Abu Dhabi’s Advanced Technology Research Council (ATRC) |
-| UAE Space Agency               | Oversees national space program (e.g., Mars Mission)        | 2014        | —            | UAE Cabinet               |
-| Dubai Future Foundation         | Drives foresight, innovation labs, and government prototyping | 2016       | —            | Dubai Government          |
-
-*R&D is primarily publicly funded through sovereign wealth funds (e.g., Mubadala, ADQ) with increasing private-sector partnerships.*
-
-## 🧠 Human Training System
-
-**Guiding Questions:**
-
-- Which institutions were responsible for technical and vocational education?
-- How was scientific education structured?
-- What policies influenced access to technical/scientific education?
-- How did education contribute to national human capital?
-
-| Year | Area                | Institution                          | Description |
-| ---- | ------------------- | ------------------------------------ | ----------- |
-| 1976 | Vocational Training | Institute of Applied Technology (IAT) | Launched to develop Emirati technical workforce in engineering and IT |
-| 1993 | Higher Education    | UAE University                       | First national university; expanded STEM programs in 2000s |
-| 2003 | Elite STEM          | Khalifa University (merged from KUSTAR, UOS, HCT) | Integrated technical and research education under national strategy |
-| 2017 | AI & Digital Skills | AI Camps & National Program for Coders | Government-led upskilling initiatives targeting youth |
-| 2021 | Future Skills       | Emirati Talent Competitiveness Council | Focus on employability, private-sector alignment, and Emiratization |
-
-*Emphasis on "Emiratization" — policies to increase UAE nationals in private and technical sectors — shapes curriculum design and scholarship allocation.*
-
-## 🏭 Industrial Policy History
-
-**Guiding Questions:**
-
-- How did the country promote or protect its industries?
-- Was industrialization state-led or market-driven?
-- What incentives exist for investment and innovation?
-- What sectors were targeted for development?
-
-| Period                               | Key Policies and Developments |
-| ------------------------------------ | ----------------------------- |
-| 1970s–1990s                          | Hydrocarbon-led development; minimal industrial policy beyond oil |
-| 2000s                                | Creation of free zones (JAFZA, KIZAD); logistics and light manufacturing hubs; FDI-friendly regulations |
-| 2010–2020                            | “Operation 300bn” industrial strategy (launched 2021 but rooted in earlier planning); focus on advanced manufacturing, food security, and defense |
-| 2021–Present                         | UAE Industrial Strategy “Operation 300bn”; In-Country Value (ICV) program; National AI Strategy 2031; Net Zero by 2050; sovereign investment in semiconductors, renewables, and space |
-
-*Industrial policy is state-led but executed through public-private partnerships and sovereign wealth vehicles.*
-
-## 📊 Production Space
-
-**Guiding Questions:**
-
-- What are the dominant productive sectors?
-- Which sectors are export-oriented or import-dependent?
-- How diversified or concentrated is the economy?
-- Are there emerging high-value sectors?
-
-| Sector               | Description                                                                 | Technical Mastery                         | GDP Contribution (%) |
-| -------------------- | --------------------------------------------------------------------------- | ----------------------------------------- | -------------------- |
-| Oil & Gas            | Crude oil, LNG; operated by ADNOC, ENOC                                      | High upstream/downstream integration      | ~30% (varies with price) |
-| Financial Services   | Banking, wealth management, fintech (DIFC as regional hub)                   | Advanced regulatory tech; growing fintech | ~12%                 |
-| Trade & Logistics    | Ports (Jebel Ali), airports (DXB), re-export hub                             | World-class infrastructure & automation   | ~14%                 |
-| Tourism & Real Estate| Luxury tourism, MICE, property development                                   | High service sophistication               | ~12%                 |
-| Renewables & Cleantech | Masdar City, solar (Noor Abu Dhabi), green hydrogen                       | Medium-high; rapidly scaling              | ~2–3% (growing fast) |
-| Advanced Manufacturing | Aerospace (Strata), semiconductors (G42, AIQ), defense                   | High in niche areas                       | ~10% (target: 25% by 2031) |
-| AI & Digital Economy | Government AI integration, data centers, cloud computing                    | Strategic focus area                      | Estimated ~5% (expanding) |
 
 ## References
 

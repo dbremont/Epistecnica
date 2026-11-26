@@ -11,4 +11,4 @@ Innovation is not invention repeated: it is the social and technical work of mak
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
 - [Innovation Economics](/view.html?p=notes/miscellanea/discipline/innovation.md)
 - [Research](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md)
-- [An Essay on Innovation Chain](/view.html?p=notes/miscellanea/unclassified/an-essay-on-innovation-chain.md)
+- [An Essay on Innovation Chain](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-innovation-chain.md)

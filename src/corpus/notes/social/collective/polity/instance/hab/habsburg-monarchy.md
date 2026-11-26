@@ -11,7 +11,117 @@ qa:
 
 > The **Habsburg Monarchy** — also called the **Habsburg Empire**, the **Habsburg Realm**, or the **Danube Monarchy** — is the collection of empires, kingdoms, duchies, counties, and other polities ruled by the House of Habsburg, from the dynastic union of 1526 to the dissolution of Austria-Hungary in 1918, ruled from Vienna. From 1804 it was referred to as the Austrian Empire, and from 1867 onward as Austria-Hungary. It is a `Polity` read as a composite monarchy: one ruling house, one army and one foreign policy, over crown lands that kept their own laws, diets, and currencies.
 
-## Formulation
+## Overview
+
+**What is this collective?** The profile records Habsburg Monarchy as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Habsburg Monarchy | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 19 elements — Bohemia, Moravia, Lower Austria, Upper Austria, Styria, and 14 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Bohemia | Industry | Coal mining (brown and hard coal), iron and steel, metallurgy, mechanical engineering, textiles (wool, cotton and linen), glassmaking, porcelain, ceramics, paper, sugar refining, brewing and food processing. One of the Monarchy's principal industrial regions. |
+| Moravia | Industry | Coal mining (Ostrava region), iron and steel, metallurgy, mechanical engineering, textiles (wool, cotton and linen), sugar refining, food processing, leather and footwear manufacturing. |
+| Lower Austria | Industry | Mechanical engineering, machinery, textiles, chemicals, metalworking, electrical equipment, paper, food processing, sugar refining, brewing and financial and commercial services. Vienna was a major industrial, financial and commercial centre. |
+| Upper Austria | Industry | Iron and steel, metallurgy, machinery, textiles, paper, wood processing, glassmaking, salt extraction, agriculture, livestock and food processing. |
+| Styria | Industry | Iron ore mining, iron and steel production, metallurgy, machinery, coal mining, timber, paper, glass, agricultural production and food processing. |
+| Carinthia | Industry | Iron and lead mining, metallurgy, iron processing, zinc, timber, paper, glassmaking, agriculture and livestock. |
+| Carniola | Industry | Mercury mining (Idrija), lead and iron extraction, metallurgy, textiles, machinery, timber, paper, agriculture and food processing. |
+| Galicia | Industry | Grain production, livestock, petroleum extraction (Boryslav–Drohobych), salt mining (Wieliczka and Bochnia), timber, textiles, food processing, petroleum refining and chemical production. |
+| Bukovina | Industry | Cereal cultivation, livestock, forestry, timber processing, sawmills, salt extraction, small-scale textiles and food processing. |
+| Hungary | Industry | Grain production (wheat and maize), livestock, flour milling, sugar refining, meat processing, wine, tobacco, textiles, agricultural machinery, iron and steel, coal mining, chemicals and mechanical engineering. Budapest became a major industrial centre. |
+| Croatia-Slavonia | Industry | Agriculture (grain, maize and viticulture), livestock, forestry, timber processing, sawmills, food processing, textiles, tobacco processing, milling and mining. |
+| Transylvania | Industry | Grain and livestock production, forestry, salt mining, gold and silver mining, iron, coal, metallurgy, timber processing, textiles and food processing. |
+| Dalmatia | Industry | Viticulture, olive cultivation, wine and olive oil production, fishing, maritime trade, salt production, shipbuilding, stone extraction and agricultural processing. |
+| Trieste | Industry | Maritime commerce, international shipping, port services, shipbuilding, ship repair, maritime insurance, warehousing, commercial finance, food processing and manufacturing. |
+| Istria | Industry | Shipbuilding, maritime activities, fishing, viticulture, olive oil, salt production, stone quarrying, coal mining (especially around Labin), cement and food processing. |
+| Tyrol | Industry | Hydropower, mining, metallurgy, textiles, timber, paper, glassmaking, agriculture, livestock, dairy production and food processing. |
+| Vorarlberg | Industry | Cotton spinning, textile manufacturing, embroidery, machinery, hydropower, timber processing, dairy production and livestock. |
+| Salzburg | Industry | Salt mining, mining, timber, forestry, iron processing, agriculture, livestock, dairy production and food processing. |
+| Bosnia-Herzegovina | Industry | Forestry, timber extraction, agriculture, livestock, coal, iron ore, salt, mining, tobacco cultivation and processing, food processing and railway-related infrastructure. |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Formulation
 
 ### What social element type does this social instance belong to?
 
@@ -24,15 +134,12 @@ It is distinct from the `Holy Roman Empire` — the Habsburgs held its imperial 
 ### What is this social instance?
 
 > The monarchy is the dynastic union the Habsburgs built across Central Europe: the Hereditary Lands in the Austrian and Alpine core, the Lands of the Bohemian Crown, and the Kingdom of Hungary with Croatia and the Military Frontier — to which, over the centuries, they added Galicia (1772), Bukovina (1774), the Austrian Netherlands (1713–1795), Lombardy–Venetia (1814–1866), and, after 1878, the occupation of Bosnia and Herzegovina.
->
 > Lineage: the dynastic union of 1526 (Ferdinand I elected king of Bohemia and of Hungary after the Battle of Mohács) → the early modern composite monarchy, in which each entity was governed according to its own particular customs and junior lines ruled portions of the Hereditary Lands as private apanages → the centralizing reforms of Maria Theresa and Joseph II in the mid to late eighteenth century, many abandoned after resistance → the neo-absolutist attempt after the revolutions of 1848 to make the monarchy a centralized bureaucratic state ruled from Vienna, abandoned after the defeats of 1859 and 1866 → the Austro-Hungarian Compromise of 1867, under which Hungary became an equal sovereign with a personal union and a joint foreign and military policy → the annexation of Bosnia and Herzegovina (1908), governed by the joint Ministry of Finance and belonging to neither half → dissolution in 1918 under the ethnic independence movements after defeat in the First World War.
 
 ### What is the recursive instance decomposition of this social instance?
 
 > Boundary: one composite monarchy, decomposed at middle depth — its governing authority, the crown-land kinds that constitute it, its political community, and its jurisdiction. Individual crown lands are named as instances of their kinds and not decomposed further; rival Habsburg lines and apanages are cross-links, not members of the ruling authority.
->
 > Stopping rule: a row is terminal when it names a crown land or crown-land group, a governing organ, or a structural property of the polity.
->
 > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
 
 | Instance Tree Path | Description |
@@ -69,31 +176,7 @@ It is distinct from the `Holy Roman Empire` — the Habsburgs held its imperial 
 | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Polity `(→ Kind)` Composite Structure `(→ Kind)` Empire `(→ Part)` Habsburg Monarchy `(→ Part)` Composite Structure `(→ Kind)` Personal Union | The structure of 1867–1918 in the Hungarian half: the Kingdom of Hungary an equal sovereign, connected to the other lands by a shared monarch, a joint foreign ministry, and a joint army. |
 | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Polity `(→ Kind)` Composite Structure `(→ Kind)` Empire `(→ Part)` Habsburg Monarchy `(→ Part)` Composite Structure `(→ Kind)` Centralized Bureaucratic State | The structure attempted under Maria Theresa and Joseph II, and again after 1849, when ministers sought to rule the monarchy from Vienna as a uniform bureaucratic state. |
 
-## Production Space Distribution
-
-| Region | Production |
-|---|---|
-| **Bohemia** | Coal mining (brown and hard coal), iron and steel, metallurgy, mechanical engineering, textiles (wool, cotton and linen), glassmaking, porcelain, ceramics, paper, sugar refining, brewing and food processing. One of the Monarchy's principal industrial regions. |
-| **Moravia** | Coal mining (Ostrava region), iron and steel, metallurgy, mechanical engineering, textiles (wool, cotton and linen), sugar refining, food processing, leather and footwear manufacturing. |
-| **Lower Austria** | Mechanical engineering, machinery, textiles, chemicals, metalworking, electrical equipment, paper, food processing, sugar refining, brewing and financial and commercial services. Vienna was a major industrial, financial and commercial centre. |
-| **Upper Austria** | Iron and steel, metallurgy, machinery, textiles, paper, wood processing, glassmaking, salt extraction, agriculture, livestock and food processing. |
-| **Styria** | Iron ore mining, iron and steel production, metallurgy, machinery, coal mining, timber, paper, glass, agricultural production and food processing. |
-| **Carinthia** | Iron and lead mining, metallurgy, iron processing, zinc, timber, paper, glassmaking, agriculture and livestock. |
-| **Carniola** | Mercury mining (Idrija), lead and iron extraction, metallurgy, textiles, machinery, timber, paper, agriculture and food processing. |
-| **Galicia** | Grain production, livestock, petroleum extraction (Boryslav–Drohobych), salt mining (Wieliczka and Bochnia), timber, textiles, food processing, petroleum refining and chemical production. |
-| **Bukovina** | Cereal cultivation, livestock, forestry, timber processing, sawmills, salt extraction, small-scale textiles and food processing. |
-| **Hungary** | Grain production (wheat and maize), livestock, flour milling, sugar refining, meat processing, wine, tobacco, textiles, agricultural machinery, iron and steel, coal mining, chemicals and mechanical engineering. Budapest became a major industrial centre. |
-| **Croatia-Slavonia** | Agriculture (grain, maize and viticulture), livestock, forestry, timber processing, sawmills, food processing, textiles, tobacco processing, milling and mining. |
-| **Transylvania** | Grain and livestock production, forestry, salt mining, gold and silver mining, iron, coal, metallurgy, timber processing, textiles and food processing. |
-| **Dalmatia** | Viticulture, olive cultivation, wine and olive oil production, fishing, maritime trade, salt production, shipbuilding, stone extraction and agricultural processing. |
-| **Trieste** | Maritime commerce, international shipping, port services, shipbuilding, ship repair, maritime insurance, warehousing, commercial finance, food processing and manufacturing. |
-| **Istria** | Shipbuilding, maritime activities, fishing, viticulture, olive oil, salt production, stone quarrying, coal mining (especially around Labin), cement and food processing. |
-| **Tyrol** | Hydropower, mining, metallurgy, textiles, timber, paper, glassmaking, agriculture, livestock, dairy production and food processing. |
-| **Vorarlberg** | Cotton spinning, textile manufacturing, embroidery, machinery, hydropower, timber processing, dairy production and livestock. |
-| **Salzburg** | Salt mining, mining, timber, forestry, iron processing, agriculture, livestock, dairy production and food processing. |
-| **Bosnia-Herzegovina** | Forestry, timber extraction, agriculture, livestock, coal, iron ore, salt, mining, tobacco cultivation and processing, food processing and railway-related infrastructure. |
-
-## Technical Domain Space
+### Technical Domain Space
 
 | Technical Domain | Description | Profile in Relation to the Habsburg Monarchy |
 |---|---|---|
@@ -154,8 +237,6 @@ It is distinct from the `Holy Roman Empire` — the Habsburgs held its imperial 
 | Production Space Evolution | Organizational transformation of production | Transformation of the Linz Wool Manufactory through successive private, institutional, company-operated and state-owned arrangements. |
 | Production Space Evolution | Expansion of resource-processing activities | Development of mining, ore processing and metallurgy around Habsburg mining districts, supported by specialized technical institutions. |
 | Production Space Evolution | Development of specialized productive infrastructure | Expansion of mining, metallurgical, forestry and agricultural facilities supported by sector-specific technical knowledge and expertise. |
-
-## QA
 
 ### Did the Habsburgs Promote Industrial Espionage Like France?
 

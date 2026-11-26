@@ -4,68 +4,136 @@ tags: [note, social]
 
 # UK
 
-Tags: Observatorio
-ID: PRO-1343
-L: 2
-Status: Not started
+> This profile records UK as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## R&D Actors
+## Overview
 
-> Here is a table summarizing key R&D actors in the UK, ordered by foundation year and including their defunct years (where applicable):
-> 
+**What is this collective?** The profile records UK as a polity; the table gives the identity entry that the sections below expand.
 
-| R&D Actor | Type | Foundation Year | Defunct Year | Role/Function |
-| --- | --- | --- | --- | --- |
-| **University of Oxford** | Academic Institution | 1096 | N/A | Conducts multidisciplinary research across various fields |
-| **University of Cambridge** | Academic Institution | 1209 | N/A | Conducts multidisciplinary research across various fields |
-| [Institute for Manufacturing (IfM)](/view.html?p=notes/social/actor/private/research/gbr/institute-for-manufacturing.md) | University Research Institute | 1998 | N/A | Manufacturing research, education and firm engagement |
-| **Royal Society** | Scientific Society | 1660 | N/A | Promotes scientific excellence and collaboration |
-| **Royal Greenwich Observatory** | Research Institution | 1675 | 1998 | Conducted astronomical research |
-| **British Museum** | Museum and Research Institution | 1753 | N/A | Conducts research in arts, history, and culture |
-| **Royal Institution of Great Britain** | Scientific Society | 1799 | N/A | Promotes scientific research and education |
-| **University College London (UCL)** | Academic Institution | 1826 | N/A | Conducts multidisciplinary research across various fields |
-| **Imperial College London** | Academic Institution | 1907 | N/A | Focuses on science, engineering, medicine, and business |
-| **National Physical Laboratory (NPL)** | Research Institution | 1900 | N/A | Conducts research in physical sciences |
-| **Medical Research Council (MRC)** | Research Council | 1913 | N/A | Funds and conducts medical research |
-| **Cavendish Laboratory** | Research Institution | 1874 | N/A | Conducts research in physics |
-| **SERC (Science and Engineering Research Council)** | Research Council | 1965 | 1994 | Funded research in science and engineering |
-| **British Technology Group (BTG)** | Commercialization Organization | 1948 | 1992 (Privatized) | Managed intellectual property and technology transfer |
-| **Defence Research Agency (DRA)** | Government Agency | 1991 | 1995 (Merged) | Conducted defense-related research |
-| **Agricultural and Food Research Council (AFRC)** | Research Council | 1931 | 1994 (Merged) | Conducted research in agriculture and food science |
-| **UK Research and Innovation** | … |  |  |  |
-| [The Productivity Institute (TPI)](/view.html?p=notes/social/actor/private/research/gbr/the-productivity-institute.md) | National Research Institute | 2020 | N/A | UK-wide research on productivity, firms, places and policy |
-| **Catapult Network** | … |  |  |  |
+| Element | Type | Description |
+| --- | --- | --- |
+| UK | Polity | Collective under study. |
 
-## UK Industrial Policy
+## Collective Agency Overview
 
-> Here is a comprehensive table summarizing key industrial policies in the UK from the 1500s to the present, highlighting major initiatives and their impacts:
-> 
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| **Policy/Act** | **Description** | **Impact and Notes** | **Period** |
+| Element | Type | Description | Context |
 | --- | --- | --- | --- |
-| Statute of Artificers (1563) | Regulated apprenticeships and employment in crafts and trades | Established control over labor markets and skill development | 1500s |
-| Navigation Acts (1651-1660) | Restricted colonial trade to English ships | Strengthened English maritime and commercial power | 1600s |
-| Calico Acts (1700, 1721) | Banned import of printed cotton fabrics to protect the domestic textile industry | Encouraged growth of the British textile industry | 1700s |
-| **Agricultural Reports** | Reports commissioned to study and recommend improvements in farming practices | Provided valuable data and recommendations for agricultural advancements | 1770s-1800s |
-| **Introduction of New Crops and Techniques** | Promotion of crops like turnips and clover and techniques such as crop rotation and selective breeding | Improved soil fertility, crop yields, and livestock quality | 1800s |
-| Corn Laws (1815-1846) | Imposed tariffs on imported grain to protect domestic agriculture | This led to the Anti-Corn Law League and its eventual repeal, promoting free trade | 1800s |
-| Factory Acts (1833-1878) | Series of laws regulating working conditions in factories | Improved labor conditions, particularly for women and children | 1800s |
-| National Insurance Act (1911) | Introduced social insurance for workers | An early form of social security and welfare | 1900s |
-| Nationalization (1945-1951) | Post-war Labour government nationalized key industries (coal, steel, rail) | Aimed to rebuild and control essential industries | 1940s |
-| Industrial Reorganization Corporation (1966) | Promoted mergers and efficiency in key industries | Focused on modernizing and consolidating industries | 1960s |
-| Privatization (1980s) | Thatcher's government privatized many state-owned industries (telecom, energy) | Shift towards free market economy, reduced government intervention | 1980s |
-| Enterprise Zones (1981) | Designated areas with tax incentives to encourage economic growth | Stimulated investment and job creation in targeted regions | 1990s |
-| Science and Innovation Investment Framework (2004-2014) | Long-term strategy to increase R&D investment and innovation | Strengthened UK's position in global science and technology sectors | 2000s |
-| Industrial Strategy (2017) | Focused on five foundations: ideas, people, infrastructure, business environment, and places | Aimed to boost productivity and ensure balanced regional growth | 2010s |
-| UK Research and Development Roadmap (2020) | Plan to increase R&D investment to 2.4% of GDP by 2027 | Aims to position the UK as a global leader in science and technology | 2020s |
 |  |  |  |  |
 
-| **Year** | **Name of the Act** | **Description** | **Impact** |
-| --- | --- | --- | --- |
-| **1785** | Act to Prevent the Exportation of Utensils Made Use of in the Cotton, Linen, Woollen, and Silk Manufactures of this Kingdom | It prohibited the export of machinery and tools used in textile manufacturing. | She maintained Britain's competitive edge in textile manufacturing. |
-| **1799** | Exportation of Tools Act | She expanded the 1785 Act to include more types of machinery and tools used in various manufacturing processes. | It strengthened Britain's position as a leading industrial nation. |
-| **1824** | An Act to Amend the Laws Relating to the Exportation of Tools and Utensils Made Use of in the Manufactures of Great Britain | Reinforced previous prohibitions and extended the list of restricted items. | It continued to enforce restrictions to maintain Britain's technological superiority. |
-| **1843** | An Act to Amend an Act for the Further Prevention of the Exportation of Tools and Utensils Used in the Manufactures of Great Britain | It was adjusted, and the enforcement of previous laws was clarified to prevent the exportation of advanced manufacturing equipment. | Ensured Britain's advanced manufacturing technology remained within the country. |
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 19 elements — University of Oxford, University of Cambridge, Institute for Manufacturing (IfM), Royal Society, Royal Greenwich Observatory, and 14 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| University of Oxford | Academic Institution | Type: Academic Institution; Founded: 1096; Role: Conducts multidisciplinary research across various fields |
+| University of Cambridge | Academic Institution | Type: Academic Institution; Founded: 1209; Role: Conducts multidisciplinary research across various fields |
+| [Institute for Manufacturing (IfM)](/view.html?p=notes/social/actor/private/research/gbr/institute-for-manufacturing.md) | University Research Institute | Type: University Research Institute; Founded: 1998; Role: Manufacturing research, education and firm engagement |
+| Royal Society | Scientific Society | Type: Scientific Society; Founded: 1660; Role: Promotes scientific excellence and collaboration |
+| Royal Greenwich Observatory | Research Institution | Type: Research Institution; Founded: 1675; Defunct Year: 1998; Role: Conducted astronomical research |
+| British Museum | Museum and Research Institution | Type: Museum and Research Institution; Founded: 1753; Role: Conducts research in arts, history, and culture |
+| Royal Institution of Great Britain | Scientific Society | Type: Scientific Society; Founded: 1799; Role: Promotes scientific research and education |
+| University College London (UCL) | Academic Institution | Type: Academic Institution; Founded: 1826; Role: Conducts multidisciplinary research across various fields |
+| Imperial College London | Academic Institution | Type: Academic Institution; Founded: 1907; Role: Focuses on science, engineering, medicine, and business |
+| National Physical Laboratory (NPL) | Research Institution | Type: Research Institution; Founded: 1900; Role: Conducts research in physical sciences |
+| Medical Research Council (MRC) | Research Council | Type: Research Council; Founded: 1913; Role: Funds and conducts medical research |
+| Cavendish Laboratory | Research Institution | Type: Research Institution; Founded: 1874; Role: Conducts research in physics |
+| SERC (Science and Engineering Research Council) | Research Council | Type: Research Council; Founded: 1965; Defunct Year: 1994; Role: Funded research in science and engineering |
+| British Technology Group (BTG) | Commercialization Organization | Type: Commercialization Organization; Founded: 1948; Defunct Year: 1992 (Privatized); Role: Managed intellectual property and technology transfer |
+| Defence Research Agency (DRA) | Government Agency | Type: Government Agency; Founded: 1991; Defunct Year: 1995 (Merged); Role: Conducted defense-related research |
+| Agricultural and Food Research Council (AFRC) | Research Council | Type: Research Council; Founded: 1931; Defunct Year: 1994 (Merged); Role: Conducted research in agriculture and food science |
+| UK Research and Innovation | … | — |
+| [The Productivity Institute (TPI)](/view.html?p=notes/social/actor/private/research/gbr/the-productivity-institute.md) | National Research Institute | Type: National Research Institute; Founded: 2020; Role: UK-wide research on productivity, firms, places and policy |
+| Catapult Network | … | — |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 19 elements — Statute of Artificers (1563), Navigation Acts (1651-1660), Calico Acts (1700, 1721), Agricultural Reports, Introduction of New Crops and Techniques, and 14 more. The table sets out each with its type and description.
+
+> Here is a comprehensive table summarizing key industrial policies in the UK from the 1500s to the present, highlighting major initiatives and their impacts:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Statute of Artificers (1563) | Policy | Description: Regulated apprenticeships and employment in crafts and trades; Impact and Notes: Established control over labor markets and skill development; Period: 1500s |
+| Navigation Acts (1651-1660) | Policy | Description: Restricted colonial trade to English ships; Impact and Notes: Strengthened English maritime and commercial power; Period: 1600s |
+| Calico Acts (1700, 1721) | Policy | Description: Banned import of printed cotton fabrics to protect the domestic textile industry; Impact and Notes: Encouraged growth of the British textile industry; Period: 1700s |
+| Agricultural Reports | Policy | Description: Reports commissioned to study and recommend improvements in farming practices; Impact and Notes: Provided valuable data and recommendations for agricultural advancements; Period: 1770s-1800s |
+| Introduction of New Crops and Techniques | Policy | Description: Promotion of crops like turnips and clover and techniques such as crop rotation and selective breeding; Impact and Notes: Improved soil fertility, crop yields, and livestock quality; Period: 1800s |
+| Corn Laws (1815-1846) | Policy | Description: Imposed tariffs on imported grain to protect domestic agriculture; Impact and Notes: This led to the Anti-Corn Law League and its eventual repeal, promoting free trade; Period: 1800s |
+| Factory Acts (1833-1878) | Policy | Description: Series of laws regulating working conditions in factories; Impact and Notes: Improved labor conditions, particularly for women and children; Period: 1800s |
+| National Insurance Act (1911) | Policy | Description: Introduced social insurance for workers; Impact and Notes: An early form of social security and welfare; Period: 1900s |
+| Nationalization (1945-1951) | Policy | Description: Post-war Labour government nationalized key industries (coal, steel, rail); Impact and Notes: Aimed to rebuild and control essential industries; Period: 1940s |
+| Industrial Reorganization Corporation (1966) | Policy | Description: Promoted mergers and efficiency in key industries; Impact and Notes: Focused on modernizing and consolidating industries; Period: 1960s |
+| Privatization (1980s) | Policy | Description: Thatcher's government privatized many state-owned industries (telecom, energy); Impact and Notes: Shift towards free market economy, reduced government intervention; Period: 1980s |
+| Enterprise Zones (1981) | Policy | Description: Designated areas with tax incentives to encourage economic growth; Impact and Notes: Stimulated investment and job creation in targeted regions; Period: 1990s |
+| Science and Innovation Investment Framework (2004-2014) | Policy | Description: Long-term strategy to increase R&D investment and innovation; Impact and Notes: Strengthened UK's position in global science and technology sectors; Period: 2000s |
+| Industrial Strategy (2017) | Policy | Description: Focused on five foundations: ideas, people, infrastructure, business environment, and places; Impact and Notes: Aimed to boost productivity and ensure balanced regional growth; Period: 2010s |
+| UK Research and Development Roadmap (2020) | Policy | Description: Plan to increase R&D investment to 2.4% of GDP by 2027; Impact and Notes: Aims to position the UK as a global leader in science and technology; Period: 2020s |
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 1785 | Policy | Name of the Act: Act to Prevent the Exportation of Utensils Made Use of in the Cotton, Linen, Woollen, and Silk Manufactures of this Kingdom; Description: It prohibited the export of machinery and tools used in textile manufacturing.; Impact: She maintained Britain's competitive edge in textile manufacturing. |
+| 1799 | Policy | Name of the Act: Exportation of Tools Act; Description: She expanded the 1785 Act to include more types of machinery and tools used in various manufacturing processes.; Impact: It strengthened Britain's position as a leading industrial nation. |
+| 1824 | Policy | Name of the Act: An Act to Amend the Laws Relating to the Exportation of Tools and Utensils Made Use of in the Manufactures of Great Britain; Description: Reinforced previous prohibitions and extended the list of restricted items.; Impact: It continued to enforce restrictions to maintain Britain's technological superiority. |
+| 1843 | Policy | Name of the Act: An Act to Amend an Act for the Further Prevention of the Exportation of Tools and Utensils Used in the Manufactures of Great Britain; Description: It was adjusted, and the enforcement of previous laws was clarified to prevent the exportation of advanced manufacturing equipment.; Impact: Ensured Britain's advanced manufacturing technology remained within the country. |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

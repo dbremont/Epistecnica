@@ -24,5 +24,5 @@ tags: [document, paper, machine-learning, quantization, inference, llm]
 ## References
 
 - [Breaking the 1.58-bit Barrier for Ternary LLMs — arXiv](https://arxiv.org/abs/2609.16338)
-- [Quantization](/view.html?p=notes/technica/cybernetics/inference/quantization.md) — the inference technique this is a special case of
-- [Inference](/view.html?p=notes/technica/cybernetics/inference/inference.md) — the serving frame
+- [Quantization](/view.html?p=notes/epistemica/adaptative/inference/quantization.md) — the inference technique this is a special case of
+- [Inference](/view.html?p=notes/epistemica/adaptative/inference/inference.md) — the serving frame

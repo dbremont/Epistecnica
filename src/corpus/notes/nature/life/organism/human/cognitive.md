@@ -75,7 +75,7 @@ readable as epistemic — models and warrants about it under the epistemicarum g
 > **The "mind" is not a direct scientific concept like “neuron” or “force,” but rather an *effective abstraction* that can be decomposed into scientific constructs.** It acts as a conceptual umbrella for a set of cognitive functions — some of which are scientifically robust and operationalizable.
 >
 
-> See more in [Brain](/view.html?p=notes/nature/life/organism/human/brain.md), [Representation](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/representation.md),   [Cognition](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/cognition.md),
+> See more in [Brain](/view.html?p=notes/nature/life/organism/human/brain.md), [Representation](/view.html?p=notes/nature/life/organism/human/cognitive/representation.md),   [Cognition](/view.html?p=notes/nature/life/organism/human/cognitive/cognition.md),
 >
 
 | **Category** | **Study Target** | **Description** | **Cognitive Research** | **Research Justification** |
@@ -157,10 +157,6 @@ readable as epistemic — models and warrants about it under the epistemicarum g
 | **Society of Mind** | Proposes that intelligence emerges from interactions of numerous simple, mindless agents within the mind. | Representation is distributed across many specialized agents. | Local agent structures, rule-sets, micro-representations. |
 | **Frame Theory** | Represents knowledge in structured forms called "frames," which divide knowledge into substructures for stereotyped situations. | Representation is hierarchical and structured into slots and fillers. | Frames, schemas, slot-filler structures. |
 | **CLARION** | A hybrid cognitive architecture integrating implicit (connectionist) and explicit (symbolic) processes. | Representation combines unconscious (distributed) and conscious (symbolic) knowledge. | Dual: distributed neural patterns + explicit symbolic rules. |
-
-## Conceptual Model
-
-[Conceptual Model: Cognition](data/nature/human/human/cognitive/conceptual-model-cognition.csv)
 
 ## Related
 

@@ -1,0 +1,678 @@
+{
+  "meta": {
+    "title": "Mechanism Design Playground",
+    "version": 1,
+    "description": "An interactive formal system for mechanism design: the definitions and properties, a set of small cases, the mechanisms that can be applied to them, and the property checks the page computes from the case parameters."
+  },
+  "formal": {
+    "definitions": [
+      {
+        "id": "agents",
+        "term": "Agents",
+        "statement": "A finite set N of strategic agents, each with a type θᵢ that determines its utility uᵢ(a, θᵢ) over outcomes a.",
+        "semantics": "type-profile"
+      },
+      {
+        "id": "scf",
+        "term": "Social choice function",
+        "statement": "A rule f: Θ → A that selects an outcome for each profile of types. It is the designer's objective.",
+        "semantics": "welfare-max · efficient-trade · efficient-provision · student-pareto"
+      },
+      {
+        "id": "mechanism",
+        "term": "Mechanism",
+        "statement": "A pair (M, g): a message space M = ×Mᵢ and an outcome function g: M → A. The mechanism induces a game; its equilibrium messages map to outcomes.",
+        "semantics": "message-space + allocation + transfers"
+      },
+      {
+        "id": "strategy",
+        "term": "Strategy",
+        "statement": "A map from an agent's type to a message. Truthful reporting is the strategy σᵢ(θᵢ) = θᵢ.",
+        "semantics": "report-type"
+      },
+      {
+        "id": "dsic",
+        "term": "Dominant-strategy incentive compatibility",
+        "statement": "Truthful reporting is optimal for every agent whatever the others report: uᵢ(g(θᵢ, m₋ᵢ), θᵢ) ≥ uᵢ(g(mᵢ, m₋ᵢ), θᵢ) for all m.",
+        "semantics": "deviation-enumeration"
+      },
+      {
+        "id": "bic",
+        "term": "Bayesian incentive compatibility",
+        "statement": "Truthful reporting is optimal in expectation over the prior on the other agents' types.",
+        "semantics": "prior (not computed here)"
+      },
+      {
+        "id": "ir",
+        "term": "Individual rationality",
+        "statement": "Each agent receives at least its outside option: uᵢ(mechanism outcome, θᵢ) ≥ 0 (or the reservation utility).",
+        "semantics": "outside-option"
+      },
+      {
+        "id": "efficiency",
+        "term": "Efficiency",
+        "statement": "The outcome maximises total welfare Σᵢ uᵢ(a, θᵢ) over the feasible set.",
+        "semantics": "scf"
+      },
+      {
+        "id": "bb",
+        "term": "Budget balance",
+        "statement": "Payments sum to zero (or to the required budget): Σᵢ pᵢ = 0. Weak balance allows Σ pᵢ ≥ 0; strong balance requires equality.",
+        "semantics": "transfers"
+      },
+      {
+        "id": "revelation",
+        "term": "Revelation principle",
+        "statement": "Any outcome implementable by some mechanism in dominant strategies (or Bayes–Nash) is implementable by a direct, truthful mechanism.",
+        "semantics": "theorem"
+      }
+    ],
+    "properties": [
+      {
+        "id": "dsic",
+        "name": "Incentive compatible (DSIC)",
+        "statement": "No agent gains by misreporting, whatever the others do.",
+        "test": "Enumerate each agent's report over a small grid, holding the others truthful, and compare the best payoff with the truthful one."
+      },
+      {
+        "id": "ir",
+        "name": "Individually rational",
+        "statement": "Every agent prefers participation to its outside option.",
+        "test": "Compare each agent's payoff under the mechanism with its outside option (0)."
+      },
+      {
+        "id": "efficient",
+        "name": "Efficient",
+        "statement": "The outcome maximises total welfare.",
+        "test": "Compare the mechanism's allocation with the welfare-maximising feasible allocation."
+      },
+      {
+        "id": "budget",
+        "name": "Budget balanced",
+        "statement": "Payments do not run a deficit at the stated budget.",
+        "test": "Sum the payments and compare with the required budget (0 for trade, the cost for the public good)."
+      },
+      {
+        "id": "stable",
+        "name": "Stable (matching)",
+        "statement": "No student–school pair would rather be matched to each other.",
+        "test": "Check every student–school pair for a blocking pair against the resulting matching."
+      },
+      {
+        "id": "strategy-proof",
+        "name": "Strategy-proof",
+        "statement": "Truthful preference reporting is a dominant strategy.",
+        "test": "Enumerate preference misreports for the proposing side (matching) and compare the assigned school."
+      }
+    ]
+  },
+  "mechanisms": [
+    {
+      "id": "first-price",
+      "name": "First-price sealed bid",
+      "caseTypes": [
+        "auction"
+      ],
+      "description": "Highest bid wins and pays its bid. Under symmetric independent private values the equilibrium bid is (n−1)/n · v.",
+      "assumptions": "Symmetric independent private values, risk-neutral bidders, no reserve price; the comparison uses the symmetric equilibrium bid (n−1)/n · v.",
+      "known": [
+        "ir",
+        "efficient",
+        "budget"
+      ],
+      "messageSpace": "report-type",
+      "allocation": {
+        "primitive": "highest-report"
+      },
+      "transfers": {
+        "primitive": "own-report"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "dominant-strategy"
+    },
+    {
+      "id": "second-price",
+      "name": "Second-price sealed bid (Vickrey)",
+      "caseTypes": [
+        "auction"
+      ],
+      "description": "Highest bid wins and pays the second-highest bid; truthful bidding is dominant.",
+      "assumptions": "Independent private values, no collusion, no reserve price; each bidder's payment does not depend on its own bid.",
+      "known": [
+        "dsic",
+        "ir",
+        "efficient",
+        "budget"
+      ],
+      "messageSpace": "report-type",
+      "allocation": {
+        "primitive": "highest-report"
+      },
+      "transfers": {
+        "primitive": "second-highest"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "dominant-strategy"
+    },
+    {
+      "id": "posted-price",
+      "name": "Posted price",
+      "caseTypes": [
+        "auction"
+      ],
+      "description": "The seller names a price; the first (or highest-value) buyer willing to pay it transacts. Simple, but not efficient and not incentive compatible.",
+      "assumptions": "Take-it-or-leave-it sale at a price set before the values are known; buyers do not report anything.",
+      "known": [
+        "ir",
+        "budget"
+      ],
+      "messageSpace": "none",
+      "allocation": {
+        "primitive": "highest-value-floor",
+        "args": {
+          "floor": "postedPrice"
+        }
+      },
+      "transfers": {
+        "primitive": "posted-price",
+        "args": {
+          "floor": "postedPrice"
+        }
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "not-applicable"
+    },
+    {
+      "id": "fixed-price",
+      "name": "Fixed-price trade",
+      "caseTypes": [
+        "bilateral"
+      ],
+      "description": "A price is set in advance; trade occurs if both sides accept it. The price is not responsive to valuations.",
+      "assumptions": "Take-it-or-leave-it trade at a price fixed in advance; trade occurs if both sides accept, and no type is elicited.",
+      "known": [
+        "dsic",
+        "ir",
+        "budget"
+      ],
+      "messageSpace": "none",
+      "allocation": {
+        "primitive": "fixed-price-trade",
+        "args": {
+          "price": "price"
+        }
+      },
+      "transfers": {
+        "primitive": "price-pair",
+        "args": {
+          "price": "price"
+        }
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "not-applicable"
+    },
+    {
+      "id": "vcg-trade",
+      "name": "VCG trade",
+      "caseTypes": [
+        "bilateral"
+      ],
+      "description": "Trade iff value ≥ cost; the buyer pays the seller's cost and the seller receives the buyer's value, so the mechanism runs a deficit equal to the gains from trade.",
+      "assumptions": "Quasilinear utilities, no budget constraint on the mechanism, truthful reporting.",
+      "known": [
+        "dsic",
+        "ir",
+        "efficient"
+      ],
+      "messageSpace": "report-type",
+      "allocation": {
+        "primitive": "efficient-trade"
+      },
+      "transfers": {
+        "primitive": "vcg-pair"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "dominant-strategy"
+    },
+    {
+      "id": "groves",
+      "name": "Groves / pivotal (public good)",
+      "caseTypes": [
+        "public-good"
+      ],
+      "description": "The good is provided iff total value ≥ cost; each agent pays the externality it imposes on the others. Efficient and DSIC, but generally not budget balanced.",
+      "assumptions": "Quasilinear utilities, transferable money, no budget constraint; the externality payment can exceed the cost.",
+      "known": [
+        "dsic",
+        "ir",
+        "efficient"
+      ],
+      "messageSpace": "report-type",
+      "allocation": {
+        "primitive": "aggregate-threshold"
+      },
+      "transfers": {
+        "primitive": "externality"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "dominant-strategy"
+    },
+    {
+      "id": "uniform-cost-sharing",
+      "name": "Uniform cost sharing",
+      "caseTypes": [
+        "public-good"
+      ],
+      "description": "The good is provided iff the sum of reported values covers the cost; the cost is split equally. Efficient only under truthful reports, not DSIC, and can run a surplus.",
+      "assumptions": "The cost is split equally; provision follows the reported total. Reports decide provision, so the rule is not dominant-strategy.",
+      "known": [
+        "ir",
+        "budget"
+      ],
+      "messageSpace": "report-type",
+      "allocation": {
+        "primitive": "aggregate-threshold"
+      },
+      "transfers": {
+        "primitive": "equal-split"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "dominant-strategy"
+    },
+    {
+      "id": "voluntary",
+      "name": "Voluntary contribution",
+      "caseTypes": [
+        "public-good"
+      ],
+      "description": "Agents contribute what they choose; the good is provided if contributions cover the cost. Under-provision is the equilibrium.",
+      "assumptions": "Simultaneous voluntary contributions with no punishment or selective incentive; the free-rider equilibrium under-provides.",
+      "known": [
+        "ir",
+        "budget"
+      ],
+      "messageSpace": "none",
+      "allocation": {
+        "primitive": "no-provision"
+      },
+      "transfers": {
+        "primitive": "none"
+      },
+      "utility": {
+        "primitive": "quasilinear"
+      },
+      "solution": "not-applicable"
+    },
+    {
+      "id": "deferred-acceptance",
+      "name": "Deferred acceptance (DA)",
+      "caseTypes": [
+        "matching"
+      ],
+      "description": "Students propose in rounds, schools hold their best proposal and reject the rest; stable and strategy-proof for the proposing side.",
+      "assumptions": "Strict preferences, one seat per school, students propose; the matching is stable and student-optimal.",
+      "known": [
+        "dsic",
+        "ir",
+        "stable"
+      ],
+      "messageSpace": "preferences",
+      "allocation": {
+        "primitive": "student-proposing-da"
+      },
+      "transfers": {
+        "primitive": "none"
+      },
+      "utility": {
+        "primitive": "matching"
+      },
+      "solution": "theorem"
+    },
+    {
+      "id": "serial-dictatorship",
+      "name": "Serial dictatorship",
+      "caseTypes": [
+        "matching"
+      ],
+      "description": "Students choose in a fixed order. Strategy-proof and Pareto efficient, but not stable in the stability sense.",
+      "assumptions": "Strict preferences, a fixed priority order; each student picks the best remaining school.",
+      "known": [
+        "dsic",
+        "ir",
+        "efficient"
+      ],
+      "messageSpace": "preferences",
+      "allocation": {
+        "primitive": "serial-order"
+      },
+      "transfers": {
+        "primitive": "none"
+      },
+      "utility": {
+        "primitive": "matching"
+      },
+      "solution": "theorem"
+    }
+  ],
+  "cases": [
+    {
+      "id": "auction-3",
+      "name": "Single-item auction — 3 bidders",
+      "type": "auction",
+      "description": "One indivisible item, three bidders with private values. Compare the revenue, efficiency and incentive properties of three selling mechanisms.",
+      "mechanisms": [
+        "first-price",
+        "second-price",
+        "posted-price"
+      ],
+      "params": {
+        "values": [
+          10,
+          7,
+          3
+        ],
+        "postedPrice": 5
+      },
+      "paramHelp": {
+        "values": "A bidder's private value is the most that bidder would pay for the item, in money units. It is the bidder's type θᵢ — not the price and not the bid. Winning at price p yields utility vᵢ − p.",
+        "postedPrice": "The price the seller names in advance. A bidder buys only if vᵢ ≥ price; the surplus is vᵢ − price."
+      },
+      "scf": "welfare-max",
+      "agents": [
+        {
+          "id": "alice",
+          "name": "Alice"
+        },
+        {
+          "id": "bob",
+          "name": "Bob"
+        },
+        {
+          "id": "cara",
+          "name": "Cara"
+        }
+      ]
+    },
+    {
+      "id": "bilateral",
+      "name": "Bilateral trade — one buyer, one seller",
+      "type": "bilateral",
+      "description": "A buyer with value v and a seller with cost c, one unit. The efficient outcome trades whenever v ≥ c; the question is what the mechanism pays and whether it is incentive compatible.",
+      "mechanisms": [
+        "fixed-price",
+        "vcg-trade"
+      ],
+      "params": {
+        "value": 10,
+        "cost": 4,
+        "price": 6
+      },
+      "paramHelp": {
+        "value": "The buyer's value is the most the buyer would pay for the unit. Trade at price p gives the buyer v − p, so a trade is worthwhile only if v ≥ p.",
+        "cost": "The seller's cost is the least the seller would accept. Trade at price p gives the seller p − c, so a trade is worthwhile only if p ≥ c.",
+        "price": "The fixed price in the fixed-price mechanism. Gains from trade are v − c; the price decides how they are split, and trade happens only if it lies between c and v."
+      },
+      "scf": "efficient-trade",
+      "agents": [
+        {
+          "id": "buyer",
+          "name": "Buyer"
+        },
+        {
+          "id": "seller",
+          "name": "Seller"
+        }
+      ]
+    },
+    {
+      "id": "public-good-3",
+      "name": "Public good — 3 beneficiaries",
+      "type": "public-good",
+      "description": "A discrete public good with cost C and three beneficiaries with values vᵢ. Compare pivotal pricing, equal cost sharing and voluntary contribution.",
+      "mechanisms": [
+        "groves",
+        "uniform-cost-sharing",
+        "voluntary"
+      ],
+      "params": {
+        "values": [
+          6,
+          4,
+          2
+        ],
+        "cost": 9
+      },
+      "paramHelp": {
+        "values": "A beneficiary's value is the benefit it receives if the good is provided — not a payment and not a price. Provision is efficient when the values together cover the cost, Σvᵢ ≥ C.",
+        "cost": "C is the cost of providing the discrete public good once. The welfare of provision is Σvᵢ − C."
+      },
+      "scf": "efficient-provision",
+      "agents": [
+        {
+          "id": "household",
+          "name": "Household"
+        },
+        {
+          "id": "firm",
+          "name": "Firm"
+        },
+        {
+          "id": "school",
+          "name": "School"
+        }
+      ]
+    },
+    {
+      "id": "matching-3",
+      "name": "School choice — 3 students, 3 schools",
+      "type": "matching",
+      "description": "Three students rank three schools, schools rank students. Compare deferred acceptance with serial dictatorship on stability, efficiency and strategy-proofness.",
+      "mechanisms": [
+        "deferred-acceptance",
+        "serial-dictatorship"
+      ],
+      "params": {
+        "students": [
+          "A",
+          "B",
+          "C"
+        ],
+        "schools": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "studentPrefs": [
+          [
+            "X",
+            "Y",
+            "Z"
+          ],
+          [
+            "Y",
+            "X",
+            "Z"
+          ],
+          [
+            "X",
+            "Z",
+            "Y"
+          ]
+        ],
+        "schoolPrefs": [
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "B",
+            "A",
+            "C"
+          ],
+          [
+            "C",
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "paramHelp": {
+        "students": "The students, named; each reports a ranking of the schools.",
+        "schools": "The schools, one seat each in this small case.",
+        "studentPrefs": "Each student's ranking of the schools. The student's utility is the rank position of the assigned school.",
+        "schoolPrefs": "Each school's ranking of the students; the school's priority decides who is held in deferred acceptance."
+      },
+      "scf": "student-pareto",
+      "agents": [
+        {
+          "id": "a",
+          "name": "Student A"
+        },
+        {
+          "id": "b",
+          "name": "Student B"
+        },
+        {
+          "id": "c",
+          "name": "Student C"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "Hurwicz, L. (1973). The design of mechanisms for resource allocation. American Economic Review, 63(2), 1–30."
+    },
+    {
+      "label": "Myerson, R. B. (1981). Optimal auction design. Mathematics of Operations Research, 6(1), 58–73."
+    },
+    {
+      "label": "Myerson, R. B., & Satterthwaite, M. A. (1983). Efficient mechanisms for bilateral trading. Journal of Economic Theory, 29(2), 265–281."
+    },
+    {
+      "label": "Vickrey, W. (1961). Counterspeculation, auctions, and competitive sealed tenders. Journal of Finance, 16(1), 8–37."
+    },
+    {
+      "label": "Groves, T. (1973). Incentives in teams. Econometrica, 41(4), 617–631."
+    },
+    {
+      "label": "Gale, D., & Shapley, L. S. (1962). College admissions and the stability of marriage. American Mathematical Monthly, 69(1), 9–15."
+    },
+    {
+      "label": "Roth, A. E. (1984). The evolution of the labor market for medical interns and residents. Journal of Political Economy, 92(6), 991–1016."
+    }
+  ],
+  "primitives": {
+    "allocation": [
+      {
+        "id": "highest-report",
+        "statement": "Select the agent with the highest report; no selection if every report is zero."
+      },
+      {
+        "id": "highest-value-floor",
+        "statement": "Select the highest type if it reaches a floor; used by posted price, where no message is elicited."
+      },
+      {
+        "id": "aggregate-threshold",
+        "statement": "Provide the public good if the aggregate report reaches the cost."
+      },
+      {
+        "id": "efficient-trade",
+        "statement": "Trade if the reported buyer value is at least the reported seller cost."
+      },
+      {
+        "id": "fixed-price-trade",
+        "statement": "Trade if the value and the cost both accept a fixed price; no type is elicited."
+      },
+      {
+        "id": "student-proposing-da",
+        "statement": "Deferred acceptance: students propose, schools hold the best and reject the rest."
+      },
+      {
+        "id": "serial-order",
+        "statement": "Students choose the best remaining school in a fixed order."
+      },
+      {
+        "id": "no-provision",
+        "statement": "The good is never provided (the voluntary-contribution equilibrium)."
+      }
+    ],
+    "transfers": [
+      {
+        "id": "none",
+        "statement": "No transfers."
+      },
+      {
+        "id": "own-report",
+        "statement": "The selected agent pays its own report (first price)."
+      },
+      {
+        "id": "second-highest",
+        "statement": "The selected agent pays the highest other report (second price)."
+      },
+      {
+        "id": "posted-price",
+        "statement": "The selected agent pays the posted floor."
+      },
+      {
+        "id": "externality",
+        "statement": "Each agent pays max(0, cost − the sum of the other reports) when the good is provided (pivotal/Groves)."
+      },
+      {
+        "id": "equal-split",
+        "statement": "The cost is split equally among the agents when the good is provided."
+      },
+      {
+        "id": "vcg-pair",
+        "statement": "The buyer pays the reported cost and the seller receives the reported value."
+      },
+      {
+        "id": "price-pair",
+        "statement": "The buyer pays the fixed price and the seller receives it (balanced)."
+      }
+    ],
+    "utility": [
+      {
+        "id": "quasilinear",
+        "statement": "uᵢ = type_i · x_i − transfer_i: the value of the allocation minus the payment."
+      },
+      {
+        "id": "matching",
+        "statement": "uᵢ is the rank of the assigned school in the student's preference list; no monetary transfer."
+      }
+    ],
+    "scf": [
+      {
+        "id": "welfare-max",
+        "statement": "Allocate to the highest type; welfare is that type's value."
+      },
+      {
+        "id": "efficient-trade",
+        "statement": "Trade exactly when the true value is at least the true cost."
+      },
+      {
+        "id": "efficient-provision",
+        "statement": "Provide exactly when the true values cover the cost."
+      },
+      {
+        "id": "student-pareto",
+        "statement": "No student can be made better off without making another student worse off."
+      }
+    ]
+  }
+}

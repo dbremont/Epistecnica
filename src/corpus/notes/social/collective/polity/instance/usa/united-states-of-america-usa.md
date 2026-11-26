@@ -1,94 +1,171 @@
 ---
 tags: [note, social, unfinished]
 ---
-# United States of America (USA)
 
-> ...
+# United States of America (USA)
 
 > The structure of the **U.S. National Innovation System (NIS)** is highly complex and dispersed across numerous agencies, government programs, and other entities.
 
 > **NIS Complexity**: The rationale is that departments should foster innovation and facilitate the commercialization of technologies that address issues within their respective domains.
 
-## Taxonomy
+## Overview
 
-## R&D Actors 
+**What is this collective?** The profile records United States of America (USA) as a polity; the table gives the identity entry that the sections below expand.
 
-| **R&D Actor Type** | **Role/Function** | **Focus Areas** |
+| Element | Type | Description |
 | --- | --- | --- |
-| **Federal Research Labs** | Conduct government-funded research to advance national interests | National security, public health, energy, environment |
-| **Universities and Academic Institutions** | Perform basic and applied research, train future scientists and engineers | Multidisciplinary research, education, innovation |
-| **Corporate R&D Labs** | Develop new technologies and products for commercial markets | Technology innovation, product development, process improvement |
-| **Non-Profit Research Institutes** | Conduct independent research to address societal challenges | Public policy, health, environment, social sciences |
-| **Industry Consortia** | Collaborate on pre-competitive research to benefit entire industries | Standardization, industry-wide technology advancements |
-| **Public-Private Partnerships** | Foster collaboration between government, academia, and industry for shared R&D goals | Technology transfer, innovation ecosystems, economic development |
-| **Venture Capital Firms** | Invest in startups and early-stage companies with high growth potential | Innovation funding, commercialization, entrepreneurship |
-| **Foundations and Philanthropic Organizations** | Fund research projects and initiatives that align with their missions | Health, education, social issues, scientific research |
-| **State and Local Governments** | Support regional R&D initiatives and innovation ecosystems | Economic development, technology innovation, workforce development |
-| **National Laboratories** | Conduct advanced research in areas critical to the national interest | Energy, materials science, nuclear research, national security |
-| **Small Business R&D Programs** | Provide funding and support to small businesses for R&D and innovation | Small business growth, technology commercialization, innovation |
-| **Incubators and Accelerators** | Support early-stage startups with resources, mentoring, and funding | Entrepreneurship, startup development, technology commercialization |
-| **International Collaborations** | Engage in cross-border research partnerships and projects | Global challenges, technology transfer, scientific collaboration |
-| **Funding Agencies** | … | … |
-| **Independent Agencies** | … | … |
-| **Independent Science Funding** | … | … |
+| United States of America (USA) | Polity | Collective under study. |
 
-> Here's a table outlining the key **R&D Labs** and institutes under the **U.S. National Institute of Standards and Technology (NIST)**, along with their roles, types, and focus areas:
-> 
+## Collective Agency Overview
 
-| Lab/Institute | Role/Function | Type | Focus Areas |
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
 | --- | --- | --- | --- |
-| **U.S. National Institute of Standards and Technology (NIST)** | Standards, Applied Research | … | .. |
-| National Institutes of Health (NIH) | Funding, Research |  |  |
-| National Science Foundation (NSF) | Funding, Research |  |  |
-| National Aeronautics and Space Administration (NASA) |  |  |  |
-| Department of Defense (DoD) | Funding, Research |  |  |
-| Department of Energy (DOE) | Funding, Research |  |  |
-| Department of Agriculture (USDA) | Funding, Research |  |  |
-| Department of Transportation (DOT) | Funding, Research |  |  |
-| Department of Homeland Security (DHS) | Funding, Research |  |  |
-| Department of Education | Funding, Research |  |  |
-| ARM Institute (Advanced Robotics for Manufacturing) |  |  |  |
-| Manufacturing USA |  |  |  |
-| Defense Advanced Research Projects Agency (DARPA) |  |  |  |
-| ARM Institute (Advanced Robotics for Manufacturing) |  |  |  |
-| Massachusetts Institute of Technology (MIT) |  |  |  |
-| [MIT Industrial Performance Center (IPC)](/view.html?p=notes/social/actor/private/research/usa/mit-industrial-performance-center.md) | Applied research on manufacturing, productivity and the future of work | University research centre | Industrial performance, manufacturing, automation, work |
-| Stanford University |  | Research University |  |
-| Harvard University |  | Research University |  |
-| California Institute of Technology (Caltech) |  | Research University |  |
-| Johns Hopkins University |  | Research University |  |
-| University of California System |  | Research University |  |
-| Princeton University |  | Research University |  |
-| Carnegie Mellon University |  | Research University |  |
-| RAND Corporation |  |  |  |
-| SRI International |  |  |  |
-|  Alfred P. Sloan Foundation | Funding |  |  |
+|  |  |  |  |
 
-## Private R&D Labs
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 57 elements — Federal Research Labs, Universities and Academic Institutions, Corporate R&D Labs, Non-Profit Research Institutes, Industry Consortia, and 52 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Federal Research Labs | Research Institute | Role: Conduct government-funded research to advance national interests; Focus: National security, public health, energy, environment |
+| Universities and Academic Institutions | University | Role: Perform basic and applied research, train future scientists and engineers; Focus: Multidisciplinary research, education, innovation |
+| Corporate R&D Labs | Research Institute | Role: Develop new technologies and products for commercial markets; Focus: Technology innovation, product development, process improvement |
+| Non-Profit Research Institutes | Organization | Role: Conduct independent research to address societal challenges; Focus: Public policy, health, environment, social sciences |
+| Industry Consortia | Network | Role: Collaborate on pre-competitive research to benefit entire industries; Focus: Standardization, industry-wide technology advancements |
+| Public-Private Partnerships | Network | Role: Foster collaboration between government, academia, and industry for shared R&D goals; Focus: Technology transfer, innovation ecosystems, economic development |
+| Venture Capital Firms | Firm | Role: Invest in startups and early-stage companies with high growth potential; Focus: Innovation funding, commercialization, entrepreneurship |
+| Foundations and Philanthropic Organizations | Organization | Role: Fund research projects and initiatives that align with their missions; Focus: Health, education, social issues, scientific research |
+| State and Local Governments | Government | Role: Support regional R&D initiatives and innovation ecosystems; Focus: Economic development, technology innovation, workforce development |
+| National Laboratories | Research Institute | Role: Conduct advanced research in areas critical to the national interest; Focus: Energy, materials science, nuclear research, national security |
+| Small Business R&D Programs | Program | Role: Provide funding and support to small businesses for R&D and innovation; Focus: Small business growth, technology commercialization, innovation |
+| Incubators and Accelerators | Program | Role: Support early-stage startups with resources, mentoring, and funding; Focus: Entrepreneurship, startup development, technology commercialization |
+| International Collaborations | Network | Role: Engage in cross-border research partnerships and projects; Focus: Global challenges, technology transfer, scientific collaboration |
+| Funding Agencies | Public Agency | — |
+| Independent Agencies | Public Agency | — |
+| Independent Science Funding | Research Institute | — |
+
+| Element | Type | Description |
+| --- | --- | --- |
+| U.S. National Institute of Standards and Technology (NIST) | … | Role: Standards, Applied Research; Focus: .. |
+| National Institutes of Health (NIH) | Research Institute | Role: Funding, Research |
+| National Science Foundation (NSF) | Organization | Role: Funding, Research |
+| National Aeronautics and Space Administration (NASA) | Research Institute | — |
+| Department of Defense (DoD) | Research Institute | Role: Funding, Research |
+| Department of Energy (DOE) | Research Institute | Role: Funding, Research |
+| Department of Agriculture (USDA) | Research Institute | Role: Funding, Research |
+| Department of Transportation (DOT) | Research Institute | Role: Funding, Research |
+| Department of Homeland Security (DHS) | Research Institute | Role: Funding, Research |
+| Department of Education | Research Institute | Role: Funding, Research |
+| ARM Institute (Advanced Robotics for Manufacturing) | Research Institute | — |
+| Manufacturing USA | Research Institute | — |
+| Defense Advanced Research Projects Agency (DARPA) | Research Institute | — |
+| ARM Institute (Advanced Robotics for Manufacturing) | Research Institute | — |
+| Massachusetts Institute of Technology (MIT) | Research Institute | — |
+| [MIT Industrial Performance Center (IPC)](/view.html?p=notes/social/actor/private/research/usa/mit-industrial-performance-center.md) | University research centre | Role: Applied research on manufacturing, productivity and the future of work; Type: University research centre; Focus: Industrial performance, manufacturing, automation, work |
+| Stanford University | Research University | Type: Research University |
+| Harvard University | Research University | Type: Research University |
+| California Institute of Technology (Caltech) | Research University | Type: Research University |
+| Johns Hopkins University | Research University | Type: Research University |
+| University of California System | Research University | Type: Research University |
+| Princeton University | Research University | Type: Research University |
+| Carnegie Mellon University | Research University | Type: Research University |
+| RAND Corporation | Research Institute | — |
+| [SRI International](/view.html?p=notes/social/actor/private/research/usa/sri-international.md) | Independent research institute | Role: Nonprofit contract-research institute (1946); the mouse, the Mother of All Demos, Siri; Type: Independent research institute; Focus: Computing, AI, biosciences, defence, education |
+| Alfred P. Sloan Foundation | Organization | Role: Funding |
 
 Here’s a table listing some prominent private R&D labs in the USA, including their primary roles, types, and focus areas:
 
-| Private R&D Lab | Role/Function | Type | Focus Areas |
-| --- | --- | --- | --- |
-| **IBM Research** | Advanced research and development in computing | Corporate R&D | Artificial intelligence, quantum computing, cloud computing |
-| **Microsoft Research** | Innovative research to advance technology and software | Corporate R&D | AI, machine learning, human-computer interaction, software development |
-| **Google Research** | Pioneering research in search, AI, and emerging technologies | Corporate R&D | AI, quantum computing, health technology, data science |
-| **Bell Labs (Nokia Bell Labs)** | Cutting-edge research in telecommunications and networking | Corporate R&D | 5G, network infrastructure, AI, cloud computing |
-| **Intel Labs** | Research to advance semiconductor and computing technology | Corporate R&D | AI, autonomous systems, quantum computing, 5G |
-| **Xerox PARC (Palo Alto Research Center)** | Interdisciplinary R&D to create breakthroughs in technology | Corporate R&D | AI, digital design, IoT, cybersecurity, clean tech |
-| **Amazon Lab126** | Innovation in consumer electronics and devices | Corporate R&D | Consumer electronics, smart devices, AI, robotics |
-| **Apple R&D** | Research and development of new technology and products | Corporate R&D | Consumer electronics, software development, health tech |
-| **Tesla R&D** | Innovation in electric vehicles and energy solutions | Corporate R&D | Electric vehicles, energy storage, AI, renewable energy |
-| **General Electric (GE) Global Research** | Multidisciplinary research for industrial technology | Corporate R&D | Healthcare, energy, aviation, additive manufacturing |
-| **Johnson & Johnson Research & Development** | Research in pharmaceuticals, medical devices, and consumer health products | Corporate R&D | Pharmaceuticals, medical devices, consumer health |
-| **Pfizer Research & Development** | Pharmaceutical research and development | Corporate R&D | Drug discovery, vaccine development, biotechnology |
-| **Dow Chemical R&D** | Research and development in chemical and materials science | Corporate R&D | Advanced materials, chemicals, sustainability solutions |
-| **Procter & Gamble (P&G) R&D** | Innovation in consumer goods and products | Corporate R&D | Consumer goods, personal care, household products |
-| **3M R&D** | Multidisciplinary research for innovative products | Corporate R&D | Healthcare, consumer goods, industrial products, electronics |
+| Element | Type | Description |
+| --- | --- | --- |
+| IBM Research | Corporate R&D | Role: Advanced research and development in computing; Type: Corporate R&D; Focus: Artificial intelligence, quantum computing, cloud computing |
+| Microsoft Research | Corporate R&D | Role: Innovative research to advance technology and software; Type: Corporate R&D; Focus: AI, machine learning, human-computer interaction, software development |
+| Google Research | Corporate R&D | Role: Pioneering research in search, AI, and emerging technologies; Type: Corporate R&D; Focus: AI, quantum computing, health technology, data science |
+| Bell Labs (Nokia Bell Labs) | Corporate R&D | Role: Cutting-edge research in telecommunications and networking; Type: Corporate R&D; Focus: 5G, network infrastructure, AI, cloud computing |
+| Intel Labs | Corporate R&D | Role: Research to advance semiconductor and computing technology; Type: Corporate R&D; Focus: AI, autonomous systems, quantum computing, 5G |
+| Xerox PARC (Palo Alto Research Center) | Corporate R&D | Role: Interdisciplinary R&D to create breakthroughs in technology; Type: Corporate R&D; Focus: AI, digital design, IoT, cybersecurity, clean tech |
+| Amazon Lab126 | Corporate R&D | Role: Innovation in consumer electronics and devices; Type: Corporate R&D; Focus: Consumer electronics, smart devices, AI, robotics |
+| Apple R&D | Corporate R&D | Role: Research and development of new technology and products; Type: Corporate R&D; Focus: Consumer electronics, software development, health tech |
+| Tesla R&D | Corporate R&D | Role: Innovation in electric vehicles and energy solutions; Type: Corporate R&D; Focus: Electric vehicles, energy storage, AI, renewable energy |
+| General Electric (GE) Global Research | Corporate R&D | Role: Multidisciplinary research for industrial technology; Type: Corporate R&D; Focus: Healthcare, energy, aviation, additive manufacturing |
+| Johnson & Johnson Research & Development | Corporate R&D | Role: Research in pharmaceuticals, medical devices, and consumer health products; Type: Corporate R&D; Focus: Pharmaceuticals, medical devices, consumer health |
+| Pfizer Research & Development | Corporate R&D | Role: Pharmaceutical research and development; Type: Corporate R&D; Focus: Drug discovery, vaccine development, biotechnology |
+| Dow Chemical R&D | Corporate R&D | Role: Research and development in chemical and materials science; Type: Corporate R&D; Focus: Advanced materials, chemicals, sustainability solutions |
+| Procter & Gamble (P&G) R&D | Corporate R&D | Role: Innovation in consumer goods and products; Type: Corporate R&D; Focus: Consumer goods, personal care, household products |
+| 3M R&D | Corporate R&D | Role: Multidisciplinary research for innovative products; Type: Corporate R&D; Focus: Healthcare, consumer goods, industrial products, electronics |
 
-## Industry Associations
+## Human Training Facet
 
-Here’s a table listing some prominent industry associations in the USA, along with their primary roles, types, and focus areas:
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Industry Associations
+
 
 | Industry Association | Role/Function | Type | Focus Areas |
 | --- | --- | --- | --- |
@@ -108,9 +185,8 @@ Here’s a table listing some prominent industry associations in the USA, along 
 | **Consumer Technology Association (CTA)** | Represents consumer technology industry, hosts CES | Trade Association | Consumer electronics, technology innovation, market research |
 | **American Public Power Association (APPA)** | Represents publicly owned electric utilities, policy advocacy | Trade Association | Public utilities, energy policy, renewable energy, infrastructure |
 
-## Policy Research Centers
+### Policy Research Centers
 
-Here’s a table listing some prominent policy research organizations in the USA, along with their primary roles, types, and focus areas:
 
 | Policy Research Organization | Role/Function | Type | Focus Areas |
 | --- | --- | --- | --- |
@@ -130,9 +206,8 @@ Here’s a table listing some prominent policy research organizations in the USA
 | **Public Policy Institute of California (PPIC)** | Conducts research to inform and improve public policy in California | Think Tank | Education, environment, governance, population |
 | **New America Foundation** | Develops new policy solutions to address emerging challenges | Think Tank | Technology, education, workforce development, social policy |
 
-## Economic Development Programs
+### Economic Development Programs
 
-Here’s a table listing some prominent economic development programs in the USA, including their primary roles, types, and focus areas:
 
 | Program | Role/Function | Type | Focus Areas |
 | --- | --- | --- | --- |
@@ -158,13 +233,11 @@ esident of the Provisional Governme
 
 - Small Business Innovation Development Act - (Public Law 97-219).
 
-## Tariff History
+### Tariff History
 
 > The history of tariffs in the United States is extensive and complex, as tariffs have played a critical role in the country's economic policy since its inception.
-> 
 
 > Below is a table outlining some of the key moments in the history of U.S. tariffs:
-> 
 
 | **Year** | **Tariff Act/Event** | **Description** |
 | --- | --- | --- |
@@ -179,10 +252,7 @@ esident of the Provisional Governme
 | 2002 | Steel Tariffs 2002 | President George W. Bush imposed temporary tariffs on steel imports to protect the U.S. steel industry from what was viewed as unfairly low-priced imports. |
 | 2018 | Trump Tariffs | A series of tariffs imposed by President Donald Trump, particularly on steel (25%) and aluminum (10%), and broad tariffs on goods from China, reviving protectionist policies. |
 
-## USA Department
-
-> Here's a table listing the significant departments of the United States government, along with their primary roles and focus areas:
-> 
+### USA Department
 
 | **Department** | **Role/Function** | **Focus Areas** |
 | --- | --- | --- |
@@ -202,10 +272,9 @@ esident of the Provisional Governme
 | **Department of the Treasury** | Manages federal finances, collects taxes, produces currency, and formulates economic policy | Fiscal policy, tax collection, financial regulation |
 | **Department of Veterans Affairs (VA)** | Provides vital services to America's veterans | Veterans' benefits, healthcare, memorial services |
 
-## Agriculture
+### Agriculture
 
 > The US has a long history of industrial policy in agriculture.
-> 
 
 But we’re ok with $30 billion of govt support for agriculture?
 [https://x.com/kyleichan/status/1803098446351507717](https://x.com/kyleichan/status/1803098446351507717)

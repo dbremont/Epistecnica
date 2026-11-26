@@ -26,6 +26,7 @@ tags: [note, social, collective, social-element, stratum, social-class]
 | --- | --- | --- |
 | [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md) | Cultivation and the educational credential | The German-speaking lands, c. 1770–1933 |
 | [Grand Burgher](/view.html?p=notes/social/collective/class/grand-burgher.md) | Civic right and hereditary legal privilege | The German-speaking free cities and city-republics, to 1919 |
+| [Equites](/view.html?p=notes/social/collective/class/equites.md) | Census, legal status and public function | The Roman Republic and Empire, c. 6th c. BCE–4th c. CE |
 | [Hanseaten](/view.html?p=notes/social/collective/class/hanseaten.md) | Family rank and civic standing | Hamburg, Bremen, and Lübeck, c. 1650–1918 |
 | [Intelligentsia](/view.html?p=notes/social/collective/class/intelligentsia.md) | Education and cultural capital, held as a title to speak | Poland and Russia, c. 1840 into the twentieth century |
 

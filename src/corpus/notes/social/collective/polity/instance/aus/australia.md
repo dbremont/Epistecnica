@@ -6,88 +6,152 @@ tags: [note, social]
 
 > Aa first world standard of living based on a thrid world economy, because we do two things well, mining and farming.
 
-## R&D Actors
+## Overview
 
-> Here is a table summarizing some notable research and development (R&D) organizations in Australia, including their foundation year, parent organization, roles, and current president or equivalent leader:
-> 
+**What is this collective?** The profile records Australia as a polity; the table gives the identity entry that the sections below expand.
 
-| **Organization** | **Foundation Year** | **Parent Organization** | **Roles** | **President/Leader** |
-| --- | --- | --- | --- | --- |
-| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | 1916 | Australian Government | Scientific research, technology development | Dr. Larry Marshall (Chief Executive) |
-| National Health and Medical Research Council (NHMRC) | 1936 | Australian Government | Health and medical research funding | Professor Anne Kelso AO (Chief Executive Officer) |
-| Australian Research Council (ARC) | 2001 (originates from 1988) | Australian Government | Research funding, policy advice | Professor Sue Thomas (Chief Executive Officer) |
-| Australian Nuclear Science and Technology Organisation (ANSTO) | 1987 | Australian Government | Nuclear science and technology research | Shaun Jenkinson (Chief Executive Officer) |
-| Garvan Institute of Medical Research | 1963 | St Vincent's Health Australia | Biomedical research, disease understanding | Professor Chris Goodnow (Executive Director) |
-| Walter and Eliza Hall Institute of Medical Research (WEHI) | 1915 | Independent (affiliated with the University of Melbourne) | Medical research, disease understanding | Professor Doug Hilton AO (Director) |
-| Telethon Kids Institute | 1990 | Independent | Child health research, disease prevention | Professor Jonathan Carapetis (Director) |
-| Murdoch Children's Research Institute (MCRI) | 1986 | Royal Children's Hospital, University of Melbourne | Child health research, disease understanding | Professor Kathryn North AC (Director) |
-| Baker Heart and Diabetes Institute | 1926 | Independent (affiliated with Alfred Health) | Cardiovascular and diabetes research | Professor Tom Marwick (Director) |
-| The George Institute for Global Health | 1999 | Independent (affiliated with the University of New South Wales) | Global health research, chronic diseases | Professor Bruce Neal (Executive Director) |
+| Element | Type | Description |
+| --- | --- | --- |
+| Australia | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 27 elements — Mining and Metals, Mining and Metals, Steel Manufacturing, Mining and Metals, Packaging, and 22 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Mining and Metals | Firm | Company Name: **BHP (formerly BHP Billiton)**; Founded: 1885; Key Products/Services: Iron ore, coal, petroleum, copper; Leader: Mike Henry |
+| Mining and Metals | Firm | Company Name: **Rio Tinto**; Founded: 1873; Key Products/Services: Aluminum, copper, diamonds, gold, iron ore; Leader: Jakob Stausholm |
+| Steel Manufacturing | Firm | Company Name: **BlueScope Steel**; Founded: 2002 (from BHP Steel); Key Products/Services: Steel products, building products; Leader: Mark Vassella |
+| Mining and Metals | Firm | Company Name: **Fortescue Metals Group**; Founded: 2003; Key Products/Services: Iron ore; Leader: Elizabeth Gaines |
+| Packaging | Firm | Company Name: **Amcor**; Founded: 1860; Key Products/Services: Packaging solutions, plastic packaging; Leader: Ron Delia |
+| Medical Devices | Firm | Company Name: **Cochlear Limited**; Founded: 1981; Key Products/Services: Hearing implants, hearing solutions; Leader: Dig Howitt |
+| Biotechnology, Pharmaceuticals | Firm | Company Name: **CSL Limited**; Founded: 1916; Key Products/Services: Blood plasma products, vaccines, pharmaceuticals; Leader: Paul Perreault |
+| Chemicals | Firm | Company Name: **Orica**; Founded: 1874; Key Products/Services: Mining services, blasting solutions, chemicals; Leader: Sanjeev Gandhi |
+| Oil and Gas | Firm | Company Name: **Woodside Energy**; Founded: 1954; Key Products/Services: Natural gas, liquefied natural gas (LNG); Leader: Meg O'Neill |
+| Logistics | Firm | Company Name: **Brambles Limited**; Founded: 1875; Key Products/Services: Supply chain logistics, pallet pooling; Leader: Graham Chipchase |
+| Diversified Conglomerate | Firm | Company Name: **Wesfarmers**; Founded: 1914; Key Products/Services: Retail, chemicals, fertilizers, industrial products; Leader: Rob Scott |
+| Transportation Infrastructure | Firm | Company Name: **Transurban**; Founded: 1996; Key Products/Services: Toll road operations, infrastructure management; Leader: Scott Charlton |
+| Aviation | Firm | Company Name: **Qantas Airways**; Founded: 1920; Key Products/Services: Passenger and cargo air transport; Leader: Alan Joyce |
+| Oil and Gas | Firm | Company Name: **Santos Limited**; Founded: 1954; Key Products/Services: Natural gas, oil production; Leader: Kevin Gallagher |
+| Construction and Real Estate | Firm | Company Name: **Lendlease**; Founded: 1958; Key Products/Services: Construction, property development, infrastructure; Leader: Tony Lombardo |
+| Software | Firm | Company Name: **Atlassian**; Founded: 2002; Key Products/Services: Collaboration software (Jira, Confluence, Trello); Leader: Scott Farquhar and Mike Cannon-Brookes |
+| Fintech | Firm | Company Name: **Afterpay**; Founded: 2014; Key Products/Services: Buy-now-pay-later (BNPL) platform; Leader: Anthony Eisen and Nick Molnar |
+| Medical Devices | Firm | Company Name: **ResMed**; Founded: 1989; Key Products/Services: Sleep apnea treatment devices, cloud-connected solutions; Leader: Mick Farrell |
+| Software | Firm | Company Name: **Canva**; Founded: 2012; Key Products/Services: Graphic design platform; Leader: Melanie Perkins |
+| Fintech | Firm | Company Name: **Zip Co Limited**; Founded: 2013; Key Products/Services: Buy-now-pay-later (BNPL) services; Leader: Larry Diamond |
+| Software | Firm | Company Name: **Nuix**; Founded: 2000; Key Products/Services: Data analytics, cybersecurity solutions; Leader: Jonathan Rubinsztein |
+| Software | Firm | Company Name: **Xero**; Founded: 2006; Key Products/Services: Cloud-based accounting software; Leader: Steve Vamos |
+| Mining and Metals | Firm | Company Name: **Lynas Rare Earths**; Founded: 1983; Key Products/Services: Rare earth elements, sustainable mining practices; Leader: Amanda Lacaze |
+| Advanced Manufacturing | Firm | Company Name: Quickstep Holdings; Founded: 2001; Key Products/Services: Aerospace composites, advanced manufacturing; Leader: Mark Burgess |
+| Additive Manufacturing | Firm | Company Name: Titomic; Founded: 2014; Key Products/Services: Metal additive manufacturing, 3D printing solutions; Leader: Norbert Schulze |
+| Technology, Energy | Firm | Company Name: SILEX Systems; Founded: 1992; Key Products/Services: Laser enrichment technology; Leader: Michael Goldsworthy |
+| Advanced Manufacturing | Firm | Company Name: Carbon Revolution; Founded: 2007; Key Products/Services: Carbon fiber wheels; Leader: Jake Dingle |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 10 elements — Commonwealth Scientific and Industrial Research Organisation (CSIRO), National Health and Medical Research Council (NHMRC), Australian Research Council (ARC), Australian Nuclear Science and Technology Organisation (ANSTO), Garvan Institute of Medical Research, and 5 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | Research Institute | Founded: 1916; Parent: Australian Government; Role: Scientific research, technology development; Leader: Dr. Larry Marshall (Chief Executive) |
+| National Health and Medical Research Council (NHMRC) | Research Institute | Founded: 1936; Parent: Australian Government; Role: Health and medical research funding; Leader: Professor Anne Kelso AO (Chief Executive Officer) |
+| Australian Research Council (ARC) | Research Institute | Founded: 2001 (originates from 1988); Parent: Australian Government; Role: Research funding, policy advice; Leader: Professor Sue Thomas (Chief Executive Officer) |
+| Australian Nuclear Science and Technology Organisation (ANSTO) | Research Institute | Founded: 1987; Parent: Australian Government; Role: Nuclear science and technology research; Leader: Shaun Jenkinson (Chief Executive Officer) |
+| Garvan Institute of Medical Research | Research Institute | Founded: 1963; Parent: St Vincent's Health Australia; Role: Biomedical research, disease understanding; Leader: Professor Chris Goodnow (Executive Director) |
+| Walter and Eliza Hall Institute of Medical Research (WEHI) | Research Institute | Founded: 1915; Parent: Independent (affiliated with the University of Melbourne); Role: Medical research, disease understanding; Leader: Professor Doug Hilton AO (Director) |
+| Telethon Kids Institute | Research Institute | Founded: 1990; Parent: Independent; Role: Child health research, disease prevention; Leader: Professor Jonathan Carapetis (Director) |
+| Murdoch Children's Research Institute (MCRI) | Research Institute | Founded: 1986; Parent: Royal Children's Hospital, University of Melbourne; Role: Child health research, disease understanding; Leader: Professor Kathryn North AC (Director) |
+| Baker Heart and Diabetes Institute | Research Institute | Founded: 1926; Parent: Independent (affiliated with Alfred Health); Role: Cardiovascular and diabetes research; Leader: Professor Tom Marwick (Director) |
+| The George Institute for Global Health | Research Institute | Founded: 1999; Parent: Independent (affiliated with the University of New South Wales); Role: Global health research, chronic diseases; Leader: Professor Bruce Neal (Executive Director) |
 
 This table includes some of the prominent R&D actors in Australia, highlighting their foundation year, parent organization, roles, and current president or equivalent leader.
 
-## Industrial Policy
+## Human Training Facet
 
-> Here is a table summarizing key elements of Australia's industrial policy from 1900 onwards, including policy names, foundation years, parent organizations, roles, and key focus areas:
-> 
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| **Policy Name** | **Foundation Year** | **Roles** | **Key Focus Areas** |
-| --- | --- | --- | --- |
-| Tariff Protection Policy | 1900s | Protect domestic industries from foreign competition | Manufacturing, agriculture |
-| Federation of Australian Industries (FAI) | 1910 | Advocacy for industrial development | Industrial policy, economic protection |
-| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | 1926 | Scientific research, technology development | Agriculture, manufacturing, environment |
-| Post-War Reconstruction and Immigration Policy | 1945 | Economic recovery, industrial growth, population increase | Infrastructure, housing, industry development |
-| Snowy Mountains Scheme | 1949 | Hydro-electric power generation and irrigation | Energy, water resources |
-| Tariff Board | 1921 | Advise on tariffs, protect domestic industries | Manufacturing, trade protection |
-| National Industrial Development Scheme | 1960s | Promote industrial development and diversification | Manufacturing, technology, regional development |
-| Whitlam Government Tariff Reductions | 1973 | Reduce tariff protection, promote competition | Manufacturing, trade liberalization |
-| Button Car Plan | 1984 | Restructure the automotive industry | Automotive manufacturing, trade policy |
-| Industry Research and Development Act | 1986 | Encourage R&D in industry | Innovation, technology development |
-| Cooperative Research Centres (CRC) Program | 1990 | Enhance collaboration between researchers and industry | Various industry sectors and public good areas |
-| National Competition Policy | 1995 | Promote competition, economic reform | Market efficiency, deregulation |
-| Innovation Investment Fund (IIF) | 1998 | Support venture capital investment in early-stage companies | Innovation, entrepreneurship |
-| Backing Australia’s Ability | 2001 | Boost innovation, R&D funding | Science, technology, innovation |
-| Industry Growth Centres Initiative | 2015 | Drive innovation, productivity, and competitiveness in key sectors | Advanced Manufacturing, Food and Agribusiness, Medical Technologies and Pharmaceuticals, Mining Equipment, Technology and Services, Oil, Gas and Energy Resources |
-| Modern Manufacturing Strategy | 2020 | Transform and strengthen manufacturing | Technology adoption, industry resilience |
-| Digital Economy Strategy | 2021 | Position Australia as a leading digital economy by 2030 | Digital infrastructure, skills, cybersecurity |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 17 elements — Tariff Protection Policy, Federation of Australian Industries (FAI), Commonwealth Scientific and Industrial Research Organisation (CSIRO), Post-War Reconstruction and Immigration Policy, Snowy Mountains Scheme, and 12 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Tariff Protection Policy | Policy | Founded: 1900s; Role: Protect domestic industries from foreign competition; Focus: Manufacturing, agriculture |
+| Federation of Australian Industries (FAI) | Policy | Founded: 1910; Role: Advocacy for industrial development; Focus: Industrial policy, economic protection |
+| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | Policy | Founded: 1926; Role: Scientific research, technology development; Focus: Agriculture, manufacturing, environment |
+| Post-War Reconstruction and Immigration Policy | Policy | Founded: 1945; Role: Economic recovery, industrial growth, population increase; Focus: Infrastructure, housing, industry development |
+| Snowy Mountains Scheme | Policy | Founded: 1949; Role: Hydro-electric power generation and irrigation; Focus: Energy, water resources |
+| Tariff Board | Policy | Founded: 1921; Role: Advise on tariffs, protect domestic industries; Focus: Manufacturing, trade protection |
+| National Industrial Development Scheme | Policy | Founded: 1960s; Role: Promote industrial development and diversification; Focus: Manufacturing, technology, regional development |
+| Whitlam Government Tariff Reductions | Policy | Founded: 1973; Role: Reduce tariff protection, promote competition; Focus: Manufacturing, trade liberalization |
+| Button Car Plan | Plan | Founded: 1984; Role: Restructure the automotive industry; Focus: Automotive manufacturing, trade policy |
+| Industry Research and Development Act | Policy | Founded: 1986; Role: Encourage R&D in industry; Focus: Innovation, technology development |
+| Cooperative Research Centres (CRC) Program | Program | Founded: 1990; Role: Enhance collaboration between researchers and industry; Focus: Various industry sectors and public good areas |
+| National Competition Policy | Policy | Founded: 1995; Role: Promote competition, economic reform; Focus: Market efficiency, deregulation |
+| Innovation Investment Fund (IIF) | Policy | Founded: 1998; Role: Support venture capital investment in early-stage companies; Focus: Innovation, entrepreneurship |
+| Backing Australia’s Ability | Policy | Founded: 2001; Role: Boost innovation, R&D funding; Focus: Science, technology, innovation |
+| Industry Growth Centres Initiative | Policy | Founded: 2015; Role: Drive innovation, productivity, and competitiveness in key sectors; Focus: Advanced Manufacturing, Food and Agribusiness, Medical Technologies and Pharmaceuticals, Mining Equipment, Technology and Services, Oil, Gas and Energy Resources |
+| Modern Manufacturing Strategy | Policy | Founded: 2020; Role: Transform and strengthen manufacturing; Focus: Technology adoption, industry resilience |
+| Digital Economy Strategy | Policy | Founded: 2021; Role: Position Australia as a leading digital economy by 2030; Focus: Digital infrastructure, skills, cybersecurity |
 
 This table includes some of the critical industrial policies in Australia from 1900 onwards, highlighting their foundation years, parent organizations, roles, and essential areas of focus.
 
-## Enterprises
+## Political Facet
 
-Here is a table summarizing some notable industrial companies in Australia, including their foundation year, industry, key products or services, and current CEO or equivalent leader:
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| **Company Name** | **Foundation Year** | **Industry** | **Key Products/Services** | **CEO/Leader** |
-| --- | --- | --- | --- | --- |
-| **BHP (formerly BHP Billiton)** | 1885 | Mining and Metals | Iron ore, coal, petroleum, copper | Mike Henry |
-| **Rio Tinto** | 1873 | Mining and Metals | Aluminum, copper, diamonds, gold, iron ore | Jakob Stausholm |
-| **BlueScope Steel** | 2002 (from BHP Steel) | Steel Manufacturing | Steel products, building products | Mark Vassella |
-| **Fortescue Metals Group** | 2003 | Mining and Metals | Iron ore | Elizabeth Gaines |
-| **Amcor** | 1860 | Packaging | Packaging solutions, plastic packaging | Ron Delia |
-| **Cochlear Limited** | 1981 | Medical Devices | Hearing implants, hearing solutions | Dig Howitt |
-| **CSL Limited** | 1916 | Biotechnology, Pharmaceuticals | Blood plasma products, vaccines, pharmaceuticals | Paul Perreault |
-| **Orica** | 1874 | Chemicals | Mining services, blasting solutions, chemicals | Sanjeev Gandhi |
-| **Woodside Energy** | 1954 | Oil and Gas | Natural gas, liquefied natural gas (LNG) | Meg O'Neill |
-| **Brambles Limited** | 1875 | Logistics | Supply chain logistics, pallet pooling | Graham Chipchase |
-| **Wesfarmers** | 1914 | Diversified Conglomerate | Retail, chemicals, fertilizers, industrial products | Rob Scott |
-| **Transurban** | 1996 | Transportation Infrastructure | Toll road operations, infrastructure management | Scott Charlton |
-| **Qantas Airways** | 1920 | Aviation | Passenger and cargo air transport | Alan Joyce |
-| **Santos Limited** | 1954 | Oil and Gas | Natural gas, oil production | Kevin Gallagher |
-| **Lendlease** | 1958 | Construction and Real Estate | Construction, property development, infrastructure | Tony Lombardo |
-| **Atlassian** | 2002 | Software | Collaboration software (Jira, Confluence, Trello) | Scott Farquhar and Mike Cannon-Brookes |
-| **Afterpay** | 2014 | Fintech | Buy-now-pay-later (BNPL) platform | Anthony Eisen and Nick Molnar |
-| **ResMed** | 1989 | Medical Devices | Sleep apnea treatment devices, cloud-connected solutions | Mick Farrell |
-| **Canva** | 2012 | Software | Graphic design platform | Melanie Perkins |
-| **Zip Co Limited** | 2013 | Fintech | Buy-now-pay-later (BNPL) services | Larry Diamond |
-| **Nuix** | 2000 | Software | Data analytics, cybersecurity solutions | Jonathan Rubinsztein |
-| **Xero** | 2006 | Software | Cloud-based accounting software | Steve Vamos |
-| **Lynas Rare Earths** | 1983 | Mining and Metals | Rare earth elements, sustainable mining practices | Amanda Lacaze |
-| Quickstep Holdings | 2001 | Advanced Manufacturing | Aerospace composites, advanced manufacturing | Mark Burgess |
-| Titomic | 2014 | Additive Manufacturing | Metal additive manufacturing, 3D printing solutions | Norbert Schulze |
-| SILEX Systems | 1992 | Technology, Energy | Laser enrichment technology | Michael Goldsworthy |
-| Carbon Revolution | 2007 | Advanced Manufacturing | Carbon fiber wheels | Jake Dingle |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is Australia’s productive technical mastery in both constitutive and operative techniques? Which technical objects and operative techniques are mastered?
 

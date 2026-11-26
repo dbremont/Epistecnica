@@ -1,6 +1,12 @@
 {
  "links": [
   {
+   "from": "social/",
+   "to": "social/collective/governance/",
+   "label": "Governance",
+   "kind": "related"
+  },
+  {
    "from": "epistemica/mathematical/cossical/",
    "to": "epistemica/mathematical/mapping/root.md",
    "label": "Root",
@@ -19,7 +25,7 @@
    "kind": "hierarchy"
   },
   {
-   "from": "technica/cybernetics/",
+   "from": "epistemica/adaptative/",
    "to": "epistemica/observational/",
    "label": "Observational",
    "kind": "related"
@@ -134,13 +140,13 @@
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "technica/cybernetics/architecture/transformer/transformer.md",
+   "to": "epistemica/adaptative/architecture/transformer/transformer.md",
    "label": "Transformer",
    "kind": "related"
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "technica/cybernetics/",
+   "to": "epistemica/adaptative/",
    "label": "Active Inference System",
    "kind": "related"
   },
@@ -157,21 +163,9 @@
    "kind": "hierarchy"
   },
   {
-   "from": "social/collective/governance/actor/",
-   "to": "social/collective/governance/action/",
-   "label": "Action",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/governance/action/informe/",
+   "from": "social/collective/governance/writing/informe/",
    "to": "social/dynamic/action/guidance/",
    "label": "Guidance",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/governance/actor/",
-   "to": "social/collective/",
-   "label": "Collective",
    "kind": "hierarchy"
   },
   {
@@ -179,12 +173,6 @@
    "to": "epistemica/",
    "label": "Results",
    "kind": "hierarchy"
-  },
-  {
-   "from": "nature/life/organism/human/cognitive/conceptual-model-cognition/",
-   "to": "nature/life/organism/human/cognitive/meaning.md",
-   "label": "Meaning",
-   "kind": "related"
   },
   {
    "from": "social/good/",
@@ -290,21 +278,15 @@
   },
   {
    "from": "social/dynamic/action/",
-   "to": "social/collective/governance/action/",
+   "to": "social/collective/governance/",
    "label": "Action",
    "kind": "related"
   },
   {
    "from": "social/dynamic/action/public/",
-   "to": "social/collective/governance/action/",
+   "to": "social/collective/governance/",
    "label": "Action",
    "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/",
-   "to": "social/collective/polity/",
-   "label": "Polity",
-   "kind": "related"
   },
   {
    "from": "social/normative/",
@@ -325,44 +307,20 @@
    "kind": "related"
   },
   {
-   "from": "social/collective/",
-   "to": "social/actor/",
-   "label": "Actor Shelf",
-   "kind": "related"
-  },
-  {
-   "from": "social/collective/",
-   "to": "social/dynamic/action/",
-   "label": "Action Shelf",
-   "kind": "related"
-  },
-  {
-   "from": "social/collective/",
-   "to": "social/normative/",
-   "label": "Normative",
-   "kind": "related"
-  },
-  {
    "from": "social/collective/governance/actor/",
    "to": "social/actor/",
    "label": "Actor Shelf",
    "kind": "related"
   },
   {
-   "from": "social/collective/governance/action/",
+   "from": "social/collective/governance/",
    "to": "social/dynamic/action/",
    "label": "Action Shelf",
    "kind": "related"
   },
   {
-   "from": "social/collective/polity/",
-   "to": "social/collective/",
-   "label": "Collective",
-   "kind": "related"
-  },
-  {
    "from": "social/actor/public/",
-   "to": "social/collective/governance/action/",
+   "to": "social/collective/governance/",
    "label": "Action",
    "kind": "hierarchy"
   },
@@ -373,26 +331,20 @@
    "kind": "hierarchy"
   },
   {
-   "from": "social/collective/polity/",
-   "to": "social/collective/polity/instance/",
-   "label": "Instance",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/polity/instance/",
-   "to": "social/collective/polity/",
-   "label": "Polity",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/governance/action/problem/urbanism/",
+   "from": "social/collective/governance/domain/urbanism/",
    "to": "technica/general/urbanism/",
    "label": "Urbanism (technical)",
    "kind": "related"
   },
   {
+   "from": "social/collective/governance/domain/",
+   "to": "epistemica/mechanism/",
+   "label": "Mechanism Design",
+   "kind": "related"
+  },
+  {
    "from": "technica/general/urbanism/",
-   "to": "social/collective/governance/action/problem/urbanism/",
+   "to": "social/collective/governance/domain/urbanism/",
    "label": "Urbanismo (policy)",
    "kind": "related"
   },
@@ -421,14 +373,14 @@
    "kind": "related"
   },
   {
-   "from": "social/collective/governance/action/",
+   "from": "social/collective/governance/",
    "to": "social/dynamic/action/organization/",
    "label": "Action Organization",
    "kind": "related"
   },
   {
    "from": "social/dynamic/action/organization/",
-   "to": "social/collective/governance/action/",
+   "to": "social/collective/governance/",
    "label": "Action",
    "kind": "related"
   },
@@ -458,42 +410,30 @@
   },
   {
    "from": "social/cybernetic/",
-   "to": "social/collective/governance/action/problem/computation/",
+   "to": "social/collective/governance/domain/computation/",
    "label": "Computation Policy",
    "kind": "related"
   },
   {
    "from": "social/cybernetic/",
-   "to": "technica/cybernetics/",
+   "to": "epistemica/adaptative/",
    "label": "Cybernetics (technique)",
    "kind": "related"
   },
   {
-   "from": "social/collective/governance/action/",
+   "from": "social/collective/governance/",
    "to": "social/dynamic/action/guidance/",
    "label": "Guidance",
    "kind": "related"
   },
   {
    "from": "social/dynamic/action/guidance/",
-   "to": "social/collective/governance/action/",
+   "to": "social/collective/governance/",
    "label": "Public Action",
    "kind": "related"
   },
   {
-   "from": "social/collective/",
-   "to": "social/collective/",
-   "label": "Collective",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/",
-   "to": "social/collective/",
-   "label": "Koinomia",
-   "kind": "hierarchy"
-  },
-  {
-   "from": "social/collective/governance/action/instrument/",
+   "from": "social/collective/governance/",
    "to": "social/representation/collective-action-instruments.html",
    "label": "Instrument Representation",
    "kind": "related"

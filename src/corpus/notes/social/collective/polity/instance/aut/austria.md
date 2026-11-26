@@ -4,15 +4,144 @@ tags: [note, social]
 
 # Austria
 
-Tags: Observatorio
-ID: PRO-1324
-L: 7
-Status: Not started
+> This profile records Austria as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
 
-> Here is a table summarizing critical periods and events in Austria's economic history from the 1800s to the present:
-> 
+**What is this collective?** The profile records Austria as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Austria | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 11 elements — Habsburg Monarchy's Chamber of Commerce, Austrian National Bank (Oesterreichische Nationalbank), Vienna Stock Exchange (Wiener Börse), Imperial Royal Ministry of Commerce, Imperial Royal Privileged Austrian National Bank, and 6 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Habsburg Monarchy's Chamber of Commerce | Public Agency | Role: Economic regulation, trade policies, and taxation; Focus: Trade, taxation, economic policy | Founded: 1527; Defunct: 1867 |
+| Austrian National Bank (Oesterreichische Nationalbank) | Bank | Role: Central banking, monetary policy; Focus: Currency stability, monetary policy | Founded: 1816 |
+| Vienna Stock Exchange (Wiener Börse) | Public Agency | Role: Securities trading, financial markets; Focus: Stock trading, financial market regulation | Founded: 1771 |
+| Imperial Royal Ministry of Commerce | Ministry | Role: Trade regulation, industrial policy; Focus: Trade, industry regulation, economic policy | Founded: 1848; Defunct: 1918 |
+| Imperial Royal Privileged Austrian National Bank | Bank | Role: Central banking, issuing currency; Focus: Currency issuance, central banking | Founded: 1816; Defunct: 1922 |
+| Austrian Trade Museum | Public Agency | Role: Promotion of trade, exhibition of goods; Focus: Trade promotion, economic exhibition | Founded: 1889; Defunct: 1918 |
+| Chamber of Labour (Arbeiterkammer) | Public Agency | Role: Representation of workers' interests; Focus: Labor rights, economic policy, worker protection | Founded: 1920 |
+| Austrian Federal Economic Chamber (Wirtschaftskammer Österreich - WKO) | Public Agency | Role: Representation of business interests, economic policy advocacy; Focus: Trade, industry, business advocacy | Founded: 1848 |
+| Federal Ministry for Digital and Economic Affairs (BMDW) | Ministry | Role: Economic policy, digital transformation; Focus: Economic policy, digitalization | Founded: 1923 |
+| Austrian Institute of Economic Research (WIFO) | Public Agency | Role: Economic research and analysis; Focus: Economic trends, policy analysis | Founded: 1927 |
+| Imperial Royal Ministry of Commerce (K.k. Handelsministerium) | Ministry | Role: This ministry was responsible for trade regulation, industrial policy, and economic affairs. It played a central role in shaping industrial policy, promoting industrial development, and regulating commerce.; Focus: Trade, industry regulation, economic policy. | Founded: 1848; Defunct: 1918 |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 5 elements — Agriculture, Industry, Services, Energy, Tourism. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Agriculture | Industry | Contribution to GDP (%): 1.3%; Key Activities: Crop production, livestock farming, forestry; Examples of Key Industries: Dairy farming, wine production, organic farming |
+| Industry | Industry | Contribution to GDP (%): 28.8%; Key Activities: Manufacturing, mining, construction; Examples of Key Industries: Automotive, machinery, chemical production |
+| Services | Industry | Contribution to GDP (%): 69.9%; Key Activities: Tourism, financial services, retail, education; Examples of Key Industries: Banking, insurance, hospitality, information technology |
+| Energy | Industry | Key Activities: Energy production and distribution; Examples of Key Industries: Renewable energy (hydropower, wind), oil refining |
+| Tourism | Industry | Contribution to GDP (%): A significant part of Services; Key Activities: Hospitality, travel, recreation; Examples of Key Industries: Hotels, tour operators, ski resorts |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 20 elements — Imperial Academy of Sciences, Hungarian Academy of Sciences, University of Vienna, Technical University of Vienna, Vienna Observatory, and 15 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Imperial Academy of Sciences | Research Institute | Founded: 1847; Parent: Habsburg Monarchy; Role: Scientific research, intellectual exchange; Key Contributions: Advancements in various scientific disciplines |
+| Hungarian Academy of Sciences | Research Institute | Founded: 1825; Parent: Habsburg Monarchy; Role: Scientific research, scholarly support; Key Contributions: Promoted research in Hungary, supported scholars |
+| University of Vienna | University | Founded: 1365; Parent: Independent; Role: Higher education, research; Key Contributions: Significant advancements in physics, chemistry, medicine |
+| Technical University of Vienna | University | Founded: 1815; Parent: Independent; Role: Engineering and applied sciences education, research; Key Contributions: Developments in engineering and technology |
+| Vienna Observatory | Research Institute | Founded: 1756; Parent: Habsburg Monarchy; Role: Astronomical research; Key Contributions: Advancements in observational astronomy |
+| Imperial-Royal Geological Institute | Research Institute | Founded: 1849; Parent: Habsburg Monarchy; Role: Geological research and surveys; Key Contributions: Geological surveys, support for mining industries |
+| Imperial Royal Ministry of Commerce | Research Institute | Founded: 1848; Defunct: 1918; Parent: Austro-Hungarian Government; Role: Trade regulation, industrial policy; Key Contributions: Promoted industrial development, regulated commerce |
+| Vienna Polytechnic Institute (now Vienna University of Technology) | University | Founded: 1815; Parent: Independent; Role: Engineering education and research; Key Contributions: Training engineers, technological advancements |
+| Imperial and Royal Military Academy | Research Institute | Founded: 1752; Defunct: 1918; Parent: Austro-Hungarian Government; Role: Military training and research; Key Contributions: Advancements in military technology and engineering |
+| Institute for Radium Research | Research Institute | Founded: 1910; Parent: Austrian Academy of Sciences; Role: Research in radioactivity and radium; Key Contributions: Pioneering work in radioactivity |
+| Vienna School of Medicine | Research Institute | Founded: 1365 (part of University of Vienna); Parent: Independent; Role: Medical education and research; Key Contributions: Pioneering medical research and education |
+| Austrian Academy of Sciences | Research Institute | Founded: 1847; Parent: Independent; Role: Scientific research, promoting sciences; Key Contributions: Contributions to humanities, natural sciences |
+| Central Institute for Meteorology and Geodynamics (ZAMG) | Research Institute | Founded: 1851; Parent: Austrian Government; Role: Meteorological and geophysical research; Key Contributions: Weather forecasting, seismic monitoring |
+| Austrian Institute of Economic Research (WIFO) | Research Institute | Founded: 1927; Parent: Independent; Role: Economic research and analysis; Key Contributions: Analysis of economic trends, policy recommendations |
+| Austrian Research Promotion Agency (FFG) | Research Institute | Founded: 2004; Parent: Austrian Government; Role: Funding and support for research and innovation; Key Contributions: Promotion of scientific research and technological development |
+| Austrian Institute of Technology (AIT) | Research Institute | Founded: 2008; Parent: Independent; Role: Applied research and development; Key Contributions: Innovations in technology and engineering |
+| Austrian Research Centers (ARC) | Research Institute | Founded: 1956; Defunct: 2008 (restructured as AIT); Parent: Austrian Government; Role: Applied research and development; Key Contributions: Scientific and technological advancements |
+| Austrian Science Fund (FWF) | Research Institute | Founded: 1967; Parent: Austrian Government; Role: Funding for scientific research; Key Contributions: Support for basic research across various disciplines |
+| Austrian Institute for SME Research (KMU Forschung Austria) | Research Institute | — |
+| Austrian Council for Research and Technology Development (Rat für Forschung und Technologieentwicklung) | Research Institute | — |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 11 elements — Habsburg Monarchy's Chamber of Commerce, Austrian Industrialization Efforts, Austrian National Bank (Oesterreichische Nationalbank), Vienna Stock Exchange (Wiener Börse), Imperial Royal Ministry of Commerce, and 6 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Habsburg Monarchy's Chamber of Commerce | Policy | Founded: 1527; Defunct: 1867; Role: Economic regulation, trade policies, taxation; Focus: Trade, taxation, economic policy |
+| Austrian Industrialization Efforts | Policy | Founded: 1700s-1800s; Role: Promote early industrialization; Focus: Textile industry, manufacturing |
+| Austrian National Bank (Oesterreichische Nationalbank) | Policy | Founded: 1816; Role: Central banking, monetary policy; Focus: Currency stability, monetary policy |
+| Vienna Stock Exchange (Wiener Börse) | Policy | Founded: 1771; Role: Securities trading, financial markets; Focus: Stock trading, financial market regulation |
+| Imperial Royal Ministry of Commerce | Policy | Founded: 1848; Defunct: 1918; Role: Trade regulation, industrial policy; Focus: Trade, industry regulation, economic policy |
+| Post-War Reconstruction Policies | Policy | Founded: 1945; Role: Economic reconstruction, infrastructure development; Focus: Housing, infrastructure, employment |
+| Marshall Plan Implementation | Plan | Founded: 1948; Role: Economic aid, industrial rebuilding; Focus: Industrial recovery, economic stabilization |
+| National Industrialization Plans | Plan | Founded: 1950s; Role: Promote industrial growth; Focus: Heavy industries, manufacturing |
+| European Union Integration Policies | Policy | Founded: 1995; Role: Align with EU standards, economic integration; Focus: Trade liberalization, market reforms |
+| Research and Innovation Strategies | Policy | Founded: 2000s; Role: Promote R&D, technological advancements; Focus: Innovation, technology, research funding |
+| Austrian National Reform Program (NRP) | Program | Founded: 2010; Role: Economic modernization, competitiveness; Focus: Economic reforms, innovation, digitalization |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | **Period** | **Economic Context** | **Key Events and Developments** |
 | --- | --- | --- |
@@ -31,87 +160,7 @@ Status: Not started
 | **2010-2020** | Eurozone Crisis and Economic Stabilization | Stability and growth post-crisis, continued integration into the EU economy, and the impact of the refugee crisis. |
 | **2020-Present** | COVID-19 Pandemic and Economic Recovery | Economic contraction due to the pandemic, government stimulus measures, economic recovery efforts. |
 
-## Economic Statecraft Institutions
-
-Here is a table summarizing notable economic statecraft institutions in Austria from the 1500s onwards, including their foundation year, defunct date (if applicable), roles, and key focus areas:
-
-| **Institution Name** | **Foundation Year** | **Defunct Date** | **Roles** | **Key Focus Areas** |
-| --- | --- | --- | --- | --- |
-| **Habsburg Monarchy's Chamber of Commerce** | 1527 | 1867 | Economic regulation, trade policies, and taxation | Trade, taxation, economic policy |
-| **Austrian National Bank (Oesterreichische Nationalbank)** | 1816 | N/A | Central banking, monetary policy | Currency stability, monetary policy |
-| **Vienna Stock Exchange (Wiener Börse)** | 1771 | N/A | Securities trading, financial markets | Stock trading, financial market regulation |
-| **Imperial Royal Ministry of Commerce** | 1848 | 1918 | Trade regulation, industrial policy | Trade, industry regulation, economic policy |
-| **Imperial Royal Privileged Austrian National Bank** | 1816 | 1922 | Central banking, issuing currency | Currency issuance, central banking |
-| **Austrian Trade Museum** | 1889 | 1918 | Promotion of trade, exhibition of goods | Trade promotion, economic exhibition |
-| **Chamber of Labour (Arbeiterkammer)** | 1920 | N/A | Representation of workers' interests | Labor rights, economic policy, worker protection |
-| **Austrian Federal Economic Chamber (Wirtschaftskammer Österreich - WKO)** | 1848 | N/A | Representation of business interests, economic policy advocacy | Trade, industry, business advocacy |
-| **Federal Ministry for Digital and Economic Affairs (BMDW)** | 1923 | N/A | Economic policy, digital transformation | Economic policy, digitalization |
-| **Austrian Institute of Economic Research (WIFO)** | 1927 | N/A | Economic research and analysis | Economic trends, policy analysis |
-| **Imperial Royal Ministry of Commerce (K.k. Handelsministerium)** | 1848 | 1918 | This ministry was responsible for trade regulation, industrial policy, and economic affairs. It played a central role in shaping industrial policy, promoting industrial development, and regulating commerce. | Trade, industry regulation, economic policy. |
-
-## R&D Actors
-
-Here is a table summarizing notable R&D actors in Austria and the Austro-Hungarian Empire, including their foundation year, defunct date, parent organization, roles, and key contributions:
-
-| **Institution Name** | **Foundation Year** | **Defunct Date** | **Parent Organization** | **Roles** | **Key Contributions** |
-| --- | --- | --- | --- | --- | --- |
-| **Imperial Academy of Sciences** | 1847 | N/A | Habsburg Monarchy | Scientific research, intellectual exchange | Advancements in various scientific disciplines |
-| **Hungarian Academy of Sciences** | 1825 | N/A | Habsburg Monarchy | Scientific research, scholarly support | Promoted research in Hungary, supported scholars |
-| **University of Vienna** | 1365 | N/A | Independent | Higher education, research | Significant advancements in physics, chemistry, medicine |
-| **Technical University of Vienna** | 1815 | N/A | Independent | Engineering and applied sciences education, research | Developments in engineering and technology |
-| **Vienna Observatory** | 1756 | N/A | Habsburg Monarchy | Astronomical research | Advancements in observational astronomy |
-| **Imperial-Royal Geological Institute** | 1849 | N/A | Habsburg Monarchy | Geological research and surveys | Geological surveys, support for mining industries |
-| **Imperial Royal Ministry of Commerce** | 1848 | 1918 | Austro-Hungarian Government | Trade regulation, industrial policy | Promoted industrial development, regulated commerce |
-| **Vienna Polytechnic Institute (now Vienna University of Technology)** | 1815 | N/A | Independent | Engineering education and research | Training engineers, technological advancements |
-| **Imperial and Royal Military Academy** | 1752 | 1918 | Austro-Hungarian Government | Military training and research | Advancements in military technology and engineering |
-| **Institute for Radium Research** | 1910 | N/A | Austrian Academy of Sciences | Research in radioactivity and radium | Pioneering work in radioactivity |
-| **Vienna School of Medicine** | 1365 (part of University of Vienna) | N/A | Independent | Medical education and research | Pioneering medical research and education |
-| **Austrian Academy of Sciences** | 1847 | N/A | Independent | Scientific research, promoting sciences | Contributions to humanities, natural sciences |
-| **Central Institute for Meteorology and Geodynamics (ZAMG)** | 1851 | N/A | Austrian Government | Meteorological and geophysical research | Weather forecasting, seismic monitoring |
-| **Austrian Institute of Economic Research (WIFO)** | 1927 | N/A | Independent | Economic research and analysis | Analysis of economic trends, policy recommendations |
-| **Austrian Research Promotion Agency (FFG)** | 2004 | N/A | Austrian Government | Funding and support for research and innovation | Promotion of scientific research and technological development |
-| **Austrian Institute of Technology (AIT)** | 2008 | N/A | Independent | Applied research and development | Innovations in technology and engineering |
-| **Austrian Research Centers (ARC)** | 1956 | 2008 (restructured as AIT) | Austrian Government | Applied research and development | Scientific and technological advancements |
-| **Austrian Science Fund (FWF)** | 1967 | N/A | Austrian Government | Funding for scientific research | Support for basic research across various disciplines |
-| **Austrian Institute for SME Research (KMU Forschung Austria)** |  |  |  |  |  |
-| **Austrian Council for Research and Technology Development (Rat für Forschung und Technologieentwicklung)** |  |  |  |  |  |
-
-## Industrial Policy
-
-> Here is a table summarizing notable industrial policies in Austria from the 1500s onwards, including their foundation year, roles, and key focus areas:
-> 
-
-| **Policy Name** | **Foundation Year** | **Defunct Date** | **Roles** | **Key Focus Areas** |
-| --- | --- | --- | --- | --- |
-| **Habsburg Monarchy's Chamber of Commerce** | 1527 | 1867 | Economic regulation, trade policies, taxation | Trade, taxation, economic policy |
-| **Austrian Industrialization Efforts** | 1700s-1800s | N/A | Promote early industrialization | Textile industry, manufacturing |
-| **Austrian National Bank (Oesterreichische Nationalbank)** | 1816 | N/A | Central banking, monetary policy | Currency stability, monetary policy |
-| **Vienna Stock Exchange (Wiener Börse)** | 1771 | N/A | Securities trading, financial markets | Stock trading, financial market regulation |
-| **Imperial Royal Ministry of Commerce** | 1848 | 1918 | Trade regulation, industrial policy | Trade, industry regulation, economic policy |
-| **Post-War Reconstruction Policies** | 1945 | N/A | Economic reconstruction, infrastructure development | Housing, infrastructure, employment |
-| **Marshall Plan Implementation** | 1948 | N/A | Economic aid, industrial rebuilding | Industrial recovery, economic stabilization |
-| **National Industrialization Plans** | 1950s | N/A | Promote industrial growth | Heavy industries, manufacturing |
-| **European Union Integration Policies** | 1995 | N/A | Align with EU standards, economic integration | Trade liberalization, market reforms |
-| **Research and Innovation Strategies** | 2000s | N/A | Promote R&D, technological advancements | Innovation, technology, research funding |
-| **Austrian National Reform Program (NRP)** | 2010 | N/A | Economic modernization, competitiveness | Economic reforms, innovation, digitalization |
-
-## Economic Sectors
-
-> Here is a table summarizing the main economic sectors in **Austria**, their contribution to GDP, and key activities within each sector:
-> 
-
-| **Sector** | **Contribution to GDP (%)** | **Key Activities** | **Examples of Key Industries** |
-| --- | --- | --- | --- |
-| **Agriculture** | 1.3% | Crop production, livestock farming, forestry | Dairy farming, wine production, organic farming |
-| **Industry** | 28.8% | Manufacturing, mining, construction | Automotive, machinery, chemical production |
-| **Services** | 69.9% | Tourism, financial services, retail, education | Banking, insurance, hospitality, information technology |
-| **Energy** | N/A | Energy production and distribution | Renewable energy (hydropower, wind), oil refining |
-| **Tourism** | A significant part of Services | Hospitality, travel, recreation | Hotels, tour operators, ski resorts |
-
-## Economic Statesman
-
-> Here is a table summarizing notable economic strategists in Austria since the 1500s, including their periods of influence, roles, and key contributions:
-> 
+### Economic Statesman
 
 | **Name** | **Period of Influence** | **Role** | **Key Contributions** |
 | --- | --- | --- | --- |

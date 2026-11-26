@@ -328,6 +328,185 @@ frontend-facing surface in the deployment; there is no database behind it
   that decomposes it. Moved off `technica/general/industry/`, where it had
   been a producer list without a shelf home.
 
+- **Facet temporal representation** —
+  `social/representation/technical-scientific-facet-temporal-representation.html`
+  is a derived country view over the technical and scientific facet stores.
+  There is no `temporalRepresentation` block and no per-period content block:
+  time lives on the entities — `facet.periods` (period definitions),
+  `facet.stats`, `facet.indicators[].points`, `facet.domainAssessments`,
+  top-level `actors[].activeSpans`/`sampleSpans`/`status`, top-level
+  `actorRelations` (actor-to-actor lineage), and top-level
+  `outputs[].year`/`from`/`to`; the China technical facet also carries a top-level
+  `institutes` directory (CAS/CAEP research institutes, staff bands and sources),
+  and the China, United States and Japan technical facets carry an `actions`
+  directory. An action is a collective undertaking, not an
+  actor and not an output: it pairs `guidance` (policy, strategy, doctrine,
+  rule, framework) with `organization` (program, plan, initiative, project,
+  charter) and is operated by actor IDs. The Jesuit mission is an action; the
+  Society of Jesus, Ming court and Qing court are its operators. The page
+  renders the directory as the **Action Guidance + Organization** section. The
+  base technical and scientific facet pages
+  (`technical-facet-representation.html`, `scientific-facet-representation.html`)
+  keep top-level **Facets / Actors / Compare** tabs. Actions are inside each
+  facet's detail tabs are **Overview**, **Actor**, **Action**, **Activity**,
+  **Domain** and **Indicator**; the **Activity** tab renders the **Technical
+  Element Production Activity Set** as a div-based diagram (no SVG) with
+  Genesis, Diffusion and Metabole regimes, activity cards and outcomes, plus
+  subtle level tinting. Bars, the 0–10 scale, the actor-set-average note and
+  **Expand** are in a separate interaction-aids strip. References are a section
+  inside **Overview**, not a tab. Actions are
+  never a top-level library. The Action tab renders action cards grouped by
+  period, with guidance/organization tags, description and operators; polity is
+  not repeated inside the tab. Action labels are Title Case and each action
+  carries an explicit `polity`. Indicators are carried in both the
+  technical and scientific facets; stored indicators have points, computed
+  indicators declare `formula`/`inputs`/`operation` and are derived in the
+  page. The facet detail **Indicator** tab uses a KPI strip, explicit and
+  computed cards, a reference-year selector, and a selected full chart; it also
+  derives implicit counts from the facet data (institutes, actors, actions,
+  outputs, domains). The technical store owns the joint/shared
+  entities, the outputs and each country's period list; the scientific store
+  keeps scientific-only entities and references the technical periodisation
+  through `periodisationRef`. China runs c. 2070 BCE–2026 (22 periods,
+  era-grouped), the United States 1600–2026 (colonial and pre-founding
+  included), and Japan 1600–2026 (11 institutionally bounded periods). The page derives each period panel by filtering those entities;
+  nothing per-period is stored.
+  `bin/temporal_representation_check.py` /
+  `make temporal-representation-check` is part of `make check` and validates
+  every temporal country, not one hardcoded facet pair. The old hardcoded China
+  page was removed; the informe shelf links the `?country=china`, `?country=US` and
+  `?country=JP` views. The temporal page renders the China institutes directory
+  at `?view=institutes`. The page root (`technical-scientific-facet-temporal-representation.html`
+  with no query) is a country chooser over every country in the two stores,
+  with search and a separate **Temporal views available** / **Other countries**
+  split; `?country=CN`, `?country=US` or `?country=JP` opens that country's representation.
+  Actors carry `status` (`active`, `deceased`, `dissolved`, `merged`, `renamed`,
+  `succeeded`); dead actors keep closed `activeSpans`, and `actorRelations`
+  records `succeeded-by`, `merged-into`, `split-from`, `parent-of`,
+  `renamed-to`, `spun-off-from`, `funded-by`, `operated-by`, `absorbed` and
+  `predecessor-of` links. The temporal page shows lineage on actor cards, and
+  the base facet actor detail has a **Lineage** tab. The base **Actor** tab
+  groups by `facet.detail.composition`, not by the actor record's `group`:
+  every temporal actor must appear exactly once under universities,
+  research-institutes, industry-partners, government-programs, people or
+  other. Actor cards carry a `since <year>` tag for institutions and a
+  `born <year>` tag for people; hovering names the kind of year (`Founded` or
+  `Born`). The Actor toolbar has search and an active/closed filter but no
+  section index; section labels are singular title case (`University`,
+  `Research Institute`, `Industry Center`, `Government Agency`, `Researcher`) and
+  are never uppercased. Status is always visible as a chip. The Japanese view includes
+  the Central Aeronautical Research
+  Institute, the Railway Technical Research Institute and their
+  merged/dissolved predecessors.
+  Countries without a temporal periodisation link to their base technical or
+  scientific facet pages instead.
+
+## Facet Representation UI
+
+These rules are durable; they came out of the Japan/China/US facet work and the
+repeated design iterations. Follow them before inventing a new surface.
+
+- **The tab content is not a card.** The tab is the container. Render one plain
+  section heading per tab and put the content directly on the tab surface.
+  Internal item cards (actor cards, activity cards, indicator cards, domain
+  cards) are allowed; a second outer card around the whole tab is not. This is
+  the “box-in-a-box” rule.
+- **Detail header.** Do not use a `detail-head`/back bar. The detail header is
+  not a card: transparent background, no border, page surface only. It owns the
+  title, subtitle, description and a top-right close `×`. The close button
+  replaces the old `← library` back button and returns to the facet/actor
+  library.
+  - Facet header: country/region title (`Japan`, `China`), no repetitive facet
+    subtitle, then the summary as a blockquote.
+  - Actor title: actor name; subtitle: actor type; then summary blockquote.
+  - Action title: action label; subtitle: `Action · <country>`; then description
+    blockquote.
+- **Facet tab set.** Tabs are `Overview`, `Actor`, `Action`, `Activity`,
+  `Domain`, `Indicator`. Content headings are:
+  - `Actor`
+  - `Guidance & Organization`
+  - `Technical Element Production Activity Set` (tab label stays `Activity`)
+  - `Technical Domain` (technical page) or `Scientific Domain` (scientific page)
+  - `Indicator`
+  - Overview sections begin with `Scope`, not `Identity`.
+- **Overview.** Two deliberate two-column rows. The first pairs the `Scope`
+  section (region, aspect, scope) with a `Governance and Coordination` section
+  (governance, coordination); the second pairs `Financing Models` with
+  `Inter-actor Interaction`. Each is a real column section with its own heading
+  and rule. `Country Timeline` and `References` are full width. Use the same
+  spacing and heading rule throughout, and keep both columns rather than
+  collapsing them at narrower widths. Do not introduce other arbitrary
+  two-column/full-width mixes in the same tab. References is not a tab.
+- **Indicator.** The tab is `Overview`, the selected indicator's detail card
+  (for example `R&D Intensity`), `Appendix` and `References`. `Overview`
+  contains the reference-year controls and a small set of cards in four-column
+  rows: first an **Actors · Families · Domains** scope card in the same KPI card
+  format — three metrics (actors, technical families, technical domains) plus
+  an actor sparkline — then the indicator cards, an **Action Guidance** card
+  and an **Action Organization** card. There is no separate `Indicators` section,
+  no `Action indicators` section, no `Facet counts` section, no combined
+  action-composition card and no derived-from-facet-data block. The Action
+  Guidance and Action Organization cards show the number of guidance/organization
+  types, not the same action total twice. `References`
+  comes before `Appendix`; references are APA-style citations of the sources
+  actually used by the indicators, with no export/quick-view buttons, no data
+  file link and no generic Profile-data entry. `Appendix` holds interpretation
+  notes and definitions (for example OECD, R&D intensity, publication share,
+  how to read action composition). Sections are separated by spacing, not
+  extra rules. Do not add bespoke one-off line components such as
+  `ind-key-line`/`ind-derived-line`.
+- **Actor tab.** No section index or jump-link strip. Section labels are
+  singular title case: `University`, `Research Institute`, `Industry Center`,
+  `Government Agency`, `Researcher`. Never uppercase the labels. Do not use
+  “Government” as a bare actor category and never put action/program names in
+  the actor taxonomy. Search and active/closed filters stay. Actor cards show
+  year (`since 1877` or `born 1907`) and status chips; do not add domain-count
+  chips. All facets use the same actor-card grid regardless of actor count,
+  including zero actors (show the same empty state, never the retired actor
+  treemap).
+- **Actor composition.** `facet.detail.composition` drives the Actor tab
+  grouping. Every temporal actor must appear exactly once under
+  `universities`, `research-institutes`, `industry-partners`,
+  `government-programs`, `people` or `other`; otherwise it falls into Other.
+  Add a new actor to the technical JSON and copy the identical record into the
+  scientific store; the temporal country page reads the same actor registry.
+- **Action tab.** Content heading is `Guidance & Organization`; tab label stays
+  `Action`. Group action cards by period — the facet periodisation where it
+  exists, otherwise decade buckets from the action start year. Each period is a
+  flat section heading with an action count and a responsive card grid. Do not
+  render a polity group header or polity chip inside the tab; the facet header
+  already names the country. The old polity timeline is retired.
+- **Activity.** Build the diagram with `div`s/CSS, never SVG. Keep the
+  Genesis/Diffusion/Metabole regimes, activity cards, outcomes and subtle level
+  tinting. Internal activity cards are fine; the whole tab must not be wrapped
+  in another card. Bars, the 0–10 scale, the actor-set-average note and
+  `Expand` belong in a separate interaction-aids strip; bars are hidden by
+  default and toggled by `Show bars`. The section heading is
+  `Technical Element Production Activity Set`.
+- **Card cohesion.** Actor and action cards share one card language: same
+  surface, border, radius, padding, hover, title scale and chip scale. Section
+  headings use the same serif scale and the same short gold rule. Accent colors
+  stay consistent: actor type/year and action guidance are cyan; actor
+  monograms, action organization and section counts are gold. Do not invent a
+  second card style for a new tab or entity.
+- **Domain tab.** Render domains as one flat matrix, not a card grid: family
+  columns — three per row on desktop, two on tablet, one on mobile — with a family accent rule, domain
+  rows, proportional bars and actor counts. Sort domains by count inside each
+  family. The matrix must scale to many families and domains by wrapping rows
+  and growing vertically.
+- **No numbering or decorative icons.** Do not number detail sections. Do not
+  add a diamond, numbered badge or other ornament unless it conveys data.
+  Status dots, close `×`, expand arrows and monograms are meaningful and stay.
+- **Theme-aware colors.** Use the existing CSS variables (`--bg-*`,
+  `--card-bg`, `--border-*`, `--text-*`, `--accent-*`). Never hard-code dark
+  surfaces that break light mode. Define/use `--accent-gold-dim` and
+  `--accent-cyan-dim`; do not introduce a green actor-status palette.
+- **Prototypes are review artifacts.** Design variants in
+  `/tmp/opencode/*-prototypes/` are for the user to inspect. Do not integrate a
+  prototype into the project pages until the user explicitly asks for that
+  variant. When they do, implement the chosen variant in both technical and
+  scientific facet pages where it applies.
+
 ## On Technical Notes
 
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical

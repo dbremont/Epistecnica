@@ -96,6 +96,8 @@ It is not the `Municipio` (the historical and territorial unit — see the study
 | Size | `Small`, `Intermediate`, `Large` | Scale of population and territory | Large Municipality |
 | Status | `Capital`, `Ordinary`, `Special` | Formal standing within the higher-tier state | Capital Municipality |
 
+> The executive forms are worked in [Municipal Governance](/view.html?p=notes/social/collective/governance/system/municipal/readme.md): [strong mayor–council](/view.html?p=notes/social/collective/governance/system/municipal/strong-mayor-council.md), [weak mayor–council](/view.html?p=notes/social/collective/governance/system/municipal/weak-mayor-council.md), [council–manager](/view.html?p=notes/social/collective/governance/system/municipal/council-manager.md), [commission](/view.html?p=notes/social/collective/governance/system/municipal/commission.md), [direct-democratic variants](/view.html?p=notes/social/collective/governance/system/municipal/direct-democratic.md).
+
 ### What is a critical conceptual evaluation of this `social element instance`?
 
 > Evaluated with the concept-assessment criteria of [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md), covering its minimum set (identification, clarity, determinacy, consistency, representational and purpose adequacy) plus the criteria where this concept scores notably high or low:
@@ -141,7 +143,7 @@ It is not the `Municipio` (the historical and territorial unit — see the study
 
 ### Where do the municipal body, its staff, and its administration decompose?
 
-> The wielding body decomposes as a [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the `Municipal Organization` kind. The administrative architecture through which it operates decomposes as [Public Administration](/view.html?p=notes/social/collective/governance/administration.md). Municipal staff are the administered workforce, not the government; decompose the office where the mandate lives and the person where the capability lives.
+> The wielding body decomposes as a [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the `Municipal Organization` kind. The administrative architecture through which it operates decomposes as [Public Administration](/view.html?p=notes/social/collective/governance/system/administration.md). Municipal staff are the administered workforce, not the government; decompose the office where the mandate lives and the person where the capability lives.
 
 ### Where do inter-municipal arrangements decompose?
 
@@ -156,7 +158,7 @@ It is not the `Municipio` (the historical and territorial unit — see the study
 ## References
 
 - [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md) (parent kind; Local Government is its sub-type)
-- [Public Administration](/view.html?p=notes/social/collective/governance/administration.md)
+- [Public Administration](/view.html?p=notes/social/collective/governance/system/administration.md)
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) (the wielding body; carries the Municipal Organization kind)
 - [Mancomunidad](/view.html?p=notes/social/normative/institution/institution/mancomunidad.md) (inter-municipal association)
 - [Collective](/view.html?p=notes/social/collective/collective.md)

@@ -201,6 +201,7 @@ tags: [note, bibliography, science, publishing, history-of-science]
 | American Economic Review | 1911 | American Economic Association | The association's flagship and its annual proceedings |
 | Econometrica | 1933 | Econometric Society | Econometrics founded as a journal; where the formal apparatus was standardised |
 | The Review of Economic Studies | 1933 | Oxford | The young economists' journal, and the theory paper as its unit |
+| [Review of International Political Economy](https://www.tandfonline.com/journals/rrip20) | 1994 | Routledge (Taylor & Francis) | The international political economy journal: trade, finance, global value chains and the politics of economic governance |
 
 ## Logia Electronica
 

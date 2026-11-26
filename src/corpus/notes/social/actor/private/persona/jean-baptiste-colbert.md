@@ -51,5 +51,7 @@ Origins:
 
 ## References
 
+- [Lettres, instructions et mémoires de Colbert](/view.html?p=documents/books/colbert-1861-lettres-instructions-memoires.md) — the seven-volume documentary edition (Clément, 1861–1873), the primary source for the Colbertist state.
+- [Manufacture des Rames](/view.html?p=notes/social/actor/private/firm/manufacture-des-rames.md) — the royal cloth manufacture at Abbeville (1665), the case of the Colbertist privilege.
 - [Jean-Baptiste Colbert](https://en.wikipedia.org/wiki/Jean-Baptiste_Colbert)
 - [https://fr.wikipedia.org/wiki/Colbertisme](https://fr.wikipedia.org/wiki/Colbertisme)

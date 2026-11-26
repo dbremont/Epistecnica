@@ -139,6 +139,7 @@ Approximate shares of a research group's total budget:
 - [Research Group](/view.html?p=notes/social/actor/research-group.md) (quasi-firm team subtype)
 - [Enterprise Research Lab](/view.html?p=notes/social/actor/enterprise-research-lab.md) (corporate subtype)
 - [Public Research Institutes (PRI)](/view.html?p=notes/social/collective/governance/actor/type/pri.md) (public-research subtype)
+- [Scientific Council](/view.html?p=notes/social/collective/governance/actor/type/scientific-council.md) (the collegial advisory and funding-council form)
 - [Product Development Center](/view.html?p=notes/social/actor/product-development-center.md) (sibling collective with a product mandate rather than an inquiry mandate)
 - [Max Planck Society](/view.html?p=notes/social/collective/governance/actor/instance/research/deu/max-planck-society.md) (basic-research academy, `deu/`)
 - [Fraunhofer Society](/view.html?p=notes/social/collective/governance/actor/instance/research/deu/fraunhofer-society.md) (applied-research academy, `deu/`)

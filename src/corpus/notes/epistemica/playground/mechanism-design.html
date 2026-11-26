@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mechanism Design Playground</title>
+<link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="/shared/usearch.css">
+<link rel="stylesheet" href="/shared/chrome.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-void:#0b0e14; --bg-surface:#11151e; --bg-card:#161b26; --bg-elevated:#1d2330;
+  --text-primary:#f4f3f1; --text-secondary:#a8a5b0; --text-muted:#9290aa; --text-ghost:#82809a;
+  --accent-copper:#c9956c; --accent-gold:#c9956c; --accent-cyan:#4dd4c4; --accent-rose:#c47d8a; --accent-sage:#7ba388;
+  --border-subtle:rgba(255,255,255,0.05); --border-medium:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.12);
+  --card-bg:rgba(22,27,38,0.72); --nav-bg:rgba(11,14,20,0.85);
+  --good:#4ec9b0; --bad:#f87171;
+  --font-display:'Cormorant Garamond',serif; --font-body:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace;
+  --radius-sm:5px; --radius-md:8px;
+}
+html[data-theme="light"]{
+  --bg-void:#f5f2ea; --bg-surface:#efe9dc; --bg-card:#fffdf8; --bg-elevated:#ffffff;
+  --text-primary:#1a1d24; --text-secondary:#4a4f5e; --text-muted:#7a7f8e; --text-ghost:#9aa0ae;
+  --accent-copper:#9a7b3f; --accent-gold:#9a7b3f; --accent-cyan:#0e7c72; --accent-rose:#a55a68; --accent-sage:#4e7a5e;
+  --border-subtle:rgba(20,22,30,0.10); --border-medium:rgba(20,22,30,0.14); --border-strong:rgba(20,22,30,0.22);
+  --card-bg:rgba(255,253,248,0.72); --nav-bg:rgba(245,242,234,0.85);
+  --good:#10796a; --bad:#b3261e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--bg-void);color:var(--text-primary);font-family:var(--font-body);line-height:1.55;display:flex;flex-direction:column;min-height:100vh}
+main.wrap{flex:1;width:100%;max-width:1280px;margin:0 auto;padding:1.6rem 2rem 3rem}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.view-tabs{display:flex;gap:.5rem;border-bottom:1px solid var(--border-subtle);margin-bottom:1.2rem;flex-wrap:wrap}
+.view-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:.6rem .2rem .55rem;margin-right:1.2rem;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
+.view-tabs button.active{color:var(--accent-gold);border-bottom-color:var(--accent-gold)}
+.sec-desc{color:var(--text-muted);font-size:.8rem;margin-bottom:1rem;max-width:88ch}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:0 0 1.1rem;padding-top:1rem;border-top:1px solid var(--border-medium)}
+.toolbar select,.toolbar input[type=number],.toolbar input[type=text]{background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.4rem .5rem;font-size:.76rem}
+.toolbar input[type=number]{width:5.2rem}
+.toolbar .hint{font-family:var(--font-mono);font-size:.56rem;color:var(--text-muted)}
+.panelgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.8rem}
+.panel{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.9rem 1rem}
+.panel h3{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);margin-bottom:.45rem}
+.panel h4{font-family:var(--font-display);font-weight:400;font-size:1.15rem;margin-bottom:.25rem}
+.panel p{font-size:.78rem;color:var(--text-secondary);line-height:1.55}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:.25rem .8rem;font-size:.78rem;margin-top:.5rem}
+.kv .k{font-family:var(--font-mono);font-size:.58rem;color:var(--text-muted);letter-spacing:.06em;text-transform:uppercase;padding-top:.15rem}
+.kv .v{color:var(--text-secondary)}
+.chip{display:inline-block;font-family:var(--font-mono);font-size:.53rem;letter-spacing:.05em;padding:.14rem .45rem;border:1px solid var(--border-medium);border-radius:999px;color:var(--text-secondary);margin:0 .2rem .25rem 0}
+.chip.good{border-color:var(--good);color:var(--good)}
+.chip.bad{border-color:var(--bad);color:var(--bad)}
+.chip.gold{border-color:var(--accent-gold);color:var(--accent-gold)}
+table.grid{width:100%;border-collapse:collapse;font-size:.74rem}
+table.grid th,table.grid td{border-bottom:1px solid var(--border-subtle);padding:.45rem .5rem;text-align:left;vertical-align:top}
+table.grid th{font-family:var(--font-mono);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);font-weight:400}
+table.grid td{color:var(--text-secondary)}
+table.grid td.name{color:var(--text-primary);white-space:nowrap}
+.file-note{font-family:var(--font-mono);font-size:.56rem;color:var(--text-muted)}
+.err{color:var(--accent-rose);font-family:var(--font-mono);font-size:.78rem;padding:1rem 0}
+.result-value{font-family:var(--font-mono);font-size:.85rem;color:var(--text-primary)}
+.big{font-family:var(--font-display);font-size:1.6rem;line-height:1.1}
+@media(max-width:900px){main.wrap{padding:1.2rem 1.2rem 2.5rem}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search the corpus…  ( / · Esc )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="masthead">
+  <nav class="crumbs">
+    <a href="/explorer.html">corpus</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/epistemica">epistemica</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/epistemica/playground">playground</a><span class="sep">/</span>
+    <span class="here">Mechanism Design</span>
+  </nav>
+  <h1 class="note-title">Mechanism Design Playground</h1>
+  <p class="subtitle">A small formal system you can play with: cases, mechanisms, and the properties the mechanisms do or do not satisfy. The definitions are fixed; the parameters, the mechanism and the allocation rule are yours to change.</p>
+  <p class="subtitle subtitle-note">The formal vocabulary is that of <a href="/view.html?p=notes/epistemica/mechanism/mechanism.md">Mechanism Design</a>; the incentive reading is that of <a href="/view.html?p=notes/epistemica/mechanism/incentive-structure.md">Incentive Structure</a>. Read the numbers as a model, not as an estimate.</p>
+</div>
+
+<main class="wrap">
+  <div class="view-tabs" role="tablist">
+    <button type="button" data-view="formal" class="active">Formal system</button>
+    <button type="button" data-view="lab">Lab</button>
+    <button type="button" data-view="grid">Property grid</button>
+    <button type="button" data-view="selftest">Self-test</button>
+  </div>
+
+  <section id="view-formal">
+    <p class="sec-desc">The definitions the page computes with, and the properties it checks. Every case is an instance of these; every mechanism is judged against these.</p>
+    <div class="panelgrid" id="definitions"></div>
+    <h2 style="font-family:var(--font-display);font-weight:400;font-size:1.4rem;margin:1.4rem 0 .5rem">Properties</h2>
+    <div class="panelgrid" id="properties"></div>
+  </section>
+
+  <section id="view-lab" hidden>
+    <p class="sec-desc">Pick a case, change its parameters, choose a mechanism. The page computes the allocation, the payments, the utilities, the revenue and the welfare, then flags the properties.</p>
+    <div class="toolbar">
+      <select id="casePick" aria-label="Case"></select>
+      <select id="mechPick" aria-label="Mechanism"></select>
+      <button type="button" class="btn" id="resetCase">Reset case</button>
+    </div>
+    <div class="panel" style="margin-bottom:.9rem"><h3>Parameters</h3><p id="caseBrief" class="sec-desc" style="margin:0 0 .6rem"></p><div id="params" style="display:flex;flex-wrap:wrap;gap:.6rem"></div><div id="paramHelp" style="margin-top:.7rem"></div></div>
+    <div class="panelgrid" id="result"></div>
+    <div class="panel" style="margin-top:.9rem"><h3>Properties</h3><div id="props"></div><p id="why" class="file-note" style="margin-top:.5rem"></p></div>
+  </section>
+
+  <section id="view-grid" hidden>
+    <p class="sec-desc">Every mechanism available for the current case, checked against every property. Green passes, red fails; the cell tooltip says why.</p>
+    <div style="overflow-x:auto"><table class="grid" id="gridTable"></table></div>
+  </section>
+
+  <section id="view-selftest" hidden>
+    <p class="sec-desc">Numeric assertions on the built-in cases and mechanisms. Open the page with <span class="file-note">?selftest</span> to run them on load.</p>
+    <pre id="selftestOut" class="file-note" style="white-space:pre-wrap"></pre>
+  </section>
+
+  <div id="error" hidden class="err"></div>
+</main>
+
+<footer class="tfr-foot">
+  <span>Epistecnica · Mechanism Design Playground</span>
+  <nav>
+    <a href="index.html">Playground</a><span class="sep">·</span>
+    <a href="/view.html?p=notes/epistemica/mechanism/mechanism.md">Mechanism Design</a><span class="sep">·</span>
+    <a href="mechanism-design-cases.json">Data</a>
+  </nav>
+</footer>
+
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+<script src="/shared/chrome.js"></script>
+<script>
+
+(function () {
+  "use strict";
+  var S = { data: null, caseId: null, mechId: null, params: {}, view: "formal" };
+  function $(s) { return document.querySelector(s); }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function f(x) { return String(Math.round(Number(x) * 100) / 100); }
+  function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
+  function caseById(id) { return (S.data.cases || []).filter(function (c) { return c.id === id; })[0]; }
+  function mechById(id) { return (S.data.mechanisms || []).filter(function (m) { return m.id === id; })[0]; }
+  function mechanismsFor(c) { return (S.data.mechanisms || []).filter(function (m) { return (m.caseTypes || []).indexOf(c.type) >= 0; }); }
+  function propNames() {
+    var m = {};
+    (S.data.formal.properties || []).forEach(function (p) { m[p.id] = p.name; });
+    return m;
+  }
+  function renderTabs() {
+    var tabs = document.querySelectorAll(".view-tabs button");
+    for (var i = 0; i < tabs.length; i++) tabs[i].classList.toggle("active", tabs[i].getAttribute("data-view") === S.view);
+  }
+  function render() {
+    ["formal", "lab", "grid", "selftest"].forEach(function (v) { $("#view-" + v).hidden = S.view !== v; });
+    renderTabs();
+    if (S.view === "lab") renderLab();
+    if (S.view === "grid") renderGrid();
+  }
+
+  /* ---------- formal ---------- */
+  function renderFormal() {
+    $("#definitions").innerHTML = (S.data.formal.definitions || []).map(function (d) {
+      return '<div class="panel"><h3>' + esc(d.term) + '</h3><p>' + esc(d.statement) + '</p><span class="file-note">#' + esc(d.id) + '</span></div>';
+    }).join("");
+    $("#properties").innerHTML = (S.data.formal.properties || []).map(function (p) {
+      return '<div class="panel"><h3>' + esc(p.name) + '</h3><p>' + esc(p.statement) + '</p>' +
+        '<p style="margin-top:.35rem"><em>Tested by:</em> ' + esc(p.test || "") + '</p><span class="file-note">#' + esc(p.id) + '</span></div>';
+    }).join("");
+  }
+
+  /* ---------- formal engine: primitives ---------- */
+  function nearReports(v) {
+    var vals = [0, v - 2, v - 1, v - 0.5, v, v + 0.5, v + 1, v + 2].map(function (x) { return Math.max(0, x); });
+    var out = [];
+    vals.forEach(function (x) { if (out.indexOf(x) < 0) out.push(x); });
+    return out;
+  }
+  function secondMax(a, skip) {
+    var m = 0;
+    for (var i = 0; i < a.length; i++) if (i !== skip && a[i] > m) m = a[i];
+    return m;
+  }
+  function maxIdx(a) {
+    var best = -Infinity, at = -1;
+    for (var i = 0; i < a.length; i++) if (a[i] > best) { best = a[i]; at = i; }
+    return at;
+  }
+  function zeros(n) { var a = []; for (var i = 0; i < n; i++) a.push(0); return a; }
+  function agentName(ctx, i) {
+    var a = (ctx.agents || [])[i];
+    return a && a.name ? a.name : "agent " + (i + 1);
+  }
+  function nAgents(ctx) {
+    if (ctx.type === "auction" || ctx.type === "public-good") return ctx.values.length;
+    if (ctx.type === "bilateral") return 2;
+    return ctx.students.length;
+  }
+  function daMatch(ctx) {
+    var students = ctx.students, schools = ctx.schools, sp = ctx.studentPrefs, schp = ctx.schoolPrefs;
+    var next = {}, held = {}, free = students.slice();
+    students.forEach(function (st) { next[st] = 0; });
+    schools.forEach(function (s) { held[s] = []; });
+    var guard = 0;
+    while (free.length && guard++ < 50) {
+      var proposals = {}, stillFree = [];
+      free.forEach(function (st) {
+        var i = students.indexOf(st);
+        if (next[st] >= sp[i].length) return;
+        var sc = sp[i][next[st]++];
+        (proposals[sc] = proposals[sc] || []).push(st);
+      });
+      Object.keys(proposals).forEach(function (sc) {
+        var rank = function (x) { return schp[schools.indexOf(sc)].indexOf(x); };
+        var cands = held[sc].concat(proposals[sc]);
+        cands.sort(function (a, b) { return rank(a) - rank(b); });
+        held[sc] = cands.slice(0, 1);
+        cands.slice(1).forEach(function (x) { stillFree.push(x); });
+      });
+      free = stillFree;
+    }
+    var match = {};
+    schools.forEach(function (sc) { if (held[sc].length) match[held[sc][0]] = sc; });
+    return match;
+  }
+  function sdMatch(ctx) {
+    var taken = {}, match = {};
+    ctx.students.forEach(function (st) {
+      var prefs = ctx.studentPrefs[ctx.students.indexOf(st)];
+      var pick = prefs.filter(function (sc) { return !taken[sc]; })[0];
+      if (pick) { taken[pick] = true; match[st] = pick; }
+    });
+    return match;
+  }
+  function stabilityPairs(ctx, match) {
+    var out = [];
+    ctx.students.forEach(function (st, i) {
+      ctx.schools.forEach(function (sc) {
+        var current = match[st];
+        var prefers = current == null || ctx.studentPrefs[i].indexOf(sc) < ctx.studentPrefs[i].indexOf(current);
+        if (!prefers) return;
+        var holders = Object.keys(match).filter(function (x) { return match[x] === sc; });
+        var pref = ctx.schoolPrefs[ctx.schools.indexOf(sc)];
+        if (!holders.length || pref.indexOf(st) < pref.indexOf(holders[0])) out.push(st + "–" + sc);
+      });
+    });
+    return out;
+  }
+  function assignLabel(ctx, match) {
+    return ctx.students.map(function (st) { return st + "→" + (match[st] || "—"); }).join(", ");
+  }
+  function ctxFor(c) {
+    if (c.type === "auction") return { type: c.type, agents: c.agents || [], values: S.params.values.map(Number), posted: Number(S.params.postedPrice) };
+    if (c.type === "bilateral") return { type: c.type, agents: c.agents || [], value: Number(S.params.value), cost: Number(S.params.cost), price: Number(S.params.price) };
+    if (c.type === "public-good") return { type: c.type, agents: c.agents || [], values: S.params.values.map(Number), cost: Number(S.params.cost) };
+    return { type: c.type, agents: c.agents || [], students: S.params.students, schools: S.params.schools, studentPrefs: S.params.studentPrefs, schoolPrefs: S.params.schoolPrefs };
+  }
+
+  var ALLOC = {
+    "highest-report": function (ctx, reports) {
+      var i = maxIdx(reports);
+      if (i < 0 || reports[i] <= 0) return { kind: "select", index: -1, label: "no allocation" };
+      return { kind: "select", index: i, label: agentName(ctx, i) + " (report " + f(reports[i]) + ")" };
+    },
+    "highest-value-floor": function (ctx) {
+      var i = maxIdx(ctx.values);
+      if (i < 0 || ctx.values[i] < ctx.posted) return { kind: "select", index: -1, label: "no sale (below " + f(ctx.posted) + ")" };
+      return { kind: "select", index: i, label: agentName(ctx, i) + " (value " + f(ctx.values[i]) + ")" };
+    },
+    "aggregate-threshold": function (ctx, reports) {
+      var s = sum(reports), provided = s >= ctx.cost;
+      return { kind: "provision", provided: provided, label: (provided ? "provided" : "not provided") + " (Σ " + f(s) + " vs cost " + f(ctx.cost) + ")" };
+    },
+    "efficient-trade": function (ctx, reports) {
+      var t = reports.v >= reports.c;
+      return { kind: "trade", trade: t, label: t ? "trade" : "no trade" };
+    },
+    "fixed-price-trade": function (ctx) {
+      var t = ctx.value >= ctx.price && ctx.cost <= ctx.price;
+      return { kind: "trade", trade: t, label: t ? "trade at " + f(ctx.price) : "no trade" };
+    },
+    "student-proposing-da": function (ctx) {
+      var m = daMatch(ctx); return { kind: "matching", match: m, label: assignLabel(ctx, m) };
+    },
+    "serial-order": function (ctx) {
+      var m = sdMatch(ctx); return { kind: "matching", match: m, label: assignLabel(ctx, m) };
+    },
+    "no-provision": function () { return { kind: "provision", provided: false, label: "not provided (no contribution)" }; }
+  };
+  var TRANSFER = {
+    "none": function (ctx) { return zeros(nAgents(ctx)); },
+    "own-report": function (ctx, r, a) {
+      var net = zeros(r.length); if (a.index >= 0) net[a.index] = -r[a.index]; return net;
+    },
+    "second-highest": function (ctx, r, a) {
+      var net = zeros(r.length); if (a.index >= 0) net[a.index] = -secondMax(r, a.index); return net;
+    },
+    "posted-price": function (ctx, r, a) {
+      var net = zeros(ctx.values.length); if (a.index >= 0) net[a.index] = -ctx.posted; return net;
+    },
+    "externality": function (ctx, r, a) {
+      var s = sum(r);
+      return r.map(function (ri) { return a.provided ? -Math.max(0, ctx.cost - (s - ri)) : 0; });
+    },
+    "equal-split": function (ctx, r, a) {
+      return r.map(function () { return a.provided ? -ctx.cost / r.length : 0; });
+    },
+    "vcg-pair": function (ctx, r, a) { return a.trade ? [-r.c, r.v] : [0, 0]; },
+    "price-pair": function (ctx, r, a) { return a.trade ? [-ctx.price, ctx.price] : [0, 0]; }
+  };
+  var UTILITY = {
+    "quasilinear": function (ctx, a, net) {
+      if (ctx.type === "auction") return ctx.values.map(function (v, i) { return (a.index === i ? v : 0) + net[i]; });
+      if (ctx.type === "bilateral") return ctx.value !== undefined && a.trade ? [ctx.value + net[0], -ctx.cost + net[1]] : [0, 0];
+      if (ctx.type === "public-good") return ctx.values.map(function (v, i) { return a.provided ? v + net[i] : 0; });
+      return [];
+    },
+    "matching": function () { return []; }
+  };
+  var SCF = {
+    "welfare-max": function (ctx) { var i = maxIdx(ctx.values); return { kind: "select", index: i, welfare: Math.max.apply(null, ctx.values) }; },
+    "efficient-trade": function (ctx) { var t = ctx.value >= ctx.cost; return { kind: "trade", trade: t, welfare: t ? ctx.value - ctx.cost : 0 }; },
+    "efficient-provision": function (ctx) { var p = sum(ctx.values) >= ctx.cost; return { kind: "provision", provided: p, welfare: p ? sum(ctx.values) - ctx.cost : 0 }; },
+    "student-pareto": function () { return { kind: "matching", welfare: 0 }; }
+  };
+  function allocWelfare(ctx, a) {
+    if (ctx.type === "auction") return a.index >= 0 ? ctx.values[a.index] : 0;
+    if (ctx.type === "bilateral") return a.trade ? ctx.value - ctx.cost : 0;
+    if (ctx.type === "public-good") return a.provided ? sum(ctx.values) - ctx.cost : 0;
+    return 0;
+  }
+  function reportsFor(mech, ctx) {
+    if (mech.messageSpace !== "report-type") return null;
+    if (ctx.type === "auction") {
+      return mech.id === "first-price" ? ctx.values.map(function (v) { return v * (ctx.values.length - 1) / ctx.values.length; }) : ctx.values.slice();
+    }
+    if (ctx.type === "bilateral") return { v: ctx.value, c: ctx.cost };
+    return ctx.values.slice();
+  }
+  function directReports(ctx) {
+    if (ctx.type === "auction") return ctx.values.slice();
+    if (ctx.type === "bilateral") return { v: ctx.value, c: ctx.cost };
+    if (ctx.type === "public-good") return ctx.values.slice();
+    return null;
+  }
+  function runMechanism(mech, ctx, reports) {
+    var a = ALLOC[mech.allocation.primitive](ctx, reports, mech.allocation.args || {});
+    var net = TRANSFER[mech.transfers.primitive](ctx, reports, a, mech.transfers.args || {});
+    var utils = UTILITY[mech.utility.primitive](ctx, a, net);
+    return { alloc: a, net: net, utils: utils, welfare: allocWelfare(ctx, a) };
+  }
+  function efficiencyOK(ctx, a, scf, mech) {
+    if (ctx.type === "auction") return a.index === scf.index;
+    if (ctx.type === "bilateral") return a.trade === scf.trade;
+    if (ctx.type === "public-good") return a.provided === scf.provided;
+    return mech.id === "serial-dictatorship";
+  }
+  function budgetOK(ctx, net) {
+    var revenue = -sum(net);
+    if (ctx.type === "public-good") return revenue >= ctx.cost - 1e-9;
+    if (ctx.type === "bilateral") return Math.abs(sum(net)) < 1e-9;
+    return revenue >= -1e-9;
+  }
+  function deviations(c, mech, ctx) {
+    if (mech.solution === "theorem") return { applicable: false, rows: [], theorem: true };
+    if (mech.messageSpace !== "report-type") return { applicable: false, rows: [] };
+    var truth = directReports(ctx);
+    var base = runMechanism(mech, ctx, truth);
+    var rows = [];
+    if (ctx.type === "auction" || ctx.type === "public-good") {
+      ctx.values.forEach(function (v, i) {
+        var bestU = base.utils[i], bestR = truth[i];
+        nearReports(v).forEach(function (r) {
+          var reps = truth.slice(); reps[i] = r;
+          var u = runMechanism(mech, ctx, reps).utils[i];
+          if (u > bestU + 1e-9) { bestU = u; bestR = r; }
+        });
+        rows.push({ agent: agentName(ctx, i), truthPayoff: base.utils[i], bestReport: bestR, bestPayoff: bestU, gain: bestU - base.utils[i] });
+      });
+    } else if (ctx.type === "bilateral") {
+      var bb = base.utils[0], br = truth.v;
+      nearReports(ctx.value).forEach(function (r) {
+        var u = runMechanism(mech, ctx, { v: r, c: ctx.cost }).utils[0];
+        if (u > bb + 1e-9) { bb = u; br = r; }
+      });
+      rows.push({ agent: "buyer", truthPayoff: base.utils[0], bestReport: br, bestPayoff: bb, gain: bb - base.utils[0] });
+      var bs = base.utils[1], sr = truth.c;
+      nearReports(ctx.cost).forEach(function (r) {
+        var u = runMechanism(mech, ctx, { v: ctx.value, c: r }).utils[1];
+        if (u > bs + 1e-9) { bs = u; sr = r; }
+      });
+      rows.push({ agent: "seller", truthPayoff: base.utils[1], bestReport: sr, bestPayoff: bs, gain: bs - base.utils[1] });
+    }
+    return { applicable: true, rows: rows, maxGain: Math.max.apply(null, rows.map(function (r) { return r.gain; })) };
+  }
+  function traceRows(mech, ctx, ev, scf) {
+    var rows = [];
+    rows.push({ s: "Message space", f: esc(mech.messageSpace), v: mech.messageSpace === "report-type" ? (ctx.type === "bilateral" ? "value, cost" : "each agent reports its type") : "none (no type elicited)" });
+    rows.push({ s: "Allocation", f: "allocation primitive “" + mech.allocation.primitive + "”", v: ev.alloc.label });
+    rows.push({ s: "Transfers", f: "transfer primitive “" + mech.transfers.primitive + "”", v: ev.net.length ? ev.net.map(f).join(" · ") : "—" });
+    rows.push({ s: "Utility", f: "utility primitive “" + mech.utility.primitive + "”", v: ev.utils.length ? ev.utils.map(f).join(" · ") : "—" });
+    rows.push({ s: "SCF benchmark", f: "scf primitive “" + (scf.primitive || "") + "”", v: scf.kind === "select" ? "agent " + (scf.index + 1) + " (welfare " + f(scf.welfare) + ")" : scf.kind === "trade" ? (scf.trade ? "trade" : "no trade") + " (welfare " + f(scf.welfare) + ")" : scf.kind === "provision" ? (scf.provided ? "provided" : "not provided") + " (welfare " + f(scf.welfare) + ")" : "student-Pareto benchmark" });
+    rows.push({ s: "Revenue", f: "−Σ transfers", v: f(-sum(ev.net)) });
+    rows.push({ s: "Welfare", f: "value of the allocation", v: f(ev.welfare) });
+    return rows;
+  }
+  function compute(c, mechId) {
+    var mech = mechById(mechId);
+    var ctx = ctxFor(c);
+    var reports = reportsFor(mech, ctx);
+    var ev = runMechanism(mech, ctx, reports);
+    var scf = SCF[c.scf](ctx);
+    scf.primitive = c.scf;
+    var dev = deviations(c, mech, ctx);
+    var block = ctx.type === "matching" ? stabilityPairs(ctx, ev.alloc.match) : [];
+    var props = {
+      dsic: mech.solution === "theorem" ? true : dev.applicable ? dev.maxGain <= 1e-9 : null,
+      ir: ev.utils.length ? ev.utils.every(function (u) { return u >= -1e-9; }) : true,
+      efficient: efficiencyOK(ctx, ev.alloc, scf, mech),
+      budget: budgetOK(ctx, ev.net),
+      stable: ctx.type === "matching" ? block.length === 0 : undefined
+    };
+    var out = { allocation: ev.alloc.label, payments: ev.net, utilities: ev.utils, revenue: -sum(ev.net), welfare: ev.welfare };
+    return { c: c, mech: mechId, mechanism: mech, out: out, steps: traceRows(mech, ctx, ev, scf), dev: dev, props: props, blocking: block, scf: scf };
+  }
+
+  /* ---------- inferences ---------- */
+  function inferences(r) {
+    var names = propNames(), out = [];
+    function add(id, verdict, reason) { out.push({ id: id, name: names[id] || id, verdict: verdict, reason: reason }); }
+    var maxGain = r.dev && r.dev.maxGain || 0;
+    var worst = r.dev && r.dev.rows ? r.dev.rows.slice().sort(function (a, b) { return b.gain - a.gain; })[0] : null;
+    if (r.props.dsic === null) {
+      add("dsic", null, "The mechanism elicits no report, so there is no misreport to deviate with; incentive compatibility is vacuous here.");
+    } else if (r.props.dsic) {
+      add("dsic", true, "Best deviation gain is 0 across the enumerated reports: no agent improves on truthful reporting." +
+        (r.c.type === "matching" ? " (theorem for this mechanism, not enumerated)" : ""));
+    } else {
+      add("dsic", false, (worst ? worst.agent + " gains " + f(worst.gain) + " by reporting " + f(worst.bestReport) + " instead of " + (r.c.type === "auction" ? "its value" : "the truth") + ". " : "") + "Truthful reporting is not a dominant strategy.");
+    }
+    add("ir", r.props.ir, r.props.ir
+      ? "Every agent's payoff is at least its outside option (the lowest payoff is " + f(Math.min.apply(null, r.out.utilities.length ? r.out.utilities : [0])) + ")."
+      : "At least one agent would be better off staying out: the lowest payoff is " + f(Math.min.apply(null, r.out.utilities)) + ".");
+    var efficientWelfare = r.c.type === "auction" ? Math.max.apply(null, S.params.values)
+      : r.c.type === "bilateral" ? (Number(S.params.value) >= Number(S.params.cost) ? Number(S.params.value) - Number(S.params.cost) : 0)
+      : r.c.type === "public-good" ? (sum(S.params.values) >= Number(S.params.cost) ? sum(S.params.values) - Number(S.params.cost) : 0)
+      : null;
+    add("efficient", r.props.efficient, r.props.efficient
+      ? (efficientWelfare === null ? "The assignment is Pareto efficient for the students." : "Welfare equals the efficient benchmark (" + f(efficientWelfare) + ").")
+      : (efficientWelfare === null ? "The assignment is not Pareto efficient for the students." : "Welfare is " + f(r.out.welfare) + " against the efficient " + f(efficientWelfare) + "."));
+    var budgetText;
+    if (r.c.type === "bilateral") {
+      var net = r.out.payments.reduce(function (a, b) { return a + b; }, 0);
+      budgetText = "The net payment is " + f(net) + (net < 0 ? " — a deficit." : " — balanced.");
+    } else if (r.c.type === "public-good") {
+      budgetText = "Payments cover " + f(r.out.sumPay) + " of the cost " + f(Number(S.params.cost)) + ".";
+    } else {
+      budgetText = "Revenue is " + f(r.out.revenue) + ".";
+    }
+    add("budget", r.props.budget, budgetText);
+    if (r.c.type === "matching") {
+      add("stable", r.props.stable, r.props.stable
+        ? "No blocking pair: every student–school pair is content with the assignment."
+        : "Blocking pairs: " + r.blocking.join(" · ") + ".");
+    }
+    return out;
+  }
+
+  /* ---------- lab ---------- */
+  function paramLabel(c, key, i) {
+    var help = (c.paramHelp || {})[key] || "";
+    var agent = (c.agents || [])[i];
+    var name = agent && agent.name ? agent.name : "Agent " + (i + 1);
+    var lab = key === "values" ? name + " — value" : key === "postedPrice" ? "Posted price" : key === "value" ? "Buyer — value" : key === "cost" ? (c.type === "public-good" ? "Cost C" : "Seller — cost") : key === "price" ? "Fixed price" : key;
+    return '<label class="file-note" title="' + esc(help) + '">' + esc(lab) + ' <input type="number" data-key="' + esc(key) + '" data-idx="' + i + '" value=""></label>';
+  }
+  function paramsHTML(c) {
+    var p = S.params, html = "";
+    if (c.type === "auction") {
+      p.values.forEach(function (v, i) { html += paramLabel(c, "values", i); });
+      html += paramLabel(c, "postedPrice", 0);
+    } else if (c.type === "bilateral") {
+      html += paramLabel(c, "value", 0) + paramLabel(c, "cost", 0) + paramLabel(c, "price", 0);
+    } else if (c.type === "public-good") {
+      p.values.forEach(function (v, i) { html += paramLabel(c, "values", i); });
+      html += paramLabel(c, "cost", 0);
+    } else {
+      html = '<span class="file-note">The matching case keeps its preference tables fixed; edit them in the data file.</span>';
+    }
+    return html;
+  }
+  function bindParams(c) {
+    Array.prototype.forEach.call(document.querySelectorAll("#params input"), function (inp) {
+      var key = inp.getAttribute("data-key"), idx = Number(inp.getAttribute("data-idx"));
+      inp.value = key === "values" ? S.params.values[idx] : S.params[key];
+      inp.addEventListener("input", function () {
+        var val = Number(inp.value);
+        if (key === "values") S.params.values[idx] = val; else S.params[key] = val;
+        renderLab();
+      });
+    });
+  }
+  function renderLab() {
+    var c = caseById(S.caseId);
+    $("#caseBrief").textContent = c.description || "";
+    var help = c.paramHelp || {};
+    $("#paramHelp").innerHTML = Object.keys(help).map(function (k) {
+      return '<p class="file-note" style="margin:.25rem 0"><strong>' + esc(k) + '.</strong> ' + esc(help[k]) + '</p>';
+    }).join("");
+    $("#params").innerHTML = paramsHTML(c);
+    bindParams(c);
+    var r = compute(c, S.mechId);
+    var devRows = r.dev && r.dev.rows ? r.dev.rows : [];
+    var devHTML = r.dev.applicable
+      ? '<table class="grid"><thead><tr><th>Agent</th><th>Truthful payoff</th><th>Best report</th><th>Best payoff</th><th>Gain</th></tr></thead><tbody>' +
+        devRows.map(function (d) {
+          return '<tr><td>' + esc(d.agent) + '</td><td>' + f(d.truthPayoff) + '</td><td>' + f(d.bestReport) + '</td><td>' + f(d.bestPayoff) + '</td><td>' + f(d.gain) + '</td></tr>';
+        }).join("") + '</tbody></table>'
+      : '<p class="file-note">No report is elicited, so there is no deviation to enumerate.</p>';
+    var inf = inferences(r);
+    var m = mechById(r.mech) || {};
+    var known = m.known || [];
+    var assumptions = (mechById(r.mech) || {}).assumptions || "";
+    $("#result").innerHTML =
+      '<div class="panel"><h3>Outcome</h3><div class="big">' + esc(r.out.allocation || r.winnerName || "") + '</div>' +
+        '<p style="margin-top:.4rem">' + esc((mechById(r.mech) || {}).description || "") + '</p></div>' +
+      '<div class="panel"><h3>Payments</h3><p class="result-value">' + (r.out.payments.length ? r.out.payments.map(f).join(" · ") : "—") + '</p>' +
+        '<h3 style="margin-top:.6rem">Utilities</h3><p class="result-value">' + (r.out.utilities.length ? r.out.utilities.map(f).join(" · ") : "—") + '</p>' +
+        '<h3 style="margin-top:.6rem">Revenue</h3><p class="result-value">' + f(r.out.revenue) + '</p>' +
+        '<h3 style="margin-top:.6rem">Welfare</h3><p class="result-value">' + f(r.out.welfare) + '</p></div>' +
+      '<div class="panel"><h3>Mechanism</h3><p>' + esc(assumptions) + '</p>' +
+        '<p class="file-note" style="margin-top:.4rem">Encoding: ' + esc(m.messageSpace) + ' · allocation “' + esc(m.allocation.primitive) + '” · transfers “' + esc(m.transfers.primitive) + '” · utility “' + esc(m.utility.primitive) + '”</p>' +
+        '<p style="margin-top:.4rem" class="file-note">Known to satisfy: ' + (known.length ? known.map(function (k) { return esc(propNames()[k] || k); }).join(" · ") : "—") + '</p></div>' +
+      '<div class="panel" style="grid-column:1/-1"><h3>Worked computation</h3><table class="grid"><thead><tr><th>Step</th><th>Formula</th><th>Value</th></tr></thead><tbody>' +
+        r.steps.map(function (st) { return '<tr><td class="name">' + esc(st.s) + '</td><td>' + esc(st.f) + '</td><td>' + esc(st.v) + '</td></tr>'; }).join("") +
+        '</tbody></table></div>' +
+      '<div class="panel" style="grid-column:1/-1"><h3>Deviation analysis</h3>' + devHTML + '</div>';
+    $("#props").innerHTML = inf.map(function (x) {
+      var cls = x.verdict === true ? "good" : x.verdict === false ? "bad" : "";
+      var label = x.verdict === true ? "pass" : x.verdict === false ? "fail" : "not applicable";
+      return '<div style="margin:0 0 .55rem"><span class="chip ' + cls + '">' + esc(x.name) + ": " + label + '</span><p class="file-note" style="margin-top:.2rem">' + esc(x.reason) + '</p></div>';
+    }).join("");
+    $("#why").textContent = "";
+  }
+
+  /* ---------- grid ---------- */
+  function renderGrid() {
+    var c = caseById(S.caseId);
+    var props = (S.data.formal.properties || []).filter(function (p) {
+      return p.id !== "stable" || c.type === "matching";
+    });
+    var rows = mechanismsFor(c).map(function (m) {
+      var r = compute(c, m.id);
+      var inf = {};
+      inferences(r).forEach(function (x) { inf[x.id] = x.reason; });
+      var cells = props.map(function (p) {
+        if (!(p.id in r.props) || r.props[p.id] === null) return '<td class="file-note" title="' + esc(inf[p.id] || "") + '">—</td>';
+        var ok = r.props[p.id];
+        return '<td><span class="chip ' + (ok ? "good" : "bad") + '" title="' + esc(inf[p.id] || "") + '">' + (ok ? "pass" : "fail") + '</span></td>';
+      }).join("");
+      return '<tr><td class="name">' + esc(m.name) + '</td>' + cells + '</tr>';
+    }).join("");
+    $("#gridTable").innerHTML = '<thead><tr><th>Mechanism</th>' + props.map(function (p) { return '<th title="' + esc(p.statement) + '">' + esc(p.name) + '</th>'; }).join("") + '</tr></thead><tbody>' + rows + '</tbody>';
+  }
+
+  /* ---------- selftest ---------- */
+  function selftest() {
+    var lines = [];
+    function eq(name, got, want) {
+      var ok = Math.abs(Number(got) - Number(want)) < 1e-9;
+      lines.push((ok ? "PASS " : "FAIL ") + name + ": got " + got + ", want " + want);
+      return ok;
+    }
+    function check(name, cond) {
+      lines.push((cond ? "PASS " : "FAIL ") + name);
+      return cond;
+    }
+    var all = true;
+    S.caseId = "auction-3"; S.params = JSON.parse(JSON.stringify(caseById("auction-3").params));
+    var sp = compute(caseById("auction-3"), "second-price");
+    all = eq("second-price revenue", sp.out.revenue, 7) && all;
+    all = eq("second-price welfare", sp.out.welfare, 10) && all;
+    all = eq("second-price max deviation gain", sp.dev.maxGain, 0) && all;
+    var fp = compute(caseById("auction-3"), "first-price");
+    all = check("first-price has a profitable deviation", fp.dev.maxGain > 0) && all;
+    S.caseId = "bilateral"; S.params = JSON.parse(JSON.stringify(caseById("bilateral").params));
+    var vcg = compute(caseById("bilateral"), "vcg-trade");
+    all = eq("VCG trade deficit", vcg.out.revenue, -6) && all;
+    all = eq("VCG max deviation gain", vcg.dev.maxGain, 0) && all;
+    S.caseId = "public-good-3"; S.params = JSON.parse(JSON.stringify(caseById("public-good-3").params));
+    var g = compute(caseById("public-good-3"), "groves");
+    all = eq("Groves welfare", g.out.welfare, 3) && all;
+    S.caseId = "matching-3"; S.params = JSON.parse(JSON.stringify(caseById("matching-3").params));
+    var da1 = compute(caseById("matching-3"), "deferred-acceptance");
+    all = check("DA stable", da1.props.stable) && all;
+    all = check("DA DSIC flagged as theorem", da1.props.dsic === true) && all;
+    $("#selftestOut").textContent = lines.join(String.fromCharCode(10));
+    return all;
+  }
+
+  /* ---------- wiring ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".view-tabs button"), function (b) {
+    b.addEventListener("click", function () { S.view = b.getAttribute("data-view"); render(); });
+  });
+  $("#casePick").addEventListener("change", function (e) {
+    S.caseId = e.target.value;
+    S.params = JSON.parse(JSON.stringify(caseById(S.caseId).params));
+    var ms = mechanismsFor(caseById(S.caseId));
+    S.mechId = ms[0].id;
+    var sel = $("#mechPick");
+    sel.innerHTML = ms.map(function (m) { return '<option value="' + esc(m.id) + '">' + esc(m.name) + "</option>"; }).join("");
+    sel.value = S.mechId;
+    renderLab(); renderGrid();
+  });
+  $("#mechPick").addEventListener("change", function (e) { S.mechId = e.target.value; renderLab(); });
+  $("#resetCase").addEventListener("click", function () {
+    S.params = JSON.parse(JSON.stringify(caseById(S.caseId).params));
+    renderLab();
+  });
+
+  Promise.all([
+    fetch("mechanism-design-cases.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("cases HTTP " + r.status); return r.json(); })
+  ]).then(function (data) {
+    S.data = data[0];
+    renderFormal();
+    var cases = S.data.cases || [];
+    $("#casePick").innerHTML = cases.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.name) + "</option>"; }).join("");
+    S.caseId = cases[0].id;
+    S.params = JSON.parse(JSON.stringify(cases[0].params));
+    var ms = mechanismsFor(cases[0]);
+    S.mechId = ms[0].id;
+    $("#mechPick").innerHTML = ms.map(function (m) { return '<option value="' + esc(m.id) + '">' + esc(m.name) + "</option>"; }).join("");
+    $("#mechPick").value = S.mechId;
+    renderLab(); renderGrid();
+    if (/[?&]selftest/.test(location.search)) { S.view = "selftest"; render(); selftest(); }
+    else render();
+  }).catch(function (err) {
+    var el = $("#error"); el.hidden = false; el.textContent = "Failed to load the mechanism design cases: " + err.message;
+  });
+})();
+
+</script>
+<script src="../../../../glossarium/js/glossarium-lookup.js" data-glossarium="../../../../glossarium/data/index.json" defer></script>
+</body>
+</html>

@@ -9099,13 +9099,18 @@
   ]
  },
  {
-  "file_path": "articles/ohno-2013-kenichi-learning-industrialize-given-growth.md",
+  "file_path": "books/ohno-2013-learning-to-industrialize-from-given-growth-to-policy-aided-value-creation.md",
   "logs": [
    {
     "date": "2026-09-24",
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-11-24",
+    "kind": "update",
+    "summary": "Move the book from the articles folder to the books corpus, add the book citation and notes, and link the author, the atlas and the catch-up report."
    }
   ]
  },
@@ -15514,6 +15519,11 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-11-25",
+    "kind": "update",
+    "summary": "Point the Cambridge edition at the new original-work note and the Botero persona."
    }
   ]
  },
@@ -16297,6 +16307,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-22",
+    "kind": "edit",
+    "summary": "Retarget the economic-statecraft link after the note moved into governance/informe/."
    }
   ]
  },
@@ -22728,6 +22743,11 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "edit",
+    "summary": "Link Sahashi Shigeru to the new persona note in the policy-thinkers list and the references."
    }
   ]
  },
@@ -40609,6 +40629,421 @@
     "kind": "chore",
     "summary": "prune duplicate -2 docs, add math/physics references, refresh indexes",
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
+   }
+  ]
+ },
+ {
+  "file_path": "papers/wade-2014-industrial-policy-better-not-less.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "feat",
+    "summary": "Add Robert Wade’s UNCTAD 2014 statement “Industrial Policy — Better, Not Less”, with the argument summary and links to the PDF and related governance notes."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/taleb-2019-principia-politica.md",
+  "logs": [
+   {
+    "date": "2026-11-21",
+    "kind": "feat",
+    "summary": "Add Taleb’s Principia Politica (2019 third draft): scale, fractal localism, skin in the game, centralization and the complexity of political systems."
+   }
+  ]
+ },
+ {
+  "file_path": "books/naughton-2018-chinese-economy-adaptation-growth.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add the standard survey of the Chinese economy as a source for the country-study note."
+   }
+  ]
+ },
+ {
+  "file_path": "books/brandt-rawski-2008-china-great-economic-transformation.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add the multi-author assessment of China's reform-era transformation as a source for the country-study note."
+   }
+  ]
+ },
+ {
+  "file_path": "books/lardy-2014-markets-over-mao-rise-private-business.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Lardy's account of private-sector growth as a counterweight to state-centred readings of the Chinese model."
+   }
+  ]
+ },
+ {
+  "file_path": "books/lardy-2019-state-strikes-back-end-economic-reform.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Lardy's later critique of state capitalism and the retreat from market reform."
+   }
+  ]
+ },
+ {
+  "file_path": "books/vogel-2011-deng-xiaoping-transformation-china.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Vogel's political biography of Deng and the reform-era decision sequence."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/heilmann-2008-local-experiments-national-policy-china.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Heilmann's article on experimentation under hierarchy and the pilot-to-policy process."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/xu-2011-fundamental-institutions-chinas-reforms.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Xu's institutional account of regional decentralisation, dual-track reform and local government."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/song-2011-growing-like-china.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Song, Storesletten and Zilibotti's growth model of China's structural transformation."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/zhi-2017-china-hybrid-adaptive-bureaucracy-863.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Zhi and Pearson's study of the 863 Program and China's hybrid adaptive bureaucracy as a technical-research source."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/liu-2011-china-innovation-policies-evolution.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Liu et al.'s survey of the evolution and institutional structure of China's innovation policies."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/konig-2022-imitation-innovation-chinese-rd.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add König et al.'s analysis of Chinese R&D allocation and the shift from imitation to innovation."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/schwaag-serger-2007-china-15-year-plan-s-t.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "create",
+    "summary": "Add Schwaag Serger's critical assessment of China's 2006–2020 medium- and long-term S&T plan."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/goossen-1985-canadian-business-negotiations-post-mao-china.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/torbert-1979-china-joint-venture-law-preliminary-analysis.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "books/pearson-1991-joint-ventures-peoples-republic-china.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/scriven-1980-joint-ventures-poland-socialist-approach.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/radway-1983-overview-foreign-joint-ventures.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/pfeifer-1974-legal-framework-american-direct-investment-eastern-europe.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/zrilic-2026-between-ideology-strategy-diplomacy-yugoslavia-investment-treaties.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/cia-1974-western-investment-eastern-europe.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/cavoski-2021-learning-from-each-other-chinese-yugoslav-delegations.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/banhidi-2019-investigation-hungarian-economic-reform-chinese-experts.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/wilson-center-1979-chinese-views-hungarian-economic-reforms.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/zhou-yuguang-chinese-perspectives-sino-yugoslav-relations.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "books/gewirtz-2017-unlikely-partners.md",
+  "logs": [
+   {
+    "date": "2026-11-22",
+    "kind": "docs",
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+   }
+  ]
+ },
+ {
+  "file_path": "books/national-research-council-1992-us-japan-strategic-alliances-semiconductor.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add the National Research Council study of U.S.-Japan semiconductor alliances: the technology-flow asymmetry, the learning-curve versus quick-fix contrast, and MITI's collective-infrastructure role."
+   }
+  ]
+ },
+ {
+  "file_path": "books/tsien-1954-engineering-cybernetics.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add Engineering Cybernetics: the controller and controlled-object formulation behind the task-specific reading of the catch-up system."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/goto-odagiri-2003-building-technological-capabilities-japan.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add the Goto and Odagiri chapter on building technological capabilities without inward FDI: licensing, the virtuous circle with domestic R&D, and gradual liberalisation."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/martin-2021-quiet-acquisition-politics-justification.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add the Martin dissertation on acquisition strategies: state-business alignment and justifiability in licensed versus indigenous production."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/okubo-okazaki-tomiura-2016-industrial-cluster-policy-transaction-networks.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add the evaluation of METI's 2001 Industrial Cluster Policy: transaction-network, sales and employment effects, and heterogeneity by main bank."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/okazaki-kiyota-2003-japan-technology-acquisition-management-policy.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add the RIETI review of MITI's item-by-item technology-acquisition screening: the incumbency bias of the benchmarks and the Sony transistor case."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/wang-2015-chinese-developmental-state-1956-twelve-year-science-technology-plan.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add Wang's history of the 1956 twelve-year science and technology plan: contestation, compromise and Cold War influence."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/baez-2026-masullo-riemann-hypothesis.md",
+  "logs": [
+   {
+    "date": "2026-11-23",
+    "kind": "create",
+    "summary": "Add Baez's reading guide to Masullo's Riemann-hypothesis draft: the trace-formula strategy, the objections, and the draft status."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/pacheco-2014-portuguese-footwear-industry-success-story.md",
+  "logs": [
+   {
+    "date": "2026-11-24",
+    "kind": "create",
+    "summary": "Add the Pacheco master's thesis on the Portuguese footwear cluster: upgrade to design and branding, the collective infrastructure, and the success-story question."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/behuria-2020-domestic-political-economy-upgrading-global-value-chains-rwanda-coffee.md",
+  "logs": [
+   {
+    "date": "2026-11-24",
+    "kind": "create",
+    "summary": "Add Behuria on the domestic political economy of GVC upgrading: Rwanda's coffee sector and the political settlement behind the available upgrading pathway."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/stellinga-bulfone-2026-paradigms-instruments-industrial-policy-dutch-growth-fund.md",
+  "logs": [
+   {
+    "date": "2026-11-24",
+    "kind": "create",
+    "summary": "Add Stellinga and Bulfone on paradigms constraining instruments, with the Dutch National Growth Fund as the case."
+   }
+  ]
+ },
+ {
+  "file_path": "books/botero-1589-della-ragion-di-stato.md",
+  "logs": [
+   {
+    "date": "2026-11-25",
+    "kind": "create",
+    "summary": "Add the book note for Botero's Delle cause della grandezza delle citta (1588) and Della ragion di Stato (1589): the publishing history of the two works, the industry-against-nature argument, the raw-material and artisan policy, the population argument, and the diffusion."
+   }
+  ]
+ },
+ {
+  "file_path": "books/colbert-1861-lettres-instructions-memoires.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Add the edition note for Colbert's Lettres, instructions et memoires (Clement, 1861-1873, seven volumes in nine): the edition and its thematic arrangement; the nine-volume table with the Internet Archive identifiers and contents; the fiscal core of vol. 2 pt. 1; what the edition is good for; and the caveats (selection, attribution, scan dates, OCR)."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/espinas-1921-courtecuisse-manufacture-vanrobais.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Add the document note for Espinas's 1921 review of Courtecuisse, La manufacture de draps fins Vanrobais: the Colbertist frame, the October 1665 privilege and its components, the intendant oversight, the renewals to 1784, the 1768 end of the regional monopoly, the 1786 decline, and the caveat that it is a review, not the monograph."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "update",
+    "summary": "Link the Societe d'emulation note in the References."
    }
   ]
  }

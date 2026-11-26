@@ -58,5 +58,5 @@ tags: [note, social, actor, person]
 - https://en.wikipedia.org/wiki/Doctrinaires
 - https://en.wikipedia.org/wiki/July_Monarchy
 - https://en.wikipedia.org/wiki/Guizot_law
-- [¿Fue Latinoamérica Siempre Pobre?](/view.html?p=notes/miscellanea/unclassified/fue-latinoamerica-siempre-pobre.md) — the note that asks what durable wealth is built on
+- [¿Fue Latinoamérica Siempre Pobre?](/view.html?p=notes/social/collective/governance/writing/informe/fue-latinoamerica-siempre-pobre.md) — the note that asks what durable wealth is built on
 - *Encyclopædia Britannica*, 11th ed. (1911), s.v. "Guizot, François Pierre Guillaume".

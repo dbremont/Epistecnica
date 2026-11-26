@@ -57,9 +57,10 @@ Readable secondarily as an `Interaction Unit` (a bounded entity capable of inter
 - [Koinomia](/view.html?p=notes/social/collective/koinomia.md) — the public/commons arrangement this polity is a form of
 - [Polity Atlas](/corpus/notes/social/collective/polity/index.html)
 - [Polity Instance](/view.html?p=notes/social/collective/polity/instance/readme.md)
-- [Collective](/view.html?p=notes/social/collective/collective.md)
+- [Collective](/view.html?p=notes/social/collective/readme.md)
 - [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md)
 - [Sovereignty](/view.html?p=notes/social/property/sovereignty.md) — the property of a polity this note grades as Dependent Standing
 - [Polity](https://en.wikipedia.org/wiki/Polity)
 - [State (polity)](https://en.wikipedia.org/wiki/State_(polity))
-- [Representation Systems](/view.html?p=notes/social/collective/governance/representation-systems.md) — the design space: how many representatives, selected how, at which level
+- [Representation System](/view.html?p=notes/social/collective/governance/representation/system/system.md) — the design space: how many representatives, selected how, at which level
+- [Taleb, N. N. (2019). Principia Politica](/view.html?p=documents/papers/taleb-2019-principia-politica.md) — city-state, federation and scale as complexity problems

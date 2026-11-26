@@ -77,6 +77,52 @@ Two load-bearing caveats.
 
 **The compound is not its members.** Election to membership creates a standing by recognition, but nothing is done by “the society” except through its presidency, directorate, and members in session; rows therefore name roles and capacities, never sitting individuals, so the tree does not go stale with each election.
 
+## Operating Model
+
+> The society ran as a **learned-society promotion architecture**: it elected members, divided them into classes, met, read papers, posed prize questions, published the results and corresponded with other academies. It did not employ researchers, run laboratories or manage a research programme. Its output was the record, the prize and the standing — the research itself happened in the members' own institutions.
+
+### Governance and membership
+
+> The general assembly of members was the sovereign body; the presidency and directorate set the programme and ran the society, supported by a permanent secretary. Members were elected — domestic and foreign — and membership was a recognition conferred by the society, not an office assigned by the state.
+
+The society was divided into **classes**: originally physical, mathematical and historical; the 1791 statutes reform consolidated them into **physical-mathematical** and **national-historical** classes. The classes were the division of labour: they received papers, assessed them and prepared the society's work for publication.
+
+### The meeting and publication cycle
+
+> The recurring cycle was meeting → paper → discussion → publication. The *Abhandlungen* collected the society's papers from the 1770s onward; the *Sitzungsberichte* (1862–1945) recorded the sessions. The correspondence network fed the meetings and carried the society's work to other academies.
+
+### Prize questions and recognition
+
+> The prize question was the society's instrument for directing inquiry. It posed a problem, invited entries, adjudicated them and awarded a prize. The prize conferred standing on the winner and signalled the society's judgement of what mattered — a promotion mechanism, not a research programme.
+
+### Funding and the Crown
+
+> The society was a private body with a royal title. Joseph II permitted the 1784 foundation; Leopold II granted the “Royal” designation in 1790. The sources describe royal favour, private patronage, membership and publication; they do not describe a state research budget. The title was standing and protection, not a delegation of authority.
+
+### What it did not do
+
+> The society did not conduct research as an institution. It had no laboratories, no permanent research staff, no research programme and no grant budget beyond its prizes. Its members researched in universities, observatories, schools and private practice; the society provided the forum, the publication, the prize and the recognition.
+
+That distinction is the note's central one. The **1890 Czech Academy of Sciences and Arts** began funding scholarships and small research units; the **1952 Czechoslovak Academy of Sciences** is the first body in the line that employs researchers and runs institutes. The learned society promotes; the academy performs.
+
+### The model over time
+
+| Period | What changed |
+|---|---|
+| c. 1770 | An informal Prague learned circle around Ignaz von Born; the weekly *Gelehrte Nachrichten* (1771–72) |
+| 1775 | The *Böhmische Gelehrte Privatgesellschaft* and its *Abhandlungen* (1775–84) |
+| 1784 | Joseph II permits the *Böhmische Gesellschaft der Wissenschaften*; fixed statutes and classes |
+| 1790 | Leopold II grants the “Royal” title |
+| 1791 | The statutes reform consolidates the classes into physical-mathematical and national-historical |
+| 1836 | The first jubilee, 14 September |
+| 1862–1945 | The *Sitzungsberichte* record the sessions |
+| 1890 | The Czech Academy of Sciences and Arts is founded as the parallel Czech-language line |
+| 1952 | The society is incorporated into the Czechoslovak Academy of Sciences |
+
+### What the model explains
+
+> The society is the archetype of the **learned-society operating model**: self-governance by elected members, a class structure for evaluation, meetings and correspondence for exchange, publication for circulation, and prizes for direction and recognition. It is a promotion architecture — it makes research visible, comparable and rewarded — and it is not a research-performing organisation. The 1952 academy is a different model: institutes, employees, budgets and programmes. Reading the society through the academy's categories is the category error the note warns against.
+
 ## References
 
 - [Royal Bohemian Society of Sciences](https://en.wikipedia.org/wiki/Royal_Bohemian_Society_of_Sciences)
@@ -84,8 +130,14 @@ Two load-bearing caveats.
 - [Czech Academy of Sciences — InterAcademies](https://www.interacademies.org/organization/czech-academy-sciences)
 - [Pokorná, M. — The Royal Bohemian Society of Learning](https://www.learned.cz/userfiles/pdf/EN-selected-papers/magdalena.pokorna.pdf)
 - [Britannica — Royal Bohemia Society of Sciences](https://www.britannica.com/topic/Royal-Bohemia-Society-of-Sciences)
+- Wikipedia (de) — [Königliche böhmische Gesellschaft der Wissenschaften](https://de.wikipedia.org/wiki/K%C3%B6nigliche_b%C3%B6hmische_Gesellschaft_der_Wissenschaften) — the classes, the 1770 group, the 1775 private society and the 1791 statutes reform.
+- [Sitzungsberichte der königlich böhmischen Gesellschaft der Wissenschaften in Prag](https://www.zobodat.at/publikation_series.php?id=20739) (1862–1945).
+- Petráň, J. (1995). Královská česká společnost nauk. *Vesmír*, 1995/11. [Article](https://www.vesmir.cz/clanek/kralovska-ceska-spolecnost-nauk).
+- Šlechtová, J. (2003). Počátky Učené společnosti a její vztah ke Klementinu. *Bulletin plus*, 3/2003. [Article](http://www.nkp.cz/bp/bp2003_3/14.htm).
+- Grau, C. (1988). *Berühmte Wissenschaftsakademien*. Edition Leipzig.
+- *Die Königl. Böhm. Gesellschaft der Wissenschaften 1784–1884*. Prag, 1884.
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Research Actor](/view.html?p=notes/social/actor/research.md) (the family this society belongs to)
 - [The Royal Society of London for Improving Natural Knowledge](/view.html?p=notes/social/actor/private/research/gbr/the-royal-society-of-london-for-improving-natural-knowledge.md) (sibling learned society)
-- [Collective](/view.html?p=notes/social/collective/collective.md)
+- [Collective](/view.html?p=notes/social/collective/readme.md)
 - [Actor](/view.html?p=notes/social/actor/private-actor.md)

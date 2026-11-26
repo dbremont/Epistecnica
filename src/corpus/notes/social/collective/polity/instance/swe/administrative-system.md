@@ -128,7 +128,8 @@ The Swedish form is the one that makes independence a constitutional fact rather
 
 ## See also
 
-- [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/action/informe/a-report-on-swedish-agency-performance-and-accountability.md) — the audit-scope and self-audit critique of the model.
+- [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-swedish-agency-performance-and-accountability.md) — the audit-scope and self-audit critique of the model.
+- [Axel Oxenstierna](/view.html?p=notes/social/actor/private/persona/axel-gustafsson-oxenstierna.md) — the 17th-century origin of the college machinery, and the 1634 Instrument of Government behind it.
 
 ## References
 
@@ -141,4 +142,4 @@ The Swedish form is the one that makes independence a constitutional fact rather
 - [How state administration works in Sweden](https://www.government.se/government-policy/central-government-administration/how-state-administration-works-in-sweden/) — the appointment of agency heads, and the merit principle stated as policy
 - [Sweden](/view.html?p=notes/social/collective/polity/instance/swe/sweden.md) — the polity whose machinery this is
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — where the Swedish Government Agency is a kind, and the three forms are compared
-- [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md) · [Public Administration](/view.html?p=notes/social/collective/governance/administration.md) — the generic elements this system instantiates
+- [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md) · [Public Administration](/view.html?p=notes/social/collective/governance/system/administration.md) — the generic elements this system instantiates

@@ -720,5 +720,35 @@
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
    }
   ]
+ },
+ {
+  "file_path": "14-04-intermediate-microeconomic-theory/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-25",
+    "kind": "feat",
+    "summary": "Course added from MIT OCW (Fall 2020, Townsend): twenty-one lectures from consumer choice and the firm through Pareto optimality, risk sharing in village economies, contracts and mechanism design, Walrasian equilibrium and trade, welfare theorems, aggregation and identification, to monetary theory and bubbles; the six set texts and the corpus links to the mechanism-design and tax-increment notes."
+   }
+  ]
+ },
+ {
+  "file_path": "14-12-economic-applications-of-game-theory/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-25",
+    "kind": "feat",
+    "summary": "Course added from MIT OCW (Fall 2025, Ball): twenty-five lectures from individual decision-making and the representation of games through Nash equilibrium, repeated games and the folk theorem, Bayesian games, auctions and revenue equivalence, perfect Bayesian equilibrium, signaling, cheap talk and common knowledge; linked to the mechanism-design and tax-increment notes."
+   }
+  ]
+ },
+ {
+  "file_path": "2-997-decision-making-in-large-scale-systems/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-25",
+    "kind": "feat",
+    "summary": "Course added from MIT OCW (Spring 2004, Pucci de Farias): twenty-four lectures on large-scale dynamic programming - MDPs, value and policy iteration, average-cost problems, queueing networks, Q-learning and stochastic approximations, value function approximation, approximate linear programming, factored MDPs, policy search, POMDPs and PEGASUS - with the Bertsekas and Bertsekas-Tsitsiklis texts and the per-lecture papers."
+   }
+  ]
  }
 ]

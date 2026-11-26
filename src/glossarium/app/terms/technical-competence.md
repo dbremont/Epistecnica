@@ -18,5 +18,5 @@ Competence is the capacity to do a class of technical work, including judging wh
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Skill](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/skill.md)
+- [Skill](/view.html?p=notes/nature/life/organism/human/cognitive/skill.md)
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md)

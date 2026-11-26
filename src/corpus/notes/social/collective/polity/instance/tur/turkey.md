@@ -6,34 +6,114 @@ tags: [note, social]
 
 [https://www.imf.org/external/datamapper/profile/TUR](https://www.imf.org/external/datamapper/profile/TUR)
 
-## R&D Actors
+## Overview
 
-> Here is a table summarizing key **R&D** actors in **Turkey**, including their types, roles, parent organizations, and **foundation years**:
-> 
+**What is this collective?** The profile records Turkey as a polity; the table gives the identity entry that the sections below expand.
 
-| **R&D Actor** | **Type** | **Foundation Year** | **Role/Function** | **Parent Organization** |
-| --- | --- | --- | --- | --- |
-| **The Scientific and Technological Research Council of Turkey (TÜBİTAK)** | Research Council | 1963 | Coordinates and supports scientific research and development | Ministry of Industry and Technology |
-| **Turkish Academy of Sciences (TÜBA)** | Academy | 1993 | Promotes scientific excellence and advises on science policy | Government of Turkey |
-| **Marmara Research Center (MAM)** | Research Institute | 1972 | Conducts multidisciplinary applied research | TÜBİTAK |
-| **ASELSAN** | Defense and Electronics | 1975 | Develops advanced defense and electronic systems | Turkish Armed Forces Foundation |
-| **HAVELSAN** | Defense and IT | 1982 | Provides software and IT solutions for defense and security | Turkish Armed Forces Foundation |
-| **TAI (Turkish Aerospace Industries)** | Aerospace | 1973 | Engages in aerospace design, development, and manufacturing | Government of Turkey |
-| **ROKETSAN** | Defense | 1988 | Develops missile and rocket systems | Turkish Armed Forces Foundation |
-| **TÜSSİDE (Turkish Institute of Management Sciences)** | Research Institute | 1987 | Focuses on management and policy research | TÜBİTAK |
-| **Istanbul Technical University (ITU)** | Academic Institution | 1773 | Conducts multidisciplinary research in engineering and technology | Ministry of National Education |
-| **Middle East Technical University (METU)** | Academic Institution | 1956 | Conducts multidisciplinary research across various fields | Ministry of National Education |
-| **Boğaziçi University** | Academic Institution | 1863 | Conducts research across various scientific disciplines | Ministry of National Education |
-| **Koç University** | Academic Institution | 1993 | Conducts research in science, engineering, and social sciences | Vehbi Koç Foundation |
-| **Sabancı University** | Academic Institution | 1996 | Focuses on interdisciplinary research and innovation | Sabancı Foundation |
-| **TÜRKTRAKTOR** | Automotive and Machinery | 1954 | Develops agricultural machinery and vehicles | Koç Holding |
-| **Ford Otosan** | Automotive | 1959 | Engages in automotive research and development | Koç Holding, Ford Motor Company |
-| **Arçelik** | Consumer Electronics | 1955 | Conducts research in consumer electronics and appliances | Koç Holding |
+| Element | Type | Description |
+| --- | --- | --- |
+| Turkey | Polity | Collective under study. |
 
-## Industries
+## Collective Agency Overview
 
-> Here is a table summarizing the main industries in Turkey, including their key characteristics and contributions to the economy:
-> 
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 16 elements — The Scientific and Technological Research Council of Turkey (TÜBİTAK), Turkish Academy of Sciences (TÜBA), Marmara Research Center (MAM), ASELSAN, HAVELSAN, and 11 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| The Scientific and Technological Research Council of Turkey (TÜBİTAK) | Research Council | Type: Research Council; Founded: 1963; Role: Coordinates and supports scientific research and development; Parent: Ministry of Industry and Technology |
+| Turkish Academy of Sciences (TÜBA) | Academy | Type: Academy; Founded: 1993; Role: Promotes scientific excellence and advises on science policy; Parent: Government of Turkey |
+| Marmara Research Center (MAM) | Research Institute | Type: Research Institute; Founded: 1972; Role: Conducts multidisciplinary applied research; Parent: TÜBİTAK |
+| ASELSAN | Defense and Electronics | Type: Defense and Electronics; Founded: 1975; Role: Develops advanced defense and electronic systems; Parent: Turkish Armed Forces Foundation |
+| HAVELSAN | Defense and IT | Type: Defense and IT; Founded: 1982; Role: Provides software and IT solutions for defense and security; Parent: Turkish Armed Forces Foundation |
+| TAI (Turkish Aerospace Industries) | Aerospace | Type: Aerospace; Founded: 1973; Role: Engages in aerospace design, development, and manufacturing; Parent: Government of Turkey |
+| ROKETSAN | Defense | Type: Defense; Founded: 1988; Role: Develops missile and rocket systems; Parent: Turkish Armed Forces Foundation |
+| TÜSSİDE (Turkish Institute of Management Sciences) | Research Institute | Type: Research Institute; Founded: 1987; Role: Focuses on management and policy research; Parent: TÜBİTAK |
+| Istanbul Technical University (ITU) | Academic Institution | Type: Academic Institution; Founded: 1773; Role: Conducts multidisciplinary research in engineering and technology; Parent: Ministry of National Education |
+| Middle East Technical University (METU) | Academic Institution | Type: Academic Institution; Founded: 1956; Role: Conducts multidisciplinary research across various fields; Parent: Ministry of National Education |
+| Boğaziçi University | Academic Institution | Type: Academic Institution; Founded: 1863; Role: Conducts research across various scientific disciplines; Parent: Ministry of National Education |
+| Koç University | Academic Institution | Type: Academic Institution; Founded: 1993; Role: Conducts research in science, engineering, and social sciences; Parent: Vehbi Koç Foundation |
+| Sabancı University | Academic Institution | Type: Academic Institution; Founded: 1996; Role: Focuses on interdisciplinary research and innovation; Parent: Sabancı Foundation |
+| TÜRKTRAKTOR | Automotive and Machinery | Type: Automotive and Machinery; Founded: 1954; Role: Develops agricultural machinery and vehicles; Parent: Koç Holding |
+| Ford Otosan | Automotive | Type: Automotive; Founded: 1959; Role: Engages in automotive research and development; Parent: Koç Holding, Ford Motor Company |
+| Arçelik | Consumer Electronics | Type: Consumer Electronics; Founded: 1955; Role: Conducts research in consumer electronics and appliances; Parent: Koç Holding |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Industries
 
 | Industry | Key Characteristics | Contribution to Economy |
 | --- | --- | --- |

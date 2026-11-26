@@ -4,11 +4,149 @@ tags: [note, social]
 
 # South Korea
 
-> …
+> This profile records South Korea as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
 
-Here is a table summarizing the key periods and events in South Korea's economic history:
+**What is this collective?** The profile records South Korea as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| South Korea | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Bank of Korea (BOK), Economic Planning Board (EPB), Korea Development Bank (KDB), Korea Trade-Investment Promotion Agency (KOTRA), Ministry of Trade, Industry and Energy (MOTIE), and 8 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Bank of Korea (BOK) | Bank | Role: Central bank responsible for monetary policy and financial stability; Impact and Notes: Key institution in South Korea's economic development and stability | Establishment Year: 1950 |
+| Economic Planning Board (EPB) | Public Agency | Role: Formulated economic plans and policies, coordinated economic development; Impact and Notes: Played a crucial role in South Korea's rapid industrialization and economic growth | Establishment Year: 1961; Defunct Year: 1994 |
+| Korea Development Bank (KDB) | Bank | Role: Provided long-term financing for industrial projects and economic development; Impact and Notes: Supported major industrial projects, contributing to South Korea's economic transformation | Establishment Year: 1954 |
+| Korea Trade-Investment Promotion Agency (KOTRA) | Public Agency | Role: Promotes trade and investment, supports Korean companies in international markets; Impact and Notes: Enhances South Korea's global trade and investment presence | Establishment Year: 1962 |
+| Ministry of Trade, Industry and Energy (MOTIE) | Ministry | Role: Oversees trade, industry, and energy policies; Impact and Notes: Key player in formulating policies for industrial and energy sectors | Establishment Year: 1948 |
+| Ministry of Economy and Finance (MOEF) | Ministry | Role: Manages economic policy, budget, and public finance; Impact and Notes: Central to South Korea's economic policy and fiscal management | Establishment Year: 1948 |
+| Financial Supervisory Service (FSS) | Public Agency | Role: Regulates and supervises financial institutions; Impact and Notes: Ensures the stability and integrity of the financial system | Establishment Year: 1999 |
+| Korea Export-Import Bank (KEXIM) | Bank | Role: Provides export credit and financing for international economic cooperation; Impact and Notes: Supports South Korean exporters and facilitates international economic activities | Establishment Year: 1976 |
+| Small and Medium Business Administration (SMBA) | Public Agency | Role: Supported SMEs with policies and programs; Impact and Notes: Merged into the Ministry of SMEs and Startups in 2017, focusing on supporting small businesses and startups | Establishment Year: 1996; Defunct Year: 2017 |
+| Ministry of SMEs and Startups (MSS) | Ministry | Role: Supports small and medium enterprises and startups; Impact and Notes: Focuses on innovation, growth, and support for SMEs and startups | Establishment Year: 2017 |
+| Industrial Bank of Korea (IBK) | Bank | Role: Provides financial services to small and medium-sized enterprises (SMEs); Impact and Notes: Key financial institution supporting the growth and development of SMEs | Establishment Year: 1961 |
+| Korea Credit Guarantee Fund (KODIT) | Public Agency | Role: Provides credit guarantees to SMEs and entrepreneurs; Impact and Notes: Enhances access to finance for SMEs and startups, supporting economic diversity | Establishment Year: 1976 |
+| Korea Technology Finance Corporation (KOTEC) | Public Agency | Role: Supports technological innovation through financial services and guarantees; Impact and Notes: Promotes technological innovation and supports startups with financial services | Establishment Year: 1989 |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 12 elements — Manufacturing, Information and Communication Technology (ICT), Automotive, Shipbuilding, Finance and Insurance, and 7 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Manufacturing | Industry | Key Characteristics: High-tech manufacturing, electronics, automobiles, shipbuilding, and petrochemicals; Contribution to GDP: Significant (~25%); Notable Aspects: Home to global companies like Samsung, Hyundai, and LG; major exporter of electronics and vehicles |
+| Information and Communication Technology (ICT) | Industry | Key Characteristics: Development of software, hardware, telecommunications, and semiconductors; Contribution to GDP: Significant (~11%); Notable Aspects: Leader in 5G technology, strong presence in semiconductor manufacturing |
+| Automotive | Industry | Key Characteristics: Production of cars, auto parts, and related technologies; Contribution to GDP: Moderate (~6%); Notable Aspects: Major global players like Hyundai Motor Group and Kia Motors |
+| Shipbuilding | Industry | Key Characteristics: Construction of ships, offshore structures, and related equipment; Contribution to GDP: Moderate (~3%); Notable Aspects: One of the world's largest shipbuilding industries, with key players like Hyundai Heavy Industries |
+| Finance and Insurance | Industry | Key Characteristics: Banking, insurance, and financial services; Contribution to GDP: Moderate (~8%); Notable Aspects: Robust financial sector with major institutions like Kookmin Bank and Samsung Life Insurance |
+| Chemicals and Petrochemicals | Industry | Key Characteristics: Production of chemicals, petrochemicals, and refined petroleum products; Contribution to GDP: Moderate (~5%); Notable Aspects: Significant exporter, with companies like LG Chem and SK Innovation leading the sector |
+| Tourism | Industry | Key Characteristics: Hospitality, travel services, cultural and heritage tourism; Contribution to GDP: Moderate (~5%); Notable Aspects: Popular destinations include Seoul, Jeju Island, and historical sites like Gyeongju |
+| Construction and Real Estate | Industry | Key Characteristics: Infrastructure development, residential and commercial construction; Contribution to GDP: Moderate (~5%); Notable Aspects: Large-scale urban development projects and infrastructure investments |
+| Agriculture and Fisheries | Industry | Key Characteristics: Production of rice, vegetables, fruits, livestock, and seafood; Contribution to GDP: Small (~2%); Notable Aspects: Focus on high-quality production, advanced aquaculture techniques |
+| Retail and Wholesale Trade | Industry | Key Characteristics: Domestic and international trade of consumer goods; Contribution to GDP: Moderate (~10%); Notable Aspects: Major retail companies like Lotte, Shinsegae, and e-commerce platforms like Coupang |
+| Biotechnology and Pharmaceuticals | Industry | Key Characteristics: Research and development of medical devices, pharmaceuticals, and biotechnologies; Contribution to GDP: Growing (~2%); Notable Aspects: Increasing investment in biotech research, home to companies like Celltrion and Samsung Biologics |
+| Energy | Industry | Key Characteristics: Production and distribution of energy, including renewable energy sources; Contribution to GDP: Growing (~3%); Notable Aspects: Emphasis on renewable energy, with significant investments in solar and wind power |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Korea Institute of Science and Technology Information (KISTI), Korea Institute of Science and Technology (KIST), Korea Research Institute of Standards and Science (KRISS), Korea Institute of Energy Research (KIER), Electronics and Telecommunications Research Institute (ETRI), and 13 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Korea Institute of Science and Technology Information (KISTI) | Research Institute | Establishment Year: 1962; Role: Provides science and technology information services; Notable Contributions and Impact: Supports R&D with extensive data and information services |
+| Korea Institute of Science and Technology (KIST) | Research Institute | Establishment Year: 1966; Role: Government-funded research institute conducting multidisciplinary research; Notable Contributions and Impact: Played a key role in advancing Korea’s technology capabilities and industrial competitiveness |
+| Korea Research Institute of Standards and Science (KRISS) | Research Institute | Establishment Year: 1975; Role: National standards and metrology institute; Notable Contributions and Impact: Ensured high standards and precision in scientific research and industrial applications |
+| Korea Institute of Energy Research (KIER) | Research Institute | Establishment Year: 1977; Role: Research institute specializing in energy technologies; Notable Contributions and Impact: Advances in renewable energy, energy efficiency, and sustainable energy solutions |
+| Electronics and Telecommunications Research Institute (ETRI) | Research Institute | Establishment Year: 1976; Role: National research institute specializing in ICT; Notable Contributions and Impact: Pioneered advancements in telecommunications, contributing to South Korea’s leadership in the ICT sector |
+| Korea Institute of Ocean Science and Technology (KIOST) | Research Institute | Establishment Year: 1973; Role: Conducts oceanographic and marine science research; Notable Contributions and Impact: Contributions to marine science, oceanography, and sustainable marine resource management |
+| Korea Institute of Machinery and Materials (KIMM) | Research Institute | Establishment Year: 1976; Role: Research institute focused on mechanical engineering and materials science; Notable Contributions and Impact: Developments in mechanical systems, materials, and manufacturing technologies |
+| Korea Institute of Civil Engineering and Building Technology (KICT) | Research Institute | Establishment Year: 1983; Role: Focuses on civil engineering and construction research; Notable Contributions and Impact: Innovations in infrastructure development, construction technologies, and urban planning |
+| Korea Research Institute of Bioscience and Biotechnology (KRIBB) | Research Institute | Establishment Year: 1985; Role: Focuses on bioscience and biotechnology research; Notable Contributions and Impact: Significant contributions to biotechnology, genetics, and life sciences |
+| Korea Advanced Institute of Science and Technology (KAIST) | Research Institute | Establishment Year: 1971; Role: Leading research university focused on science and technology; Notable Contributions and Impact: Significant contributions to scientific research and innovation, producing numerous leading researchers and engineers |
+| Pohang University of Science and Technology (POSTECH) | University | Establishment Year: 1986; Role: Research-focused university emphasizing science and engineering; Notable Contributions and Impact: Known for high-quality research output and collaboration with industry |
+| Korea Basic Science Institute (KBSI) | Research Institute | Establishment Year: 1988; Role: Supports basic science research across various disciplines; Notable Contributions and Impact: Provides state-of-the-art research facilities and technical support for basic scientific research |
+| Korea Polar Research Institute (KOPRI) | Research Institute | Establishment Year: 1987; Role: Conducts polar research and expeditions; Notable Contributions and Impact: Advances in polar science, climate research, and international collaboration on polar issues |
+| Korea Aerospace Research Institute (KARI) | Research Institute | Establishment Year: 1989; Role: National aerospace research organization; Notable Contributions and Impact: Key developments in aerospace technology, including satellite and space exploration programs |
+| Korea Institute of Industrial Technology (KITECH) | Research Institute | Establishment Year: 1989; Role: Applied research institute supporting industrial technology development; Notable Contributions and Impact: Supports small and medium enterprises (SMEs) with technological solutions and innovations |
+| Korea Technology Finance Corporation (KOTEC) | Research Institute | Establishment Year: 1989; Role: Supports technological innovation through financial services and guarantees; Notable Contributions and Impact: Promotes technological innovation and supports startups with financial services |
+| Korea Institute of Nuclear Safety (KINS) | Research Institute | Establishment Year: 1981; Role: Ensures safety in nuclear energy and technology; Notable Contributions and Impact: Developments in nuclear safety standards and regulatory frameworks |
+| Korea Institute of Energy Technology Evaluation and Planning (KETEP) | Research Institute | Establishment Year: 2009; Role: Supports energy technology R&D and policy planning; Notable Contributions and Impact: Promotes innovation in energy technologies and strategic planning for national energy policies |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 9 elements — Colonial Industrialization, Reconstruction and Foreign Aid, Five-Year Economic Plans, Heavy and Chemical Industry (HCI) Drive, Economic Liberalization, and 4 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Colonial Industrialization | Policy | Period: **Japanese Occupation (1910-1945)**; Implementation Year: 1910-1945; Key Aspects: Development of infrastructure and industries primarily to serve Japanese interests; Impact and Notes: Laid the groundwork for industrial infrastructure, but primarily benefited the Japanese economy |
+| Reconstruction and Foreign Aid | Policy | Period: **Post-Korean War (1950s-1960s)**; Implementation Year: 1950s-1960s; Key Aspects: Focused on rebuilding infrastructure with significant foreign aid, especially from the U.S.; Impact and Notes: Rebuilt war-torn economy and infrastructure, laid the foundation for future industrial growth |
+| Five-Year Economic Plans | Plan | Period: **1960s-1970s**; Implementation Year: 1962-1979; Key Aspects: Series of plans aimed at rapid industrialization, export-oriented growth, and diversification; Impact and Notes: Rapid industrial growth, establishment of key industries such as steel, shipbuilding, and petrochemicals |
+| Heavy and Chemical Industry (HCI) Drive | Policy | Period: **1970s**; Implementation Year: 1973-1979; Key Aspects: Government initiative to develop heavy and chemical industries; Impact and Notes: Significant industrial growth, increased self-sufficiency, and global competitiveness in heavy industries |
+| Economic Liberalization | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduction of government intervention, promotion of market-oriented reforms; Impact and Notes: Enhanced economic efficiency, increased foreign investment, and diversification of the economy |
+| Technology Development Plans | Plan | Period: **1980s-1990s**; Implementation Year: 1982-1991; Key Aspects: Focus on developing high-tech industries and enhancing R&D capabilities; Impact and Notes: Growth in high-tech sectors, establishment of global companies like Samsung and LG |
+| Financial Crisis and Reforms | Policy | Period: **1997**; Implementation Year: 1997; Key Aspects: Response to Asian Financial Crisis, major economic and financial reforms; Impact and Notes: Restructuring of chaebols, financial sector reforms, and economic recovery |
+| Knowledge Economy and Innovation | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Emphasis on IT, innovation, and high-tech industries; Impact and Notes: Became a global leader in technology and innovation, significant growth in the ICT sector |
+| Sustainable Development and Green Growth | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Focus on sustainability, renewable energy, and green technologies; Impact and Notes: Leadership in green technologies, sustainable development practices, and reduced carbon footprint |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | Period | Key Events/Policies | Description | Impact and Notes |
 | --- | --- | --- | --- |
@@ -21,7 +159,7 @@ Here is a table summarizing the key periods and events in South Korea's economic
 | **2000s** | **Information Technology and Innovation** | Focus on IT, innovation, and high-tech industries | Became a global leader in technology and innovation, significant growth in the ICT sector |
 | **2010s-Present** | **Sustainable Growth and Globalization** | Emphasis on sustainable development, green technology, and further globalization | Continued economic growth, leadership in green technologies, and strong global economic presence |
 
-## Actors
+### Actors
 
 > The industrial-policy institutions, and what each offers to an investigation of Korean industrial policy: the ministry that sets direction, the research institutes that analyse and evaluate, and the development bank that finances.
 
@@ -37,93 +175,7 @@ Here is a table summarizing the key periods and events in South Korea's economic
 
 > MOTIR is recorded here under that name, and the statecraft table below carries the ministry as MOTIE; the two designations are kept as found and should be reconciled to the current official name before the note is used as a source.
 
-## Economic Statecraft Institutions
-
-> Here is a table summarizing key economic statecraft institutions in South Korea from 1900 onwards, including their establishment and defunct dates:
-> 
-
-| Institution | Establishment Year | Defunct Year | Role/Function | Impact and Notes |
-| --- | --- | --- | --- | --- |
-| **Bank of Korea (BOK)** | 1950 | N/A | Central bank responsible for monetary policy and financial stability | Key institution in South Korea's economic development and stability |
-| **Economic Planning Board (EPB)** | 1961 | 1994 | Formulated economic plans and policies, coordinated economic development | Played a crucial role in South Korea's rapid industrialization and economic growth |
-| **Korea Development Bank (KDB)** | 1954 | N/A | Provided long-term financing for industrial projects and economic development | Supported major industrial projects, contributing to South Korea's economic transformation |
-| **Korea Trade-Investment Promotion Agency (KOTRA)** | 1962 | N/A | Promotes trade and investment, supports Korean companies in international markets | Enhances South Korea's global trade and investment presence |
-| **Ministry of Trade, Industry and Energy (MOTIE)** | 1948 | N/A | Oversees trade, industry, and energy policies | Key player in formulating policies for industrial and energy sectors |
-| **Ministry of Economy and Finance (MOEF)** | 1948 | N/A | Manages economic policy, budget, and public finance | Central to South Korea's economic policy and fiscal management |
-| **Financial Supervisory Service (FSS)** | 1999 | N/A | Regulates and supervises financial institutions | Ensures the stability and integrity of the financial system |
-| **Korea Export-Import Bank (KEXIM)** | 1976 | N/A | Provides export credit and financing for international economic cooperation | Supports South Korean exporters and facilitates international economic activities |
-| **Small and Medium Business Administration (SMBA)** | 1996 | 2017 | Supported SMEs with policies and programs | Merged into the Ministry of SMEs and Startups in 2017, focusing on supporting small businesses and startups |
-| **Ministry of SMEs and Startups (MSS)** | 2017 | N/A | Supports small and medium enterprises and startups | Focuses on innovation, growth, and support for SMEs and startups |
-| **Industrial Bank of Korea (IBK)** | 1961 | N/A | Provides financial services to small and medium-sized enterprises (SMEs) | Key financial institution supporting the growth and development of SMEs |
-| **Korea Credit Guarantee Fund (KODIT)** | 1976 | N/A | Provides credit guarantees to SMEs and entrepreneurs | Enhances access to finance for SMEs and startups, supporting economic diversity |
-| **Korea Technology Finance Corporation (KOTEC)** | 1989 | N/A | Supports technological innovation through financial services and guarantees | Promotes technological innovation and supports startups with financial services |
-
-## R&D Actors
-
-Here is a table of key R&D actors in South Korea, ordered by their establishment year, including their roles, contributions, and defunct years (if applicable):
-
-| Institution | Establishment Year | Defunct Year | Role/Function | Notable Contributions and Impact |
-| --- | --- | --- | --- | --- |
-| **Korea Institute of Science and Technology Information (KISTI)** | 1962 | N/A | Provides science and technology information services | Supports R&D with extensive data and information services |
-| **Korea Institute of Science and Technology (KIST)** | 1966 | N/A | Government-funded research institute conducting multidisciplinary research | Played a key role in advancing Korea’s technology capabilities and industrial competitiveness |
-| **Korea Research Institute of Standards and Science (KRISS)** | 1975 | N/A | National standards and metrology institute | Ensured high standards and precision in scientific research and industrial applications |
-| **Korea Institute of Energy Research (KIER)** | 1977 | N/A | Research institute specializing in energy technologies | Advances in renewable energy, energy efficiency, and sustainable energy solutions |
-| **Electronics and Telecommunications Research Institute (ETRI)** | 1976 | N/A | National research institute specializing in ICT | Pioneered advancements in telecommunications, contributing to South Korea’s leadership in the ICT sector |
-| **Korea Institute of Ocean Science and Technology (KIOST)** | 1973 | N/A | Conducts oceanographic and marine science research | Contributions to marine science, oceanography, and sustainable marine resource management |
-| **Korea Institute of Machinery and Materials (KIMM)** | 1976 | N/A | Research institute focused on mechanical engineering and materials science | Developments in mechanical systems, materials, and manufacturing technologies |
-| **Korea Institute of Civil Engineering and Building Technology (KICT)** | 1983 | N/A | Focuses on civil engineering and construction research | Innovations in infrastructure development, construction technologies, and urban planning |
-| **Korea Research Institute of Bioscience and Biotechnology (KRIBB)** | 1985 | N/A | Focuses on bioscience and biotechnology research | Significant contributions to biotechnology, genetics, and life sciences |
-| **Korea Advanced Institute of Science and Technology (KAIST)** | 1971 | N/A | Leading research university focused on science and technology | Significant contributions to scientific research and innovation, producing numerous leading researchers and engineers |
-| **Pohang University of Science and Technology (POSTECH)** | 1986 | N/A | Research-focused university emphasizing science and engineering | Known for high-quality research output and collaboration with industry |
-| **Korea Basic Science Institute (KBSI)** | 1988 | N/A | Supports basic science research across various disciplines | Provides state-of-the-art research facilities and technical support for basic scientific research |
-| **Korea Polar Research Institute (KOPRI)** | 1987 | N/A | Conducts polar research and expeditions | Advances in polar science, climate research, and international collaboration on polar issues |
-| **Korea Aerospace Research Institute (KARI)** | 1989 | N/A | National aerospace research organization | Key developments in aerospace technology, including satellite and space exploration programs |
-| **Korea Institute of Industrial Technology (KITECH)** | 1989 | N/A | Applied research institute supporting industrial technology development | Supports small and medium enterprises (SMEs) with technological solutions and innovations |
-| **Korea Technology Finance Corporation (KOTEC)** | 1989 | N/A | Supports technological innovation through financial services and guarantees | Promotes technological innovation and supports startups with financial services |
-| **Korea Institute of Nuclear Safety (KINS)** | 1981 | N/A | Ensures safety in nuclear energy and technology | Developments in nuclear safety standards and regulatory frameworks |
-| **Korea Institute of Energy Technology Evaluation and Planning (KETEP)** | 2009 | N/A | Supports energy technology R&D and policy planning | Promotes innovation in energy technologies and strategic planning for national energy policies |
-
-## Industrial Policy
-
-> Here is a table summarizing key industrial policies in South Korea since 1900, including their implementation years, key aspects, and impacts:
-> 
-
-| Period | Policy/Initiative | Implementation Year | Key Aspects | Impact and Notes |
-| --- | --- | --- | --- | --- |
-| **Japanese Occupation (1910-1945)** | **Colonial Industrialization** | 1910-1945 | Development of infrastructure and industries primarily to serve Japanese interests | Laid the groundwork for industrial infrastructure, but primarily benefited the Japanese economy |
-| **Post-Korean War (1950s-1960s)** | **Reconstruction and Foreign Aid** | 1950s-1960s | Focused on rebuilding infrastructure with significant foreign aid, especially from the U.S. | Rebuilt war-torn economy and infrastructure, laid the foundation for future industrial growth |
-| **1960s-1970s** | **Five-Year Economic Plans** | 1962-1979 | Series of plans aimed at rapid industrialization, export-oriented growth, and diversification | Rapid industrial growth, establishment of key industries such as steel, shipbuilding, and petrochemicals |
-| **1970s** | **Heavy and Chemical Industry (HCI) Drive** | 1973-1979 | Government initiative to develop heavy and chemical industries | Significant industrial growth, increased self-sufficiency, and global competitiveness in heavy industries |
-| **1980s** | **Economic Liberalization** | 1980s | Reduction of government intervention, promotion of market-oriented reforms | Enhanced economic efficiency, increased foreign investment, and diversification of the economy |
-| **1980s-1990s** | **Technology Development Plans** | 1982-1991 | Focus on developing high-tech industries and enhancing R&D capabilities | Growth in high-tech sectors, establishment of global companies like Samsung and LG |
-| **1997** | **Financial Crisis and Reforms** | 1997 | Response to Asian Financial Crisis, major economic and financial reforms | Restructuring of chaebols, financial sector reforms, and economic recovery |
-| **2000s** | **Knowledge Economy and Innovation** | 2000s | Emphasis on IT, innovation, and high-tech industries | Became a global leader in technology and innovation, significant growth in the ICT sector |
-| **2010s-Present** | **Sustainable Development and Green Growth** | 2010s-Present | Focus on sustainability, renewable energy, and green technologies | Leadership in green technologies, sustainable development practices, and reduced carbon footprint |
-
-## Economic Sectors
-
-> Here is a table summarizing key economic sectors in South Korea, including their characteristics and contributions to the economy:
-> 
-
-| Economic Sector | Key Characteristics | Contribution to GDP | Notable Aspects |
-| --- | --- | --- | --- |
-| **Manufacturing** | High-tech manufacturing, electronics, automobiles, shipbuilding, and petrochemicals | Significant (~25%) | Home to global companies like Samsung, Hyundai, and LG; major exporter of electronics and vehicles |
-| **Information and Communication Technology (ICT)** | Development of software, hardware, telecommunications, and semiconductors | Significant (~11%) | Leader in 5G technology, strong presence in semiconductor manufacturing |
-| **Automotive** | Production of cars, auto parts, and related technologies | Moderate (~6%) | Major global players like Hyundai Motor Group and Kia Motors |
-| **Shipbuilding** | Construction of ships, offshore structures, and related equipment | Moderate (~3%) | One of the world's largest shipbuilding industries, with key players like Hyundai Heavy Industries |
-| **Finance and Insurance** | Banking, insurance, and financial services | Moderate (~8%) | Robust financial sector with major institutions like Kookmin Bank and Samsung Life Insurance |
-| **Chemicals and Petrochemicals** | Production of chemicals, petrochemicals, and refined petroleum products | Moderate (~5%) | Significant exporter, with companies like LG Chem and SK Innovation leading the sector |
-| **Tourism** | Hospitality, travel services, cultural and heritage tourism | Moderate (~5%) | Popular destinations include Seoul, Jeju Island, and historical sites like Gyeongju |
-| **Construction and Real Estate** | Infrastructure development, residential and commercial construction | Moderate (~5%) | Large-scale urban development projects and infrastructure investments |
-| **Agriculture and Fisheries** | Production of rice, vegetables, fruits, livestock, and seafood | Small (~2%) | Focus on high-quality production, advanced aquaculture techniques |
-| **Retail and Wholesale Trade** | Domestic and international trade of consumer goods | Moderate (~10%) | Major retail companies like Lotte, Shinsegae, and e-commerce platforms like Coupang |
-| **Biotechnology and Pharmaceuticals** | Research and development of medical devices, pharmaceuticals, and biotechnologies | Growing (~2%) | Increasing investment in biotech research, home to companies like Celltrion and Samsung Biologics |
-| **Energy** | Production and distribution of energy, including renewable energy sources | Growing (~3%) | Emphasis on renewable energy, with significant investments in solar and wind power |
-
-## Economic Statesman
-
-> Here's a table summarizing key economic statesmen in South Korea, including their roles, contributions, and impacts on economic statecraft:
-> 
+### Economic Statesman
 
 | Period | Statesman | Role/Position | Key Contributions and Policies | Impact and Notes |
 | --- | --- | --- | --- | --- |

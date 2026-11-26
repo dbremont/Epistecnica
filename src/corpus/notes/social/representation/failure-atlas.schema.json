@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://naturgnosis.org/schemas/failure-atlas.schema.json",
+  "title": "Atlas of Failure Action",
+  "description": "A sourced catalogue of failed or underperforming policies, programs, initiatives, firms and projects, structured by failure mode and linked to the Atlas of Collective Action.",
+  "type": "object",
+  "properties": {
+    "meta": { "$ref": "#/$defs/meta" },
+    "types": { "type": "array", "items": { "$ref": "#/$defs/type" } },
+    "modes": { "type": "array", "items": { "$ref": "#/$defs/mode" } },
+    "cases": { "type": "array", "items": { "$ref": "#/$defs/case" } },
+    "references": { "type": "array", "items": { "$ref": "#/$defs/reference" } }
+  },
+  "required": ["meta", "types", "modes", "cases", "references"],
+  "additionalProperties": false,
+  "$defs": {
+    "meta": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "version": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["title", "description", "version"],
+      "additionalProperties": false
+    },
+    "type": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "definition": { "type": "string" }
+      },
+      "required": ["id", "name", "definition"],
+      "additionalProperties": false
+    },
+    "mode": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "definition": { "type": "string" },
+        "warningSigns": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "name", "definition", "warningSigns"],
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "type": {
+          "type": "string",
+          "enum": ["policy", "program", "initiative", "firm", "project", "institution", "law", "fund", "zone", "mission", "partnership", "instrument"]
+        },
+        "country": { "type": "string" },
+        "region": { "type": "string" },
+        "period": { "type": "string" },
+        "outcome": { "type": "string", "enum": ["failure", "partial", "mixed"] },
+        "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+        "instrumentIds": { "type": "array", "items": { "type": "number" } },
+        "problemIds": { "type": "array", "items": { "type": "number" } },
+        "modes": { "type": "array", "items": { "type": "string" } },
+        "summary": { "type": "string" },
+        "whatHappened": { "type": "string" },
+        "whyItFailed": { "type": "array", "items": { "type": "string" } },
+        "warningSigns": { "type": "array", "items": { "type": "string" } },
+        "lessons": { "type": "array", "items": { "type": "string" } },
+        "debate": { "type": "string" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/reference" } }
+      },
+      "required": ["id", "name", "type", "country", "period", "outcome", "confidence", "instrumentIds", "problemIds", "modes", "summary", "whatHappened", "whyItFailed", "warningSigns", "lessons", "sources"],
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "url": { "type": "string" }
+      },
+      "required": ["label"],
+      "additionalProperties": false
+    }
+  }
+}

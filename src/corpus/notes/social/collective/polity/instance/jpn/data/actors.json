@@ -1,12 +1,12 @@
 {
   "metadata": {
     "source": "Naturgnosis editorial corpus (hand-authored)",
-    "lastUpdated": "2026-11-19",
-    "description": "Representative dataset of Japanese actors (organizations and institutions) since 1600.",
+    "lastUpdated": "2026-11-23",
+    "description": "Representative dataset of Japanese actors (organizations, institutions and officials) since 1600.",
     "country": "Japan",
     "region": "East Asia",
     "flag": "🇯🇵",
-    "introduction": "A granular representation of the evolution of key actors within the social region of Japan. This dataset traces the formation, transformation, and significant milestones of shogunal, developmental, and postwar entities, from zaibatsu to keiretsu networks and robotics leaders.",
+    "introduction": "A granular representation of the evolution of key actors within the social region of Japan. This dataset traces the formation, transformation, and significant milestones of shogunal, developmental, and postwar entities, from zaibatsu to keiretsu networks and robotics leaders, and the officials who steered them.",
     "evidenceConfidence": "Medium",
     "peerReview": "None"
   },
@@ -1013,6 +1013,56 @@
           "date": "1989-11-21",
           "category": "birth",
           "description": "Rengo confederation formed"
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "name": "Shigeru Sahashi",
+      "type": "public",
+      "role": "Bureaucrat; MITI vice-minister",
+      "regionOfActivity": "Tokyo",
+      "description": "Trade-ministry official (佐橋滋, 1913–1993), leader of MITI's nationalist faction: adapted the French économie concertée and drafted the failed 1962 Tokoshin Hō for statutory control over industrial investment.",
+      "events": [
+        {
+          "date": "1913-04-05",
+          "category": "birth",
+          "description": "Born in Gifu"
+        },
+        {
+          "date": "1937-01-01",
+          "category": "career",
+          "description": "Graduates in law from the University of Tokyo and joins the Ministry of Commerce and Industry"
+        },
+        {
+          "date": "1941-01-01",
+          "category": "career",
+          "description": "Returns to the civil service after military service in the Second Sino-Japanese War"
+        },
+        {
+          "date": "1961-01-01",
+          "category": "career",
+          "description": "Appointed director of MITI's Enterprises Bureau"
+        },
+        {
+          "date": "1962-01-01",
+          "category": "policy",
+          "description": "Proposes the Tokoshin Hō, the draft law on designated industries; the banks block it"
+        },
+        {
+          "date": "1964-01-01",
+          "category": "career",
+          "description": "Becomes vice-minister of MITI, after the 1963 appointment blocked by minister Fukuda Hajime"
+        },
+        {
+          "date": "1966-01-01",
+          "category": "career",
+          "description": "Leaves the vice-ministerial post"
+        },
+        {
+          "date": "1993-05-31",
+          "category": "death",
+          "description": "Dies"
         }
       ]
     }

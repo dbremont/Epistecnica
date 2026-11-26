@@ -1,10 +1,10 @@
 ---
 tags: [note, social, unfinished]
 ---
-## Venetia
+
+# Venetia
 
 > It’s rise as a manufacturing hub.
-> 
 
 **. Italy around 900s: peasants and fishermen?**
 
@@ -47,10 +47,8 @@ tags: [note, social, unfinished]
 ### How Venetia power emerges?
 
 > If you want to go deeper into **how the Arsenal itself worked** (it's considered one of the *first assembly-line factories* in the world, centuries before Ford), I can also pull in some references or historical sources about that — it's mind-blowing how *systematic* they were.
-> 
 
 > Also, if you're curious: **Venetian glassmaking** (Murano) became an entire *national security* issue. They **forbade** glassmakers from leaving Venice to prevent technology leakage.
-> 
 
 **The rise of Venice as an industrial/commercial power (1100s–1500s)**
 
@@ -90,7 +88,6 @@ was **driven by a mix of all those things** you mentioned:
 
 > Economic thought does not have to be written.
 It can be embodied in practice, institutional behavior, state policies, guild rules, trade patterns — all without formal theory.
-> 
 
 **Praxis:**
 
@@ -134,3 +131,91 @@ References
 - *"Medieval Merchant Venturers: Collected Studies"* by E.M. Carus-Wilson (1954) → Covers how merchants created manufacturing hubs and maritime power.
 - https://en.wikipedia.org/wiki/Venetian_Arsenal#cite_note-1
 - https://web.archive.org/web/20030608233333/http://katie.at.northwestern.edu/etd/tassava/tassava.pdf
+
+## Overview
+
+**What is this collective?** The profile records Venetia as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Venetia | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |

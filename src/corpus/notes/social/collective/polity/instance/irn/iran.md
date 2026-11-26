@@ -4,143 +4,114 @@ tags: [note, social]
 
 # Iran
 
-Tags: Observatorio
-ID: PRO-1313
-L: 4
-Status: Not started
+> This profile records Iran as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-> Here's a table outlining the **types of systems** and **subsystems** that should be studied when profiling a country:
-> 
+## Overview
 
-## Index
+**What is this collective?** The profile records Iran as a polity; the table gives the identity entry that the sections below expand.
 
-## Brevario
-
-- Economic History
-- Economic Statecraft Institutions
-- R&D Actors
-- Industrial Policy
-- Economic Sectors
-- Economic Statesman
-
-## Economic System
-
-> The economic system of a country encompasses all activities related to the production, distribution, and consumption of goods and services.
-> 
-
-| Subsystem | Focus Areas | Metrics |
+| Element | Type | Description |
 | --- | --- | --- |
-| Macroeconomic Indicators | Economic performance, growth trends, income distribution |  |
-| Economic Sectors | Sectoral contributions, productivity, industrial development |  |
-| Trade and Commerce | Trade balance, major trading partners, trade policies |  |
-| Financial System | Financial stability, investment climate, capital markets |  |
-| Economic History | … |  |
-| Economic Statecraft Institutions | … |  |
-| Industrial Policy | … |  |
+| Iran | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
 |  |  |  |
 
-## Technological System
+## Infrastructure Facet
 
-> The technological system of a country involves its innovation capabilities and technological infrastructure.
-> 
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas | Metrics |
+| Element | Type | Description |
 | --- | --- | --- |
-| Research and Development (R&D) | Innovation capacity, R&D spending, technological advancements |  |
-| Information and Communication Technology (ICT) | Digital infrastructure, internet penetration, ICT policies |  |
-| Industrial and Technological Infrastructure | Technological capabilities, industrial base, innovation ecosystems |  |
+|  |  |  |
 
-## R&D Institutions
+## Security Facet
 
-Here is the updated table with the founding year of each institution included:
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| **Institution Name** | **Field of Research** | **Location** | **Year Established** |
-| --- | --- | --- | --- |
-| Iranian Research Organization for Science and Technology (IROST) | Science and Technology | Tehran | 1980 |
-| Atomic Energy Organization of Iran (AEOI) | Nuclear Energy and Technology | Tehran | 1974 |
-| Institute for Research in Fundamental Sciences (IPM) | Fundamental Sciences | Tehran | 1989 |
-| National Institute of Genetic Engineering and Biotechnology (NIGEB) | Genetic Engineering and Biotechnology | Tehran | 1989 |
-| Pasteur Institute of Iran | Medical and Health Sciences | Tehran | 1920 |
-| Royan Institute | Stem Cell Research and Reproductive Biomedicine | Tehran | 1991 |
-| Sharif University of Technology Research Institute | Engineering and Technology | Tehran | 1966 |
-| Amirkabir University of Technology Research Institute | Engineering and Technology | Tehran | 1958 |
-| Iran University of Science and Technology Research Center | Engineering and Technology | Tehran | 1929 |
-| Institute for Advanced Studies in Basic Sciences (IASBS) | Basic Sciences | Zanjan | 1991 |
-| Petroleum University of Technology | Petroleum and Energy Research | Abadan, Tehran | 1939 |
-| Iran Polymer and Petrochemical Institute | Polymer and Petrochemical Research | Tehran | 1986 |
-| Iranian Space Research Center (ISRC) | Space and Satellite Technology | Tehran | 2000 |
-| Razi Vaccine and Serum Research Institute | Veterinary and Vaccine Research | Karaj | 1925 |
-| Agricultural Biotechnology Research Institute of Iran (ABRII) | Agricultural Biotechnology | Karaj | 1999 |
-| Research Institute of Forests and Rangelands | Environmental and Agricultural Research | Tehran | 1968 |
-| Materials and Energy Research Center (MERC) | Materials Science and Energy Research | Karaj | 1979 |
-| Iranian National Institute for Oceanography and Atmospheric Science (INIOAS) | Oceanography and Atmospheric Science | Tehran | 1992 |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Iranian Research Organization for Science and Technology (IROST), Atomic Energy Organization of Iran (AEOI), Institute for Research in Fundamental Sciences (IPM), National Institute of Genetic Engineering and Biotechnology (NIGEB), Pasteur Institute of Iran, and 13 more. The table sets out each with its type and description. Here is the updated table with the founding year of each institution included:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Iranian Research Organization for Science and Technology (IROST) | Research Institute | Field of Research: Science and Technology; Location: Tehran; Year Established: 1980 |
+| Atomic Energy Organization of Iran (AEOI) | Research Institute | Field of Research: Nuclear Energy and Technology; Location: Tehran; Year Established: 1974 |
+| Institute for Research in Fundamental Sciences (IPM) | Research Institute | Field of Research: Fundamental Sciences; Location: Tehran; Year Established: 1989 |
+| National Institute of Genetic Engineering and Biotechnology (NIGEB) | Research Institute | Field of Research: Genetic Engineering and Biotechnology; Location: Tehran; Year Established: 1989 |
+| Pasteur Institute of Iran | Research Institute | Field of Research: Medical and Health Sciences; Location: Tehran; Year Established: 1920 |
+| Royan Institute | Research Institute | Field of Research: Stem Cell Research and Reproductive Biomedicine; Location: Tehran; Year Established: 1991 |
+| Sharif University of Technology Research Institute | University | Field of Research: Engineering and Technology; Location: Tehran; Year Established: 1966 |
+| Amirkabir University of Technology Research Institute | University | Field of Research: Engineering and Technology; Location: Tehran; Year Established: 1958 |
+| Iran University of Science and Technology Research Center | University | Field of Research: Engineering and Technology; Location: Tehran; Year Established: 1929 |
+| Institute for Advanced Studies in Basic Sciences (IASBS) | Research Institute | Field of Research: Basic Sciences; Location: Zanjan; Year Established: 1991 |
+| Petroleum University of Technology | University | Field of Research: Petroleum and Energy Research; Location: Abadan, Tehran; Year Established: 1939 |
+| Iran Polymer and Petrochemical Institute | Research Institute | Field of Research: Polymer and Petrochemical Research; Location: Tehran; Year Established: 1986 |
+| Iranian Space Research Center (ISRC) | Research Institute | Field of Research: Space and Satellite Technology; Location: Tehran; Year Established: 2000 |
+| Razi Vaccine and Serum Research Institute | Research Institute | Field of Research: Veterinary and Vaccine Research; Location: Karaj; Year Established: 1925 |
+| Agricultural Biotechnology Research Institute of Iran (ABRII) | Research Institute | Field of Research: Agricultural Biotechnology; Location: Karaj; Year Established: 1999 |
+| Research Institute of Forests and Rangelands | Research Institute | Field of Research: Environmental and Agricultural Research; Location: Tehran; Year Established: 1968 |
+| Materials and Energy Research Center (MERC) | Research Institute | Field of Research: Materials Science and Energy Research; Location: Karaj; Year Established: 1979 |
+| Iranian National Institute for Oceanography and Atmospheric Science (INIOAS) | Research Institute | Field of Research: Oceanography and Atmospheric Science; Location: Tehran; Year Established: 1992 |
 
 If you need further details or have other questions, please ask!
 
-## Political System
+## Human Training Facet
 
-> The political system of a country involves the structure and processes of its government and political institutions.
-> 
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Government Structure | Governance, policy-making processes, political stability |
-| Political Parties and Ideologies | Political landscape, party policies, electoral system |
-| Legal and Regulatory Framework | The rule of law, regulatory environment, corruption |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Social System
+## Productive Facet
 
-> The social system of a country includes the demographic, educational, and health aspects of its population.
-> 
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Demographics | Population trends, urbanization, migration patterns |
-| Education and Literacy | The education system, literacy rates, educational attainment |
-| Health and Healthcare | Healthcare infrastructure, health indicators, public health policies |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Cultural System
+## Political Facet
 
-The cultural system of a country encompasses its traditions, languages, religions, and cultural practices.
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Language and Religion | Linguistic diversity, religious practices, cultural norms |
-| Arts and Heritage | Cultural heritage, arts scene, national traditions |
-| Media and Communication | Media landscape, freedom of the press, digital connectivity |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Environmental System
+## Cultural Dimension
 
-The environmental system of a country includes its natural resources, climate, and environmental policies.
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Natural Resources | Resource availability, environmental sustainability, conservation |
-| Climate and Weather Patterns | Climate zones, weather impacts, climate change vulnerability |
-| Environmental Policies and Regulations | Environmental protection, pollution control, sustainability efforts |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Infrastructure System
+## Geography
 
-The infrastructure system of a country covers its transportation networks, utilities, and urban development.
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Transportation | Transportation networks, connectivity, logistics |
-| Utilities | Utility infrastructure, access to services, energy production |
-| Housing and Urban Development | Urban planning, housing quality, urbanization trends |
-| Energy System | … |
-
-## Security System
-
-The security system of a country includes its defense, public safety, and cybersecurity measures.
-
-| Subsystem | Focus Areas |
-| --- | --- |
-| National Defense | Military capabilities, defense expenditure, strategic alliances |
-| Public Safety | Law enforcement, crime statistics, emergency response systems |
-| Cybersecurity | Cyber threats, cybersecurity policies, digital security measures |
-
-These tables provide a detailed breakdown of the various systems and subsystems that should be studied when profiling a country, offering insights into their focus areas.
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

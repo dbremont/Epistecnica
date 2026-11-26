@@ -27,5 +27,5 @@ tags: [note, social, actor, research, aviation, china, defense]
 
 - [Chengdu Aircraft Research and Design Institute — Wikipedia](https://en.wikipedia.org/wiki/Chengdu_Aircraft_Research_and_Design_Institute)
 - [China — the state](/view.html?p=notes/social/collective/polity/instance/chn/prc/china.md) — the polity
-- [Research System](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md) — the institutional typology
+- [Research System](/view.html?p=notes/social/collective/governance/domain/research/research-system.md) — the institutional typology
 - [NASA](/view.html?p=notes/social/collective/governance/actor/instance/research/usa/national-aeronautics-and-space-administration.md) — the mission-agency contrast

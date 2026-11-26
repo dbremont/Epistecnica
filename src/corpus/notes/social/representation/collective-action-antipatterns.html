@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas of Collective Action Pathology and Antipattern</title>
+<link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="/shared/usearch.css">
+<link rel="stylesheet" href="/shared/chrome.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-void:#0b0e14; --bg-surface:#11151e; --bg-card:#161b26; --bg-elevated:#1d2330;
+  --text-primary:#f4f3f1; --text-secondary:#a8a5b0; --text-muted:#9290aa; --text-ghost:#82809a;
+  --accent-copper:#c9956c; --accent-sage:#7ba388; --accent-plum:#9b7eb0; --accent-rose:#c47d8a;
+  --accent-amber:#d4a857; --accent-steel:#6b8caa; --accent-gold:#c9956c; --accent-cyan:#4dd4c4;
+  --border-subtle:rgba(255,255,255,0.05); --border-medium:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.12);
+  --card-bg:rgba(22,27,38,0.72); --nav-bg:rgba(11,14,20,0.85);
+  --font-display:'Cormorant Garamond',serif; --font-body:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace;
+  --radius-sm:5px; --radius-md:8px; --radius-lg:12px;
+}
+html[data-theme="light"]{
+  --bg-void:#f5f2ea; --bg-surface:#efe9dc; --bg-card:#fffdf8; --bg-elevated:#ffffff;
+  --text-primary:#1a1d24; --text-secondary:#4a4f5e; --text-muted:#7a7f8e; --text-ghost:#9aa0ae;
+  --accent-copper:#9a7b3f; --accent-sage:#4e7a5e; --accent-plum:#7a5f8c; --accent-rose:#a55a68;
+  --accent-amber:#9a742f; --accent-steel:#4e6e8c; --accent-gold:#9a7b3f; --accent-cyan:#0e7c72;
+  --border-subtle:rgba(20,22,30,0.10); --border-medium:rgba(20,22,30,0.14); --border-strong:rgba(20,22,30,0.22);
+  --card-bg:rgba(255,253,248,0.72); --nav-bg:rgba(245,242,234,0.85);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--bg-void);color:var(--text-primary);font-family:var(--font-body);line-height:1.55;transition:opacity .18s ease;display:flex;flex-direction:column;min-height:100vh}
+main.wrap{flex:1;width:100%;max-width:1280px;margin:0 auto;padding:1.6rem 2rem 3rem}
+html.theme-fading body{opacity:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.view-tabs{display:flex;gap:.5rem;border-bottom:1px solid var(--border-subtle);margin-bottom:1.2rem}
+.view-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:.6rem .2rem .55rem;margin-right:1.2rem;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
+.view-tabs button.active{color:var(--accent-gold);border-bottom-color:var(--accent-gold)}
+.sec-desc{color:var(--text-muted);font-size:.8rem;margin-bottom:1rem;max-width:88ch}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:0 0 1.1rem;padding-top:1rem;border-top:1px solid var(--border-medium)}
+.toolbar input[type=search]{flex:1;min-width:220px;background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.45rem .6rem;font-family:var(--font-body);font-size:.8rem}
+.toolbar select{background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.45rem .5rem;font-size:.76rem}
+.toolbar .hint{font-family:var(--font-mono);font-size:.56rem;color:var(--text-muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:.9rem}
+.card{position:relative;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.9rem 1rem;display:flex;flex-direction:column;gap:.5rem;cursor:pointer;transition:border-color .14s ease,transform .14s ease}
+.card:hover{border-color:var(--border-strong);transform:translateY(-1px)}
+.card h3{font-family:var(--font-display);font-weight:400;font-size:1.2rem;line-height:1.15}
+.card .sub{font-family:var(--font-mono);font-size:.58rem;color:var(--text-muted)}
+.card .desc{color:var(--text-secondary);font-size:.78rem;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:.28rem}
+.chip{display:inline-block;white-space:nowrap;font-family:var(--font-mono);font-size:.53rem;letter-spacing:.05em;padding:.14rem .45rem;border:1px solid var(--border-medium);border-radius:999px;color:var(--text-secondary)}
+.chip.gold{border-color:var(--accent-gold);color:var(--accent-gold)}
+.chip.rose{border-color:var(--accent-rose);color:var(--accent-rose)}
+.chip.sage{border-color:var(--accent-sage);color:var(--accent-sage)}
+.chip.cyan{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.btn{background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.28rem .55rem;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.btn:hover{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.detail-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.8rem}
+.detail-header{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:1rem 1.1rem;margin-bottom:.9rem}
+.detail-name{font-family:var(--font-display);font-weight:300;font-size:2rem;line-height:1.1}
+.detail-meta{font-family:var(--font-mono);font-size:.6rem;color:var(--text-muted);margin-top:.25rem}
+.detail-summary{color:var(--text-secondary);font-size:.88rem;line-height:1.6;max-width:82ch;margin-top:.6rem}
+.detail-group{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.8rem .95rem;margin-bottom:.8rem}
+.detail-group h3{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);margin-bottom:.45rem}
+.detail-group p{font-size:.8rem;color:var(--text-secondary);line-height:1.6}
+.detail-group ul{list-style:none}
+.detail-group li{font-size:.8rem;color:var(--text-secondary);padding:.15rem 0 .15rem .9rem;position:relative}
+.detail-group li::before{content:"";position:absolute;left:.15rem;top:.62rem;width:.3rem;height:.3rem;border-radius:50%;background:var(--text-ghost)}
+.detail-group .detail-quote{border-left:2px solid var(--accent-gold);padding-left:.75rem;font-family:var(--font-display);font-size:1rem;color:var(--text-primary)}
+.ref-link{color:var(--accent-gold);text-decoration:none;border-bottom:1px solid var(--border-subtle)}
+.ref-link:hover{border-bottom-color:var(--accent-gold)}
+.linklist{display:flex;flex-direction:column;gap:.3rem}
+.linkrow{display:flex;justify-content:space-between;gap:.8rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:.4rem .55rem;font-size:.76rem;color:var(--text-secondary)}
+.linkrow:hover{border-color:var(--border-strong)}
+.linkrow .path{font-family:var(--font-mono);font-size:.54rem;color:var(--text-ghost)}
+.grouphead{margin:1.2rem 0 .55rem}
+.grouphead h2{font-family:var(--font-display);font-weight:400;font-size:1.35rem;line-height:1.2}
+.grouphead p{font-size:.78rem;color:var(--text-muted);line-height:1.5;max-width:88ch}
+.mode-card{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.9rem 1rem}
+.mode-card h3{font-family:var(--font-display);font-weight:400;font-size:1.2rem;margin-bottom:.3rem}
+.mode-card p{font-size:.78rem;color:var(--text-secondary);line-height:1.55}
+.mode-card ul{list-style:none;margin-top:.5rem}
+.mode-card li{font-size:.73rem;color:var(--text-muted);padding:.12rem 0 .12rem .8rem;position:relative}
+.mode-card li::before{content:"▸";position:absolute;left:0;color:var(--accent-copper)}
+.matrix{width:100%;border-collapse:collapse;font-size:.78rem}
+.matrix th,.matrix td{border-bottom:1px solid var(--border-subtle);padding:.45rem .55rem;text-align:left;vertical-align:top}
+.matrix th{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);font-weight:400}
+.matrix td.n{font-family:var(--font-mono);font-size:.7rem;color:var(--accent-gold);text-align:center;cursor:pointer}
+.matrix td.n.empty{color:var(--text-ghost);cursor:default}
+.matrix td.mode{font-family:var(--font-mono);font-size:.62rem;color:var(--text-secondary)}
+.symrow{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.65rem .75rem;margin-bottom:.45rem}
+.symrow .sym{font-size:.8rem;color:var(--text-secondary);line-height:1.45}
+.symrow .aps{display:flex;flex-wrap:wrap;gap:.25rem;justify-content:flex-end;max-width:48%}
+.empty-state{border:1px dashed var(--border-medium);border-radius:var(--radius-md);padding:2.2rem 1rem;text-align:center;color:var(--text-muted);font-size:.82rem}
+.empty-state b{display:block;font-family:var(--font-display);font-size:1.3rem;color:var(--text-secondary);font-weight:400;margin-bottom:.3rem}
+.err{color:var(--accent-rose);font-family:var(--font-mono);font-size:.78rem;padding:1rem 0}
+.panel-note{font-size:.8rem;color:var(--text-muted);line-height:1.6;max-width:88ch;margin-bottom:1rem}
+@media(max-width:900px){main.wrap{padding:1.2rem 1.2rem 2.5rem}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search the corpus…  ( / · Esc )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="masthead">
+  <nav class="crumbs">
+    <a href="/explorer.html">corpus</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/social">social</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/social/representation">representation</a><span class="sep">/</span>
+    <span class="here">Atlas of Collective Action Pathology and Antipattern</span>
+  </nav>
+  <h1 class="note-title">Atlas of Collective Action Pathology and Antipattern</h1>
+  <p class="subtitle">A diagnostic atlas in two halves. The antipatterns are causes — recurring, tempting responses to collective-action problems in firm viability and scale, industrial and technology policy, coordination and governance, the patterns that look like solutions and reproduce the failure. The pathologies are consequences — the conditions the collective system develops as a result, named by their signs and traced back to the antipatterns that produce them.</p>
+  <p class="subtitle subtitle-note"><strong><a href="/glossarium/?t=anti-pattern">Antipattern</a></strong>: a common response to a recurring problem that is usually ineffective and risks being highly counterproductive. The term is adapted from software engineering (Brown et al., 1998); here the code is the rule-and-role system, and the refactoring is institutional redesign. Read it beside the <a href="failure-atlas.html">failure atlas</a>, the <a href="collective-action-atlas.html">problem × instrument atlas</a> and the <a href="collective-action-instruments.html">instrument library</a>.</p>
+  <p class="subtitle subtitle-note"><strong>Pathology</strong>: the condition a collective system develops as a consequence of an antipattern — the state of the body, as distinct from the response that produced it. It is diagnosed from its signs, traced back to the antipatterns that cause it, and treated by refactoring those causes.</p>
+</div>
+
+<main class="wrap">
+  <div class="view-tabs" role="tablist">
+    <button type="button" data-view="atlas" class="active">Antipatterns</button>
+    <button type="button" data-view="pathologies">Pathologies</button>
+    <button type="button" data-view="families">Families</button>
+    <button type="button" data-view="matrix">Matrix</button>
+    <button type="button" data-view="diagnose">Diagnose</button>
+  </div>
+
+  <section id="view-atlas">
+    <p class="sec-desc">Search the patterns by name, context, symptom or alias. The cards are grouped by family; click one for the full diagnosis.</p>
+    <div class="toolbar">
+      <input type="search" id="atlasSearch" placeholder="Search antipatterns…" autocomplete="off">
+      <select id="familyFilter" aria-label="Filter by family"><option value="">All families</option></select>
+      <select id="phaseFilter" aria-label="Filter by phase"><option value="">All phases</option></select>
+      <span class="hint" id="atlasCount"></span>
+    </div>
+    <div id="atlasBody"></div>
+  </section>
+
+  <section id="view-detail" hidden>
+    <div class="detail-head">
+      <button type="button" class="btn" id="detailBack">← atlas</button>
+      <span class="chip gold" id="detailFamily"></span>
+      <span class="chip" id="detailPhase"></span>
+    </div>
+    <div id="detailBody"></div>
+  </section>
+
+  <section id="view-pathologies" hidden>
+    <p class="sec-desc">A pathology is the condition the collective system develops — the consequence half of the atlas. The signs are what you can observe; the causes are the antipatterns that produce it. Click one for the full diagnosis.</p>
+    <div class="toolbar">
+      <input type="search" id="pathSearch" placeholder="Search pathologies by name, definition or sign…" autocomplete="off">
+      <span class="hint" id="pathCount"></span>
+    </div>
+    <div id="pathBody"></div>
+  </section>
+
+  <section id="view-pathology" hidden>
+    <div class="detail-head">
+      <button type="button" class="btn" id="pathBack">← pathologies</button>
+      <span class="chip rose">Pathology · consequence</span>
+    </div>
+    <div id="pathDetailBody"></div>
+  </section>
+
+  <section id="view-families" hidden>
+    <p class="sec-desc">Families are the kinds of recurring problem the antipattern responds to. Click a family to filter the atlas.</p>
+    <div class="grid" id="familyGrid"></div>
+  </section>
+
+  <section id="view-matrix" hidden>
+    <p class="sec-desc">Family × phase. Empty cells are also information: some families have no represented antipattern at a given phase.</p>
+    <div style="overflow-x:auto"><table class="matrix" id="matrixTable"></table></div>
+  </section>
+
+  <section id="view-diagnose" hidden>
+    <p class="sec-desc">Start from what you can see. A pathology sign points to the condition the system has developed; an antipattern symptom points to the response that produced it. Open either for the full diagnosis.</p>
+    <div class="toolbar">
+      <input type="search" id="symptomSearch" placeholder="Search signs and symptoms…" autocomplete="off">
+      <span class="hint" id="symptomCount"></span>
+    </div>
+    <div id="diagnoseBody"></div>
+  </section>
+
+  <div id="error" hidden class="err"></div>
+</main>
+
+<footer class="tfr-foot">
+  <span>Epistecnica · Atlas of Collective Action Pathology and Antipattern</span>
+  <nav>
+    <a href="/explorer.html">Catalog</a><span class="sep">·</span>
+    <a href="collective-action-atlas.html">Problem × Instrument</a><span class="sep">·</span>
+    <a href="collective-action-instruments.html">Instruments</a><span class="sep">·</span>
+    <a href="collective-action-problems.html">Problems</a><span class="sep">·</span>
+    <a href="failure-atlas.html">Failures</a><span class="sep">·</span>
+    <a href="collective-action-antipatterns.json">Data</a>
+  </nav>
+</footer>
+
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+<script src="/shared/chrome.js"></script>
+<script>
+(function () {
+  "use strict";
+  var S = {
+    store: null, atlas: null, failure: null,
+    families: [], phases: [], aps: [], refs: [],
+    byAp: {}, byFamily: {}, byPhase: {}, refsById: {},
+    pats: [], byPat: {}, byApPat: {},
+    instruments: {}, problems: {}, modes: {}, cases: {},
+    view: "atlas", q: "", family: "", phase: "", symptomQ: "", patQ: "",
+    detail: null, pathology: null
+  };
+
+  function $(sel) { return document.querySelector(sel); }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function familyName(id) { var f = S.byFamily[id]; return f ? f.name : id; }
+  function phaseName(id) { var p = S.byPhase[id]; return p ? p.name : id; }
+  function instrumentName(id) { var i = S.instruments[String(id)]; return i ? i.name : "Instrument #" + id; }
+  function problemName(id) { var p = S.problems[String(id)]; return p ? p.name : "Problem #" + id; }
+  function modeName(id) { var m = S.modes[id]; return m ? m.name : id; }
+  function caseName(id) { var c = S.cases[id]; return c ? c.name : id; }
+  function refLabel(id) { var r = S.refsById[id]; return r ? r.label : id; }
+  function setHash(h) { if (location.hash !== "#" + h) history.replaceState(null, "", "#" + h); }
+  function countByFamily(id) { return S.aps.filter(function (a) { return a.family === id; }).length; }
+  function countByPhase(id) { return S.aps.filter(function (a) { return a.phase === id; }).length; }
+
+  function renderTabs() {
+    var tabs = document.querySelectorAll(".view-tabs button");
+    var active = S.view === "detail" ? "atlas" : (S.view === "pathology" ? "pathologies" : S.view);
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].classList.toggle("active", tabs[i].getAttribute("data-view") === active);
+    }
+  }
+
+  function render() {
+    $("#view-atlas").hidden = S.view !== "atlas";
+    $("#view-detail").hidden = S.view !== "detail";
+    $("#view-pathologies").hidden = S.view !== "pathologies";
+    $("#view-pathology").hidden = S.view !== "pathology";
+    $("#view-families").hidden = S.view !== "families";
+    $("#view-matrix").hidden = S.view !== "matrix";
+    $("#view-diagnose").hidden = S.view !== "diagnose";
+    renderTabs();
+    if (S.view === "atlas") renderAtlas();
+    else if (S.view === "detail") renderDetail();
+    else if (S.view === "pathologies") renderPathologies();
+    else if (S.view === "pathology") renderPathology();
+    else if (S.view === "families") renderFamilies();
+    else if (S.view === "matrix") renderMatrix();
+    else renderDiagnose();
+  }
+
+  function renderFilters() {
+    var ff = $("#familyFilter"), pf = $("#phaseFilter");
+    ff.innerHTML = '<option value="">All families</option>' + S.families.map(function (f) {
+      return '<option value="' + esc(f.id) + '">' + esc(f.name) + ' · ' + countByFamily(f.id) + '</option>';
+    }).join("");
+    pf.innerHTML = '<option value="">All phases</option>' + S.phases.map(function (p) {
+      return '<option value="' + esc(p.id) + '">' + esc(p.name) + ' · ' + countByPhase(p.id) + '</option>';
+    }).join("");
+    ff.value = S.family; pf.value = S.phase;
+  }
+
+  function filtered() {
+    var q = S.q.toLowerCase();
+    return S.aps.filter(function (a) {
+      if (S.family && a.family !== S.family) return false;
+      if (S.phase && a.phase !== S.phase) return false;
+      if (!q) return true;
+      var hay = [a.name, a.definition, a.context, a.temptingResponse, a.family, a.phase].concat(a.aliases || [], a.symptoms || []);
+      return hay.join(" ").toLowerCase().indexOf(q) >= 0;
+    });
+  }
+
+  function card(a) {
+    return '<article class="card" data-id="' + esc(a.id) + '" tabindex="0" role="button">' +
+      '<div class="chips"><span class="chip gold">' + esc(familyName(a.family)) + '</span><span class="chip">' + esc(phaseName(a.phase)) + '</span></div>' +
+      '<h3>' + esc(a.name) + '</h3>' +
+      '<p class="desc">' + esc(a.definition) + '</p>' +
+      '<div class="chips">' + (a.symptoms || []).slice(0, 2).map(function (s) { return '<span class="chip">' + esc(s) + '</span>'; }).join("") + '</div>' +
+      '</article>';
+  }
+
+  function bindCards(root) {
+    Array.prototype.forEach.call(root.querySelectorAll(".card"), function (c) {
+      function open() { S.detail = c.getAttribute("data-id"); S.view = "detail"; setHash("antipattern/" + S.detail); render(); }
+      c.addEventListener("click", open);
+      c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    });
+  }
+
+  function renderAtlas() {
+    renderFilters();
+    var list = filtered();
+    $("#atlasCount").textContent = list.length + " of " + S.aps.length + " antipatterns";
+    var body = $("#atlasBody");
+    if (!list.length) { body.innerHTML = '<div class="empty-state"><b>No matches</b>Clear the filters.</div>'; return; }
+    var html = "";
+    S.families.forEach(function (f) {
+      var group = list.filter(function (a) { return a.family === f.id; });
+      if (!group.length) return;
+      html += '<div class="grouphead"><h2>' + esc(f.name) + '</h2><p>' + esc(f.definition) + '</p></div>';
+      html += '<div class="grid">' + group.map(card).join("") + '</div>';
+    });
+    body.innerHTML = html;
+    bindCards(body);
+  }
+
+  function pathCard(p) {
+    var causes = p.antipatternIds || [];
+    return '<article class="card" data-path="' + esc(p.id) + '" tabindex="0" role="button">' +
+      '<div class="chips"><span class="chip gold">' + causes.length + (causes.length === 1 ? " cause" : " causes") + '</span></div>' +
+      '<h3>' + esc(p.name) + '</h3>' +
+      '<p class="desc">' + esc(p.definition) + '</p>' +
+      '<div class="chips">' + (p.signs || []).slice(0, 2).map(function (s) { return '<span class="chip">' + esc(s) + '</span>'; }).join("") + '</div>' +
+      '</article>';
+  }
+
+  function bindPathCards(root) {
+    Array.prototype.forEach.call(root.querySelectorAll(".card"), function (c) {
+      function open() { S.pathology = c.getAttribute("data-path"); S.view = "pathology"; setHash("pathology/" + S.pathology); render(); }
+      c.addEventListener("click", open);
+      c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    });
+  }
+
+  function renderPathologies() {
+    var q = S.patQ.toLowerCase();
+    var list = S.pats.filter(function (p) {
+      if (!q) return true;
+      var hay = [p.name, p.definition, p.course].concat(p.signs || []);
+      return hay.join(" ").toLowerCase().indexOf(q) >= 0;
+    });
+    $("#pathCount").textContent = list.length + " of " + S.pats.length + " pathologies";
+    var body = $("#pathBody");
+    if (!list.length) { body.innerHTML = '<div class="empty-state"><b>No matches</b>Clear the search.</div>'; return; }
+    body.innerHTML = '<div class="grid">' + list.map(pathCard).join("") + '</div>';
+    bindPathCards(body);
+  }
+
+  function renderDetail() {
+    var a = S.byAp[S.detail];
+    if (!a) { S.view = "atlas"; render(); return; }
+    $("#detailFamily").textContent = familyName(a.family);
+    $("#detailPhase").textContent = phaseName(a.phase);
+    var html = '<div class="detail-header"><div class="detail-name">' + esc(a.name) + '</div>' +
+      '<div class="detail-meta">' + esc(familyName(a.family)) + " · " + esc(phaseName(a.phase)) + (a.aliases && a.aliases.length ? " · also: " + esc(a.aliases.join(", ")) : "") + '</div>' +
+      '<p class="detail-summary">' + esc(a.definition) + '</p></div>';
+    html += '<div class="detail-group"><h3>The recurring problem</h3><p>' + esc(a.context) + '</p></div>';
+    html += '<div class="detail-group"><h3>The tempting response</h3><p class="detail-quote">' + esc(a.temptingResponse) + '</p></div>';
+    html += '<div class="detail-group"><h3>Why it fails</h3><ul>' + (a.whyItFails || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+    html += '<div class="detail-group"><h3>Symptoms</h3><ul>' + (a.symptoms || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+    html += '<div class="detail-group"><h3>Consequences</h3><ul>' + (a.consequences || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+    var pats = S.byApPat[a.id] || [];
+    if (pats.length) {
+      html += '<div class="detail-group"><h3>Pathologies it produces</h3><div class="chips">' + pats.map(function (p) {
+        return '<a class="chip rose" href="#pathology/' + esc(p.id) + '">' + esc(p.name) + '</a>';
+      }).join("") + '</div></div>';
+    }
+    html += '<div class="detail-group"><h3>Refactorings</h3><ul>' + (a.refactorings || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+    if ((a.instrumentIds || []).length) {
+      html += '<div class="detail-group"><h3>Remedies</h3><div class="linklist">' + a.instrumentIds.map(function (id) {
+        return '<a class="linkrow" href="collective-action-instruments.html#instrument/' + esc(id) + '"><span>' + esc(instrumentName(id)) + '</span><span class="path">#' + esc(id) + '</span></a>';
+      }).join("") + '</div></div>';
+    }
+    if ((a.problemIds || []).length) {
+      html += '<div class="detail-group"><h3>Problems it answers</h3><div class="linklist">' + a.problemIds.map(function (id) {
+        return '<a class="linkrow" href="collective-action-problems.html#problem/' + esc(id) + '"><span>' + esc(problemName(id)) + '</span><span class="path">#' + esc(id) + '</span></a>';
+      }).join("") + '</div></div>';
+    }
+    if ((a.failureModeIds || []).length) {
+      html += '<div class="detail-group"><h3>Failure modes it produces</h3><div class="chips">' + a.failureModeIds.map(function (id) {
+        return '<a class="chip rose" href="failure-atlas.html#mode/' + esc(id) + '">' + esc(modeName(id)) + '</a>';
+      }).join("") + '</div></div>';
+    }
+    if ((a.caseIds || []).length) {
+      html += '<div class="detail-group"><h3>Cases</h3><div class="linklist">' + a.caseIds.map(function (id) {
+        return '<a class="linkrow" href="failure-atlas.html#case/' + esc(id) + '"><span>' + esc(caseName(id)) + '</span><span class="path">failure case</span></a>';
+      }).join("") + '</div></div>';
+    }
+    if ((a.relatedIds || []).length) {
+      html += '<div class="detail-group"><h3>Related antipatterns</h3><div class="chips">' + a.relatedIds.map(function (id) {
+        return '<a class="chip" href="#antipattern/' + esc(id) + '">' + esc(S.byAp[id] ? S.byAp[id].name : id) + '</a>';
+      }).join("") + '</div></div>';
+    }
+    html += '<div class="detail-group"><h3>Sources</h3><ul>' + (a.sources || []).map(function (id) {
+      var r = S.refsById[id];
+      return "<li>" + (r && r.url ? '<a class="ref-link" href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.label) + '</a>' : esc(refLabel(id))) + "</li>";
+    }).join("") + '</ul></div>';
+    $("#detailBody").innerHTML = html;
+  }
+
+  function renderPathology() {
+    var p = S.byPat[S.pathology];
+    if (!p) { S.view = "pathologies"; render(); return; }
+    var causes = (p.antipatternIds || []).map(function (id) { return S.byAp[id]; }).filter(Boolean);
+    var html = '<div class="detail-header"><div class="detail-name">' + esc(p.name) + '</div>' +
+      '<div class="detail-meta">Pathology · consequence · ' + causes.length + (causes.length === 1 ? " antipattern cause" : " antipattern causes") + '</div>' +
+      '<p class="detail-summary">' + esc(p.definition) + '</p></div>';
+    html += '<div class="detail-group"><h3>Signs</h3><ul>' + (p.signs || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+    html += '<div class="detail-group"><h3>Course if untreated</h3><p>' + esc(p.course) + '</p></div>';
+    if (causes.length) {
+      html += '<div class="detail-group"><h3>Caused by</h3><div class="chips">' + causes.map(function (a) {
+        return '<a class="chip gold" href="#antipattern/' + esc(a.id) + '">' + esc(a.name) + '</a>';
+      }).join("") + '</div></div>';
+    }
+    html += '<div class="detail-group"><h3>Sources</h3><ul>' + (p.sources || []).map(function (id) {
+      var r = S.refsById[id];
+      return "<li>" + (r && r.url ? '<a class="ref-link" href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.label) + '</a>' : esc(refLabel(id))) + "</li>";
+    }).join("") + '</ul></div>';
+    $("#pathDetailBody").innerHTML = html;
+  }
+
+  function renderFamilies() {
+    var grid = $("#familyGrid");
+    grid.innerHTML = S.families.map(function (f) {
+      var n = countByFamily(f.id);
+      return '<article class="mode-card">' +
+        '<div class="chips"><span class="chip gold">' + n + (n === 1 ? " antipattern" : " antipatterns") + '</span></div>' +
+        '<h3>' + esc(f.name) + '</h3>' +
+        '<p>' + esc(f.definition) + '</p>' +
+        '<div style="margin-top:.65rem"><button type="button" class="btn" data-family="' + esc(f.id) + '">Filter atlas →</button></div>' +
+        '</article>';
+    }).join("");
+    Array.prototype.forEach.call(grid.querySelectorAll("[data-family]"), function (b) {
+      b.addEventListener("click", function () {
+        S.family = b.getAttribute("data-family"); S.phase = ""; S.q = ""; S.view = "atlas";
+        setHash("atlas"); render();
+      });
+    });
+  }
+
+  function renderMatrix() {
+    var rows = S.families.map(function (f) {
+      var cells = S.phases.map(function (p) {
+        var n = S.aps.filter(function (a) { return a.family === f.id && a.phase === p.id; }).length;
+        return '<td class="n' + (n ? "" : " empty") + '" data-family="' + esc(f.id) + '" data-phase="' + esc(p.id) + '">' + (n || "·") + '</td>';
+      }).join("");
+      return '<tr><td class="mode">' + esc(f.name) + '</td>' + cells + '</tr>';
+    }).join("");
+    $("#matrixTable").innerHTML = '<thead><tr><th>Family</th>' + S.phases.map(function (p) {
+      return '<th>' + esc(p.name) + '</th>';
+    }).join("") + '</tr></thead><tbody>' + rows + '</tbody>';
+    Array.prototype.forEach.call($("#matrixTable").querySelectorAll("td.n[data-family]"), function (cell) {
+      cell.addEventListener("click", function () {
+        if (cell.classList.contains("empty")) return;
+        S.family = cell.getAttribute("data-family"); S.phase = cell.getAttribute("data-phase"); S.q = ""; S.view = "atlas";
+        setHash("atlas"); render();
+      });
+    });
+  }
+
+  function renderDiagnose() {
+    var q = S.symptomQ.toLowerCase();
+    var patRows = [], apRows = [];
+    S.pats.forEach(function (p) {
+      (p.signs || []).forEach(function (s) {
+        if (!q || s.toLowerCase().indexOf(q) >= 0) patRows.push({ text: s, pat: p });
+      });
+    });
+    S.aps.forEach(function (a) {
+      (a.symptoms || []).forEach(function (s) {
+        if (!q || s.toLowerCase().indexOf(q) >= 0) apRows.push({ text: s, ap: a });
+      });
+    });
+    patRows.sort(function (a, b) { return a.text.localeCompare(b.text); });
+    apRows.sort(function (a, b) { return a.text.localeCompare(b.text); });
+    $("#symptomCount").textContent = (patRows.length + apRows.length) + " match(es)";
+    var body = $("#diagnoseBody");
+    if (!patRows.length && !apRows.length) { body.innerHTML = '<div class="empty-state"><b>No matches</b>Try another phrase.</div>'; return; }
+    var html = "";
+    if (patRows.length) {
+      html += '<div class="grouphead"><h2>Pathology signs</h2><p>The consequence you can observe — open the condition.</p></div>';
+      html += patRows.map(function (r) {
+        return '<div class="symrow"><div class="sym">' + esc(r.text) + '</div><div class="aps"><a class="chip rose" href="#pathology/' + esc(r.pat.id) + '">' + esc(r.pat.name) + '</a></div></div>';
+      }).join("");
+    }
+    if (apRows.length) {
+      html += '<div class="grouphead"><h2>Antipattern symptoms</h2><p>The cause to look for — open the pattern.</p></div>';
+      html += apRows.map(function (r) {
+        return '<div class="symrow"><div class="sym">' + esc(r.text) + '</div><div class="aps"><a class="chip gold" href="#antipattern/' + esc(r.ap.id) + '">' + esc(r.ap.name) + '</a></div></div>';
+      }).join("");
+    }
+    body.innerHTML = html;
+  }
+
+  function applyHash() {
+    var h = (location.hash || "").replace(/^#/, "");
+    if (!h) return false;
+    if (h.indexOf("antipattern/") === 0) { var a = S.byAp[h.slice(12)]; if (a) { S.detail = a.id; S.view = "detail"; return true; } }
+    if (h.indexOf("pathology/") === 0) { var p = S.byPat[h.slice(10)]; if (p) { S.pathology = p.id; S.view = "pathology"; return true; } }
+    if (h === "atlas" || h === "pathologies" || h === "families" || h === "matrix" || h === "diagnose") { S.view = h; return true; }
+    return false;
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".view-tabs button"), function (b) {
+    b.addEventListener("click", function () {
+      S.view = b.getAttribute("data-view"); S.detail = null; S.pathology = null;
+      setHash(S.view); render();
+    });
+  });
+  $("#atlasSearch").addEventListener("input", function (e) { S.q = e.target.value; renderAtlas(); });
+  $("#familyFilter").addEventListener("change", function (e) { S.family = e.target.value; renderAtlas(); });
+  $("#phaseFilter").addEventListener("change", function (e) { S.phase = e.target.value; renderAtlas(); });
+  $("#pathSearch").addEventListener("input", function (e) { S.patQ = e.target.value; renderPathologies(); });
+  $("#symptomSearch").addEventListener("input", function (e) { S.symptomQ = e.target.value; renderDiagnose(); });
+  $("#detailBack").addEventListener("click", function () { S.view = "atlas"; S.detail = null; setHash("atlas"); render(); });
+  $("#pathBack").addEventListener("click", function () { S.view = "pathologies"; S.pathology = null; setHash("pathologies"); render(); });
+  window.addEventListener("hashchange", function () { if (applyHash()) render(); });
+
+  Promise.all([
+    fetch("collective-action-antipatterns.json", { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error("collective-action-antipatterns.json: HTTP " + r.status);
+      return r.json();
+    }),
+    fetch("collective-action-atlas.json", { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error("collective-action-atlas.json: HTTP " + r.status);
+      return r.json();
+    }),
+    fetch("failure-atlas.json", { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error("failure-atlas.json: HTTP " + r.status);
+      return r.json();
+    })
+  ]).then(function (data) {
+    S.store = data[0];
+    S.atlas = data[1];
+    S.failure = data[2];
+    S.families = S.store.families || [];
+    S.phases = S.store.phases || [];
+    S.aps = S.store.antipatterns || [];
+    S.pats = S.store.pathologies || [];
+    S.refs = S.store.references || [];
+    S.families.forEach(function (f) { S.byFamily[f.id] = f; });
+    S.phases.forEach(function (p) { S.byPhase[p.id] = p; });
+    S.aps.forEach(function (a) { S.byAp[a.id] = a; });
+    S.pats.forEach(function (p) {
+      S.byPat[p.id] = p;
+      (p.antipatternIds || []).forEach(function (id) {
+        (S.byApPat[id] = S.byApPat[id] || []).push(p);
+      });
+    });
+    S.refs.forEach(function (r) { S.refsById[r.id] = r; });
+    (S.atlas.instruments || []).forEach(function (i) { S.instruments[String(i.id)] = i; });
+    (S.atlas.problems || []).forEach(function (p) { S.problems[String(p.id)] = p; });
+    (S.failure.modes || []).forEach(function (m) { S.modes[m.id] = m; });
+    (S.failure.cases || []).forEach(function (c) { S.cases[c.id] = c; });
+    applyHash();
+    render();
+  }).catch(function (err) {
+    var el = $("#error"); el.hidden = false; el.textContent = "Failed to load the pathology and antipattern atlas: " + err.message;
+  });
+})();
+</script>
+<script src="../../../../glossarium/js/glossarium-lookup.js" data-glossarium="../../../../glossarium/data/index.json" defer></script>
+</body>
+</html>

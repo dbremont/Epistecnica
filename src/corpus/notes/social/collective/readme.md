@@ -6,6 +6,8 @@ tags: [note, social, collective, social-element, actor, social-compound]
 
 > A **Collective** is the most abstract element on the plural side of social ontology: a social entity constituted by a plurality of social agents connected through one or more constitutive relations — the genus of which populations, communities, organizations, groups, and polities are kinds.
 
+> The public/collective order is worked in [Governance](/view.html?p=notes/social/collective/governance/readme.md) — the public actors, action and administrative machinery through which a collective governs itself.
+
 ## Formulation
 
 ### What social element type does this social instance belong to?
@@ -355,7 +357,7 @@ On terms: **Collective** is the genus and instance term. **Organization** names 
 - [Social Ontology](/view.html?p=notes/social/meta/social-ontology.md)
 - [Facet](/view.html?p=notes/social/meta/facet.md)
 - [Polity](/view.html?p=notes/social/collective/polity/polity.md)
-- [The Collective Action Problem](/view.html?p=notes/social/collective/governance/action/problem/collective-action-problem.md)
+- [The Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md)
 - [Imperialism](https://en.wikipedia.org/wiki/Imperialism)
 - [Romanitas](https://es.wikipedia.org/wiki/Romanitas)
 - [Polity](https://en.wikipedia.org/wiki/Polity)

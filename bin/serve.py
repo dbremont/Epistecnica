@@ -115,7 +115,7 @@ KOINOMIA_POLITY_NEW = "/corpus/notes/social/collective/polity"
 KOINOMIA_ACTOR_OLD = "/corpus/notes/social/actor/public/"
 KOINOMIA_ACTOR_NEW = "/corpus/notes/social/collective/governance/actor/"
 KOINOMIA_ACTION_OLD = "/corpus/notes/social/dynamic/action/public/"
-KOINOMIA_ACTION_NEW = "/corpus/notes/social/collective/governance/action/"
+KOINOMIA_ACTION_NEW = "/corpus/notes/social/collective/governance/"
 KOINOMIA_POLITY_MD_OLD = "/corpus/notes/social/actor/collective/polity.md"
 KOINOMIA_POLITY_MD_NEW = "/corpus/notes/social/collective/polity/polity.md"
 KOINOMIA_WORLD_MD_OLD = "/corpus/notes/social/actor/public/polity/world.md"
@@ -128,11 +128,108 @@ KOINOMIA_REGION_MD_CURRENT = "/corpus/notes/social/koinomia/region.md"
 KOINOMIA_REGION_MD_NEW = "/corpus/notes/social/collective/space/region.md"
 KOINOMIA_DOMAIN_OLD = "/corpus/notes/social/koinomia/action/problem/dimension"
 KOINOMIA_DOMAIN_PREV = "/corpus/notes/social/koinomia/action/domain"
-KOINOMIA_DOMAIN_NEW = "/corpus/notes/social/collective/governance/action/problem"
+KOINOMIA_DOMAIN_NEW = "/corpus/notes/social/collective/governance/"
+ACTION_PROBLEM_OLD = "/corpus/notes/social/collective/governance/action/problem/"
+ACTION_INSTRUMENT_OLD = "/corpus/notes/social/collective/governance/action/instrument/"
+ACTION_PROBLEM_MD = "/corpus/notes/social/collective/governance/problem.md"
+ACTION_INSTRUMENT_MD = "/corpus/notes/social/collective/governance/instrument.md"
+ACTION_ROOT = "/corpus/notes/social/collective/governance/"
+ACTION_OLD_PREFIX = "/corpus/notes/social/collective/governance/action/"
+GOVERNANCE_GENERAL_OLD = "/corpus/notes/social/collective/governance/general/"
+GOVERNANCE_GENERAL_MOVED = {
+    "general/src/director-appointment-process.md": "bureaucracy/director-appointment-process.md",
+    "general/src/recognition.md": "bureaucracy/recognition.md",
+    "general/unclassified-tools.md": "instrument.md",
+}
+RESEARCH_SYSTEMS_MOVED = {
+    "/corpus/notes/social/meta/basic-research-system.md": "/corpus/notes/social/collective/governance/domain/research/basic-research-system.md",
+    "/corpus/notes/social/meta/technical-research-system.md": "/corpus/notes/social/collective/governance/domain/research/technical-research-system.md",
+}
+INSTITUTIONAL_OLD = "/corpus/notes/social/collective/governance/system/institutional/"
+INSTITUTIONAL_PREV = "/corpus/notes/social/collective/governance/institutional/"
+INSTITUTIONAL_MOVED = {
+    "regulation-and-governance.md": "instrument.md",
+    "supply-chain-security.md": "domain/production/supply-chain-security.md",
+    "industry-association.md": "domain/production/industry-association.md",
+    "cluster-representative-association.md": "domain/production/cluster-representative-association.md",
+    "cameralist-and-colbertist-instruments.md": "informe/cameralism.md",
+    "institutional-design.md": "system/readme.md",
+}
+ACTION_README_OLD = "/corpus/notes/social/collective/governance/action/readme.md"
+ACTION_README_NEW = "/corpus/notes/social/collective/governance/collective-action.md"
+GOVERNANCE_MD_OLD = "/corpus/notes/social/collective/governance/governance.md"
+GOVERNANCE_MD_NEW = "/corpus/notes/social/collective/governance/readme.md"
+GOVERNANCE_DOMAINS = {
+    "labor", "legal", "infrastructure", "market", "regulation", "production",
+    "urbanism", "finance", "monetary", "education", "health", "research",
+    "state", "cognition", "communication", "computation", "international",
+}
+GOVERNANCE_DOMAIN_ROOT = "/corpus/notes/social/collective/governance/domain/"
+GOVERNANCE_RECLASSIFIED = {
+    "/corpus/notes/social/collective/governance/government.md": "system/government.md",
+    "/corpus/notes/social/collective/governance/procurement.md": "system/procurement.md",
+    "/corpus/notes/social/collective/governance/public-agency.md": "actor/public-agency.md",
+    "/corpus/notes/social/collective/governance/corruption.md": "failure/corruption.md",
+    "/corpus/notes/social/collective/governance/justice.md": "domain/legal/justice.md",
+    "/corpus/notes/social/collective/governance/protectionism.md": "domain/market/protectionism.md",
+    "/corpus/notes/social/collective/governance/tarrif.md": "domain/market/tarrif.md",
+    "/corpus/notes/social/collective/governance/upgrading.md": "domain/production/upgrading.md",
+    "/corpus/notes/social/collective/governance/tecno-productive-policy-toolbox.md": "domain/production/tecno-productive-policy-toolbox.md",
+    "/corpus/notes/social/collective/governance/productive-policy.md": "domain/production/productive-policy.md",
+}
+GOVERNANCE_RECLASSIFIED_DIRS = {
+    "/corpus/notes/social/collective/governance/miscellanea/": "domain/miscellanea/",
+}
+BUREAUCRACY_OLD_DIR = "/corpus/notes/social/collective/governance/domain/bureaucracy/"
+BUREAUCRACY_NEW_DIR = "/corpus/notes/social/collective/governance/bureaucracy/"
+BUREAUCRACY_ROOT_NEW = "/corpus/notes/social/collective/governance/bureaucracy/"
+BUREAUCRACY_MOVED = {
+    "/corpus/notes/social/collective/governance/administration.md": "system/administration.md",
+    "/corpus/notes/social/collective/governance/civil-service.md": "bureaucracy/civil-service.md",
+    "/corpus/notes/social/collective/governance/gov-wide-administration.md": "system/gov-wide-administration.md",
+    "/corpus/notes/social/collective/governance/hru.md": "bureaucracy/hru.md",
+    "/corpus/notes/social/collective/governance/mandarinate.md": "bureaucracy/mandarinate.md",
+    "/corpus/notes/social/collective/governance/course-of-honors.md": "bureaucracy/course-of-honors.md",
+}
+REPRESENTATION_OLD = "/corpus/notes/social/collective/governance/representation.md"
+REPRESENTATION_NEW = "/corpus/notes/social/collective/governance/representation/representation.md"
+REPRESENTATION_SYSTEM_OLD = "/corpus/notes/social/collective/governance/representation-system.md"
+REPRESENTATION_SYSTEM_NEW = "/corpus/notes/social/collective/governance/representation/representation-system.md"
+EXECUTION_ADMIN_OLD = "/corpus/notes/social/collective/governance/bureaucracy/administration.md"
+EXECUTION_ADMIN_NEW = "/corpus/notes/social/collective/governance/system/administration.md"
+EXECUTION_GOVWIDE_OLD = "/corpus/notes/social/collective/governance/bureaucracy/gov-wide-administration.md"
+EXECUTION_GOVWIDE_NEW = "/corpus/notes/social/collective/governance/system/gov-wide-administration.md"
+STATE_DOMAIN_OLD = "/corpus/notes/social/collective/governance/domain/state/"
+STATE_FINANCE_NEW = "/corpus/notes/social/collective/governance/domain/finance/"
+STATE_ROOT_NEW = "/corpus/notes/social/collective/governance/"
+STATE_REST = {
+    "corruption.md": "corruption.md",
+    "government.md": "government.md",
+    "justice/justice.md": "justice.md",
+    "procurement/procurement.md": "procurement.md",
+    "representation/representation.md": "representation.md",
+    "governance/governance.md": "readme.md",
+}
+
+
+def governance_dest(rest: str) -> str:
+    """Map a post-action path to the current governance tree (domain-aware)."""
+    if rest in GOVERNANCE_GENERAL_MOVED:
+        return ACTION_ROOT + GOVERNANCE_GENERAL_MOVED[rest]
+    if rest in ("general", "general/"):
+        return ACTION_ROOT + "bureaucracy/"
+    if rest in ("institutional", "institutional/"):
+        return ACTION_ROOT + "instrument.md"
+    if rest.startswith("institutional/"):
+        return ACTION_ROOT + INSTITUTIONAL_MOVED.get(rest[len("institutional/"):], "instrument.md")
+    head = rest.split("/", 1)[0]
+    if head in GOVERNANCE_DOMAINS:
+        return GOVERNANCE_DOMAIN_ROOT + rest
+    return ACTION_ROOT + rest
 INVESTMENT_MD_PREV = "/corpus/notes/social/koinomia/action/domain/investment/investment.md"
 INVESTMENT_MD_ALLOC = "/corpus/notes/social/koinomia/action/domain/finance/state-capital-allocation.md"
 INVESTMENT_MD_ALLOC_FLAT = "/corpus/notes/social/koinomia/action/problem/finance/state-capital-allocation.md"
-INVESTMENT_MD_NEW = "/corpus/notes/social/collective/governance/action/problem/finance/investment.md"
+INVESTMENT_MD_NEW = "/corpus/notes/social/collective/governance/domain/finance/investment.md"
 URBANISM_SOCIAL = "/corpus/notes/social/koinomia/action/problem/urbanism/"
 URBANISM_TECH = "/corpus/notes/technica/general/urbanism/"
 URBANISM_MOVED = {
@@ -150,7 +247,8 @@ BEHAVIOR_MODEL_OLD = "/corpus/notes/nature/life/organism/human/behavioral/concep
 BEHAVIOR_MODEL_DIR = "/corpus/notes/nature/life/organism/human/behavioral/"
 BEHAVIOR_SOCIAL = "/corpus/notes/social/dynamic/behavior/"
 HUMAN_LANGUAGE_MD = "/corpus/notes/nature/life/organism/human/language.md"
-HUMAN_LANGUAGE_MODEL = "/corpus/notes/nature/life/organism/human/cognitive/conceptual-model-cognition/"
+COGNITIVE_MODEL_OLD = "/corpus/notes/nature/life/organism/human/cognitive/conceptual-model-cognition/"
+COGNITIVE_DIR = "/corpus/notes/nature/life/organism/human/cognitive/"
 HUMAN_LANGUAGE_DIR = "/corpus/notes/nature/life/organism/human/language/"
 HUMAN_LANGUAGE_MOVED = {
     "language-acquisition.md",
@@ -172,7 +270,7 @@ HUMAN_LANGUAGE_MOVED = {
 PRIVATE_ACTOR_OLD = "/corpus/notes/social/actor/actor.md"
 PRIVATE_ACTOR_NEW = "/corpus/notes/social/actor/private-actor.md"
 PUBLIC_AGENCY_OLD = "/corpus/notes/social/koinomia/action/agency.md"
-PUBLIC_AGENCY_NEW = "/corpus/notes/social/collective/governance/action/public-agency.md"
+PUBLIC_AGENCY_NEW = "/corpus/notes/social/collective/governance/actor/public-agency.md"
 HUMAN_BEHAVIORAL_OLD = "/corpus/notes/nature/life/organism/human/behavioral.md"
 HUMAN_BEHAVIORAL_NEW = "/corpus/notes/social/dynamic/behavior/human/behavioral.md"
 REPRESENTATION_OLD = "/corpus/notes/social/koinomia/representation/"
@@ -201,9 +299,9 @@ PUBLIC_TYPE_MOVED = {
     "pri.md",
 }
 HRU_OLD = "/corpus/notes/social/koinomia/actor/instance/hru.md"
-HRU_NEW = "/corpus/notes/social/collective/governance/hru.md"
+HRU_NEW = "/corpus/notes/social/collective/governance/bureaucracy/hru.md"
 SUZHOU_OLD = "/corpus/notes/social/koinomia/actor/instance/suzhou-industrial-park.md"
-SUZHOU_NEW = "/corpus/notes/social/collective/governance/action/instance/suzhou-industrial-park.md"
+SUZHOU_NEW = "/corpus/notes/social/collective/governance/writing/case/suzhou-industrial-park.md"
 INTL_POLITY_OLD = "/corpus/notes/social/koinomia/polity/international/"
 INTL_ACTOR_NEW = "/corpus/notes/social/collective/governance/actor/instance/international/"
 INTL_MOVED = {
@@ -238,15 +336,20 @@ POLICY_NEW = "/corpus/notes/social/dynamic/action/guidance/policy.md"
 COMMODITY_NEW = "/corpus/notes/social/coordinator/market/instance/commodity/commodity-trading-system.md"
 TALENT_RESEARCH = "/corpus/notes/social/dynamic/research/talent-attraction.md"
 MSTP_OLD = "/corpus/notes/social/dynamic/action/organization/medical-scientist-training-program.md"
-MSTP_NEW = "/corpus/notes/social/collective/governance/action/instance/medical-scientist-training-program.md"
+MSTP_NEW = "/corpus/notes/social/collective/governance/writing/case/medical-scientist-training-program.md"
 INSTANCE_FROM = "/corpus/notes/social/koinomia/action/informe/"
-INSTANCE_TO = "/corpus/notes/social/koinomia/action/instance/"
+INSTANCE_TO = "/corpus/notes/social/collective/governance/writing/case/"
+ACTION_INSTANCE_OLD = "/corpus/notes/social/collective/governance/action/instance/"
+ACTION_CASE_NEW = "/corpus/notes/social/collective/governance/writing/case/"
 INFORME_FLAT = "/corpus/notes/social/koinomia/action/informe/"
 GUIDANCE_DIR = "/corpus/notes/social/dynamic/action/guidance/"
 INFORME_FRAMEWORK = {
     "change-framework.md",
     "social-region-change-toolkit-foundation.md",
 }
+ECONOMIC_STATECRAFT_OLD = "/corpus/notes/miscellanea/unclassified/the-art-of-economic-statecraft.md"
+ECONOMIC_STATECRAFT_LEGACY = "/corpus/notes/unclassified/the-art-of-economic-statecraft.md"
+ECONOMIC_STATECRAFT_NEW = "/corpus/notes/social/collective/governance/writing/informe/the-art-of-economic-statecraft.md"
 INSTANCE_MOVED = {
     "case-study-2030-agenda-for-sustainable-development.md",
     "case-study-brazil-agricultural-industry.md",
@@ -713,12 +816,114 @@ class HubHandler(SimpleHTTPRequestHandler):
             self._redirect(MSTP_NEW)
             return True
 
+        if path.startswith(ACTION_INSTANCE_OLD):
+            self._redirect(ACTION_CASE_NEW + path[len(ACTION_INSTANCE_OLD):])
+            return True
+
+        if path in (ACTION_PROBLEM_OLD[:-1], ACTION_PROBLEM_OLD):
+            self._redirect(ACTION_PROBLEM_MD)
+            return True
+        if path in (ACTION_INSTRUMENT_OLD[:-1], ACTION_INSTRUMENT_OLD):
+            self._redirect(ACTION_INSTRUMENT_MD)
+            return True
+        if path.startswith(ACTION_PROBLEM_OLD):
+            rest = path[len(ACTION_PROBLEM_OLD):]
+            self._redirect(ACTION_PROBLEM_MD if rest in ("", "readme.md") else governance_dest(rest))
+            return True
+        if path.startswith(ACTION_INSTRUMENT_OLD):
+            rest = path[len(ACTION_INSTRUMENT_OLD):]
+            self._redirect(ACTION_INSTRUMENT_MD if rest in ("", "readme.md") else governance_dest(rest))
+            return True
+
+        if path == ACTION_README_OLD:
+            self._redirect(ACTION_README_NEW)
+            return True
+        if path == GOVERNANCE_MD_OLD:
+            self._redirect(GOVERNANCE_MD_NEW)
+            return True
+        for domain in GOVERNANCE_DOMAINS:
+            old = "/corpus/notes/social/collective/governance/" + domain + "/"
+            if path == old[:-1]:
+                self._redirect(GOVERNANCE_DOMAIN_ROOT + domain)
+                return True
+            if path.startswith(old):
+                self._redirect(GOVERNANCE_DOMAIN_ROOT + domain + "/" + path[len(old):])
+                return True
+        if path in (INSTITUTIONAL_PREV[:-1], INSTITUTIONAL_PREV):
+            self._redirect(ACTION_ROOT + "instrument.md")
+            return True
+        if path.startswith(INSTITUTIONAL_PREV):
+            rest = path[len(INSTITUTIONAL_PREV):]
+            self._redirect(ACTION_ROOT + INSTITUTIONAL_MOVED.get(rest, "instrument.md"))
+            return True
+        if path in (INSTITUTIONAL_OLD[:-1], INSTITUTIONAL_OLD):
+            self._redirect(ACTION_ROOT + "instrument.md")
+            return True
+        if path.startswith(INSTITUTIONAL_OLD):
+            rest = path[len(INSTITUTIONAL_OLD):]
+            self._redirect(ACTION_ROOT + INSTITUTIONAL_MOVED.get(rest, "instrument.md"))
+            return True
+        if path in RESEARCH_SYSTEMS_MOVED:
+            self._redirect(RESEARCH_SYSTEMS_MOVED[path])
+            return True
+        if path in (GOVERNANCE_GENERAL_OLD[:-1], GOVERNANCE_GENERAL_OLD):
+            self._redirect("/corpus/notes/social/collective/governance/bureaucracy/")
+            return True
+        for old, new in GOVERNANCE_GENERAL_MOVED.items():
+            if path == "/corpus/notes/social/collective/governance/" + old:
+                self._redirect("/corpus/notes/social/collective/governance/" + new)
+                return True
+        if path in GOVERNANCE_RECLASSIFIED:
+            self._redirect("/corpus/notes/social/collective/governance/" + GOVERNANCE_RECLASSIFIED[path])
+            return True
+        for old, new in GOVERNANCE_RECLASSIFIED_DIRS.items():
+            if path.startswith(old):
+                self._redirect("/corpus/notes/social/collective/governance/" + new + path[len(old):])
+                return True
+        if path == REPRESENTATION_OLD:
+            self._redirect(REPRESENTATION_NEW)
+            return True
+        if path == REPRESENTATION_SYSTEM_OLD:
+            self._redirect(REPRESENTATION_SYSTEM_NEW)
+            return True
+        if path == EXECUTION_ADMIN_OLD:
+            self._redirect(EXECUTION_ADMIN_NEW)
+            return True
+        if path == EXECUTION_GOVWIDE_OLD:
+            self._redirect(EXECUTION_GOVWIDE_NEW)
+            return True
+        if path.startswith(BUREAUCRACY_OLD_DIR):
+            rest = path[len(BUREAUCRACY_OLD_DIR):]
+            self._redirect(BUREAUCRACY_NEW_DIR + rest)
+            return True
+        if path in BUREAUCRACY_MOVED:
+            self._redirect(BUREAUCRACY_ROOT_NEW + BUREAUCRACY_MOVED[path])
+            return True
+        if path.startswith(STATE_DOMAIN_OLD):
+            rest = path[len(STATE_DOMAIN_OLD):]
+            if rest.startswith("finance/"):
+                self._redirect(STATE_FINANCE_NEW + rest[len("finance/"):])
+                return True
+            self._redirect(STATE_ROOT_NEW + STATE_REST.get(rest, rest))
+            return True
+        if path in (ACTION_OLD_PREFIX[:-1], ACTION_OLD_PREFIX):
+            self._redirect(ACTION_ROOT)
+            return True
+        if path.startswith(ACTION_OLD_PREFIX):
+            rest = path[len(ACTION_OLD_PREFIX):]
+            self._redirect(governance_dest(rest))
+            return True
+
         if path.startswith(INSTANCE_FROM):
             rest = path[len(INSTANCE_FROM):]
             name = rest.split("/")[-1]
             if name in INSTANCE_MOVED:
                 self._redirect(INSTANCE_TO + name)
                 return True
+
+        if path in (ECONOMIC_STATECRAFT_OLD, ECONOMIC_STATECRAFT_LEGACY):
+            self._redirect(ECONOMIC_STATECRAFT_NEW)
+            return True
 
         if path == INFORME_FLAT + "policy/case-study.md":
             self._redirect(INFORME_FLAT + "case-study.md")
@@ -730,11 +935,13 @@ class HubHandler(SimpleHTTPRequestHandler):
                 self._redirect(GUIDANCE_DIR + name)
                 return True
 
-        if path.startswith(HUMAN_LANGUAGE_MODEL):
-            rest = path[len(HUMAN_LANGUAGE_MODEL):]
+        if path.startswith(COGNITIVE_MODEL_OLD):
+            rest = path[len(COGNITIVE_MODEL_OLD):]
             if rest in HUMAN_LANGUAGE_MOVED:
                 self._redirect(HUMAN_LANGUAGE_DIR + rest)
                 return True
+            self._redirect(COGNITIVE_DIR + rest)
+            return True
 
         for prefix in (KOINOMIA_DOMAIN_OLD, KOINOMIA_DOMAIN_PREV):
             if path == prefix or path.startswith(prefix + "/"):
@@ -791,7 +998,7 @@ class HubHandler(SimpleHTTPRequestHandler):
             return True
 
         if path == "/corpus/notes/social/collective/action":
-            self._redirect("/corpus/notes/social/collective/governance/action/")
+            self._redirect("/corpus/notes/social/collective/governance/")
             return True
 
         if path.startswith("/corpus/notes/social/collective/actor/"):
@@ -801,7 +1008,7 @@ class HubHandler(SimpleHTTPRequestHandler):
 
         if path.startswith("/corpus/notes/social/collective/action/"):
             rest = path[len("/corpus/notes/social/collective/action/"):]
-            self._redirect("/corpus/notes/social/collective/governance/action/" + rest)
+            self._redirect("/corpus/notes/social/collective/governance/" + rest)
             return True
 
         # The state-action atlas became the collective-action atlas.

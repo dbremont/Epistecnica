@@ -1,9 +1,104 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # China
 
-## Industrial and Technology Policy Thinking
+> This profile records China as a collective: its agency, the facets through which its collective life is read, and its geography.
+
+## Overview
+
+**What is this collective?** The profile records China as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| China | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Industrial and Technology Policy Thinking
 
 > The People's Republic of China's path from a poor agrarian economy to an industrial
 > and technological power was argued out, decade by decade, as a series of concrete
@@ -70,7 +165,7 @@ Truffle pigs in China can fine truffles in mountains faster than specially train
 
 - ...
 
-## Knowledge Sysetm
+### Knowledge Sysetm
 
 > Education was an early channel of foreign collaboration, and the joint-venture campus was its instrument: an offshore award delivered in China with a Chinese partner, under a regulator that was still writing the rules. [Sullivan & Silver (1997)](/view.html?p=documents/papers/sullivan-silver-1997-rmit-wuhan-project.md) report the RMIT Wuhan project, one of the first, and the problems they name are the ones that stayed: accreditation of the partner, equivalence of the award, and who controls the curriculum when the awarding body sits offshore.
 
@@ -80,7 +175,7 @@ Truffle pigs in China can fine truffles in mountains faster than specially train
 - [ ]  https://english.beijing.gov.cn/government/policytoolkittwo/index.html
 - [ ]  https://english.beijing.gov.cn/government/policytoolkittwo/INV_Policy_Text/202505/t20250515_4089823.html
 
-## Foreign Investment Incentive System Structure
+### Foreign Investment Incentive System Structure
 
 - How this incetnive system was born - adn evolve? What this incentive sysetm - (plahed) or emernged?
 Y
@@ -107,17 +202,15 @@ It is about:
 - Control of strategic assets
 - Dynamic tightening after learning is achieved
 
-## Legal Framework
+### Legal Framework
 
 - [China’s New Private Economy Promotion Law: Good Intentions Meet Weak Government Accountability](https://npcobserver.com/2025/05/china-private-economy-law-government-accountability/)
-
-## QA
 
 ### What is the Role of Joint Ventures in Firm Capability Development and Potential? Which types of techniques can diffuse through this method?   What are the limits of Joint-Venture?
 
 > ...
 
-## Origins of the Yiwu Market
+### Origins of the Yiwu Market
 
 The reform-era origin thread: the founding of Yiwu's small-commodities
 market and the Xiaogang decollectivization story — in the popular account
@@ -137,7 +230,7 @@ risk was real.
 - Zhou, Yan & Sun (2022), Research Policy — [Climbing the Ladder: Inward Sourcing as an Upgrading Capability in Global Value Chains](https://doi.org/10.1016/j.respol.2021.104439)
 - …
 
-## Lab-to-Factory: SIAT and the Technology Achievement Supermarket
+### Lab-to-Factory: SIAT and the Technology Achievement Supermarket
 
 > At a special supermarket in Shenzhen, the shelves hold cards rather than goods: more than 1,000 frontier achievements from the Shenzhen Institutes of Advanced Technology (SIAT) of the Chinese Academy of Sciences, sorted by track and linked by QR code to the technology, its application scenarios and the developer's contact details. The model is an attempt to make the transfer from laboratory to production line a matching problem rather than an archive problem. [Global Times, 28 October 2026](https://www.globaltimes.cn/page/202610/1373127.shtml?id=11)
 

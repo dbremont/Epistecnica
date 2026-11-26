@@ -207,7 +207,7 @@ Three frames act on the same object at different scales, and the corpus files ea
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social schema this note follows
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the technical schema the carried decomposition follows
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the criteria applied in the evaluation above
-- [Urbanismo](/view.html?p=notes/social/collective/governance/action/problem/urbanism/urbanismo.md) — the urbanism scope the settlement is studied in
+- [Urbanismo](/view.html?p=notes/social/collective/governance/domain/urbanism/urbanismo.md) — the urbanism scope the settlement is studied in
 - [Urban Design](/view.html?p=notes/technica/general/urbanism/urban-design.md) — the design of the settlement's form and public space
 - [Urban Mobility](/view.html?p=notes/technica/general/urbanism/urban-mobility.md) — the movement system the territory organizes
 - [Urban Drainage System](/view.html?p=notes/technica/general/urbanism/urban-drainage-system.md) — one technical network, worked in full

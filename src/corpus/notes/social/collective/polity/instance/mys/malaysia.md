@@ -4,24 +4,131 @@ tags: [note, social]
 
 # 🇲🇾 Malaysia
 
-> This guide provides a structured framework for developing in-depth country profiles, with a focus on the institutional, historical, and sectoral dimensions of national economic development. It is designed for researchers, analysts, policy practitioners, and students who seek to understand not just what a country produces, but how and through which institutions, policies, and historical pathways it came to do so.
+> This profile records Malaysia as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Meta
+## Overview
 
-| Field              | Description                                      |
-| ------------------ | ------------------------------------------------ |
-| **Country Name**   | Malaysia                                         |
-| **Tags**           | Economic Analysis, Southeast Asia, Emerging Economy, Statecraft |
-| **Profile ID**     | MYS-2023-001                                     |
-| **Language Level** | 8                                                |
-| **Status**         | Completed                                        |
+**What is this collective?** The profile records Malaysia as a polity; the table gives the identity entry that the sections below expand.
 
-## 📜 Economic History
+| Element | Type | Description |
+| --- | --- | --- |
+| Malaysia | Polity | Collective under study. |
 
-**Guiding Questions:**
+## Collective Agency Overview
 
-* What were the key drivers of economic growth in each period?
-* What transitions occurred (agrarian → industrial → service-based)?
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Bank Negara Malaysia (Central Bank), Ministry of Finance, Economic Planning Unit (EPU), Ministry of International Trade and Industry (MITI), Malaysian Investment Development Authority (MIDA), and 5 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Bank Negara Malaysia (Central Bank) | Bank | Role: Monetary policy, financial stability, currency issuance, banking supervision | Established: 1959; Leader: Tan Sri Nor Shamsiah Mohd Yunus |
+| Ministry of Finance | Ministry | Role: Fiscal policy, national budget, economic planning, revenue collection | Established: 1957; Leader: Dato' Sri Anwar Ibrahim |
+| Economic Planning Unit (EPU) | Public Agency | Role: Formulating national development plans, coordinating economic policies | Established: 1950s; Parent: Prime Minister's Department |
+| Ministry of International Trade and Industry (MITI) | Ministry | Role: Trade policy, industrial development, investment promotion | Established: 1990; Leader: Tengku Datuk Seri Zafrul Abdul Aziz |
+| Malaysian Investment Development Authority (MIDA) | Public Agency | Role: Promoting foreign and domestic investment, approving manufacturing projects | Established: 1967; Leader: Sikh Shamsul Ibrahim Abdul Aziz; Parent: MITI |
+| Securities Commission Malaysia | Public Agency | Role: Regulating and developing the securities and futures industries | Established: 1993; Leader: Datuk Seri Dr. Awang Adek Hussin |
+| Bursa Malaysia | Public Agency | Role: Operating stock exchange, facilitating capital raising | Established: 1964; Leader: Datuk Muhammad Umar Swift |
+| [Khazanah Nasional](/view.html?p=notes/social/collective/governance/actor/instance/finance/khazanah-nasional.md) | Public Agency | Role: Sovereign wealth fund, strategic investments in key industries | Established: 1993; Leader: Amirul Feisal Wan Zahir; Parent: Minister of Finance (Incorporated) |
+| Malaysia Competition Commission | Public Agency | Role: Enforcing competition law, preventing anti-competitive practices | Established: 2011; Leader: Dr. Ismail Alias |
+| Royal Malaysian Customs Department | Public Agency | Role: Trade facilitation, customs duties, tax collection | Established: Pre-independence; Leader: Datuk Seri Abdul Latif Abdul Kadir; Parent: Ministry of Finance |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 5 elements — Services, Manufacturing, Agriculture, Mining and Quarrying, Construction. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Services | Industry | Description: Largest sector including finance, wholesale and retail trade, tourism, and education. Growth of Islamic finance, digital services, and medical tourism. Impact of COVID-19 on tourism subsector.; GDP contribution: ~55% |
+| Manufacturing | Industry | Description: Key driver of exports, particularly electronics and electrical products, petroleum products, and chemicals. Shift toward higher value-added and technology-intensive products. Development of electric vehicle ecosystem.; GDP contribution: ~23% |
+| Agriculture | Industry | Description: Traditional sector including palm oil, rubber, rice, and cocoa. Malaysia is world's second-largest palm oil producer. Adoption of sustainable practices and technology in agriculture.; GDP contribution: ~8% |
+| Mining and Quarrying | Industry | Description: Includes petroleum and natural gas extraction, tin mining. Malaysia is net oil exporter. Efforts to maximize resource value through downstream processing.; GDP contribution: ~7% |
+| Construction | Industry | Description: Significant infrastructure development including transportation networks, urban development, and affordable housing programs. Impact of government stimulus packages.; GDP contribution: ~4% |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 10 elements — Ministry of Science, Technology and Innovation (MOSTI), Academy of Sciences Malaysia, Malaysian Nuclear Agency, Malaysian Palm Oil Board (MPOB), Malaysian Rubber Board (MRB), and 5 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Ministry of Science, Technology and Innovation (MOSTI) | Research Institute | Established: 1973; Leader: Chang Lih Kang; Focus: Formulating national science and technology policies |
+| Academy of Sciences Malaysia | Research Institute | Established: 1995; Leader: Academician Emeritus Tan Sri Datuk Dr. Ahmad Tajuddin Ali; Focus: Advising government on science and technology matters |
+| Malaysian Nuclear Agency | Research Institute | Established: 1972; Leader: Dr. Hamdani Salleh; Parent: MOSTI; Focus: Nuclear technology research and applications |
+| Malaysian Palm Oil Board (MPOB) | Research Institute | Established: 2000; Leader: Dr. Ahmad Parveez Ghulam Kadir; Parent: Ministry of Plantation Industries and Commodities; Focus: Palm oil research, development and promotion |
+| Malaysian Rubber Board (MRB) | Research Institute | Established: 1998; Leader: Datuk Dr. Zairossani Mohd Nor; Parent: Ministry of Plantation Industries and Commodities; Focus: Rubber industry research and development |
+| Forest Research Institute Malaysia (FRIM) | Research Institute | Established: 1929; Leader: Dr. Ismail Parlan; Parent: Ministry of Natural Resources, Environment and Climate Change; Focus: Forestry research, forest products development |
+| SIRIM Berhad | Research Institute | Established: 1996; Leader: Dr. Zainal Abidin Mohd Yusof; Focus: Industrial research, technology development, standards and quality |
+| MIMOS Berhad | Research Institute | Established: 1985; Leader: Iskandar Samad; Parent: MOSTI; Focus: Applied research in advanced technologies |
+| Agro-Biotechnology Institute Malaysia | Research Institute | Established: 2005; Leader: Dr. Rusli Ibrahim; Parent: MOSTI; Focus: Agricultural biotechnology research |
+| Malaysian Institute of Microelectronic Systems (MIMOS) | Research Institute | Established: 1985; Leader: Iskandar Samad; Parent: MOSTI; Focus: Microelectronics and ICT research |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 8 elements — Pre-independence (Pre-1957), Import Substitution Industrialization (1957-1970), Export-Oriented Industrialization (1970-1980), Heavy Industries Development (1980-1987), Industrial Master Plan (1986-1995), and 3 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Pre-independence (Pre-1957) | Policy | Colonial focus on extraction of raw materials (rubber, tin) with minimal processing industries |
+| Import Substitution Industrialization (1957-1970) | Policy | Pioneer Industries Ordinance (1958) providing tax incentives; establishment of first industrial estates; focus on consumer goods production to replace imports |
+| Export-Oriented Industrialization (1970-1980) | Policy | Free Trade Zones Act (1971); establishment of Free Trade Zones in Penang, Selangor; Investment Incentives Act (1968); focus on labor-intensive manufacturing (electronics, textiles) |
+| Heavy Industries Development (1980-1987) | Policy | Heavy Industries Corporation of Malaysia (HICOM) established (1980); National car projects (Proton, 1983); development of steel, cement, and petrochemical industries; state-led industrialization in strategic sectors |
+| Industrial Master Plan (1986-1995) | Plan | First Industrial Master Plan (IMP1) launched (1986); promotion of resource-based manufacturing; privatization of state-owned enterprises; development of supporting industries and vendor programs |
+| Technology-Driven Industrialization (1996-2005) | Policy | Second Industrial Master Plan (IMP2) launched (1996); Multimedia Super Corridor (MSC) launched (1996); focus on technology-intensive industries and knowledge economy; development of small and medium enterprises (SMEs) |
+| Knowledge-Based Economy (2006-2015) | Policy | Third Industrial Master Plan (IMP3) launched (2006); focus on high-value added and knowledge-intensive activities; development of services sector alongside manufacturing; emphasis on innovation and R&D |
+| Industry 4.0 and Digital Economy (2016-Present) | Policy | National Policy on Industry 4.0 (Industry4WRD) launched (2018); Malaysia Digital Economy Blueprint (MDEB) launched (2021); focus on digital transformation, automation, and advanced manufacturing; development of green technology and sustainable industries |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
+
 | **Period**            | **Key Events and Developments** |
 | --------------------- | ------------------------------- |
 | Pre-modern Era        | Traditional agrarian economy focused on rice cultivation and fishing; strategic location along trade routes between India and China; early involvement in spice trade and regional commerce; Malay Sultanates controlled trade and resources; subsistence economy with limited international trade |
@@ -31,95 +138,8 @@ tags: [note, social]
 | Asian Financial Crisis and Recovery (1997-2000s) | Severe impact of 1997 Asian Financial Crisis; implementation of capital controls and economic stimulus measures; recovery through export growth and domestic demand stimulation; diversification into services sector, particularly finance and Islamic banking; development of Multimedia Super Corridor (MSC) to promote IT sector; Vision 2020 launched to achieve developed nation status |
 | Modern Era (2010-Present) | Transition toward high-income economy status; Economic Transformation Programme (ETP) launched in 2010; growth of digital economy and technology sectors; increased focus on sustainable development and green economy; challenges from middle-income trap and global economic uncertainties; COVID-19 pandemic impact and recovery measures; recent focus on addressing cost of living issues and economic inequality |
 
-## 🏛️ Economic Statecraft Institutions
+### What are the strategic challenges and opportunities?
 
-**Guiding Questions:**
-
-* What are the main economic governance bodies?
-* How centralized or decentralized is economic policy?
-* How are finance, trade, and innovation coordinated?
-* Are institutions independent or politically controlled?
-
-| Institution            | Established | Defunct Date | President/Leader | Parent Organization | Key Roles and Functions |
-| ---------------------- | ----------- | ------------ | ---------------- | ------------------- | ----------------------- |
-| Bank Negara Malaysia (Central Bank) | 1959 | - | Tan Sri Nor Shamsiah Mohd Yunus | - | Monetary policy, financial stability, currency issuance, banking supervision |
-| Ministry of Finance | 1957 | - | Dato' Sri Anwar Ibrahim | - | Fiscal policy, national budget, economic planning, revenue collection |
-| Economic Planning Unit (EPU) | 1950s | - | - | Prime Minister's Department | Formulating national development plans, coordinating economic policies |
-| Ministry of International Trade and Industry (MITI) | 1990 | - | Tengku Datuk Seri Zafrul Abdul Aziz | - | Trade policy, industrial development, investment promotion |
-| Malaysian Investment Development Authority (MIDA) | 1967 | - | Sikh Shamsul Ibrahim Abdul Aziz | MITI | Promoting foreign and domestic investment, approving manufacturing projects |
-| Securities Commission Malaysia | 1993 | - | Datuk Seri Dr. Awang Adek Hussin | - | Regulating and developing the securities and futures industries |
-| Bursa Malaysia | 1964 | - | Datuk Muhammad Umar Swift | - | Operating stock exchange, facilitating capital raising |
-| [Khazanah Nasional](/view.html?p=notes/social/collective/governance/actor/instance/finance/khazanah-nasional.md) | 1993 | — | Amirul Feisal Wan Zahir | Minister of Finance (Incorporated) | Sovereign wealth fund, strategic investments in key industries |
-| Malaysia Competition Commission | 2011 | - | Dr. Ismail Alias | - | Enforcing competition law, preventing anti-competitive practices |
-| Royal Malaysian Customs Department | Pre-independence | - | Datuk Seri Abdul Latif Abdul Kadir | Ministry of Finance | Trade facilitation, customs duties, tax collection |
-
-## 🔬 Research & Development (R&D) Actors
-
-**Guiding Questions:**
-
-* What are the major centers of scientific and technological production?
-* How is R\&D funded (public, private, international)?
-* Is there strong academia–industry collaboration?
-* What are the country’s flagship scientific domains?
-
-| Institution                | Established | President/Leader | Parent Organization | Primary Focus Areas |
-| -------------------------- | ----------- | ---------------- | ------------------- | ------------------- |
-| Ministry of Science, Technology and Innovation (MOSTI) | 1973 | Chang Lih Kang | - | Formulating national science and technology policies |
-| Academy of Sciences Malaysia | 1995 | Academician Emeritus Tan Sri Datuk Dr. Ahmad Tajuddin Ali | - | Advising government on science and technology matters |
-| Malaysian Nuclear Agency | 1972 | Dr. Hamdani Salleh | MOSTI | Nuclear technology research and applications |
-| Malaysian Palm Oil Board (MPOB) | 2000 | Dr. Ahmad Parveez Ghulam Kadir | Ministry of Plantation Industries and Commodities | Palm oil research, development and promotion |
-| Malaysian Rubber Board (MRB) | 1998 | Datuk Dr. Zairossani Mohd Nor | Ministry of Plantation Industries and Commodities | Rubber industry research and development |
-| Forest Research Institute Malaysia (FRIM) | 1929 | Dr. Ismail Parlan | Ministry of Natural Resources, Environment and Climate Change | Forestry research, forest products development |
-| SIRIM Berhad | 1996 | Dr. Zainal Abidin Mohd Yusof | - | Industrial research, technology development, standards and quality |
-| MIMOS Berhad | 1985 | Iskandar Samad | MOSTI | Applied research in advanced technologies |
-| Agro-Biotechnology Institute Malaysia | 2005 | Dr. Rusli Ibrahim | MOSTI | Agricultural biotechnology research |
-| Malaysian Institute of Microelectronic Systems (MIMOS) | 1985 | Iskandar Samad | MOSTI | Microelectronics and ICT research |
-
-## 🏭 Industrial Policy History
-
-**Guiding Questions:**
-
-* How did the country promote or protect its industries?
-* Was industrialization state-led or market-driven?
-* What incentives exist for investment and innovation?
-* What sectors were targeted for development?
-
-| Period                               | Key Policies and Developments |
-| ------------------------------------ | ----------------------------- |
-| Pre-independence (Pre-1957) | Colonial focus on extraction of raw materials (rubber, tin) with minimal processing industries |
-| Import Substitution Industrialization (1957-1970) | Pioneer Industries Ordinance (1958) providing tax incentives; establishment of first industrial estates; focus on consumer goods production to replace imports |
-| Export-Oriented Industrialization (1970-1980) | Free Trade Zones Act (1971); establishment of Free Trade Zones in Penang, Selangor; Investment Incentives Act (1968); focus on labor-intensive manufacturing (electronics, textiles) |
-| Heavy Industries Development (1980-1987) | Heavy Industries Corporation of Malaysia (HICOM) established (1980); National car projects (Proton, 1983); development of steel, cement, and petrochemical industries; state-led industrialization in strategic sectors |
-| Industrial Master Plan (1986-1995) | First Industrial Master Plan (IMP1) launched (1986); promotion of resource-based manufacturing; privatization of state-owned enterprises; development of supporting industries and vendor programs |
-| Technology-Driven Industrialization (1996-2005) | Second Industrial Master Plan (IMP2) launched (1996); Multimedia Super Corridor (MSC) launched (1996); focus on technology-intensive industries and knowledge economy; development of small and medium enterprises (SMEs) |
-| Knowledge-Based Economy (2006-2015) | Third Industrial Master Plan (IMP3) launched (2006); focus on high-value added and knowledge-intensive activities; development of services sector alongside manufacturing; emphasis on innovation and R&D |
-| Industry 4.0 and Digital Economy (2016-Present) | National Policy on Industry 4.0 (Industry4WRD) launched (2018); Malaysia Digital Economy Blueprint (MDEB) launched (2021); focus on digital transformation, automation, and advanced manufacturing; development of green technology and sustainable industries |
-
-## 📊 Key Economic Sectors
-
-**Guiding Questions:**
-
-* What are the dominant productive sectors?
-* Which sectors are export-oriented or import-dependent?
-* How diversified or concentrated is the economy?
-* Are there emerging high-value sectors?
-
-| Sector                   | Description and Key Developments | Approx. GDP Contribution (%) |
-| ------------------------ | -------------------------------- | ---------------------------- |
-| Services | Largest sector including finance, wholesale and retail trade, tourism, and education. Growth of Islamic finance, digital services, and medical tourism. Impact of COVID-19 on tourism subsector. | ~55% |
-| Manufacturing | Key driver of exports, particularly electronics and electrical products, petroleum products, and chemicals. Shift toward higher value-added and technology-intensive products. Development of electric vehicle ecosystem. | ~23% |
-| Agriculture | Traditional sector including palm oil, rubber, rice, and cocoa. Malaysia is world's second-largest palm oil producer. Adoption of sustainable practices and technology in agriculture. | ~8% |
-| Mining and Quarrying | Includes petroleum and natural gas extraction, tin mining. Malaysia is net oil exporter. Efforts to maximize resource value through downstream processing. | ~7% |
-| Construction | Significant infrastructure development including transportation networks, urban development, and affordable housing programs. Impact of government stimulus packages. | ~4% |
-
-## 🧭 Strategic Challenges and Opportunities
-
-**Guiding Questions:**
-
-* What structural constraints affect development?
-* What opportunities exist for growth or reform?
-* How resilient is the economy to global shocks?
-* Where is strategic investment most needed?
 
 | Domain                       | Key Challenges | Strategic Opportunities |
 | ---------------------------- | -------------- | ----------------------- |

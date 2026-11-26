@@ -37,7 +37,7 @@ Here are some key points related to learning curves in economics:
 
 - Absorvative Capacity
 - Learnig Diffusion
-- [Technological Transfer](/view.html?p=notes/social/dynamic/production/technological-transfer.md) — moved to the Production shelf; learning covers the absorptive-capacity side.
+- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md) — on the Research shelf; learning covers the absorptive-capacity side.
 
 ## References
 

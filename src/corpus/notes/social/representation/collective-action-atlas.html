@@ -199,10 +199,6 @@
         .caseitem { border:1px solid var(--border-subtle); border-radius:var(--radius-md); padding:0.45rem 0.6rem; background:var(--bg-card); }
         .caseitem .cs-label { font-size:0.72rem; color:var(--text-primary); font-weight:600; }
         .caseitem .cs-note { font-size:0.68rem; color:var(--text-secondary); line-height:1.5; margin-top:0.15rem; }
-        .relsection { border:1px solid var(--border-medium); border-radius:var(--radius-md); padding:0.6rem 0.7rem; background:var(--bg-card); }
-        .relhead { display:flex; align-items:center; gap:0.5rem; font-size:0.74rem; color:var(--text-secondary); }
-        .relhead .icontile { width:1.3rem; height:1.3rem; border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:#fff; font-size:0.7rem; flex:0 0 auto; }
-        .relhead strong { color:var(--text-primary); }
         .relmeta { display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.5rem; }
         .relmeta .tag { font-family:var(--font-mono); font-size:0.58rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-secondary); border:1px solid var(--border-subtle); border-radius:999px; padding:0.12rem 0.5rem; }
         .relrows { display:flex; flex-direction:column; gap:0.3rem; margin-top:0.6rem; }
@@ -276,7 +272,7 @@
     <main>
         <div class="netcontrols">
             <div class="pillgroup"><span>Show</span>
-                <button class="pill active" data-show="rel" type="button">Relationships</button>
+                <button class="pill active" data-show="rel" type="button">Links</button>
                 <button class="pill active" data-show="counts" type="button">Counts</button>
             </div>
             <div class="viewmodes"><span>View mode</span>
@@ -290,14 +286,14 @@
             <div class="maphead">
                 <div>
                 	<h2>Problem × Instrument Network</h2>        
-			<p class="hint">An N × N map of problem–instrument relationships.</p> 
+			<p class="hint">An N × N map of problem–instrument pairs.</p> 
 		</div>
             </div>
             <div class="mapscroll"><svg id="map" role="img" aria-label="Problem to instrument network map"></svg></div>
             </div>
             <div id="matrixWrap" class="hidden">
             <h2 style="margin-top:1rem">Problem × Instrument Matrix</h2>
-            <p class="hint">Cell dots mark a relationship; dot count marks strength on a 1–5 scale. Click a cell to inspect the pair.</p>
+            <p class="hint">Cell dots mark a pair; dot count marks strength on a 1–5 scale. Click a cell to inspect it.</p>
             <div style="overflow:auto"><table class="atlas matrix" id="matrixTable"></table></div>
             </div>
             <div id="tableWrap" class="hidden">
@@ -306,8 +302,9 @@
             <div style="overflow-x:auto"><table class="atlas" id="dataTable">
                 <thead><tr>
                     <th data-key="problem">Problem</th>
-                    <th data-key="intervention">Intervention (Relationship)</th>
                     <th data-key="instrument">Instrument</th>
+                    <th>Expected outcome</th>
+                    <th>Incentive structure</th>
                 </tr></thead><tbody></tbody>
             </table></div>
             </div>
@@ -335,6 +332,8 @@
         <a href="/explorer.html?dir=notes/social/representation">Representation</a><span class="sep">·</span>
         <a href="collective-action-problems.html">Problems</a><span class="sep">·</span>
         <a href="collective-action-instruments.html">Instruments</a><span class="sep">·</span>
+        <a href="failure-atlas.html">Failures</a><span class="sep">·</span>
+        <a href="collective-action-antipatterns.html">Pathology &amp; Antipattern</a><span class="sep">·</span>
         <a href="collective-action-atlas.json">Data</a>
     </nav>
 </footer>
@@ -652,13 +651,21 @@
             var fn = (x.r.functions && x.r.functions.length) ? '<span class="sub">' + x.r.functions.map(esc).join(" · ") + "</span>" : "";
             var cond = (x.r.conditions && x.r.conditions.length) ? '<span class="sub">' + x.r.conditions.map(esc).join(" · ") + "</span>" : "";
             var actors = (x.r.actors && x.r.actors.length) ? '<span class="sub">Actors: ' + x.r.actors.map(esc).join(" · ") + "</span>" : "";
-            var out = x.r.outcome ? '<span class="sub">Expected outcome: ' + esc(x.r.outcome) + "</span>" : "";
             var impl = x.r.implementation ? '<span class="sub">Implementation: ' + esc(x.r.implementation) + "</span>" : "";
+            var st = x.r.incentiveStructure;
+            var exp = (x.r.expectedOutcomes && x.r.expectedOutcomes.length) ? x.r.expectedOutcomes.join("; ") : (x.r.outcome || "");
+            var stHTML = st
+                ? (st.actors && st.actors.length ? '<span class="sub">Agents: ' + esc(st.actors.join(" · ")) + "</span>" : "") +
+                  (st.actions && st.actions.length ? '<span class="sub">Measured: ' + esc(st.actions.join(" · ")) + "</span>" : "") +
+                  (st.enforcement && st.enforcement.length ? '<span class="sub">Enforced by: ' + esc(st.enforcement.join(" · ")) + "</span>" : "")
+                : '<span class="sub">Derived from the pair</span>';
             tr.innerHTML = '<td class="name">' + esc(x.v.name) +
                 '<span class="sub">' + esc(x.v.statement || "") + "</span></td>" +
-                "<td>" + esc(x.r.name) + '<span class="sub">' + esc(x.r.role) + " · " + x.r.strength + "/5</span>" + fn + cond + actors + out + impl + "</td>" +
                 '<td class="name">' + esc(x.ins ? x.ins.name : "") +
-                '<span class="sub">' + esc(x.ins ? x.ins.description : "") + "</span></td>";
+                '<span class="sub">' + esc(x.ins ? x.ins.description : "") + "</span>" +
+                '<span class="sub">' + esc(x.r.name) + " · " + esc(x.r.role) + " · " + x.r.strength + "/5</span>" + fn + cond + actors + impl + "</td>" +
+                "<td><span class=\"sub\">" + esc(exp) + "</span></td>" +
+                "<td>" + stHTML + "</td>";
             tr.style.cursor = "pointer";
             tr.addEventListener("click", function () { S.focusV = x.v.id; S.selI = x.r.instrument; S.hasSelection = true; S.detailKind = "problem"; S.detailSide = "problem"; syncRel(); setMode("network"); });
             tb.appendChild(tr);
@@ -690,11 +697,52 @@
             return "<div class=\"caseitem\">" + (c.note ? "<div class=\"cs-note\">" + esc(c.note) + "</div>" : "") + "<div class=\"cs-label\">" + esc(c.label) + "</div></div>";
         }).join("") + "</div>";
     }
+    function pairOutcomes(v) {
+        if (v.expectedOutcomes && v.expectedOutcomes.length) return v.expectedOutcomes;
+        var seen = {}, out = [];
+        (S.data.relationships || []).forEach(function (r) {
+            if (String(r.problem) !== String(v.id)) return;
+            (r.expectedOutcomes || []).forEach(function (o) {
+                if (!seen[o]) { seen[o] = 1; out.push(o); }
+            });
+        });
+        return out;
+    }
+    function derivedStructure(r) {
+        if (!r) return null;
+        return {
+            actors: r.actors || [],
+            actions: r.functions || [],
+            payoffs: r.outcome ? [r.outcome] : [],
+            information: [],
+            enforcement: r.conditions || [],
+            distortions: []
+        };
+    }
+    function incentiveStructHTML(st, derived) {
+        if (!st) return "";
+        var dims = [["Actors incentivised", "actors"], ["Actions measured", "actions"], ["Payoffs", "payoffs"], ["Information", "information"], ["Enforcement", "enforcement"]];
+        var html = '<div class="specsection"><div class="label">Underlying incentive structure' +
+            (derived ? ' <span style="text-transform:none;letter-spacing:0;color:var(--text-muted)">(derived from the pair)</span>' : "") + "</div>";
+        dims.forEach(function (d) {
+            var list = st[d[1]] || [];
+            if (list.length) html += '<div class="label" style="margin-top:0.55rem;color:var(--text-secondary)">' + d[0] + "</div>" + listHTML(list);
+        });
+        if ((st.distortions || []).length) {
+            html += '<div class="label" style="margin-top:0.55rem;color:var(--text-secondary)">Distortions it risks</div><div style="display:flex;flex-wrap:wrap;gap:0.3rem">' +
+                st.distortions.map(function (id) {
+                    return '<a class="tag" href="collective-action-antipatterns.html#pathology/' + esc(id) + '">' + esc(String(id).replace(/-/g, " ")) + "</a>";
+                }).join("") + "</div>";
+        }
+        return html + "</div>";
+    }
     function noteVHTML(v) {
         var html = "";
         if (v.statement) html += "<p class=\"specled\">" + esc(v.statement) + "</p>";
         if (v.description) html += "<div class=\"specsection\"><div class=\"label\">Description</div><p style=\"font-size:0.72rem;color:var(--text-secondary);line-height:1.6\">" + esc(v.description) + "</p></div>";
-        if (v.goals && v.goals.length) html += "<div class=\"specsection\"><div class=\"label\">Goals</div>" + listHTML(v.goals) + "</div>";
+        var outs = pairOutcomes(v);
+        if (outs.length) html += "<div class=\"specsection\"><div class=\"label\">Expected outcome(s)</div>" + listHTML(outs) + "</div>";
+        if (v.incentiveStructure) html += incentiveStructHTML(v.incentiveStructure, false);
         var chips = [];
         if (v.granularity) chips.push(["Level", v.granularity]);
         if (v.policyDomain) chips.push(["Policy", v.policyDomain]);
@@ -706,17 +754,18 @@
     }
     function relationshipHTML(v, ins, r) {
         if (!v || !ins) return "";
-        var inner = "<div class=\"relhead\"><span class=\"icontile\" style=\"background:" + esc(ins.hue || "#999") + "\">" + esc(ins.icon || "?") + "</span><span>With <strong>" + esc(v.name) + "</strong></span></div>";
-        if (!r) return "<div class=\"specsection\"><div class=\"label\">Relationship</div><div class=\"relsection\">" + inner +
-            "<p style=\"font-size:0.68rem;color:var(--text-muted);margin-top:0.45rem\">No direct relationship recorded between this instrument and the selected domain.</p></div></div>";
-        var tags = "<span class=\"tag\">" + esc(r.role) + "</span><span class=\"tag\">" + esc(r.name) + "</span><span class=\"tag\">strength " + r.strength + "/5</span>";
-        var html = "<div class=\"specsection\"><div class=\"label\">Relationship</div><div class=\"relsection\">" + inner + "<div class=\"relmeta\">" + tags + "</div>";
+        if (!r) return "<div class=\"specsection\"><p style=\"font-size:0.68rem;color:var(--text-muted)\">No link recorded with the selected problem.</p></div>";
+        var tags = "<div class=\"relmeta\"><span class=\"tag\">" + esc(r.role) + "</span><span class=\"tag\">" + esc(r.name) + "</span><span class=\"tag\">strength " + r.strength + "/5</span></div>";
+        var html = "<div class=\"specsection\"><div class=\"label\">How it works for this problem</div>" + tags;
         if (r.functions && r.functions.length) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Functions</div>" + listHTML(r.functions);
         if (r.conditions && r.conditions.length) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Conditions</div>" + listHTML(r.conditions);
         if (r.actors && r.actors.length) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Actors involved</div>" + listHTML(r.actors);
-        if (r.outcome) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Expected outcome</div><p class=\"specpara\">" + esc(r.outcome) + "</p>";
+        if (r.expectedOutcomes && r.expectedOutcomes.length) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Expected outcome(s)</div>" + listHTML(r.expectedOutcomes);
+        else if (r.outcome) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Expected outcome</div><p class=\"specpara\">" + esc(r.outcome) + "</p>";
         if (r.implementation) html += "<div class=\"label\" style=\"margin-top:0.6rem\">Implementation</div><p class=\"specpara\">" + esc(r.implementation) + "</p>";
-        return html + "</div></div>";
+        html += incentiveStructHTML(r.incentiveStructure || derivedStructure(r), !r.incentiveStructure);
+        html += '<div class="specsection"><div class="label">Atlas</div><a class="caselink" href="collective-action-incentive-atlas.html?p=' + esc(v.id) + "&i=" + esc(r.instrument) + '">Open this pair in the Incentive Structure Atlas<span class="go">↗</span></a></div>';
+        return html + "</div>";
     }
     function noteIHTML(ins, v, r) {
         var users = S.data.relationships.filter(function (x) { return sameId(x.instrument, ins.id); }).length;
@@ -748,7 +797,7 @@
                     "<a class=\"problink\" data-problem=\"" + esc(r.problem) + "\">" + esc(p ? p.name : r.problem) + "</a>" +
                     "<span class=\"role\">" + esc(r.role) + " · " + r.strength + "/5</span></div>";
             }).join("");
-            html += "<div class=\"specsection\"><div class=\"label\">Relationships</div><div class=\"relrows\">" + rows + "</div></div>";
+            html += "<div class=\"specsection\"><div class=\"label\">Problems it serves</div><div class=\"relrows\">" + rows + "</div></div>";
         }
         html += refsHTML(ins.references);
         return html;
@@ -933,5 +982,6 @@
     });
 })();
 </script>
+<script src="../../../../glossarium/js/glossarium-lookup.js" data-glossarium="../../../../glossarium/data/index.json" defer></script>
 </body>
 </html>

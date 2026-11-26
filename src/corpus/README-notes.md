@@ -214,8 +214,8 @@ notes, preserving the export's subcollection tree
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated
 from the Notion *Human* space. They live under `nature/` because their object
-is the human natural system; the subsection keeps the source's collection tree
-(`nature/human/cognitive/conceptual-model-cognition/...`).
+is the human natural system; the former `conceptual-model-cognition/` wrapper
+was flattened into `nature/life/organism/human/cognitive/`.
 
 - The section masters (`human`, `cognitive`, `behavioral`) and the element
   notes whose natural counterpart already existed (`attention`, `emotion`,

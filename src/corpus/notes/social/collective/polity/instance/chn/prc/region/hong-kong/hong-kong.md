@@ -112,6 +112,7 @@ tags: [note, social]
 * [Hong Kong Investment Corporation Limited](https://www.hkic.org.hk/)
 * [Commerce and Economic Development Beureau](https://www.cedb.gov.hk/en/index.html)
 * [Hong Kong Productivity Council (HKPC)](https://www.hkpc.org/en)
+* [Hong Kong Productivity Council (HKPC) — Wikipedia](https://en.wikipedia.org/wiki/Hong_Kong_Productivity_Council)
 * Human Formation
   * [Vocational Training Council](https://www.vtc.edu.hk/home/en/)
 * Tecnogenesis

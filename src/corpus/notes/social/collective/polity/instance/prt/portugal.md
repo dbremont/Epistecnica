@@ -4,17 +4,154 @@ tags: [note, social]
 
 # Portugal
 
-Tags: Observatorio
-ID: PRO-1318
-L: 8
-Status: Not started
+> This profile records Portugal as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-> …
-> 
+## Overview
 
-## Economic History
+**What is this collective?** The profile records Portugal as a polity; the table gives the identity entry that the sections below expand.
 
-Here's a detailed table summarizing key periods and developments in Portugal's economic history:
+| Element | Type | Description |
+| --- | --- | --- |
+| Portugal | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 12 elements — Ministry of Finance (Ministério das Finanças), Bank of Portugal (Banco de Portugal), Portuguese Tax and Customs Authority (Autoridade Tributária e Aduaneira), Statistics Portugal (Instituto Nacional de Estatística, INE), Portuguese Agency for Investment and Foreign Trade (AICEP), and 7 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Finance (Ministério das Finanças) | Ministry | Role: Oversees fiscal policy, budgeting, taxation, and public finances. | Established: 1821; Leader: Fernando Medina; Parent: Government of Portugal |
+| Bank of Portugal (Banco de Portugal) | Bank | Role: Central bank responsible for monetary policy, financial stability, and issuing currency. | Established: 1846; Leader: Mário Centeno; Parent: Independent institution |
+| Portuguese Tax and Customs Authority (Autoridade Tributária e Aduaneira) | Public Agency | Role: Administers tax laws, collects taxes, and ensures compliance with tax regulations. | Established: 2012; Leader: Helena Borges; Parent: Ministry of Finance |
+| Statistics Portugal (Instituto Nacional de Estatística, INE) | Public Agency | Role: National statistical agency responsible for collecting and analyzing economic data. | Established: 1935; Leader: Francisco Lima; Parent: Ministry of Planning and Infrastructure |
+| Portuguese Agency for Investment and Foreign Trade (AICEP) | Public Agency | Role: Promotes foreign investment and supports Portuguese businesses in international markets. | Established: 2007; Leader: Luís Castro Henriques; Parent: Ministry of Foreign Affairs |
+| Portuguese Competition Authority (Autoridade da Concorrência) | Public Agency | Role: Ensures fair competition and regulates monopolistic practices. | Established: 2003; Leader: Margarida Matos Rosa; Parent: Independent |
+| Development Finance Institution (Sociedade para o Financiamento do Desenvolvimento, SOFID) | Public Agency | Role: Provides financing and support for development projects, particularly in developing countries. | Established: 2007; Leader: Paulo Silva; Parent: Ministry of Foreign Affairs |
+| Institute for the Support of Small and Medium Enterprises and Innovation (IAPMEI) | Public Agency | Role: Supports SMEs, innovation, and entrepreneurship through various programs and funding. | Established: 1975; Leader: Francisco Sá; Parent: Ministry of Economy |
+| Agency for Administrative Modernization (AMA) | Public Agency | Role: Promotes digital transformation and administrative modernization within the public sector. | Established: 2007; Leader: Luís Goes Pinheiro; Parent: Ministry of State Modernization and Public Administration |
+| Portuguese Institute for Quality (IPQ) | Public Agency | Role: Develops and manages standards to ensure quality and competitiveness in Portuguese products and services. | Established: 1986; Leader: António Mira dos Santos; Parent: Ministry of Economy |
+| Fundação para a Ciência e a Tecnologia (FCT) | Public Agency | Role: Funds and supports research and development in science and technology. | Established: 1997; Leader: Helena Pereira; Parent: Ministry of Science, Technology, and Higher Education |
+| Portuguese Institute for Sea and Atmosphere (IPMA) | Public Agency | Role: Research in marine science, weather forecasting, and climate studies. | Established: 2012; Leader: Jorge Miguel Miranda; Parent: Ministry of the Sea |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 14 elements — Agriculture and Forestry, Fishing and Aquaculture, Mining and Quarrying, Manufacturing, Energy, and 9 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Agriculture and Forestry | Industry | Description: - Traditional sector with production of crops like olives, cork, wine, and fruits.<br>- Sustainable forestry practices.<br>- Emphasis on quality products and exports.; GDP contribution: 2.1% |
+| Fishing and Aquaculture | Industry | Description: - Significant sector due to Portugal's extensive coastline.<br>- Includes traditional fishing and modern aquaculture.<br>- Major products include cod, sardines, and shellfish.; GDP contribution: 0.6% |
+| Mining and Quarrying | Industry | Description: - Rich in natural resources such as copper, lithium, and marble.<br>- Significant export of mineral resources.<br>- Focus on sustainable mining practices.; GDP contribution: 0.2% |
+| Manufacturing | Industry | Description: - Diverse sector including textiles, clothing, footwear, automotive, and machinery.<br>- Significant export-oriented production.<br>- Focus on innovation and high-quality production.; GDP contribution: 14.2% |
+| Energy | Industry | Description: - Mix of renewable energy sources (hydropower, wind, solar) and traditional sources (natural gas, oil).<br>- Significant investments in renewable energy and sustainability.; GDP contribution: 2.0% |
+| Construction | Industry | Description: - Driven by residential, commercial, and infrastructure projects.<br>- Important for urban development and economic growth.<br>- Focus on sustainable building practices.; GDP contribution: 4.4% |
+| Tourism and Hospitality | Industry | Description: - Major contributor to GDP with attractions including beaches, historical sites, and cultural events.<br>- Growth in eco-tourism and adventure tourism.<br>- Significant employment sector.; GDP contribution: 8.5% |
+| Retail and Wholesale Trade | Industry | Description: - Major contributor to GDP.<br>- Includes both domestic retail chains and international imports.<br>- Significant growth in e-commerce and online retail.; GDP contribution: 11.6% |
+| Finance and Insurance | Industry | Description: - Well-developed banking, insurance, and investment services.<br>- Major financial institutions headquartered in Lisbon.<br>- Growth in fintech and digital banking.; GDP contribution: 5.7% |
+| Information and Communication Technology (ICT) | Industry | Description: - Rapidly growing sector.<br>- Strong presence in software development, telecommunications, and digital services.<br>- Increasing role in the digital economy.; GDP contribution: 3.9% |
+| Healthcare and Pharmaceuticals | Industry | Description: - Advanced healthcare system with significant public and private investment.<br>- Growing pharmaceutical and biotechnology sectors.<br>- Focus on research and development in medical sciences.; GDP contribution: 6.5% |
+| Education and Research | Industry | Description: - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry.; GDP contribution: 1.5% |
+| Transport and Logistics | Industry | Description: - Extensive network of roads, railways, ports, and airports.<br>- Key transit hub in Southern Europe.<br>- Growth in logistics and warehousing services.; GDP contribution: 4.0% |
+| Creative Industries | Industry | Description: - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in certain niches like film and music.<br>- Growth in digital media and content creation.; GDP contribution: 1.0% |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 23 elements — University of Coimbra, University of Lisbon, Instituto Superior Técnico (IST), Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA), Instituto Gulbenkian de Ciência (IGC), and 18 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| University of Coimbra | University | Established: 1290; Leader: Amílcar Falcão; Parent: Independent; Focus: Multidisciplinary research and education across various fields. |
+| University of Lisbon | University | Established: 1911; Leader: Luís Ferreira; Parent: Independent; Focus: Multidisciplinary research and education across various fields. |
+| Instituto Superior Técnico (IST) | Research Institute | Established: 1911; Leader: Rogério Colaço; Parent: University of Lisbon; Focus: Engineering, science, and technology research. |
+| Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA) | Research Institute | Established: 1899; Leader: Fernando Almeida; Parent: Ministry of Health; Focus: Public health research, epidemiology, and biomedical sciences. |
+| Instituto Gulbenkian de Ciência (IGC) | Research Institute | Established: 1961; Leader: Mónica Bettencourt-Dias; Parent: Calouste Gulbenkian Foundation; Focus: Biomedical research, genetics, and molecular biology. |
+| Instituto de Soldadura e Qualidade (ISQ) | Research Institute | Established: 1965; Leader: Pedro Matias; Parent: Independent; Focus: Research in welding, quality control, and industrial technologies. |
+| Laboratório Nacional de Energia e Geologia (LNEG) | Research Institute | Established: 1970 (as LNETI); Leader: Teresa Ponce de Leão; Parent: Ministry of Environment and Climate Action; Focus: Research in energy, geology, and sustainability. |
+| Instituto de Ciências Sociais (ICS) | Research Institute | Established: 1982; Leader: Pedro Magalhães; Parent: University of Lisbon; Focus: Social sciences, political science, and cultural studies research. |
+| Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência (INESC TEC) | Research Institute | Established: 1985; Leader: José Manuel Mendonça; Parent: Independent; Focus: Research in information technology, telecommunications, and electronics. |
+| Instituto de Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial (INEGI) | Research Institute | Established: 1986; Leader: João Claro; Parent: University of Porto; Focus: Mechanical engineering, industrial innovation, and technology transfer. |
+| Instituto de Tecnologia Química e Biológica (ITQB NOVA) | Research Institute | Established: 1989; Leader: Cláudio M. Soares; Parent: NOVA University of Lisbon; Focus: Research in chemistry, life sciences, and biotechnology. |
+| Centro de Neurociências e Biologia Celular (CNC) | Research Institute | Established: 1990; Leader: Ana Luísa Carvalho; Parent: University of Coimbra; Focus: Research in neuroscience, cell biology, and health sciences. |
+| Instituto Pedro Nunes (IPN) | Research Institute | Established: 1991; Leader: Teresa Mendes; Parent: University of Coimbra; Focus: Technology transfer, business incubation, and industrial innovation. |
+| Instituto de Sistemas e Robótica (ISR) | Research Institute | Established: 1992; Leader: Paulo Lima; Parent: University of Coimbra, University of Lisbon; Focus: Research in robotics, automation, and industrial systems. |
+| Agência Nacional de Inovação (ANI) | Research Institute | Established: 1993; Leader: Eduardo Maldonado; Parent: Ministry of Economy; Focus: Promotes innovation, technology transfer, and collaboration between research institutions and industry. |
+| Fundação para a Ciência e a Tecnologia (FCT) | Research Institute | Established: 1997; Leader: Helena Pereira; Parent: Ministry of Science, Technology, and Higher Education; Focus: Funding and support for research in science, technology, and higher education. |
+| Instituto de Medicina Molecular (iMM) | Research Institute | Established: 2002; Leader: João Eurico da Fonseca; Parent: University of Lisbon; Focus: Biomedical research, immunology, and personalized medicine. |
+| Centro de Investigação em Tecnologias Interativas (CITI) | Research Institute | Established: 2002; Leader: Ana Paula Cláudio; Parent: Universidade NOVA de Lisboa; Focus: Research in interactive technologies and digital media. |
+| International Iberian Nanotechnology Laboratory (INL) | Research Institute | Established: 2009; Leader: Lars Montelius; Parent: Independent; Focus: Nanotechnology and industrial applications. |
+| Instituto Português do Mar e da Atmosfera (IPMA) | Research Institute | Established: 2012; Leader: Jorge Miguel Miranda; Parent: Ministry of the Sea; Focus: Marine science, weather forecasting, and climate research. |
+| Instituto de Astrofísica e Ciências do Espaço (IA) | Research Institute | Established: 2014; Leader: José Afonso; Parent: University of Lisbon and University of Porto; Focus: Research in astrophysics, space sciences, and astronomy. |
+| University of Porto | University | Established: 1911; Leader: António de Sousa Pereira; Parent: Independent; Focus: Multidisciplinary research and education across various fields. |
+| NOVA University of Lisbon (Universidade NOVA de Lisboa) | University | Established: 1973; Leader: João Sàágua; Parent: Independent; Focus: Multidisciplinary research and education across various fields. |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 8 elements — 1500-1600s, 1700s, 1800s, Early 20th Century, 1940s-1970s, and 3 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 1500-1600s | Policy | - Age of Discoveries policies promoting maritime exploration and colonial expansion.<br>- Establishment of trade monopolies and exploitation of colonies for resources.<br>- Focus on shipbuilding and naval industry. |
+| 1700s | Policy | - Marquis of Pombal's economic reforms post-1755 Lisbon earthquake.<br>- Modernization of industry and trade policies.<br>- Establishment of manufacturing industries such as textiles and ceramics.<br>- Promoted wine production, particularly Port wine. |
+| 1800s | Policy | - Slow industrialization compared to other European nations.<br>- Predominantly agrarian economy with some textile and cork industries.<br>- Establishment of limited railways and infrastructure. |
+| Early 20th Century | Policy | - Political instability and economic difficulties.<br>- Estado Novo regime under Salazar from 1933, focusing on economic autarky.<br>- Limited industrial growth, reliance on agriculture and colonial resources.<br>- Establishment of state-owned enterprises and industrial protectionism. |
+| 1940s-1970s | Policy | - Post-WWII economic growth and modest industrialization.<br>- Continued dependence on colonies for raw materials.<br>- Development of key industries such as textiles, footwear, and food processing.<br>- Infrastructure development, including expansion of railways and ports. |
+| 1974-1986 | Policy | - Transition to democracy post-Carnation Revolution.<br>- Decolonization leading to loss of overseas territories.<br>- Economic instability and high inflation.<br>- Nationalization of key industries followed by gradual privatization. |
+| 1986-2000 | Policy | - Joining the European Economic Community (EEC) in 1986.<br>- Structural reforms and modernization of the economy.<br>- Focus on infrastructure development, including highways and airports.<br>- Growth in tourism, services, and foreign investment.<br>- Privatization of state-owned enterprises. |
+| 2000s-Present | Policy | - Adoption of the Euro in 1999.<br>- Economic challenges during the 2008 global financial crisis.<br>- EU bailout in 2011 with subsequent austerity measures.<br>- Gradual economic recovery with emphasis on technology, renewable energy, and tourism.<br>- Implementation of policies to promote innovation, entrepreneurship, and digital transformation.<br>- Focus on sustainable development and green technologies. |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | **Period** | **Key Events and Developments** |
 | --- | --- |
@@ -29,97 +166,7 @@ Here's a detailed table summarizing key periods and developments in Portugal's e
 | **1986-2000** | - Joining the European Economic Community (EEC) in 1986.<br>- Structural reforms and modernization of the economy.<br>- Growth in tourism, services, and foreign investment. |
 | **2000s-Present** | - Adoption of the Euro in 1999.<br>- Economic challenges during the 2008 global financial crisis.<br>- EU bailout in 2011 with subsequent austerity measures.<br>- Gradual economic recovery with emphasis on technology, renewable energy, and tourism. |
 
-## Economic Statecraft Institutions
-
-Here's a detailed table summarizing key economic statecraft institutions in Portugal, including their establishment dates, leaders, parent organizations, and key roles and functions:
-
-| Institution | Established | Defunct Date | President/Leader | Parent Organization | Key Roles and Functions |
-| --- | --- | --- | --- | --- | --- |
-| **Ministry of Finance (Ministério das Finanças)** | 1821 | N/A | Fernando Medina | Government of Portugal | Oversees fiscal policy, budgeting, taxation, and public finances. |
-| **Bank of Portugal (Banco de Portugal)** | 1846 | N/A | Mário Centeno | Independent institution | Central bank responsible for monetary policy, financial stability, and issuing currency. |
-| **Portuguese Tax and Customs Authority (Autoridade Tributária e Aduaneira)** | 2012 | N/A | Helena Borges | Ministry of Finance | Administers tax laws, collects taxes, and ensures compliance with tax regulations. |
-| **Statistics Portugal (Instituto Nacional de Estatística, INE)** | 1935 | N/A | Francisco Lima | Ministry of Planning and Infrastructure | National statistical agency responsible for collecting and analyzing economic data. |
-| **Portuguese Agency for Investment and Foreign Trade (AICEP)** | 2007 | N/A | Luís Castro Henriques | Ministry of Foreign Affairs | Promotes foreign investment and supports Portuguese businesses in international markets. |
-| **Portuguese Competition Authority (Autoridade da Concorrência)** | 2003 | N/A | Margarida Matos Rosa | Independent | Ensures fair competition and regulates monopolistic practices. |
-| **Development Finance Institution (Sociedade para o Financiamento do Desenvolvimento, SOFID)** | 2007 | N/A | Paulo Silva | Ministry of Foreign Affairs | Provides financing and support for development projects, particularly in developing countries. |
-| **Institute for the Support of Small and Medium Enterprises and Innovation (IAPMEI)** | 1975 | N/A | Francisco Sá | Ministry of Economy | Supports SMEs, innovation, and entrepreneurship through various programs and funding. |
-| **Agency for Administrative Modernization (AMA)** | 2007 | N/A | Luís Goes Pinheiro | Ministry of State Modernization and Public Administration | Promotes digital transformation and administrative modernization within the public sector. |
-| **Portuguese Institute for Quality (IPQ)** | 1986 | N/A | António Mira dos Santos | Ministry of Economy | Develops and manages standards to ensure quality and competitiveness in Portuguese products and services. |
-| **Fundação para a Ciência e a Tecnologia (FCT)** | 1997 | N/A | Helena Pereira | Ministry of Science, Technology, and Higher Education | Funds and supports research and development in science and technology. |
-| **Portuguese Institute for Sea and Atmosphere (IPMA)** | 2012 | N/A | Jorge Miguel Miranda | Ministry of the Sea | Research in marine science, weather forecasting, and climate studies. |
-
-## R&D Actors
-
-> Here's a detailed table summarizing key Research and Development (R&D) actors in Portugal, including universities, ordered by their establishment years:
-> 
-
-| Institution | Established | Defunct Date | President/Leader | Parent Organization | Primary Focus Areas |
-| --- | --- | --- | --- | --- | --- |
-| **University of Coimbra** | 1290 | N/A | Amílcar Falcão | Independent | Multidisciplinary research and education across various fields. |
-| **University of Lisbon** | 1911 | N/A | Luís Ferreira | Independent | Multidisciplinary research and education across various fields. |
-| **Instituto Superior Técnico (IST)** | 1911 | N/A | Rogério Colaço | University of Lisbon | Engineering, science, and technology research. |
-| **Instituto Nacional de Saúde Doutor Ricardo Jorge (INSA)** | 1899 | N/A | Fernando Almeida | Ministry of Health | Public health research, epidemiology, and biomedical sciences. |
-| **Instituto Gulbenkian de Ciência (IGC)** | 1961 | N/A | Mónica Bettencourt-Dias | Calouste Gulbenkian Foundation | Biomedical research, genetics, and molecular biology. |
-| Instituto de Soldadura e Qualidade (ISQ) | 1965 | N/A | Pedro Matias | Independent | Research in welding, quality control, and industrial technologies. |
-| **Laboratório Nacional de Energia e Geologia (LNEG)** | 1970 (as LNETI) | N/A | Teresa Ponce de Leão | Ministry of Environment and Climate Action | Research in energy, geology, and sustainability. |
-| **Instituto de Ciências Sociais (ICS)** | 1982 | N/A | Pedro Magalhães | University of Lisbon | Social sciences, political science, and cultural studies research. |
-| **Instituto de Engenharia de Sistemas e Computadores, Tecnologia e Ciência (INESC TEC)** | 1985 | N/A | José Manuel Mendonça | Independent | Research in information technology, telecommunications, and electronics. |
-| Instituto de Ciência e Inovação em Engenharia Mecânica e Engenharia Industrial (INEGI) | 1986 | N/A | João Claro | University of Porto | Mechanical engineering, industrial innovation, and technology transfer. |
-| **Instituto de Tecnologia Química e Biológica (ITQB NOVA)** | 1989 | N/A | Cláudio M. Soares | NOVA University of Lisbon | Research in chemistry, life sciences, and biotechnology. |
-| **Centro de Neurociências e Biologia Celular (CNC)** | 1990 | N/A | Ana Luísa Carvalho | University of Coimbra | Research in neuroscience, cell biology, and health sciences. |
-| Instituto Pedro Nunes (IPN) | 1991 | N/A | Teresa Mendes | University of Coimbra | Technology transfer, business incubation, and industrial innovation. |
-| Instituto de Sistemas e Robótica (ISR) | 1992 | N/A | Paulo Lima | University of Coimbra, University of Lisbon | Research in robotics, automation, and industrial systems. |
-| **Agência Nacional de Inovação (ANI)** | 1993 | N/A | Eduardo Maldonado | Ministry of Economy | Promotes innovation, technology transfer, and collaboration between research institutions and industry. |
-| **Fundação para a Ciência e a Tecnologia (FCT)** | 1997 | N/A | Helena Pereira | Ministry of Science, Technology, and Higher Education | Funding and support for research in science, technology, and higher education. |
-| **Instituto de Medicina Molecular (iMM)** | 2002 | N/A | João Eurico da Fonseca | University of Lisbon | Biomedical research, immunology, and personalized medicine. |
-| **Centro de Investigação em Tecnologias Interativas (CITI)** | 2002 | N/A | Ana Paula Cláudio | Universidade NOVA de Lisboa | Research in interactive technologies and digital media. |
-| International Iberian Nanotechnology Laboratory (INL) | 2009 | N/A | Lars Montelius | Independent | Nanotechnology and industrial applications. |
-| **Instituto Português do Mar e da Atmosfera (IPMA)** | 2012 | N/A | Jorge Miguel Miranda | Ministry of the Sea | Marine science, weather forecasting, and climate research. |
-| **Instituto de Astrofísica e Ciências do Espaço (IA)** | 2014 | N/A | José Afonso | University of Lisbon and University of Porto | Research in astrophysics, space sciences, and astronomy. |
-| **University of Porto** | 1911 | N/A | António de Sousa Pereira | Independent | Multidisciplinary research and education across various fields. |
-| **NOVA University of Lisbon (Universidade NOVA de Lisboa)** | 1973 | N/A | João Sàágua | Independent | Multidisciplinary research and education across various fields. |
-
-## Industrial Policy
-
-Here's a detailed table summarizing key periods and developments in Portugal's industrial policy from 1500 onwards:
-
-| Period | Key Policies and Developments |
-| --- | --- |
-| **1500-1600s** | - Age of Discoveries policies promoting maritime exploration and colonial expansion.<br>- Establishment of trade monopolies and exploitation of colonies for resources.<br>- Focus on shipbuilding and naval industry. |
-| **1700s** | - Marquis of Pombal's economic reforms post-1755 Lisbon earthquake.<br>- Modernization of industry and trade policies.<br>- Establishment of manufacturing industries such as textiles and ceramics.<br>- Promoted wine production, particularly Port wine. |
-| **1800s** | - Slow industrialization compared to other European nations.<br>- Predominantly agrarian economy with some textile and cork industries.<br>- Establishment of limited railways and infrastructure. |
-| **Early 20th Century** | - Political instability and economic difficulties.<br>- Estado Novo regime under Salazar from 1933, focusing on economic autarky.<br>- Limited industrial growth, reliance on agriculture and colonial resources.<br>- Establishment of state-owned enterprises and industrial protectionism. |
-| **1940s-1970s** | - Post-WWII economic growth and modest industrialization.<br>- Continued dependence on colonies for raw materials.<br>- Development of key industries such as textiles, footwear, and food processing.<br>- Infrastructure development, including expansion of railways and ports. |
-| **1974-1986** | - Transition to democracy post-Carnation Revolution.<br>- Decolonization leading to loss of overseas territories.<br>- Economic instability and high inflation.<br>- Nationalization of key industries followed by gradual privatization. |
-| **1986-2000** | - Joining the European Economic Community (EEC) in 1986.<br>- Structural reforms and modernization of the economy.<br>- Focus on infrastructure development, including highways and airports.<br>- Growth in tourism, services, and foreign investment.<br>- Privatization of state-owned enterprises. |
-| **2000s-Present** | - Adoption of the Euro in 1999.<br>- Economic challenges during the 2008 global financial crisis.<br>- EU bailout in 2011 with subsequent austerity measures.<br>- Gradual economic recovery with emphasis on technology, renewable energy, and tourism.<br>- Implementation of policies to promote innovation, entrepreneurship, and digital transformation.<br>- Focus on sustainable development and green technologies. |
-
-## Economic Sectors
-
-> Here's a detailed table summarizing the key economic sectors in Portugal, including their descriptions, key developments, and approximate contributions to GDP:
-> 
-
-| Economic Sector | Description and Key Developments | GDP Contribution (%) |
-| --- | --- | --- |
-| **Agriculture and Forestry** | - Traditional sector with production of crops like olives, cork, wine, and fruits.<br>- Sustainable forestry practices.<br>- Emphasis on quality products and exports. | 2.1% |
-| **Fishing and Aquaculture** | - Significant sector due to Portugal's extensive coastline.<br>- Includes traditional fishing and modern aquaculture.<br>- Major products include cod, sardines, and shellfish. | 0.6% |
-| **Mining and Quarrying** | - Rich in natural resources such as copper, lithium, and marble.<br>- Significant export of mineral resources.<br>- Focus on sustainable mining practices. | 0.2% |
-| **Manufacturing** | - Diverse sector including textiles, clothing, footwear, automotive, and machinery.<br>- Significant export-oriented production.<br>- Focus on innovation and high-quality production. | 14.2% |
-| **Energy** | - Mix of renewable energy sources (hydropower, wind, solar) and traditional sources (natural gas, oil).<br>- Significant investments in renewable energy and sustainability. | 2.0% |
-| **Construction** | - Driven by residential, commercial, and infrastructure projects.<br>- Important for urban development and economic growth.<br>- Focus on sustainable building practices. | 4.4% |
-| **Tourism and Hospitality** | - Major contributor to GDP with attractions including beaches, historical sites, and cultural events.<br>- Growth in eco-tourism and adventure tourism.<br>- Significant employment sector. | 8.5% |
-| **Retail and Wholesale Trade** | - Major contributor to GDP.<br>- Includes both domestic retail chains and international imports.<br>- Significant growth in e-commerce and online retail. | 11.6% |
-| **Finance and Insurance** | - Well-developed banking, insurance, and investment services.<br>- Major financial institutions headquartered in Lisbon.<br>- Growth in fintech and digital banking. | 5.7% |
-| **Information and Communication Technology (ICT)** | - Rapidly growing sector.<br>- Strong presence in software development, telecommunications, and digital services.<br>- Increasing role in the digital economy. | 3.9% |
-| **Healthcare and Pharmaceuticals** | - Advanced healthcare system with significant public and private investment.<br>- Growing pharmaceutical and biotechnology sectors.<br>- Focus on research and development in medical sciences. | 6.5% |
-| **Education and Research** | - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry. | 1.5% |
-| **Transport and Logistics** | - Extensive network of roads, railways, ports, and airports.<br>- Key transit hub in Southern Europe.<br>- Growth in logistics and warehousing services. | 4.0% |
-| **Creative Industries** | - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in certain niches like film and music.<br>- Growth in digital media and content creation. | 1.0% |
-
-## Economic Statesman(Statecraft)
-
-> Here is the table of notable economic statecraft strategists in Portugal, ordered by their periods of influence:
-> 
+### Economic Statesman(Statecraft)
 
 | Name | Period | Role/Position | Key Contributions and Policies |
 | --- | --- | --- | --- |

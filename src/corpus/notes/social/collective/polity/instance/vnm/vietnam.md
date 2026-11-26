@@ -6,23 +6,112 @@ tags: [note, social]
 
 > This profile provides a structured overview of Vietnam's economic development, focusing on its institutional frameworks, historical evolution, and sectoral dynamics. It aims to offer insights into how Vietnam's economy has transformed and the institutions that have shaped its growth trajectory.
 
-## Meta
+## Overview
 
-| Field              | Description                                        |
-| ------------------ | -------------------------------------------------- |
-| **Country Name**   | Vietnam                                            |
-| **Tags**           | Economic Analysis, Development Studies, Statecraft |
-| **Profile ID**     | VN-2025                                            |
-| **Language Level** | 8                                                  |
-| **Status**         | Completed                                          |
+**What is this collective?** The profile records Vietnam as a polity; the table gives the identity entry that the sections below expand.
 
+| Element | Type | Description |
+| --- | --- | --- |
+| Vietnam | Polity | Collective under study. |
 
-## 📜 Economic History
+## Collective Agency Overview
 
-**Guiding Questions:**
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 4 elements — State Bank of Vietnam, Ministry of Planning and Investment, Vietnam Chamber of Commerce and Industry (VCCI), Vietnam Academy of Science and Technology (VAST). The table sets out each with its type and description and context.
 
-* What were the key drivers of economic growth in each period?
-* What transitions occurred (agrarian → industrial → service-based)?
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| State Bank of Vietnam | Bank | Role: Monetary policy, banking regulation | Established: 1951; Leader: Governor; Parent: Ministry of Finance |
+| Ministry of Planning and Investment | Ministry | Role: Economic planning, investment promotion | Established: 1955; Leader: Minister; Parent: Government of Vietnam |
+| Vietnam Chamber of Commerce and Industry (VCCI) | Public Agency | Role: Advocacy for private sector, policy dialogue | Established: 1963; Leader: President |
+| Vietnam Academy of Science and Technology (VAST) | Public Agency | Role: Scientific research, technological development | Established: 1995; Leader: President |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 4 elements — Manufacturing, Services, Agriculture, Construction & Real Estate. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Manufacturing | Industry | Description: Electronics, textiles, footwear, and furniture; significant export sector ([The Shiv][3]); GDP contribution: 16.5% |
+| Services | Industry | Description: Retail, finance, tourism, and information technology; growing rapidly ([Vietnam Briefing][4]); GDP contribution: 41.6% |
+| Agriculture | Industry | Description: Rice, coffee, seafood; declining share in GDP but remains vital for rural employment ([The Shiv][3]); GDP contribution: 14.5% |
+| Construction & Real Estate | Industry | Description: Significant growth driven by urbanization and infrastructure development ([The Shiv][3]); GDP contribution: 10.2% |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 4 elements — Vietnam Academy of Science and Technology (VAST), Vietnam National University (VNU), Vietnam Institute of Science and Technology (VIST), Private Sector R&D Centers. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Vietnam Academy of Science and Technology (VAST) | Research Institute | Established: 1995; Leader: President; Focus: Fundamental research, technology transfer |
+| Vietnam National University (VNU) | University | Established: 1993; Leader: President; Focus: Higher education, interdisciplinary research |
+| Vietnam Institute of Science and Technology (VIST) | Research Institute | Established: 2000; Leader: Director; Parent: VAST; Focus: Applied research, innovation |
+| Private Sector R&D Centers | Research Institute | Established: Various; Leader: Various; Parent: Private Companies; Focus: Industry-specific innovation |
+
+*Note: R&D spending in Vietnam was 0.4% of GDP in 2023, indicating a need for increased investment in research and development ([Rödl & Partner][2]).*
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 2 elements — Pre-1986, Đổi Mới Reforms (1986–Present). The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Pre-1986 | Policy | State-led industrialization, focus on heavy industries |
+| Đổi Mới Reforms (1986–Present) | Policy | Shift to market economy, promotion of export-oriented industries, attraction of foreign direct investment (FDI) ([Wikipedia][1]) |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
+
 
 | **Period**                                     | **Key Events and Developments**                                                                                      |
 | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
@@ -32,82 +121,8 @@ tags: [note, social]
 | **Reunification and Early Reform (1975–1986)** | Economic challenges, reliance on aid, and state-led industrialization                                                |
 | **Đổi Mới Reforms (1986–Present)**             | Transition to market-oriented economy, export-led growth, and integration into global supply chains ([Wikipedia][1]) |
 
+### What are the strategic challenges and opportunities?
 
-## 🏛️ Economic Statecraft Institutions
-
-**Guiding Questions:**
-
-* What are the main economic governance bodies?
-* How centralized or decentralized is economic policy?
-* How are finance, trade, and innovation coordinated?
-* Are institutions independent or politically controlled?
-
-| Institution                                          | Established | Defunct Date | President/Leader | Parent Organization   | Key Roles and Functions                        |
-| ---------------------------------------------------- | ----------- | ------------ | ---------------- | --------------------- | ---------------------------------------------- |
-| **State Bank of Vietnam**                            | 1951        | N/A          | Governor         | Ministry of Finance   | Monetary policy, banking regulation            |
-| **Ministry of Planning and Investment**              | 1955        | N/A          | Minister         | Government of Vietnam | Economic planning, investment promotion        |
-| **Vietnam Chamber of Commerce and Industry (VCCI)**  | 1963        | N/A          | President        | N/A                   | Advocacy for private sector, policy dialogue   |
-| **Vietnam Academy of Science and Technology (VAST)** | 1995        | N/A          | President        | N/A                   | Scientific research, technological development |
-
-## 🔬 Research & Development (R&D) Actors
-
-**Guiding Questions:**
-
-* What are the major centers of scientific and technological production?
-* How is R&D funded (public, private, international)?
-* Is there strong academia–industry collaboration?
-* What are the country’s flagship scientific domains?
-
-| Institution                                            | Established | President/Leader | Parent Organization | Primary Focus Areas                          |
-| ------------------------------------------------------ | ----------- | ---------------- | ------------------- | -------------------------------------------- |
-| **Vietnam Academy of Science and Technology (VAST)**   | 1995        | President        | N/A                 | Fundamental research, technology transfer    |
-| **Vietnam National University (VNU)**                  | 1993        | President        | N/A                 | Higher education, interdisciplinary research |
-| **Vietnam Institute of Science and Technology (VIST)** | 2000        | Director         | VAST                | Applied research, innovation                 |
-| **Private Sector R&D Centers**                         | Various     | Various          | Private Companies   | Industry-specific innovation                 |
-
-*Note: R&D spending in Vietnam was 0.4% of GDP in 2023, indicating a need for increased investment in research and development ([Rödl & Partner][2]).*
-
-
-## 🏭 Industrial Policy History
-
-**Guiding Questions:**
-
-* How did the country promote or protect its industries?
-* Was industrialization state-led or market-driven?
-* What incentives exist for investment and innovation?
-* What sectors were targeted for development?
-
-| Period                             | Key Policies and Developments                                                                                                    |
-| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| **Pre-1986**                       | State-led industrialization, focus on heavy industries                                                                           |
-| **Đổi Mới Reforms (1986–Present)** | Shift to market economy, promotion of export-oriented industries, attraction of foreign direct investment (FDI) ([Wikipedia][1]) |
-
-
-## 📊 Key Economic Sectors
-
-**Guiding Questions:**
-
-* What are the dominant productive sectors?
-* Which sectors are export-oriented or import-dependent?
-* How diversified or concentrated is the economy?
-* Are there emerging high-value sectors?
-
-| Sector                         | Description and Key Developments                                                                     | Approx. GDP Contribution (%) |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------- |
-| **Manufacturing**              | Electronics, textiles, footwear, and furniture; significant export sector ([The Shiv][3])            | 16.5%                        |
-| **Services**                   | Retail, finance, tourism, and information technology; growing rapidly ([Vietnam Briefing][4])        | 41.6%                        |
-| **Agriculture**                | Rice, coffee, seafood; declining share in GDP but remains vital for rural employment ([The Shiv][3]) | 14.5%                        |
-| **Construction & Real Estate** | Significant growth driven by urbanization and infrastructure development ([The Shiv][3])             | 10.2%                        |
-
-
-## 🧭 Strategic Challenges and Opportunities
-
-**Guiding Questions:**
-
-* What structural constraints affect development?
-* What opportunities exist for growth or reform?
-* How resilient is the economy to global shocks?
-* Where is strategic investment most needed?
 
 | Domain                  | Key Challenges                                                                | Strategic Opportunities                                                              |
 | ----------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
@@ -115,7 +130,6 @@ tags: [note, social]
 | **Innovation Capacity** | Low R&D spending, limited commercialization of research ([Rödl & Partner][2]) | Strengthening R&D institutions, fostering public-private partnerships                |
 | **Trade Relations**     | Vulnerability to global trade tensions, reliance on exports ([Reuters][6])    | Diversifying export markets, enhancing value-added exports                           |
 | **Labor Market**        | Skills mismatch, aging population ([Aquis Capital AD][7])                     | Investment in education and vocational training, promoting labor force participation |
-
 
 ## References
 

@@ -43,9 +43,9 @@ Readable secondarily as an epistemic pursuit (its product is warranted belief, j
 
 The research activity stays here; the means and the failures it meets are filed on the neighbouring shelves:
 
-- Means: [Research instruments](/view.html?p=notes/social/collective/governance/action/instrument/research/readme.md), [Education instruments](/view.html?p=notes/social/collective/governance/action/instrument/education/readme.md), [Research grants](/view.html?p=notes/social/collective/governance/action/instrument/research/research-grant.md), [Contract research](/view.html?p=notes/social/collective/governance/action/instrument/research/contract-research.md), [Licensing](/view.html?p=notes/social/collective/governance/action/instrument/research/licensing.md).
-- Failures and problems: [Research problems](/view.html?p=notes/social/collective/governance/action/problem/research/research.md), [Valley of Death](/view.html?p=notes/social/collective/governance/action/problem/research/valley-of-death.md).
-- Dynamics and systems: [Dynamics of the Research Facet](/view.html?p=notes/social/dynamic/research/dynamics-of-the-research-facet.md), [Basic Research System](/view.html?p=notes/social/meta/basic-research-system.md), [Technical Research System](/view.html?p=notes/social/meta/technical-research-system.md).
+- Means: [Research instruments](/view.html?p=notes/social/collective/governance/domain/research/readme.md), [Education instruments](/view.html?p=notes/social/collective/governance/domain/education/readme.md), [Research grants](/view.html?p=notes/social/collective/governance/domain/research/research-grant.md), [Contract research](/view.html?p=notes/social/collective/governance/domain/research/contract-research.md), [Licensing](/view.html?p=notes/social/collective/governance/domain/research/licensing.md).
+- Failures and problems: [Research problems](/view.html?p=notes/social/collective/governance/domain/research/research.md), [Valley of Death](/view.html?p=notes/social/collective/governance/domain/research/valley-of-death.md).
+- Dynamics and systems: [Dynamics of the Research Facet](/view.html?p=notes/social/dynamic/research/dynamics-of-the-research-facet.md), [Basic Research System](/view.html?p=notes/social/collective/governance/domain/research/basic-research-system.md), [Technical Research System](/view.html?p=notes/social/collective/governance/domain/research/technical-research-system.md).
 
 ## References
 

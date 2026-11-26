@@ -4,116 +4,95 @@ tags: [note, social]
 
 # Hungary
 
-Tags: Observatorio
-ID: PRO-1303
-L: 7
-Status: Not started
+> This profile records Hungary as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-> Here's a table outlining the **types of systems** and **subsystems** that should be studied when profiling a country:
-> 
+## Overview
 
-## Index
+**What is this collective?** The profile records Hungary as a polity; the table gives the identity entry that the sections below expand.
 
-## Brevario
-
-- Economic History
-- Economic Statecraft Institutions
-- R&D Actors
-- Industrial Policy
-- Economic Sectors
-- Economic Statesman
-
-## Economic System
-
-> The economic system of a country encompasses all activities related to the production, distribution, and consumption of goods and services.
-> 
-
-| Subsystem | Focus Areas | Metrics |
+| Element | Type | Description |
 | --- | --- | --- |
-| Macroeconomic Indicators | Economic performance, growth trends, income distribution |  |
-| Economic Sectors | Sectoral contributions, productivity, industrial development |  |
-| Trade and Commerce | Trade balance, major trading partners, trade policies |  |
-| Financial System | Financial stability, investment climate, capital markets |  |
-| Economic History | … |  |
-| Economic Statecraft Institutions | … |  |
-| Industrial Policy | … |  |
+| Hungary | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
 |  |  |  |
 
-## Technological System
+## Infrastructure Facet
 
-> The technological system of a country involves its innovation capabilities and technological infrastructure.
-> 
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas | Metrics |
+| Element | Type | Description |
 | --- | --- | --- |
-| Research and Development (R&D) | Innovation capacity, R&D spending, technological advancements |  |
-| Information and Communication Technology (ICT) | Digital infrastructure, internet penetration, ICT policies |  |
-| Industrial and Technological Infrastructure | Technological capabilities, industrial base, innovation ecosystems |  |
+|  |  |  |
 
-## Political System
+## Security Facet
 
-> The political system of a country involves the structure and processes of its government and political institutions.
-> 
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Government Structure | Governance, policy-making processes, political stability |
-| Political Parties and Ideologies | Political landscape, party policies, electoral system |
-| Legal and Regulatory Framework | The rule of law, regulatory environment, corruption |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Social System
+## Technical Facet
 
-> The social system of a country includes the demographic, educational, and health aspects of its population.
-> 
+**Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Demographics | Population trends, urbanization, migration patterns |
-| Education and Literacy | The education system, literacy rates, educational attainment |
-| Health and Healthcare | Healthcare infrastructure, health indicators, public health policies |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Cultural System
+## Human Training Facet
 
-The cultural system of a country encompasses its traditions, languages, religions, and cultural practices.
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Language and Religion | Linguistic diversity, religious practices, cultural norms |
-| Arts and Heritage | Cultural heritage, arts scene, national traditions |
-| Media and Communication | Media landscape, freedom of the press, digital connectivity |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Environmental System
+## Productive Facet
 
-The environmental system of a country includes its natural resources, climate, and environmental policies.
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Natural Resources | Resource availability, environmental sustainability, conservation |
-| Climate and Weather Patterns | Climate zones, weather impacts, climate change vulnerability |
-| Environmental Policies and Regulations | Environmental protection, pollution control, sustainability efforts |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Infrastructure System
+## Political Facet
 
-The infrastructure system of a country covers its transportation networks, utilities, and urban development.
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| Transportation | Transportation networks, connectivity, logistics |
-| Utilities | Utility infrastructure, access to services, energy production |
-| Housing and Urban Development | Urban planning, housing quality, urbanization trends |
-| Energy System | … |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Security System
+## Cultural Dimension
 
-The security system of a country includes its defense, public safety, and cybersecurity measures.
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| Subsystem | Focus Areas |
-| --- | --- |
-| National Defense | Military capabilities, defense expenditure, strategic alliances |
-| Public Safety | Law enforcement, crime statistics, emergency response systems |
-| Cybersecurity | Cyber threats, cybersecurity policies, digital security measures |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-These tables provide a detailed breakdown of the various systems and subsystems that should be studied when profiling a country, offering insights into their focus areas.
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

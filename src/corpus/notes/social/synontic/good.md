@@ -2,9 +2,9 @@
 tags: [note, social]
 ---
 
-# Good
+# Normative Good
 
-> **Good** can be understood as the alignment of an entity, action, or process with a set of normative, functional, or evaluative criteria. It is the property by which something fulfills its purpose, promotes flourishing, or satisfies coherent standards of rational or ethical appraisal. While perceptions of good are often context-dependent and culturally mediated, there exist domains—functional, epistemic, evolutionary—where assessments of goodness can approach objectivity, at least in principle, by relying on measurable outcomes, systemic efficacy, or universalizable principles.
+> **Good** (Evaluative Property) can be understood as the alignment of an entity, action, or process with a set of normative, functional, or evaluative criteria. It is the property by which something fulfills its purpose, promotes flourishing, or satisfies coherent standards of rational or ethical appraisal. While perceptions of good are often context-dependent and culturally mediated, there exist domains—functional, epistemic, evolutionary—where assessments of goodness can approach objectivity, at least in principle, by relying on measurable outcomes, systemic efficacy, or universalizable principles.
 
 ## QA
 

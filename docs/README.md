@@ -50,6 +50,7 @@ with the subprojects.
 | `/corpus/notes/epistemica/ees.html` | The EES atlas (local companion to the guide) |
 | `/corpus/notes/epistemica/validation/atlas/pvalue.html` | The P-Value Atlas: playground over the null laws — pick, parameterize, move `t_obs`, read the live tails and Monte Carlo calibration |
 | `/corpus/notes/epistemica/playground/index.html` | The playground index: one card per interactive notebook, grouped under *Estimation & statistics* (approximation, PCA, burstiness, central tendency, standard deviation) and *Geometry* (rotation, trigonometric, hyperbolic); the book icon opens the corpus note, `▶ play` runs the notebook |
+| `/corpus/notes/social/representation/technical-scientific-facet-temporal-representation.html` | Temporal facet representation: select China (c. 2070 BCE–2026), the United States (1600–2026) or Japan (1600–2026) and a technical/scientific/joint facet; the view derives the periods, actors and actor lineage from the two stores’ time-tagged entities |
 | `/corpus/courses` | Courses catalog, course view (`course.html?c=`), lecture view (`lecture.html?l=`) |
 | `/corpus/documents` | Documents catalog (`index.html`) + viewer (`document.html?d=`) |
 | `/epistemica/`, `/tecnica/` | **302** → `/corpus/notes/epistemica/ees.html` (graphs moved to the Autoregia PKS) |

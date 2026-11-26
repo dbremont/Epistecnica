@@ -4,67 +4,132 @@ tags: [note, social]
 
 # Romania
 
-Tags: Observatorio
 Extra: State
-ID: PRO-1344
-L: 7
-Status: Not started
 
-> …
-> 
+## Overview
 
-## R&D Actors
+**What is this collective?** The profile records Romania as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Romania | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 14 elements — Automotive, Energy, Oil and Gas, Cybersecurity, Robotics Process Automation (RPA), and 9 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Automotive | Firm | Enterprise: **Dacia (Automobile Dacia)**; Role: Manufactures and sells automobiles; Notable Achievements: Largest car manufacturer in Romania, part of Renault Group; Founded: 1966 |
+| Energy | Firm | Enterprise: **Romgaz**; Role: Natural gas producer and supplier; Notable Achievements: One of the largest natural gas companies in Romania; Founded: 1909 |
+| Oil and Gas | Firm | Enterprise: **OMV Petrom**; Role: Oil and gas exploration, production, refining, and marketing; Notable Achievements: Leading integrated oil and gas company in Southeast Europe; Founded: 1997 |
+| Cybersecurity | Firm | Enterprise: **Bitdefender**; Role: Provides cybersecurity solutions; Notable Achievements: Leading global provider of antivirus software; Founded: 2001 |
+| Robotics Process Automation (RPA) | Firm | Enterprise: **UiPath**; Role: Develops RPA software for business automation; Notable Achievements: One of the fastest-growing enterprise software companies; Founded: 2005 |
+| Banking and Financial Services | Firm | Enterprise: **Banca Transilvania**; Role: Provides banking and financial services; Notable Achievements: One of the largest banks in Romania; Founded: 1993 |
+| Consumer Electronics | Firm | Enterprise: **Allview**; Role: Produces smartphones, tablets, and other electronics; Notable Achievements: Leading Romanian brand in consumer electronics; Founded: 2002 |
+| Metallurgy | Firm | Enterprise: **Alro**; Role: Produces aluminum and aluminum products; Notable Achievements: One of the largest aluminum producers in Central and Eastern Europe; Founded: 1961 |
+| Cosmetics | Firm | Enterprise: **Farmec**; Role: Manufactures and sells cosmetic products; Notable Achievements: Largest Romanian cosmetics producer; Founded: 1889 |
+| Retail | Firm | Enterprise: **Dedeman**; Role: Sells home improvement and DIY products; Notable Achievements: Largest home improvement retailer in Romania; Founded: 1992 |
+| Energy | Firm | Enterprise: **Electrica**; Role: Electricity distribution and supply; Notable Achievements: Major electricity distribution company in Romania; Founded: 1898 |
+| Oil and Gas | Firm | Enterprise: **Rompetrol**; Role: Oil refining, marketing, and trading; Notable Achievements: Key player in the oil industry in Romania; Founded: 1974 |
+| IT and Software Development | Firm | Enterprise: **Zitec**; Role: Offers software development and digital marketing services; Notable Achievements: Known for innovative IT solutions and digital strategies; Founded: 2003 |
+| IT Services | Firm | Enterprise: **Endava**; Role: Provides IT services and business consulting; Notable Achievements: Major provider of IT solutions with global reach; Founded: 2000 |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 23 elements — Politehnica University of Bucharest (UPB), Babes-Bolyai University (UBB), Technical University of Cluj-Napoca (UTCN), National Institute for Aerospace Research "Elie Carafoli" (INCAS), Institute of Atomic Physics (IFA), and 18 more. The table sets out each with its type and description.
 
 > Here is the updated table of key R&D actors in Romania, ordered by foundation year:
-> 
 
-| R&D Actor | Type | Working Model | Role | Parent Organization | Foundation Year |
-| --- | --- | --- | --- | --- | --- |
-| **Politehnica University of Bucharest (UPB)** | Academic Institution | Government funding, research grants, partnerships | Conducts multidisciplinary research in engineering and technology | Ministry of Education | 1864 |
-| **Babes-Bolyai University (UBB)** | Academic Institution | Government funding, research grants, partnerships | Conducts interdisciplinary research across various scientific fields | Ministry of Education | 1919 |
-| **Technical University of Cluj-Napoca (UTCN)** | Academic Institution | Government funding, research grants, partnerships | Focuses on research in engineering, technology, and applied sciences | Ministry of Education | 1948 |
-| **National Institute for Aerospace Research "Elie Carafoli" (INCAS)** | Research Institute | Government funding, industry partnerships | Conducts research and development in aerospace technologies | Ministry of Research, Innovation and Digitalization (MRID) | 1949 |
-| **Institute of Atomic Physics (IFA)** | Research Institute | Government funding, partnerships | Conducts research in atomic and nuclear physics | Ministry of Research, Innovation and Digitalization (MRID) | 1949 |
-| **Institute for Nuclear Research (ICN)** | Research Institute | Government funding, industry collaborations | Conducts research in nuclear energy and safety | Ministry of Energy | 1950 |
-| **National Institute for Research and Development of Isotopic and Molecular Technologies (INCDTIM)** | Research Institute | Government funding, partnerships | Focuses on research in isotopic and molecular technologies | Ministry of Research, Innovation and Digitalization (MRID) | 1950 |
-| **Institute of Biology Bucharest (IBB)** | Research Institute | Government funding, partnerships | Focuses on research in biological sciences and biodiversity | Romanian Academy | 1956 |
-| **National Institute for Research and Development in Informatics (ICI Bucharest)** | Research Institute | Government funding, partnerships | Conducts research in information technology and communications | Ministry of Research, Innovation and Digitalization (MRID) | 1970 |
-| **National Institute for Earth Physics (NIEP)** | Research Institute | Government funding, partnerships | Focuses on seismology and earth physics research | Ministry of Research, Innovation and Digitalization (MRID) | 1977 |
-| **National Institute for Lasers, Plasma and Radiation Physics (INFLPR)** | Research Institute | Government funding, partnerships | Conducts research in laser technologies, plasma physics, and radiation | Ministry of Research, Innovation and Digitalization (MRID) | 1977 |
-| **Romanian Space Agency (ROSA)** | Government Agency | Government funding, international partnerships | Manages and coordinates space research and development | Government of Romania | 1991 |
-| **National Institute for Research and Development in Microtechnologies (IMT Bucharest)** | Research Institute | Government funding, industry collaborations | Focuses on research in micro and nanotechnologies | Ministry of Research, Innovation and Digitalization (MRID) | 1993 |
-| **National Institute of Materials Physics (NIMP)** | Research Institute | Government funding, industry collaborations | Conducts research in materials science and condensed matter physics | Ministry of Research, Innovation and Digitalization (MRID) | 1996 |
-| **National Institute for Research and Development in Textile and Leather (INCDTP)** | Research Institute | Government funding, industry collaborations | Conducts research in textile and leather industries, focusing on innovation and quality | Ministry of Research, Innovation and Digitalization (MRID) | 1950 |
-| **Institute for Research and Development in Industrial Equipment (INOE 2000)** | Research Institute | Government funding, industry collaborations | Specializes in industrial equipment, laser technologies, and photonics | Ministry of Research, Innovation and Digitalization (MRID) | 1996 |
-| **National Institute for Research and Development in Welding and Material Testing (ISIM Timișoara)** | Research Institute | Government funding, industry collaborations | Specializes in welding, material testing, and quality assurance | Ministry of Research, Innovation and Digitalization (MRID) | 1970 |
-| **National Institute for Research and Development in Chemistry and Petrochemistry (ICECHIM)** | Research Institute | Government funding, industry collaborations | Focuses on chemical and petrochemical research and development | Ministry of Research, Innovation and Digitalization (MRID) | 1950 |
-| National Institute for Research and Development in Constructions, Urban Planning and Sustainable Spatial Development (URBAN-INCERC) | Research Institute | Government funding, industry collaborations | Conducts research in construction, urban planning, and sustainable development | Ministry of Research, Innovation and Digitalization (MRID) | 1950 |
-| Institute for Research in Industrial Ecology (ECOIND) | Research Institute | Government funding, industry collaborations | Focuses on environmental protection, industrial ecology, and sustainable development | Ministry of Research, Innovation and Digitalization (MRID) | 1990 |
-| National Institute for Research and Development in Mechatronics and Measurement Technique (INCDMTM) | Research Institute | Government funding, industry collaborations | Specializes in mechatronics, robotics, and measurement technologies | Ministry of Research, Innovation and Digitalization (MRID) | 2000 |
-| National Institute for Research and Development in Electrical Engineering ICPE-CA | Research Institute | Government funding, industry collaborations | Conducts research in electrical engineering and applied technologies | Ministry of Research, Innovation and Digitalization (MRID) | 1950 |
-| National Institute for Research and Development in Microtechnologies (IMT Bucharest) | Research Institute | Government funding, industry collaborations | Focuses on research in micro and nanotechnologies | Ministry of Research, Innovation and Digitalization (MRID) | 1993 |
+| Element | Type | Description |
+| --- | --- | --- |
+| Politehnica University of Bucharest (UPB) | Academic Institution | Type: Academic Institution; Working Model: Government funding, research grants, partnerships; Role: Conducts multidisciplinary research in engineering and technology; Parent: Ministry of Education; Founded: 1864 |
+| Babes-Bolyai University (UBB) | Academic Institution | Type: Academic Institution; Working Model: Government funding, research grants, partnerships; Role: Conducts interdisciplinary research across various scientific fields; Parent: Ministry of Education; Founded: 1919 |
+| Technical University of Cluj-Napoca (UTCN) | Academic Institution | Type: Academic Institution; Working Model: Government funding, research grants, partnerships; Role: Focuses on research in engineering, technology, and applied sciences; Parent: Ministry of Education; Founded: 1948 |
+| National Institute for Aerospace Research "Elie Carafoli" (INCAS) | Research Institute | Type: Research Institute; Working Model: Government funding, industry partnerships; Role: Conducts research and development in aerospace technologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1949 |
+| Institute of Atomic Physics (IFA) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Conducts research in atomic and nuclear physics; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1949 |
+| Institute for Nuclear Research (ICN) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Conducts research in nuclear energy and safety; Parent: Ministry of Energy; Founded: 1950 |
+| National Institute for Research and Development of Isotopic and Molecular Technologies (INCDTIM) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Focuses on research in isotopic and molecular technologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1950 |
+| Institute of Biology Bucharest (IBB) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Focuses on research in biological sciences and biodiversity; Parent: Romanian Academy; Founded: 1956 |
+| National Institute for Research and Development in Informatics (ICI Bucharest) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Conducts research in information technology and communications; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1970 |
+| National Institute for Earth Physics (NIEP) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Focuses on seismology and earth physics research; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1977 |
+| National Institute for Lasers, Plasma and Radiation Physics (INFLPR) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Conducts research in laser technologies, plasma physics, and radiation; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1977 |
+| Romanian Space Agency (ROSA) | Government Agency | Type: Government Agency; Working Model: Government funding, international partnerships; Role: Manages and coordinates space research and development; Parent: Government of Romania; Founded: 1991 |
+| National Institute for Research and Development in Microtechnologies (IMT Bucharest) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Focuses on research in micro and nanotechnologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1993 |
+| National Institute of Materials Physics (NIMP) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Conducts research in materials science and condensed matter physics; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1996 |
+| National Institute for Research and Development in Textile and Leather (INCDTP) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Conducts research in textile and leather industries, focusing on innovation and quality; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1950 |
+| Institute for Research and Development in Industrial Equipment (INOE 2000) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Specializes in industrial equipment, laser technologies, and photonics; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1996 |
+| National Institute for Research and Development in Welding and Material Testing (ISIM Timișoara) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Specializes in welding, material testing, and quality assurance; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1970 |
+| National Institute for Research and Development in Chemistry and Petrochemistry (ICECHIM) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Focuses on chemical and petrochemical research and development; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1950 |
+| National Institute for Research and Development in Constructions, Urban Planning and Sustainable Spatial Development (URBAN-INCERC) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Conducts research in construction, urban planning, and sustainable development; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1950 |
+| Institute for Research in Industrial Ecology (ECOIND) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Focuses on environmental protection, industrial ecology, and sustainable development; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1990 |
+| National Institute for Research and Development in Mechatronics and Measurement Technique (INCDMTM) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Specializes in mechatronics, robotics, and measurement technologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 2000 |
+| National Institute for Research and Development in Electrical Engineering ICPE-CA | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Conducts research in electrical engineering and applied technologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1950 |
+| National Institute for Research and Development in Microtechnologies (IMT Bucharest) | Research Institute | Type: Research Institute; Working Model: Government funding, industry collaborations; Role: Focuses on research in micro and nanotechnologies; Parent: Ministry of Research, Innovation and Digitalization (MRID); Founded: 1993 |
 
-## Enterprises
+## Human Training Facet
 
-> Here is a table summarizing notable enterprises in **Romania** across various sectors, including their roles, sectors, and websites:
-> 
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-| **Enterprise** | **Sector** | **Role/Function** | **Notable Achievements** | **Foundation Year** |
-| --- | --- | --- | --- | --- |
-| **Dacia (Automobile Dacia)** | Automotive | Manufactures and sells automobiles | Largest car manufacturer in Romania, part of Renault Group | 1966 |
-| **Romgaz** | Energy | Natural gas producer and supplier | One of the largest natural gas companies in Romania | 1909 |
-| **OMV Petrom** | Oil and Gas | Oil and gas exploration, production, refining, and marketing | Leading integrated oil and gas company in Southeast Europe | 1997 |
-| **Bitdefender** | Cybersecurity | Provides cybersecurity solutions | Leading global provider of antivirus software | 2001 |
-| **UiPath** | Robotics Process Automation (RPA) | Develops RPA software for business automation | One of the fastest-growing enterprise software companies | 2005 |
-| **Banca Transilvania** | Banking and Financial Services | Provides banking and financial services | One of the largest banks in Romania | 1993 |
-| **Allview** | Consumer Electronics | Produces smartphones, tablets, and other electronics | Leading Romanian brand in consumer electronics | 2002 |
-| **Alro** | Metallurgy | Produces aluminum and aluminum products | One of the largest aluminum producers in Central and Eastern Europe | 1961 |
-| **Farmec** | Cosmetics | Manufactures and sells cosmetic products | Largest Romanian cosmetics producer | 1889 |
-| **Dedeman** | Retail | Sells home improvement and DIY products | Largest home improvement retailer in Romania | 1992 |
-| **Electrica** | Energy | Electricity distribution and supply | Major electricity distribution company in Romania | 1898 |
-| **Rompetrol** | Oil and Gas | Oil refining, marketing, and trading | Key player in the oil industry in Romania | 1974 |
-| **Zitec** | IT and Software Development | Offers software development and digital marketing services | Known for innovative IT solutions and digital strategies | 2003 |
-| **Endava** | IT Services | Provides IT services and business consulting | Major provider of IT solutions with global reach | 2000 |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

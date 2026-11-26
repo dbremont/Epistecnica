@@ -99,6 +99,7 @@ where $\rho$ runs over the non-trivial zeros. Each zero contributes an oscillati
 - [Riemann zeta function — Wikipedia](https://en.wikipedia.org/wiki/Riemann_zeta_function)
 - [Riemann hypothesis — Wikipedia](https://en.wikipedia.org/wiki/Riemann_hypothesis)
 - [Riemann Hypothesis — Clay Mathematics Institute](https://www.claymath.org/millennium/riemann-hypothesis/)
+- Baez, J. C. (2026, November 22). Masullo on the Riemann Hypothesis. *Azimuth*. [Post](/view.html?p=documents/articles/baez-2026-masullo-riemann-hypothesis.md)
 
 ## Read it with
 
@@ -106,4 +107,6 @@ where $\rho$ runs over the non-trivial zeros. Each zero contributes an oscillati
 - [Analytic Function](/view.html?p=notes/epistemica/mathematical/complex/analytic-function.md) — the class the continuation lives in.
 - [Holomorphic Function](/view.html?p=notes/epistemica/mathematical/complex/holomorphic-function.md) — the local structure behind the zeros.
 - [Elliptic Function](/view.html?p=notes/epistemica/mathematical/complex/elliptic-function.md) and [Modular Form](/view.html?p=notes/epistemica/mathematical/complex/modular-form.md) — the automorphic family the zeta function opens.
+- [Automorphic Form](/view.html?p=notes/epistemica/mathematical/complex/automorphic-form.md) — the general object behind the family, and the setting of the trace-formula strategy.
 - [Number](/view.html?p=notes/epistemica/mathematical/number/number.md) — the integers the Euler product sums over.
+- [Prime Number](/view.html?p=notes/epistemica/mathematical/number/prime-number.md) — the object whose distribution the zeros encode, and the Ulam spiral as its visual portrait.

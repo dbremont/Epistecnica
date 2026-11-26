@@ -6,134 +6,106 @@ tags: [note, social]
 
 > I was well pleased with the land and the land with me. Governor General Per Brahe - Per Brahe the Younger
 
-## Economic History
+## Overview
 
-> Here's a detailed table summarizing key periods and developments in Sweden's economic history:
+**What is this collective?** The profile records Sweden as a polity; the table gives the identity entry that the sections below expand.
 
->
-
-| **Period** | **Key Events and Developments** |
-| --- | --- |
-| **Pre-1600s** | - Early economy based on agriculture, fishing, and trade.<br>- Viking trade routes and influence. |
-| **1600s-1700s** | - Swedish Empire's expansion leading to increased trade and resource acquisition.<br>- Mercantilist policies to protect domestic industries.<br>- Growth in mining, particularly iron and copper. |
-| **1800-1850** | - Agrarian economy with gradual industrialization.<br>- Introduction of free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and export of timber. |
-| **1850-1900** | - Rapid industrialization with development in textiles, engineering, and steel industries.<br>- Expansion of railways and infrastructure.<br>- Migration to the US due to economic challenges and population growth. |
-| **1900-1945** | - Continued industrial growth, particularly in the automotive and manufacturing sectors.<br>- Impact of World Wars on trade and economy.<br>- Establishment of the welfare state principles during the interwar period. |
-| **Post-WWII (1945-1970s)** | - Economic boom and expansion of the welfare state.<br>- Development of the Swedish model combining capitalism with strong social welfare.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. |
-| **1980s-1990s** | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring. |
-| **2000s-Present** | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Significant players in technology and telecommunications (e.g., Ericsson, Spotify).<br>- Focus on sustainability, green technologies, and digital economy.<br>- Impact of the global financial crisis in 2008 and subsequent recovery efforts.<br>- Ongoing challenges and opportunities in managing a highly developed welfare state. |
-
-## The Swedish Model, 1940–1980
-
-> The Swedish model was not only a welfare-state settlement. It was a production and innovation regime: solidaristic wage bargaining, active labour-market policy, engineering education, state research institutes, electricity and regional policy, and a business sector that bargained while defending its own reading of the mixed economy.
-
-The model's labour-market core is the **Rehn-Meidner** programme: equal pay for equal work across firms, active labour-market policy to move workers into expanding sectors, restrictive macroeconomic policy, and profits retained by efficient firms. Wage compression pushed low-productivity firms out; mobility policy moved labour in; export firms converted the result into productivity growth and rising real wages.
-
-The model's knowledge core was engineering education. Postwar technical education expanded at KTH, Chalmers, the technical secondary schools and in firm training. Pettersson's study of engineer training shows the connection between technical and structural change: the supply of engineers was a condition of the move into automobiles, electronics, machinery and pharmaceuticals.
-
-The state supplied research institutes, infrastructure and regional policy rather than a central plan. STU, the sectoral research institutes, Vattenfall's electricity system and the regional-policy apparatus connected public money to industrial capability. Business organisations, employers and the free-enterprise press contested the boundaries of the model, but they accepted collective bargaining and much of the welfare architecture.
-
-The model performed well in the 1950s and 1960s and came under strain in the 1970s: wage drift, inflation, profitability, oil shocks, regional subsidies and the fiscal cost of full employment. Blyth's account of the model's transformation shows that the crisis was ideational and distributional as well as macroeconomic.
-
-For the full argument, see [An Essay on the Swedish Model of Economic and Technological Development (1940–1980)](/view.html?p=notes/social/collective/governance/action/informe/an-essay-on-the-swedish-model-of-economic-and-technological-development-1940-1980.md). For the administrative machinery and its performance-accountability gap, see the [Swedish Administrative System](/view.html?p=notes/social/collective/polity/instance/swe/administrative-system.md) and [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/action/informe/a-report-on-swedish-agency-performance-and-accountability.md).
-
-## Economic Statecraft Institutions
-
-> Here's a detailed table summarizing key economic statecraft institutions in Sweden, including their roles and contributions:
->
-
-| Institution | Established | Defunct Date | Parent Organization | Key Roles and Functions |
-| --- | --- | --- | --- | --- |
-| **Ministry of Finance (Finansdepartementet)** | 1840 | N/A | Government of Sweden | Oversees fiscal policy, budgeting, taxation, and public finances. |
-| **Sveriges Riksbank (Central Bank of Sweden)** | 1668 | N/A | Independent institution | Responsible for monetary policy, financial stability, and issuing currency. |
-| **Swedish Tax Agency (Skatteverket)** | 2004 | N/A | Ministry of Finance | Administers tax laws, collects taxes, and ensures compliance with tax regulations. |
-| **Statistics Sweden (Statistiska centralbyrån, SCB)** | 1858 | N/A | Ministry of Finance | National statistical agency responsible for collecting and analyzing economic data. |
-| **Swedish National Debt Office (Riksgälden)** | 1789 | N/A | Ministry of Finance | Manages government debt, financial stability, and guarantees. |
-| **Swedish Agency for Economic and Regional Growth (Tillväxtverket)** | 2009 (merged from NUTEK) | N/A | Ministry of Enterprise and Innovation | Promotes economic growth, regional development, and support for SMEs. |
-| **Swedish Competition Authority (Konkurrensverket)** | 1992 | N/A | Ministry of Enterprise and Innovation | Ensures fair competition and regulates monopolistic practices. |
-| **Swedish Financial Supervisory Authority (Finansinspektionen)** | 1991 | N/A | Ministry of Finance | Supervises financial markets, including banking, insurance, and securities. |
-| **Swedish Board of Agriculture (Jordbruksverket)** | 1991 | N/A | Ministry of Enterprise and Innovation | Oversees agricultural policy, food safety, and rural development. |
-| **Swedish Energy Agency (Energimyndigheten)** | 1998 | N/A | Ministry of Infrastructure | Promotes sustainable energy production and consumption, and manages energy policies. |
-| **Swedish Export Credit Corporation (SEK)** | 1962 | N/A | Independent, owned by the Government of Sweden | Provides financing for Swedish exports and international projects. |
-| **Swedish International Development Cooperation Agency (Sida)** | 1995 | N/A | Ministry for Foreign Affairs | Manages international development aid and cooperation projects. |
-| **Swedish Innovation Agency (Vinnova)** | 2001 | N/A | Ministry of Enterprise and Innovation | Promotes innovation through funding for research and development projects. |
-
-## R&D Actors
-
-> Here is the table of key Research and Development (R&D) actors in Sweden, ordered by their foundation year:
-> 
-
-| Institution | Established | Defunct | Parent Organization | Primary Focus Areas |
-| --- | --- | --- | --- | --- |
-| **Uppsala University** | 1477 | N/A | Independent | Multidisciplinary research across various fields. |
-| **Lund University** | 1666 | N/A | Independent | Multidisciplinary research and education. |
-| **Royal Swedish Academy of Sciences** | 1739 | N/A | Independent | Promotes sciences and awards Nobel Prizes. |
-| **Royal Institute of Technology (KTH)** | 1827 | N/A | Independent | Engineering and technology research. |
-| **Chalmers University of Technology** | 1829 | N/A | Independent | Engineering, technology, and natural sciences research. |
-| **Karolinska Institute** | 1810 | N/A | Independent | Medical and health sciences research. |
-| **Swedish National Defence Research Institute (FOA)** | 1945 | 2001 (merged to form FOI) | Ministry of Defence | Defence and security research. |
-| **The Institute for Futures Studies (IFS)** | 1973 | N/A | Independent | Interdisciplinary research on long-term societal development. |
-| **Swedish University of Agricultural Sciences (SLU)** | 1977 | N/A | Ministry of Enterprise and Innovation | Agricultural, environmental, and life sciences research. |
-| **Linköping University** | 1975 | N/A | Independent | Multidisciplinary research, particularly in technology and applied sciences. |
-| **Umeå University** | 1965 | N/A | Independent | Multidisciplinary research with a focus on medicine, biotechnology, and social sciences. |
-| **[Swedish Defence Research Agency (FOI)](/view.html?p=notes/social/collective/governance/actor/instance/research/swe/swedish-defence-research-agency.md)** | 2001 | N/A | Ministry of Defence | Defence, security, and strategic research. |
-| **Swedish Research Council (Vetenskapsrådet)** | 2001 | N/A | Ministry of Education and Research | Funding and support for scientific research in all disciplines. |
-| **Swedish Foundation for Strategic Research (SSF)** | 1994 | N/A | Independent | Funding research in science, engineering, and medicine. |
-| **Vinnova (Swedish Innovation Agency)** | 2001 | N/A | Ministry of Enterprise and Innovation | Funding for research and development in innovation. |
-| **RISE Research Institutes of Sweden** | 1997 | N/A | Independent, owned by the Swedish government | Applied research and innovation in various industrial sectors. |
-| **Max Planck Institute for Demographic Research (MPIDR)** | 1996 | N/A | Independent | Research in population dynamics and demographic changes. |
-| **Swedish Agency for Innovation Systems (Vinnova)** | … |  |  |  |
-| **Swedish Institute of Computer Science (SICS)** | … |  |  |  |
-| **Swedish Research Council (Vetenskapsrådet)** | … |  |  |  |
-| … | … |  |  |  |
-| **Laboratorium Mechanicum** | [1697](https://sv.wikipedia.org/wiki/1697) | 1827 -> Change to Royal College of Technology |  |  |
-
-## Industrial Policy
-
-> Here is a detailed table summarizing key periods and developments in Sweden's industrial policy from **1500 onwards**:
-> 
-
-| **Period** | **Key Policies and Developments** |
-| --- | --- |
-| **1500s-1600s** | - Early mercantilist policies aimed at protecting and developing domestic industries.<br>- Establishment of state monopolies in mining and metallurgy. |
-| **1700s** | - Continued mercantilism with focus on self-sufficiency.<br>- Development of infrastructure, particularly roads and canals.<br>- Establishment of manufacturing industries like textiles. |
-| **1800-1850** | - Gradual shift towards free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and timber exports.<br>- Early stages of industrialization with development in mining and manufacturing. |
-| **1850-1900** | - Rapid industrialization, expansion of railways and infrastructure.<br>- Government support for key industries like steel, engineering, and shipbuilding.<br>- Promotion of technological education and research institutions. |
-| **1900-1945** | - Continued industrial growth, particularly in automotive and manufacturing sectors.<br>- Government intervention during World Wars to manage resources and production.<br>- Establishment of the welfare state principles during the interwar period. |
-| **Post-WWII (1945-1970s)** | - Economic boom and expansion of the welfare state.<br>- Active government role in industrial development and planning.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. |
-| **1980s-1990s** | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring.<br>- Shift towards more market-oriented policies and privatization. |
-| **2000s-Present** | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Focus on sustainable development, green technologies, and digital economy.<br>- Implementation of policies to promote innovation and R&D, including the establishment of Vinnova (Swedish Innovation Agency).<br>- Emphasis on international competitiveness and integration into the global economy.<br>- Managing economic challenges and opportunities related to globalization and technological change. |
-
-## Economic Sectors
-
-> Here's a detailed table summarizing the key economic sectors in Sweden, including their descriptions, key developments, and approximate contributions to GDP:
-> 
-
-| Economic Sector | Description and Key Developments | GDP Contribution (%) |
+| Element | Type | Description |
 | --- | --- | --- |
-| **Manufacturing** | - Diverse sector including automotive (Volvo, Scania), aerospace, machinery, and electronics.<br>- Strong focus on high-tech and specialized manufacturing.<br>- Significant export-oriented production. | 20% |
-| **Information and Communication Technology (ICT)** | - Rapidly growing sector with strong presence in software development, telecommunications, and digital services.<br>- Home to major companies like Ericsson and Spotify.<br>- Increasing role in the digital economy. | 6% |
-| **Finance and Insurance** | - Well-developed banking, insurance, and investment services.<br>- Major financial hub in Stockholm.<br>- Growth in fintech and digital banking. | 6% |
-| **Healthcare and Pharmaceuticals** | - Advanced healthcare system with significant public and private investment.<br>- Leading pharmaceutical companies like AstraZeneca.<br>- Focus on research and development in medical sciences. | 10% |
-| **Automotive** | - Major producers include Volvo and Scania.<br>- Significant contributions to exports and innovation in vehicle manufacturing.<br>- Emphasis on sustainable and electric vehicles. | 6% |
-| **Retail and Wholesale Trade** | - Major contributor to GDP.<br>- Includes both domestic retail chains and international imports.<br>- Significant growth in e-commerce and online retail. | 11% |
-| **Tourism and Hospitality** | - Growing sector with attractions including natural landscapes, cultural heritage sites, and events.<br>- Significant contribution from both domestic and international tourism.<br>- Focus on sustainable and eco-tourism. | 3% |
-| **Agriculture and Forestry** | - Small but significant sector.<br>- Focus on sustainable farming practices and forestry management.<br>- Includes production of grains, dairy, and timber. | 2% |
-| **Energy** | - Mix of hydroelectric, nuclear, and renewable energy sources.<br>- Strong focus on sustainability and green energy.<br>- Export of electricity to neighboring countries. | 3% |
-| **Mining and Metals** | - Rich in minerals like iron ore, copper, and zinc.<br>- Key players in the global mining industry.<br>- Emphasis on sustainable mining practices. | 2% |
-| **Education and Research** | - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry. | 2% |
-| **Construction** | - Driven by residential, commercial, and infrastructure projects.<br>- Important for urban development and economic growth.<br>- Focus on sustainable building practices. | 6% |
-| **Creative Industries** | - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in niches like music and video games.<br>- Growth in digital media and content creation. | 3% |
+| Sweden | Polity | Collective under study. |
 
-## Enterprises
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 15 elements — Ministry of Finance (Finansdepartementet), Sveriges Riksbank (Central Bank of Sweden), Manufakturkontoret (Riksens ständers manufactur-contoir), Kommerskollegium (National Board of Trade), Swedish Tax Agency (Skatteverket), and 10 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Finance (Finansdepartementet) | Ministry | Role: Oversees fiscal policy, budgeting, taxation, and public finances. | Established: 1840; Parent: Government of Sweden |
+| Sveriges Riksbank (Central Bank of Sweden) | Bank | Role: Responsible for monetary policy, financial stability, and issuing currency. | Established: 1668; Parent: Independent institution |
+| Manufakturkontoret (Riksens ständers manufactur-contoir) | Public Agency | Role: Administered the Manufakturfonden, supported new factories and enforced the protectionist system; transferred to Kommerskollegium | Established: 1739; Defunct: 1766; Parent: Riksdagen (the Estates) |
+| [Kommerskollegium (National Board of Trade)](/view.html?p=notes/social/collective/governance/actor/instance/development/kommerskollegium.md) | Public Agency | Role: Trade policy, EU internal market and trade analysis; historically the college of commerce, shipping and manufactures, which absorbed the Manufakturkontoret in 1766 | Established: 1651; Parent: Ministry for Foreign Affairs |
+| Swedish Tax Agency (Skatteverket) | Public Agency | Role: Administers tax laws, collects taxes, and ensures compliance with tax regulations. | Established: 2004; Parent: Ministry of Finance |
+| Statistics Sweden (Statistiska centralbyrån, SCB) | Public Agency | Role: National statistical agency responsible for collecting and analyzing economic data. | Established: 1858; Parent: Ministry of Finance |
+| Swedish National Debt Office (Riksgälden) | Public Agency | Role: Manages government debt, financial stability, and guarantees. | Established: 1789; Parent: Ministry of Finance |
+| Swedish Agency for Economic and Regional Growth (Tillväxtverket) | Public Agency | Role: Promotes economic growth, regional development, and support for SMEs. | Established: 2009 (merged from NUTEK); Parent: Ministry of Enterprise and Innovation |
+| Swedish Competition Authority (Konkurrensverket) | Public Agency | Role: Ensures fair competition and regulates monopolistic practices. | Established: 1992; Parent: Ministry of Enterprise and Innovation |
+| Swedish Financial Supervisory Authority (Finansinspektionen) | Public Agency | Role: Supervises financial markets, including banking, insurance, and securities. | Established: 1991; Parent: Ministry of Finance |
+| Swedish Board of Agriculture (Jordbruksverket) | Public Agency | Role: Oversees agricultural policy, food safety, and rural development. | Established: 1991; Parent: Ministry of Enterprise and Innovation |
+| Swedish Energy Agency (Energimyndigheten) | Public Agency | Role: Promotes sustainable energy production and consumption, and manages energy policies. | Established: 1998; Parent: Ministry of Infrastructure |
+| Swedish Export Credit Corporation (SEK) | Public Agency | Role: Provides financing for Swedish exports and international projects. | Established: 1962; Parent: Independent, owned by the Government of Sweden |
+| Swedish International Development Cooperation Agency (Sida) | Public Agency | Role: Manages international development aid and cooperation projects. | Established: 1995; Parent: Ministry for Foreign Affairs |
+| Swedish Innovation Agency (Vinnova) | Public Agency | Role: Promotes innovation through funding for research and development projects. | Established: 2001; Parent: Ministry of Enterprise and Innovation |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 13 elements — Manufacturing, Information and Communication Technology (ICT), Finance and Insurance, Healthcare and Pharmaceuticals, Automotive, and 8 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Manufacturing | Industry | Description: - Diverse sector including automotive (Volvo, Scania), aerospace, machinery, and electronics.<br>- Strong focus on high-tech and specialized manufacturing.<br>- Significant export-oriented production.; GDP contribution: 20% |
+| Information and Communication Technology (ICT) | Industry | Description: - Rapidly growing sector with strong presence in software development, telecommunications, and digital services.<br>- Home to major companies like Ericsson and Spotify.<br>- Increasing role in the digital economy.; GDP contribution: 6% |
+| Finance and Insurance | Industry | Description: - Well-developed banking, insurance, and investment services.<br>- Major financial hub in Stockholm.<br>- Growth in fintech and digital banking.; GDP contribution: 6% |
+| Healthcare and Pharmaceuticals | Industry | Description: - Advanced healthcare system with significant public and private investment.<br>- Leading pharmaceutical companies like AstraZeneca.<br>- Focus on research and development in medical sciences.; GDP contribution: 10% |
+| Automotive | Industry | Description: - Major producers include Volvo and Scania.<br>- Significant contributions to exports and innovation in vehicle manufacturing.<br>- Emphasis on sustainable and electric vehicles.; GDP contribution: 6% |
+| Retail and Wholesale Trade | Industry | Description: - Major contributor to GDP.<br>- Includes both domestic retail chains and international imports.<br>- Significant growth in e-commerce and online retail.; GDP contribution: 11% |
+| Tourism and Hospitality | Industry | Description: - Growing sector with attractions including natural landscapes, cultural heritage sites, and events.<br>- Significant contribution from both domestic and international tourism.<br>- Focus on sustainable and eco-tourism.; GDP contribution: 3% |
+| Agriculture and Forestry | Industry | Description: - Small but significant sector.<br>- Focus on sustainable farming practices and forestry management.<br>- Includes production of grains, dairy, and timber.; GDP contribution: 2% |
+| Energy | Industry | Description: - Mix of hydroelectric, nuclear, and renewable energy sources.<br>- Strong focus on sustainability and green energy.<br>- Export of electricity to neighboring countries.; GDP contribution: 3% |
+| Mining and Metals | Industry | Description: - Rich in minerals like iron ore, copper, and zinc.<br>- Key players in the global mining industry.<br>- Emphasis on sustainable mining practices.; GDP contribution: 2% |
+| Education and Research | Industry | Description: - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry.; GDP contribution: 2% |
+| Construction | Industry | Description: - Driven by residential, commercial, and infrastructure projects.<br>- Important for urban development and economic growth.<br>- Focus on sustainable building practices.; GDP contribution: 6% |
+| Creative Industries | Industry | Description: - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in niches like music and video games.<br>- Growth in digital media and content creation.; GDP contribution: 3% |
 
 - AB Motala Verkstad
 
-## Economic Statesman
+## Infrastructure Facet
 
-- …
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-## R&D Manpower
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 22 elements — Uppsala University, Lund University, Royal Swedish Academy of Sciences, Royal Institute of Technology (KTH), Chalmers University of Technology, and 17 more. The table sets out each with its type and description. The university–firm collaboration system behind these actors — the third task, the holding companies, the innovation offices, the incubators and the science parks — is worked in [A Report on University–Firm Collaboration in Sweden](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-university-firm-collaboration-in-sweden.md).
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Uppsala University | University | Established: 1477; Parent: Independent; Focus: Multidisciplinary research across various fields. |
+| Lund University | University | Established: 1666; Parent: Independent; Focus: Multidisciplinary research and education. |
+| Royal Swedish Academy of Sciences | Research Institute | Established: 1739; Parent: Independent; Focus: Promotes sciences and awards Nobel Prizes. |
+| Royal Institute of Technology (KTH) | Research Institute | Established: 1827; Parent: Independent; Focus: Engineering and technology research. |
+| Chalmers University of Technology | University | Established: 1829; Parent: Independent; Focus: Engineering, technology, and natural sciences research. |
+| Karolinska Institute | Research Institute | Established: 1810; Parent: Independent; Focus: Medical and health sciences research. |
+| Swedish National Defence Research Institute (FOA) | Research Institute | Established: 1945; Defunct: 2001 (merged to form FOI); Parent: Ministry of Defence; Focus: Defence and security research. |
+| The Institute for Futures Studies (IFS) | Research Institute | Established: 1973; Parent: Independent; Focus: Interdisciplinary research on long-term societal development. |
+| Swedish University of Agricultural Sciences (SLU) | University | Established: 1977; Parent: Ministry of Enterprise and Innovation; Focus: Agricultural, environmental, and life sciences research. |
+| Linköping University | University | Established: 1975; Parent: Independent; Focus: Multidisciplinary research, particularly in technology and applied sciences. |
+| Umeå University | University | Established: 1965; Parent: Independent; Focus: Multidisciplinary research with a focus on medicine, biotechnology, and social sciences. |
+| [Swedish Defence Research Agency (FOI)](/view.html?p=notes/social/collective/governance/actor/instance/research/swe/swedish-defence-research-agency.md) | Research Institute | Established: 2001; Parent: Ministry of Defence; Focus: Defence, security, and strategic research. |
+| Swedish Research Council (Vetenskapsrådet) | Research Institute | Established: 2001; Parent: Ministry of Education and Research; Focus: Funding and support for scientific research in all disciplines. |
+| Swedish Foundation for Strategic Research (SSF) | Organization | Established: 1994; Parent: Independent; Focus: Funding research in science, engineering, and medicine. |
+| Vinnova (Swedish Innovation Agency) | Research Institute | Established: 2001; Parent: Ministry of Enterprise and Innovation; Focus: Funding for research and development in innovation. |
+| RISE Research Institutes of Sweden | Research Institute | Established: 1997; Parent: Independent, owned by the Swedish government; Focus: Applied research and innovation in various industrial sectors. |
+| Max Planck Institute for Demographic Research (MPIDR) | Research Institute | Established: 1996; Parent: Independent; Focus: Research in population dynamics and demographic changes. |
+| Swedish Agency for Innovation Systems (Vinnova) | Research Institute | — |
+| Swedish Institute of Computer Science (SICS) | Research Institute | — |
+| Swedish Research Council (Vetenskapsrådet) | Research Institute | — |
+| … | Research Institute | — |
+| [Laboratorium Mechanicum](/view.html?p=notes/social/actor/private/persona/christopher-polhem.md) | Research Institute | Established: 1697; Defunct: 1798 (→ School of Mechanics); Parent: The Swedish state (Bergskollegium); Focus: Polhem's school of mechanics, laboratory and model collection — the mechanical alphabet; the ancestor of KTH |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 - ...
 
@@ -184,7 +156,87 @@ If you’re looking for specific documents or reports, many of these are housed 
 
 Would you like more information on any specific document or agency?
 
-## STU
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 8 elements — 1500s-1600s, 1700s, 1800-1850, 1850-1900, 1900-1945, and 3 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 1500s-1600s | Policy | - Early mercantilist policies aimed at protecting and developing domestic industries.<br>- Establishment of state monopolies in mining and metallurgy. |
+| 1700s | Policy | - Continued mercantilism with focus on self-sufficiency.<br>- Development of infrastructure, particularly roads and canals.<br>- Establishment of manufacturing industries like textiles. |
+| 1800-1850 | Policy | - Gradual shift towards free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and timber exports.<br>- Early stages of industrialization with development in mining and manufacturing. |
+| 1850-1900 | Policy | - Rapid industrialization, expansion of railways and infrastructure.<br>- Government support for key industries like steel, engineering, and shipbuilding.<br>- Promotion of technological education and research institutions. |
+| 1900-1945 | Policy | - Continued industrial growth, particularly in automotive and manufacturing sectors.<br>- Government intervention during World Wars to manage resources and production.<br>- Establishment of the welfare state principles during the interwar period. |
+| Post-WWII (1945-1970s) | Policy | - Economic boom and expansion of the welfare state.<br>- Active government role in industrial development and planning.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. |
+| 1980s-1990s | Policy | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring.<br>- Shift towards more market-oriented policies and privatization. |
+| 2000s-Present | Policy | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Focus on sustainable development, green technologies, and digital economy.<br>- Implementation of policies to promote innovation and R&D, including the establishment of Vinnova (Swedish Innovation Agency).<br>- Emphasis on international competitiveness and integration into the global economy.<br>- Managing economic challenges and opportunities related to globalization and technological change. |
+
+> The 18th-century case is the [Manufakturkontoret](/view.html?p=notes/social/collective/governance/actor/instance/development/manufakturkontoret.md) (1739–1766): the Estates' own manufacturing office, which administered the Manufakturfonden, granted privileges and subsidies, and used the hall courts to police quality. Its 1766 audit — waste, favouritism, more than nine million daler spent — is the first Swedish experiment in industrial-policy accountability. The textile industry it supported is worked in the [Case Study: Emergence of Sweden Textile Productive Ecosystem](/view.html?p=notes/social/collective/governance/writing/case/case-study-emergence-of-sweden-textile-productive.md).
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
+
+| **Period** | **Key Events and Developments** |
+| --- | --- |
+| **Pre-1600s** | - Early economy based on agriculture, fishing, and trade.<br>- Viking trade routes and influence. |
+| **1600s-1700s** | - Swedish Empire's expansion leading to increased trade and resource acquisition.<br>- Mercantilist policies to protect domestic industries.<br>- Growth in mining, particularly iron and copper. |
+| **1800-1850** | - Agrarian economy with gradual industrialization.<br>- Introduction of free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and export of timber. |
+| **1850-1900** | - Rapid industrialization with development in textiles, engineering, and steel industries.<br>- Expansion of railways and infrastructure.<br>- Migration to the US due to economic challenges and population growth. |
+| **1900-1945** | - Continued industrial growth, particularly in the automotive and manufacturing sectors.<br>- Impact of World Wars on trade and economy.<br>- Establishment of the welfare state principles during the interwar period. |
+| **Post-WWII (1945-1970s)** | - Economic boom and expansion of the welfare state.<br>- Development of the Swedish model combining capitalism with strong social welfare.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. |
+| **1980s-1990s** | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring. |
+| **2000s-Present** | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Significant players in technology and telecommunications (e.g., Ericsson, Spotify).<br>- Focus on sustainability, green technologies, and digital economy.<br>- Impact of the global financial crisis in 2008 and subsequent recovery efforts.<br>- Ongoing challenges and opportunities in managing a highly developed welfare state. |
+
+### The Swedish Model, 1940–1980
+
+> The Swedish model was not only a welfare-state settlement. It was a production and innovation regime: solidaristic wage bargaining, active labour-market policy, engineering education, state research institutes, electricity and regional policy, and a business sector that bargained while defending its own reading of the mixed economy.
+
+The model's labour-market core is the **Rehn-Meidner** programme: equal pay for equal work across firms, active labour-market policy to move workers into expanding sectors, restrictive macroeconomic policy, and profits retained by efficient firms. Wage compression pushed low-productivity firms out; mobility policy moved labour in; export firms converted the result into productivity growth and rising real wages.
+
+The model's knowledge core was engineering education. Postwar technical education expanded at KTH, Chalmers, the technical secondary schools and in firm training. Pettersson's study of engineer training shows the connection between technical and structural change: the supply of engineers was a condition of the move into automobiles, electronics, machinery and pharmaceuticals.
+
+The state supplied research institutes, infrastructure and regional policy rather than a central plan. STU, the sectoral research institutes, Vattenfall's electricity system and the regional-policy apparatus connected public money to industrial capability. Business organisations, employers and the free-enterprise press contested the boundaries of the model, but they accepted collective bargaining and much of the welfare architecture.
+
+The model performed well in the 1950s and 1960s and came under strain in the 1970s: wage drift, inflation, profitability, oil shocks, regional subsidies and the fiscal cost of full employment. Blyth's account of the model's transformation shows that the crisis was ideational and distributional as well as macroeconomic.
+
+For the full argument, see [An Essay on the Swedish Model of Economic and Technological Development (1940–1980)](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-swedish-model-of-economic-and-technological-development-1940-1980.md). For the administrative machinery and its performance-accountability gap, see the [Swedish Administrative System](/view.html?p=notes/social/collective/polity/instance/swe/administrative-system.md) and [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-swedish-agency-performance-and-accountability.md).
+
+### Economic Statesman
+
+- [Axel Gustafsson Oxenstierna](/view.html?p=notes/social/actor/private/persona/axel-gustafsson-oxenstierna.md) (1583–1654) — Lord High Chancellor of Sweden 1612–1654 and head of the regency for Christina. He drafted the 1634 Instrument of Government and built the five colleges, the counties and county governors, the survey office and the post; he ran the diplomacy of the Thirty Years' War and the mercantile finance that paid for it.
+
+### STU
 
 The **Styrelsen för Teknisk Utveckling (STU)**—the **Swedish Board for Technical Development** (1968–1991)—did **not own its own research labs**. Instead, it functioned as a **funding and coordination agency**, similar to modern innovation agencies like **Vinnova** (its successor). Here’s a breakdown of its key roles and activities:
 
@@ -265,10 +317,6 @@ Would you like details on a specific STU-funded project or how it compares to mo
 - [ ]  NUTEK **(1991–2009)**
 - [ ]  https://sv.wikipedia.org/wiki/Styrelsen_f%C3%B6r_teknisk_utveckling
 
-## History of Sweden Machine Production Industry
-
-> ...
-
 ## References
 
 - Erixon, Lennart. "The golden age of the Swedish model." *Manuscript, Department of Economics, Stockholm University* (1996).
@@ -286,4 +334,4 @@ Would you like details on a specific STU-funded project or how it compares to mo
 - Geoffrey D. Gooch and Reinhold Castensson (1991), The Transfer of Technology from Great Britain to Sweden, 1825–1850.
 - Hamark, J. and Prado, S., ‘ Modifying the success story of Sweden: Revised output and labour productivity figures for manufacturing, 1869–1950’, Economic History Review, 78 (2025), pp. 113–151. https://doi.org/10.1111/ehr.13332
 - https://sv.wikipedia.org/wiki/Jernkontoret  (Early R&D Patron)
-- 
+-

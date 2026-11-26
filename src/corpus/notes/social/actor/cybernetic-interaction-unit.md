@@ -19,7 +19,7 @@ It is the artificial kind of [Interaction Unit](/view.html?p=notes/social/actor/
 | **Feedback** | The consequence, returned as the next reading | The loop is open: errors accumulate uncorrected |
 | **Boundary** | What is inside the unit and what it acts upon | The unit dissolves into its environment |
 
-The technical detail of the loop is the [Control System](/view.html?p=notes/technica/cybernetics/control-system.md); the machine-intelligence version — a model that infers, predicts, acts and updates — is the [Active Inference System](/view.html?p=notes/technica/cybernetics/ais.md).
+The technical detail of the loop is the [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md); the machine-intelligence version — a model that infers, predicts, acts and updates — is the [Active Inference System](/view.html?p=notes/epistemica/adaptative/ais.md).
 
 ## Kinds
 
@@ -61,8 +61,8 @@ The social question is therefore not whether the unit is conscious but whether i
 - [Actor](/view.html?p=notes/social/actor/private-actor.md) — the typology the unit joins.
 - [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md) — the grammar root.
 - [Human](/view.html?p=notes/social/actor/human.md) — the biological counterpart.
-- [Control System](/view.html?p=notes/technica/cybernetics/control-system.md) — the technical loop.
-- [Active Inference System](/view.html?p=notes/technica/cybernetics/ais.md) — the machine-intelligence realization.
+- [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) — the technical loop.
+- [Active Inference System](/view.html?p=notes/epistemica/adaptative/ais.md) — the machine-intelligence realization.
 - [Agent](/view.html?p=notes/epistemica/singular/agent.md) — the simulation and multi-agent reading.
 
 ## References

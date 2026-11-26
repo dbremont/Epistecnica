@@ -4,60 +4,134 @@ tags: [note, social]
 
 # Israel
 
-Tags: Observatorio
 Extra: Reseña
-ID: PRO-1309
-L: 6
-Status: Not started
 
-## R&D
+## Overview
 
-> Here is a table summarizing key R&D actors in Israel, including their types, roles, parent organizations, and foundation years:
-> 
+**What is this collective?** The profile records Israel as a polity; the table gives the identity entry that the sections below expand.
 
-| R&D Actor | Type | Foundation Year | Role/Function | Parent Organization |
-| --- | --- | --- | --- | --- |
-| **Israel Innovation Authority (IIA)** | Government Agency | 1965 | Supports and promotes innovation and R&D in Israel | Government of Israel |
-| **Technion - Israel Institute of Technology** | Academic Institution | 1912 | Conducts multidisciplinary research in science and technology | Ministry of Education |
-| **Weizmann Institute of Science** | Academic and Research Institute | 1934 | Conducts fundamental and applied research in natural and exact sciences | Ministry of Education |
-| **Hebrew University of Jerusalem** | Academic Institution | 1925 | Engages in multidisciplinary research across various fields | Ministry of Education |
-| **Tel Aviv University** | Academic Institution | 1956 | Conducts research across multiple disciplines | Ministry of Education |
-| **Bar-Ilan University** | Academic Institution | 1955 | Focuses on research in science, humanities, and social sciences | Ministry of Education |
-| **Ben-Gurion University of the Negev** | Academic Institution | 1969 | Engages in research, particularly in desert studies and water resources | Ministry of Education |
-| **Volcani Center (ARO - Agricultural Research Organization)** | Research Institute | 1921 | Conducts research in agricultural sciences | Ministry of Agriculture and Rural Development |
-| **Rafael Advanced Defense Systems** | Defense and Technology Company | 1948 | Develops defense technologies and systems | Ministry of Defense |
-| **Israel Aerospace Industries (IAI)** | Aerospace and Defense Company | 1953 | Engages in aerospace and defense R&D | Government of Israel |
-| **Teva Pharmaceutical Industries** | Pharmaceutical Company | 1901 | Conducts pharmaceutical research and development | Private |
-| **Intel Israel** | Technology Company | 1974 | Engages in semiconductor and technology R&D | Intel Corporation |
-| **IBM Research - Haifa** | Technology Company | 1972 | Conducts research in computer science and IT | IBM Corporation |
-| **Migal - Galilee Research Institute** | Research Institute | 1979 | Focuses on biotechnology, environmental, and agricultural research | Private |
+| Element | Type | Description |
+| --- | --- | --- |
+| Israel | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding. - [List of companies of Israel](https://en.wikipedia.org/wiki/List_of_companies_of_Israel) - Levi-Faur, David. "The Developmental State: Israel, South Korea, and Taiwan Compared." *Studies in Comparative International Development* 33 (1998): 65-93.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 29 elements — Israel Innovation Authority (IIA), Technion - Israel Institute of Technology, Weizmann Institute of Science, Hebrew University of Jerusalem, Tel Aviv University, and 24 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Israel Innovation Authority (IIA) | Government Agency | Type: Government Agency; Founded: 1965; Role: Supports and promotes innovation and R&D in Israel; Parent: Government of Israel |
+| Technion - Israel Institute of Technology | Academic Institution | Type: Academic Institution; Founded: 1912; Role: Conducts multidisciplinary research in science and technology; Parent: Ministry of Education |
+| Weizmann Institute of Science | Academic and Research Institute | Type: Academic and Research Institute; Founded: 1934; Role: Conducts fundamental and applied research in natural and exact sciences; Parent: Ministry of Education |
+| Hebrew University of Jerusalem | Academic Institution | Type: Academic Institution; Founded: 1925; Role: Engages in multidisciplinary research across various fields; Parent: Ministry of Education |
+| Tel Aviv University | Academic Institution | Type: Academic Institution; Founded: 1956; Role: Conducts research across multiple disciplines; Parent: Ministry of Education |
+| Bar-Ilan University | Academic Institution | Type: Academic Institution; Founded: 1955; Role: Focuses on research in science, humanities, and social sciences; Parent: Ministry of Education |
+| Ben-Gurion University of the Negev | Academic Institution | Type: Academic Institution; Founded: 1969; Role: Engages in research, particularly in desert studies and water resources; Parent: Ministry of Education |
+| Volcani Center (ARO - Agricultural Research Organization) | Research Institute | Type: Research Institute; Founded: 1921; Role: Conducts research in agricultural sciences; Parent: Ministry of Agriculture and Rural Development |
+| Rafael Advanced Defense Systems | Defense and Technology Company | Type: Defense and Technology Company; Founded: 1948; Role: Develops defense technologies and systems; Parent: Ministry of Defense |
+| Israel Aerospace Industries (IAI) | Aerospace and Defense Company | Type: Aerospace and Defense Company; Founded: 1953; Role: Engages in aerospace and defense R&D; Parent: Government of Israel |
+| Teva Pharmaceutical Industries | Pharmaceutical Company | Type: Pharmaceutical Company; Founded: 1901; Role: Conducts pharmaceutical research and development; Parent: Private |
+| Intel Israel | Technology Company | Type: Technology Company; Founded: 1974; Role: Engages in semiconductor and technology R&D; Parent: Intel Corporation |
+| IBM Research - Haifa | Technology Company | Type: Technology Company; Founded: 1972; Role: Conducts research in computer science and IT; Parent: IBM Corporation |
+| Migal - Galilee Research Institute | Research Institute | Type: Research Institute; Founded: 1979; Role: Focuses on biotechnology, environmental, and agricultural research; Parent: Private |
 
 ### Israel Industrial Policy
 
-Here is a table summarizing key elements of Israel's industrial policy, including the policies, their goals, implementation years, and key impacts:
+| Element | Type | Description |
+| --- | --- | --- |
+| Law for the Encouragement of Industrial Research and Development (R&D Law) | Research Institute | Implementation Year: 1984; Goals/Objectives: Promote industrial R&D through grants and incentives; Key Impacts/Outcomes: Significant growth in high-tech sector and innovation |
+| Yozma Program | Program | Implementation Year: 1993; Goals/Objectives: Encourage venture capital investment in startups; Key Impacts/Outcomes: Established Israel as a global leader in venture capital |
+| Innovation Authority (formerly Office of the Chief Scientist) | Research Institute | Implementation Year: 1969 (OCS), 2016 (IIA); Goals/Objectives: Support innovation through grants and R&D programs; Key Impacts/Outcomes: Boosted R&D investment and technological advancements |
+| Encouragement of Capital Investments Law | Research Institute | Implementation Year: 1959; Goals/Objectives: Attract foreign investment and promote regional development; Key Impacts/Outcomes: Increased foreign direct investment and economic diversification |
+| Incubator Program | Program | Implementation Year: 1991; Goals/Objectives: Support early-stage startups through incubators; Key Impacts/Outcomes: The high survival rate of startups and commercialization of new technologies |
+| Magnet Program | Program | Implementation Year: 1994; Goals/Objectives: Foster pre-competitive collaboration between academia and industry; Key Impacts/Outcomes: Enhanced industry-academia collaboration and technological innovation |
+| Technological Incubators Program | Program | Implementation Year: 1991; Goals/Objectives: Support early-stage companies with technological innovation; Key Impacts/Outcomes: A significant number of successful exits and IPOs |
+| KIDMA Program | Program | Implementation Year: 2001; Goals/Objectives: Support traditional industries in adopting advanced technologies; Key Impacts/Outcomes: Improved productivity and competitiveness of traditional industries |
+| Bio-Technology Incubator Program | Program | Implementation Year: 2005; Goals/Objectives: Promote biotechnology startups; Key Impacts/Outcomes: Growth in the biotechnology sector and increased biotech startups |
+| Smart Money Program | Program | Implementation Year: 2012; Goals/Objectives: Facilitate market entry for Israeli companies abroad; Key Impacts/Outcomes: Increased global presence of Israeli companies |
+| Tnufa Program | Program | Implementation Year: 2001; Goals/Objectives: Support individuals and early-stage startups in pre-seed stage; Key Impacts/Outcomes: Helped numerous startups to reach seed funding stage |
+| R&D Fund | Research Institute | Implementation Year: 1974; Goals/Objectives: Provide grants for industrial R&D projects; Key Impacts/Outcomes: Encouraged R&D activities across various industries |
+| Nofar Program | Program | Implementation Year: 2004; Goals/Objectives: Bridge the gap between basic and applied research; Key Impacts/Outcomes: Accelerated commercialization of academic research |
+| BIRD Foundation (Israel-U.S. Binational Industrial Research and Development Foundation) | Organization | Implementation Year: 1977; Goals/Objectives: Foster joint industrial R&D projects between Israeli and U.S. companies; Key Impacts/Outcomes: Strengthened Israel-U.S. technological cooperation |
+| Technology Infrastructure Program | Program | Implementation Year: 1996; Goals/Objectives: Develop national technological infrastructure; Key Impacts/Outcomes: Enhanced Israel’s technological capabilities |
 
-| Policy/Program | Implementation Year | Goals/Objectives | Key Impacts/Outcomes |
-| --- | --- | --- | --- |
-| **Law for the Encouragement of Industrial Research and Development (R&D Law)** | 1984 | Promote industrial R&D through grants and incentives | Significant growth in high-tech sector and innovation |
-| **Yozma Program** | 1993 | Encourage venture capital investment in startups | Established Israel as a global leader in venture capital |
-| **Innovation Authority (formerly Office of the Chief Scientist)** | 1969 (OCS), 2016 (IIA) | Support innovation through grants and R&D programs | Boosted R&D investment and technological advancements |
-| **Encouragement of Capital Investments Law** | 1959 | Attract foreign investment and promote regional development | Increased foreign direct investment and economic diversification |
-| **Incubator Program** | 1991 | Support early-stage startups through incubators | The high survival rate of startups and commercialization of new technologies |
-| **Magnet Program** | 1994 | Foster pre-competitive collaboration between academia and industry | Enhanced industry-academia collaboration and technological innovation |
-| **Technological Incubators Program** | 1991 | Support early-stage companies with technological innovation | A significant number of successful exits and IPOs |
-| **KIDMA Program** | 2001 | Support traditional industries in adopting advanced technologies | Improved productivity and competitiveness of traditional industries |
-| **Bio-Technology Incubator Program** | 2005 | Promote biotechnology startups | Growth in the biotechnology sector and increased biotech startups |
-| **Smart Money Program** | 2012 | Facilitate market entry for Israeli companies abroad | Increased global presence of Israeli companies |
-| **Tnufa Program** | 2001 | Support individuals and early-stage startups in pre-seed stage | Helped numerous startups to reach seed funding stage |
-| **R&D Fund** | 1974 | Provide grants for industrial R&D projects | Encouraged R&D activities across various industries |
-| **Nofar Program** | 2004 | Bridge the gap between basic and applied research | Accelerated commercialization of academic research |
-| **BIRD Foundation (Israel-U.S. Binational Industrial Research and Development Foundation)** | 1977 | Foster joint industrial R&D projects between Israeli and U.S. companies | Strengthened Israel-U.S. technological cooperation |
-| **Technology Infrastructure Program** | 1996 | Develop national technological infrastructure | Enhanced Israel’s technological capabilities |
+## Human Training Facet
 
-## Economic Sector
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-> Here is a table summarizing the key economic sectors of Israel, including their characteristics, contribution to GDP, and notable aspects:
-> 
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Economic Sector
 
 | Economic Sector | Key Characteristics | Contribution to GDP | Notable Aspects |
 | --- | --- | --- | --- |
@@ -74,11 +148,6 @@ Here is a table summarizing key elements of Israel's industrial policy, includin
 | **Telecommunications** | Mobile and broadband services, telecommunications equipment | Moderate (~3%) | Advanced infrastructure, leading companies like Bezeq and Cellcom, high mobile penetration rates |
 | **Transportation and Logistics** | Ports, airlines, logistics services, public transportation | Moderate (~4%) | Major ports in Haifa and Ashdod, El Al as the national airline, extensive public transportation network |
 | **Retail** | Supermarkets, online retail, consumer goods | Significant (~10%) | Strong growth in e-commerce, major chains like Shufersal and Rami Levy, diverse consumer market |
-
-## Firms
-
-- [List of companies of Israel](https://en.wikipedia.org/wiki/List_of_companies_of_Israel)
-- Levi-Faur, David. "The Developmental State: Israel, South Korea, and Taiwan Compared." *Studies in Comparative International Development* 33 (1998): 65-93.
 
 ## References
 

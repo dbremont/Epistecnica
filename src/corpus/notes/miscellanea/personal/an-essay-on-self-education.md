@@ -250,4 +250,4 @@ It is not merely the accumulation of information. Instead, it involves:
 - Vygotsky, L. S. (1986). *Thought and language* (A. Kozulin, Ed. & Trans.). MIT Press. (Original work published 1934)
 - Wolff, C. (1713). *Vernünftige Gedanken von den Kräften des menschlichen Verstandes*. Halle.
 - Zabarella, J. (1578). *Opera logica*. Venice.
-- [Cognitive Development](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/cognitive-development.md) — the corpus note this essay's developmental reading draws on
+- [Cognitive Development](/view.html?p=notes/nature/life/organism/human/cognitive/cognitive-development.md) — the corpus note this essay's developmental reading draws on

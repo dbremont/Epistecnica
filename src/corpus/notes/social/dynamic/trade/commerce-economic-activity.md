@@ -192,7 +192,7 @@ Useful terms:
 | ↳ | Market research | Structured inquiry into preferences, segments, and competitors. |
 | **Logistics** | Transportation | Physical movement of goods between facilities and to demand; see [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md). |
 | ↳ | Warehousing | Receiving, storing, preserving, and retrieving goods before they reach demand. |
-| ↳ | Cold chain | Temperature-controlled handling that keeps perishables within required conditions; the perishable instance is worked in [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/production/perishable-agricultural-products-economic-activity.md). |
+| ↳ | Cold chain | Temperature-controlled handling that keeps perishables within required conditions; the perishable instance is worked in [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/trade/perishable-agricultural-products-economic-activity.md). |
 | ↳ | Fulfillment | Picking, packing, and preparing customer orders for delivery or pickup. |
 | ↳ | Freight forwarding | Arranging and consolidating transport across carriers and borders on behalf of a shipper. |
 | ↳ | Customs brokerage | Clearing goods through border controls, duties, and documentation. |
@@ -792,7 +792,7 @@ $$
 
 ### How is the production function of commerce operationalized?
 
-> The form is the easy part; the decisions below are what make an estimate mean anything. The baseline form is Cobb–Douglas, $Q = A L^{\alpha}K^{\beta}M^{\gamma}$ (labor, capital, materials/space), with CES when input substitution is the live question. Each row is where a fitted instance of the [Production Function](/view.html?p=notes/epistemica/singular/industry/type/production-function.md) epistemic blueprint either earns or loses its claim — see also the [production-function node](/corpus/notes/epistemica/ees.html).
+> The form is the easy part; the decisions below are what make an estimate mean anything. The baseline form is Cobb–Douglas, $Q = A L^{\alpha}K^{\beta}M^{\gamma}$ (labor, capital, materials/space), with CES when input substitution is the live question. Each row is where a fitted instance of the [Production Function](/view.html?p=notes/epistemica/singular/production-function.md) epistemic blueprint either earns or loses its claim — see also the [production-function node](/corpus/notes/epistemica/ees.html).
 
 | Decision | The choice that matters | Commerce reading |
 | --- | --- | --- |
@@ -884,7 +884,7 @@ $$
 | **General Merchandise** | Supercenters, department stores, warehouse clubs, dollar stores | **Broad heterogeneous demand; high basket breadth and substitution** |
 | **E-commerce / Direct Retail** | Cross-category | **Demand is channel-mediated rather than product-specific: highly distributed, convenience-driven, delivery-sensitive** |
 
-> The perishable end of this demand space — fresh agricultural goods whose value decays with time and temperature — is worked in the companion note [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/production/perishable-agricultural-products-economic-activity.md).
+> The perishable end of this demand space — fresh agricultural goods whose value decays with time and temperature — is worked in the companion note [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/trade/perishable-agricultural-products-economic-activity.md).
 
 ### Which are the open theoretical problems in commerce?
 
@@ -1490,8 +1490,8 @@ $$
 - Varian, H. R. (1992). *Microeconomic analysis* (3rd ed.). W. W. Norton.
 - Williamson, O. E. (1985). *The economic institutions of capitalism: Firms, markets, relational contracting*. Free Press.
 - [Economic Activity](/view.html?p=notes/social/dynamic/economic-activity.md)
-- [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/production/perishable-agricultural-products-economic-activity.md)
-- [Production Function](/view.html?p=notes/epistemica/singular/industry/type/production-function.md)
+- [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/trade/perishable-agricultural-products-economic-activity.md)
+- [Production Function](/view.html?p=notes/epistemica/singular/production-function.md)
 - [Market](/view.html?p=notes/social/coordinator/market/market.md)
 - [Retail Supply–Demand Matching](/view.html?p=notes/technica/production/industry/retail-supply-demand-matching.md)
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md)

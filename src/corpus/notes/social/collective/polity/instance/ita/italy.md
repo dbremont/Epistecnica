@@ -1,33 +1,116 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # Italy
 
-> ...
+> This profile records Italy as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## R&D Actors
+## Overview
+
+**What is this collective?** The profile records Italy as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Italy | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Consiglio Nazionale delle Ricerche (CNR), Istituto Nazionale di Fisica Nucleare (INFN), Agenzia Spaziale Italiana (ASI), Istituto Nazionale di Geofisica e Vulcanologia (INGV), Stazione Zoologica Anton Dohrn (SZN), and 10 more. The table sets out each with its type and description.
 
 > (1990) Italy has two innovation systems one for **small firms** and a **core one**.
 
 > Creating a comprehensive table of Italy's public **Research & Development (R&D)** actors involves listing **key institutions** engaged in **research** and **development** across various scientific and **technological fields**.
 
-| **R&D Actor** | **Type** | **Role/Function** | **Parent Organization** | **Foundation Year** |
-| --- | --- | --- | --- | --- |
-| **Consiglio Nazionale delle Ricerche (CNR)** | Research Council | Conducts multidisciplinary research across various fields | Ministry of Education, University and Research (MIUR) | 1923 |
-| **Istituto Nazionale di Fisica Nucleare (INFN)** | Research Institute | Conducts research in nuclear physics and high-energy physics | Ministry of Education, University and Research (MIUR) | 1951 |
-| **Agenzia Spaziale Italiana (ASI)** | Space Agency | Manages and coordinates space research and development | Government of Italy | 1988 |
-| **Istituto Nazionale di Geofisica e Vulcanologia (INGV)** | Research Institute | Conducts research in geophysics and volcanology | Ministry of Education, University and Research (MIUR) | 1999 |
-| **Stazione Zoologica Anton Dohrn (SZN)** | Research Institute | Conducts research in marine biology and ecology | Ministry of Education, University and Research (MIUR) | 1872 |
-| **Fondazione Bruno Kessler (FBK)** | Research Foundation | Focuses on research in science, technology, and humanities | Autonomous Province of Trento | 1962 |
-| **Istituto Italiano di Tecnologia (IIT)** | Research Institute | Conducts research in robotics, nanotechnology, and life sciences | Ministry of Education, University and Research (MIUR) | 2003 |
-| **Ente per le Nuove tecnologie, l’Energia e l’Ambiente (ENEA)** | Research Agency | Focuses on energy, environment, and new technologies | Ministry of Economic Development | 1952 |
-| **Istituto Superiore di Sanità (ISS)** | Public Health Institute | Conducts research in public health and biomedical sciences | Ministry of Health | 1934 |
-| **Centro Nazionale delle Ricerche Aerospaziali (CIRA)** | Research Center | Conducts research in aerospace technologies | Ministry of Education, University and Research (MIUR) | 1984 |
-| **Eni S.p.A.** | Energy Company | Engages in energy research and development | Government of Italy (partly) | 1953 |
-| **Leonardo S.p.A.** | Aerospace and Defense Company | Conducts research in aerospace, defense, and security | Government of Italy (partly) | 1948 |
-| **Telecom Italia (TIM)** | Telecommunications Company | Conducts research in telecommunications and digital services | Private | 1994 |
-| **Pirelli & C. S.p.A.** | Tire and Cable Manufacturer | Engages in research in tire technology and materials science | Private | 1872 |
-| **Ferrari S.p.A.** | Automotive Company | Conducts research in automotive technology and high-performance engineering | Private | 1939 |
+| Element | Type | Description |
+| --- | --- | --- |
+| Consiglio Nazionale delle Ricerche (CNR) | Research Council | Type: Research Council; Role: Conducts multidisciplinary research across various fields; Parent: Ministry of Education, University and Research (MIUR); Founded: 1923 |
+| Istituto Nazionale di Fisica Nucleare (INFN) | Research Institute | Type: Research Institute; Role: Conducts research in nuclear physics and high-energy physics; Parent: Ministry of Education, University and Research (MIUR); Founded: 1951 |
+| Agenzia Spaziale Italiana (ASI) | Space Agency | Type: Space Agency; Role: Manages and coordinates space research and development; Parent: Government of Italy; Founded: 1988 |
+| Istituto Nazionale di Geofisica e Vulcanologia (INGV) | Research Institute | Type: Research Institute; Role: Conducts research in geophysics and volcanology; Parent: Ministry of Education, University and Research (MIUR); Founded: 1999 |
+| Stazione Zoologica Anton Dohrn (SZN) | Research Institute | Type: Research Institute; Role: Conducts research in marine biology and ecology; Parent: Ministry of Education, University and Research (MIUR); Founded: 1872 |
+| Fondazione Bruno Kessler (FBK) | Research Foundation | Type: Research Foundation; Role: Focuses on research in science, technology, and humanities; Parent: Autonomous Province of Trento; Founded: 1962 |
+| Istituto Italiano di Tecnologia (IIT) | Research Institute | Type: Research Institute; Role: Conducts research in robotics, nanotechnology, and life sciences; Parent: Ministry of Education, University and Research (MIUR); Founded: 2003 |
+| Ente per le Nuove tecnologie, l’Energia e l’Ambiente (ENEA) | Research Agency | Type: Research Agency; Role: Focuses on energy, environment, and new technologies; Parent: Ministry of Economic Development; Founded: 1952 |
+| Istituto Superiore di Sanità (ISS) | Public Health Institute | Type: Public Health Institute; Role: Conducts research in public health and biomedical sciences; Parent: Ministry of Health; Founded: 1934 |
+| Centro Nazionale delle Ricerche Aerospaziali (CIRA) | Research Center | Type: Research Center; Role: Conducts research in aerospace technologies; Parent: Ministry of Education, University and Research (MIUR); Founded: 1984 |
+| Eni S.p.A. | Energy Company | Type: Energy Company; Role: Engages in energy research and development; Parent: Government of Italy (partly); Founded: 1953 |
+| Leonardo S.p.A. | Aerospace and Defense Company | Type: Aerospace and Defense Company; Role: Conducts research in aerospace, defense, and security; Parent: Government of Italy (partly); Founded: 1948 |
+| Telecom Italia (TIM) | Telecommunications Company | Type: Telecommunications Company; Role: Conducts research in telecommunications and digital services; Parent: Private; Founded: 1994 |
+| Pirelli & C. S.p.A. | Tire and Cable Manufacturer | Type: Tire and Cable Manufacturer; Role: Engages in research in tire technology and materials science; Parent: Private; Founded: 1872 |
+| Ferrari S.p.A. | Automotive Company | Type: Automotive Company; Role: Conducts research in automotive technology and high-performance engineering; Parent: Private; Founded: 1939 |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

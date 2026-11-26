@@ -42,7 +42,7 @@ tags: [document]
 Japanese Policy  Thinkers:
 
 - Arisawa Hiromi
-- Sahashi Shigeru
+- [Sahashi Shigeru](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md)
 
 Japon Analysis:
 
@@ -231,7 +231,7 @@ MITI takes active control of the allocation of foreign currency !!!
 - Song, Qingming. "Political Economy Analysis of Significant Roles of MITI in Japan's Industrial Policies During Japan's Post-war Economic Miracle Period." 2022 International Conference on Economics, Smart Finance and Contemporary Trade (ESFCT 2022). Atlantis Press, 2022.
 - Policy for New Technologies:
     - Koshiro, Kazutoshi. "Japan's industrial policy for new technologies." Journal of Institutional and Theoretical Economics (JITE)/Zeitschrift für die gesamte Staatswissenschaft 142.1 (1986): 163-177.
-- [Shigeru Sahashi](https://en.wikipedia.org/wiki/Shigeru_Sahashi)
+- [Shigeru Sahashi](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md) — https://en.wikipedia.org/wiki/Shigeru_Sahashi
 - [Ministry of Economy, Trade and Industry](https://en.wikipedia.org/wiki/Ministry_of_Economy,_Trade_and_Industry)
 - Iwamoto, Yasushi. "The fiscal investment and loan program in transition." Journal of the Japanese and International Economies 16.4 (2002): 583-604. Iwamoto, Y. (2002). The fiscal investment and loan program in transition.
 - [Shōwa Era](https://en.wikipedia.org/wiki/Sh%C5%8Dwa_era)

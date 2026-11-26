@@ -183,6 +183,8 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
         <a href="/explorer.html?dir=notes/social/representation">Representation</a><span class="sep">·</span>
         <a href="collective-action-atlas.html">Problem × Instrument</a><span class="sep">·</span>
         <a href="collective-action-instruments.html">Instruments</a><span class="sep">·</span>
+        <a href="failure-atlas.html">Failures</a><span class="sep">·</span>
+        <a href="collective-action-antipatterns.html">Pathology &amp; Antipattern</a><span class="sep">·</span>
         <a href="collective-action-atlas.json">Data</a>
     </nav>
 </footer>
@@ -204,6 +206,14 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
     function probById(id) { return S.byProb[String(id)] || null; }
     function insById(id) { return S.byIns[String(id)] || null; }
     function relsFor(pid) { return S.rels.filter(function (r) { return String(r.problem) === String(pid); }); }
+    function outcomesOf(p) {
+      if (p.expectedOutcomes && p.expectedOutcomes.length) return p.expectedOutcomes;
+      var seen = {}, out = [];
+      relsFor(p.id).forEach(function (r) {
+        (r.expectedOutcomes || []).forEach(function (o) { if (!seen[o]) { seen[o] = 1; out.push(o); } });
+      });
+      return out;
+    }
     function pathOf(p) {
         var out = [], cur = p;
         while (cur) { out.unshift(cur.name); cur = cur.parent != null ? probById(cur.parent) : null; }
@@ -241,7 +251,7 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
         var q = S.q.toLowerCase();
         var list = S.problems.filter(function (p) {
             if (!q) return true;
-            var hay = [p.name, p.statement, p.description, p.goals ? p.goals.join(" ") : "", pathOf(p)].join(" ").toLowerCase();
+            var hay = [p.name, p.statement, p.description, outcomesOf(p).join(" "), pathOf(p)].join(" ").toLowerCase();
             return hay.indexOf(q) >= 0;
         });
         $("#libCount").textContent = list.length + " of " + S.problems.length + " problems";
@@ -273,7 +283,8 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
             '<div class="detail-path">' + esc(pathOf(p)) + '</div>' +
             '<p class="detail-summary">' + esc(p.statement || "") + '</p></div>';
         if (p.description) html += '<div class="detail-group"><h3>Description</h3><p>' + esc(p.description) + '</p></div>';
-        if (p.goals && p.goals.length) html += '<div class="detail-group"><h3>Goals</h3><ul>' + p.goals.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + '</ul></div>';
+        var outs = outcomesOf(p);
+        if (outs.length) html += '<div class="detail-group"><h3>Expected outcome(s)</h3><ul>' + outs.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + '</ul></div>';
         html += '<div class="detail-group"><h3>Instruments that address it</h3><div class="inslist">' + (rs.length ? rs.map(function (r) {
             var i = insById(r.instrument);
             return '<a class="inslink" href="collective-action-instruments.html#instrument/' + esc(r.instrument) + '">' +
@@ -330,7 +341,7 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
             row("Path", function (p) { return pathOf(p); }) +
             row("Statement", function (p) { return p.statement; }) +
             row("Description", function (p) { return p.description; }) +
-            row("Goals", function (p) { return p.goals || []; }) +
+            row("Expected outcome(s)", outcomesOf) +
             row("Instruments", insOf) +
             row("Expected outcome", outOf) +
             row("Implementation", implOf) + "</tbody>";
@@ -366,5 +377,6 @@ table.cmp td.val{color:var(--text-secondary);line-height:1.5}
     });
 })();
 </script>
+<script src="../../../../glossarium/js/glossarium-lookup.js" data-glossarium="../../../../glossarium/data/index.json" defer></script>
 </body>
 </html>

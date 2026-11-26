@@ -8,6 +8,8 @@ The history of technology studies techniques as human knowledge in practice: too
 
 The [Technology Atlas](data/history/technology/atlas.html) maps this history on an old world map: places of origin, a timeline from stone tools to large language models, and the cumulative stock of techniques known to humankind.
 
+The field guide — what the study of technique covers, its practitioners, its systematizers and its thinkers — is [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md).
+
 ## References
 
 - Singer, Holmyard, Hall & Williams (eds.), *A History of Technology*, 5 vols. Oxford, 1954–1958.

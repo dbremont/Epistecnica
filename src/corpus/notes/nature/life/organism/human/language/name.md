@@ -61,7 +61,7 @@ A **name** is a cognitive token or symbol that:
 > Which are the  type of (names) (words) cognitive handles targets? Or What’s being handled?
 >
 
-> See more in [Type (Mental Representation Construct)](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/representation.md);  this is just a basic list.
+> See more in [Type (Mental Representation Construct)](/view.html?p=notes/nature/life/organism/human/cognitive/representation.md);  this is just a basic list.
 >
 
 | **Type** | **Description** | **Tags** |
@@ -166,11 +166,11 @@ Cases:
 - https://philosophy.stackexchange.com/questions/112977/a-combined-theory-of-reference-for-proper-names
 - https://plato.stanford.edu/entries/reference/
 - [Property](https://app.notion.com/p/Property-271c0f5171ec80498865e3db652beafb?pvs=21)
-- [Representation](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/representation.md)
+- [Representation](/view.html?p=notes/nature/life/organism/human/cognitive/representation.md)
 - [Language](/view.html?p=notes/nature/life/organism/human/language/language.md)
-- [Symbol](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/symbol.md)
-- [Consciouses](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/consciouses.md)
-- [Concept](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/concept.md)
+- [Symbol](/view.html?p=notes/nature/life/organism/human/cognitive/symbol.md)
+- [Consciouses](/view.html?p=notes/nature/life/organism/human/cognitive/consciouses.md)
+- [Concept](/view.html?p=notes/nature/life/organism/human/cognitive/concept.md)
 - [Meaning](/view.html?p=notes/nature/life/organism/human/cognitive/meaning.md)
 - [Reference](/view.html?p=notes/nature/life/organism/human/reference.md)
 

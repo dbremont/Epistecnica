@@ -4,12 +4,153 @@ tags: [note, social]
 
 # Czech Republic
 
-Tags: Observatorio
-ID: PRO-1321
-L: 14
-Status: Not started
+> This profile records Czech Republic as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
+
+**What is this collective?** The profile records Czech Republic as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Czech Republic | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 12 elements — Ministry of Finance (Ministerstvo financí), Czech National Bank (Česká národní banka, CNB), Ministry of Industry and Trade (Ministerstvo průmyslu a obchodu), CzechTrade (CzechTrade), Ministry of Agriculture (Ministerstvo zemědělství), and 7 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Finance (Ministerstvo financí) | Ministry | Manages public finances, including budgeting, taxation, and fiscal policy. It oversees financial administration and implements economic policies to ensure economic stability and growth. | — |
+| Czech National Bank (Česká národní banka, CNB) | Bank | The central bank is responsible for monetary policy, maintaining price stability, issuing currency, regulating the financial sector, and managing foreign exchange reserves. | — |
+| Ministry of Industry and Trade (Ministerstvo průmyslu a obchodu) | Ministry | Oversees industrial policy, trade promotion, and energy policy. It supports the development of industry and commerce and fosters international trade relations. | — |
+| CzechTrade (CzechTrade) | Public Agency | A government agency under the Ministry of Industry and Trade that supports the internationalization of Czech companies by helping businesses expand into foreign markets through export promotion and trade services. | — |
+| Ministry of Agriculture (Ministerstvo zemědělství) | Ministry | Manages agricultural policy, rural development, and food safety. It supports sustainable agriculture and promotes the competitiveness of the agricultural sector. | — |
+| Ministry of Regional Development (Ministerstvo pro místní rozvoj) | Ministry | Responsible for regional development, housing policy, tourism, and the use of EU structural funds. It aims to promote balanced regional development and improve living conditions across the country. | — |
+| CzechInvest (CzechInvest) | Public Agency | A government agency under the Ministry of Industry and Trade that supports investment and business development. It attracts foreign direct investment (FDI) and assists companies with investment projects and innovation. | — |
+| Czech Export Bank (Česká exportní banka, ČEB) | Bank | A specialized financial institution providing export financing and insurance. It supports Czech exporters by offering loans, guarantees, and other financial products to facilitate international trade. | — |
+| Export Guarantee and Insurance Corporation (Exportní garanční a pojišťovací společnost, EGAP) | Public Agency | Provides export credit insurance and guarantees to mitigate risks associated with international trade, helping Czech exporters expand into foreign markets by reducing financial risks. | — |
+| Technology Agency of the Czech Republic (Technologická agentura ČR, TA ČR) | Public Agency | Supports applied research, experimental development, and innovation. It funds research projects and fosters collaboration between businesses, research institutions, and universities to enhance technological advancement. | — |
+| Czech Statistical Office (Český statistický úřad, ČSÚ) | Public Agency | Collects, processes, and publishes statistical data on the economy, population, and society, providing essential information for economic planning and policy-making. | — |
+| Office for the Protection of Competition (Úřad pro ochranu hospodářské soutěže, ÚOHS) | Public Agency | Ensures fair competition in the market by preventing monopolistic practices, overseeing mergers and acquisitions, and enforcing competition law to protect consumer interests. | — |
+
+These institutions play vital roles in shaping and implementing economic policies, promoting trade and investment, supporting innovation, and ensuring the stability and competitiveness of the Czech economy.
+
+## Production Facet
+
+**What does the collective produce?** The profile records 9 elements — Services, - Finance & Real Estate, - Information Technology, - Tourism, Industry, and 4 more. The table sets out each with its type and description. Here is a more detailed breakdown of the economic sectors in the Czech Republic by GDP percentage, productivity, and dollar value:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Services | Industry | GDP Percentage: 60.4%; Productivity: Includes finance, real estate, IT, etc.; Dollar Value (2020): $174.6 billion |
+| - Finance & Real Estate | Industry | GDP Percentage: 20.5%; Productivity: Banking, insurance, real estate services; Dollar Value (2020): $59.4 billion |
+| - Information Technology | Industry | GDP Percentage: 10.2%; Productivity: Software development, cybersecurity, telecommunications; Dollar Value (2020): $29.5 billion |
+| - Tourism | Industry | GDP Percentage: 5.5%; Productivity: Hotels, restaurants, travel agencies; Dollar Value (2020): $15.9 billion |
+| Industry | Industry | GDP Percentage: 30.8%; Productivity: Includes manufacturing, mining, construction; Dollar Value (2020): $89.5 billion |
+| - Manufacturing | Industry | GDP Percentage: 20.0%; Productivity: Automobile, machinery production, electronics; Dollar Value (2020): $58.2 billion |
+| - Mining | Industry | GDP Percentage: 5.3%; Productivity: Coal, lignite, metals; Dollar Value (2020): $15.4 billion |
+| - Construction | Industry | GDP Percentage: 5.5%; Productivity: Residential and commercial buildings, infrastructure; Dollar Value (2020): $15.9 billion |
+| Agriculture | Industry | GDP Percentage: 1.9%; Productivity: Farming, forestry, fishing; Dollar Value (2020): $5.5 billion |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 21 elements — Ministry of Education, Youth and Sports (MEYS), Czech Science Foundation (GA ČR), Technology Agency of the Czech Republic (TA ČR), Czech Academy of Sciences (CAS), Charles University, and 16 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Ministry of Education, Youth and Sports (MEYS) | Research Institute | Category: **Governmental Bodies**; Role/Description: Oversees education, youth, and sports policies, including R&D funding and policy-making. |
+| Czech Science Foundation (GA ČR) | Organization | Role/Description: Provides grants for basic research across all scientific disciplines. |
+| Technology Agency of the Czech Republic (TA ČR) | Research Institute | Role/Description: Supports applied research, experimental development, and innovation through various programs and funding schemes. |
+| [Czech Academy of Sciences (CAS)](/view.html?p=notes/social/collective/governance/actor/instance/research/cze/czech-academy-of-sciences.md) | Research Institute | Role/Description: Main public research institution, conducting research in various scientific disciplines. |
+| Charles University | University | Category: **Universities**; Role/Description: One of the oldest universities in Europe, engaging in a wide range of research activities across numerous disciplines. |
+| Czech Technical University in Prague (CTU) | University | Role/Description: Focuses on engineering and technology research and development. |
+| Masaryk University | University | Role/Description: Engages in diverse research fields, with a strong emphasis on social sciences, natural sciences, and medicine. |
+| University of Chemistry and Technology, Prague | University | Role/Description: Specializes in chemical and technological research. |
+| Brno University of Technology (BUT) | University | Role/Description: Focuses on engineering, technology, and applied sciences. |
+| Palacký University Olomouc | University | Role/Description: Conducts research in a wide range of fields including natural sciences, humanities, and social sciences. |
+| Institute of Physics (CAS) | Research Institute | Category: **Research Institutes**; Role/Description: Conducts fundamental research in physics. |
+| Institute of Organic Chemistry and Biochemistry (CAS) | Research Institute | Role/Description: Specializes in organic chemistry and biochemistry research. |
+| Institute of Molecular Genetics (CAS) | Research Institute | Role/Description: Focuses on molecular genetics and related biological research. |
+| Institute of Computer Science (CAS) | Research Institute | Role/Description: Conducts research in computer science and informatics. |
+| Škoda Auto | Research Institute | Category: **Private Sector**; Role/Description: Major automotive company involved in technological innovation and development. |
+| Siemens Czech Republic | Research Institute | Role/Description: Engages in various R&D activities in sectors like energy, healthcare, and industry. |
+| Avast | Research Institute | Role/Description: Renowned for its cybersecurity research and development. |
+| Zentiva | Research Institute | Role/Description: Pharmaceutical company focusing on the development and production of generic medicines. |
+| JIC (South Moravian Innovation Centre) | Research Institute | Category: **Innovation Hubs**; Role/Description: Supports startups, scale-ups, and innovative companies, particularly in the South Moravian region. |
+| CzechInvest | Research Institute | Role/Description: National investment and business development agency that supports foreign investments and local companies' innovation and development projects. |
+| ELI Beamlines | Research Institute | Role/Description: Research facility specializing in laser-based research and applications. |
+
+This table provides an overview of the main actors involved in R&D in the Czech Republic, highlighting their roles and areas of focus.
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 8 elements — Industrial Development Strategy, Investment Incentives, Innovation Support, Export Support, SME Support, and 3 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Industrial Development Strategy | Policy | Description: Focuses on increasing competitiveness, innovation, and sustainable growth.; Law/Regulation: Czech National Reform Programme; Year: 2020 |
+| Investment Incentives | Policy | Description: Provides financial support, tax relief, and subsidies for investors.; Law/Regulation: Investment Incentives Act; Year: 1998 |
+| Innovation Support | Policy | Description: Promotes research, development, and innovation activities.; Law/Regulation: Innovation Strategy of the Czech Republic 2019-2030; Year: 2019 |
+| Export Support | Policy | Description: Assists Czech companies in entering foreign markets.; Law/Regulation: Export Strategy of the Czech Republic 2012-2020; Year: 2012 |
+| SME Support | Policy | Description: Provides financial assistance, advisory services, and access to funding for SMEs.; Law/Regulation: Small and Medium-Sized Enterprises Act; Year: 2004 |
+| Energy Policy | Policy | Description: It aims to ensure a sustainable, secure, and competitive energy sector.; Law/Regulation: State Energy Policy; Year: 2015 |
+| Sustainable Development | Policy | Description: Integrates sustainability principles into industrial policies.; Law/Regulation: Sustainable Development Strategy; Year: 2010 |
+| Digital Transformation | Policy | Description: It focuses on the adoption of digital technologies in various industries.; Law/Regulation: Digital Czech Republic; Year: 2018 |
+
+This table covers the key components and legislative framework governing the Czech Republic's industrial policy. Feel free to ask if you need more detailed information on any specific aspect!
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 Certainly! Here is an expanded table of the economic history of the Czech Republic, including periods since the year 1000:
 
@@ -31,91 +172,7 @@ Certainly! Here is an expanded table of the economic history of the Czech Republ
 
 This comprehensive table provides an overview of the key periods and events in the Czech Republic's economic history, from the High Middle Ages to the present day, highlighting the region's transitions and economic developments over time.
 
-## Economic Statecraft Institutions
-
-Here is a table summarizing key economic statecraft institutions in the Czech Republic, along with their roles and functions:
-
-| **Institution** | **Description** |
-| --- | --- |
-| **Ministry of Finance (Ministerstvo financí)** | Manages public finances, including budgeting, taxation, and fiscal policy. It oversees financial administration and implements economic policies to ensure economic stability and growth. |
-| **Czech National Bank (Česká národní banka, CNB)** | The central bank is responsible for monetary policy, maintaining price stability, issuing currency, regulating the financial sector, and managing foreign exchange reserves. |
-| **Ministry of Industry and Trade (Ministerstvo průmyslu a obchodu)** | Oversees industrial policy, trade promotion, and energy policy. It supports the development of industry and commerce and fosters international trade relations. |
-| **CzechTrade (CzechTrade)** | A government agency under the Ministry of Industry and Trade that supports the internationalization of Czech companies by helping businesses expand into foreign markets through export promotion and trade services. |
-| **Ministry of Agriculture (Ministerstvo zemědělství)** | Manages agricultural policy, rural development, and food safety. It supports sustainable agriculture and promotes the competitiveness of the agricultural sector. |
-| **Ministry of Regional Development (Ministerstvo pro místní rozvoj)** | Responsible for regional development, housing policy, tourism, and the use of EU structural funds. It aims to promote balanced regional development and improve living conditions across the country. |
-| **CzechInvest (CzechInvest)** | A government agency under the Ministry of Industry and Trade that supports investment and business development. It attracts foreign direct investment (FDI) and assists companies with investment projects and innovation. |
-| **Czech Export Bank (Česká exportní banka, ČEB)** | A specialized financial institution providing export financing and insurance. It supports Czech exporters by offering loans, guarantees, and other financial products to facilitate international trade. |
-| **Export Guarantee and Insurance Corporation (Exportní garanční a pojišťovací společnost, EGAP)** | Provides export credit insurance and guarantees to mitigate risks associated with international trade, helping Czech exporters expand into foreign markets by reducing financial risks. |
-| **Technology Agency of the Czech Republic (Technologická agentura ČR, TA ČR)** | Supports applied research, experimental development, and innovation. It funds research projects and fosters collaboration between businesses, research institutions, and universities to enhance technological advancement. |
-| **Czech Statistical Office (Český statistický úřad, ČSÚ)** | Collects, processes, and publishes statistical data on the economy, population, and society, providing essential information for economic planning and policy-making. |
-| **Office for the Protection of Competition (Úřad pro ochranu hospodářské soutěže, ÚOHS)** | Ensures fair competition in the market by preventing monopolistic practices, overseeing mergers and acquisitions, and enforcing competition law to protect consumer interests. |
-
-These institutions play vital roles in shaping and implementing economic policies, promoting trade and investment, supporting innovation, and ensuring the stability and competitiveness of the Czech economy.
-
-## R&D Actors
-
-Here's a table summarizing the key R&D actors in the Czech Republic, including governmental organizations, universities, and private sector entities:
-
-| **Category** | **Organization** | **Role/Description** |
-| --- | --- | --- |
-| **Governmental Bodies** | Ministry of Education, Youth and Sports (MEYS) | Oversees education, youth, and sports policies, including R&D funding and policy-making. |
-|  | Czech Science Foundation (GA ČR) | Provides grants for basic research across all scientific disciplines. |
-|  | Technology Agency of the Czech Republic (TA ČR) | Supports applied research, experimental development, and innovation through various programs and funding schemes. |
-|  | [Czech Academy of Sciences (CAS)](/view.html?p=notes/social/collective/governance/actor/instance/research/cze/czech-academy-of-sciences.md) | Main public research institution, conducting research in various scientific disciplines. |
-| **Universities** | Charles University | One of the oldest universities in Europe, engaging in a wide range of research activities across numerous disciplines. |
-|  | Czech Technical University in Prague (CTU) | Focuses on engineering and technology research and development. |
-|  | Masaryk University | Engages in diverse research fields, with a strong emphasis on social sciences, natural sciences, and medicine. |
-|  | University of Chemistry and Technology, Prague | Specializes in chemical and technological research. |
-|  | Brno University of Technology (BUT) | Focuses on engineering, technology, and applied sciences. |
-|  | Palacký University Olomouc | Conducts research in a wide range of fields including natural sciences, humanities, and social sciences. |
-| **Research Institutes** | Institute of Physics (CAS) | Conducts fundamental research in physics. |
-|  | Institute of Organic Chemistry and Biochemistry (CAS) | Specializes in organic chemistry and biochemistry research. |
-|  | Institute of Molecular Genetics (CAS) | Focuses on molecular genetics and related biological research. |
-|  | Institute of Computer Science (CAS) | Conducts research in computer science and informatics. |
-| **Private Sector** | Škoda Auto | Major automotive company involved in technological innovation and development. |
-|  | Siemens Czech Republic | Engages in various R&D activities in sectors like energy, healthcare, and industry. |
-|  | Avast | Renowned for its cybersecurity research and development. |
-|  | Zentiva | Pharmaceutical company focusing on the development and production of generic medicines. |
-| **Innovation Hubs** | JIC (South Moravian Innovation Centre) | Supports startups, scale-ups, and innovative companies, particularly in the South Moravian region. |
-|  | CzechInvest | National investment and business development agency that supports foreign investments and local companies' innovation and development projects. |
-|  | ELI Beamlines | Research facility specializing in laser-based research and applications. |
-
-This table provides an overview of the main actors involved in R&D in the Czech Republic, highlighting their roles and areas of focus.
-
-## Industrial Policy
-
-Sure, here's a table summarizing the key aspects of the industrial policy of the Czech Republic, including relevant laws and years:
-
-| **Aspect** | **Description** | **Law/Regulation** | **Year** |
-| --- | --- | --- | --- |
-| **Industrial Development Strategy** | Focuses on increasing competitiveness, innovation, and sustainable growth. | Czech National Reform Programme | 2020 |
-| **Investment Incentives** | Provides financial support, tax relief, and subsidies for investors. | Investment Incentives Act | 1998 |
-| **Innovation Support** | Promotes research, development, and innovation activities. | Innovation Strategy of the Czech Republic 2019-2030 | 2019 |
-| **Export Support** | Assists Czech companies in entering foreign markets. | Export Strategy of the Czech Republic 2012-2020 | 2012 |
-| **SME Support** | Provides financial assistance, advisory services, and access to funding for SMEs. | Small and Medium-Sized Enterprises Act | 2004 |
-| **Energy Policy** | It aims to ensure a sustainable, secure, and competitive energy sector. | State Energy Policy | 2015 |
-| **Sustainable Development** | Integrates sustainability principles into industrial policies. | Sustainable Development Strategy | 2010 |
-| **Digital Transformation** | It focuses on the adoption of digital technologies in various industries. | Digital Czech Republic | 2018 |
-
-This table covers the key components and legislative framework governing the Czech Republic's industrial policy. Feel free to ask if you need more detailed information on any specific aspect!
-
-## Economic Sectors
-
-Here is a more detailed breakdown of the economic sectors in the Czech Republic by GDP percentage, productivity, and dollar value:
-
-| **Sector** | **GDP Percentage** | **Productivity** | **Dollar Value (2020)** |
-| --- | --- | --- | --- |
-| **Services** | 60.4% | Includes finance, real estate, IT, etc. | $174.6 billion |
-| - Finance & Real Estate | 20.5% | Banking, insurance, real estate services | $59.4 billion |
-| - Information Technology | 10.2% | Software development, cybersecurity, telecommunications | $29.5 billion |
-| - Tourism | 5.5% | Hotels, restaurants, travel agencies | $15.9 billion |
-| **Industry** | 30.8% | Includes manufacturing, mining, construction | $89.5 billion |
-| - Manufacturing | 20.0% | Automobile, machinery production, electronics | $58.2 billion |
-| - Mining | 5.3% | Coal, lignite, metals | $15.4 billion |
-| - Construction | 5.5% | Residential and commercial buildings, infrastructure | $15.9 billion |
-| **Agriculture** | 1.9% | Farming, forestry, fishing | $5.5 billion |
-
-## Economic Statesman
+### Economic Statesman
 
 ….
 

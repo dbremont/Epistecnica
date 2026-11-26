@@ -16,7 +16,7 @@
   --bg-void:#0b0e14; --bg-surface:#11151e; --bg-card:#161b26; --bg-elevated:#1d2330;
   --text-primary:#f4f3f1; --text-secondary:#a8a5b0; --text-muted:#9290aa; --text-ghost:#82809a;
   --accent-copper:#c9956c; --accent-sage:#7ba388; --accent-plum:#9b7eb0; --accent-rose:#c47d8a;
-  --accent-amber:#d4a857; --accent-steel:#6b8caa; --accent-gold:#c9956c; --accent-cyan:#4dd4c4;
+  --accent-amber:#d4a857; --accent-steel:#6b8caa; --accent-gold:#c9956c; --accent-gold-dim:rgba(201,149,108,.28); --accent-cyan:#4dd4c4; --accent-cyan-dim:rgba(77,212,196,.20);
   --border-subtle:rgba(255,255,255,0.05); --border-medium:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.12);
   --card-bg:rgba(22,27,38,0.72); --nav-bg:rgba(11,14,20,0.85);
   --font-display:'Cormorant Garamond',serif; --font-body:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace;
@@ -26,7 +26,7 @@ html[data-theme="light"]{
   --bg-void:#f5f2ea; --bg-surface:#efe9dc; --bg-card:#fffdf8; --bg-elevated:#ffffff;
   --text-primary:#1a1d24; --text-secondary:#4a4f5e; --text-muted:#7a7f8e; --text-ghost:#9aa0ae;
   --accent-copper:#9a7b3f; --accent-sage:#4e7a5e; --accent-plum:#7a5f8c; --accent-rose:#a55a68;
-  --accent-amber:#9a742f; --accent-steel:#4e6e8c; --accent-gold:#9a7b3f; --accent-cyan:#0e7c72;
+  --accent-amber:#9a742f; --accent-steel:#4e6e8c; --accent-gold:#9a7b3f; --accent-gold-dim:rgba(154,123,63,.22); --accent-cyan:#0e7c72; --accent-cyan-dim:rgba(14,124,114,.18);
   --border-subtle:rgba(20,22,30,0.10); --border-medium:rgba(20,22,30,0.14); --border-strong:rgba(20,22,30,0.22);
   --card-bg:rgba(255,253,248,0.72); --nav-bg:rgba(245,242,234,0.85);
 }
@@ -45,7 +45,6 @@ main.wrap{width:100%}
 .lib-tabs{display:flex;gap:.5rem;margin-bottom:1rem}
 .lib-tabs button{background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.32rem .7rem;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
 .lib-tabs button.active{border-color:var(--accent-gold);color:var(--accent-gold)}
-.detail-head{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
 .detail-group{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.8rem .95rem;margin-bottom:.8rem}
 .detail-group h3{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);margin-bottom:.55rem}
 .detail-fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.55rem .9rem}
@@ -58,6 +57,24 @@ main.wrap{width:100%}
 .view-tabs{display:flex;gap:.5rem;border-bottom:1px solid var(--border-subtle);margin-bottom:1.2rem}
 .view-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:.6rem .2rem .55rem;margin-right:1.2rem;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
 .view-tabs button.active{color:var(--accent-gold);border-bottom-color:var(--accent-gold)}
+.action-stats{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:0 0 .85rem}
+.action-stat{font-family:var(--font-mono);font-size:.48rem;letter-spacing:.02em;color:var(--text-muted);border:1px solid var(--border-subtle);border-radius:999px;padding:.22rem .45rem;background:var(--card-bg)}
+.action-stat b{color:var(--accent-gold);font-weight:400}
+.action-card .kind{color:var(--accent-cyan)}
+.action-op-list{display:flex;flex-wrap:wrap;gap:.3rem}
+.action-op{font-size:.62rem;border:1px solid var(--border-subtle);border-radius:6px;padding:.25rem .45rem;color:var(--text-secondary)}
+.action-op:hover{color:var(--accent-cyan);border-color:var(--accent-cyan-dim);text-decoration:none}
+.action-detail-line{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;padding:.35rem 0;border-bottom:1px solid var(--border-subtle);font-size:.72rem}
+.action-detail-line:last-child{border-bottom:0}
+.facet-action-main{min-width:0}
+.facet-action-main h4{font-family:var(--font-display);font-size:1rem;font-weight:400;line-height:1.15;margin:0 0 .18rem}
+.facet-action-tags{display:flex;flex-wrap:wrap;gap:.2rem;margin:.1rem 0}
+.facet-action-tags .chip{font-size:.5rem;padding:.12rem .38rem}
+.facet-action-tags .chip:first-child{color:var(--accent-cyan);border-color:var(--accent-cyan-dim)}
+.facet-action-tags .chip:nth-child(2){color:var(--accent-gold);border-color:var(--accent-gold-dim)}
+.facet-action-desc{font-size:.62rem;line-height:1.4;color:var(--text-secondary);margin:.22rem 0 .3rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.facet-action-ops{display:flex;flex-wrap:wrap;gap:.25rem}
+.facet-action-ops .action-op{font-size:.48rem;padding:.08rem .25rem}
 h2.sec{font-family:var(--font-display);font-weight:300;font-size:1.55rem;margin:1.8rem 0 .25rem}
 h2.sec:first-child{margin-top:0}
 .sec-desc{color:var(--text-muted);font-size:.8rem;margin-bottom:1rem;max-width:80ch}
@@ -146,6 +163,51 @@ html[data-theme="light"] .dim-table tbody tr:nth-child(even){background:rgba(20,
 .dim-table td.val .chip{margin:.05rem .15rem .05rem 0}
 .empty-state{border:1px dashed var(--border-medium);border-radius:var(--radius-md);padding:2.2rem 1rem;text-align:center;color:var(--text-muted);font-size:.82rem}
 .empty-state b{display:block;font-family:var(--font-display);font-size:1.3rem;color:var(--text-secondary);font-weight:400;margin-bottom:.3rem}
+.facet-indicators{display:block}
+.facet-ind-controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:.7rem}
+.facet-ind-controls label{font-family:var(--font-mono);font-size:.5rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted)}
+.facet-ind-controls select{background:var(--bg-elevated);border:1px solid var(--border-subtle);border-radius:6px;color:var(--text-secondary);font-family:var(--font-mono);font-size:.56rem;padding:.25rem .35rem}
+.facet-ind-controls .ind-filter-group{margin-left:auto}
+.ind-filter-group{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--bg-elevated);border:1px solid var(--border-subtle);border-radius:8px}
+.ind-filter{border:0;background:transparent;color:var(--text-muted);font-family:var(--font-mono);font-size:.52rem;letter-spacing:.04em;line-height:1;padding:.34rem .65rem;border-radius:6px;cursor:pointer}
+.ind-filter:hover:not(.active){color:var(--text-secondary);background:rgba(255,255,255,.035)}
+.ind-filter.active{color:var(--accent-gold);background:var(--accent-gold-dim);box-shadow:inset 0 0 0 1px rgba(212,175,55,.18)}
+.ind-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin-bottom:.7rem}
+.ind-kpi{display:flex;flex-direction:column;gap:.1rem;background:var(--card-bg);border:1px solid var(--border-subtle);border-radius:9px;padding:.5rem;text-align:left;color:inherit;cursor:pointer;min-width:0}
+.ind-kpi:hover{border-color:var(--accent-cyan-dim)}
+.ind-kpi.is-static{cursor:default}
+.ind-kpi .k{font-family:var(--font-mono);font-size:.42rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ind-kpi .v{font-family:var(--font-display);font-size:1.1rem;color:var(--accent-gold);line-height:1.05}
+.ind-kpi .m{font-family:var(--font-mono);font-size:.4rem;color:var(--text-muted)}
+.sparkline{width:100%;height:28px}.sparkline path{fill:none;stroke:var(--accent-cyan);stroke-width:1.5;opacity:.8}.spark-dot{fill:var(--accent-gold);stroke:none}.spark-empty{font-size:.55rem;color:var(--text-muted)}
+.facet-ind-detail{background:var(--card-bg);border:1px solid var(--border-subtle);border-radius:12px;padding:.8rem;margin-bottom:.8rem}
+.facet-ind-head{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;margin-bottom:.35rem}
+.facet-ind-head h3{font-family:var(--font-display);font-weight:400;font-size:1.25rem;margin:.1rem 0 .2rem}
+.facet-ind-head p{font-size:.64rem;color:var(--text-muted);margin:0;max-width:75ch}
+.facet-ind-value{font-family:var(--font-display);font-size:1.8rem;line-height:1;color:var(--accent-gold);text-align:right;flex:none}
+.facet-ind-value small{display:block;font-family:var(--font-mono);font-size:.46rem;color:var(--text-muted);margin-top:.15rem}
+.chart-svg{width:100%;height:auto}.chart-svg .grid{stroke:var(--border-subtle);stroke-width:.5}.chart-svg .axis{stroke:var(--border-medium);stroke-width:.7}.chart-svg .label{fill:var(--text-muted);font-size:8px;font-family:var(--font-mono)}.chart-svg .axis-title{fill:var(--text-muted);font-size:8px;font-family:var(--font-mono)}.chart-svg .line{fill:none;stroke:var(--accent-cyan);stroke-width:1.8}.chart-svg .point{fill:var(--accent-gold);stroke:none}.chart-svg .point.estimate{fill:transparent;stroke:var(--accent-gold);stroke-width:1.5}.chart-svg .marker{stroke:var(--accent-gold);stroke-width:1;stroke-dasharray:2 4;opacity:.7}.chart-svg .marker-label{fill:var(--accent-gold);font-size:8px;font-family:var(--font-mono)}
+.implicit-title{font-family:var(--font-mono);font-size:.48rem;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin:.6rem 0 .35rem}
+.implicit-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.4rem;margin-bottom:.8rem}
+.implicit-card{background:var(--card-bg);border:1px solid var(--border-subtle);border-radius:8px;padding:.45rem .5rem;min-width:0}
+.implicit-card .k{font-family:var(--font-mono);font-size:.4rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.implicit-card .v{font-family:var(--font-display);font-size:1.15rem;color:var(--accent-gold);line-height:1.1}
+.implicit-card .n{font-size:.48rem;color:var(--text-muted);line-height:1.3}
+.facet-ind-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.facet-ind-card{background:var(--card-bg);border:1px solid var(--border-subtle);border-radius:9px;padding:.55rem;cursor:pointer;min-width:0}
+.facet-ind-card:hover{border-color:var(--accent-cyan-dim)}
+.facet-ind-card-head{display:flex;justify-content:space-between;gap:.5rem;align-items:flex-start}
+.facet-ind-card h4{font-family:var(--font-display);font-size:.9rem;font-weight:400;line-height:1.1;margin:.1rem 0 .15rem}
+.facet-ind-card-head .v{font-family:var(--font-display);font-size:1rem;color:var(--accent-gold);flex:none}
+.facet-ind-card .m{font-family:var(--font-mono);font-size:.42rem;color:var(--text-muted);margin-bottom:.15rem}
+.facet-ind-card .n{font-size:.56rem;line-height:1.35;color:var(--text-secondary);margin:.2rem 0 .3rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.facet-ind-card .tags{display:flex;flex-wrap:wrap;gap:.2rem}.facet-ind-card .tags .chip{font-size:.4rem}
+@media (max-width: 1080px) {
+  .ind-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .implicit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .facet-ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media(max-width:800px){.ind-kpis,.implicit-grid,.facet-ind-grid{grid-template-columns:1fr}.facet-ind-controls .ind-filter-group{margin-left:0;width:100%;justify-content:space-between}.facet-ind-controls .ind-filter{flex:1}}
 @media(max-width:900px){.compare-layout{grid-template-columns:1fr}.compare-rail{position:static;max-height:none}.pick-list{max-height:220px}}
 .drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:55}
 .drawer-backdrop.open{opacity:1;pointer-events:auto}
@@ -173,20 +235,19 @@ html[data-theme="light"] .dim-table tbody tr:nth-child(even){background:rgba(20,
 .side-block a{display:block;padding:.3rem .4rem;border-radius:var(--radius-sm);font-size:.76rem;color:var(--text-secondary);text-decoration:none}
 .side-block a:hover,.side-block a.active{background:var(--bg-elevated);color:var(--accent-gold)}
 .detail-main{min-width:0}
-.detail-header{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:1rem 1.1rem;margin-bottom:.9rem}
+.detail-header{border:0;border-radius:0;background:transparent;padding:0;margin-bottom:1.1rem}
 .detail-header .top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:flex-start}
 .detail-name{font-family:var(--font-display);font-weight:300;font-size:2rem;line-height:1.1}
 .detail-type{font-style:italic;color:var(--accent-copper);font-size:.95rem;margin-top:.15rem}
 .detail-meta{display:flex;flex-wrap:wrap;gap:.9rem;margin:.65rem 0;font-family:var(--font-mono);font-size:.6rem;color:var(--text-muted)}
 .detail-meta b{color:var(--text-secondary);font-weight:400}
-.detail-summary{color:var(--text-secondary);font-size:.82rem;line-height:1.6;max-width:80ch}
+.detail-summary{color:var(--text-secondary);font-size:.82rem;line-height:1.6;max-width:80ch;margin:.75rem 0 0;padding:.35rem 0 .35rem 1rem;border-left:2px solid var(--accent-gold-dim);font-style:italic}
 .detail-header .chips{margin-top:.55rem}
 .detail-tabs{display:flex;flex-wrap:wrap;gap:.2rem;border-bottom:1px solid var(--border-subtle);margin-bottom:.9rem}
 .detail-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:.55rem .7rem;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
 .detail-tabs button.active{color:var(--accent-gold);border-bottom-color:var(--accent-gold)}
 .num-card{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);margin-bottom:.9rem;overflow:hidden}
 .num-head{display:flex;align-items:center;gap:.55rem;padding:.6rem .8rem;border-bottom:1px solid var(--border-subtle);background:var(--bg-surface)}
-.num-badge{width:20px;height:20px;border-radius:50%;background:var(--accent-gold);color:var(--bg-void);display:inline-flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:.62rem;font-weight:600}
 .num-title{font-family:var(--font-display);font-size:1.15rem;font-weight:400}
 .num-body{padding:.75rem .85rem}
 .coord-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;align-items:start;margin-bottom:.9rem}
@@ -318,20 +379,23 @@ html[data-theme="light"] .dim-table tbody tr:nth-child(even){background:rgba(20,
 .timeline-compact::-webkit-scrollbar{width:6px}
 .timeline-compact::-webkit-scrollbar-thumb{border-radius:3px;background:var(--border-strong)}
 .timeline-compact::-webkit-scrollbar-track{background:transparent}
-.activity-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
-.activity-column{border:1px solid var(--border-subtle);border-top:2px solid var(--accent-steel);border-radius:var(--radius-sm);background:var(--bg-surface);padding:.55rem .6rem}
-.activity-column:nth-child(2){border-top-color:var(--accent-cyan)}
-.activity-column:nth-child(3){border-top-color:var(--accent-copper)}
-.activity-column-head{display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-bottom:.3rem;font-family:var(--font-mono);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
-.activity-column-head b{font-weight:400;color:var(--accent-gold)}
-.activity-row{display:flex;align-items:center;gap:.35rem;padding:.24rem 0;border-bottom:1px dotted var(--border-subtle)}
+.activity-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.activity-column{border:0;border-left:1px solid var(--border-subtle);background:transparent;padding:0 0 0 .95rem}
+.activity-column:first-child{border-left:0;padding-left:0}
+.activity-column-head{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;margin-bottom:.45rem;padding-bottom:.4rem;border-bottom:1px solid var(--border-subtle);font-family:var(--font-display);font-size:1.08rem;font-weight:400;letter-spacing:0;text-transform:none;color:var(--text-primary)}
+.activity-column-head b{font-family:var(--font-mono);font-size:.5rem;font-weight:400;color:var(--text-muted)}
+.activity-row{display:flex;align-items:center;gap:.45rem;padding:.32rem 0;border-bottom:1px dotted var(--border-subtle)}
 .activity-row:last-child{border-bottom:0}
-.activity-name{flex:1;min-width:0;font-size:.66rem;line-height:1.25;color:var(--text-secondary)}
-.activity-level{width:1.1rem;text-align:right;font-family:var(--font-mono);font-size:.5rem;color:var(--text-muted)}
-.activity-bar{width:34px;height:4px;border-radius:2px;background:var(--bg-elevated);overflow:hidden}
+.activity-name{flex:1;min-width:0;font-size:.7rem;line-height:1.3;color:var(--text-secondary)}
+.activity-level{width:1.25rem;text-align:right;font-family:var(--font-mono);font-size:.54rem;color:var(--accent-gold)}
+.activity-bar{width:38px;height:3px;border-radius:2px;background:var(--bg-elevated);overflow:hidden;flex:none}
 .activity-bar i{display:block;height:100%;background:var(--accent-gold)}
-.activity-row.is-zero{opacity:.38}
+.activity-row.is-zero{opacity:.4}
 .activity-row.is-zero .activity-bar i{background:var(--text-ghost)}
+.activity-aids{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .75rem;margin-top:1rem;padding-top:.55rem;border-top:1px solid var(--border-subtle);font-family:var(--font-mono);font-size:.48rem;color:var(--text-muted)}
+.activity-aids-title{color:var(--text-secondary)}
+.activity-aids button{border:0;background:transparent;border-radius:0;padding:0;color:var(--text-muted);font-family:var(--font-mono);font-size:.48rem;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+.activity-aids button:hover{color:var(--accent-gold)}
 body.teas-modal-open{overflow:hidden}
 .teas-svg{display:block;width:100%;height:auto;font-family:var(--font-body)}
 .teas-svg .teas-bg{fill:var(--bg-void)}
@@ -366,6 +430,147 @@ body.teas-modal-open{overflow:hidden}
 @media(max-width:1100px){.detail-layout{grid-template-columns:1fr}.detail-layout.no-rail{grid-template-columns:1fr}.detail-rail{grid-column:1/-1;position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}}
 @media(max-width:800px){.detail-layout{grid-template-columns:1fr}.detail-layout.no-rail{grid-template-columns:1fr}.identity-grid{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}.actor-treemap{flex-direction:column;min-height:0}.tm-tiles{min-height:140px}.actor-treemap .tm-tiles{overflow-x:auto;padding-bottom:.2rem}.activity-columns{grid-template-columns:1fr}}
 @media(max-width:900px){.wrap{padding-left:1.2rem;padding-right:1.2rem}.masthead{padding-left:1.2rem;padding-right:1.2rem}}
+.lineage-table-wrap { overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: 10px; }
+.lineage-table { width: 100%; border-collapse: collapse; font-size: .68rem; }
+.lineage-table th, .lineage-table td { border-bottom: 1px solid var(--border-subtle); padding: .45rem .55rem; text-align: left; vertical-align: top; }
+.lineage-table th { font-family: var(--font-mono); font-size: .46rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); font-weight: 400; }
+.lineage-table td:first-child { color: var(--accent-cyan); font-family: var(--font-mono); font-size: .52rem; text-transform: uppercase; letter-spacing: .04em; }
+.lineage-table a { color: var(--accent-gold); text-decoration: none; border-bottom: 1px dotted var(--border-subtle); }
+.lineage-table a:hover { border-bottom-color: var(--accent-gold); }
+.actor-year { display: inline-block; margin-top: .3rem; padding: .04rem .34rem; border: 1px solid var(--border-subtle); border-radius: 999px; font-family: var(--font-mono); font-size: .46rem; letter-spacing: .04em; text-transform: none; color: var(--accent-cyan); vertical-align: middle; }
+.tm-year { display: inline-block; margin-left: .3rem; padding: .02rem .28rem; border: 1px solid var(--border-subtle); border-radius: 999px; font-family: var(--font-mono); font-size: .42rem; letter-spacing: .03em; color: var(--accent-cyan); vertical-align: middle; }
+.actor-set-toolbar{position:sticky;top:0;z-index:6;margin:0 0 1.2rem;padding:.7rem .8rem;border:1px solid var(--border-subtle);border-radius:12px;background:var(--bg-surface);backdrop-filter:blur(12px)}
+.actor-set-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.actor-set-search{flex:1;min-width:190px;display:flex;align-items:center;gap:.4rem;border:1px solid var(--border-subtle);border-radius:8px;padding:.4rem .55rem;background:var(--bg-void);color:var(--text-muted);font-family:var(--font-mono);font-size:.58rem}
+.actor-set-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text-primary);font-family:var(--font-sans);font-size:.78rem}
+.actor-set-search input::placeholder{color:var(--text-ghost)}
+.actor-set-status{display:flex;gap:2px;border:1px solid var(--border-subtle);border-radius:8px;padding:2px;background:var(--bg-void)}
+.actor-set-status button{border:0;background:transparent;border-radius:5px;padding:.25rem .5rem;color:var(--text-muted);font-family:var(--font-mono);font-size:.52rem;letter-spacing:.02em;text-transform:none}
+.actor-set-status button:hover{color:var(--text-primary)}
+.actor-set-status button.active{background:var(--bg-elevated);color:var(--accent-gold)}
+.actor-set-count{margin-left:auto;color:var(--text-muted);font-family:var(--font-mono);font-size:.55rem;letter-spacing:0;white-space:nowrap}
+.actor-set-group{margin:2.1rem 0 0;scroll-margin-top:130px}
+.actor-set-group-head{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;padding-bottom:.55rem;margin-bottom:.85rem;border-bottom:1px solid var(--border-subtle)}
+.actor-set-group-head:after{content:"";position:absolute;left:0;bottom:-1px;width:44px;height:1px;background:var(--accent-gold);opacity:.7}
+.actor-set-group-title{font-family:var(--font-display);font-size:1.35rem;font-weight:400;letter-spacing:0;line-height:1;text-transform:none;color:var(--text-primary)}
+.actor-set-group-count{font-family:var(--font-mono);font-size:.5rem;letter-spacing:0;text-transform:none;color:var(--text-muted);white-space:nowrap}
+.actor-set-group-count b{font-weight:400;color:var(--accent-gold)}
+.actor-set-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.8rem}
+.actor-set-card{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);gap:0 .7rem;padding:.85rem .9rem;border:1px solid var(--border-subtle);border-radius:12px;background:var(--card-bg);color:var(--text-primary);text-decoration:none;transition:border-color .16s ease,background .16s ease,transform .16s ease,box-shadow .16s ease;overflow:hidden}
+.actor-set-card:after{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;border-radius:2px;background:transparent;transition:background .16s ease}
+.actor-set-card:hover{border-color:var(--accent-gold-dim);background:var(--bg-elevated);transform:translateY(-1px);box-shadow:0 10px 26px rgba(0,0,0,.16)}
+.actor-set-card:hover:after{background:var(--accent-gold)}
+.actor-set-monogram{grid-row:1/span 2;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent-gold-dim);background:var(--bg-void);font-family:var(--font-display);font-size:.78rem;letter-spacing:.02em;color:var(--accent-gold)}
+.actor-set-main{display:flex;flex-direction:column;gap:.16rem;min-width:0}
+.actor-set-type{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.02em;text-transform:none;color:var(--accent-cyan)}
+.actor-set-name{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-family:var(--font-display);font-size:1.12rem;font-weight:400;line-height:1.16;letter-spacing:0}
+.actor-set-role{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.72rem;line-height:1.4;color:var(--text-muted)}
+.actor-set-foot{grid-column:2;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;margin-top:.55rem}
+.actor-set-foot .chip{min-height:20px;padding:1px 7px;font-size:.52rem;text-transform:none}
+.actor-set-foot .actor-year{margin-top:0}
+.actor-status{color:var(--text-muted);border-color:var(--border-subtle)}
+.actor-status:before{content:"";width:4px;height:4px;border-radius:50%;background:currentColor;display:inline-block;margin-right:3px}
+.actor-status.active{color:var(--text-muted);border-color:var(--border-subtle)}
+.actor-status.active:before{background:var(--accent-cyan)}
+.actor-status.deceased{color:var(--text-muted);border-color:var(--border-subtle)}
+.actor-status.dissolved,.actor-status.merged,.actor-status.renamed,.actor-status.succeeded{color:var(--accent-gold);border-color:var(--accent-gold-dim)}
+.actor-domains{color:var(--text-ghost);border-color:var(--border-subtle)}
+.actor-set-open{position:absolute;right:.65rem;top:.65rem;color:var(--text-ghost);font-family:var(--font-mono);font-size:.58rem;opacity:0;transition:opacity .16s ease,color .16s ease}
+.actor-set-card:hover .actor-set-open{opacity:1;color:var(--accent-gold)}
+@media(max-width:800px){.actor-set-grid{grid-template-columns:1fr}.actor-set-toolbar{position:static}.actor-set-row{display:block}.actor-set-status{margin-top:.45rem;width:max-content}.actor-set-count{display:block;margin:.45rem 0 0}.actor-set-group-title{font-size:1.3rem}}
+.activity-diagram-scroll{overflow-x:auto;padding-bottom:.35rem}
+.activity-diagram{min-width:1120px;padding:.35rem 0 0;border:0;border-radius:0;background:transparent}
+.activity-regime{--phase:var(--accent-steel);display:grid;grid-template-columns:170px repeat(5,minmax(0,1fr));gap:1rem;padding:1rem 0;border-top:1px solid var(--border-subtle)}
+.activity-regime:first-child{border-top:0}
+.activity-regime--diffusion{--phase:var(--accent-cyan)}
+.activity-regime--metabole{--phase:var(--accent-copper)}
+.activity-band{display:flex;flex-direction:column;padding:.75rem;border:1px solid var(--border-subtle);border-top:2px solid var(--phase);border-radius:10px;background:var(--bg-surface);background:color-mix(in srgb,var(--bg-surface),var(--phase) 8%)}
+.activity-band h3{font-family:var(--font-display);font-size:1.5rem;font-weight:400;line-height:1.05;margin:0;color:var(--text-primary)}
+.activity-greek{font-family:var(--font-mono);font-size:.55rem;color:var(--text-muted);margin-top:.15rem}
+.activity-band p{font-size:.62rem;line-height:1.45;color:var(--text-secondary);margin:.55rem 0 0}
+.activity-node{position:relative;display:flex;flex-direction:column;min-height:218px;padding:.7rem;border:1px solid var(--border-subtle);border-top:2px solid var(--phase);border-radius:10px;background:var(--card-bg);background:color-mix(in srgb,var(--card-bg),var(--accent-gold) calc(var(--level,0) * 1.8%))}
+.activity-node-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.35rem;min-height:1.1rem}
+.activity-eyebrow{font-family:var(--font-mono);font-size:.47rem;line-height:1.35;letter-spacing:.02em;color:var(--text-muted)}
+.activity-node-level{font-family:var(--font-mono);font-size:.62rem;color:var(--accent-gold);line-height:1}
+.activity-node h4{font-family:var(--font-display);font-size:1.13rem;font-weight:400;line-height:1.15;margin:.28rem 0 .32rem;color:var(--text-primary)}
+.activity-body{font-size:.65rem;line-height:1.45;color:var(--text-secondary);margin:0}
+.activity-meter{height:3px;border-radius:2px;background:var(--bg-elevated);overflow:hidden;margin-top:.55rem}
+.activity-meter i{display:block;height:100%;background:var(--accent-gold)}
+.activity-outcome{margin-top:auto;padding-top:.55rem;border-top:1px solid var(--border-subtle);font-family:var(--font-mono);font-size:.52rem;line-height:1.4;color:var(--accent-gold)}
+.activity-outcome span{display:block;font-size:.42rem;letter-spacing:.04em;color:var(--text-muted);margin-bottom:.12rem}
+.activity-subs{display:flex;flex-direction:column;gap:.25rem;margin-top:.35rem}
+.activity-subnode{display:flex;align-items:center;gap:.4rem;padding:.2rem .35rem;border:1px solid var(--border-subtle);border-radius:6px;background:var(--bg-surface);background:color-mix(in srgb,var(--bg-surface),var(--accent-gold) calc(var(--level,0) * 1.4%));font-size:.57rem;line-height:1.25}
+.activity-subnode span{flex:1;min-width:0;color:var(--text-secondary)}
+.activity-subnode b{font-family:var(--font-mono);font-size:.5rem;font-weight:400;color:var(--accent-gold)}
+.activity-subnode .activity-meter{flex:0 0 34px;margin:0}
+.activity-caption{font-family:var(--font-mono);font-size:.5rem;line-height:1.5;color:var(--text-muted);margin:.55rem 0 0;padding-top:.55rem;border-top:1px solid var(--border-subtle)}
+.facet-section{margin:0 0 2rem}
+.facet-section:last-child{margin-bottom:0}
+.coord-grid .facet-section{margin-bottom:0}
+.facet-section-head{position:relative;padding-bottom:.5rem;margin-bottom:1rem;border-bottom:1px solid var(--border-subtle)}
+.facet-section-head:after{content:"";position:absolute;left:0;bottom:-1px;width:38px;height:1px;background:var(--accent-gold);opacity:.7}
+.facet-section-title{font-family:var(--font-display);font-size:1.35rem;font-weight:400;line-height:1.1;margin:0;color:var(--text-primary)}
+.facet-section-body{min-width:0}
+.ind-section{margin:2rem 0 0}
+.ind-section:first-child{margin-top:0}
+.ind-section-head{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;padding-bottom:.45rem;margin-bottom:.7rem;border-bottom:1px solid var(--border-subtle)}
+.ind-section-head:after{content:"";position:absolute;left:0;bottom:-1px;width:32px;height:1px;background:var(--accent-gold);opacity:.65}
+.ind-section-head h4{font-family:var(--font-display);font-size:1.18rem;font-weight:400;line-height:1.1;margin:0;color:var(--text-primary)}
+.ind-section-head span{font-family:var(--font-mono);font-size:.48rem;color:var(--text-muted)}
+.detail-close{width:30px;height:30px;flex:none;display:grid;place-items:center;border:1px solid var(--border-subtle);border-radius:50%;background:transparent;color:var(--text-muted);font-family:var(--font-mono);font-size:1rem;line-height:1;transition:color .14s ease,border-color .14s ease,background .14s ease}
+.detail-close:hover{color:var(--accent-gold);border-color:var(--accent-gold-dim);background:var(--bg-elevated)}
+.facet-action-periods{margin-top:.8rem}
+.facet-action-period-group{margin:1.45rem 0 0}
+.facet-action-period-group:first-child{margin-top:0}
+.facet-action-period-head{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;padding-bottom:.45rem;margin-bottom:.65rem;border-bottom:1px solid var(--border-subtle);font-family:var(--font-display);font-size:1.35rem;font-weight:400;color:var(--text-primary);position:relative}
+.facet-action-period-head:after{content:"";position:absolute;left:0;bottom:-1px;width:44px;height:1px;background:var(--accent-gold);opacity:.7}
+.facet-action-period-head b{font-family:var(--font-mono);font-size:.5rem;font-weight:400;color:var(--accent-gold)}
+.facet-action-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.7rem}
+.facet-action-card{display:flex;flex-direction:column;padding:.85rem .9rem;border:1px solid var(--border-subtle);border-radius:12px;background:var(--card-bg);margin:0;color:var(--text-primary);text-decoration:none;transition:border-color .16s ease,background .16s ease,transform .16s ease}
+.facet-action-card:hover{border-color:var(--accent-gold-dim);background:var(--bg-elevated);transform:translateY(-1px)}
+.facet-action-card:last-child{border-bottom:1px solid var(--border-subtle);padding-bottom:.85rem}
+.facet-action-main h4{font-family:var(--font-display);font-size:1.12rem;font-weight:400;line-height:1.15;margin:0 0 .2rem;color:var(--text-primary)}
+.facet-action-desc{font-size:.7rem;line-height:1.4;color:var(--text-muted);-webkit-line-clamp:3}
+@media(max-width:800px){.facet-action-grid{grid-template-columns:1fr}}
+.ind-subhead{font-family:var(--font-mono);font-size:.48rem;letter-spacing:.02em;color:var(--text-muted);margin:1rem 0 .45rem;padding-top:.65rem;border-top:1px solid var(--border-subtle)}
+.facet-indicators > .facet-section{margin-top:2.2rem;padding-top:0;border-top:0}
+.ind-section + .facet-section .facet-section-head{border-bottom-color:var(--border-subtle)}
+.facet-section.section-plain .facet-section-head{border-bottom:0;padding-bottom:0;margin-bottom:.65rem}
+.facet-section.section-plain .facet-section-head:after{display:none}
+.ind-section--plain > .ind-section-head{border-bottom:0;padding-bottom:0;margin-bottom:.65rem}
+.ind-section--plain > .ind-section-head:after{display:none}
+.apa-refs{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.apa-refs li{font-size:.7rem;line-height:1.5;color:var(--text-secondary);padding-left:.85rem;position:relative}
+.apa-refs li:before{content:"";position:absolute;left:0;top:.58em;width:4px;height:4px;border-radius:50%;background:var(--accent-gold)}
+.overview-meta-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem clamp(1rem,2.2vw,2.2rem);margin-bottom:0;align-items:start}
+.overview-meta-row > div{min-width:0}
+.overview-meta-row .coord-rows{grid-template-columns:1fr}
+.domain-matrix{display:block}
+.domain-summary{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:baseline;margin-bottom:1rem;font-family:var(--font-mono);font-size:.5rem;color:var(--text-muted)}
+.domain-summary b{font-weight:400;color:var(--accent-gold)}
+.domain-summary-note{margin-left:auto;color:var(--text-ghost)}
+.domain-matrix-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;align-items:start}
+.domain-family-col{min-width:0;padding-top:.55rem;border-top:2px solid var(--family-color,var(--accent-steel))}
+.domain-family-head{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;font-family:var(--font-display);font-size:1.05rem;line-height:1.2;color:var(--text-primary)}
+.domain-family-head b{font-family:var(--font-mono);font-size:.5rem;font-weight:400;color:var(--family-color,var(--accent-gold))}
+.domain-family-meta{font-family:var(--font-mono);font-size:.46rem;color:var(--text-muted);margin:.2rem 0 .35rem}
+.domain-row{display:grid;grid-template-columns:minmax(0,1fr) 1.5rem 54px;gap:.45rem;align-items:center;padding:.32rem 0;border-bottom:1px dotted var(--border-subtle)}
+.domain-row:last-child{border-bottom:0}
+.domain-name{min-width:0;font-size:.7rem;line-height:1.3;color:var(--text-secondary)}
+.domain-count{text-align:right;font-family:var(--font-mono);font-size:.5rem;color:var(--accent-gold)}
+.domain-bar{height:3px;border-radius:2px;background:var(--bg-elevated);overflow:hidden}
+.domain-bar i{display:block;height:100%;background:var(--family-color,var(--accent-gold))}
+.domain-row.is-zero{opacity:.4}
+@media(max-width:900px){.domain-matrix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.domain-summary-note{margin-left:0;width:100%}.domain-matrix-grid{grid-template-columns:1fr}}
+.ind-kpi--scope .k{text-transform:none;letter-spacing:0;font-size:.52rem;color:var(--text-secondary);white-space:normal;margin-bottom:.1rem}
+.ind-kpi--scope .scope-metric{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;border-bottom:1px dotted var(--border-subtle);padding:.08rem 0;font-family:var(--font-mono);font-size:.44rem;line-height:1.35;color:var(--text-muted)}
+.ind-kpi--scope .scope-metric:last-of-type{border-bottom:0}
+.ind-kpi--scope .scope-metric b{font-family:var(--font-display);font-size:.92rem;font-weight:400;line-height:1;color:var(--accent-gold)}
+.ind-kpi--scope .sparkline{height:24px;margin-top:.1rem}
+.scope-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2.2vw,2.2rem);align-items:start;margin-bottom:2rem}
+.scope-split .facet-section{margin-bottom:0}
+.scope-split > div{min-width:0}
 </style>
 </head>
 <body>
@@ -393,24 +598,20 @@ body.teas-modal-open{overflow:hidden}
         <span class="here">Technical Facet Representation</span>
     </nav>
     <h1 class="note-title">Technical Facet Representation</h1>
-    <p class="subtitle">A living representation of technical-research facets — a social region and its technical-research aspect — and the actors that compose them. Browse facets and actors, open a full profile, and compare facets or actors across their full profile.</p>
+    <p class="subtitle">A living representation of technical-research facets — a social region and its technical-research aspect — with separate tabs for facets, actors and actions. Browse each entity type, open a full profile, and compare facets or actors across their full profile.</p>
 </div>
 
 <main class="wrap">
     <div class="view-tabs" role="tablist">
-        <button type="button" data-view="library" class="active">Library</button>
+        <button type="button" data-view="facets" class="active">Facets</button>
+        <button type="button" data-view="actors">Actors</button>
         <button type="button" data-view="compare">Compare</button>
     </div>
 
     <section id="view-library">
-        <p class="sec-desc">Facets and actors in one view. Search by name, region, country, type or domain; click a card for the full profile.</p>
+        <p class="sec-desc" id="libDesc">Facets in the technical-research representation. Select an entity tab above; actors and actions have their own tabs.</p>
         <div class="lib-toolbar">
-            <input type="search" id="libSearch" placeholder="Search facets and actors…" autocomplete="off">
-            <select id="libType">
-                <option value="all">All</option>
-                <option value="facet">Facets</option>
-                <option value="actor">Actors</option>
-            </select>
+            <input type="search" id="libSearch" placeholder="Search…" autocomplete="off">
             <span class="hint" id="libCount"></span>
         </div>
         <div class="grid" id="libGrid"></div>
@@ -438,10 +639,6 @@ body.teas-modal-open{overflow:hidden}
     </section>
 
     <section id="view-detail" hidden>
-        <div class="detail-head">
-            <button type="button" class="btn" id="detailBack">← library</button>
-            <span class="kind" id="detailKind"></span>
-        </div>
         <div class="detail-layout">
             <div class="detail-main">
                 <div id="detailHeader"></div>
@@ -455,7 +652,7 @@ body.teas-modal-open{overflow:hidden}
 
 <footer class="tfr-foot">
     <span>Epistecnica · Technical Facet Representation</span>
-    <nav><a href="/explorer.html">Catalog</a><span class="sep">·</span><a href="/explorer.html?dir=notes/social/representation">Representation</a><span class="sep">·</span><a href="technical-facet-representation.json">Data</a></nav>
+    <nav><a href="/explorer.html">Catalog</a><span class="sep">·</span><a href="/explorer.html?dir=notes/social/representation">Representation</a><span class="sep">·</span><a href="technical-scientific-facet-temporal-representation.html">Temporal</a><span class="sep">·</span><a href="technical-facet-representation.json">Data</a></nav>
 </footer>
 
 <div class="drawer-backdrop" id="drawerBackdrop"></div>
@@ -467,198 +664,6 @@ body.teas-modal-open{overflow:hidden}
     <div class="drawer-actions" id="drawerActions"></div>
 </aside>
 
-<template id="activitySvgTemplate">
-<svg class="teas-svg" viewBox="0 0 1540 967" role="img">
-  <title>Technical Element Production Activity Set</title>
-  <desc>Three complementary domains of activity: Genesis, Diffusion and Metabole.</desc>
-  <rect class="teas-bg" width="1540" height="967"/>
-
-  <text class="teas-title" x="61" y="62">Technical Element Production Activity Set</text>
-  <text class="teas-subtitle" x="61" y="90">Three complementary domains of activity across the formation, circulation and transformation of technical elements.</text>
-  <line x1="61" y1="113" x2="1480" y2="113" class="teas-rule"/>
-
-  <rect class="teas-band teas-band-genesis" x="61" y="146" width="215" height="216" rx="12"/>
-  <text class="teas-band-title" x="84" y="184">Genesis</text>
-  <text class="teas-greek" x="84" y="207">Γένεσις</text>
-  <line x1="84" y1="226" x2="253" y2="226" class="teas-band-line"/>
-  <text class="teas-band-desc" x="84" y="253"><tspan x="84" dy="0">Formation and realization</tspan><tspan x="84" dy="18">of a technical element</tspan></text>
-
-  <g data-activity="problem-formulation">
-    <rect class="teas-card-bg" x="300" y="146" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-genesis" x="300" y="146" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="320" y="176">FORMULATE</text>
-    <text class="teas-card-title" x="320" y="214"><tspan x="320">Problem</tspan><tspan x="320" dy="19">formulation</tspan></text>
-    <text class="teas-body" x="320" y="271"><tspan x="320">Conception of a need,</tspan><tspan x="320" dy="17">problem or opportunity.</tspan></text>
-    <line class="teas-card-line" x1="320" y1="306" x2="494" y2="306"/>
-    <text class="teas-outcome" x="320" y="334">Problem definition</text>
-  </g>
-
-  <rect class="teas-card-bg" x="531" y="146" width="215" height="216" rx="11"/>
-  <rect class="teas-card-bar-genesis" x="531" y="146" width="215" height="5" rx="3"/>
-  <text class="teas-eyebrow" x="551" y="176">INVESTIGATE</text>
-  <text class="teas-card-title" x="551" y="211">Technical Research</text>
-  <g data-activity="basic-research">
-    <rect class="teas-subcard-bg" x="551" y="242" width="175" height="25" rx="5"/>
-    <text class="teas-subcard-label" x="562" y="258">Basic research</text>
-  </g>
-  <g data-activity="exploratory-research">
-    <rect class="teas-subcard-bg" x="551" y="275" width="175" height="25" rx="5"/>
-    <text class="teas-subcard-label" x="562" y="291">Exploratory research</text>
-  </g>
-  <g data-activity="applied-research">
-    <rect class="teas-subcard-bg" x="551" y="308" width="175" height="25" rx="5"/>
-    <text class="teas-subcard-label" x="562" y="324">Applied research</text>
-  </g>
-
-  <g data-activity="technical-specification">
-    <rect class="teas-card-bg" x="762" y="146" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-genesis" x="762" y="146" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="782" y="176">SPECIFY</text>
-    <text class="teas-card-title" x="782" y="214"><tspan x="782">Technical</tspan><tspan x="782" dy="19">Specification</tspan></text>
-    <text class="teas-body" x="782" y="271"><tspan x="782">Design of architecture,</tspan><tspan x="782" dy="17">properties and interfaces.</tspan></text>
-    <line class="teas-card-line" x1="782" y1="306" x2="956" y2="306"/>
-    <text class="teas-outcome" x="782" y="334">Technical definition</text>
-  </g>
-
-  <g data-activity="development">
-    <rect class="teas-card-bg" x="993" y="146" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-genesis" x="993" y="146" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1013" y="176">REALIZE</text>
-    <text class="teas-card-title" x="1013" y="214">Development</text>
-    <text class="teas-body" x="1013" y="253"><tspan x="1013">Engineering, implementation</tspan><tspan x="1013" dy="17">and prototyping.</tspan></text>
-    <line class="teas-card-line" x1="1013" y1="293" x2="1187" y2="293"/>
-    <text class="teas-outcome" x="1013" y="321"><tspan x="1013">Functional realization</tspan><tspan x="1013" dy="15">or prototype</tspan></text>
-  </g>
-
-  <g data-activity="technical-examination">
-    <rect class="teas-card-bg" x="1224" y="146" width="256" height="216" rx="11"/>
-    <rect class="teas-card-bar-genesis" x="1224" y="146" width="256" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1244" y="176">EXAMINE &amp; QUALIFY</text>
-    <text class="teas-card-title" x="1244" y="214">Technical Examination</text>
-    <text class="teas-body" x="1244" y="253"><tspan x="1244">Testing, verification</tspan><tspan x="1244" dy="17">and validation.</tspan></text>
-    <line class="teas-card-line" x1="1244" y1="293" x2="1459" y2="293"/>
-    <text class="teas-outcome" x="1244" y="321"><tspan x="1244">Evidence of conformance</tspan><tspan x="1244" dy="15">and fitness for purpose</tspan></text>
-  </g>
-
-  <line x1="61" y1="391" x2="1480" y2="391" class="teas-rule"/>
-
-  <rect class="teas-band teas-band-diffusion" x="61" y="420" width="215" height="188" rx="12"/>
-  <text class="teas-band-title" x="84" y="458">Diffusion</text>
-  <text class="teas-greek" x="84" y="481">Διάδοσις</text>
-  <line x1="84" y1="500" x2="253" y2="500" class="teas-band-line"/>
-  <text class="teas-band-desc" x="84" y="527"><tspan x="84">Circulation, reproduction</tspan><tspan x="84" dy="18">and uptake across contexts</tspan></text>
-
-  <g data-activity="technical-production">
-    <rect class="teas-card-bg" x="300" y="420" width="215" height="188" rx="10"/>
-    <rect class="teas-card-bar-diffusion" x="300" y="420" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="312" y="450">ESTABLISH &amp; PRODUCE</text>
-    <text class="teas-diff-title" x="312" y="483">Technical Production</text>
-    <text class="teas-diff-body" x="312" y="510"><tspan x="312">Establishing production capacity</tspan><tspan x="312" dy="15">and producing reproducible</tspan><tspan x="312" dy="15">technical instances.</tspan></text>
-    <line class="teas-card-line" x1="312" y1="564" x2="503" y2="564"/>
-    <text class="teas-diff-outcome" x="312" y="588"><tspan x="312">Production capacity</tspan><tspan x="312" dy="11">and instances</tspan></text>
-  </g>
-
-  <g data-activity="dissemination">
-    <rect class="teas-card-bg" x="536" y="420" width="215" height="188" rx="10"/>
-    <rect class="teas-card-bar-diffusion" x="536" y="420" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="548" y="450">PROPAGATE</text>
-    <text class="teas-diff-title" x="548" y="483">Dissemination</text>
-    <text class="teas-diff-body" x="548" y="510"><tspan x="548">Communicating technical</tspan><tspan x="548" dy="15">knowledge, specifications</tspan><tspan x="548" dy="15">and practices.</tspan></text>
-    <line class="teas-card-line" x1="548" y1="564" x2="739" y2="564"/>
-    <text class="teas-diff-outcome" x="548" y="588">Accessible knowledge</text>
-  </g>
-
-  <g data-activity="technology-transfer">
-    <rect class="teas-card-bg" x="772" y="420" width="215" height="188" rx="10"/>
-    <rect class="teas-card-bar-diffusion" x="772" y="420" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="784" y="450">TRANSFER</text>
-    <text class="teas-diff-title" x="784" y="483">Technology Transfer</text>
-    <text class="teas-diff-body" x="784" y="510"><tspan x="784">Transferring know-how,</tspan><tspan x="784" dy="15">designs, rights or</tspan><tspan x="784" dy="15">technical capability.</tspan></text>
-    <line class="teas-card-line" x1="784" y1="564" x2="975" y2="564"/>
-    <text class="teas-diff-outcome" x="784" y="588">Transferred capability</text>
-  </g>
-
-  <g data-activity="adoption">
-    <rect class="teas-card-bg" x="1008" y="420" width="215" height="188" rx="10"/>
-    <rect class="teas-card-bar-diffusion" x="1008" y="420" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1020" y="446"><tspan x="1020">INTRODUCE, ASSIMILATION</tspan><tspan x="1020" dy="10">&amp; DIFFUSE</tspan></text>
-    <text class="teas-diff-title" x="1020" y="486">Technology Indigenization</text>
-    <text class="teas-diff-body" x="1020" y="514"><tspan x="1020">Acquiring and assimilating</tspan><tspan x="1020" dy="15">foreign technology into the</tspan><tspan x="1020" dy="15">domestic production system.</tspan></text>
-    <line class="teas-card-line" x1="1020" y1="564" x2="1211" y2="564"/>
-    <text class="teas-diff-outcome" x="1020" y="588"><tspan x="1020">Domestic technical element</tspan><tspan x="1020" dy="11">space evolution</tspan></text>
-  </g>
-
-  <g data-activity="commercialization">
-    <rect class="teas-card-bg" x="1244" y="420" width="215" height="188" rx="10"/>
-    <rect class="teas-card-bar-diffusion" x="1244" y="420" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1256" y="450">ENTER MARKETS</text>
-    <text class="teas-diff-title" x="1256" y="483">Commercialization</text>
-    <text class="teas-diff-body" x="1256" y="510"><tspan x="1256">Bringing an element</tspan><tspan x="1256" dy="15">into commercial use</tspan><tspan x="1256" dy="15">and exchange.</tspan></text>
-    <line class="teas-card-line" x1="1256" y1="564" x2="1447" y2="564"/>
-    <text class="teas-diff-outcome" x="1256" y="588"><tspan x="1256">Commercial</tspan><tspan x="1256" dy="11">availability</tspan></text>
-  </g>
-
-  <line x1="61" y1="638" x2="1480" y2="638" class="teas-rule"/>
-
-  <rect class="teas-band teas-band-metabole" x="61" y="667" width="215" height="216" rx="12"/>
-  <text class="teas-band-title" x="84" y="705">Metabole</text>
-  <text class="teas-greek" x="84" y="728">Μεταβολή</text>
-  <line x1="84" y1="747" x2="253" y2="747" class="teas-band-line"/>
-  <text class="teas-band-desc" x="84" y="774"><tspan x="84">Change and evolution</tspan><tspan x="84" dy="18">of a technical element</tspan></text>
-
-  <g data-activity="modification">
-    <rect class="teas-card-bg" x="300" y="667" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-metabole" x="300" y="667" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="320" y="697">ALTER</text>
-    <text class="teas-card-title" x="320" y="735">Modification</text>
-    <text class="teas-body" x="320" y="766"><tspan x="320">Changes configuration,</tspan><tspan x="320" dy="17">properties or structure.</tspan></text>
-    <line class="teas-card-line" x1="320" y1="824" x2="494" y2="824"/>
-    <text class="teas-outcome" x="320" y="852">Modified element</text>
-  </g>
-
-  <g data-activity="adaptation">
-    <rect class="teas-card-bg" x="531" y="667" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-metabole" x="531" y="667" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="551" y="697">ACCOMMODATE</text>
-    <text class="teas-card-title" x="551" y="735">Adaptation</text>
-    <text class="teas-body" x="551" y="766"><tspan x="551">Adjusts to new needs</tspan><tspan x="551" dy="17">or operating contexts.</tspan></text>
-    <line class="teas-card-line" x1="551" y1="824" x2="725" y2="824"/>
-    <text class="teas-outcome" x="551" y="852">Adapted element</text>
-  </g>
-
-  <g data-activity="improvement">
-    <rect class="teas-card-bg" x="762" y="667" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-metabole" x="762" y="667" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="782" y="697">ENHANCE</text>
-    <text class="teas-card-title" x="782" y="735">Improvement</text>
-    <text class="teas-body" x="782" y="766"><tspan x="782">Enhances properties,</tspan><tspan x="782" dy="17">performance or reliability.</tspan></text>
-    <line class="teas-card-line" x1="782" y1="824" x2="956" y2="824"/>
-    <text class="teas-outcome" x="782" y="852">Improved element</text>
-  </g>
-
-  <g data-activity="maintenance">
-    <rect class="teas-card-bg" x="993" y="667" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-metabole" x="993" y="667" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1013" y="697">PRESERVE OR RESTORE</text>
-    <text class="teas-card-title" x="1013" y="735">Maintenance</text>
-    <text class="teas-body" x="1013" y="766"><tspan x="1013">Preserves or restores</tspan><tspan x="1013" dy="17">required condition.</tspan></text>
-    <line class="teas-card-line" x1="1013" y1="824" x2="1187" y2="824"/>
-    <text class="teas-outcome" x="1013" y="852">Maintained element</text>
-  </g>
-
-  <g data-activity="integration">
-    <rect class="teas-card-bg" x="1224" y="667" width="215" height="216" rx="11"/>
-    <rect class="teas-card-bar-metabole" x="1224" y="667" width="215" height="5" rx="3"/>
-    <text class="teas-eyebrow" x="1244" y="697">RECONFIGURE</text>
-    <text class="teas-card-title" x="1244" y="735">Integration</text>
-    <text class="teas-body" x="1244" y="766"><tspan x="1244">Incorporates an element</tspan><tspan x="1244" dy="17">into a larger system</tspan><tspan x="1244" dy="17">or configuration.</tspan></text>
-    <line class="teas-card-line" x1="1244" y1="824" x2="1418" y2="824"/>
-    <text class="teas-outcome" x="1244" y="852">Integrated element</text>
-  </g>
-
-  <text class="teas-subtitle" x="61" y="925">These are domains of activity, not a universal sequence: activities may overlap, recur or occur independently.</text>
-</svg>
-</template>
 
 <div class="teas-modal" id="activityModal" aria-hidden="true">
     <div class="teas-modal-backdrop" data-activity-close></div>
@@ -677,22 +682,51 @@ body.teas-modal-open{overflow:hidden}
 (function () {
     "use strict";
     var DATA_URL = "technical-facet-representation.json";
+    var PAGE_FACET = "technical";
     var MAX = 6, PAGE_SIZE = 12, CARD_MIN = 290, ROW_BASE = 210, RESERVE = 70;
-    var state = { data: null, view: "library", detail: null, detailTab: "profile", compareMode: "actor", page: 1, layout: null, selected: [], quick: null };
+    var state = { data: null, view: "facets", detail: null, detailTab: "profile", compareMode: "actor", page: 1, layout: null, selected: [], quick: null, indicatorYear: null, indicatorFilter: "all", indicatorSelected: null, actorQuery: "", actorStatus: "all", activityBars: false };
 
     function $(s) { return document.querySelector(s); }
     function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
     function allItems() {
-        return (state.data ? state.data.facets.concat(state.data.actors) : []);
+        return (state.data ? state.data.facets.concat(state.data.actors, state.data.actions || []) : []);
     }
     function item(type, id) {
-        var arr = type === "facet" ? state.data.facets : state.data.actors;
+        var arr = type === "facet" ? state.data.facets : type === "actor" ? state.data.actors : type === "action" ? (state.data.actions || []) : [];
         for (var i = 0; i < arr.length; i++) if (arr[i].id === id) return arr[i];
         return null;
     }
-    function typeOf(obj) { return state.data.facets.indexOf(obj) >= 0 ? "facet" : "actor"; }
+    function typeOf(obj) {
+        if (state.data.facets.indexOf(obj) >= 0) return "facet";
+        if ((state.data.actions || []).indexOf(obj) >= 0) return "action";
+        return "actor";
+    }
+    function actionById(id) { return item("action", id); }
+    function actionAllowed(a) {
+        var f = a.facets || [];
+        return f.indexOf(PAGE_FACET) >= 0 || f.indexOf("joint") >= 0;
+    }
     function actorById(id) { return item("actor", id); }
+    function actorYearInfo(a) {
+        var y = a.birthYear != null ? a.birthYear : (a.foundedYear != null ? a.foundedYear : null);
+        if (y == null) {
+            var ys = (a.activeSpans || []).map(function (s) { return s.from; }).filter(function (x) { return typeof x === 'number'; });
+            if (ys.length) y = Math.min.apply(null, ys);
+        }
+        if (y == null && a.profile && a.profile.founded) {
+            var m = String(a.profile.founded).match(/-?\d{3,4}/);
+            if (m) y = Number(m[0]);
+        }
+        if (y == null) return null;
+        var display = y <= 0 ? Math.abs(y) + 1 + ' BCE' : String(y);
+        var person = a.kind === 'person' || /person/i.test((a.profile && a.profile.type) || '');
+        return { year: y, label: (person ? 'born ' : 'since ') + display, title: (person ? 'Born ' : 'Founded ') + display };
+    }
+    function actorYearChip(a, cls) {
+        var info = actorYearInfo(a);
+        return info ? '<span class="' + (cls || 'chip actor-year') + '" title="' + esc(info.title) + '">' + esc(info.label) + '</span>' : '';
+    }
 
     function facetActors(f) {
         return f.actors.map(actorById).filter(Boolean);
@@ -718,7 +752,7 @@ body.teas-modal-open{overflow:hidden}
             '<button type="button" class="card-quick" title="Quick view" aria-label="Quick view">⤢</button>' +
             '<span class="kind">Actor · ' + esc(a.country) + "</span>" +
             "<h3>" + esc(a.name) + "</h3>" +
-            '<div class="sub">' + esc(a.profile.type || "") + "</div>" +
+            '<div class="sub">' + esc(a.profile.type || "") + (a.status && a.status !== 'active' ? ' · ' + esc(a.status) : '') + "</div>" + actorYearChip(a) +
             '<div class="chips">' + (a.profile.domains || []).slice(0, 5).map(function (d) { return '<span class="chip">' + esc(d) + "</span>"; }).join("") + "</div>" +
             "</article>";
     }
@@ -740,27 +774,96 @@ body.teas-modal-open{overflow:hidden}
         return { size: columns * rows, columns: columns, rows: rows, rowHeight: rowHeight };
     }
 
+    function actionGuidanceLabel(a) {
+        var labels = {policy:"Policy",strategy:"Strategy",doctrine:"Doctrine",rule:"Rule",framework:"Framework","social-action-principle":"Principle","change-framework":"Change framework","interaction-models":"Interaction models"};
+        return (a.guidance || []).map(function (g) { return labels[g.type] || g.type; }).join(" + ");
+    }
+    function actionOrgLabel(a) {
+        var labels = {agenda:"Agenda",charter:"Charter",initiative:"Initiative",plan:"Plan",program:"Program",project:"Project","research-project":"Research project",roadmap:"Roadmap",schedule:"Schedule",workflow:"Workflow"};
+        return a.organization ? (labels[a.organization.type] || a.organization.type) : "";
+    }
+    function actionCard(a) {
+        return '<article class="card action-card" data-type="action" data-id="' + esc(a.id) + '">' +
+            '<button type="button" class="card-quick" title="Quick view" aria-label="Quick view">⤢</button>' +
+            '<span class="kind">Action · ' + esc(a.country || "") + '</span>' +
+            '<h3>' + esc(a.label) + '</h3>' +
+            '<div class="sub">' + esc(actionOrgLabel(a)) + ' · ' + esc(actionGuidanceLabel(a)) + '</div>' +
+            '<div class="chips">' + (a.operatedBy || []).slice(0, 4).map(function (id) { var x = actorById(id); return '<span class="chip">' + esc(x ? x.name : id) + '</span>'; }).join("") + '</div>' +
+            '</article>';
+    }
+    function actionPeriodLabel(a) {
+        function y(v) { return v == null ? '' : (v <= 0 ? Math.abs(v) + 1 + ' BCE' : String(v)); }
+        return y(a.from) + (a.to != null && a.to !== a.from ? '–' + y(a.to) : '');
+    }
+    function actionHeaderHtml(a) {
+        return '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(a.label) + '</div><div class="detail-type">Action · ' + esc(a.country || '') + '</div></div>' + detailCloseButtonHtml() + '</div>' +
+            '<div class="detail-meta"><span><b>Period</b> ' + esc(actionPeriodLabel(a)) + '</span><span><b>Polity</b> ' + esc(a.polity || a.country || '—') + '</span><span><b>Guidance</b> ' + esc(actionGuidanceLabel(a)) + '</span><span><b>Organization</b> ' + esc(actionOrgLabel(a)) + '</span></div>' +
+            '<blockquote class="detail-summary">' + esc(a.description || '') + '</blockquote>' +
+            '<div class="chips">' + (a.facets || []).map(function (f) { return '<span class="chip">' + esc(f) + '</span>'; }).join('') + '</div></div>';
+    }
+    function actionOperatorsHtml(a) {
+        return '<div class="action-op-list">' + (a.operatedBy || []).map(function (id) {
+            var x = actorById(id);
+            return x ? '<a class="action-op" href="#view=detail&type=actor&id=' + encodeURIComponent(id) + '" data-detail="actor" data-id="' + esc(id) + '">' + esc(x.name) + '</a>' : '<span class="action-op">' + esc(id) + '</span>';
+        }).join('') + '</div>';
+    }
+    function actionReferencesBody(a) {
+        var src = (a.sources || []).map(function (id) { return sourceById(id); }).filter(Boolean);
+        var list = src.length ? '<ul class="apa-refs">' + src.map(function (x) { return '<li>' + esc(x.citation || ((x.label || 'Source') + '. (n.d.). ' + (x.url || ''))) + '</li>'; }).join('') + '</ul>' : '<p class="sec-desc">No references recorded.</p>';
+        return facetSectionHtml("References", list, "section-plain");
+    }
+    function actionBodyForTab(a) {
+        var tab = state.detailTab || "profile";
+        if (tab === "operators") return numCard(2, "Operators", actionOperatorsHtml(a));
+        if (tab === "references") return actionReferencesBody(a);
+        var guidance = (a.guidance || []).map(function (g) { return '<div class="action-detail-line"><span class="chip gold">' + esc(g.type) + '</span><span>' + esc(g.label) + '</span><a class="note-link" href="/view.html?p=' + esc(g.note) + '">note</a></div>'; }).join('');
+        var org = a.organization ? '<div class="action-detail-line"><span class="chip gold">' + esc(a.organization.type) + '</span><span>' + esc(a.organization.label) + '</span><a class="note-link" href="/view.html?p=' + esc(a.organization.note) + '">note</a></div>' : '';
+        var inst = (a.instruments || []).map(function (i) { return '<span class="chip">' + esc(i) + '</span>'; }).join('');
+        return numCard(1, "Guidance", guidance) + numCard(2, "Organization", org) + numCard(3, "Operators", actionOperatorsHtml(a)) + numCard(4, "Instruments", '<div class="chips">' + inst + '</div>') + numCard(5, "Description", '<p>' + esc(a.description || '') + '</p>') + actionReferencesBody(a);
+    }
+    function sourceById(id) {
+        var found = null;
+        (state.data.facets || []).forEach(function (f) {
+            (f.sources || []).forEach(function (s) { if (s.id === id) found = s; });
+        });
+        return found;
+    }
+    function renderActionDetail(a) {
+        if (state.detailTab === "references") state.detailTab = "profile";
+        var tabs = [["profile","Overview"],["operators","Operators"]];
+        $("#detailTabs").innerHTML = tabs.map(function (t) { return '<button type="button" data-dtab="' + t[0] + '"' + (t[0] === state.detailTab ? ' class="active"' : '') + '>' + t[1] + '</button>'; }).join("");
+        $("#detailHeader").innerHTML = actionHeaderHtml(a);
+        document.querySelectorAll("[data-detail-close]").forEach(function (b) { b.addEventListener("click", closeDetail); });
+        $("#detailBody").innerHTML = actionBodyForTab(a);
+        var layout = document.querySelector(".detail-layout");
+        if (layout) layout.classList.add("no-rail");
+        $("#detailRail").innerHTML = "";
+        document.querySelectorAll("#detailTabs button").forEach(function (b) {
+            b.onclick = function () { state.detailTab = b.dataset.dtab; renderActionDetail(a); };
+        });
+        document.querySelectorAll("#view-detail a[data-detail]").forEach(function (link) {
+            link.addEventListener("click", function (e) { e.preventDefault(); openDetail(link.dataset.detail, link.dataset.id); });
+        });
+        var refExport = document.querySelector("#detailBody .ref-export");
+        if (refExport) refExport.onclick = function () { exportDetail(a); };
+    }
     function renderLibrary() {
         if (!state.data) return;
-        var layout = state.layout;
-        if (state.view === "library" || !$("#view-library").hidden) {
-            layout = computeLayout();
-            state.layout = layout;
-        }
-        if (!layout) layout = { size: PAGE_SIZE, columns: 4, rows: 3, rowHeight: ROW_BASE };
+        if (["facets","actors"].indexOf(state.view) < 0) return;
+        var layout = computeLayout();
+        state.layout = layout;
         var q = ($("#libSearch").value || "").trim().toLowerCase();
-        var type = $("#libType").value || "all";
         var items = [];
-        if (type !== "actor") state.data.facets.forEach(function (f) { items.push({ o: f, type: "facet" }); });
-        if (type !== "facet") state.data.actors.forEach(function (a) { items.push({ o: a, type: "actor" }); });
+        if (state.view === "facets") state.data.facets.forEach(function (f) { items.push({ o: f, type: "facet" }); });
+        else state.data.actors.forEach(function (a) { items.push({ o: a, type: "actor" }); });
         if (q) items = items.filter(function (x) {
-            var blob = (x.o.name + " " + (x.o.region || "") + " " + (x.o.country || "") + " " + (x.o.profile.type || "") + " " + ((x.o.profile.domains || []).join(" "))).toLowerCase();
-            return blob.indexOf(q) >= 0;
+            var o = x.o;
+            var blob = (o.name || "") + " " + (o.region || "") + " " + (o.country || "") + " " + ((o.profile && o.profile.type) || "") + " " + (((o.profile && o.profile.domains) || []).join(" "));
+            return blob.toLowerCase().indexOf(q) >= 0;
         });
-        items.sort(function (a, b) {
-            var ta = a.type === "facet" ? 0 : 1, tb = b.type === "facet" ? 0 : 1;
-            return ta - tb || a.o.name.localeCompare(b.o.name);
-        });
+        items.sort(function (a, b) { return (a.o.name || "").localeCompare(b.o.name || ""); });
+        $("#libDesc").textContent = state.view === "facets" ? "Facets in the " + PAGE_FACET + "-research representation. Actors and actions have their own scopes; actions are inside each facet's detail." : "Actors in the representation. Actions are opened from a facet's Action tab.";
+        $("#libSearch").placeholder = state.view === "facets" ? "Search facets…" : "Search actors…";
         var total = items.length;
         var pages = Math.max(1, Math.ceil(total / layout.size));
         if (state.page > pages) state.page = pages;
@@ -769,7 +872,7 @@ body.teas-modal-open{overflow:hidden}
         var slice = items.slice(start, start + layout.size);
         $("#libCount").textContent = total ? (start + 1) + "–" + Math.min(start + layout.size, total) + " of " + total : "0 shown";
         $("#libGrid").style.gridAutoRows = layout.rowHeight + "px";
-        $("#libGrid").innerHTML = slice.length ? slice.map(function (x) { return x.type === "facet" ? facetCard(x.o) : actorCard(x.o); }).join("") : '<div class="empty-state"><b>Nothing matched.</b>Try another search or type filter.</div>';
+        $("#libGrid").innerHTML = slice.length ? slice.map(function (x) { return x.type === "facet" ? facetCard(x.o) : actorCard(x.o); }).join("") : '<div class="empty-state"><b>Nothing matched.</b>Try another search.</div>';
         $("#libGrid").querySelectorAll(".card").forEach(function (c) {
             c.addEventListener("click", function (e) { if (e.target.closest("button,select,a")) return; openDetail(c.dataset.type, c.dataset.id); });
         });
@@ -947,7 +1050,7 @@ body.teas-modal-open{overflow:hidden}
             life: d["lifecycle-involvement"] || {},
             metrics: d.metrics || {},
             eco: d.ecosystem || {},
-            sources: d.sources || []
+            sources: obj.sources || d.sources || []
         };
     }
     function chips(arr) {
@@ -962,14 +1065,13 @@ body.teas-modal-open{overflow:hidden}
     }
     function coordCardsHtml(p) {
         var fin = p.financing || [], inter = p.interaction || [];
-        return '<div class="coord-grid">' +
-            '<div>' + numCard(2, "Financing Models", miniTitle(fin.length + " models") + valueListHtml(fin, "No financing models recorded.")) + '</div>' +
-            '<div>' + numCard(3, "Inter-actor Interaction", miniTitle(inter.length + " modes") + valueListHtml(inter, "No interaction modes recorded.")) + '</div>' +
-            '<div class="coord-full">' + numCard(4, "Governance and Coordination", '<div class="coord-rows"><div>' + row("Governance", p.governance) + '</div><div>' + row("Coordination", p.coordination) + '</div></div>') + '</div>' +
+        return '<div class="coord-grid overview-meta-row">' +
+            '<div>' + facetSectionHtml("Financing Models", miniTitle(fin.length + " models") + valueListHtml(fin, "No financing models recorded.")) + '</div>' +
+            '<div>' + facetSectionHtml("Inter-actor Interaction", miniTitle(inter.length + " modes") + valueListHtml(inter, "No interaction modes recorded.")) + '</div>' +
         '</div>';
     }
     function numCard(n, title, body) {
-        return '<div class="num-card"><div class="num-head"><span class="num-badge">' + n + '</span><span class="num-title">' + esc(title) + '</span></div><div class="num-body">' + body + '</div></div>';
+        return '<div class="num-card"><div class="num-head"><span class="num-title">' + esc(title) + '</span></div><div class="num-body">' + body + '</div></div>';
     }
     function miniTitle(t) {
         return '<h5 style="font-family:var(--font-mono);font-size:.54rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.35rem">' + esc(t) + '</h5>';
@@ -1000,7 +1102,7 @@ body.teas-modal-open{overflow:hidden}
     function ecoSvg(name, eco) {
         var cats = [
             ["universities", "Universities"], ["research-institutes", "Research"],
-            ["industry-partners", "Industry"], ["government-programs", "Government"],
+            ["industry-partners", "Industry"], ["government-programs", "Government Agency"],
             ["technology-infrastructure", "Infrastructure"]
         ];
         var w = 280, h = 220, cx = w / 2, cy = h / 2;
@@ -1018,7 +1120,7 @@ body.teas-modal-open{overflow:hidden}
         return svg;
     }
     function ecoGroupsHtml(eco) {
-        var labels = { universities: "Universities", "research-institutes": "Research institutes", "industry-partners": "Industry partners", "government-programs": "Government programs", "technology-infrastructure": "Technology infrastructure", other: "Other" };
+        var labels = { universities: "Universities", "research-institutes": "Research institutes", "industry-partners": "Industry partners", "government-programs": "Government Agency", "technology-infrastructure": "Technology infrastructure", other: "Other" };
         return '<div class="eco-groups">' + Object.keys(labels).map(function (k) {
             var items = eco[k] || [];
             return '<div class="eco-group"><h5>' + esc(labels[k]) + '</h5>' + (items.length ? chips(items) : '<span style="color:var(--text-ghost);font-size:.7rem">—</span>') + '</div>';
@@ -1076,12 +1178,33 @@ body.teas-modal-open{overflow:hidden}
                     }).join("") + '</div></div>';
             }).join("") + '</div>';
     }
-    function actorGridHtml(obj, fd) {
+    function actorMonogram(name) {
+        var s = String(name || '').trim();
+        var m = s.match(/\(([A-Z0-9]{2,})\)/);
+        if (m) return m[1].slice(0, 3);
+        s = s.replace(/\([^)]*\)/g, '');
+        var words = s.split(/[^A-Za-z0-9]+/).filter(Boolean);
+        if (!words.length) return '?';
+        if (words.length === 1) return words[0].slice(0, 3).toUpperCase();
+        return (words[0][0] + words[1][0] + (words[2] ? words[2][0] : '')).toUpperCase();
+    }
+    function actorTitleCase(value) {
+        return String(value || 'Actor').replace(/-/g, ' ').replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); });
+    }
+    function actorStatusChip(a) {
+        if (!a.status) return '';
+        var status = a.status;
+        var ends = (a.activeSpans || []).map(function (s) { return s.to; }).filter(function (x) { return x != null; }).sort();
+        var end = ends.length ? ends[ends.length - 1] : null;
+        var label = status + (status !== 'active' && end != null ? ' ' + end : '');
+        return '<span class="chip actor-status ' + esc(status) + '" title="' + esc(label) + '">' + esc(label) + '</span>';
+    }
+    function actorSetGroups(obj, fd) {
         var actors = facetActors(obj);
         var labels = [
-            ["universities", "Universities"], ["research-institutes", "Research institutes"],
-            ["industry-partners", "Industry partners"], ["government-programs", "Government programs"],
-            ["technology-infrastructure", "Technology infrastructure"], ["other", "Other"]
+            ["universities", "University"], ["research-institutes", "Research Institute"],
+            ["industry-partners", "Industry Center"], ["government-programs", "Government Agency"],
+            ["people", "Researcher"], ["other", "Other"]
         ];
         var byName = {};
         actors.forEach(function (a) { byName[a.name] = a; });
@@ -1090,26 +1213,92 @@ body.teas-modal-open{overflow:hidden}
         var groups = labels.map(function (g) {
             var members = (composition[g[0]] || []).map(function (n) { return byName[n]; }).filter(Boolean);
             members.forEach(function (a) { seen[a.id] = true; });
-            return { label: g[1], actors: members };
+            return { key: g[0], label: g[1], actors: members };
         }).filter(function (g) { return g.actors.length > 0; });
-        if (!groups.length) groups = [{ label: "Actors", actors: actors }];
-        else {
-            var rest = actors.filter(function (a) { return !seen[a.id]; });
-            if (rest.length) groups.push({ label: "Other", actors: rest });
+        var rest = actors.filter(function (a) { return !seen[a.id]; });
+        if (rest.length) groups.push({ key: "other", label: "Other", actors: rest });
+        return groups;
+    }
+    function actorSetFilteredGroups(obj, fd) {
+        var q = String(state.actorQuery || '').trim().toLowerCase();
+        var status = state.actorStatus || 'all';
+        return actorSetGroups(obj, fd).map(function (g) {
+            var list = g.actors.filter(function (a) {
+                var closed = !!(a.status && a.status !== 'active');
+                if (status === 'active' && closed) return false;
+                if (status === 'closed' && !closed) return false;
+                if (!q) return true;
+                var p = a.profile || {};
+                return [a.name, p.type, p.role, p.mandate, a.status, (p.domains || []).join(' ')].join(' ').toLowerCase().indexOf(q) >= 0;
+            });
+            return { key: g.key, label: g.label, actors: list };
+        }).filter(function (g) { return g.actors.length > 0; });
+    }
+    function actorSetCount(groups) {
+        var n = groups.reduce(function (sum, g) { return sum + g.actors.length; }, 0);
+        var closed = groups.reduce(function (sum, g) { return sum + g.actors.filter(function (a) { return a.status && a.status !== 'active'; }).length; }, 0);
+        return n + ' actors · ' + (n - closed) + ' active · ' + closed + ' closed';
+    }
+    function actorSetCardHtml(a) {
+        var p = a.profile || {};
+        var role = p.role || p.mandate || '';
+        var type = (p.type === 'person' || a.kind === 'person') ? 'Researcher' : actorTitleCase(p.type || a.kind || 'Actor');
+        return '<a class="actor-set-card" href="#view=detail&type=actor&id=' + encodeURIComponent(a.id) + '" data-detail="actor" data-id="' + esc(a.id) + '">' +
+            '<span class="actor-set-monogram">' + esc(actorMonogram(a.name)) + '</span>' +
+            '<span class="actor-set-main"><span class="actor-set-type">' + esc(type) + '</span><strong class="actor-set-name">' + esc(a.name) + '</strong>' +
+            '<span class="actor-set-role">' + esc(role) + '</span></span>' +
+            '<span class="actor-set-foot">' + actorYearChip(a, 'chip actor-year') + actorStatusChip(a) + '</span>' +
+            '<span class="actor-set-open">↗</span></a>';
+    }
+    function actorSetResultsHtml(obj, fd) {
+        var groups = actorSetFilteredGroups(obj, fd);
+        if (!groups.length) {
+            var any = actorSetGroups(obj, fd).length > 0;
+            return any
+                ? '<div class="empty-state"><b>No actors matched.</b> Try another search or status filter.</div>'
+                : '<div class="empty-state"><b>No actors mapped to this facet.</b></div>';
         }
-        return '<div class="actor-group-grid">' + groups.map(function (g) {
-            return '<section class="actor-group"><div class="actor-group-head"><span>' + esc(g.label) + '</span><b>' + g.actors.length + '</b></div><div class="actor-tile-grid">' +
-                g.actors.map(function (a) {
-                    var p = a.profile || {};
-                    var domains = (p.domains || []).length;
-                    var role = p.role || p.mandate || "";
-                    return '<a class="tm-tile" href="#view=detail&type=actor&id=' + esc(a.id) + '" data-detail="actor" data-id="' + esc(a.id) + '">' +
-                        '<span class="tm-type">' + esc(p.type || "Actor") + '</span>' +
-                        '<span class="tm-body"><strong>' + esc(a.name) + '</strong>' +
-                        '<span class="tm-meta">' + esc(a.country || "") + (domains ? " · " + domains + " domains" : "") + '</span>' +
-                        (role ? '<span class="tm-role">' + esc(role) + '</span>' : '') + '</span></a>';
-                }).join("") + '</div></section>';
-        }).join("") + '</div>';
+        return groups.map(function (g) {
+            var closed = g.actors.filter(function (a) { return a.status && a.status !== 'active'; }).length;
+            return '<section class="actor-set-group" id="actor-group-' + esc(g.key) + '">' +
+                '<div class="actor-set-group-head"><span class="actor-set-group-title">' + esc(g.label) + '</span>' +
+                '<span class="actor-set-group-count"><b>' + g.actors.length + '</b> actor' + (g.actors.length === 1 ? '' : 's') + (closed ? ' · ' + closed + ' closed' : '') + '</span></div>' +
+                '<div class="actor-set-grid">' + g.actors.map(actorSetCardHtml).join('') + '</div></section>';
+        }).join('');
+    }
+    function actorSetToolbarHtml(obj, fd) {
+        var statuses = [['all','All'],['active','Active'],['closed','Closed']].map(function (x) {
+            return '<button type="button" data-actor-status="' + x[0] + '"' + (state.actorStatus === x[0] ? ' class="active"' : '') + '>' + x[1] + '</button>';
+        }).join('');
+        return '<div class="actor-set-toolbar"><div class="actor-set-row">' +
+            '<label class="actor-set-search"><span>⌕</span><input id="actorSetQuery" type="search" placeholder="Search actors…" value="' + esc(state.actorQuery) + '"></label>' +
+            '<div class="actor-set-status">' + statuses + '</div>' +
+            '<span class="actor-set-count" id="actorSetCount">' + actorSetCount(actorSetFilteredGroups(obj, fd)) + '</span></div></div>';
+    }
+    function refreshActorSet(obj, fd) {
+        var box = document.getElementById('actorSetResults');
+        if (!box) return;
+        box.innerHTML = actorSetResultsHtml(obj, fd);
+        var count = document.getElementById('actorSetCount');
+        if (count) count.textContent = actorSetCount(actorSetFilteredGroups(obj, fd));
+        box.querySelectorAll('a[data-detail]').forEach(function (a) {
+            a.addEventListener('click', function (e) { e.preventDefault(); openDetail(a.dataset.detail, a.dataset.id); });
+        });
+    }
+    function bindActorSetControls(obj, fd) {
+        var input = document.getElementById('actorSetQuery');
+        if (input) input.addEventListener('input', function () { state.actorQuery = input.value; refreshActorSet(obj, fd); });
+        document.querySelectorAll('[data-actor-status]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                state.actorStatus = b.dataset.actorStatus;
+                document.querySelectorAll('[data-actor-status]').forEach(function (x) { x.classList.toggle('active', x === b); });
+                refreshActorSet(obj, fd);
+            });
+        });
+        refreshActorSet(obj, fd);
+    }
+    function actorGridHtml(obj, fd) {
+        return actorSetToolbarHtml(obj, fd) + '<div id="actorSetResults">' + actorSetResultsHtml(obj, fd) + '</div>';
     }
     function domainGroups(obj) {
         var domains = (obj.profile || {}).domains || [];
@@ -1133,71 +1322,29 @@ body.teas-modal-open{overflow:hidden}
     }
     function domainCardsHtml(obj) {
         var groups = domainGroups(obj);
-        return '<div class="domain-family-grid">' + groups.map(function (g) {
-            return '<section class="domain-family-card"><h5><span>' + esc(g.label) + '</span><b>' + g.items.length + '</b></h5>' +
-                g.items.map(function (d) {
-                    return '<div class="domain-chip-row"><span>' + esc(d.name) + '</span><span>' + d.count + ' actor' + (d.count === 1 ? '' : 's') + '</span></div>';
-                }).join('') + '</section>';
-        }).join('') + '</div>';
+        if (!groups.length) return '<p class="sec-desc">No domains recorded for this facet.</p>';
+        var colors = ['var(--accent-steel)', 'var(--accent-cyan)', 'var(--accent-copper)', 'var(--accent-sage)', 'var(--accent-plum)', 'var(--accent-amber)'];
+        var all = [];
+        groups.forEach(function (g) { g.items.forEach(function (d) { all.push(d.count); }); });
+        var max = Math.max.apply(null, all.concat([1]));
+        var totalDomains = groups.reduce(function (n, g) { return n + g.items.length; }, 0);
+        var totalActors = facetActors(obj).length;
+        return '<div class="domain-matrix"><div class="domain-matrix-grid">' + groups.map(function (g, gi) {
+                var mappings = g.items.reduce(function (n, d) { return n + d.count; }, 0);
+                var items = g.items.slice().sort(function (a, b) { return b.count - a.count || a.name.localeCompare(b.name); });
+                return '<section class="domain-family-col" style="--family-color:' + colors[gi % colors.length] + '">' +
+                    '<div class="domain-family-head"><span>' + esc(g.label) + '</span><b>' + g.items.length + '</b></div>' +
+                    '<div class="domain-family-meta">' + mappings + ' mappings</div>' +
+                    items.map(function (d) {
+                        var width = Math.round((d.count / max) * 100);
+                        return '<div class="domain-row' + (d.count ? '' : ' is-zero') + '"><span class="domain-name">' + esc(d.name) + '</span>' +
+                            '<span class="domain-count">' + d.count + '</span><span class="domain-bar"><i style="width:' + width + '%"></i></span></div>';
+                    }).join('') +
+                '</section>';
+            }).join('') + '</div></div>';
     }
     function actorTreemapHtml(obj, fd) {
-        var actors = facetActors(obj);
-        if (!actors.length) return '<p class="sec-desc">No actors mapped to this facet.</p>';
-        if (actors.length > 12) return actorGridHtml(obj, fd);
-        var labels = [
-            ["universities", "Universities"],
-            ["research-institutes", "Research institutes"],
-            ["industry-partners", "Industry partners"],
-            ["government-programs", "Government programs"],
-            ["technology-infrastructure", "Technology infrastructure"],
-            ["other", "Other"]
-        ];
-        var byName = {};
-        actors.forEach(function (a) { byName[a.name] = a; });
-        var composition = fd.composition || {};
-        var seen = {};
-        var groups = labels.map(function (g) {
-            var members = (composition[g[0]] || []).map(function (n) { return byName[n]; }).filter(Boolean);
-            members.forEach(function (a) { seen[a.id] = true; });
-            return { label: g[1], actors: members };
-        }).filter(function (g) { return g.actors.length > 0; });
-        if (!groups.length) {
-            groups = [{ label: "Actors", actors: actors }];
-        } else {
-            var rest = actors.filter(function (a) { return !seen[a.id]; });
-            if (rest.length) groups.push({ label: "Other", actors: rest });
-        }
-        return '<div class="actor-treemap">' + groups.map(function (g) {
-            return '<div class="tm-group" style="flex:' + g.actors.length + ' 1 0">' +
-                '<div class="tm-group-head"><span>' + esc(g.label) + '</span><b>' + g.actors.length + '</b></div>' +
-                '<div class="tm-tiles">' + g.actors.map(function (a) {
-                    var p = a.profile || {};
-                    var domains = (p.domains || []).length;
-                    var role = p.role || p.mandate || "";
-                    return '<a class="tm-tile" href="#view=detail&type=actor&id=' + esc(a.id) + '" data-detail="actor" data-id="' + esc(a.id) + '">' +
-                        '<span class="tm-type">' + esc(p.type || "Actor") + '</span>' +
-                        '<span class="tm-body"><strong>' + esc(a.name) + '</strong>' +
-                        '<span class="tm-meta">' + esc(a.country || "") + (domains ? " · " + domains + " domains" : "") + '</span>' +
-                        (role ? '<span class="tm-role">' + esc(role) + '</span>' : '') + '</span>' +
-                    '</a>';
-                }).join("") + '</div></div>';
-        }).join("") + '</div>';
-    }
-    function activityDiagramHtml(obj, levels, label) {
-        var tpl = document.getElementById("activitySvgTemplate");
-        if (!tpl) return "";
-        var svg = tpl.content.firstElementChild.cloneNode(true);
-        levels = levels || obj.activityLevels || {};
-        svg.querySelectorAll("[data-activity]").forEach(function (g) {
-            var n = parseInt(levels[g.getAttribute("data-activity")], 10);
-            if (isNaN(n)) n = 0;
-            n = Math.max(0, Math.min(10, n));
-            g.setAttribute("data-level", n);
-            g.style.setProperty("--level", n);
-        });
-        var title = svg.querySelector("title");
-        if (title) title.textContent = label || ("Technical Element Production Activity Set — " + obj.name);
-        return svg.outerHTML;
+        return actorGridHtml(obj, fd);
     }
     function facetActivityLevels(obj) {
         var actors = facetActors(obj);
@@ -1208,18 +1355,84 @@ body.teas-modal-open{overflow:hidden}
             "dissemination", "technology-transfer", "adoption", "commercialization",
             "modification", "adaptation", "improvement", "maintenance", "integration"
         ];
+        var measured = actors.filter(function (a) { return a.activityLevels && keys.some(function (k) { return a.activityLevels[k] != null; }); });
+        if (!measured.length) return {};
         var totals = {};
-        actors.forEach(function (a) {
+        measured.forEach(function (a) {
             var levels = a.activityLevels || {};
             keys.forEach(function (k) { totals[k] = (totals[k] || 0) + (parseInt(levels[k], 10) || 0); });
         });
         var out = {};
-        keys.forEach(function (k) { out[k] = Math.round(totals[k] / actors.length); });
+        keys.forEach(function (k) { out[k] = Math.round(totals[k] / measured.length); });
         return out;
     }
-    function activityLegendHtml() {
-        return '<div class="teas-legend"><span>not involved</span><span class="teas-scale"></span><span>core</span><span>0–10</span></div>';
+
+    var ACTIVITY_DIAGRAM = [
+        { key: "genesis", title: "Genesis", greek: "Γένεσις", desc: "Formation and realization of a technical element", nodes: [
+            { key: "problem-formulation", eyebrow: "Formulate", title: "Problem Formulation", body: "Conception of a need, problem or opportunity.", outcome: "Problem definition" },
+            { key: "technical-research", eyebrow: "Investigate", title: "Technical Research", subs: [
+                { key: "basic-research", label: "Basic research" },
+                { key: "exploratory-research", label: "Exploratory research" },
+                { key: "applied-research", label: "Applied research" }
+            ] },
+            { key: "technical-specification", eyebrow: "Specify", title: "Technical Specification", body: "Design of architecture, properties and interfaces.", outcome: "Technical definition" },
+            { key: "development", eyebrow: "Realize", title: "Development", body: "Engineering, implementation and prototyping.", outcome: "Functional realization or prototype" },
+            { key: "technical-examination", eyebrow: "Examine & qualify", title: "Technical Examination", body: "Testing, verification and validation.", outcome: "Evidence of conformance and fitness for purpose" }
+        ] },
+        { key: "diffusion", title: "Diffusion", greek: "Διάδοσις", desc: "Circulation, reproduction and uptake across contexts", nodes: [
+            { key: "technical-production", eyebrow: "Establish & produce", title: "Technical Production", body: "Establishing production capacity and producing reproducible technical instances.", outcome: "Production capacity and instances" },
+            { key: "dissemination", eyebrow: "Propagate", title: "Dissemination", body: "Communicating technical knowledge, specifications and practices.", outcome: "Accessible knowledge" },
+            { key: "technology-transfer", eyebrow: "Transfer", title: "Technology Transfer", body: "Transferring know-how, designs, rights or technical capability.", outcome: "Transferred capability" },
+            { key: "adoption", eyebrow: "Introduce, assimilate & diffuse", title: "Technology Indigenization", body: "Acquiring and assimilating foreign technology into the domestic production system.", outcome: "Domestic technical element space evolution" },
+            { key: "commercialization", eyebrow: "Enter markets", title: "Commercialization", body: "Bringing an element into commercial use and exchange.", outcome: "Commercial availability" }
+        ] },
+        { key: "metabole", title: "Metabole", greek: "Μεταβολή", desc: "Change and evolution of a technical element", nodes: [
+            { key: "modification", eyebrow: "Alter", title: "Modification", body: "Changes configuration, properties or structure.", outcome: "Modified element" },
+            { key: "adaptation", eyebrow: "Accommodate", title: "Adaptation", body: "Adjusts to new needs or operating contexts.", outcome: "Adapted element" },
+            { key: "improvement", eyebrow: "Enhance", title: "Improvement", body: "Enhances properties, performance or reliability.", outcome: "Improved element" },
+            { key: "maintenance", eyebrow: "Preserve or restore", title: "Maintenance", body: "Preserves or restores required condition.", outcome: "Maintained element" },
+            { key: "integration", eyebrow: "Reconfigure", title: "Integration", body: "Incorporates an element into a larger system or configuration.", outcome: "Integrated element" }
+        ] }
+    ];
+    function activityDiagramDivsHtml(obj, levels, showBars) {
+        levels = levels || obj.activityLevels || {};
+        function level(key) {
+            var n = parseInt(levels[key], 10);
+            return isNaN(n) ? 0 : Math.max(0, Math.min(10, n));
+        }
+        function meter(key) {
+            return showBars ? '<div class="activity-meter"><i style="width:' + (level(key) * 10) + '%"></i></div>' : '';
+        }
+        function node(n, phase) {
+            if (n.subs) {
+                return '<article class="activity-node activity-node--group" style="--level:0" data-activity="' + esc(n.key) + '">' +
+                    '<div class="activity-node-head"><span class="activity-eyebrow">' + esc(n.eyebrow) + '</span></div>' +
+                    '<h4>' + esc(n.title) + '</h4>' +
+                    '<div class="activity-subs">' + n.subs.map(function (s) {
+                        return '<div class="activity-subnode" style="--level:' + level(s.key) + '">' +
+                            '<span>' + esc(s.label) + '</span><b>' + level(s.key) + '</b>' + meter(s.key) + '</div>';
+                    }).join("") + '</div></article>';
+            }
+            return '<article class="activity-node" style="--level:' + level(n.key) + '" data-activity="' + esc(n.key) + '">' +
+                '<div class="activity-node-head"><span class="activity-eyebrow">' + esc(n.eyebrow) + '</span><span class="activity-node-level">' + level(n.key) + '</span></div>' +
+                '<h4>' + esc(n.title) + '</h4>' +
+                (n.body ? '<p class="activity-body">' + esc(n.body) + '</p>' : '') +
+                meter(n.key) +
+                (n.outcome ? '<div class="activity-outcome"><span>Outcome</span>' + esc(n.outcome) + '</div>' : '') +
+            '</article>';
+        }
+        return '<div class="activity-diagram-scroll"><div class="activity-diagram">' +
+            ACTIVITY_DIAGRAM.map(function (phase) {
+                return '<section class="activity-regime activity-regime--' + esc(phase.key) + '">' +
+                    '<div class="activity-band"><h3>' + esc(phase.title) + '</h3><div class="activity-greek">' + esc(phase.greek) + '</div>' +
+                    '<p>' + esc(phase.desc) + '</p></div>' +
+                    phase.nodes.map(function (n) { return node(n, phase.key); }).join("") +
+                '</section>';
+            }).join("") +
+            '<p class="activity-caption">These are domains of activity, not a universal sequence: activities may overlap, recur or occur independently.</p>' +
+        '</div></div>';
     }
+
     var ACTIVITY_MODEL = [
         { label: "Genesis", nodes: [
             ["problem-formulation", "Problem Formulation"],
@@ -1245,21 +1458,28 @@ body.teas-modal-open{overflow:hidden}
             ["integration", "Integration"]
         ] }
     ];
-    function activityColumnsHtml(obj) {
-        var levels = obj.activityLevels || {};
+    function activityColumnsHtml(obj, levels, showBars) {
+        levels = levels || obj.activityLevels || {};
         return '<div class="activity-columns">' + ACTIVITY_MODEL.map(function (d) {
             var covered = d.nodes.filter(function (n) { return (parseInt(levels[n[0]], 10) || 0) > 0; }).length;
             return '<div class="activity-column"><div class="activity-column-head"><span>' + esc(d.label) + '</span><b>' + covered + '/' + d.nodes.length + '</b></div>' +
                 d.nodes.map(function (n) {
                     var lvl = parseInt(levels[n[0]], 10) || 0;
                     lvl = Math.max(0, Math.min(10, lvl));
+                    var bar = showBars ? '<span class="activity-bar"><i style="width:' + (lvl * 10) + '%"></i></span>' : '';
                     return '<div class="activity-row' + (lvl ? "" : " is-zero") + '">' +
                         '<span class="activity-name">' + esc(n[1]) + '</span>' +
-                        '<span class="activity-level">' + lvl + '</span>' +
-                        '<span class="activity-bar"><i style="width:' + (lvl * 10) + '%"></i></span>' +
+                        '<span class="activity-level">' + lvl + '</span>' + bar +
                     '</div>';
                 }).join("") + '</div>';
         }).join("") + '</div>';
+    }
+    function activityAidsHtml(kind, modal) {
+        var basis = kind === 'facet' ? 'Actor-set average' : 'Actor levels';
+        return '<div class="activity-aids"><span class="activity-aids-title">Interaction aids</span>' +
+            '<span>0–10 scale</span><span>' + esc(basis) + '</span>' +
+            (modal ? '' : '<button type="button" data-activity-bars>' + (state.activityBars ? 'Hide bars' : 'Show bars') + '</button><button type="button" data-activity-expand>Expand</button>') +
+        '</div>';
     }
     function actorTimeline(obj) {
         return (((obj.profile || {}).timeline) || []).slice().sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
@@ -1288,6 +1508,12 @@ body.teas-modal-open{overflow:hidden}
         });
         return codes;
     }
+    function facetCountryCode(obj) {
+        var p = obj.profile || {};
+        if (p.countryCode) return p.countryCode;
+        var codes = facetCountryCodes(obj);
+        return codes.length ? codes[0] : null;
+    }
     function countryTimelineEvents(obj) {
         var codes = facetCountryCodes(obj), out = [];
         if (!codes.length) return out;
@@ -1310,39 +1536,28 @@ body.teas-modal-open{overflow:hidden}
             if (codes.indexOf(a.country) >= 0 && a.profile && a.profile.country && names.indexOf(a.profile.country) < 0) names.push(a.profile.country);
         });
         var label = names.length ? names.join(" · ") : (codes.length ? codes.join(" · ") : "no country inferred");
-        return '<div class="num-card"><div class="num-head"><span class="num-badge">◦</span><span class="num-title">Country Timeline</span></div><div class="num-body">' +
+        return facetSectionHtml("Country Timeline",
             '<p class="sec-desc">' + esc(label) + ' · events from all actors tagged with this country.</p>' +
-            timelineHtml(countryTimelineEvents(obj), { showActor: true }) + '</div></div>';
-    }
-    function activityRailHtml(obj) {
-        return '<div class="rail-card teas-rail-card"><h4>Technical Element Production Activity Set</h4>' +
-            '<button type="button" class="teas-thumb" data-activity-expand aria-label="Expand activity diagram">' +
-            activityDiagramHtml(obj) + '<span class="teas-thumb-hint">expand ⤢</span></button>' +
-            activityLegendHtml() + '</div>';
+            timelineHtml(countryTimelineEvents(obj), { showActor: true }));
     }
     function activityCardHtml(obj) {
-        return '<div class="num-card"><div class="num-head"><span class="num-badge">◦</span><span class="num-title">Technical Element Production Activity Set</span></div><div class="num-body">' +
-            '<div class="teas-figure-head"><span class="teas-figure-label">Actor involvement · 0–10</span><button type="button" class="btn" data-activity-expand>expand</button></div>' +
-            '<div class="teas-figure">' + activityDiagramHtml(obj) + '</div>' + activityLegendHtml() + '</div></div>';
+        return numCard(0, 'Technical Element Production Activity Set', activityDiagramDivsHtml(obj, obj.activityLevels, state.activityBars) + activityAidsHtml('actor'));
     }
     function facetActionCoverageCardHtml(obj) {
         var levels = facetActivityLevels(obj);
-        return '<div class="num-card"><div class="num-head"><span class="num-badge">7</span><span class="num-title">Action Coverage</span></div><div class="num-body">' +
-            '<div class="teas-figure-head"><span class="teas-figure-label">Actor-set average · 0–10</span><button type="button" class="btn" data-activity-expand>expand</button></div>' +
-            '<div class="teas-figure">' + activityDiagramHtml(obj, levels, "Action Coverage — " + obj.name + " (actor-set average)") + '</div>' + activityLegendHtml() + '</div></div>';
+        return facetSectionHtml('Technical Element Production Activity Set', activityDiagramDivsHtml(obj, levels, state.activityBars) + activityAidsHtml('facet'));
     }
-    function referencesBody(obj, d, dd) {
-        var note = noteHref(obj);
-        var src = dd.sources && dd.sources.length ? '<ul class="source-list">' + dd.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a></li>'; }).join("") + '</ul>' : '<p class="sec-desc">No sources recorded.</p>';
-        return '<div class="num-card"><div class="num-head"><span class="num-badge">◦</span><span class="num-title">References</span></div><div class="num-body">' +
-            '<div class="ref-actions">' +
-                '<button type="button" class="btn ref-export">export json</button>' +
-                '<button type="button" class="btn ref-quick">quick view</button>' +
-                (note ? '<a class="note-link" href="' + esc(note) + '">corpus note</a>' : '') +
-            '</div>' +
-            miniTitle("Sources") + src +
-            '<p class="sec-desc" style="margin-top:.7rem">Data file: <a class="note-link" href="technical-facet-representation.json">technical-facet-representation.json</a></p>' +
-        '</div></div>';
+    function referencesBody(obj, d, dd, overrideSources) {
+        var raw = overrideSources || (dd && dd.sources) || [];
+        var list = raw.filter(function (s) {
+            var label = String(s.label || '').toLowerCase();
+            var url = String(s.url || '');
+            return label !== 'profile data' && !/\.json(\?|$)/i.test(url) && label.indexOf('data file') < 0;
+        });
+        var body = list.length ? '<ul class="apa-refs">' + list.map(function (s) {
+            return '<li>' + esc(s.citation || ((s.label || 'Source') + '. (n.d.). ' + (s.url || ''))) + '</li>';
+        }).join('') + '</ul>' : '<p class="sec-desc">No references recorded.</p>';
+        return facetSectionHtml("References", body, "section-plain");
     }
     function openActivityModal() {
         var d = state.detail, obj = d ? item(d.type, d.id) : null;
@@ -1350,7 +1565,7 @@ body.teas-modal-open{overflow:hidden}
         var levels = d.type === "facet" ? facetActivityLevels(obj) : (obj.activityLevels || {});
         var label = d.type === "facet" ? (obj.name + " · actor-set average") : obj.name;
         $("#activityModalActor").textContent = label;
-        $("#activityModalBody").innerHTML = '<div class="teas-figure">' + activityDiagramHtml(obj, levels, "Technical Element Production Activity Set — " + label) + '</div>' + activityLegendHtml();
+        $("#activityModalBody").innerHTML = activityDiagramDivsHtml(obj, levels, state.activityBars) + activityAidsHtml(d.type === 'facet' ? 'facet' : 'actor', true);
         $("#activityModal").classList.add("open");
         $("#activityModal").setAttribute("aria-hidden", "false");
         document.body.classList.add("teas-modal-open");
@@ -1365,40 +1580,353 @@ body.teas-modal-open{overflow:hidden}
         document.body.classList.remove("teas-modal-open");
     }
 
+    function detailCloseButtonHtml() {
+        return '<button type="button" class="detail-close" data-detail-close aria-label="Close detail">×</button>';
+    }
     function facetHeaderHtml(obj, fd) {
         var p = obj.profile || {};
-        var meta = '<span><b>Region</b> ' + esc(p.region || "—") + '</span>' +
-            '<span><b>Aspect</b> ' + esc(p.aspect || "—") + '</span>' +
-            '<span><b>Actors</b> ' + facetActors(obj).length + '</span>' +
-            '<span><b>Confidence</b> ' + esc(p.confidence || "—") + '</span>';
-        return '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(obj.name) + '</div><div class="detail-type">Technical Research Facet</div></div></div>' +
-            '<div class="detail-meta">' + meta + '</div><p class="detail-summary">' + esc(fd.summary) + '</p>' +
-            '<div class="chips">' + (p.domains || []).slice(0, 7).map(function (x) { return '<span class="chip">' + esc(x) + '</span>'; }).join("") + '</div></div>';
+        var title = p.region || obj.name;
+        return '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(title) + '</div></div>' + detailCloseButtonHtml() + '</div>' +
+            '<blockquote class="detail-summary">' + esc(fd.summary) + '</blockquote></div>';
+    }
+    function facetActions(obj) {
+        var code = facetCountryCode(obj);
+        if (!code) return [];
+        return (state.data.actions || []).filter(function (a) {
+            if (a.country !== code) return false;
+            var fs = a.facets || [];
+            return fs.indexOf(PAGE_FACET) >= 0 || fs.indexOf("joint") >= 0;
+        }).sort(function (a, b) { return (a.from || 0) - (b.from || 0); });
+    }
+    function actionStatsHtml(actions) {
+        var g = {}, o = {}, ops = {};
+        var first = null, last = null;
+        actions.forEach(function (a) {
+            (a.guidance || []).forEach(function (x) { g[x.type] = (g[x.type] || 0) + 1; });
+            if (a.organization && a.organization.type) o[a.organization.type] = (o[a.organization.type] || 0) + 1;
+            (a.operatedBy || []).forEach(function (id) { ops[id] = 1; });
+            if (a.from != null && (first == null || a.from < first)) first = a.from;
+            if (a.to != null && (last == null || a.to > last)) last = a.to;
+        });
+        function list(counts, isOrg) {
+            return Object.keys(counts).sort().map(function (k) {
+                var label = isOrg ? actionOrgLabel({organization:{type:k}}) : actionGuidanceLabel({guidance:[{type:k}]});
+                return (label || k) + ' ' + counts[k];
+            }).join(' · ');
+        }
+        var range = first != null ? actionPeriodLabel({from:first,to:last}) : '';
+        return '<div class="action-stats">' +
+            '<span class="action-stat"><b>' + actions.length + '</b> actions</span>' +
+            '<span class="action-stat"><b>' + Object.keys(ops).length + '</b> operators</span>' +
+            (Object.keys(g).length ? '<span class="action-stat">' + esc(list(g, false)) + '</span>' : '') +
+            (Object.keys(o).length ? '<span class="action-stat">' + esc(list(o, true)) + '</span>' : '') +
+            (range ? '<span class="action-stat">' + esc(range) + '</span>' : '') +
+            '</div>';
+    }
+    function facetActionCardHtml(a) {
+        return '<a class="facet-action-card" href="#view=detail&type=action&id=' + encodeURIComponent(a.id) + '" data-detail="action" data-id="' + esc(a.id) + '">' +
+            '<div class="facet-action-main">' +
+                '<h4>' + esc(a.label) + '</h4>' +
+                '<div class="facet-action-tags"><span class="chip">' + esc(actionGuidanceLabel(a)) + '</span><span class="chip">' + esc(actionOrgLabel(a)) + '</span></div>' +
+                '<p class="facet-action-desc">' + esc(a.description || '') + '</p>' +
+            '</div>' +
+        '</a>';
+    }
+    function actionPeriodGroups(actions, obj) {
+        var periods = ((obj.periods && obj.periods.length) ? obj.periods : ((obj.detail && obj.detail.actionPeriods) || [])).filter(function (p) { return p && p.from != null && p.to != null; });
+        function year(a) { return a.from != null ? a.from : (a.to != null ? a.to : null); }
+        if (periods.length) {
+            var groups = periods.map(function (p) { return { label: p.label || (p.from + '–' + p.to), from: p.from, to: p.to, items: [] }; });
+            actions.forEach(function (a) {
+                var y = year(a);
+                var g = null;
+                if (y != null) g = groups.filter(function (p) { return y >= p.from && y <= p.to; })[0];
+                if (!g) g = groups[0];
+                if (g) g.items.push(a);
+            });
+            return groups.filter(function (g) { return g.items.length; });
+        }
+        var map = {};
+        actions.forEach(function (a) {
+            var y = year(a);
+            var start = y == null ? null : Math.floor(y / 10) * 10;
+            var key = start == null ? 'undated' : String(start);
+            if (!map[key]) map[key] = { label: start == null ? 'Undated' : start + '–' + (start + 9), from: start == null ? 0 : start, items: [] };
+            map[key].items.push(a);
+        });
+        return Object.keys(map).sort(function (a, b) { return Number(a) - Number(b); }).map(function (k) { return map[k]; });
+    }
+    function facetActionsByPeriodHtml(actions, obj) {
+        return '<div class="facet-action-periods">' + actionPeriodGroups(actions, obj).map(function (g) {
+            return '<section class="facet-action-period-group"><div class="facet-action-period-head"><span>' + esc(g.label) + '</span><b>' + g.items.length + ' action' + (g.items.length === 1 ? '' : 's') + '</b></div>' +
+                '<div class="facet-action-grid">' + g.items.map(facetActionCardHtml).join('') + '</div></section>';
+        }).join('') + '</div>';
+    }
+    function facetActionsBody(obj) {
+        var actions = facetActions(obj);
+        if (!actions.length) return '<p class="sec-desc">No actions recorded for this facet.</p>';
+        return facetActionsByPeriodHtml(actions, obj);
+    }
+    function indFormat(v, fmt) {
+        var d = fmt && fmt.decimals != null ? fmt.decimals : 1;
+        var style = fmt && fmt.style ? fmt.style : 'number';
+        if (style === 'percent') return Number(v).toFixed(d) + '%';
+        if (style === 'millions') return Number(v).toFixed(d) + 'm';
+        if (style === 'count') return Math.round(v).toLocaleString();
+        return Number(v).toFixed(d);
+    }
+    function indPoints(ind) { return (ind.points || []).filter(function (p) { return typeof p.y === 'number'; }); }
+    function indPointMap(ind) { var m = {}; (ind.points || []).forEach(function (p) { if (p.x != null) m[String(p.x)] = p; }); return m; }
+    function computeFacetIndicators(list) {
+        var by = {};
+        (list || []).forEach(function (i) { if (i && i.id) by[i.id] = i; });
+        return (list || []).map(function (ind) {
+            if (!ind.computed) return ind;
+            var comp = ind.computed;
+            var inputs = (comp.inputs || []).map(function (id) { return by[id]; }).filter(Boolean);
+            if (!inputs.length) return Object.assign({}, ind, { points: [] });
+            var points = [];
+            if (comp.operation === 'growth') {
+                var pts = indPoints(inputs[0]).slice().sort(function (a, b) { return Number(a.x) - Number(b.x); });
+                for (var i = 1; i < pts.length; i++) {
+                    if (!pts[i - 1].y) continue;
+                    var y = ((pts[i].y - pts[i - 1].y) / pts[i - 1].y) * 100;
+                    if (isFinite(y)) points.push({ x: pts[i].x, y: y, display: indFormat(y, ind.format), confidence: pts[i].confidence, source: pts[i].source, computed: true });
+                }
+            } else {
+                var maps = inputs.map(indPointMap);
+                indPoints(inputs[0]).forEach(function (p0) {
+                    var vals = [p0.y];
+                    for (var j = 1; j < maps.length; j++) {
+                        var p = maps[j][String(p0.x)];
+                        if (!p || typeof p.y !== 'number') return;
+                        vals.push(p.y);
+                    }
+                    var y = NaN;
+                    if (comp.operation === 'ratio') y = vals[0] * (comp.numeratorScale || 1) / vals[1];
+                    else if (comp.operation === 'ratio_scaled') y = vals[0] / (vals[1] * (comp.scale || 1));
+                    else if (comp.operation === 'difference') y = vals[0] - vals[1];
+                    if (isFinite(y)) points.push({ x: p0.x, y: y, display: indFormat(y, ind.format), confidence: p0.confidence, source: p0.source, computed: true });
+                });
+            }
+            return Object.assign({}, ind, { points: points });
+        });
+    }
+    function facetIndicatorList(obj) {
+        return computeFacetIndicators(obj.indicators || []).filter(function (i) {
+            return i.facet === PAGE_FACET || i.facet === 'joint';
+        });
+    }
+    function indicatorAt(ind, target) {
+        var pts = indPoints(ind);
+        if (!pts.length) return null;
+        if (target == null) return pts[pts.length - 1];
+        var best = null;
+        pts.forEach(function (p) { if (Number(p.x) <= Number(target) && (!best || Number(p.x) > Number(best.x))) best = p; });
+        return best || pts[0];
+    }
+    function indicatorPrev(ind, point) {
+        var prev = null;
+        indPoints(ind).forEach(function (p) { if (Number(p.x) < Number(point.x) && (!prev || Number(p.x) > Number(prev.x))) prev = p; });
+        return prev;
+    }
+    function indicatorSource(obj, ind) {
+        var id = (ind.points || []).map(function (p) { return p.source; }).filter(Boolean)[0];
+        if (!id) return null;
+        var found = null;
+        (obj.sources || []).forEach(function (s) { if (s.id === id) found = s; });
+        return found;
+    }
+    function indicatorSparkline(ind, target) {
+        var pts = indPoints(ind);
+        if (!pts.length) return '<span class="spark-empty">—</span>';
+        var W = 180, H = 34, pad = 3;
+        var ys = pts.map(function (p) { return p.y; });
+        var min = Math.min.apply(null, ys), max = Math.max.apply(null, ys);
+        if (min === max) { min -= 1; max += 1; }
+        function X(i) { return pad + i / Math.max(1, pts.length - 1) * (W - pad * 2); }
+        function Y(v) { return H - pad - (v - min) / (max - min) * (H - pad * 2); }
+        var path = pts.map(function (p, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(p.y).toFixed(1); }).join(' ');
+        var marker = indicatorAt(ind, target), mi = marker ? pts.indexOf(marker) : -1;
+        return '<svg class="sparkline" viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true"><path d="' + path + '"/>' + (mi >= 0 ? '<circle cx="' + X(mi).toFixed(1) + '" cy="' + Y(marker.y).toFixed(1) + '" r="2.4" class="spark-dot"/>' : '') + '</svg>';
+    }
+    function indicatorChartSvg(ind, target) {
+        var pts = indPoints(ind);
+        if (!pts.length) return '<p class="sec-desc">No numeric points.</p>';
+        var W = 640, H = 220, pad = { l: 48, r: 18, t: 18, b: 28 };
+        var ys = pts.map(function (p) { return p.y; });
+        var min = Math.min.apply(null, ys), max = Math.max.apply(null, ys);
+        if (min === max) { min = min * 0.9; max = max * 1.1 || 1; }
+        function X(i) { return pad.l + i / Math.max(1, pts.length - 1) * (W - pad.l - pad.r); }
+        function Y(v) { return H - pad.b - (v - min) / (max - min) * (H - pad.t - pad.b); }
+        var grid = '';
+        for (var g = 0; g <= 4; g++) {
+            var val = min + (max - min) * g / 4, y = Y(val);
+            grid += '<line x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + y + '" y2="' + y + '" class="grid"/><text x="' + (pad.l - 8) + '" y="' + (y + 3) + '" text-anchor="end" class="label">' + esc(indFormat(val, ind.format)) + '</text>';
+        }
+        var path = pts.map(function (p, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(p.y).toFixed(1); }).join(' ');
+        var dots = pts.map(function (p, i) { return '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.y).toFixed(1) + '" r="3" class="point' + (p.estimate ? ' estimate' : '') + '"><title>' + esc(p.x + ': ' + (p.display || indFormat(p.y, ind.format))) + '</title></circle>'; }).join('');
+        var marker = indicatorAt(ind, target), mi = marker ? pts.indexOf(marker) : -1;
+        var mark = mi >= 0 ? '<line x1="' + X(mi).toFixed(1) + '" x2="' + X(mi).toFixed(1) + '" y1="' + pad.t + '" y2="' + (H - pad.b) + '" class="marker"/><text x="' + (X(mi) + 4).toFixed(1) + '" y="' + (pad.t + 10) + '" class="marker-label">' + esc(marker.x) + '</text>' : '';
+        var labels = pts.map(function (p, i) { return '<text x="' + X(i).toFixed(1) + '" y="' + (H - pad.b + 15) + '" text-anchor="middle" class="label">' + esc(p.x) + '</text>'; }).join('');
+        return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="chart-svg" role="img" aria-label="' + esc(ind.label) + '">' + grid + '<line x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + (H - pad.b) + '" y2="' + (H - pad.b) + '" class="axis"/>' + '<line x1="' + pad.l + '" x2="' + pad.l + '" y1="' + pad.t + '" y2="' + (H - pad.b) + '" class="axis"/>' + '<path d="' + path + '" class="line"/>' + dots + mark + labels + '<text x="' + pad.l + '" y="12" class="axis-title">' + esc(ind.unit || '') + '</text></svg>';
+    }
+    function implicitMetrics(obj, target) {
+        var actors = facetActors(obj);
+        var code = facetCountryCode(obj);
+        var actions = code ? (state.data.actions || []).filter(function (a) { return a.country === code && ((a.facets || []).indexOf(PAGE_FACET) >= 0 || (a.facets || []).indexOf('joint') >= 0); }) : [];
+        var outputs = code ? (state.data.outputs || []).filter(function (o) { return o.country === code && ((o.facets || []).indexOf(PAGE_FACET) >= 0 || (o.facets || []).indexOf('joint') >= 0); }) : [];
+        var activeActors = actors.filter(function (a) {
+            if (!a.activeSpans || !a.activeSpans.length) return true;
+            return a.activeSpans.some(function (s) { return (s.from == null || s.from <= target) && (s.to == null || s.to >= target); });
+        }).length;
+        var institutes = null;
+        if (PAGE_FACET === 'technical' && state.data.institutes && code) {
+            institutes = state.data.institutes.filter(function (i) { return i.country === code; }).length;
+        }
+        var scientificInstitutions = actors.filter(function (a) {
+            var t = String((a.profile && a.profile.type) || a.kind || '').toLowerCase();
+            return /academy|university|laboratory|institute|research/.test(t);
+        }).length;
+        return [
+            { label: PAGE_FACET === 'technical' ? 'Research centres' : 'Scientific institutions', value: PAGE_FACET === 'technical' ? (institutes == null ? scientificInstitutions : institutes) : scientificInstitutions, note: PAGE_FACET === 'technical' ? 'CAS/CAEP institute directory' : 'institutions in this facet' },
+            { label: 'Actors', value: actors.length, note: 'mapped to this facet' },
+            { label: 'Active actors', value: activeActors, note: 'at ' + target },
+            { label: 'Actions', value: actions.length, note: 'technical/joint or scientific/joint' },
+            { label: 'Outputs', value: outputs.length, note: 'in this store' },
+            { label: 'Domains', value: (obj.profile.domains || []).length, note: 'declared by the facet' }
+        ];
+    }
+    function facetIndicatorBody(obj) {
+        var fd = facetData(obj);
+        var list = facetIndicatorList(obj);
+        if (!list.length) return '<p class="sec-desc">No indicators for this facet.</p>';
+        var years = [];
+        list.forEach(function (i) { indPoints(i).forEach(function (p) { var n = Number(p.x); if (isFinite(n) && years.indexOf(n) < 0) years.push(n); }); });
+        years.sort(function (a, b) { return b - a; });
+        if (state.indicatorYear == null || years.indexOf(Number(state.indicatorYear)) < 0) state.indicatorYear = years.length ? years[0] : null;
+        var target = state.indicatorYear;
+        var filter = state.indicatorFilter || 'all';
+        var filtered = list.filter(function (i) { return filter === 'all' || (filter === 'computed' ? !!i.computed : !i.computed); });
+        if (!state.indicatorSelected || !filtered.some(function (i) { return i.id === state.indicatorSelected; })) state.indicatorSelected = filtered.length ? filtered[0].id : null;
+        var selected = filtered.filter(function (i) { return i.id === state.indicatorSelected; })[0];
+        var yearOptions = years.slice(0, 24).map(function (y) { return '<option value="' + y + '"' + (Number(target) === y ? ' selected' : '') + '>' + y + '</option>'; }).join('');
+        var controls = '<div class="facet-ind-controls"><label for="indYear">Reference year</label><select id="indYear">' + (yearOptions || '<option value="">latest</option>') + '</select>' +
+            '<div class="ind-filter-group">' + [['all','All'],['stored','Stored'],['computed','Computed']].map(function (x) { return '<button type="button" class="ind-filter' + (filter === x[0] ? ' active' : '') + '" data-indf="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div></div>';
+        var kpis = list.map(function (i) {
+            var p = indicatorAt(i, target);
+            return '<button type="button" class="ind-kpi" data-ind="' + esc(i.id) + '"><span class="k">' + esc(i.label) + '</span><span class="v">' + esc(p ? (p.display || indFormat(p.y, i.format)) : '—') + '</span><span class="m">' + (p ? esc(p.x) : '') + '</span>' + indicatorSparkline(i, target) + '</button>';
+        }).join('');
+        var facetActs = facetActions(obj);
+        var facetActorsList = facetActors(obj);
+        function seriesForPeriods(countFn) {
+            var ps = obj.periods || [];
+            if (!ps.length) return [{ x: 2026, y: countFn(null) }];
+            return ps.map(function (p) { return { x: p.to, y: countFn(p) }; });
+        }
+        function actorActiveAt(p) {
+            return facetActorsList.filter(function (a) {
+                var spans = a.activeSpans || [];
+                if (!spans.length) return true;
+                if (!p) return spans.some(function (s) { return s.to == null || s.to >= 2026; });
+                return spans.some(function (s) { return (s.from == null || s.from <= p.to) && (s.to == null || s.to >= p.to); });
+            }).length;
+        }
+        function actionStartsIn(p) {
+            return facetActs.filter(function (a) {
+                if (!p) return true;
+                return a.from != null && a.from >= p.from && a.from <= p.to;
+            }).length;
+        }
+        var actorSeries = seriesForPeriods(actorActiveAt);
+        var actionSeries = seriesForPeriods(actionStartsIn);
+        var orgCounts = {}, guideCounts = {};
+        facetActs.forEach(function (a) {
+            if (a.organization && a.organization.type) orgCounts[a.organization.type] = (orgCounts[a.organization.type] || 0) + 1;
+            (a.guidance || []).forEach(function (g) { guideCounts[g.type] = (guideCounts[g.type] || 0) + 1; });
+        });
+        var guidanceText = Object.keys(guideCounts).sort().map(function (k) { return (actionGuidanceLabel({ guidance: [{ type: k }] }) || k) + ' ' + guideCounts[k]; }).join(' · ') || '—';
+        var organizationText = Object.keys(orgCounts).sort().map(function (k) { return (actionOrgLabel({ organization: { type: k } }) || k) + ' ' + orgCounts[k]; }).join(' · ') || '—';
+        var guidanceCard = '<div class="ind-kpi is-static"><span class="k">Action Guidance</span><span class="v">' + Object.keys(guideCounts).length + '</span><span class="m">guidance types</span><span class="m">' + esc(guidanceText) + '</span></div>';
+        var organizationCard = '<div class="ind-kpi is-static"><span class="k">Action Organization</span><span class="v">' + Object.keys(orgCounts).length + '</span><span class="m">organization types</span><span class="m">' + esc(organizationText) + '</span></div>';
+        var detail = '';
+        if (selected) {
+            var sp = indicatorAt(selected, target);
+            var src = indicatorSource(obj, selected);
+            detail = '<div class="facet-ind-detail"><div class="facet-ind-head"><div><div class="kicker">' + esc(selected.facet) + (selected.computed ? ' · computed' : '') + '</div><h3>' + esc(selected.label) + '</h3><p>' + esc(selected.note) + '</p></div><div class="facet-ind-value">' + esc(sp ? (sp.display || indFormat(sp.y, selected.format)) : '—') + '<small>' + (sp ? esc(sp.x) : '') + '</small></div></div>' + indicatorChartSvg(selected, target) +
+                (selected.computed ? '<p class="source-note"><b>Computed:</b> ' + esc(selected.computed.formula) + '</p>' : '') + (src ? '<p class="source-note">Source: <a href="' + esc(src.url) + '" target="_blank" rel="noopener">' + esc(src.label) + '</a></p>' : '') + '</div>';
+        }
+        var selectedTitle = selected ? actorTitleCase(selected.label) : 'Selected indicator';
+        var scopeGroups = domainGroups(obj);
+        var familyCount = scopeGroups.length;
+        var domainCount = scopeGroups.reduce(function (n, g) { return n + g.items.length; }, 0);
+        var scopeCard = '<div class="ind-kpi ind-kpi--scope is-static" title="Actors, technical families and technical domains">' +
+            '<span class="k">Actors · Families · Domains</span>' +
+            '<span class="scope-metric"><span>Actors</span><b>' + facetActorsList.length + '</b></span>' +
+            '<span class="scope-metric"><span>Technical families</span><b>' + familyCount + '</b></span>' +
+            '<span class="scope-metric"><span>Technical domains</span><b>' + domainCount + '</b></span>' +
+            indicatorSparkline({ points: actorSeries, format: { style: 'number', decimals: 0 } }, target) + '</div>';
+        var appendix = '<section class="ind-section ind-section--plain"><div class="ind-section-head"><h4>Appendix</h4></div>' +
+            '<p class="sec-desc" style="margin-bottom:.55rem">Definitions and reading notes for the indicators and action-composition cards.</p>' +
+            '<ul class="value-list">' +
+                '<li><b>OECD</b> — Organisation for Economic Co-operation and Development; source for R&amp;D intensity and researcher indicators.</li>' +
+                '<li><b>R&amp;D intensity</b> — gross domestic expenditure on R&amp;D as a share of GDP.</li>' +
+                '<li><b>Researchers per million</b> — researchers per million inhabitants.</li>' +
+                '<li><b>Publication share</b> — share of world scientific publications.</li>' +
+                '<li><b>Action composition</b> — the same action set read through guidance (what orients it) and organization (how it is arranged).</li>' +
+            '</ul></section>';
+        return '<div class="facet-indicators">' +
+            '<section class="ind-section"><div class="ind-section-head"><h4>Overview</h4><span>at ' + esc(target) + '</span></div>' + controls + '<div class="ind-kpis">' + scopeCard + kpis + guidanceCard + organizationCard + '</div></section>' +
+            (detail ? '<section class="ind-section"><div class="ind-section-head"><h4>' + esc(selectedTitle) + '</h4></div>' + detail + '</section>' : '') +
+            referencesBody(obj, state.detail, fd, facetIndicatorSources(obj)) +
+            appendix +
+        '</div>';
+    }
+    function bindFacetIndicatorControls() {
+        var sel = $('#indYear');
+        if (sel) sel.onchange = function () { state.indicatorYear = sel.value; renderDetail(); };
+        document.querySelectorAll('.facet-indicators .ind-filter').forEach(function (b) {
+            b.onclick = function () { state.indicatorFilter = b.dataset.indf; renderDetail(); };
+        });
+        document.querySelectorAll('.facet-indicators [data-ind]').forEach(function (el) {
+            el.onclick = function () { state.indicatorSelected = el.dataset.ind; renderDetail(); };
+            el.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); state.indicatorSelected = el.dataset.ind; renderDetail(); } };
+        });
+    }
+    function facetSectionHtml(title, body, extraClass) {
+        return '<section class="facet-section' + (extraClass ? ' ' + extraClass : '') + '"><div class="facet-section-head"><h3 class="facet-section-title">' + esc(title) + '</h3></div>' +
+            '<div class="facet-section-body">' + body + '</div></section>';
+    }
+    function facetIndicatorSources(obj) {
+        var ids = {};
+        (facetIndicatorList(obj) || []).forEach(function (ind) {
+            (ind.points || []).forEach(function (p) { if (p.source) ids[p.source] = 1; });
+        });
+        return (obj.sources || []).filter(function (s) { return ids[s.id]; });
     }
     function facetBodyForTab(obj, fd) {
         var p = obj.profile || {};
         var tab = state.detailTab || "profile";
         if (tab === "actors") {
-            return numCard(5, "Actor Set", actorTreemapHtml(obj, fd));
+            return facetSectionHtml("Actor", actorTreemapHtml(obj, fd));
+        }
+        if (tab === "actions") {
+            return facetSectionHtml("Guidance & Organization", facetActionsBody(obj));
         }
         if (tab === "domain") {
-            return numCard(6, "Technical Domain", domainCardsHtml(obj));
+            return facetSectionHtml("Technical Domain", domainCardsHtml(obj));
         }
         if (tab === "coverage") {
             return facetActionCoverageCardHtml(obj);
         }
         if (tab === "evidence") {
-            var m = fd.metrics || {};
-            var metrics = '<div class="metric-grid">' +
-                '<div class="metric"><div class="n">' + esc(m.actors || 0) + '</div><div class="l">Actors</div></div>' +
-                '<div class="metric"><div class="n">' + esc(m.domains || 0) + '</div><div class="l">Domains</div></div>' +
-                '<div class="metric"><div class="n">' + esc(m.stages || 0) + '</div><div class="l">Life-cycle stages</div></div>' +
-                '<div class="metric"><div class="n">' + esc(m.outputs || 0) + '</div><div class="l">Outputs</div></div></div>';
-            return numCard(8, "Indicator", metrics);
+            return facetIndicatorBody(obj);
         }
-        var identity = numCard(1, "Identity",
-            row("Region", p.region) + row("Aspect", p.aspect) + row("Scope", p.scope));
-        return identity + coordCardsHtml(p) + countryTimelineCardHtml(obj);
+        var identity = '<div class="scope-split">' +
+            facetSectionHtml("Scope", row("Region", p.region) + row("Aspect", p.aspect) + row("Scope", p.scope)) +
+            facetSectionHtml("Governance and Coordination", row("Governance", p.governance) + row("Coordination", p.coordination)) +
+        '</div>';
+        return identity + coordCardsHtml(p) + countryTimelineCardHtml(obj) + referencesBody(obj, state.detail, fd);
     }
 
     function headerHtml(obj, d, dd) {
@@ -1410,10 +1938,31 @@ body.teas-modal-open{overflow:hidden}
         if (p.founded) meta.push("<span><b>Established</b> " + esc(p.founded) + "</span>");
         if (p.ownership) meta.push("<span><b>Affiliation</b> " + esc(p.ownership) + "</span>");
         if (p["legal-form"]) meta.push("<span><b>Legal form</b> " + esc(p["legal-form"]) + "</span>");
-        return '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(obj.name) + '</div><div class="detail-type">' + esc(type) + '</div></div></div>' +
+        if (obj.status && obj.status !== "active") meta.push("<span><b>Status</b> " + esc(obj.status) + "</span>");
+        return '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(obj.name) + '</div><div class="detail-type">' + esc(type) + '</div></div>' + detailCloseButtonHtml() + '</div>' +
             '<div class="detail-meta">' + meta.join("") + '</div>' +
-            '<p class="detail-summary">' + esc(dd.summary) + '</p>' +
+            '<blockquote class="detail-summary">' + esc(dd.summary) + '</blockquote>' +
             '<div class="chips">' + (p.domains || []).slice(0, 7).map(function (x) { return '<span class="chip">' + esc(x) + '</span>'; }).join("") + '</div></div>';
+    }
+
+    function actorLineageBody(obj) {
+        var rels = (state.data.actorRelations || []).filter(function (r) { return r.sourceActor === obj.id || r.targetActor === obj.id; });
+        if (!rels.length) return numCard(2, "Lineage", '<p class="sec-desc">No actor-to-actor lineage is recorded for this actor.</p>');
+        function y(v) { return v == null ? '' : (v <= 0 ? Math.abs(v) + 1 + ' BCE' : String(v)); }
+        function kindLabel(k) {
+            return ({'succeeded-by':'succeeded by','merged-into':'merged into','split-from':'split from','parent-of':'parent of','renamed-to':'renamed to','spun-off-from':'spun off from','funded-by':'funded by','operated-by':'operated by','absorbed':'absorbed','predecessor-of':'predecessor of'})[k] || k;
+        }
+        var rows = rels.map(function (r) {
+            var outgoing = r.sourceActor === obj.id;
+            var otherId = outgoing ? r.targetActor : r.sourceActor;
+            var other = actorById(otherId);
+            var arrow = outgoing ? '→' : '←';
+            var period = y(r.from) + (r.to != null && r.to !== r.from ? '–' + y(r.to) : '');
+            var label = outgoing ? kindLabel(r.kind) : ({'succeeded-by':'succeeded','merged-into':'merged from','split-from':'split into','parent-of':'child','renamed-to':'renamed from','spun-off-from':'spun off','funded-by':'funds','operated-by':'operates','absorbed':'absorbed','predecessor-of':'succeeds'})[r.kind] || r.kind;
+            var link = other ? '<a href="#view=detail&type=actor&id=' + encodeURIComponent(otherId) + '" data-detail="actor" data-id="' + esc(otherId) + '">' + esc(other.name) + '</a>' : esc(otherId);
+            return '<tr><td>' + esc(label) + '</td><td>' + arrow + ' ' + link + '</td><td>' + esc(period) + '</td><td>' + esc(r.note || '') + '</td></tr>';
+        }).join('');
+        return numCard(2, "Lineage", '<div class="lineage-table-wrap"><table class="lineage-table"><thead><tr><th>Relation</th><th>Actor</th><th>Date</th><th>Note</th></tr></thead><tbody>' + rows + '</tbody></table></div>');
     }
 
     function bodyForTab(obj, d, dd) {
@@ -1422,13 +1971,13 @@ body.teas-modal-open{overflow:hidden}
         var p = obj.profile || {};
         var tab = state.detailTab || "profile";
         if (tab === "specialization") {
-            return numCard(2, "Technical Domain", miniTitle("Technical domain") + chips(p.domains));
+            return numCard(2, "Domain", miniTitle("Technical domain") + chips(p.domains));
         }
         if (tab === "action") {
             return activityCardHtml(obj);
         }
         if (tab === "ecosystem") {
-            return '<div class="num-card"><div class="num-head"><span class="num-badge">◦</span><span class="num-title">Ecosystem</span></div><div class="num-body">' +
+            return '<div class="num-card"><div class="num-head"><span class="num-title">Ecosystem</span></div><div class="num-body">' +
                 '<div style="display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:1rem;align-items:start"><div>' + ecoGroupsHtml(dd.eco) + '</div><div>' + ecoSvg(obj.name, dd.eco) + '</div></div></div></div>';
         }
         if (tab === "evidence") {
@@ -1440,25 +1989,26 @@ body.teas-modal-open{overflow:hidden}
             var chart = '<div style="margin:.4rem 0">' + miniTitle("R&D investment (illustrative)") + barChart(m["rd-investment"] || []) + '</div>';
             return numCard(6, "Indicator", metrics + chart);
         }
+        if (tab === "lineage") return actorLineageBody(obj);
         // profile
         var roles = dd.roles.length ? dd.roles : (p.role ? [p.role] : []);
         var identity = numCard(1, "Identity and Position",
             '<div class="identity-grid"><div>' +
                 row("Legal form", p["legal-form"]) + row("Ownership", p.ownership) + row("Location", p.country) + row("Founding year", p.founded) + row("Mission", p.mandate) +
             '</div><div class="role-panel"><h5>Technical Role(s)</h5>' + roles.map(function (r) { return '<div class="role-item"><span class="dot"></span>' + esc(r) + '</div>'; }).join("") + '</div></div>');
-        var activitySet = numCard(3, "Technical Element Production Activity Set", activityColumnsHtml(obj));
+        var activitySet = numCard(3, "Technical Element Production Activity Set", activityDiagramDivsHtml(obj, obj.activityLevels, state.activityBars) + activityAidsHtml('actor'));
         var output = numCard(4, "Technical Element Output",
             '<ul class="check-list">' + (p.outputs || []).map(function (x) { return '<li><span class="tick">✓</span>' + esc(x) + '</li>'; }).join("") + '</ul>');
         var operational = numCard(5, "Operational Configuration",
             '<div class="identity-grid"><div>' +
                 row("Temporal scope", (p["temporal-scope"] || []).join(" · ")) + row("Work scale", p.scale) + row("Financing model", (p.financing || []).join(" · ")) +
             '</div><div>' + row("Personnel", p.people) + row("Infrastructure", (p.infrastructure || []).join(" · ")) + '</div></div>');
-        return identity + activitySet + output + operational;
+        return identity + activitySet + output + operational + referencesBody(obj, d, dd);
     }
 
     function railHtml(obj, d, dd) {
         if (d.type === "facet") return "";
-        return '<div class="rail-card"><h4>Ecosystem Overview</h4>' + ecoSvg(obj.name, dd.eco) + '</div>' + activityRailHtml(obj) + timelineRailHtml(obj);
+        return '<div class="rail-card"><h4>Ecosystem Overview</h4>' + ecoSvg(obj.name, dd.eco) + '</div>' + timelineRailHtml(obj);
     }
 
     function exportDetail(obj) {
@@ -1474,18 +2024,20 @@ body.teas-modal-open{overflow:hidden}
         closeActivityModal();
         var d = state.detail;
         var obj = d ? item(d.type, d.id) : null;
-        if (!obj) { state.view = "library"; renderView(); return; }
+        if (!obj) { state.view = "facets"; renderView(); return; }
+        if (d.type === "action") { renderActionDetail(obj); return; }
         var dd = d.type === "facet" ? facetData(obj) : detailData(obj);
-        if (d.type === "facet" && ["specialization", "ecosystem", "action", "timeline", "related", "composition", "coordination"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
-        if (d.type === "actor" && ["actors", "domain", "timeline", "composition", "coverage", "coordination", "related"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
+        if (d.type === "facet" && ["specialization", "ecosystem", "action", "timeline", "related", "composition", "coordination", "lineage", "references"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
+        if (d.type === "actor" && ["actors", "domain", "timeline", "composition", "coverage", "coordination", "related", "references"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
         var facetActorCount = d.type === "facet" ? facetActors(obj).length : 0;
         var tabs = d.type === "facet"
-            ? [["profile", "Profile"], ["actors", "Actor Set"], ["domain", "Technical Domain"], ["coverage", "Action Coverage"], ["evidence", "Indicator"], ["references", "References"]]
-            : [["profile", "Profile"], ["specialization", "Technical Domain"], ["action", "Action"], ["ecosystem", "Ecosystem"], ["evidence", "Indicator"], ["references", "References"]];
+            ? [["profile", "Overview"], ["actors", "Actor"], ["actions", "Action"], ["coverage", "Activity"], ["domain", "Domain"], ["evidence", "Indicator"]]
+            : [["profile", "Overview"], ["specialization", "Domain"], ["action", "Action"], ["ecosystem", "Ecosystem"], ["lineage", "Lineage"], ["evidence", "Indicator"]];
         $("#detailTabs").innerHTML = tabs.map(function (t) { return '<button type="button" data-dtab="' + t[0] + '"' + (t[0] === state.detailTab ? ' class="active"' : "") + '>' + t[1] + '</button>'; }).join("");
-        $("#detailKind").textContent = d.type === "facet" ? "Facet" : "Actor";
         $("#detailHeader").innerHTML = headerHtml(obj, d, dd);
+        document.querySelectorAll("[data-detail-close]").forEach(function (b) { b.addEventListener("click", closeDetail); });
         $("#detailBody").innerHTML = bodyForTab(obj, d, dd);
+        if (d.type === "facet") { bindFacetIndicatorControls(); if (state.detailTab === "actors") bindActorSetControls(obj, dd); }
         var layout = document.querySelector(".detail-layout");
         if (layout) layout.classList.toggle("no-rail", d.type === "facet");
         $("#detailRail").innerHTML = railHtml(obj, d, dd);
@@ -1494,11 +2046,16 @@ body.teas-modal-open{overflow:hidden}
             b.classList.toggle("active", b.dataset.dtab === (state.detailTab || "profile"));
             b.onclick = function () { state.detailTab = b.dataset.dtab; renderDetail(); };
         });
-        document.querySelectorAll("#view-detail a[data-detail]").forEach(function (a) {
-            a.addEventListener("click", function (e) { e.preventDefault(); openDetail(a.dataset.detail, a.dataset.id); });
-        });
+        if (!(d.type === "facet" && state.detailTab === "actors")) {
+            document.querySelectorAll("#view-detail a[data-detail]").forEach(function (a) {
+                a.addEventListener("click", function (e) { e.preventDefault(); openDetail(a.dataset.detail, a.dataset.id); });
+            });
+        }
         document.querySelectorAll("#view-detail [data-activity-expand]").forEach(function (b) {
             b.addEventListener("click", function (e) { e.preventDefault(); openActivityModal(); });
+        });
+        document.querySelectorAll("#view-detail [data-activity-bars]").forEach(function (b) {
+            b.addEventListener("click", function (e) { e.preventDefault(); state.activityBars = !state.activityBars; renderDetail(); });
         });
         var refExport = document.querySelector("#detailBody .ref-export");
         if (refExport) refExport.onclick = function () { exportDetail(obj); };
@@ -1509,6 +2066,20 @@ body.teas-modal-open{overflow:hidden}
     function openProfile(type, id) {
         var obj = item(type, id); if (!obj) return;
         state.quick = { type: type, id: id };
+        if (type === "action") {
+            $("#drawerKind").textContent = "Action";
+            $("#drawerTitle").textContent = obj.label;
+            $("#drawerSub").textContent = (obj.country || "") + " · " + actionOrgLabel(obj);
+            $("#drawerBody").innerHTML = '<div class="drawer-card"><h4>Guidance</h4><p>' + esc(actionGuidanceLabel(obj)) + '</p></div>' +
+                '<div class="drawer-card"><h4>Organization</h4><p>' + esc(actionOrgLabel(obj)) + '</p></div>' +
+                '<div class="drawer-card"><h4>Operators</h4>' + actionOperatorsHtml(obj) + '</div>' +
+                '<div class="drawer-card"><h4>Period</h4><p>' + esc(actionPeriodLabel(obj)) + '</p></div>';
+            $("#drawerActions").innerHTML = '<button type="button" class="btn" id="drawerOpen">open full detail</button><button type="button" class="btn" id="drawerExport">export</button>';
+            $("#drawerOpen").onclick = function () { closeQuick(); openDetail(type, id); };
+            $("#drawerExport").onclick = function () { exportDetail(obj); };
+            $("#drawer").classList.add("open"); $("#drawerBackdrop").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false");
+            return;
+        }
         var p = obj.profile || {}, d = obj.detail || {};
         $("#drawerKind").textContent = type === "facet" ? "Facet" : "Actor";
         $("#drawerTitle").textContent = obj.name;
@@ -1551,8 +2122,10 @@ body.teas-modal-open{overflow:hidden}
     }
 
     function renderView() {
-        document.querySelectorAll(".view-tabs button").forEach(function (b) { b.classList.toggle("active", b.dataset.view === (state.view === "detail" ? "library" : state.view)); });
-        $("#view-library").hidden = state.view !== "library";
+        var active = state.view;
+        if (state.view === "detail" && state.detail) active = state.detail.type === "facet" ? "facets" : "actors";
+        document.querySelectorAll(".view-tabs button").forEach(function (b) { b.classList.toggle("active", b.dataset.view === active); });
+        $("#view-library").hidden = ["facets","actors"].indexOf(state.view) < 0;
         $("#view-compare").hidden = state.view !== "compare";
         $("#view-detail").hidden = state.view !== "detail";
         if (state.view === "compare") renderCompare();
@@ -1561,8 +2134,8 @@ body.teas-modal-open{overflow:hidden}
 
     function sync() {
         renderView(); renderLibrary();
-        var h = "#view=" + state.view;
-        if (state.view === "detail" && state.detail) h += "&type=" + state.detail.type + "&id=" + encodeURIComponent(state.detail.id);
+        var h = "#view=" + (state.view === "library" ? "facets" : state.view);
+        if (state.view === "detail" && state.detail) h += "&type=" + state.detail.type + "&id=" + encodeURIComponent(state.detail.id) + (state.detailTab && state.detailTab !== "profile" ? "&dtab=" + encodeURIComponent(state.detailTab) : "");
         if (state.view === "compare") h += "&mode=" + state.compareMode;
         if (state.selected.length) h += "&sel=" + state.selected.map(function (s) { return s.type + ":" + s.id; }).join(",");
         try { history.replaceState(null, "", h); } catch (e) {}
@@ -1574,16 +2147,17 @@ body.teas-modal-open{overflow:hidden}
         var parts = h.split("&"), dt = null, di = null, quick = null;
         parts.forEach(function (p) {
             var kv = p.split("=");
-            if (kv[0] === "view" && ["library", "compare", "detail"].indexOf(kv[1]) >= 0) state.view = kv[1];
+            if (kv[0] === "view" && ["library", "facets", "actors", "compare", "detail"].indexOf(kv[1]) >= 0) state.view = kv[1] === "library" || kv[1] === "actions" ? "facets" : kv[1];
             if (kv[0] === "mode") state.compareMode = kv[1] === "facet" ? "facet" : "actor";
             if (kv[0] === "type") dt = kv[1];
+            if (kv[0] === "dtab" && ["profile","actors","actions","coverage","domain","evidence","references","specialization","ecosystem","action","lineage"].indexOf(kv[1]) >= 0) state.detailTab = kv[1];
             if (kv[0] === "id") di = decodeURIComponent(kv[1] || "");
             if (kv[0] === "quick") quick = decodeURIComponent(kv[1] || "");
             if (kv[0] === "sel" && kv[1]) {
                 state.selected = kv[1].split(",").map(function (x) { var a = x.split(":"); return { type: a[0], id: a[1] }; }).filter(function (s) { return item(s.type, s.id); }).slice(0, MAX);
             }
         });
-        if (state.view === "detail" && dt && di && item(dt, di)) state.detail = { type: dt, id: di };
+        if (state.view === "detail" && dt && dt !== "action" && di && item(dt, di)) state.detail = { type: dt, id: di };
         state.selected = state.selected.filter(function (s) { return s.type === state.compareMode; });
         if (quick) {
             var q = quick.split(":");
@@ -1595,15 +2169,18 @@ body.teas-modal-open{overflow:hidden}
         b.addEventListener("click", function () { state.view = b.dataset.view; sync(); });
     });
     $("#libSearch").addEventListener("input", function () { state.page = 1; renderLibrary(); });
-    $("#libType").addEventListener("change", function () { state.page = 1; renderLibrary(); });
     var resizeTimer = null;
     window.addEventListener("resize", function () {
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function () {
-            if (state.data && state.view === "library") renderLibrary();
+            if (state.data && ["facets","actors"].indexOf(state.view) >= 0) renderLibrary();
         }, 150);
     });
-    $("#detailBack").addEventListener("click", function () { state.view = "library"; state.detail = null; sync(); });
+    function closeDetail() {
+        var t = state.detail ? state.detail.type : "facet";
+        state.view = (t === "facet" || t === "action") ? "facets" : "actors";
+        state.detail = null; sync();
+    }
     $("#clearSel").addEventListener("click", function () { state.selected = []; sync(); });
     $("#compareSearch").addEventListener("input", function () { renderComparePicker(state.compareMode); });
     $("#drawerClose").addEventListener("click", closeQuick);

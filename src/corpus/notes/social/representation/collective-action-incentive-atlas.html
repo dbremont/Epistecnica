@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas of Incentive Structure</title>
+<link rel="icon" href="/img/favicon.ico">
+<link rel="stylesheet" href="/shared/usearch.css">
+<link rel="stylesheet" href="/shared/chrome.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-void:#0b0e14; --bg-surface:#11151e; --bg-card:#161b26; --bg-elevated:#1d2330;
+  --text-primary:#f4f3f1; --text-secondary:#a8a5b0; --text-muted:#9290aa; --text-ghost:#82809a;
+  --accent-copper:#c9956c; --accent-sage:#7ba388; --accent-plum:#9b7eb0; --accent-rose:#c47d8a;
+  --accent-amber:#d4a857; --accent-steel:#6b8caa; --accent-gold:#c9956c; --accent-cyan:#4dd4c4;
+  --border-subtle:rgba(255,255,255,0.05); --border-medium:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.12);
+  --card-bg:rgba(22,27,38,0.72); --nav-bg:rgba(11,14,20,0.85);
+  --font-display:'Cormorant Garamond',serif; --font-body:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace;
+  --radius-sm:5px; --radius-md:8px; --radius-lg:12px;
+}
+html[data-theme="light"]{
+  --bg-void:#f5f2ea; --bg-surface:#efe9dc; --bg-card:#fffdf8; --bg-elevated:#ffffff;
+  --text-primary:#1a1d24; --text-secondary:#4a4f5e; --text-muted:#7a7f8e; --text-ghost:#9aa0ae;
+  --accent-copper:#9a7b3f; --accent-sage:#4e7a5e; --accent-plum:#7a5f8c; --accent-rose:#a55a68;
+  --accent-amber:#9a742f; --accent-steel:#4e6e8c; --accent-gold:#9a7b3f; --accent-cyan:#0e7c72;
+  --border-subtle:rgba(20,22,30,0.10); --border-medium:rgba(20,22,30,0.14); --border-strong:rgba(20,22,30,0.22);
+  --card-bg:rgba(255,253,248,0.72); --nav-bg:rgba(245,242,234,0.85);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--bg-void);color:var(--text-primary);font-family:var(--font-body);line-height:1.55;transition:opacity .18s ease;display:flex;flex-direction:column;min-height:100vh}
+html.theme-fading body{opacity:0}
+main.wrap{flex:1;width:100%;max-width:1280px;margin:0 auto;padding:1.6rem 2rem 3rem}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent-cyan);outline-offset:2px}
+.view-tabs{display:flex;gap:.5rem;border-bottom:1px solid var(--border-subtle);margin-bottom:1.2rem;flex-wrap:wrap}
+.view-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:.6rem .2rem .55rem;margin-right:1.2rem;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);cursor:pointer}
+.view-tabs button.active{color:var(--accent-gold);border-bottom-color:var(--accent-gold)}
+.sec-desc{color:var(--text-muted);font-size:.8rem;margin-bottom:1rem;max-width:88ch}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:0 0 1.1rem;padding-top:1rem;border-top:1px solid var(--border-medium)}
+.toolbar input[type=search]{flex:1;min-width:220px;background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.45rem .6rem;font-family:var(--font-body);font-size:.8rem}
+.toolbar select{background:var(--bg-surface);color:var(--text-primary);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.45rem .5rem;font-size:.76rem}
+.toolbar .hint{font-family:var(--font-mono);font-size:.56rem;color:var(--text-muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:.9rem}
+.card{position:relative;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.9rem 1rem;display:flex;flex-direction:column;gap:.5rem;cursor:pointer;transition:border-color .14s ease,transform .14s ease}
+.card:hover{border-color:var(--border-strong);transform:translateY(-1px)}
+.card h3{font-family:var(--font-display);font-weight:400;font-size:1.2rem;line-height:1.15}
+.card .desc{color:var(--text-secondary);font-size:.78rem;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:.28rem}
+.chip{display:inline-block;font-family:var(--font-mono);font-size:.53rem;letter-spacing:.05em;padding:.14rem .45rem;border:1px solid var(--border-medium);border-radius:999px;color:var(--text-secondary)}
+.chip.gold{border-color:var(--accent-gold);color:var(--accent-gold)}
+.chip.rose{border-color:var(--accent-rose);color:var(--accent-rose)}
+.chip.sage{border-color:var(--accent-sage);color:var(--accent-sage)}
+.chip.cyan{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.btn{background:var(--bg-elevated);border:1px solid var(--border-medium);border-radius:var(--radius-sm);padding:.28rem .55rem;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.btn:hover{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.grouphead{margin:1.2rem 0 .55rem}
+.grouphead h2{font-family:var(--font-display);font-weight:400;font-size:1.35rem;line-height:1.2}
+.grouphead p{font-size:.78rem;color:var(--text-muted);line-height:1.5;max-width:88ch}
+.detail-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.8rem}
+.detail-header{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:1rem 1.1rem;margin-bottom:.9rem}
+.detail-name{font-family:var(--font-display);font-weight:300;font-size:2rem;line-height:1.1}
+.detail-meta{font-family:var(--font-mono);font-size:.6rem;color:var(--text-muted);margin-top:.25rem}
+.detail-summary{color:var(--text-secondary);font-size:.88rem;line-height:1.6;max-width:82ch;margin-top:.6rem}
+.detail-group{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.8rem .95rem;margin-bottom:.8rem}
+.detail-group h3{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);margin-bottom:.45rem}
+.detail-group p{font-size:.8rem;color:var(--text-secondary);line-height:1.6}
+.detail-group ul{list-style:none}
+.detail-group li{font-size:.8rem;color:var(--text-secondary);padding:.15rem 0 .15rem .9rem;position:relative}
+.detail-group li::before{content:"";position:absolute;left:.15rem;top:.62rem;width:.3rem;height:.3rem;border-radius:50%;background:var(--text-ghost)}
+.linkrow{display:flex;justify-content:space-between;gap:.8rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:.4rem .55rem;font-size:.76rem;color:var(--text-secondary)}
+.linkrow:hover{border-color:var(--border-strong)}
+.linkrow .path{font-family:var(--font-mono);font-size:.54rem;color:var(--text-ghost)}
+.chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;align-items:start}
+.band{border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.8rem .85rem;min-height:120px}
+.band h4{font-family:var(--font-mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-copper);margin-bottom:.5rem}
+.band ul{list-style:none}
+.band li{font-size:.78rem;color:var(--text-secondary);padding:.15rem 0 .15rem .8rem;position:relative}
+.band li::before{content:"▸";position:absolute;left:0;color:var(--text-ghost)}
+.band .bandsub{font-family:var(--font-mono);font-size:.56rem;color:var(--text-muted);margin-top:.5rem}
+.band a.bandlink{display:block;padding:.28rem 0;border-bottom:1px solid var(--border-subtle);font-size:.78rem;color:var(--text-secondary)}
+.band a.bandlink:hover{color:var(--accent-cyan)}
+table.cmp{width:100%;border-collapse:collapse;font-size:.74rem}
+table.cmp th,table.cmp td{border-bottom:1px solid var(--border-subtle);padding:.5rem;text-align:left;vertical-align:top}
+table.cmp th{font-family:var(--font-mono);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);font-weight:400}
+table.cmp td{color:var(--text-secondary);line-height:1.45}
+table.cmp td.name{color:var(--text-primary);white-space:nowrap}
+.symrow{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:var(--card-bg);padding:.65rem .75rem;margin-bottom:.45rem}
+.symrow .sym{font-size:.8rem;color:var(--text-secondary);line-height:1.45}
+.symrow .aps{display:flex;flex-wrap:wrap;gap:.25rem;justify-content:flex-end;max-width:55%}
+.empty-state{border:1px dashed var(--border-medium);border-radius:var(--radius-md);padding:2.2rem 1rem;text-align:center;color:var(--text-muted);font-size:.82rem}
+.empty-state b{display:block;font-family:var(--font-display);font-size:1.3rem;color:var(--text-secondary);font-weight:400;margin-bottom:.3rem}
+.err{color:var(--accent-rose);font-family:var(--font-mono);font-size:.78rem;padding:1rem 0}
+@media(max-width:1000px){.chain{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){main.wrap{padding:1.2rem 1.2rem 2.5rem}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search the corpus…  ( / · Esc )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="masthead">
+  <nav class="crumbs">
+    <a href="/explorer.html">corpus</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/social">social</a><span class="sep">/</span>
+    <a href="/explorer.html?view=browse&amp;dir=notes/social/representation">representation</a><span class="sep">/</span>
+    <span class="here">Atlas of Incentive Structure</span>
+  </nav>
+  <h1 class="note-title">Atlas of Incentive Structure</h1>
+  <p class="subtitle">A lens over the problem × instrument atlas: for each policy problem × mechanism pair, the chain <strong>Policy → Mechanism(s) → Expected outcome(s) → Incentive system</strong>, read as the structure that decides who acts, what is measured, who is paid and who monitors.</p>
+  <p class="subtitle subtitle-note">An incentive structure is not a list of instruments. It is the arrangement that the instruments install: the actors it rewards, the actions it measures, the payoffs it creates, the information it depends on and the body that enforces it. Read it beside the <a href="collective-action-atlas.html">problem × instrument atlas</a>, the <a href="collective-action-antipatterns.html">pathology and antipattern atlas</a> and the <a href="collective-action-instruments.html">instrument library</a>.</p>
+</div>
+
+<main class="wrap">
+  <div class="view-tabs" role="tablist">
+    <button type="button" data-view="structures" class="active">Structures</button>
+    <button type="button" data-view="chain">Chain</button>
+    <button type="button" data-view="compare">Compare</button>
+    <button type="button" data-view="diagnose">Diagnose</button>
+  </div>
+
+  <section id="view-structures">
+    <p class="sec-desc">One card per problem × mechanism pair that carries an incentive structure. Search by problem, mechanism, expected outcome or risk, and filter by policy domain.</p>
+    <div class="toolbar">
+      <input type="search" id="structSearch" placeholder="Search structures…" autocomplete="off">
+      <select id="domainFilter" aria-label="Filter by policy domain"><option value="">All policy domains</option></select>
+      <span class="hint" id="structCount"></span>
+    </div>
+    <div id="structGrid"></div>
+  </section>
+
+  <section id="view-detail" hidden>
+    <div class="detail-head">
+      <button type="button" class="btn" id="detailBack">← structures</button>
+      <span class="chip gold" id="detailDomain"></span>
+    </div>
+    <div id="detailBody"></div>
+  </section>
+
+  <section id="view-chain" hidden>
+    <p class="sec-desc">The chain for one pair. Policy is the binding problem; the mechanism is the instrument the atlas pairs with it; the expected outcomes are what should change; the incentive system is the arrangement those mechanisms install.</p>
+    <div class="toolbar">
+      <select id="chainPick" aria-label="Pick a structure"></select>
+    </div>
+    <div class="chain" id="chainBody"></div>
+  </section>
+
+  <section id="view-compare" hidden>
+    <p class="sec-desc">Structures side by side. The columns are the five dimensions of the incentive system; the last is the pathology the structure risks.</p>
+    <div style="overflow-x:auto"><table class="cmp" id="cmpTable"></table></div>
+  </section>
+
+  <section id="view-diagnose" hidden>
+    <p class="sec-desc">Start from the pathology. Pick a risk and read the structures that tend to produce it, then open the structure and the pathology entry.</p>
+    <div class="toolbar">
+      <input type="search" id="diagSearch" placeholder="Search pathologies or structures…" autocomplete="off">
+      <span class="hint" id="diagCount"></span>
+    </div>
+    <div id="diagBody"></div>
+  </section>
+
+  <div id="error" hidden class="err"></div>
+</main>
+
+<footer class="tfr-foot">
+  <span>Epistecnica · Atlas of Incentive Structure</span>
+  <nav>
+    <a href="/explorer.html">Catalog</a><span class="sep">·</span>
+    <a href="collective-action-atlas.html">Problem × Instrument</a><span class="sep">·</span>
+    <a href="collective-action-instruments.html">Instruments</a><span class="sep">·</span>
+    <a href="collective-action-antipatterns.html">Pathology &amp; Antipattern</a><span class="sep">·</span>
+    <a href="failure-atlas.html">Failures</a><span class="sep">·</span>
+    <a href="collective-action-atlas.json">Data</a>
+  </nav>
+</footer>
+
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+<script src="/shared/chrome.js"></script>
+<script>
+
+(function () {
+  "use strict";
+  var S = {
+    atlas: null, ap: null, pairs: [], structures: [], byKey: {}, byId: {}, instById: {}, pathNames: {},
+    q: "", domain: "", view: "structures", detailKey: null, chainKey: null, diagQ: ""
+  };
+
+  function $(s) { return document.querySelector(s); }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function setHash(h) { if (location.search !== h) history.replaceState(null, "", h); }
+  function domainOf(p) { return p.policyDomain || "—"; }
+  function keyOf(problemId, instrumentId) { return String(problemId) + "-" + String(instrumentId); }
+  function pairLabel(x) { return x.problem.name + " × " + x.instrument.name; }
+  function outcomesOf(x) { return x.rel.expectedOutcomes || (x.rel.outcome ? [x.rel.outcome] : []); }
+  function pathOf(p) {
+    var out = [], cur = p;
+    while (cur) { out.unshift(cur.name); cur = cur.parent != null ? S.byId[String(cur.parent)] : null; }
+    return out.join(" › ");
+  }
+  function pairHref(x, view) { return "?view=" + view + "&p=" + esc(x.problem.id) + "&i=" + esc(x.instrument.id); }
+
+  function renderTabs() {
+    var tabs = document.querySelectorAll(".view-tabs button");
+    var active = S.view === "detail" ? "structures" : S.view;
+    for (var i = 0; i < tabs.length; i++) tabs[i].classList.toggle("active", tabs[i].getAttribute("data-view") === active);
+  }
+  function render() {
+    $("#view-structures").hidden = S.view !== "structures";
+    $("#view-detail").hidden = S.view !== "detail";
+    $("#view-chain").hidden = S.view !== "chain";
+    $("#view-compare").hidden = S.view !== "compare";
+    $("#view-diagnose").hidden = S.view !== "diagnose";
+    renderTabs();
+    if (S.view === "structures") renderStructures();
+    else if (S.view === "detail") renderDetail();
+    else if (S.view === "chain") renderChain();
+    else if (S.view === "compare") renderCompare();
+    else renderDiagnose();
+  }
+
+  function matches(x, q) {
+    if (!q) return true;
+    var st = x.rel.incentiveStructure || {};
+    var hay = [x.problem.name, x.problem.statement, domainOf(x.problem), x.instrument.name, x.instrument.description]
+      .concat(x.rel.expectedOutcomes || [], st.actors || [], st.actions || [], st.payoffs || [], st.information || [], st.enforcement || [], st.distortions || []);
+    return hay.join(" ").toLowerCase().indexOf(q) >= 0;
+  }
+  function filtered() {
+    var q = S.q.toLowerCase();
+    return S.structures.filter(function (x) {
+      if (S.domain && domainOf(x.problem) !== S.domain) return false;
+      return matches(x, q);
+    });
+  }
+  function card(x) {
+    var st = x.rel.incentiveStructure || {};
+    return '<article class="card" data-key="' + esc(x.key) + '" tabindex="0" role="button">' +
+      '<div class="chips"><span class="chip gold">' + esc(domainOf(x.problem)) + '</span><span class="chip">' + esc(x.instrument.name) + '</span></div>' +
+      '<h3>' + esc(x.problem.name) + '</h3>' +
+      '<p class="desc">' + esc(x.problem.statement || "") + '</p>' +
+      '<div class="chips">' + (st.actors || []).slice(0, 3).map(function (a) { return '<span class="chip">' + esc(a) + '</span>'; }).join("") + '</div>' +
+      '<div class="chips">' + (st.distortions || []).map(function (d) { return '<span class="chip rose">' + esc(S.pathNames[d] || d) + '</span>'; }).join("") + '</div>' +
+      '</article>';
+  }
+  function bindCards(root) {
+    Array.prototype.forEach.call(root.querySelectorAll(".card"), function (c) {
+      function open() { var x = S.byKey[c.getAttribute("data-key")]; S.detailKey = x.key; S.view = "detail"; setHash(pairHref(x, "detail")); render(); }
+      c.addEventListener("click", open);
+      c.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    });
+  }
+  function renderStructures() {
+    var list = filtered();
+    $("#structCount").textContent = list.length + " of " + S.structures.length + " structures";
+    var domains = {};
+    S.structures.forEach(function (x) { domains[domainOf(x.problem)] = true; });
+    var sel = $("#domainFilter");
+    var cur = S.domain;
+    sel.innerHTML = '<option value="">All policy domains</option>' + Object.keys(domains).sort().map(function (d) {
+      return '<option value="' + esc(d) + '">' + esc(d) + "</option>";
+    }).join("");
+    sel.value = cur;
+    var body = $("#structGrid");
+    if (!list.length) { body.innerHTML = '<div class="empty-state"><b>No matches</b>Clear the filters.</div>'; return; }
+    body.innerHTML = '<div class="grid">' + list.map(card).join("") + '</div>';
+    bindCards(body);
+  }
+
+  function dimensionBlock(label, items) {
+    if (!items || !items.length) return "";
+    return '<div class="detail-group"><h3>' + esc(label) + '</h3><ul>' + items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div>';
+  }
+  function renderDetail() {
+    var x = S.byKey[String(S.detailKey)];
+    if (!x) { S.view = "structures"; render(); return; }
+    var st = x.rel.incentiveStructure || {};
+    $("#detailDomain").textContent = domainOf(x.problem);
+    var html = '<div class="detail-header"><div class="detail-name">' + esc(x.problem.name) + '</div>' +
+      '<div class="detail-meta">Policy problem × mechanism · ' + esc(x.instrument.name) + " · " + esc(pathOf(x.problem)) + '</div>' +
+      '<p class="detail-summary">' + esc(x.problem.statement || "") + '</p></div>';
+    html += '<div class="detail-group"><h3>Mechanism</h3><p>' + esc(x.instrument.description || "") + '</p>' +
+      (x.instrument.mechanism ? '<p style="margin-top:.4rem"><strong>How it works.</strong> ' + esc(x.instrument.mechanism) + '</p>' : "") + '</div>';
+    html += dimensionBlock("Expected outcome(s)", outcomesOf(x));
+    html += dimensionBlock("Actors incentivised", st.actors);
+    html += dimensionBlock("Actions measured", st.actions);
+    html += dimensionBlock("Payoffs", st.payoffs);
+    html += dimensionBlock("Information", st.information);
+    html += dimensionBlock("Enforcement", st.enforcement);
+    if ((st.distortions || []).length) {
+      html += '<div class="detail-group"><h3>Distortions it risks</h3><div class="chips">' + st.distortions.map(function (d) {
+        return '<a class="chip rose" href="collective-action-antipatterns.html#pathology/' + esc(d) + '">' + esc(S.pathNames[d] || d) + '</a>';
+      }).join("") + '</div></div>';
+    }
+    html += '<div class="detail-group"><h3>Atlas</h3>' +
+      '<a class="linkrow" href="collective-action-atlas.html?v=' + esc(x.problem.id) + "&i=" + esc(x.instrument.id) + '&sel=1&side=instrument"><span>Open the pair in the problem × instrument atlas</span><span class="path">#' + esc(x.problem.id) + " / #" + esc(x.instrument.id) + '</span></a></div>';
+    $("#detailBody").innerHTML = html;
+  }
+
+  function renderChain() {
+    var x = S.byKey[String(S.chainKey)] || S.structures[0];
+    if (!x) { $("#chainBody").innerHTML = '<div class="empty-state"><b>No structures</b></div>'; return; }
+    var sel = $("#chainPick");
+    if (sel.options.length !== S.structures.length) {
+      sel.innerHTML = S.structures.map(function (y) { return '<option value="' + esc(y.key) + '">' + esc(pairLabel(y)) + "</option>"; }).join("");
+    }
+    sel.value = x.key;
+    var st = x.rel.incentiveStructure || {};
+    var html = "";
+    html += '<div class="band"><h4>Policy</h4><div style="font-family:var(--font-display);font-size:1.2rem;line-height:1.2">' + esc(x.problem.name) + '</div>' +
+      '<p style="font-size:.76rem;color:var(--text-secondary);margin-top:.5rem">' + esc(x.problem.statement || "") + '</p>' +
+      '<div class="bandsub">' + esc(domainOf(x.problem)) + '</div></div>';
+    html += '<div class="band"><h4>Mechanism</h4><div style="font-family:var(--font-display);font-size:1.1rem;line-height:1.2">' + esc(x.instrument.name) + '</div>' +
+      '<p style="font-size:.74rem;color:var(--text-secondary);margin-top:.5rem">' + esc(x.instrument.description || "") + '</p>' +
+      '<div class="bandsub"><a href="collective-action-atlas.html?v=' + esc(x.problem.id) + "&i=" + esc(x.instrument.id) + '&sel=1&side=instrument">Open in the atlas</a></div></div>';
+    html += '<div class="band"><h4>Expected outcome(s)</h4><ul>' + outcomesOf(x).map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + '</ul></div>';
+    html += '<div class="band"><h4>Incentive system</h4>' +
+      [[ "Actors", st.actors ], [ "Measured", st.actions ], [ "Payoffs", st.payoffs ], [ "Information", st.information ], [ "Enforcement", st.enforcement ]].map(function (row) {
+        if (!row[1] || !row[1].length) return "";
+        return '<div class="bandsub">' + esc(row[0]) + '</div><ul>' + row[1].map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + '</ul>';
+      }).join("") + '</div>';
+    $("#chainBody").innerHTML = html;
+  }
+
+  function renderCompare() {
+    var rows = S.structures.map(function (x) {
+      var st = x.rel.incentiveStructure || {};
+      return '<tr><td class="name"><a href="' + pairHref(x, "detail") + '">' + esc(x.problem.name) + '</a><div style="font-size:.62rem;color:var(--text-muted)">' + esc(x.instrument.name) + '</div></td>' +
+        '<td>' + esc((st.actors || []).join(" · ")) + '</td>' +
+        '<td>' + esc((st.actions || []).join(" · ")) + '</td>' +
+        '<td>' + esc((st.payoffs || []).join(" · ")) + '</td>' +
+        '<td>' + esc((st.information || []).join(" · ")) + '</td>' +
+        '<td>' + esc((st.enforcement || []).join(" · ")) + '</td>' +
+        '<td>' + (st.distortions || []).map(function (d) { return esc(S.pathNames[d] || d); }).join(" · ") + '</td></tr>';
+    }).join("");
+    $("#cmpTable").innerHTML = '<thead><tr><th>Policy × mechanism</th><th>Actors</th><th>Measured</th><th>Payoffs</th><th>Information</th><th>Enforcement</th><th>Risks</th></tr></thead><tbody>' + rows + '</tbody>';
+  }
+
+  function renderDiagnose() {
+    var q = S.diagQ.toLowerCase();
+    var byPath = {};
+    S.structures.forEach(function (x) {
+      var st = x.rel.incentiveStructure || {};
+      (st.distortions || []).forEach(function (d) { (byPath[d] = byPath[d] || []).push(x); });
+    });
+    var keys = Object.keys(byPath).sort();
+    if (q) keys = keys.filter(function (k) {
+      return (S.pathNames[k] || k).toLowerCase().indexOf(q) >= 0 || byPath[k].some(function (x) { return pairLabel(x).toLowerCase().indexOf(q) >= 0; });
+    });
+    $("#diagCount").textContent = keys.length + " patholog(ies)";
+    var body = $("#diagBody");
+    if (!keys.length) { body.innerHTML = '<div class="empty-state"><b>No matches</b>Try another phrase.</div>'; return; }
+    body.innerHTML = keys.map(function (k) {
+      var list = byPath[k].filter(function (x) { return !q || (S.pathNames[k] || k).toLowerCase().indexOf(q) >= 0 || pairLabel(x).toLowerCase().indexOf(q) >= 0; });
+      return '<div class="symrow"><div class="sym"><a class="chip rose" href="collective-action-antipatterns.html#pathology/' + esc(k) + '">' + esc(S.pathNames[k] || k) + '</a></div><div class="aps">' +
+        list.map(function (x) { return '<a class="chip" href="' + pairHref(x, "detail") + '">' + esc(pairLabel(x)) + '</a>'; }).join("") + '</div></div>';
+    }).join("");
+  }
+
+  function applyQuery() {
+    var q = new URLSearchParams(location.search);
+    var view = q.get("view");
+    if (view === "chain" || view === "compare" || view === "diagnose" || view === "structures" || view === "detail") S.view = view;
+    var pid = q.get("p"), iid = q.get("i");
+    if (pid && iid) {
+      var key = keyOf(pid, iid);
+      if (S.byKey[key]) { S.detailKey = key; S.chainKey = key; if (!view) S.view = "detail"; }
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".view-tabs button"), function (b) {
+    b.addEventListener("click", function () {
+      S.view = b.getAttribute("data-view"); S.detailKey = null;
+      setHash("?view=" + S.view); render();
+    });
+  });
+  $("#structSearch").addEventListener("input", function (e) { S.q = e.target.value; renderStructures(); });
+  $("#domainFilter").addEventListener("change", function (e) { S.domain = e.target.value; renderStructures(); });
+  $("#chainPick").addEventListener("change", function (e) {
+    var x = S.byKey[e.target.value];
+    S.chainKey = e.target.value;
+    if (x) setHash(pairHref(x, "chain"));
+    renderChain();
+  });
+  $("#diagSearch").addEventListener("input", function (e) { S.diagQ = e.target.value; renderDiagnose(); });
+  $("#detailBack").addEventListener("click", function () { S.view = "structures"; S.detailKey = null; setHash("?view=structures"); render(); });
+
+  Promise.all([
+    fetch("collective-action-atlas.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("atlas HTTP " + r.status); return r.json(); }),
+    fetch("collective-action-antipatterns.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("antipatterns HTTP " + r.status); return r.json(); })
+  ]).then(function (data) {
+    S.atlas = data[0]; S.ap = data[1];
+    (S.atlas.problems || []).forEach(function (p) { S.byId[String(p.id)] = p; });
+    (S.atlas.instruments || []).forEach(function (i) { S.instById[String(i.id)] = i; });
+    (S.ap.pathologies || []).forEach(function (p) { S.pathNames[p.id] = p.name; });
+
+    var grouped = {};
+    (S.atlas.relationships || []).forEach(function (r) {
+      var key = keyOf(r.problem, r.instrument);
+      (grouped[key] = grouped[key] || []).push(r);
+    });
+    S.pairs = Object.keys(grouped).map(function (key) {
+      var rels = grouped[key];
+      var rel = rels.filter(function (r) { return r.incentiveStructure; })[0] || rels.slice().sort(function (a, b) { return (b.strength || 0) - (a.strength || 0); })[0];
+      return { key: key, problem: S.byId[String(rel.problem)], instrument: S.instById[String(rel.instrument)], rel: rel, rels: rels };
+    }).filter(function (x) { return x.problem && x.instrument; });
+    S.structures = S.pairs.filter(function (x) { return x.rel.incentiveStructure; }).sort(function (a, b) { return pairLabel(a).localeCompare(pairLabel(b)); });
+    S.structures.forEach(function (x) { S.byKey[x.key] = x; });
+    applyQuery();
+    render();
+  }).catch(function (err) {
+    var el = $("#error"); el.hidden = false; el.textContent = "Failed to load the incentive atlas: " + err.message;
+  });
+})();
+
+</script>
+<script src="../../../../glossarium/js/glossarium-lookup.js" data-glossarium="../../../../glossarium/data/index.json" defer></script>
+</body>
+</html>

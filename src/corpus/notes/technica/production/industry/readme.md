@@ -50,7 +50,7 @@ tags: [note, production]
 
 ## References
 
-- [Product Taxonomy](/view.html?p=notes/epistemica/singular/industry/data/nomenclature.md)
+- [Product Taxonomy](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md)
 - [Light industry](https://en.wikipedia.org/wiki/Light_industry)
 - [Heavy Industry](https://en.wikipedia.org/wiki/Heavy_industry)
 - Gordon, Andrew. The evolution of labor relations in Japan: Heavy industry, 1853-1955. No. 117. Harvard Univ Asia Center, 1985.

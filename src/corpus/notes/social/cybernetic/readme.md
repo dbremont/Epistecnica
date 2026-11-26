@@ -23,8 +23,8 @@ The cybernetic world is not a place in the corpus; it is a reading that cuts acr
 | **The action** | [Action shelf](/explorer.html?dir=notes/social/dynamic/action) | Delegated and autonomous action, oversight and intervention |
 | **The relation** | [Trust](/view.html?p=notes/social/synontic/trust.md) | The human–machine coupling that makes delegation work |
 | **The norm** | [Normative shelf](/explorer.html?dir=notes/social/normative) | Liability, accountability and the rules of the delegated act |
-| **The policy** | [Computation Policy](/view.html?p=notes/social/collective/governance/action/problem/computation/computation-policy.md) | The public stake in the substrate the systems run on |
-| **The technique** | [Control System](/view.html?p=notes/technica/cybernetics/control-system.md) · [Active Inference System](/view.html?p=notes/technica/cybernetics/ais.md) | The loop as engineering |
+| **The policy** | [Computation Policy](/view.html?p=notes/social/collective/governance/domain/computation/computation-policy.md) | The public stake in the substrate the systems run on |
+| **The technique** | [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) · [Active Inference System](/view.html?p=notes/epistemica/adaptative/ais.md) | The loop as engineering |
 
 ## How to read it
 
@@ -45,6 +45,12 @@ Only where delegation and control explain the configuration. A machine that tran
 ### What is new about it?
 
 The scale and autonomy of the delegation, not the existence of control. Thermostats, autopilots and trading rules are old; what is new is the number of decisions delegated to systems that select their own subgoals, and the accountability gap that follows.
+
+The contemporary labour-market debate is one statement of that gap: [Cai Fang's argument](https://www.eastisread.com/p/cai-fang-agi-is-inevitable-economic) that AGI is inevitable but the “economic singularity” it could produce is not.
+
+## Reading
+
+- JIA, Y., & ZHU, Y. (2026, November 24). *Cai Fang: AGI is inevitable; economic crisis is not* [Translation of Cai Fang, “Preventing an AI-induced ‘economic singularity’”, *Beijing Daily*, 2 November 2026]. The East is Read. [Article](https://www.eastisread.com/p/cai-fang-agi-is-inevitable-economic) — AGI is treated as inevitable; the economic singularity is not. The policy argument moves from AI mastery to human–machine complementarity to well-rounded human development, and asks for institutions that share the productivity gains. Read it as the labour-side statement of the delegation problem: the loop is set, the consequence is borne by workers, and the accountability is the design question.
 
 ## References
 

@@ -12,7 +12,110 @@ e trading activities and improving logistics infrastructure​
 
 **National Research Foundation (NRF)** - Singapore: NRF coordinates research and development activities in Singapore, including funding for research projects.
 
-## National Innovation System (NIS)
+## Overview
+
+**What is this collective?** The profile records Singapore as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Singapore | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 10 elements — Temasek Holdings, Singapore Airlines (SIA), DBS Group, Singtel, CapitaLand, and 5 more. The table sets out each with its type and description. Here's the updated table of notable government-owned companies in Singapore, now including their foundation dates:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Temasek Holdings | Firm | Description: A global investment company owning financial services, telecoms, media, technology, real estate, transportation, industrials, and more assets.; Foundation Date: 1974 |
+| Singapore Airlines (SIA) | Firm | Description: The flag carrier airline of Singapore, known for its high service quality.; Foundation Date: 1972 |
+| DBS Group | Firm | Description: One of the largest financial services groups in Asia, engaged in banking services.; Foundation Date: 1968 |
+| Singtel | Firm | Description: A major telecommunications group providing ISP, IPTV, mobile phone, and fixed line telephony services.; Foundation Date: 1992 |
+| CapitaLand | Firm | Description: One of Asia’s largest real estate companies, involved in real estate development, investment, and management.; Foundation Date: 2000 |
+| Keppel Corporation | Firm | Description: A conglomerate with businesses in offshore & marine, property, infrastructure, and investments.; Foundation Date: 1968 |
+| Singapore Technologies Engineering Ltd (ST Engineering) | Firm | Description: A technology and engineering group specializing in the aerospace, electronics, land systems, and marine sectors.; Foundation Date: 1997 |
+| Singapore Power (SP Group) | Firm | Description: The company responsible for electricity and gas transmission and distribution in Singapore.; Foundation Date: 1995 |
+| JTC Corporation | Firm | Description: A state-owned real estate company and statutory board under the Ministry of Trade and Industry, it is responsible for developing industrial infrastructure.; Foundation Date: 1968 |
+| Housing & Development Board (HDB) | Firm | Description: The statutory board responsible for public housing in Singapore. It plans and develops Singapore’s housing estates; building homes and transforming towns to create a quality living environment for all.; Foundation Date: 1960 |
+
+[Category:Government-owned companies of Singapore](https://en.wikipedia.org/wiki/Category:Government-owned_companies_of_Singapore)
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### National Innovation System (NIS)
 
 Here's a more comprehensive table of significant R&D actors in Singapore, along with their foundation dates:
 
@@ -33,10 +136,9 @@ Here's a more comprehensive table of significant R&D actors in Singapore, along 
 
 These entities play crucial roles in propelling Singapore’s status as a global innovation and technology development hub.
 
-## Economic Policy
+### Economic Policy
 
 > Here is an updated table of critical **economic policy** institutions in Singapore, now including their foundation dates:
-> 
 
 | Institution | Foundation Date | Defunct Date | Description |
 | --- | --- | --- | --- |
@@ -64,25 +166,6 @@ was also the national standards and conformance body. |
 | Singapore Institute of Technology | 2009 |  |  |
 | Applied Research Corporation | 1973 |  |  |
 |  |  |  |  |
-
-## Economic Enterprises
-
-Here's the updated table of notable government-owned companies in Singapore, now including their foundation dates:
-
-| Company Name | Description | Foundation Date |
-| --- | --- | --- |
-| **Temasek Holdings** | A global investment company owning financial services, telecoms, media, technology, real estate, transportation, industrials, and more assets. | 1974 |
-| **Singapore Airlines (SIA)** | The flag carrier airline of Singapore, known for its high service quality. | 1972 |
-| **DBS Group** | One of the largest financial services groups in Asia, engaged in banking services. | 1968 |
-| **Singtel** | A major telecommunications group providing ISP, IPTV, mobile phone, and fixed line telephony services. | 1992 |
-| **CapitaLand** | One of Asia’s largest real estate companies, involved in real estate development, investment, and management. | 2000 |
-| **Keppel Corporation** | A conglomerate with businesses in offshore & marine, property, infrastructure, and investments. | 1968 |
-| **Singapore Technologies Engineering Ltd (ST Engineering)** | A technology and engineering group specializing in the aerospace, electronics, land systems, and marine sectors. | 1997 |
-| **Singapore Power (SP Group)** | The company responsible for electricity and gas transmission and distribution in Singapore. | 1995 |
-| **JTC Corporation** | A state-owned real estate company and statutory board under the Ministry of Trade and Industry, it is responsible for developing industrial infrastructure. | 1968 |
-| **Housing & Development Board (HDB)** | The statutory board responsible for public housing in Singapore. It plans and develops Singapore’s housing estates; building homes and transforming towns to create a quality living environment for all. | 1960 |
-
-[Category:Government-owned companies of Singapore](https://en.wikipedia.org/wiki/Category:Government-owned_companies_of_Singapore)
 
 ## References
 

@@ -6,69 +6,38 @@ tags: [note, social, governance, administration, catalog]
 
 > The compound through which a polity governs itself: the **public actors** that wield delegated authority, the **public action** through which they pursue ends, and the **administrative machinery** — the civil service, the government-wide layer, the historical staffing regimes — that runs across them.
 
-Governance is the umbrella of the public side of the collective branch. The actors are not outside it: they are what governance is made of, together with their doings and the arrangement that coordinates them. The political form that draws the boundary is [Polity](/view.html?p=notes/social/collective/polity/polity.md); the ground the order holds is [Space](/view.html?p=notes/social/collective/space/readme.md).
+> Aka. Public administration.
+
+Governance is the umbrella of the public side of the [Collective](/view.html?p=notes/social/collective/readme.md) branch — the arrangement through which a collective directs and regulates its affairs, not a separate social shelf. The actors are not outside it: they are what governance is made of, together with their doings and the arrangement that coordinates them. The political form that draws the boundary is [Polity](/view.html?p=notes/social/collective/polity/polity.md); the ground the order holds is [Space](/view.html?p=notes/social/collective/space/readme.md).
 
 ## The shelves
 
 - [Public Actor](/view.html?p=notes/social/collective/governance/actor/readme.md) — the organizations that wield delegated public authority: governments, ministries, agencies, statutory corporations, public inquiries.
-- [Collective Action](/view.html?p=notes/social/collective/governance/action/readme.md) — public action: the problem space, the instruments, the informes and memorials, the cases.
-- **The administrative machinery** — the notes at this root: [Public Administration](/view.html?p=notes/social/collective/governance/administration.md), [Civil Service](/view.html?p=notes/social/collective/governance/civil-service.md), [Government-Wide Administration](/view.html?p=notes/social/collective/governance/gov-wide-administration.md).
+- [Domain](/view.html?p=notes/social/collective/governance/domain/readme.md) — the target facets of social reality: production, infrastructure, labor, legal, market, regulation, urbanism, finance, research and the rest.
+- [Representation](/view.html?p=notes/social/collective/governance/representation/readme.md) — the preference-carrying side: elections, constituencies, representation systems.
+- [Governance System](/view.html?p=notes/social/collective/governance/system/readme.md) — the execution side: public administration, government-wide coordination, monitoring, audit, interaction and joint action.
+- [Municipal Governance](/view.html?p=notes/social/collective/governance/system/municipal/readme.md) — the city as a governing unit: executive models and accountability.
+- [Collective Action](/view.html?p=notes/social/collective/governance/collective-action.md) — public action: the problem space, the instruments, the informes and memorials, the cases.
+- [Writing](/view.html?p=notes/social/collective/governance/writing/readme.md) — the written forms: case studies, informes and memorials, grouped by the kind of text they are.
+- [Informe](/view.html?p=notes/social/collective/governance/writing/informe/readme.md) — the report shelf: country studies, development essays and the historical schools of economic policy.
+- **The bureaucracy** — [`bureaucracy/`](/explorer.html?dir=notes/social/collective/governance/bureaucracy): the staff — [Civil Service](/view.html?p=notes/social/collective/governance/bureaucracy/civil-service.md), [HRU](/view.html?p=notes/social/collective/governance/bureaucracy/hru.md), [Selection](/view.html?p=notes/social/collective/governance/bureaucracy/selection.md), [Compensation](/view.html?p=notes/social/collective/governance/bureaucracy/compensation.md), [Mandarin](/view.html?p=notes/social/collective/governance/bureaucracy/mandarinate.md), [Course of Honors](/view.html?p=notes/social/collective/governance/bureaucracy/course-of-honors.md).
 
-## Key notes elsewhere
+## Governance essays on the writing shelf
 
-> The essays on the policy process, the state and public services are kept in the
-> miscellanea shelf; browse the whole set at
-> [unclassified](/explorer.html?dir=notes/miscellanea/unclassified).
-
-### Policy process
-
-- [Policy Identification](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-identification.md)
-- [Policy Design](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-design.md)
-- [Policy Coordination](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-coordination.md)
-- [Policy Implementation](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-implementation.md)
-- [Policy Monitoring and Evaluation](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-monitoring-evaluation.md)
-- [Policy Testing](/view.html?p=notes/miscellanea/unclassified/an-essay-on-policy-testing.md)
-- [Development Policy Coordination](/view.html?p=notes/miscellanea/unclassified/an-essay-on-development-policy-coordination.md)
-- [In Support of Policy Experimentation](/view.html?p=notes/miscellanea/unclassified/in-support-of-policy-experimentation.md)
-- [The Policy–Politics Conflation Hypothesis](/view.html?p=notes/miscellanea/unclassified/the-policy-politics-conflation-hypothesis-language-structure-and-development-outcomes.md)
-
-### The state and public services
-
-- [The Government–Market Relationship](/view.html?p=notes/miscellanea/unclassified/an-essay-on-government-market-relationship.md)
-- [Governing the World Without World Government](/view.html?p=notes/miscellanea/unclassified/an-essay-on-governing-the-world-without-world-government.md)
-- [The Digital State](/view.html?p=notes/miscellanea/unclassified/an-essay-on-the-digital-state.md)
-- [Enterprises with State Participation (ESP)](/view.html?p=notes/miscellanea/unclassified/an-essay-on-enterprises-with-state-participation-esp.md)
-- [Profiling State Personnel](/view.html?p=notes/miscellanea/unclassified/a-guide-to-profile-state-personnel.md)
-- [State Intelligence and Analysis, Research and Action](/view.html?p=notes/miscellanea/unclassified/an-essay-on-state-intelligence-and-analysis-research-and-action.md)
-- [State Investments for Development](/view.html?p=notes/miscellanea/unclassified/an-essay-on-state-investments-for-the-development.md)
-- [Public Services Marketization](/view.html?p=notes/miscellanea/unclassified/an-essay-of-public-services-marketization.md)
-- [Auditing](/view.html?p=notes/miscellanea/unclassified/an-essay-on-auditing.md)
-- [Public-Sector Reduction](/view.html?p=notes/miscellanea/unclassified/an-essay-on-public-sector-reduction.md)
-- [Public–Private Partnerships (PPPs)](/view.html?p=notes/miscellanea/unclassified/an-essay-on-public-private-partnerships-ppps.md)
-- [«Burrocracia»](/view.html?p=notes/miscellanea/unclassified/an-essay-on-burrocracia.md)
-
-### Development and industrial policy
-
-- [A Defense of Industrial Policy](/view.html?p=notes/miscellanea/unclassified/a-defense-of-industrial-policy.md)
-- [The Complexity of Development Policy](/view.html?p=notes/miscellanea/unclassified/an-essay-on-the-complexity-of-development-policy.md)
-- [Explaining Development](/view.html?p=notes/miscellanea/unclassified/an-essay-on-explaining-development.md)
-- [The Black Book of Economic Development](/view.html?p=notes/miscellanea/unclassified/an-essay-on-the-black-book-of-economic-development.md)
-- [Designing Industrial Policy Projects](/view.html?p=notes/miscellanea/unclassified/an-essay-on-designing-industrial-policy-projects.md)
-- [Cluster: The Heart of Productive Policy](/view.html?p=notes/miscellanea/unclassified/an-essay-on-cluster-the-heart-of-productive-policy.md)
-- [The Art of Economic Statecraft](/view.html?p=notes/miscellanea/unclassified/the-art-of-economic-statecraft.md)
+> The essays on the policy process, the state and public services, development and industrial policy, industry and location, innovation, and political and economic thought now sit in the [informe shelf](/view.html?p=notes/social/collective/governance/writing/informe/readme.md), grouped by topic. The remaining miscellanea essays stay at [unclassified](/explorer.html?dir=notes/miscellanea/unclassified).
 
 ## Historical regimes
 
-- [Mandarin](/view.html?p=notes/social/collective/governance/mandarinate.md) — the examination-selected bureaucratic corps.
-- [Course of Honors](/view.html?p=notes/social/collective/governance/course-of-honors.md) — the ordered sequence of offices and dignities a career passes through.
+- [Mandarin](/view.html?p=notes/social/collective/governance/bureaucracy/mandarinate.md) — the examination-selected bureaucratic corps.
+- [Course of Honors](/view.html?p=notes/social/collective/governance/bureaucracy/course-of-honors.md) — the ordered sequence of offices and dignities a career passes through.
 
 ## How to study a system
 
-> Take one polity and period, reconstruct its coordinating layer (centers, standards, shared services, authority distribution, oversight), and record its coordinates axis by axis. Compare configurations across cases; do not reduce a system to a single type or score. Each study locates its system with the reference frames of the [comparative system representation atlas](/corpus/notes/social/representation/gov-wide-administration-comparative-system-representation.html): pick the applicable frames, assign one value per axis, read the resulting configuration. Method and caveats live in [Government-Wide Administrative System](/view.html?p=notes/social/collective/governance/gov-wide-administration.md).
+> Take one polity and period, reconstruct its coordinating layer (centers, standards, shared services, authority distribution, oversight), and record its coordinates axis by axis. Compare configurations across cases; do not reduce a system to a single type or score. Each study locates its system with the reference frames of the [comparative system representation atlas](/corpus/notes/social/representation/gov-wide-administration-comparative-system-representation.html): pick the applicable frames, assign one value per axis, read the resulting configuration. Method and caveats live in [Government-Wide Administrative System](/view.html?p=notes/social/collective/governance/system/gov-wide-administration.md).
 
 ## Studies
 
-> Candidate pipeline seeded from the representative sample in [Public Administration](/view.html?p=notes/social/collective/governance/administration.md). Each case below graduates into its own study file under this directory; until then the sample table carries the characterization.
+> Candidate pipeline seeded from the representative sample in [Public Administration](/view.html?p=notes/social/collective/governance/system/administration.md). Each case below graduates into its own study file under this directory; until then the sample table carries the characterization.
 
 ### Ancient and imperial systems
 
@@ -166,6 +135,6 @@ Governance is the umbrella of the public side of the collective branch. The acto
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the actors that wield the authority
 - [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md)
 - [Public Employee](/view.html?p=notes/social/collective/governance/actor/type/employee.md)
-- [Human Resource Unit](/view.html?p=notes/social/collective/governance/hru.md)
+- [Human Resource Unit](/view.html?p=notes/social/collective/governance/bureaucracy/hru.md)
 - [Government-Wide Administration Comparative System Representation](/corpus/notes/social/representation/gov-wide-administration-comparative-system-representation.html)
 - [Government Representation](/corpus/notes/social/representation/government-representation.html) — the systems applied to the governments of the polity corpus

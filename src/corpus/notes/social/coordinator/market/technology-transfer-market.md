@@ -49,8 +49,8 @@ Payment follows the same variety. A licence may be paid as a lump sum, a running
 
 ## See also
 
-- [Technological Transfer](/view.html?p=notes/social/dynamic/production/technological-transfer.md)
-- [Technology Acquisition](/view.html?p=notes/social/dynamic/production/technology-acquisition.md)
+- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md)
 - [Absorptive Capacity](/view.html?p=notes/social/dynamic/learning/absorptive-capacity.md)
 - [Technical Element Acquisition](/glossarium/?t=technical-element-acquisition)
 - [Technical Element Adoption](/glossarium/?t=technical-element-adoption)

@@ -1,6 +1,7 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # Japan
 
 How japan master the internal combustion engine?
@@ -13,76 +14,183 @@ How japan master the internal combustion engine?
 
 > **Fondo Fiduciario del Gobierno (Trust Fund Bureau)** Canalizaba los depósitos postales hacia proyectos de infraestructura y financiamiento de bancos estatales (como Japan Development Bank o Japan Highway Public Corporation).
 
-## R&D Actors
+## Overview
 
-> Here is a table summarizing key **R&D Actors** in Japan, including their types, roles, parent organizations, and foundation years:
-> 
+**What is this collective?** The profile records Japan as a polity; the table gives the identity entry that the sections below expand.
 
-| **R&D Actor** | **Type** | **Foundation Year** | **Role/Function** | **Parent Organization** |
-| --- | --- | --- | --- | --- |
-| **Japan Science and Technology Agency (JST)** | Research Agency | 1996 | Promotes science and technology, funds R&D projects | Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
-| **National Institute of Advanced Industrial Science and Technology (AIST)** | Research Institute | 2001 | Conducts multidisciplinary research in industrial technologies | Ministry of Economy, Trade and Industry (METI) |
-| **[RIKEN](/view.html?p=notes/social/collective/governance/actor/instance/research/jpn/riken.md)** | Research Institute | 1917 | Comprehensive research in the natural sciences | Designated National Research and Development Institute (MEXT) |
-| **Japan Aerospace Exploration Agency (JAXA)** | Space Agency | 2003 | Manages space exploration and research | Government of Japan |
-| **National Institute for Materials Science (NIMS)** | Research Institute | 2001 | Focuses on materials science and engineering research | Independent Administrative Institution |
-| **National Institute of Information and Communications Technology (NICT)** | Research Institute | 2004 | Conducts research in information and communications technology | Ministry of Internal Affairs and Communications (MIC) |
-| **Japan Agency for Marine-Earth Science and Technology (JAMSTEC)** | Research Institute | 1971 | Conducts research in marine and earth sciences | Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
-| **Advanced Telecommunications Research Institute International (ATR)** | Research Institute | 1986 | Focuses on telecommunications and neuroscience research | Private Sector |
-| **National Cancer Center Japan (NCC)** | Medical Research Institute | 1962 | Conducts cancer research and clinical studies | Ministry of Health, Labour and Welfare (MHLW) |
-| **University of Tokyo** | Academic Institution | 1877 | Conducts multidisciplinary research across various fields | Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
-| **Kyoto University** | Academic Institution | 1897 | Conducts interdisciplinary research across multiple fields | Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
-| **Osaka University** | Academic Institution | 1931 | Conducts multidisciplinary research across various fields | Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
-| **Fujitsu Laboratories Ltd.** | Corporate R&D | 1968 | Develops advanced information technology solutions | Fujitsu Limited |
-| **Toyota Central R&D Labs, Inc.** | Corporate R&D | 1960 | Conducts automotive and mobility research | Toyota Motor Corporation |
-| **Panasonic Research & Development** | Corporate R&D | 1918 | Develops consumer electronics and industrial solutions | Panasonic Corporation |
-| **Japan Agency for Medical Research and Development (AMED)** | Research Institute | 2015 | … | … |
+| Element | Type | Description |
+| --- | --- | --- |
+| Japan | Polity | Collective under study. |
 
-## Public Policy Research Actors
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records a 7-row time series; the table sets out the periods and their values.
+
+> **Data Point**: Repatriated profits equal ~3% of Japan’s GDP (similar to U.S. pre-2017 tax reform).
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 2000 | Industry | Repatriated Profits (USD Billion): ~$23B; Exchange Rate (JPY/USD): ¥107; Key Events: Dot-com bubble, weak yen |
+| 2005 | Industry | Repatriated Profits (USD Billion): ~$35B; Exchange Rate (JPY/USD): ¥110; Key Events: Stable growth, offshoring continues |
+| 2010 | Industry | Repatriated Profits (USD Billion): ~$48B; Exchange Rate (JPY/USD): ¥88; Key Events: Post-financial crisis, strong yen |
+| 2015 | Industry | Repatriated Profits (USD Billion): ~$51B; Exchange Rate (JPY/USD): ¥121; Key Events: Abe tax reforms boost repatriation |
+| 2020 | Industry | Repatriated Profits (USD Billion): ~$75B; Exchange Rate (JPY/USD): ¥106; Key Events: COVID-19 cash needs, supply chain shifts |
+| 2022 | Industry | Repatriated Profits (USD Billion): ~$55B; Exchange Rate (JPY/USD): ¥131; Key Events: Yen weakens to 24-year lows |
+| 2023 | Industry | Repatriated Profits (USD Billion): ~$50B; Exchange Rate (JPY/USD): ¥140; Key Events: Continued yen depreciation |
+
+- https://en.wikipedia.org/wiki/DKB_Group
+- https://en.wikipedia.org/wiki/Fuyo_Group
+- https://en.wikipedia.org/wiki/Sanwa_Group
+- https://en.wikipedia.org/wiki/Shigeru_Nakayama
+
+- **Masayoshi Son** (SoftBank) – Known for aggressive investments.
+- **Akio Toyoda** (Toyota) – Represents a family legacy in one of Japan’s most important firms.
+- **Nobuyuki Idei** (former Sony CEO) – Known for globalizing vision.
+- **Hiroshi Mikitani** (Rakuten) – Advocates for English-based corporate culture.
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 16 elements — Japan Science and Technology Agency (JST), National Institute of Advanced Industrial Science and Technology (AIST), RIKEN, Japan Aerospace Exploration Agency (JAXA), National Institute for Materials Science (NIMS), and 11 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Japan Science and Technology Agency (JST) | Research Agency | Type: Research Agency; Founded: 1996; Role: Promotes science and technology, funds R&D projects; Parent: Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
+| National Institute of Advanced Industrial Science and Technology (AIST) | Research Institute | Type: Research Institute; Founded: 2001; Role: Conducts multidisciplinary research in industrial technologies; Parent: Ministry of Economy, Trade and Industry (METI) |
+| [RIKEN](/view.html?p=notes/social/collective/governance/actor/instance/research/jpn/riken.md) | Research Institute | Type: Research Institute; Founded: 1917; Role: Comprehensive research in the natural sciences; Parent: Designated National Research and Development Institute (MEXT) |
+| Japan Aerospace Exploration Agency (JAXA) | Space Agency | Type: Space Agency; Founded: 2003; Role: Manages space exploration and research; Parent: Government of Japan |
+| National Institute for Materials Science (NIMS) | Research Institute | Type: Research Institute; Founded: 2001; Role: Focuses on materials science and engineering research; Parent: Independent Administrative Institution |
+| National Institute of Information and Communications Technology (NICT) | Research Institute | Type: Research Institute; Founded: 2004; Role: Conducts research in information and communications technology; Parent: Ministry of Internal Affairs and Communications (MIC) |
+| Japan Agency for Marine-Earth Science and Technology (JAMSTEC) | Research Institute | Type: Research Institute; Founded: 1971; Role: Conducts research in marine and earth sciences; Parent: Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
+| Advanced Telecommunications Research Institute International (ATR) | Research Institute | Type: Research Institute; Founded: 1986; Role: Focuses on telecommunications and neuroscience research; Parent: Private Sector |
+| National Cancer Center Japan (NCC) | Medical Research Institute | Type: Medical Research Institute; Founded: 1962; Role: Conducts cancer research and clinical studies; Parent: Ministry of Health, Labour and Welfare (MHLW) |
+| University of Tokyo | Academic Institution | Type: Academic Institution; Founded: 1877; Role: Conducts multidisciplinary research across various fields; Parent: Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
+| Kyoto University | Academic Institution | Type: Academic Institution; Founded: 1897; Role: Conducts interdisciplinary research across multiple fields; Parent: Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
+| Osaka University | Academic Institution | Type: Academic Institution; Founded: 1931; Role: Conducts multidisciplinary research across various fields; Parent: Ministry of Education, Culture, Sports, Science and Technology (MEXT) |
+| Fujitsu Laboratories Ltd. | Corporate R&D | Type: Corporate R&D; Founded: 1968; Role: Develops advanced information technology solutions; Parent: Fujitsu Limited |
+| Toyota Central R&D Labs, Inc. | Corporate R&D | Type: Corporate R&D; Founded: 1960; Role: Conducts automotive and mobility research; Parent: Toyota Motor Corporation |
+| Panasonic Research & Development | Corporate R&D | Type: Corporate R&D; Founded: 1918; Role: Develops consumer electronics and industrial solutions; Parent: Panasonic Corporation |
+| Japan Agency for Medical Research and Development (AMED) | Research Institute | Type: Research Institute; Founded: 2015 |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records 16 elements — National Graduate Institute for Policy Studies (GRIPS), GRIPS Alliance, Center for Research and Education in Program Evaluation (CREPE), University of Tokyo, Research Institute of Economy, Trade and Industry (RIETI), Nippon Institute for Research Advancement (NIRA), and 11 more. The table sets out each with its type and description.
 
 > The policy-research field is not one kind of institution. What separates the bodies below is **where they sit** — a degree-granting graduate institute, a ministry-affiliated think tank, a privately endowed policy network, a university centre — and that position decides whether the research is commissioned, contracted, or independent, and who reads it.
 
 ### Policy research institutions
 
-| Institution | Type | Relevance to public action research | Website |
-| --- | --- | --- | --- |
-| **National Graduate Institute for Policy Studies (GRIPS)** | Public policy graduate institute and research institution | Policy formulation, public-sector management, governance, and cross-ministerial policy research | [grips.ac.jp](https://www.grips.ac.jp/en/) |
-| **GRIPS Alliance** | Cross-sector policy research platform | Research that connects ministries, policymakers, academia, and the private sector; useful for examining policy coordination | [GRIPS Alliance](https://www.grips.ac.jp/en/about/grips_alliance/) |
-| **Center for Research and Education in Program Evaluation (CREPE), University of Tokyo** | University-based policy evaluation center | Empirical policy evaluation, causal analysis, evidence-based policymaking, and collaboration with implementing agencies | [CREPE](https://www.crepe.e.u-tokyo.ac.jp/en/) |
-| **Research Institute of Economy, Trade and Industry (RIETI)** | Government-affiliated policy think tank | Economic policy design, institutional reform, and evidence-based policy proposals | [RIETI](https://www.rieti.go.jp/en/) |
-| **Nippon Institute for Research Advancement (NIRA)** | Policy think tank and research network | Public-sector reform, central–local relations, institutional arrangements, and policy proposals | [NIRA](https://www.english.nira.or.jp/) |
-| **Economic and Social Research Institute (ESRI)** | Cabinet Office research institute | Macroeconomic analysis and research supporting economic and social policymaking | [ESRI](https://www.esri.cao.go.jp/en/) |
+| Element | Type | Description |
+| --- | --- | --- |
+| National Graduate Institute for Policy Studies (GRIPS) | Polity | Type: Public policy graduate institute and research institution; Relevance to public action research: Policy formulation, public-sector management, governance, and cross-ministerial policy research; Website: [grips.ac.jp](https://www.grips.ac.jp/en/) |
+| GRIPS Alliance | Cross-sector policy research platform | Type: Cross-sector policy research platform; Relevance to public action research: Research that connects ministries, policymakers, academia, and the private sector; useful for examining policy coordination; Website: [GRIPS Alliance](https://www.grips.ac.jp/en/about/grips_alliance/) |
+| Center for Research and Education in Program Evaluation (CREPE), University of Tokyo | Polity | Type: University-based policy evaluation center; Relevance to public action research: Empirical policy evaluation, causal analysis, evidence-based policymaking, and collaboration with implementing agencies; Website: [CREPE](https://www.crepe.e.u-tokyo.ac.jp/en/) |
+| Research Institute of Economy, Trade and Industry (RIETI) | Government-affiliated policy think tank | Type: Government-affiliated policy think tank; Relevance to public action research: Economic policy design, institutional reform, and evidence-based policy proposals; Website: [RIETI](https://www.rieti.go.jp/en/) |
+| Nippon Institute for Research Advancement (NIRA) | Policy think tank and research network | Type: Policy think tank and research network; Relevance to public action research: Public-sector reform, central–local relations, institutional arrangements, and policy proposals; Website: [NIRA](https://www.english.nira.or.jp/) |
+| Economic and Social Research Institute (ESRI) | Cabinet Office research institute | Type: Cabinet Office research institute; Relevance to public action research: Macroeconomic analysis and research supporting economic and social policymaking; Website: [ESRI](https://www.esri.cao.go.jp/en/) |
 
 ### Administrative research institutes
 
 > The bodies attached to ministries: where the state trains its own administrators and produces the sector statistics, projections and evaluation evidence a policy study reads before it interviews anyone.
 
-| Institution | Primary research or administrative domain | Website |
+| Element | Type | Description |
 | --- | --- | --- |
-| **National Institute of Public Administration** | Public administration research and training — verify the exact institutional identity before treating this English description as an official institute name | [Japanese government institutional directory](https://www.moj.go.jp/housouken/housouken02_00002.html) |
-| **Japan Institute for Labour Policy and Training (JILPT)** | Labor policy, employment systems, and workforce research | [JILPT](https://www.jil.go.jp/english/) |
-| **National Institute of Population and Social Security Research (IPSS)** | Population policy, pensions, social security, and demographic projections | [IPSS](https://www.ipss.go.jp/index-e.asp) |
-| **National Institute for Educational Policy Research (NIER)** | Education policy, educational systems, and evaluation | [NIER](https://www.nier.go.jp/English/) |
-| **Information and Communications Policy Institute** | Information and communications policy research | [Ministry of Internal Affairs and Communications](https://www.soumu.go.jp/english/) |
-| **Competition Policy Research Center (CPRC)** | Competition policy and market regulation | [Japan Fair Trade Commission](https://www.jftc.go.jp/en/) |
+| National Institute of Public Administration | Polity | Primary research or administrative domain: Public administration research and training — verify the exact institutional identity before treating this English description as an official institute name; Website: [Japanese government institutional directory](https://www.moj.go.jp/housouken/housouken02_00002.html) |
+| Japan Institute for Labour Policy and Training (JILPT) | Polity | Primary research or administrative domain: Labor policy, employment systems, and workforce research; Website: [JILPT](https://www.jil.go.jp/english/) |
+| National Institute of Population and Social Security Research (IPSS) | Polity | Primary research or administrative domain: Population policy, pensions, social security, and demographic projections; Website: [IPSS](https://www.ipss.go.jp/index-e.asp) |
+| National Institute for Educational Policy Research (NIER) | Polity | Primary research or administrative domain: Education policy, educational systems, and evaluation; Website: [NIER](https://www.nier.go.jp/English/) |
+| Information and Communications Policy Institute | Polity | Primary research or administrative domain: Information and communications policy research; Website: [Ministry of Internal Affairs and Communications](https://www.soumu.go.jp/english/) |
+| Competition Policy Research Center (CPRC) | Polity | Primary research or administrative domain: Competition policy and market regulation; Website: [Japan Fair Trade Commission](https://www.jftc.go.jp/en/) |
 
 ### Research centres and academic groups
 
 > The router rather than the institution: where to look for the Japanese-language literature and the individual researchers working on bureaucratic organisation, administrative reform, decentralisation and implementation.
 
-| Institution | Research focus | Website |
+| Element | Type | Description |
 | --- | --- | --- |
-| **CREPE, University of Tokyo** | Program evaluation, causal inference, and evidence-based policymaking | [Website](https://www.crepe.e.u-tokyo.ac.jp/en/) |
-| **GRIPS Policy Research Center** | Contemporary policy research and engagement with policymakers | [Website](https://www.grips.ac.jp/en/) |
-| **GRIPS Center for Science, Technology and Innovation Policy** | Research on the design and governance of science, technology, and innovation policy | [GRIPS research centers](https://www.grips.ac.jp/en/) |
-| **Academic research groups in public administration and public policy** | Bureaucratic organization, administrative reform, decentralization, and implementation | [CiNii Research](https://cir.nii.ac.jp/) |
+| CREPE, University of Tokyo | Polity | Research focus: Program evaluation, causal inference, and evidence-based policymaking; Website: [Website](https://www.crepe.e.u-tokyo.ac.jp/en/) |
+| GRIPS Policy Research Center | Polity | Research focus: Contemporary policy research and engagement with policymakers; Website: [Website](https://www.grips.ac.jp/en/) |
+| GRIPS Center for Science, Technology and Innovation Policy | Polity | Research focus: Research on the design and governance of science, technology, and innovation policy; Website: [GRIPS research centers](https://www.grips.ac.jp/en/) |
+| Academic research groups in public administration and public policy | Polity | Research focus: Bureaucratic organization, administrative reform, decentralization, and implementation; Website: [CiNii Research](https://cir.nii.ac.jp/) |
 
 > The three tables are the **mapping** of the field — who commissions, who produces, where it is published — and the caveat is the usual one: affiliation is not influence. The question worth asking of any body here is which one has a channel into a live decision, not which one publishes most.
 
-## Industrial Policy
+> Political Model
+
+> Governance Model
+
+> The Higher Level Public Official Examination (国家公務員総合職試験, Kokka Komuin Sogoshoku Shiken).
+
+> Seniority carried real institutional weight. In 1963 the retiring vice-minister recommended [Shigeru Sahashi](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md); the minister overruled the recommendation, the ministry's routine work came to a standstill in protest, and Sahashi took the post only after a new minister replaced the one who had blocked him.
+
+[Liberal Democratic Party](https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan))
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### Industrial Policy
 
 > The Japanese industrial policy of the high-growth era is the most cited case in the world and the most contested in the data. The ex-post literature measures **mixed effects**, and the section's claim is the modest one: the MITI legend is weaker than the textbooks suggest, and the evidence is firm-level and programme-specific rather than national and heroic.
 
 The Meiji side of the story had its own institution builders. [Shibusawa Eiichi](/view.html?p=notes/social/actor/private/persona/shibusawa-eiichi.md) promoted the joint-stock company, modern banking and business education, and argued that industrial development had to be carried by a moral economy as well as a technical one.
+
+The postwar side has its counterpart in [Shigeru Sahashi](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md), director of MITI's Enterprises Bureau from 1961 and vice-minister from 1964 to 1966. Sahashi imported the French *économie concertée* and drafted the 1962 **Tokoshin Hō**, a bill that would have given committees of MITI and industry representatives statutory power to oversee investment inside firms. The banks blocked it, MITI's factions split, and the bill died. Industrial policy then ran on **administrative guidance** — leverage over licences, credit and foreign-technology contracts — rather than on the statute Sahashi designed, which is why the record has to be read firm by firm.
 
 | Work | What it establishes |
 | --- | --- |
@@ -98,7 +206,7 @@ The Meiji side of the story had its own institution builders. [Shibusawa Eiichi]
 
 > The institutional side — who produced the policy and who evaluated it — is mapped in [Public Policy Research Actors](#sec-public-policy-research-actors) above, and the evaluation question is the subject of [Yuasa (2025)](/view.html?p=documents/papers/yuasa-2025-policy-implementation-evaluation-japan.md).
 
-## Japan Debt Riddle
+### Japan Debt Riddle
 
 Japan Debt:
 
@@ -109,11 +217,7 @@ Japan Debt:
 - Chung, KunMo, and KongRae Lee. "Mid‐entry technology strategy: the Korean experience with CDMA." R&D Management 29.4 (1999): 353-363.
 - ...
 
-## Japan Stagnation Riddle
-
-> …
-
-## Japan Tarrif History
+### Japan Tarrif History
 
 > Note this is agregate taffirt.
 
@@ -149,9 +253,8 @@ Here's a historical overview of Japan's average tariff rates from 1858 to 2022:
 
 * **21st Century:** Japan maintains low average tariff rates, though certain sectors like agriculture still have higher protections.
 
-## Exports
+### What is the trade profile?
 
-> Here’s a table showing **Japanese exports as a percentage of GDP** since **1850**, based on historical economic data. Note that precise figures for the early periods (pre-20th century) are estimates due to limited records.
 
 | **Year** | **Exports (% of GDP)** | **Key Historical Context** |
 |----------|------------------------|---------------------------|
@@ -171,56 +274,11 @@ Here's a historical overview of Japan's average tariff rates from 1858 to 2022:
 | **2020** | ~18%                   | COVID-19 impacts trade |
 | **2023** | ~16%                   | Stabilization post-pandemic |
 
-## Enterprise Money Repatratiation (Profit Repatriation)
-
-> **Data Point**: Repatriated profits equal ~3% of Japan’s GDP (similar to U.S. pre-2017 tax reform).
-
-Here’s a table showing **Japanese corporate profit repatriation in U.S. dollars (USD)** based on approximate exchange rate conversions from yen:  
-
-| **Year** | **Repatriated Profits (USD Billion)** | **Exchange Rate (JPY/USD)** | **Key Events** |  
-|----------|--------------------------------------|----------------------------|----------------|  
-| **2000** | ~$23B  | ¥107 | Dot-com bubble, weak yen |  
-| **2005** | ~$35B  | ¥110 | Stable growth, offshoring continues |  
-| **2010** | ~$48B  | ¥88  | Post-financial crisis, strong yen |  
-| **2015** | ~$51B  | ¥121 | Abe tax reforms boost repatriation |  
-| **2020** | ~$75B  | ¥106 | COVID-19 cash needs, supply chain shifts |  
-| **2022** | ~$55B  | ¥131 | Yen weakens to 24-year lows |  
-| **2023** | ~$50B  | ¥140 | Continued yen depreciation |  
-
-## Trade
+### Trade
 
 > **Long-term: Japan’s current account** stays positive thanks to overseas investments (repatriation) and services (tourism).
 
-## Civil Service
-
-> Political Model
-
-> Governance Model
-
-> The Higher Level Public Official Examination (国家公務員総合職試験, Kokka Komuin Sogoshoku Shiken).
-
-## Japonese Political System
-
-> ...
-
-[Liberal Democratic Party](https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan))
-
-## Business Groups
-
-- https://en.wikipedia.org/wiki/DKB_Group
-- https://en.wikipedia.org/wiki/Fuyo_Group
-- https://en.wikipedia.org/wiki/Sanwa_Group
-- https://en.wikipedia.org/wiki/Shigeru_Nakayama
-
-## Modern Firm Culture
-
-- **Masayoshi Son** (SoftBank) – Known for aggressive investments.
-- **Akio Toyoda** (Toyota) – Represents a family legacy in one of Japan’s most important firms.
-- **Nobuyuki Idei** (former Sony CEO) – Known for globalizing vision.
-- **Hiroshi Mikitani** (Rakuten) – Advocates for English-based corporate culture.
-
-
-## Meji Period
+### Meji Period
 
 - Technology as the common denominator of Japonese Policy sinse the Meji Restrauration:
     1. Indegenization of technology **(kokusanka)**;
@@ -236,8 +294,6 @@ Here’s a table showing **Japanese corporate profit repatriation in U.S. dollar
 
 ### Slogans
 
-> ...
-> 
 
 | Japanese | Pronunciation | Meaning |
 | --- | --- | --- |
@@ -264,9 +320,7 @@ References
 - https://www.jstor.org/stable/26459811?seq=1
 - [Samuels, R. J. (1996). Rich Nation, Strong Army: National Security and the Technological Transformation of Japan. Cornell University Press. ](https://www.notion.so/Samuels-R-J-1996-Rich-Nation-Strong-Army-National-Security-and-the-Technological-Transformat-10e598edb790812ba702c3e8d188969e?pvs=21)
 
-## Meiji Model Factories
-
-> ...
+### Meiji Model Factories
 
 During the Meiji period (1868–1912), the Japanese government established numerous state-owned model factories to spearhead industrialization and serve as exemplars for private enterprise. These factories spanned various industries, including textiles, steel, shipbuilding, and armaments. Below is a more comprehensive list of these government-owned exemplary factories:
 
@@ -351,8 +405,7 @@ During the Meiji period (1868–1912), the Japanese government established numer
     
     Focused on woolen fabric production, contributing to the diversification of Japan's textile industry.
 
-
-## Further reading
+### Further reading
 
 - [Odagiri (1981) — The Theory of Growth in a Corporate Economy](/view.html?p=documents/books/odagiri-1981-theory-growth-corporate-economy.md)
 - [Odagiri (1992) — Growth through Competition, Competition through Growth](/view.html?p=documents/books/odagiri-1992-growth-through-competition-japan.md)

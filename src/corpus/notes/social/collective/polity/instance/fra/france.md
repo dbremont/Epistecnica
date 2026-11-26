@@ -1,72 +1,143 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # France
 
-Tags: Observatorio
-ID: PRO-1328
-L: 6
-Status: Not started
+> This profile records France as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## R&D Actors
+## Overview
 
-Here's a table summarizing key R&D actors in France, including their types, working models, roles, and parent organizations:
+**What is this collective?** The profile records France as a polity; the table gives the identity entry that the sections below expand.
 
-| R&D Actor | Type | Working Model | Role | Parent Organization |
-| --- | --- | --- | --- | --- |
-| **National Centre for Scientific Research (CNRS)** | Government Research Organization | Government funding, collaborations | Conducts fundamental and applied research across all scientific fields | Ministry of Higher Education, Research and Innovation |
-| **French National Institute for Health and Medical Research (INSERM)** | Government Research Organization | Government funding, public-private partnerships | Conducts biomedical and health research | Ministry of Health and Solidarity |
-| **French Alternative Energies and Atomic Energy Commission (CEA)** | Government Research Organization | Government funding, industry partnerships | Focuses on nuclear energy, renewable energy, defense, and technology research | Ministry of the Armed Forces, Ministry of Economy |
-| **National Institute for Research in Computer Science and Automation (INRIA)** | Government Research Organization | Government funding, industry partnerships | Specializes in computer science, control, and applied mathematics | Ministry of Higher Education, Research and Innovation |
-| **National Institute for Research in Agriculture, Food and Environment (INRAE)** | Research Institute | Government funding, partnerships | Conducts research in agriculture, food, and environment | Ministry of Higher Education, Research, and Innovation (MESRI) |
-| **Centre National d'Études Spatiales (CNES)** | Government Agency | Government funding, international partnerships | Manages French space policy and conducts space research | Ministry of Higher Education, Research and Innovation |
-| **French National Research Agency (ANR)** | Government Funding Agency | Government funding, grants | Provides project-based funding for research initiatives | Ministry of Higher Education, Research and Innovation |
-| **Bureau de Recherches Géologiques et Minières (BRGM)** | Government Research Organization | Government funding, industry partnerships | Conducts research in geosciences and manages geological resources | Ministry of Ecological and Solidarity Transition |
-| **National Institute of Industrial Property (INPI)** | Government Agency | Government funding, services | Oversees patents, trademarks, and intellectual property rights | Ministry of Economy and Finance |
-| **Pasteur Institute** | Non-Profit Research Institute | Private funding, government grants | Conducts research in biology, microorganisms, diseases, and vaccines | Independent |
-| **Institut Curie** | Non-Profit Research Institute | Private funding, government grants | Focuses on cancer research, treatment, and education | Independent |
-| **Airbus Group Innovations** | Private Sector R&D | Corporate funding, collaborations | Develops aerospace and defense technologies | Airbus Group |
-| **Sanofi R&D** | Private Sector R&D | Corporate funding, collaborations | Conducts pharmaceutical and biotechnological research | Sanofi |
-| **TotalEnergies Research & Technology** | Private Sector R&D | Corporate funding, partnerships | Focuses on energy research, including oil, gas, and renewable energies | TotalEnergies |
-| **Électricité de France (EDF) R&D** | Private Sector R&D | Corporate funding, partnerships | Conducts research in energy production, particularly nuclear and renewable energies | Électricité de France (EDF) |
-| **Thales Research & Technology** | Private Sector R&D | Corporate funding, collaborations | Specializes in aerospace, defense, security, and transportation research | Thales Group |
-| **Orange Labs** | Private Sector R&D | Corporate funding, collaborations | Focuses on telecommunications, IT services, and digital innovation | Orange S.A. |
-| [**The Carnot Network**](https://www.lereseaudescarnot.fr/en): Research That Drives Industrial Innovation. |  |  |  |  |
+| Element | Type | Description |
+| --- | --- | --- |
+| France | Polity | Collective under study. |
 
-## Economic Statecraft
+## Collective Agency Overview
 
-> Here is a table summarizing critical economic statecraft institutions in France, including their types, roles, parent organizations, and foundation years:
-> 
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 18 elements — Ministry of Economy, Finance, and Recovery, Banque de France, BPI France (Public Investment Bank), INSEE (National Institute of Statistics and Economic Studies), Agence Française de Développement (AFD), and 13 more. The table sets out each with its type and description and context.
 
-| **Institution** | **Type** | **Foundation Year** | **Role/Function** | **Parent Organization** |
-| --- | --- | --- | --- | --- |
-| **Ministry of Economy, Finance, and Recovery** | Government Ministry | 1946 (current structure) | Oversees economic policy, public finance, and industry regulation | Government of France |
-| **Banque de France** | Central Bank | 1800 | Manages monetary policy, financial stability, currency issuance | Government of France |
-| **BPI France (Public Investment Bank)** | Development Bank | 2013 | Provides financing and support to SMEs, innovation, export finance | Government of France |
-| **INSEE (National Institute of Statistics and Economic Studies)** | Statistical Agency | 1946 | Collects, analyzes, and publishes economic and demographic data | Ministry of Economy, Finance, and Recovery |
-| **Agence Française de Développement (AFD)** | Development Agency | 1941 | Promotes sustainable development and international cooperation | Government of France |
-| **Business France** | Trade and Investment Promotion | 2015 | Supports export growth and attracts foreign investment | Ministry of Europe and Foreign Affairs and Ministry of Economy, Finance, and Recovery |
-| **Autorité des Marchés Financiers (AMF)** | Financial Regulatory Agency | 2003 | Regulates financial markets, protects investors | Government of France |
-| **Caisse des Dépôts et Consignations (CDC)** | Public Financial Institution | 1816 | Manages public sector funds and long-term investments and supports economic development. | Government of France |
-| **Direction Générale des Entreprises (DGE)** | Government Agency | 1997 | Supports industrial development, innovation, and competitiveness | Ministry of Economy, Finance, and Recovery |
-| **Conseil d'Analyse Économique (CAE)** | Advisory Body | 1997 | Provides economic policy analysis and advice to the government | Prime Minister's Office |
-| **La French Tech** | Government Initiative | 2013 | Supports the growth of French startups and tech companies | Ministry of Economy, Finance, and Recovery |
-| **Régions de France** | Regional Government Association | 1998 | Represents the interests of regional governments in economic development | Government of France |
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Economy, Finance, and Recovery | Government Ministry | Type: Government Ministry; Role: Oversees economic policy, public finance, and industry regulation | Founded: 1946 (current structure); Parent: Government of France |
+| Banque de France | Central Bank | Type: Central Bank; Role: Manages monetary policy, financial stability, currency issuance | Founded: 1800; Parent: Government of France |
+| BPI France (Public Investment Bank) | Development Bank | Type: Development Bank; Role: Provides financing and support to SMEs, innovation, export finance | Founded: 2013; Parent: Government of France |
+| INSEE (National Institute of Statistics and Economic Studies) | Statistical Agency | Type: Statistical Agency; Role: Collects, analyzes, and publishes economic and demographic data | Founded: 1946; Parent: Ministry of Economy, Finance, and Recovery |
+| Agence Française de Développement (AFD) | Development Agency | Type: Development Agency; Role: Promotes sustainable development and international cooperation | Founded: 1941; Parent: Government of France |
+| Business France | Trade and Investment Promotion | Type: Trade and Investment Promotion; Role: Supports export growth and attracts foreign investment | Founded: 2015; Parent: Ministry of Europe and Foreign Affairs and Ministry of Economy, Finance, and Recovery |
+| Autorité des Marchés Financiers (AMF) | Financial Regulatory Agency | Type: Financial Regulatory Agency; Role: Regulates financial markets, protects investors | Founded: 2003; Parent: Government of France |
+| Caisse des Dépôts et Consignations (CDC) | Public Financial Institution | Type: Public Financial Institution; Role: Manages public sector funds and long-term investments and supports economic development. | Founded: 1816; Parent: Government of France |
+| Direction Générale des Entreprises (DGE) | Government Agency | Type: Government Agency; Role: Supports industrial development, innovation, and competitiveness | Founded: 1997; Parent: Ministry of Economy, Finance, and Recovery |
+| Conseil d'Analyse Économique (CAE) | Advisory Body | Type: Advisory Body; Role: Provides economic policy analysis and advice to the government | Founded: 1997; Parent: Prime Minister's Office |
+| La French Tech | Government Initiative | Type: Government Initiative; Role: Supports the growth of French startups and tech companies | Founded: 2013; Parent: Ministry of Economy, Finance, and Recovery |
+| Régions de France | Regional Government Association | Type: Regional Government Association; Role: Represents the interests of regional governments in economic development | Founded: 1998; Parent: Government of France |
 
 Principles
 
-| Period | Philosophy | Main Proponents | Core Principles | Impact and Notes |
-| --- | --- | --- | --- | --- |
-| **1500s-1700s** | **Mercantilism** | Jean-Baptiste Colbert | Accumulation of wealth through trade surplus, state intervention, protectionism | It has strengthened the financial position of the state, funded military expenditures, and infrastructure development. |
-| **1789-1799** | **Liberalism** | Physiocrats, Adam Smith (influence) | Free markets, limited government intervention, private property | Promoted free trade and economic freedom post-French Revolution, influencing subsequent policies. |
-| **1800s** | **Economic Nationalism** | Friedrich List (influence) | Protection of domestic industries, state-led development | Advocated for protective tariffs to support nascent industries and infrastructure development. |
-| **1945-1980s** | **Dirigisme** | Charles de Gaulle, Jean Monnet | State-led economic development, indicative planning, nationalization of key sectors | This led to the modernization of France's economy, focusing on sectors like aerospace, nuclear energy, and high-speed rail. |
-| **1980s-2000s** | **Neoliberalism** | François Mitterrand (shift in later term), Jacques Chirac | Deregulation, privatization, reduced state intervention | The privatization of many state-owned enterprises resulted in a shift towards a more market-oriented economy. |
-| **2000s-Present** | **Innovation and Digital Economy** | Emmanuel Macron, various tech leaders | Support for startups, digital transformation, global competitiveness | Emphasizes innovation, entrepreneurship, and positioning France as a leader in the tech industry. |
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| 1500s-1700s | Public Agency | Philosophy: **Mercantilism**; Main Proponents: Jean-Baptiste Colbert; Core Principles: Accumulation of wealth through trade surplus, state intervention, protectionism; Impact and Notes: It has strengthened the financial position of the state, funded military expenditures, and infrastructure development. | — |
+| 1789-1799 | Public Agency | Philosophy: **Liberalism**; Main Proponents: Physiocrats, Adam Smith (influence); Core Principles: Free markets, limited government intervention, private property; Impact and Notes: Promoted free trade and economic freedom post-French Revolution, influencing subsequent policies. | — |
+| 1800s | Public Agency | Philosophy: **Economic Nationalism**; Main Proponents: Friedrich List (influence); Core Principles: Protection of domestic industries, state-led development; Impact and Notes: Advocated for protective tariffs to support nascent industries and infrastructure development. | — |
+| 1945-1980s | Public Agency | Philosophy: **Dirigisme**; Main Proponents: Charles de Gaulle, Jean Monnet; Core Principles: State-led economic development, indicative planning, nationalization of key sectors; Impact and Notes: This led to the modernization of France's economy, focusing on sectors like aerospace, nuclear energy, and high-speed rail. | — |
+| 1980s-2000s | Public Agency | Philosophy: **Neoliberalism**; Main Proponents: François Mitterrand (shift in later term), Jacques Chirac; Core Principles: Deregulation, privatization, reduced state intervention; Impact and Notes: The privatization of many state-owned enterprises resulted in a shift towards a more market-oriented economy. | — |
+| 2000s-Present | Public Agency | Philosophy: **Innovation and Digital Economy**; Main Proponents: Emmanuel Macron, various tech leaders; Core Principles: Support for startups, digital transformation, global competitiveness; Impact and Notes: Emphasizes innovation, entrepreneurship, and positioning France as a leader in the tech industry. | — |
 
-## France Regional Government System
+## Production Facet
 
-> ...
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — National Centre for Scientific Research (CNRS), French National Institute for Health and Medical Research (INSERM), French Alternative Energies and Atomic Energy Commission (CEA), National Institute for Research in Computer Science and Automation (INRIA), National Institute for Research in Agriculture, Food and Environment (INRAE), and 13 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| National Centre for Scientific Research (CNRS) | Government Research Organization | Type: Government Research Organization; Working Model: Government funding, collaborations; Role: Conducts fundamental and applied research across all scientific fields; Parent: Ministry of Higher Education, Research and Innovation |
+| French National Institute for Health and Medical Research (INSERM) | Government Research Organization | Type: Government Research Organization; Working Model: Government funding, public-private partnerships; Role: Conducts biomedical and health research; Parent: Ministry of Health and Solidarity |
+| French Alternative Energies and Atomic Energy Commission (CEA) | Government Research Organization | Type: Government Research Organization; Working Model: Government funding, industry partnerships; Role: Focuses on nuclear energy, renewable energy, defense, and technology research; Parent: Ministry of the Armed Forces, Ministry of Economy |
+| National Institute for Research in Computer Science and Automation (INRIA) | Government Research Organization | Type: Government Research Organization; Working Model: Government funding, industry partnerships; Role: Specializes in computer science, control, and applied mathematics; Parent: Ministry of Higher Education, Research and Innovation |
+| National Institute for Research in Agriculture, Food and Environment (INRAE) | Research Institute | Type: Research Institute; Working Model: Government funding, partnerships; Role: Conducts research in agriculture, food, and environment; Parent: Ministry of Higher Education, Research, and Innovation (MESRI) |
+| Centre National d'Études Spatiales (CNES) | Government Agency | Type: Government Agency; Working Model: Government funding, international partnerships; Role: Manages French space policy and conducts space research; Parent: Ministry of Higher Education, Research and Innovation |
+| French National Research Agency (ANR) | Government Funding Agency | Type: Government Funding Agency; Working Model: Government funding, grants; Role: Provides project-based funding for research initiatives; Parent: Ministry of Higher Education, Research and Innovation |
+| Bureau de Recherches Géologiques et Minières (BRGM) | Government Research Organization | Type: Government Research Organization; Working Model: Government funding, industry partnerships; Role: Conducts research in geosciences and manages geological resources; Parent: Ministry of Ecological and Solidarity Transition |
+| National Institute of Industrial Property (INPI) | Government Agency | Type: Government Agency; Working Model: Government funding, services; Role: Oversees patents, trademarks, and intellectual property rights; Parent: Ministry of Economy and Finance |
+| Pasteur Institute | Non-Profit Research Institute | Type: Non-Profit Research Institute; Working Model: Private funding, government grants; Role: Conducts research in biology, microorganisms, diseases, and vaccines; Parent: Independent |
+| Institut Curie | Non-Profit Research Institute | Type: Non-Profit Research Institute; Working Model: Private funding, government grants; Role: Focuses on cancer research, treatment, and education; Parent: Independent |
+| Airbus Group Innovations | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, collaborations; Role: Develops aerospace and defense technologies; Parent: Airbus Group |
+| Sanofi R&D | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, collaborations; Role: Conducts pharmaceutical and biotechnological research; Parent: Sanofi |
+| TotalEnergies Research & Technology | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, partnerships; Role: Focuses on energy research, including oil, gas, and renewable energies; Parent: TotalEnergies |
+| Électricité de France (EDF) R&D | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, partnerships; Role: Conducts research in energy production, particularly nuclear and renewable energies; Parent: Électricité de France (EDF) |
+| Thales Research & Technology | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, collaborations; Role: Specializes in aerospace, defense, security, and transportation research; Parent: Thales Group |
+| Orange Labs | Private Sector R&D | Type: Private Sector R&D; Working Model: Corporate funding, collaborations; Role: Focuses on telecommunications, IT services, and digital innovation; Parent: Orange S.A. |
+| [The Carnot Network](https://www.lereseaudescarnot.fr/en): Research That Drives Industrial Innovation. | Research Institute | — |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### France Regional Government System
 
 France's regional government model is a **unitary but decentralized system**. This means that while ultimate authority lies with the central state, powers are devolved to local levels. The regional structure consists of several tiers of subnational government:
 
@@ -129,16 +200,13 @@ France's regional government model is a **unitary but decentralized system**. Th
   * Reduced number of mainland regions from 22 to 13.
   * Goal: increase economic efficiency, reduce administrative fragmentation.
 
-## ...
+### ...
 
 > French Strong Dynamics  → …
-> 
 
 > The **Cobden–Chevalier Treaty** (1860) opened up trade with Britain — this **forced some industries to modernize**, but **exports still grew slowly**.
-> 
 
 > The Cobden–Chevalier Treaty (1860) opened up trade with Britain — this forced some industries to modernize, but exports still grew slowly.
-> 
 
 ### Second Empire:
 

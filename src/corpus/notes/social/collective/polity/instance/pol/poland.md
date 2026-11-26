@@ -29,11 +29,178 @@ Notes:
 - It seems to me that SME are point less, one needs to think the economy and production a principle, being to small, you cannot invest, you cannot even upgrade (two workers needs to be working to bererly get any revenew).
 -
 
+## Overview
 
-## Economic History
+**What is this collective?** The profile records Poland as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Poland | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Ministry of Finance, National Bank of Poland (NBP), Polish Investment and Trade Agency (PAIH), Polish Agency for Enterprise Development (PARP), Industrial Development Agency (ARP), and 5 more. The table sets out each with its type and description and context.
+
+> Here is the updated table including defunct dates for key economic statecraft institutions in Poland, where applicable:
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Finance | Ministry | Role: Oversees fiscal policy, budgeting, tax administration, and public finances. | Established: 1989; Leader: Magdalena Rzeczkowska; Parent: Government of Poland |
+| National Bank of Poland (NBP) | Bank | Role: Central bank responsible for monetary policy, currency stability, and financial oversight. | Established: 1945; Leader: Adam Glapiński; Parent: Independent institution |
+| Polish Investment and Trade Agency (PAIH) | Public Agency | Role: Promotes foreign investment and supports Polish businesses in international markets. | Established: 1992; Leader: Krzysztof Drynda; Parent: Ministry of Economic Development and Technology |
+| Polish Agency for Enterprise Development (PARP) | Public Agency | Role: Supports SMEs, innovation, and entrepreneurship through various programs and funding. | Established: 2000; Leader: Małgorzata Oleszczuk; Parent: Ministry of Economic Development and Technology |
+| Industrial Development Agency (ARP) | Public Agency | Role: Supports industrial restructuring, innovation, and investment in strategic sectors. | Established: 1991; Leader: Cezariusz Lesisz; Parent: Government of Poland |
+| Office of Competition and Consumer Protection (UOKiK) | Public Agency | Role: Ensures fair competition, consumer rights protection, and market regulation. | Established: 1990; Leader: Tomasz Chróstny; Parent: Government of Poland |
+| Polish Development Fund (PFR) | Public Agency | Role: Provides financial instruments for development projects, including investments in infrastructure and innovation. | Established: 2016; Leader: Paweł Borys; Parent: Government of Poland |
+| Statistics Poland (GUS) | Public Agency | Role: National statistical agency responsible for collecting and analyzing economic data. | Established: 1918; Leader: Dominik Rozkrut; Parent: Government of Poland |
+| Bank Gospodarstwa Krajowego (BGK) | Bank | Role: State development bank that supports social and economic growth projects. | Established: 1924; Leader: Beata Daszyńska-Muzyczka; Parent: Government of Poland |
+| Polish Financial Supervision Authority (KNF) | Public Agency | Role: Supervises the financial market, including banking, insurance, and capital markets. | Established: 2006; Leader: Jacek Jastrzębski; Parent: Government of Poland |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 33 elements — Agriculture, Mining and Quarrying, Manufacturing, Energy, Construction, and 28 more. The table sets out each with its type and description. Here is an updated table summarizing the key economic sectors in Poland, including their importance and contribution to GDP:
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Agriculture | Industry | Description: - Historically significant, now modernized and highly productive.<br>- Major products include grains, potatoes, sugar beets, and dairy.; GDP contribution: 2.5% |
+| Mining and Quarrying | Industry | Description: - Rich in natural resources, especially coal and copper.<br>- Key industries include coal mining, copper mining, and salt extraction.; GDP contribution: 2.2% |
+| Manufacturing | Industry | Description: - Diverse sector including automotive, machinery, electronics, and chemicals.<br>- Growth driven by foreign investment and export-oriented production.; GDP contribution: 18.5% |
+| Energy | Industry | Description: - Mix of coal, renewables, and natural gas.<br>- Focus on energy transition and reducing reliance on coal.<br>- Development of wind and solar energy projects.; GDP contribution: 3.0% |
+| Construction | Industry | Description: - Significant growth driven by infrastructure development and urbanization.<br>- Includes residential, commercial, and public infrastructure projects.; GDP contribution: 6.5% |
+| Information and Communication Technologies (ICT) | Industry | Description: - Rapidly growing sector.<br>- Strong presence in software development, IT services, and telecommunications.<br>- Increasing role in digital economy initiatives.; GDP contribution: 7.0% |
+| Financial Services | Industry | Description: - Well-developed banking, insurance, and investment sectors.<br>- Warsaw Stock Exchange is a key regional financial hub.<br>- Growth in fintech and digital banking.; GDP contribution: 4.5% |
+| Retail and Wholesale Trade | Industry | Description: - Major contributor to GDP.<br>- Includes both domestic and international trade.<br>- Growth of e-commerce and modern retail formats.; GDP contribution: 15.0% |
+| Tourism and Hospitality | Industry | Description: - Growing sector with attractions including historical sites, natural landscapes, and cultural events.<br>- Development of wellness and eco-tourism.; GDP contribution: 2.5% |
+| Transport and Logistics | Industry | Description: - Extensive network of roads, railways, ports, and airports.<br>- Key transit hub in Central and Eastern Europe.<br>- Growth in logistics and warehousing.; GDP contribution: 6.0% |
+| Healthcare and Pharmaceuticals | Industry | Description: - Advanced healthcare services and significant pharmaceutical production.<br>- Growth in medical tourism.<br>- Increasing investment in biotech and medical research.; GDP contribution: 5.0% |
+| Education and Research | Industry | Description: - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry.; GDP contribution: 1.5% |
+| Creative Industries | Industry | Description: - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in certain niches like game development.; GDP contribution: 1.8% |
+
+> The industrial policy of the transformation produced a set of firms that compete abroad rather than in the protected domestic market. The mechanism is the same in each row — **an inherited capability plus a demanding first customer, then a product specific enough to export** — and what differs is who the first customer was: the army, the state railway, a research institute, or a foreign OEM. That difference explains why the defence firms depend on procurement politics and the software firms do not.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| [WB Group](https://www.wbgroup.pl/en/) | Industry | #: 1; Products competing internationally: Military UAVs (FlyEye), loitering munitions (Warmate), battlefield communications (FONET), artillery command systems (TOPAZ); International competitors / market: AeroVironment, Elbit Systems, IAI, Rheinmetall; Why it survived and became competitive: **System integration and proprietary engineering** — from military electronics into communications, reconnaissance and command systems; acquisitions built an integrated portfolio; international military customers |
+| [PESA](https://pesa.pl/en/) | Industry | #: 2; Products competing internationally: Regional trains, EMUs, locomotives, trams; International competitors / market: Siemens Mobility, Alstom, Stadler, Škoda, CAF; Why it survived and became competitive: **Industrial inheritance and technological upgrading** — railway repair facilities and skills, then modernisation, then original design; domestic orders supplied references before export |
+| [VIGO Photonics](https://vigophotonics.com/) | Industry | #: 3; Products competing internationally: Uncooled infrared photon detectors and advanced IR modules; International competitors / market: Hamamatsu, Teledyne, Lynred; Why it survived and became competitive: **Research commercialisation** — spun out of the Military University of Technology; differentiated IR detector technology for space, defence, medicine, industry; NASA Curiosity detector work |
+| [Creotech Instruments](https://creotech.pl/en/) | Industry | #: 4; Products competing internationally: Small satellites, platforms, electronics, complete missions; International competitors / market: GomSpace, OHB, AAC Clyde Space; Why it survived and became competitive: **Integrated engineering capability** — own HyperSat platform and the full design-manufacture-test-integrate chain; ESA contracts as the demanding institutional customer |
+| [XTPL](https://xtpl.com/) | Industry | #: 5; Products competing internationally: Ultra-precise dispensing and printing for advanced electronics; International competitors / market: Specialised microprinting and printed-electronics firms; Why it survived and became competitive: **Niche technological differentiation** — proprietary precision printing, patents, materials, partnerships; customers in China, Germany and the US. **Emerging rather than mature** |
+| [Asseco](https://asseco.com/) | Industry | #: 6; Products competing internationally: Banking, insurance, public administration, healthcare, energy software; International competitors / market: SAP, Oracle, Temenos, FIS; Why it survived and became competitive: **Sector-specific software and international expansion** — complex institutional environments where regulatory knowledge and long relationships matter; growth by acquisition |
+| [Comarch](https://www.comarch.com/) | Industry | #: 7; Products competing internationally: ERP, CRM, telecom software, financial systems, loyalty platforms; International competitors / market: SAP, Oracle, Salesforce, Ericsson, Amdocs; Why it survived and became competitive: **Long-term enterprise relationships and adaptable software** — several demanding sectors rather than one domestic market; BP, Vodafone, Telefónica, Carrefour, Heathrow |
+| [CD Projekt](https://www.cdprojekt.com/en/) | Industry | #: 8; Products competing internationally: Premium games (The Witcher, Cyberpunk); International competitors / market: EA, Ubisoft, Take-Two, Bethesda; Why it survived and became competitive: **Intellectual property and product differentiation** — internationally recognisable franchises rather than cost competition; tens of millions of copies sold |
+| [FAKRO](https://www.fakro.com/) | Industry | #: 9; Products competing internationally: Roof windows, skylights, loft ladders, blinds; International competitors / market: VELUX, Roto; Why it survived and became competitive: **Product specialisation, scale and distribution** — second-largest roof-window producer by its own account; R&D, patents and distribution in 70+ countries |
+| [Wielton](https://wieltongroup.com/en/) | Industry | #: 10; Products competing internationally: Semi-trailers, trailers, truck bodies; International competitors / market: Schmitz Cargobull, Krone, Kögel, Kässbohrer; Why it survived and became competitive: **Manufacturing modernisation and international expansion** — from repairs and modernisation to original production; automated manufacturing, certification, R&D, acquisitions |
+| [Apator](https://www.apator.com/en/) | Industry | #: 11; Products competing internationally: Electricity, water, heat and gas meters; grid automation; International competitors / market: Landis+Gyr, Itron, Kamstrup, Diehl; Why it survived and became competitive: **Accumulated specialisation and hardware-software integration** — metering expertise extended into smart meters and utility management; 60+ countries |
+| [SATEL](https://www.satel.pl/en/) | Industry | #: 12; Products competing internationally: Intruder alarms, fire detection, access control; International competitors / market: Bosch, Honeywell, Siemens, Ajax Systems; Why it survived and became competitive: **In-house development and manufacturing** — engineering, electronics, firmware, testing kept in-house; installer and distributor networks in 70+ countries |
+| [APS Energia](https://apsenergia.pl/en/) | Industry | #: 13; Products competing internationally: UPS, rectifiers, inverters, traction power, energy storage; International competitors / market: ABB, Schneider Electric, Siemens, Vertiv; Why it survived and became competitive: **Specialised engineering and customised solutions** — design, production, installation and service for power, transport, medicine, telecom, defence |
+| [GOODRAM / Wilk Elektronik](https://www.goodram.com/en/) | Industry | #: 14; Products competing internationally: DRAM modules, SSDs, flash, industrial memory; International competitors / market: Samsung, Kingston, Micron, Crucial; Why it survived and became competitive: **Niche specialisation, distribution to manufacturing** — a distributor that built its own brand and plant; engineering and quality control in industrial memory |
+| [Selena Group](https://selena.com/en/) | Industry | #: 15; Products competing internationally: Polyurethane foams, adhesives, sealants, insulation; International competitors / market: Sika, Henkel, Dow, Mapei; Why it survived and became competitive: **Product development, branding and international manufacturing** — construction chemicals taken abroad through subsidiaries and plants; assembly foams as the defensible niche |
+| [PCO](https://pcosa.com.pl/en/) | Industry | #: 16; Products competing internationally: Night vision, thermal imaging, laser systems, military optoelectronics; International competitors / market: Thales, Hensoldt, Leonardo, Elbit; Why it survived and became competitive: **Accumulated defence research** — decades in night vision and thermal imaging, in-house R&D, adaptation to military platforms; domestic defence ecosystem |
+| [PIT-RADWAR](https://www.pitradwar.com/) | Industry | #: 17; Products competing internationally: Military radar, air defence, battlefield surveillance, command systems; International competitors / market: Thales, Saab, Hensoldt, Rheinmetall; Why it survived and became competitive: **Specialised electronics and systems engineering** — radar design through production and support; complete lifecycle in demanding defence markets |
+| [MESKO](https://www.mesko.com.pl/) | Industry | #: 18; Products competing internationally: Piorun and Grom air-defence missiles, anti-tank missiles, ammunition; International competitors / market: RTX (Stinger), MBDA (Mistral), Saab (RBS 70); Why it survived and became competitive: **Accumulated defence-industrial capability and product improvement** — inherited ammunition and missile production, then the Piorun system; foreign sales including US procurement |
+| [Huta Stalowa Wola](https://www.hsw.pl/) | Industry | #: 19; Products competing internationally: Krab howitzers, Rak mortars, Borsuk IFVs, artillery; International competitors / market: Hanwha, KNDS, Rheinmetall, BAE Systems; Why it survived and became competitive: **Industrial inheritance, state-supported engineering, product development** — heavy manufacturing retained and turned into complex armoured systems; **dependent on product performance, delivery and political procurement relationships** |
+| [Lubawa](https://lubawa.com.pl/en/) | Industry | #: 20; Products competing internationally: Body armour, CBRN protection, EOD suits, camouflage, technical textiles; International competitors / market: Avon Protection, Mehler, Sioen, Point Blank; Why it survived and became competitive: **Specialised manufacturing and compliance** — broad protective portfolio, armed-forces and police customers, NATO-related certification and customisation |
+
+> The three clusters worth naming: **defence and optoelectronics** (WB, PCO, PIT-RADWAR, MESKO, HSW, Lubawa, APS), which inherited state defence capability and now depend on procurement politics; **rail and heavy vehicles** (PESA, Wielton), which inherited repair works and upgraded into design; and **software, photonics and instruments** (Asseco, Comarch, CD Projekt, VIGO, XTPL, Apator, SATEL), where the first customer was a bank, a telecom, a research institute or a player — not the state.
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Polish Academy of Sciences (PAN), National Centre for Research and Development (NCBR), Institute of Fundamental Technological Research (IPPT PAN), Łukasiewicz Research Network, Institute of Physics, PAN, and 13 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| [Polish Academy of Sciences (PAN)](/view.html?p=notes/social/collective/governance/actor/instance/research/pol/polish-academy-of-sciences.md) | Research Institute | Established: 1952; Parent: Independent; Focus: Multidisciplinary scientific research; 📝 Annotation: National academy overseeing over 70 scientific institutes. |
+| National Centre for Research and Development (NCBR) | Research Institute | Established: 2007; Parent: Ministry of Science and Higher Education; Focus: Research funding and innovation programs; 📝 Annotation: Funds applied R\&D and tech transfer projects. |
+| Institute of Fundamental Technological Research (IPPT PAN) | Research Institute | Established: 1953; Parent: PAN; Focus: Engineering and tech research; 📝 Annotation: PAN’s leading institute for civil engineering, mechanics, and ICT. |
+| [Łukasiewicz Research Network](/view.html?p=notes/social/collective/governance/actor/instance/research/pol/lukasiewicz-research-network.md) | Research Institute | Established: 2019; Parent: Ministry of Science and Higher Education; Focus: Applied R\&D, industrial technology; 📝 Annotation: 22 institutes in 12 cities under one brand and a coordinating centre; consolidated from 38 since the 2019 act. |
+| Institute of Physics, PAN | Research Institute | Established: 1953; Parent: PAN; Focus: Physics, materials science; 📝 Annotation: Renowned in quantum optics, semiconductor physics. |
+| Polish Institute of Energy | Research Institute | Established: 1956; Parent: Ministry of Energy; Focus: Energy systems & policy; 📝 Annotation: Supports national energy planning and innovation. |
+| Institute of Biotechnology and Antibiotics (IBA) | Research Institute | Established: 1983; Parent: Ministry of Science; Focus: Biotechnology, pharma R\&D; 📝 Annotation: Bridges science and industry in drug development. |
+| Institute of Agricultural and Food Biotechnology (IBPRS) | Research Institute | Established: 1952; Parent: Ministry of Agriculture; Focus: Agri-food and biotech; 📝 Annotation: Works on food safety, fermentation, GMO research. |
+| Space Research Centre (CBK PAN) | Research Institute | Established: 1977; Parent: PAN; Focus: Space, satellite systems; 📝 Annotation: Collaborates on ESA missions and remote sensing. |
+| Institute of Organic Chemistry, PAN | Research Institute | Established: 1964; Parent: PAN; Focus: Organic synthesis, materials; 📝 Annotation: Strong international publication record. |
+| National Science Centre (NCN) | Research Institute | Established: 2010; Parent: Ministry of Science; Focus: Basic science funding; 📝 Annotation: Poland’s main body for curiosity-driven research. |
+| National Information Processing Institute (OPI PIB) | Research Institute | Established: 1990; Parent: Ministry of Science; Focus: Data science, digital gov tools; 📝 Annotation: Developer of POL-on and RAD-on science databases. |
+| Ministry of Science and Higher Education | Research Institute | Established: 2006; Parent: Government; Focus: R\&D strategy, funding policy; 📝 Annotation: Top-level policy-making and coordination. |
+| Wrocław Technology Park | Research Institute | Established: 1998; Parent: Local/regional stakeholders; Focus: Innovation support, startup hub; 📝 Annotation: Hosts R\&D labs and tech firms in Lower Silesia. |
+| Innovation and Industry Liaison Offices (IILO) | Research Institute | Established: Varies; Parent: University units; Focus: Academia–industry tech transfer; 📝 Annotation: E.g., at Warsaw University of Technology, AGH, etc. |
+| Gdańsk Science and Technology Park | Research Institute | Established: 2001; Parent: Pomeranian Science and Tech; Focus: Incubation, biotech, ICT; 📝 Annotation: Interdisciplinary hub for northern Poland. |
+| Poznań Science and Technology Park | Research Institute | Established: 1995; Parent: Adam Mickiewicz University Foundation; Focus: Applied R\&D, business support; 📝 Annotation: One of the oldest tech parks in Poland. |
+| European Union Programs (Horizon Europe, etc.) | Program | Parent: European Commission; Focus: Funding and partnerships; 📝 Annotation: EU-backed R\&D consortia and research mobility programs. |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 5 elements — Pre-World War II (1918-1939), Post-World War II (1945-1989), Transition Period (1989-2004), EU Membership (2004-Present), Recent Developments (2010s-2020s). The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Pre-World War II (1918-1939) | Policy | - Rebuilding the economy after independence in 1918.<br>- Focus on industrialization, especially in mining, steel, and manufacturing.<br>- Establishment of the Central Industrial Region (COP) to promote heavy industry and defense. |
+| Post-World War II (1945-1989) | Policy | - Central planning under communist rule.<br>- Nationalization of industries.<br>- Focus on heavy industry, mining, and steel production.<br>- Establishment of large state-owned enterprises (SOEs).<br>- Industrial policy directed by Five-Year Plans. |
+| Transition Period (1989-2004) | Policy | - Shift from a centrally planned to a market economy.<br>- Privatization of state-owned enterprises.<br>- Structural reforms to liberalize the economy.<br>- Emphasis on attracting foreign direct investment (FDI).<br>- Integration into the European Union (EU) initiated. |
+| EU Membership (2004-Present) | Policy | - EU membership in 2004, leading to regulatory alignment with EU standards.<br>- Focus on modernization and innovation.<br>- Development of high-tech industries, including IT and electronics.<br>- Emphasis on small and medium-sized enterprises (SMEs) and entrepreneurship.<br>- Utilization of EU structural funds for regional development.<br>- Promotion of sustainable and green technologies. |
+| Recent Developments (2010s-2020s) | Policy | - Emphasis on Industry 4.0 and digital transformation.<br>- Development of special economic zones (SEZs) to attract investment.<br>- Implementation of the "Strategy for Responsible Development" focusing on innovation, infrastructure, and human capital.<br>- Support for research and development (R&D) and collaboration between industry and academia.<br>- Focus on energy transition and reducing carbon emissions. |
+
+### The transformation instruments and the supply chain
+
+> The industrial policy of the transition had a menu of instruments rather than a doctrine: tax preferences, subsidies and grants, state guarantees and sureties, tariff and non-tariff protection, sectoral and enterprise restructuring programmes, settlement proceedings with creditors, and the institutions built to administer them. The ministry's own account is in [Industrial Policy of Poland During the Transformation Period](/view.html?p=documents/books/oecd-industrial-policy-of-poland-transformation-period.md); the academic treatment of the instrument set is [Kożuch](/view.html?p=documents/papers/kozuch-instruments-of-industrial-policy-restructuring.md).
+
+> What the instruments produced is the FDI channel, and the corpus keeps the two studies that measure it. [Weresa (2004)](/view.html?p=documents/papers/weresa-2004-can-fdi-help-poland-catch-up-with-the-eu.md) finds FDI correlated with innovation effort across industrial branches — **except in low-technology industries**, so the catch-up works where absorptive capacity exists. [Domański & Gwosdz (2009)](/view.html?p=documents/papers/domanski-gwosdz-2009-embedded-production-system-automotive-poland.md) show the mechanism in the automotive chain, on a survey of over 550 suppliers: strong upgrading in **quality, cost, adaptability and response time**, far weaker in **R&D and design**, with local brands and own IP thin. The localized capabilities that embed the production system are also the ceiling on the country's role.
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 > Here's a summarized table outlining key periods and developments in **Poland's economic history**:
-> 
 
 | Period | Key Events and Developments |
 | --- | --- |
@@ -46,65 +213,7 @@ Notes:
 | **1989-2004** | Transition to a market economy; economic reforms, privatization, and integration with Western Europe. |
 | **2004-Present** | EU membership in 2004; significant economic growth, development of diverse industries, increasing integration into the global economy. |
 
-## Economic Statecraft Institutions
-
-> Here is the updated table including defunct dates for key economic statecraft institutions in Poland, where applicable:
-> 
-
-| Institution | Established | Defunct Date | President/Leader | Parent Organization | Key Roles and Functions |
-| --- | --- | --- | --- | --- | --- |
-| **Ministry of Finance** | 1989 | N/A | Magdalena Rzeczkowska | Government of Poland | Oversees fiscal policy, budgeting, tax administration, and public finances. |
-| **National Bank of Poland (NBP)** | 1945 | N/A | Adam Glapiński | Independent institution | Central bank responsible for monetary policy, currency stability, and financial oversight. |
-| **Polish Investment and Trade Agency (PAIH)** | 1992 | N/A | Krzysztof Drynda | Ministry of Economic Development and Technology | Promotes foreign investment and supports Polish businesses in international markets. |
-| **Polish Agency for Enterprise Development (PARP)** | 2000 | N/A | Małgorzata Oleszczuk | Ministry of Economic Development and Technology | Supports SMEs, innovation, and entrepreneurship through various programs and funding. |
-| **Industrial Development Agency (ARP)** | 1991 | N/A | Cezariusz Lesisz | Government of Poland | Supports industrial restructuring, innovation, and investment in strategic sectors. |
-| **Office of Competition and Consumer Protection (UOKiK)** | 1990 | N/A | Tomasz Chróstny | Government of Poland | Ensures fair competition, consumer rights protection, and market regulation. |
-| **Polish Development Fund (PFR)** | 2016 | N/A | Paweł Borys | Government of Poland | Provides financial instruments for development projects, including investments in infrastructure and innovation. |
-| **Statistics Poland (GUS)** | 1918 | N/A | Dominik Rozkrut | Government of Poland | National statistical agency responsible for collecting and analyzing economic data. |
-| **Bank Gospodarstwa Krajowego (BGK)** | 1924 | N/A | Beata Daszyńska-Muzyczka | Government of Poland | State development bank that supports social and economic growth projects. |
-| **Polish Financial Supervision Authority (KNF)** | 2006 | N/A | Jacek Jastrzębski | Government of Poland | Supervises the financial market, including banking, insurance, and capital markets. |
-
-## Industrial Policy
-
-Here is a detailed table summarizing key periods and developments in Poland's industrial policy:
-
-| Period | Key Policies and Developments |
-| --- | --- |
-| **Pre-World War II (1918-1939)** | - Rebuilding the economy after independence in 1918.<br>- Focus on industrialization, especially in mining, steel, and manufacturing.<br>- Establishment of the Central Industrial Region (COP) to promote heavy industry and defense. |
-| **Post-World War II (1945-1989)** | - Central planning under communist rule.<br>- Nationalization of industries.<br>- Focus on heavy industry, mining, and steel production.<br>- Establishment of large state-owned enterprises (SOEs).<br>- Industrial policy directed by Five-Year Plans. |
-| **Transition Period (1989-2004)** | - Shift from a centrally planned to a market economy.<br>- Privatization of state-owned enterprises.<br>- Structural reforms to liberalize the economy.<br>- Emphasis on attracting foreign direct investment (FDI).<br>- Integration into the European Union (EU) initiated. |
-| **EU Membership (2004-Present)** | - EU membership in 2004, leading to regulatory alignment with EU standards.<br>- Focus on modernization and innovation.<br>- Development of high-tech industries, including IT and electronics.<br>- Emphasis on small and medium-sized enterprises (SMEs) and entrepreneurship.<br>- Utilization of EU structural funds for regional development.<br>- Promotion of sustainable and green technologies. |
-| **Recent Developments (2010s-2020s)** | - Emphasis on Industry 4.0 and digital transformation.<br>- Development of special economic zones (SEZs) to attract investment.<br>- Implementation of the "Strategy for Responsible Development" focusing on innovation, infrastructure, and human capital.<br>- Support for research and development (R&D) and collaboration between industry and academia.<br>- Focus on energy transition and reducing carbon emissions. |
-
-### The transformation instruments and the supply chain
-
-> The industrial policy of the transition had a menu of instruments rather than a doctrine: tax preferences, subsidies and grants, state guarantees and sureties, tariff and non-tariff protection, sectoral and enterprise restructuring programmes, settlement proceedings with creditors, and the institutions built to administer them. The ministry's own account is in [Industrial Policy of Poland During the Transformation Period](/view.html?p=documents/books/oecd-industrial-policy-of-poland-transformation-period.md); the academic treatment of the instrument set is [Kożuch](/view.html?p=documents/papers/kozuch-instruments-of-industrial-policy-restructuring.md).
-
-> What the instruments produced is the FDI channel, and the corpus keeps the two studies that measure it. [Weresa (2004)](/view.html?p=documents/papers/weresa-2004-can-fdi-help-poland-catch-up-with-the-eu.md) finds FDI correlated with innovation effort across industrial branches — **except in low-technology industries**, so the catch-up works where absorptive capacity exists. [Domański & Gwosdz (2009)](/view.html?p=documents/papers/domanski-gwosdz-2009-embedded-production-system-automotive-poland.md) show the mechanism in the automotive chain, on a survey of over 550 suppliers: strong upgrading in **quality, cost, adaptability and response time**, far weaker in **R&D and design**, with local brands and own IP thin. The localized capabilities that embed the production system are also the ceiling on the country's role.
-
-## Economic Sectors
-
-Here is an updated table summarizing the key economic sectors in Poland, including their importance and contribution to GDP:
-
-| Economic Sector | Description and Key Developments | GDP Contribution (%) |
-| --- | --- | --- |
-| **Agriculture** | - Historically significant, now modernized and highly productive.<br>- Major products include grains, potatoes, sugar beets, and dairy. | 2.5% |
-| **Mining and Quarrying** | - Rich in natural resources, especially coal and copper.<br>- Key industries include coal mining, copper mining, and salt extraction. | 2.2% |
-| **Manufacturing** | - Diverse sector including automotive, machinery, electronics, and chemicals.<br>- Growth driven by foreign investment and export-oriented production. | 18.5% |
-| **Energy** | - Mix of coal, renewables, and natural gas.<br>- Focus on energy transition and reducing reliance on coal.<br>- Development of wind and solar energy projects. | 3.0% |
-| **Construction** | - Significant growth driven by infrastructure development and urbanization.<br>- Includes residential, commercial, and public infrastructure projects. | 6.5% |
-| **Information and Communication Technologies (ICT)** | - Rapidly growing sector.<br>- Strong presence in software development, IT services, and telecommunications.<br>- Increasing role in digital economy initiatives. | 7.0% |
-| **Financial Services** | - Well-developed banking, insurance, and investment sectors.<br>- Warsaw Stock Exchange is a key regional financial hub.<br>- Growth in fintech and digital banking. | 4.5% |
-| **Retail and Wholesale Trade** | - Major contributor to GDP.<br>- Includes both domestic and international trade.<br>- Growth of e-commerce and modern retail formats. | 15.0% |
-| **Tourism and Hospitality** | - Growing sector with attractions including historical sites, natural landscapes, and cultural events.<br>- Development of wellness and eco-tourism. | 2.5% |
-| **Transport and Logistics** | - Extensive network of roads, railways, ports, and airports.<br>- Key transit hub in Central and Eastern Europe.<br>- Growth in logistics and warehousing. | 6.0% |
-| **Healthcare and Pharmaceuticals** | - Advanced healthcare services and significant pharmaceutical production.<br>- Growth in medical tourism.<br>- Increasing investment in biotech and medical research. | 5.0% |
-| **Education and Research** | - Strong emphasis on higher education and research institutions.<br>- Significant R&D activities across various fields.<br>- Collaboration between academia and industry. | 1.5% |
-| **Creative Industries** | - Includes media, entertainment, design, and gaming.<br>- Known for innovation and global presence in certain niches like game development. | 1.8% |
-
-## Economic Statesman
-
-Here's a detailed table summarizing key economic and industrial strategists in Poland, highlighting their contributions and roles in shaping the country's economic and industrial policies:
+### Economic Statesman
 
 | Name | Period | Role/Position | Key Contributions and Policies |
 | --- | --- | --- | --- |
@@ -119,32 +228,7 @@ Here's a detailed table summarizing key economic and industrial strategists in P
 | **Henryka Bochniarz** | 1999-present | President of the Polish Confederation Lewiatan | Advocates for business-friendly policies and supports economic reforms to enhance Poland's competitiveness. |
 | **Tadeusz Kościński** | 2019-2021 | Minister of Finance | Focused on digital transformation, tax system reforms, and supporting businesses during the COVID-19 pandemic. |
 
-## 🇵🇱 Research and Development (R\&D) Actors
-
-
-| Institution                                                    | Established | Defunct Date | Parent Organization                      | Primary Focus Areas                      | 📝 Annotation                                                      |
-| -------------------------------------------------------------- | ----------- | ------------ | ---------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------ |
-| **[Polish Academy of Sciences (PAN)](/view.html?p=notes/social/collective/governance/actor/instance/research/pol/polish-academy-of-sciences.md)**                           | 1952        | N/A          | Independent                              | Multidisciplinary scientific research    | National academy overseeing over 70 scientific institutes.         |
-| **National Centre for Research and Development (NCBR)**        | 2007        | N/A          | Ministry of Science and Higher Education | Research funding and innovation programs | Funds applied R\&D and tech transfer projects.                     |
-| **Institute of Fundamental Technological Research (IPPT PAN)** | 1953        | N/A          | PAN                                      | Engineering and tech research            | PAN’s leading institute for civil engineering, mechanics, and ICT. |
-| **[Łukasiewicz Research Network](/view.html?p=notes/social/collective/governance/actor/instance/research/pol/lukasiewicz-research-network.md)** | 2019 | N/A | Ministry of Science and Higher Education | Applied R\&D, industrial technology | 22 institutes in 12 cities under one brand and a coordinating centre; consolidated from 38 since the 2019 act. |
-| **Institute of Physics, PAN**                                  | 1953        | N/A          | PAN                                      | Physics, materials science               | Renowned in quantum optics, semiconductor physics.                 |
-| **Polish Institute of Energy**                                 | 1956        | N/A          | Ministry of Energy                       | Energy systems & policy                  | Supports national energy planning and innovation.                  |
-| **Institute of Biotechnology and Antibiotics (IBA)**           | 1983        | N/A          | Ministry of Science                      | Biotechnology, pharma R\&D               | Bridges science and industry in drug development.                  |
-| **Institute of Agricultural and Food Biotechnology (IBPRS)**   | 1952        | N/A          | Ministry of Agriculture                  | Agri-food and biotech                    | Works on food safety, fermentation, GMO research.                  |
-| **Space Research Centre (CBK PAN)**                            | 1977        | N/A          | PAN                                      | Space, satellite systems                 | Collaborates on ESA missions and remote sensing.                   |
-| **Institute of Organic Chemistry, PAN**                        | 1964        | N/A          | PAN                                      | Organic synthesis, materials             | Strong international publication record.                           |
-| **National Science Centre (NCN)**                              | 2010        | N/A          | Ministry of Science                      | Basic science funding                    | Poland’s main body for curiosity-driven research.                  |
-| **National Information Processing Institute (OPI PIB)**        | 1990        | N/A          | Ministry of Science                      | Data science, digital gov tools          | Developer of POL-on and RAD-on science databases.                  |
-| **Ministry of Science and Higher Education**                   | 2006        | N/A          | Government                               | R\&D strategy, funding policy            | Top-level policy-making and coordination.                          |
-| **Wrocław Technology Park**                                    | 1998        | N/A          | Local/regional stakeholders              | Innovation support, startup hub          | Hosts R\&D labs and tech firms in Lower Silesia.                   |
-| **Innovation and Industry Liaison Offices (IILO)**             | Varies      | N/A          | University units                         | Academia–industry tech transfer          | E.g., at Warsaw University of Technology, AGH, etc.                |
-| **Gdańsk Science and Technology Park**                         | 2001        | N/A          | Pomeranian Science and Tech              | Incubation, biotech, ICT                 | Interdisciplinary hub for northern Poland.                         |
-| **Poznań Science and Technology Park**                         | 1995        | N/A          | Adam Mickiewicz University Foundation    | Applied R\&D, business support           | One of the oldest tech parks in Poland.                            |
-| **European Union Programs (Horizon Europe, etc.)**             | N/A         | N/A          | European Commission                      | Funding and partnerships                 | EU-backed R\&D consortia and research mobility programs.           |
-
-
-## The Public Science System
+### The Public Science System
 
 > The science system is the part of the Polish transition that did **not** follow the economy's shock therapy. Where the economy was liberalised in a few years, the public science system changed by accretion over two decades — and it changed differently in each of its three research-performing sectors, which is the finding of [Heinecke (2016)](/view.html?p=documents/papers/heinecke-2016-polish-public-science-system.md).
 
@@ -160,7 +244,7 @@ Here's a detailed table summarizing key economic and industrial strategists in P
 
 > Read against the note's economics, the contrast is the point. Poland's economy is the textbook case of rapid institutional replacement; its science system is a textbook case of gradual, path-dependent change — the same country, two speeds, and the difference is the sector's relation to the state budget.
 
-## 🇵🇱 Poland: 1945–1989
+### 🇵🇱 Poland: 1945–1989
 
 > Capacity (Potential) vs. Outcome:  Although **Communist Poland** possessed a strong **R&D** infrastructure, considerable technical expertise, and an abundance of skilled manpower, it failed to capitalize on these assets due to distorted incentives and the absence of market-responsive feedback mechanisms.
 
@@ -247,7 +331,7 @@ Here's a detailed table summarizing key economic and industrial strategists in P
 
 > Outcomes: While the inputs are well described, a few sentences on outputs (e.g., patents, major innovations, or scientific publications) would help evaluate effectiveness.
 
-## On Poland Miracle
+### On Poland Miracle
 
 > Is Poland’s growth miracle really about creating a new economic structure, or rather about effectively leveraging the best elements of the inherited communist-era economy—which was largely an inheritance rather than an innovation—and then unlocking its potential through market mechanisms, competition, feedback loops, improvements in the innovation ecosystem, and greater export orientation? In other words, did Poland’s post-1990 success rely primarily on activating and enhancing the economic foundation that was already present at the end of communism?
 
@@ -273,7 +357,7 @@ Here's a detailed table summarizing key economic and industrial strategists in P
 * Rather than creating a new economy wholesale, Poland’s growth was largely about **activating latent productive potential that was underused or misallocated under communism**.
 * This involved **modernizing infrastructure, reforming institutions, improving human capital quality**, but crucially, these changes operated on a **pre-existing foundation**.
 
-## Poland Techno-Economic Policy Play Book > 1990
+### Poland Techno-Economic Policy Play Book > 1990
 
 > To which extend does laizzes-faire has driven poland progress after 1990? Laissez-faire principles jumpstarted Poland’s transition and export-led growth, but progress relied heavily on strategic government interventions and institutional frameworks to address market failures, foster innovation, and manage social impacts. Poland’s success is thus best understood as a hybrid model — market liberalization combined with targeted techno-economic state policies.
 
@@ -322,7 +406,7 @@ Here's a detailed table summarizing key economic and industrial strategists in P
 * Infrastructure improvements boosting competitiveness.
 * Ongoing digital transformation accelerating post-2010.
 
-## GDP-PPP Measurement & Interpretation
+### GDP-PPP Measurement & Interpretation
 
 While World Bank claims Poland has twice GDP per capita of China, if you look at these indicators, it appears that Chinese living standards are higher.
 
@@ -344,7 +428,7 @@ Poland's living standards appear to be, in fact, midway between China's and Mexi
 
 > You can get a “sugar high” in growth by pushing fertility very low, below replacement People work a lot, save the money, and to the extent they have kids, invest a lot in a few kids While this turbo charges growth, it’s hard to get out of the resulting low fertility equilibrium
 
-## Poland FDI-Local Linkage
+### Poland FDI-Local Linkage
 
 | Phase                            | Conditionality Instrument                      | Purpose/Effect                                                |
 | -------------------------------- | ---------------------------------------------- | ------------------------------------------------------------- |
@@ -353,36 +437,6 @@ Poland's living standards appear to be, in fact, midway between China's and Mexi
 | **SEZ regimes (post‑1995)**      | Tax relief tied to local sourcing/job targets  | Anchored MNCs’ commitment to regional value chain integration |
 | **Supplier programs**            | Training, finance, tech support                | Built local SME capacity to meet anchor firm standards        |
 | **EU accession era (post-2004)** | EU funding replace protective tariffs/policies | Upgraded local firms via capacity building, innovation grants |
-
-
-## Firms Competing Internationally
-
-> The industrial policy of the transformation produced a set of firms that compete abroad rather than in the protected domestic market. The mechanism is the same in each row — **an inherited capability plus a demanding first customer, then a product specific enough to export** — and what differs is who the first customer was: the army, the state railway, a research institute, or a foreign OEM. That difference explains why the defence firms depend on procurement politics and the software firms do not.
-
-| # | Company | Products competing internationally | International competitors / market | Why it survived and became competitive |
-|---:|---|---|---|---|
-| 1 | [WB Group](https://www.wbgroup.pl/en/) | Military UAVs (FlyEye), loitering munitions (Warmate), battlefield communications (FONET), artillery command systems (TOPAZ) | AeroVironment, Elbit Systems, IAI, Rheinmetall | **System integration and proprietary engineering** — from military electronics into communications, reconnaissance and command systems; acquisitions built an integrated portfolio; international military customers |
-| 2 | [PESA](https://pesa.pl/en/) | Regional trains, EMUs, locomotives, trams | Siemens Mobility, Alstom, Stadler, Škoda, CAF | **Industrial inheritance and technological upgrading** — railway repair facilities and skills, then modernisation, then original design; domestic orders supplied references before export |
-| 3 | [VIGO Photonics](https://vigophotonics.com/) | Uncooled infrared photon detectors and advanced IR modules | Hamamatsu, Teledyne, Lynred | **Research commercialisation** — spun out of the Military University of Technology; differentiated IR detector technology for space, defence, medicine, industry; NASA Curiosity detector work |
-| 4 | [Creotech Instruments](https://creotech.pl/en/) | Small satellites, platforms, electronics, complete missions | GomSpace, OHB, AAC Clyde Space | **Integrated engineering capability** — own HyperSat platform and the full design-manufacture-test-integrate chain; ESA contracts as the demanding institutional customer |
-| 5 | [XTPL](https://xtpl.com/) | Ultra-precise dispensing and printing for advanced electronics | Specialised microprinting and printed-electronics firms | **Niche technological differentiation** — proprietary precision printing, patents, materials, partnerships; customers in China, Germany and the US. **Emerging rather than mature** |
-| 6 | [Asseco](https://asseco.com/) | Banking, insurance, public administration, healthcare, energy software | SAP, Oracle, Temenos, FIS | **Sector-specific software and international expansion** — complex institutional environments where regulatory knowledge and long relationships matter; growth by acquisition |
-| 7 | [Comarch](https://www.comarch.com/) | ERP, CRM, telecom software, financial systems, loyalty platforms | SAP, Oracle, Salesforce, Ericsson, Amdocs | **Long-term enterprise relationships and adaptable software** — several demanding sectors rather than one domestic market; BP, Vodafone, Telefónica, Carrefour, Heathrow |
-| 8 | [CD Projekt](https://www.cdprojekt.com/en/) | Premium games (The Witcher, Cyberpunk) | EA, Ubisoft, Take-Two, Bethesda | **Intellectual property and product differentiation** — internationally recognisable franchises rather than cost competition; tens of millions of copies sold |
-| 9 | [FAKRO](https://www.fakro.com/) | Roof windows, skylights, loft ladders, blinds | VELUX, Roto | **Product specialisation, scale and distribution** — second-largest roof-window producer by its own account; R&D, patents and distribution in 70+ countries |
-| 10 | [Wielton](https://wieltongroup.com/en/) | Semi-trailers, trailers, truck bodies | Schmitz Cargobull, Krone, Kögel, Kässbohrer | **Manufacturing modernisation and international expansion** — from repairs and modernisation to original production; automated manufacturing, certification, R&D, acquisitions |
-| 11 | [Apator](https://www.apator.com/en/) | Electricity, water, heat and gas meters; grid automation | Landis+Gyr, Itron, Kamstrup, Diehl | **Accumulated specialisation and hardware-software integration** — metering expertise extended into smart meters and utility management; 60+ countries |
-| 12 | [SATEL](https://www.satel.pl/en/) | Intruder alarms, fire detection, access control | Bosch, Honeywell, Siemens, Ajax Systems | **In-house development and manufacturing** — engineering, electronics, firmware, testing kept in-house; installer and distributor networks in 70+ countries |
-| 13 | [APS Energia](https://apsenergia.pl/en/) | UPS, rectifiers, inverters, traction power, energy storage | ABB, Schneider Electric, Siemens, Vertiv | **Specialised engineering and customised solutions** — design, production, installation and service for power, transport, medicine, telecom, defence |
-| 14 | [GOODRAM / Wilk Elektronik](https://www.goodram.com/en/) | DRAM modules, SSDs, flash, industrial memory | Samsung, Kingston, Micron, Crucial | **Niche specialisation, distribution to manufacturing** — a distributor that built its own brand and plant; engineering and quality control in industrial memory |
-| 15 | [Selena Group](https://selena.com/en/) | Polyurethane foams, adhesives, sealants, insulation | Sika, Henkel, Dow, Mapei | **Product development, branding and international manufacturing** — construction chemicals taken abroad through subsidiaries and plants; assembly foams as the defensible niche |
-| 16 | [PCO](https://pcosa.com.pl/en/) | Night vision, thermal imaging, laser systems, military optoelectronics | Thales, Hensoldt, Leonardo, Elbit | **Accumulated defence research** — decades in night vision and thermal imaging, in-house R&D, adaptation to military platforms; domestic defence ecosystem |
-| 17 | [PIT-RADWAR](https://www.pitradwar.com/) | Military radar, air defence, battlefield surveillance, command systems | Thales, Saab, Hensoldt, Rheinmetall | **Specialised electronics and systems engineering** — radar design through production and support; complete lifecycle in demanding defence markets |
-| 18 | [MESKO](https://www.mesko.com.pl/) | Piorun and Grom air-defence missiles, anti-tank missiles, ammunition | RTX (Stinger), MBDA (Mistral), Saab (RBS 70) | **Accumulated defence-industrial capability and product improvement** — inherited ammunition and missile production, then the Piorun system; foreign sales including US procurement |
-| 19 | [Huta Stalowa Wola](https://www.hsw.pl/) | Krab howitzers, Rak mortars, Borsuk IFVs, artillery | Hanwha, KNDS, Rheinmetall, BAE Systems | **Industrial inheritance, state-supported engineering, product development** — heavy manufacturing retained and turned into complex armoured systems; **dependent on product performance, delivery and political procurement relationships** |
-| 20 | [Lubawa](https://lubawa.com.pl/en/) | Body armour, CBRN protection, EOD suits, camouflage, technical textiles | Avon Protection, Mehler, Sioen, Point Blank | **Specialised manufacturing and compliance** — broad protective portfolio, armed-forces and police customers, NATO-related certification and customisation |
-
-> The three clusters worth naming: **defence and optoelectronics** (WB, PCO, PIT-RADWAR, MESKO, HSW, Lubawa, APS), which inherited state defence capability and now depend on procurement politics; **rail and heavy vehicles** (PESA, Wielton), which inherited repair works and upgraded into design; and **software, photonics and instruments** (Asseco, Comarch, CD Projekt, VIGO, XTPL, Apator, SATEL), where the first customer was a bank, a telecom, a research institute or a player — not the state.
 
 ## References
 

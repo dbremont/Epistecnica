@@ -1,10 +1,12 @@
 ---
-tags: [note]
+tags: [note, patent, data]
 ---
 
 # Patent Data
 
 > Mapping and understanding the technology landscape.
+
+> Source notes: [Patent analytics](https://github.com/csiglab/Arbitriologia/blob/main/docs/Modelling/Patent%20Analytics.md). For the argument about what the patent is and is not — the abuse of IP, the IP mentality, and why the patent is not a valid measure, target or theory — see [An Essay on the Patent System](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-patent-system.md).
 
 - [ ]  Data Sources
 - [ ]  

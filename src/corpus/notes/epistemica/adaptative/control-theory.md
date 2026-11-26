@@ -32,3 +32,4 @@ tags: [note]
 - http://bactra.org/notebooks/control.html
 - http://bactra.org/notebooks/half-truths-calc-var-opt-ctrl.html
 - https://dani2442.github.io/posts/continuous-rl/
+- [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) — the circuit control theory formalises

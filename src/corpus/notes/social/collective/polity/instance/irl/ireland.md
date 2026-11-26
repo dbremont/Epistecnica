@@ -4,12 +4,143 @@ tags: [note, social]
 
 # Ireland
 
-Tags: Observatorio
-ID: PRO-1317
-L: 7
-Status: Not started
+> This profile records Ireland as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
+
+**What is this collective?** The profile records Ireland as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Ireland | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 16 elements — Agriculture, Mining and Quarrying, Manufacturing, Utilities, Construction, and 11 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Agriculture | Industry | Key Characteristics: Crop production, livestock, forestry, and fisheries; Contribution to GDP: Varies by country; Notable Aspects: Essential for food security, rural employment, and exports |
+| Mining and Quarrying | Industry | Key Characteristics: Extraction of minerals, ores, and fossil fuels; Contribution to GDP: Moderate to high; Notable Aspects: Provides raw materials for various industries |
+| Manufacturing | Industry | Key Characteristics: Production of goods from raw materials through processes like assembly and fabrication; Contribution to GDP: Significant; Notable Aspects: Includes industries such as automotive, electronics, and machinery |
+| Utilities | Industry | Key Characteristics: Provision of electricity, water, and gas; Contribution to GDP: Moderate; Notable Aspects: Vital for supporting other sectors and daily life |
+| Construction | Industry | Key Characteristics: Building infrastructure, residential and commercial properties; Contribution to GDP: Significant; Notable Aspects: Drives urban development and economic growth |
+| Retail and Wholesale Trade | Industry | Key Characteristics: Sale of goods to consumers and businesses; Contribution to GDP: Significant; Notable Aspects: Facilitates distribution and availability of products |
+| Transportation and Logistics | Industry | Key Characteristics: Movement of goods and people, warehousing, and supply chain management; Contribution to GDP: Moderate; Notable Aspects: Critical for trade and economic integration |
+| Information and Communication Technology (ICT) | Industry | Key Characteristics: Development and provision of software, hardware, and telecommunications services; Contribution to GDP: Growing; Notable Aspects: Drives digital transformation and innovation |
+| Finance and Insurance | Industry | Key Characteristics: Banking, investment, insurance, and financial services; Contribution to GDP: Significant; Notable Aspects: Central to economic stability and growth |
+| Real Estate | Industry | Key Characteristics: Development, buying, selling, and renting of properties; Contribution to GDP: Significant; Notable Aspects: Influences urbanization and investment patterns |
+| Professional and Business Services | Industry | Key Characteristics: Consulting, legal services, accounting, and other professional services; Contribution to GDP: Moderate to high; Notable Aspects: Supports business operations and compliance |
+| Education | Industry | Key Characteristics: Primary, secondary, and higher education institutions; Contribution to GDP: Moderate; Notable Aspects: The key for human capital development and social progress |
+| Healthcare | Industry | Key Characteristics: Hospitals, clinics, pharmaceuticals, and medical research; Contribution to GDP: Significant; Notable Aspects: Essential for public health and well-being |
+| Tourism and Hospitality | Industry | Key Characteristics: Travel, accommodation, food services, and entertainment; Contribution to GDP: Moderate to high; Notable Aspects: A significant source of foreign exchange and employment |
+| Public Administration | Industry | Key Characteristics: Government services at all levels; Contribution to GDP: Moderate; Notable Aspects: Ensures governance, law, and order |
+| Arts, Entertainment, and Recreation | Industry | Key Characteristics: Cultural activities, sports, and entertainment services; Contribution to GDP: Moderate; Notable Aspects: Enhances quality of life and cultural heritage |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Science Foundation Ireland (SFI), Enterprise Ireland, IDA Ireland, Irish Research Council (IRC), Health Research Board (HRB), and 10 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Science Foundation Ireland (SFI) | Funding Agency | Type: Funding Agency; Founded: 2003; Role: Funds scientific research and innovation; Parent: Department of Further and Higher Education, Research, Innovation and Science |
+| Enterprise Ireland | Government Agency | Type: Government Agency; Founded: 1998; Role: Supports business R&D and innovation, promotes exports; Parent: Department of Enterprise, Trade and Employment |
+| IDA Ireland | Investment Promotion Agency | Type: Investment Promotion Agency; Founded: 1949; Role: Attracts foreign direct investment, supports R&D activities; Parent: Department of Enterprise, Trade and Employment |
+| Irish Research Council (IRC) | Funding Agency | Type: Funding Agency; Founded: 2012; Role: Funds postgraduate and postdoctoral research; Parent: Department of Further and Higher Education, Research, Innovation and Science |
+| Health Research Board (HRB) | Research Council | Type: Research Council; Founded: 1986; Role: Funds and supports health and social care research; Parent: Department of Health |
+| Teagasc | Research Institute | Type: Research Institute; Founded: 1988; Role: Conducts agricultural and food research; Parent: Department of Agriculture, Food and the Marine |
+| Tyndall National Institute | Research Institute | Type: Research Institute; Founded: 2004; Role: Conducts research in ICT hardware, software, and systems; Parent: University College Cork |
+| Marine Institute | Research Institute | Type: Research Institute; Founded: 1991; Role: Conducts marine research and development; Parent: Department of Agriculture, Food and the Marine |
+| Economic and Social Research Institute (ESRI) | Research Institute | Type: Research Institute; Founded: 1960; Role: Conducts research in economic and social sciences; Parent: Independent, supported by government grants and contracts |
+| Adapt Centre | Research Centre | Type: Research Centre; Founded: 2015; Role: Researches digital content technology; Parent: Science Foundation Ireland (SFI) |
+| Insight Centre for Data Analytics | Research Centre | Type: Research Centre; Founded: 2013; Role: Conducts data analytics research; Parent: Science Foundation Ireland (SFI) |
+| Connect Centre | Research Centre | Type: Research Centre; Founded: 2015; Role: Researches future networks and communications; Parent: Science Foundation Ireland (SFI) |
+| AMBER (Advanced Materials and BioEngineering Research) Centre | Research Centre | Type: Research Centre; Founded: 2013; Role: Focuses on materials science and bioengineering; Parent: Science Foundation Ireland (SFI) |
+| INFANT Centre | Research Centre | Type: Research Centre; Founded: 2013; Role: Conducts research in perinatal health; Parent: Science Foundation Ireland (SFI) |
+| MaREI Centre for Marine and Renewable Energy | Research Centre | Type: Research Centre; Founded: 2010; Role: Focuses on marine and renewable energy research; Parent: Science Foundation Ireland (SFI) |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Institute for Industrial Research and Standards | Policy | Implementation Year: 1946 |
+| Irish Export Board | Policy | Implementation Year: 1952 |
+| Industrial Development Authority (IDA) Act | Policy | Implementation Year: 1950; Key Aspects: Established IDA Ireland to attract foreign direct investment (FDI); Impact and Notes: Played a critical role in making Ireland a global hub for FDI, particularly in high-tech sectors |
+| National Development Plan (NDP) | Plan | Implementation Year: 2000 (updated periodically); Key Aspects: Strategic framework for economic, social, and infrastructural development; Impact and Notes: Provided substantial investments in infrastructure, education, and innovation, promoting balanced regional development |
+| Science and Technology Act | Policy | Implementation Year: 1987; Key Aspects: Established Science Foundation Ireland (SFI) to promote scientific research; Impact and Notes: Enhanced Ireland's global reputation for scientific research and innovation |
+| Enterprise Policy 2025 | Policy | Implementation Year: 2015; Key Aspects: Long-term strategic framework for enterprise development; Impact and Notes: Focused on sustainable growth, competitiveness, and innovation |
+| National Digital Strategy | Policy | Implementation Year: 2013; Key Aspects: Promoted the development and adoption of digital technologies; Impact and Notes: Advanced Ireland's digital economy and ICT sector |
+| Innovation 2020 | Policy | Implementation Year: 2015; Key Aspects: Strategy to increase public and private investment in R&D to 2.5% of GNP; Impact and Notes: Aimed to position Ireland as a global leader in innovation by enhancing R&D capabilities |
+| Action Plan for Jobs | Plan | Implementation Year: 2012; Key Aspects: Multi-annual plans to create jobs and support enterprise development; Impact and Notes: Contributed to significant job creation and economic recovery post-2008 financial crisis |
+| Enterprise 2025 Renewed | Policy | Implementation Year: 2018; Key Aspects: Updated the Enterprise Policy 2025 with a focus on sustainable and inclusive growth; Impact and Notes: Emphasized digital transformation, climate action, and regional development |
+| National Broadband Plan | Plan | Implementation Year: 2012; Key Aspects: Ensured nationwide access to high-speed broadband; Impact and Notes: Bridged the digital divide, particularly in rural areas, supporting economic and social development |
+| Regional Enterprise Plans | Plan | Implementation Year: 2019; Key Aspects: Developed tailored strategies for economic development in different regions; Impact and Notes: Promoted balanced regional development and leveraged regional strengths |
+| Climate Action Plan | Plan | Implementation Year: 2019; Key Aspects: Framework to reduce carbon emissions and transition to a low-carbon economy; Impact and Notes: Integrated climate action into industrial policy, supporting sustainable industrial practices |
+| National Standards Authority of Ireland | Policy | Implementation Year: 1999 |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 **Ireland**'s economic history has undergone significant transformations over the years. Historically, Ireland was primarily an agrarian society, heavily dependent on agriculture. However, in the 20th and 21st centuries, the country has experienced notable economic changes, including industrialization, the rise of the technology sector, and globalization. Here's an overview of critical periods in Ireland's economic history:
 
@@ -24,76 +155,7 @@ Status: Not started
 
 **Throughout its economic history, Ireland** has navigated challenges and leveraged opportunities to evolve into a modern and globally connected economy. Policies promoting education, innovation, and international trade have critically shaped Ireland's financial sophistication.
 
-## R&D Actors
-
-> Here's a table summarizing key R&D actors in Ireland, including their types, roles, parent organizations, and foundation years:
-> 
-
-| **R&D Actor** | **Type** | **Foundation Year** | **Role/Function** | **Parent Organization** |
-| --- | --- | --- | --- | --- |
-| **Science Foundation Ireland (SFI)** | Funding Agency | 2003 | Funds scientific research and innovation | Department of Further and Higher Education, Research, Innovation and Science |
-| **Enterprise Ireland** | Government Agency | 1998 | Supports business R&D and innovation, promotes exports | Department of Enterprise, Trade and Employment |
-| **IDA Ireland** | Investment Promotion Agency | 1949 | Attracts foreign direct investment, supports R&D activities | Department of Enterprise, Trade and Employment |
-| **Irish Research Council (IRC)** | Funding Agency | 2012 | Funds postgraduate and postdoctoral research | Department of Further and Higher Education, Research, Innovation and Science |
-| **Health Research Board (HRB)** | Research Council | 1986 | Funds and supports health and social care research | Department of Health |
-| **Teagasc** | Research Institute | 1988 | Conducts agricultural and food research | Department of Agriculture, Food and the Marine |
-| **Tyndall National Institute** | Research Institute | 2004 | Conducts research in ICT hardware, software, and systems | University College Cork |
-| **Marine Institute** | Research Institute | 1991 | Conducts marine research and development | Department of Agriculture, Food and the Marine |
-| **Economic and Social Research Institute (ESRI)** | Research Institute | 1960 | Conducts research in economic and social sciences | Independent, supported by government grants and contracts |
-| **Adapt Centre** | Research Centre | 2015 | Researches digital content technology | Science Foundation Ireland (SFI) |
-| **Insight Centre for Data Analytics** | Research Centre | 2013 | Conducts data analytics research | Science Foundation Ireland (SFI) |
-| **Connect Centre** | Research Centre | 2015 | Researches future networks and communications | Science Foundation Ireland (SFI) |
-| **AMBER (Advanced Materials and BioEngineering Research) Centre** | Research Centre | 2013 | Focuses on materials science and bioengineering | Science Foundation Ireland (SFI) |
-| **INFANT Centre** | Research Centre | 2013 | Conducts research in perinatal health | Science Foundation Ireland (SFI) |
-| **MaREI Centre for Marine and Renewable Energy** | Research Centre | 2010 | Focuses on marine and renewable energy research | Science Foundation Ireland (SFI) |
-
-## Industrial Policy
-
-> Here is a table summarizing key industrial policies in Ireland, including their implementation years, key aspects, and impacts:
-> 
-
-| Policy/Program | Implementation Year | Key Aspects | Impact and Notes |
-| --- | --- | --- | --- |
-| **Institute for Industrial Research and Standards** | 1946 | … | … |
-|  Irish Export Board | 1952 |  |  |
-| **Industrial Development Authority (IDA) Act** | 1950 | Established IDA Ireland to attract foreign direct investment (FDI) | Played a critical role in making Ireland a global hub for FDI, particularly in high-tech sectors |
-| **National Development Plan (NDP)** | 2000 (updated periodically) | Strategic framework for economic, social, and infrastructural development | Provided substantial investments in infrastructure, education, and innovation, promoting balanced regional development |
-| **Science and Technology Act** | 1987 | Established Science Foundation Ireland (SFI) to promote scientific research | Enhanced Ireland's global reputation for scientific research and innovation |
-| **Enterprise Policy 2025** | 2015 | Long-term strategic framework for enterprise development | Focused on sustainable growth, competitiveness, and innovation |
-| **National Digital Strategy** | 2013 | Promoted the development and adoption of digital technologies | Advanced Ireland's digital economy and ICT sector |
-| **Innovation 2020** | 2015 | Strategy to increase public and private investment in R&D to 2.5% of GNP | Aimed to position Ireland as a global leader in innovation by enhancing R&D capabilities |
-| **Action Plan for Jobs** | 2012 | Multi-annual plans to create jobs and support enterprise development | Contributed to significant job creation and economic recovery post-2008 financial crisis |
-| **Enterprise 2025 Renewed** | 2018 | Updated the Enterprise Policy 2025 with a focus on sustainable and inclusive growth | Emphasized digital transformation, climate action, and regional development |
-| **National Broadband Plan** | 2012 | Ensured nationwide access to high-speed broadband | Bridged the digital divide, particularly in rural areas, supporting economic and social development |
-| **Regional Enterprise Plans** | 2019 | Developed tailored strategies for economic development in different regions | Promoted balanced regional development and leveraged regional strengths |
-| **Climate Action Plan** | 2019 | Framework to reduce carbon emissions and transition to a low-carbon economy | Integrated climate action into industrial policy, supporting sustainable industrial practices |
-| **National Standards Authority of Ireland** | 1999 | … | … |
-
-## Economic Sectors
-
-> Here is a table summarizing the key economic sectors, including their characteristics and contributions to the economy:
-> 
-
-| **Economic Sector** | **Key Characteristics** | **Contribution to GDP** | **Notable Aspects** |
-| --- | --- | --- | --- |
-| **Agriculture** | Crop production, livestock, forestry, and fisheries | Varies by country | Essential for food security, rural employment, and exports |
-| **Mining and Quarrying** | Extraction of minerals, ores, and fossil fuels | Moderate to high | Provides raw materials for various industries |
-| **Manufacturing** | Production of goods from raw materials through processes like assembly and fabrication | Significant | Includes industries such as automotive, electronics, and machinery |
-| **Utilities** | Provision of electricity, water, and gas | Moderate | Vital for supporting other sectors and daily life |
-| **Construction** | Building infrastructure, residential and commercial properties | Significant | Drives urban development and economic growth |
-| **Retail and Wholesale Trade** | Sale of goods to consumers and businesses | Significant | Facilitates distribution and availability of products |
-| **Transportation and Logistics** | Movement of goods and people, warehousing, and supply chain management | Moderate | Critical for trade and economic integration |
-| **Information and Communication Technology (ICT)** | Development and provision of software, hardware, and telecommunications services | Growing | Drives digital transformation and innovation |
-| **Finance and Insurance** | Banking, investment, insurance, and financial services | Significant | Central to economic stability and growth |
-| **Real Estate** | Development, buying, selling, and renting of properties | Significant | Influences urbanization and investment patterns |
-| **Professional and Business Services** | Consulting, legal services, accounting, and other professional services | Moderate to high | Supports business operations and compliance |
-| **Education** | Primary, secondary, and higher education institutions | Moderate | The key for human capital development and social progress |
-| **Healthcare** | Hospitals, clinics, pharmaceuticals, and medical research | Significant | Essential for public health and well-being |
-| **Tourism and Hospitality** | Travel, accommodation, food services, and entertainment | Moderate to high | A significant source of foreign exchange and employment |
-| **Public Administration** | Government services at all levels | Moderate | Ensures governance, law, and order |
-| **Arts, Entertainment, and Recreation** | Cultural activities, sports, and entertainment services | Moderate | Enhances quality of life and cultural heritage |
-
-## Notes
+### Notes
 
 - **Ireland** changes the inner economy by looking at the outer economy.
 - **Ireland manages** the dismantling of tariffs by providing gradual support for industries to adapt and create economies of scale through” Adaptation grants.”

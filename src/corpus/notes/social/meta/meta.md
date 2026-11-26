@@ -14,13 +14,12 @@ tags: [note, social, social-ontology, meta]
 | --- | --- |
 | [Facet](/view.html?p=notes/social/meta/facet.md) | What a facet is, the authoritative catalogue of facets in use, facet against field, facets against layers, and the contract a per-facet note follows. |
 | [Social Ontology](/view.html?p=notes/social/meta/social-ontology.md) | What the elements of social reality are, and the formalism that types them. |
-| [Social Element Types](/view.html?p=notes/social/meta/social-element-types.md) | What element types the corpus types against, the categories its notes declare, and which of them the guide licenses. |
 | [Structure](/view.html?p=notes/social/meta/structure.md) | Why *structure* is an analytical construct rather than an element type, and what the structural reading still has to explain. |
 | [Multi Layer](/view.html?p=notes/social/meta/multi-layer.md) | The element that inhabits more than one analytical layer at once — ontic and synontic, for instance. |
 | [Reflexivity](/view.html?p=notes/social/meta/reflexivity.md) | The fact that agents interpret the structures they are part of, and thereby alter them. |
 | [Contingency](/view.html?p=notes/social/meta/contingency.md) | The fact that a social arrangement could have been otherwise, so that its persistence needs explaining. |
 
-The last three are placeholders: they are named and held in the shelf so the schema has a home, and they still wait for the note that states them.
+The last three are placeholders: they are named and held in the shelf so the schema has a home. [Reflexivity](/view.html?p=notes/social/meta/reflexivity.md) is now worked in its note; [Multi Layer](/view.html?p=notes/social/meta/multi-layer.md) and [Contingency](/view.html?p=notes/social/meta/contingency.md) still wait for the note that states them.
 
 ## The rule of the shelf
 

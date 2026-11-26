@@ -6,19 +6,145 @@ tags: [note, social]
 
 > Note: This is a social region — with a large 'History' so we only characterize the field from 1800 onwards.
 
-## Meta
+## Overview
 
-| Field              | Description                                                                |
-| ------------------ | -------------------------------------------------------------------------- |
-| **Country Name**   | España (Kingdom of Spain / Spanish State)                                  |
-| **Tags**           | Observatorio, Economic Analysis, Statecraft, Innovation, Industrial Policy |
-| **Profile ID**     | ESP‑ECO‑TECH                                                               |
-| **Language Level** | 8 (assuming economic‑history / techno-productive profile)                  |
-| **Status**         | In Progress                                                                |
+**What is this collective?** The profile records España as a polity; the table gives the identity entry that the sections below expand.
 
-## 📜 Economic History
+| Element | Type | Description |
+| --- | --- | --- |
+| España | Polity | Collective under study. |
 
-**Guiding Questions Recap:** Key drivers, transitions, institutional shifts.
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 4 elements — Ministry of Economy and Digital Transformation (various historical incarnations), Ministry of Industry (now “Industry and Tourism”), Instituto Nacional de Industria (INI), Sociedad Estatal de Participaciones Industriales (SEPI). The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Ministry of Economy and Digital Transformation (various historical incarnations) | Ministry | Role: Oversees economic policy, fiscal policy, industrial strategy, digitalization. Historically, its predecessor institutions managed economic planning, especially post‑EU integration. ([Wikipedia][10]) | Parent: Spanish Government |
+| Ministry of Industry (now “Industry and Tourism”) | Ministry | Role: Historically responsible for industrial policy, infrastructure, energy, manufacturing. Post-2000s, oversees industrial competitiveness, connected industry, PERTEs (Spain's Recovery Projects). ([Ministry of Industry and Tourism][11]) | Established: 20th century (industrial ministries evolved); Parent: Spanish Government |
+| Instituto Nacional de Industria (INI) | Public Agency | Role: Holding company to direct, finance, and coordinate state-owned enterprises in strategic industries: steel, energy, transport, automotive, shipbuilding. ([Wikipedia][7]) | Established: 25 September 1941; Defunct: 1995 (replaced); Leader: Juan Antonio Suanzes (first); Parent: Spanish State |
+| Sociedad Estatal de Participaciones Industriales (SEPI) | Public Agency | Role: Successor to INI; manages state-owned industrial assets; steers industrial policy, restructuring, privatization. ([SEPI][12]) | Established: After INI dissolution; Parent: Spanish State |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 23 elements — Tourism / Services, Automotive, Energy / Utilities, Steel / Heavy Industry, Agriculture / Agrifood, and 18 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Tourism / Services | Industry | Description: Tourism is a flagship sector for Spain. Foreign tourism drives a large part of service exports. ([Wikipedia][20]) <br>Services more broadly (retail, finance, real estate) dominate the modern Spanish economy.; Approx. GDP Contribution / Notes: Services make up a very large share of GDP; tourism significant but fluctuates. |
+| Automotive | Industry | Description: Car manufacturing (e.g., SEAT, foreign multinationals) is a key industrial export. <br>Developed under INI, now very competitive globally.; Approx. GDP Contribution / Notes: High export orientation; contributes significantly to industrial GDP. |
+| Energy / Utilities | Industry | Description: Historically, state-led electricity (ENDESA) and energy utilities. <br>Currently, Spain is pushing renewables, energy transition.; Approx. GDP Contribution / Notes: Strategic sector; contributes to GDP and strategic autonomy. |
+| Steel / Heavy Industry | Industry | Description: Steel (Basque Country, Asturias), shipbuilding, petrochemicals were central under INI. <br>Some decline, but specialized heavy industry remains.; Approx. GDP Contribution / Notes: Historically significant; less dominant than in “miracle” era, but still relevant. |
+| Agriculture / Agrifood | Industry | Description: Traditional agriculture transitioned slowly. <br>Modern agri-food research via INIA; exports of olive oil, wine, fruits.; Approx. GDP Contribution / Notes: Medium‑low share of GDP; but value‐added in agri-tech and food exports growing. |
+| Technology / R&D | Industry | Description: Growing innovation sector: robotics, nanotech, biotech, sustainability. <br>R&D institutions (CSIC and others) integrate with universities and private companies.; Approx. GDP Contribution / Notes: Emerging sector; increasing share of GDP via knowledge-intensive industries. |
+
+### What is the productive technical mastery in both constitutive and operative techniques? Which technical objects and operative techniques are mastered?
+
+> * **Note**: Spain’s techno-productive mastery is a hybrid: historically strong in heavy industry (thanks to INI), but increasingly leveraging R&D hubs (CSIC and others) to build advanced, knowledge-intensive capacities in robotics, nanotech, and sustainable energy.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Textile (Cotton) | Industry | Year(s): **1830s–1860s**; Firm(s): Bonaplata (“El Vapor”); Technical Core: Mechanized spinning & weaving (steam & water power); Operative Technique(s): Steam-powered machines, water-powered mills; Technical Object: Cotton yarn & woven textiles; Status (2025): Legacy / Transformed; Note: First steam-powered textile factory in Catalonia; cornerstone of early Spanish industrialization. |
+| Siderurgy / Iron | Industry | Year(s): **1826–1870s**; Firm(s): Early forges in Málaga; Technical Core: Blast furnace iron production; Operative Technique(s): Charcoal-fired furnaces; Technical Object: Pig iron, iron bars; Status (2025): Mature / Industrial Core; Note: Initial iron industry limited by local coal availability. |
+| Siderurgy / Steel | Industry | Year(s): **1860s–1880s**; Firm(s): Altos Hornos y Fábrica de Hierro y Acero (Bilbao); Technical Core: Modern steelmaking (Bessemer & Martin-Siemens); Operative Technique(s): Coke blast furnaces, rolling, converter processes; Technical Object: Steel rails, girders; Status (2025): Mature / Industrial Core; Note: Basque steel became internationally competitive with imported coke. |
+| Mining – Coal | Industry | Year(s): **Mid-19th c.**; Firm(s): Asturias coal mines; Technical Core: Coal extraction; Operative Technique(s): Shaft mining, rail-linked transport; Technical Object: Coal; Status (2025): Active / Strategic; Note: Coal powered industrialization; liberalized by 1868 Mining Law. |
+| Mining – Iron | Industry | Year(s): **Mid-19th c.**; Firm(s): Basque mines; Technical Core: Iron ore extraction; Operative Technique(s): Shaft mining, rail transport; Technical Object: Iron ore; Status (2025): Active / Strategic; Note: Feedstock for Basque steel industry. |
+| Mining – Lead & Other Minerals | Industry | Year(s): **Mid-19th c.**; Firm(s): Regional mines; Technical Core: Mineral extraction; Operative Technique(s): Deep mining, ore processing; Technical Object: Lead, mercury, other minerals; Status (2025): Active / Strategic; Note: Supported construction, chemicals, and export markets. |
+| Railways / Transport Engineering | Industry | Year(s): **1850s–1900**; Firm(s): Spanish & foreign railway companies; Technical Core: Rail construction & steam locomotion; Operative Technique(s): Track laying, steam engines; Technical Object: Rails, locomotives, railway infrastructure; Status (2025): Still Relevant / Modernized; Note: Rail expansion facilitated industrial growth; many companies later merged or privatized. |
+| Chemical Industry | Industry | Year(s): **Mid–Late 19th c.**; Firm(s): Dye & fertilizer firms; Technical Core: Industrial chemical synthesis; Operative Technique(s): Laboratory & industrial processes; Technical Object: Dyes, fertilizers, explosives; Status (2025): Active / Diversified; Note: Emerged from textile & agriculture needs. |
+| Gas / Utilities | Industry | Year(s): **Late 19th – Early 20th c.**; Firm(s): Gas companies (Barcelona, Madrid, Bilbao); Technical Core: Gas production & distribution; Operative Technique(s): Gasification, pipeline networks; Technical Object: Town gas infrastructure; Status (2025): Obsolete / Evolved; Note: Urban gas replaced by electricity. |
+| Heavy Industry | Industry | Year(s): **20th c. (mid)**; Firm(s): INI, ENSIDESA; Technical Core: Steel, shipbuilding, automotive, energy; Operative Technique(s): Mass production, assembly lines, ship construction; Technical Object: Cars, steel, ships, power plants; Status (2025): Legacy / Transformed; Note: Centralized under Franco; privatized/restructured later. |
+| Automotive | Industry | Year(s): **20th c. (mid)**; Firm(s): SEAT; Technical Core: Automobile assembly; Operative Technique(s): Assembly lines, robotic automation; Technical Object: Cars; Status (2025): Major Export Sector; Note: SEAT was cornerstone of Spanish automotive industry. |
+| Shipbuilding | Industry | Year(s): **20th c. (mid)**; Firm(s): Bazán shipyards; Technical Core: Shipbuilding, welding; Operative Technique(s): Modular assembly, precision fabrication; Technical Object: Commercial & naval ships; Status (2025): Declining / Niche; Note: Once strategic; now specialized. |
+| Energy – Electricity | Industry | Year(s): **20th c. (late)**; Firm(s): ENDESA, Iberduero; Technical Core: Thermal & hydro power generation; Operative Technique(s): Turbine operation, grid management; Technical Object: Generators, turbines; Status (2025): Core / Strategic; Note: Electricity became strategic; renewable expansion later. |
+| Electronics / High-Tech | Industry | Year(s): **Late 20th – 21st c.**; Firm(s): CSIC spin-offs, private tech firms; Technical Core: Microelectronics, robotics, automation; Operative Technique(s): R&D, precision fabrication, automation; Technical Object: Robotics, electronic devices, nanomaterials; Status (2025): Emerging / Growing; Note: Knowledge-intensive sector with strong academia-industry collaboration. |
+| Renewable Energy | Industry | Year(s): **21st c.**; Firm(s): Iberdrola, Acciona, other green energy firms; Technical Core: Wind, solar, hydropower; Operative Technique(s): Grid integration, smart grids, turbine control; Technical Object: Wind turbines, solar farms; Status (2025): Strategic / High Growth; Note: Spain transformed its energy profile towards renewables. |
+| Biotechnology / Pharma | Industry | Year(s): **21st c.**; Firm(s): Biotech startups, research institutes; Technical Core: Genetic engineering, biopharma; Operative Technique(s): Bioprocessing, R&D, public-private collaboration; Technical Object: Biologics, vaccines, bio-platforms; Status (2025): Emerging / Innovation; Note: Supported by research institutions and EU funds. |
+| Digital / Software | Industry | Year(s): **21st c.**; Firm(s): Spanish tech firms, startups, multinationals; Technical Core: Software development & digital services; Operative Technique(s): Agile development, cloud, AI; Technical Object: Software products, digital platforms; Status (2025): Core / Growing; Note: “Industry without chimneys”; critical for modern Spanish economy. |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — Technology Centers, Regional Initiatives (Catalonia), Regional Initiatives (Other), Collaborative Platforms, Private Sector R&D Hubs. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Technology Centers | Research Institute | Name: **TECNALIA**; Description: Largest applied research and technology center in Spain, working across sectors. |
+| Regional Initiatives (Catalonia) | Research Institute | Name: **Barcelona Activa**; Description: Promotes innovation and entrepreneurship in Barcelona. |
+| Regional Initiatives (Other) | Research Institute | Name: **Valencia Innovation Agency (AVI)**; Description: Promotes R&D in the Valencia region. |
+| Collaborative Platforms | Research Institute | Name: **IK4 Research Alliance**; Description: Network of technology centers collaborating on industrial R&D. |
+| Private Sector R&D Hubs | Research Institute | Name: **SEAT Martorell Innovation Hub**; Description: SEAT’s R&D center for automotive innovation. |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records a 11-row time series; the table sets out the periods and their values.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| 1700–1760 (Bourbon Reforms, early industrial thought) | Policy | - Bourbon monarchs promoted economic modernization via **mercantilist policies**: tariffs, monopolies, and subsidies for key industries (textiles, shipbuilding, armaments). <br>- Creation of **royal manufactories** and support for industrial guilds. <br>- Theoretical influence from **mercantilist writers** advocating state-led economic promotion. |
+| 1760–1800 (Late mercantilism / proto-industrialization) | Policy | - Promotion of **textile, glass, and paper industries** in Catalonia, Valencia, and Seville. <br>- State funding of technical schools, apprenticeship programs. <br>- Proposals for **industrial colonies** and infrastructural improvements (roads, canals) to facilitate commerce. <br>- Increasing awareness of the need for industrial development to reduce dependence on imports. |
+| 1800–1850 (Post-Napoleonic recovery / liberal reforms) | Policy | - Limited industrial promotion due to political instability, wars, and loss of colonies. <br>- Early **protectionist tariffs** to shield emerging industries. <br>- Proposals from thinkers on modernizing manufacturing and promoting mechanization. |
+| 1850–1898 (Industrial lag / selective modernization) | Policy | - Some state support for **railways, mining, and basic metallurgy**. <br>- Public-private partnerships in infrastructure to support industrial clusters. <br>- Influence of **classical economic thought**: debates between laissez-faire and interventionism. <br>- Industrial policy mainly **ad hoc**, with localized development (Catalonia textile industry, Basque steel). |
+| 1898–1936 (Regeneration / interwar modernization) | Policy | - Post-1898 “Regenerationism” promoted industrial modernization as a response to national decline. <br>- Support for **hydroelectric power, chemical industries, and mechanical engineering**. <br>- State-financed institutes of technology, industrial exhibitions, and technical education. <br>- Theoretical proposals on industrial rationalization. |
+| 1936–1939 (Civil War) | Policy | - Industrial policy halted; focus on war production. <br>- Destruction of industrial capacity in key regions. |
+| 1941–1959 (Autarky) | Policy | - Using INI to build state-owned heavy industry. <br>- Import-substitution: limited imports, state control of industrial investment. <br>- Focus on “industrializing trilogy”: coal, steel, electricity. |
+| 1959–1974 (Development / Miracle) | Policy | - Plan de Estabilización opened the economy. <br>- Massive state investment via INI in big industrial firms (e.g., SEAT, Ensidesa, shipyards). <br>- Protectionist policies remained, but foreign capital began to play role; tourism was encouraged. <br>- Internal migrations supplied labor; urbanization. |
+| 1975–1985 | Policy | - Industrial restructuring in face of crisis. State started retrenchment. <br>- Political transition reduced interventionist policies; social pacts. <br>- Preparations for EEC integration. |
+| 1986–2000s | Policy | - EU structural funds used to modernize industry and infrastructure. <br>- Privatization of many former state-owned enterprises. <br>- Promotion of R&D, technology transfer, innovation. <br>- Emergence of industrial clusters and more globally competitive sectors. |
+| 2010–present | Policy | - Recovery plans (especially post-2008) with industrial policy tighter, more strategic. <br>- Emphasis on green transition, digitalization: connected industry, PERTEs (Strategic Projects for Recovery and Economic Transformation). <br>- Use of EU funds to support industrial modernization and innovation. |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | **Period**                                         | **Key Events and Developments**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -31,16 +157,7 @@ tags: [note, social]
 | **1986–1998 (EU Integration)**                     | - Spain joins the European Economic Community (1986). ([UAB Digital Document Repository][5]) <br>- Structural reforms, liberalization, privatizations, renewed foreign investment. <br>- Sectoral shift: services (especially tourism) become major, industrial modernization. <br>- Use of EU structural funds for infrastructure and R&D.                                                                                                                                                                                                                                                                                                                                                                                             |
 | **1999–Present (Globalization, Crisis, Recovery)** | - Continued integration in global economy; increased FDI; more competitive industries (auto, renewable energy, ICT). <br>- 2008 financial crisis had heavy impact (real‑estate, construction). <br>- Recent pivot: industrial policy + “green” transformation, digitalization, EU Recovery Funds (e.g., NextGenerationEU). <br>- R&D and innovation growing, but productivity remains a structural challenge. <br>- High dependence on tourism; structural inequality; housing challenges.                                                                                                                                                                                                                                              |
 
-## 🏛️ Economic Statecraft Institutions
-
-| Institution                                                                          | Established                                  | Defunct Date    | President/Leader             | Parent Organization | Key Roles and Functions                                                                                                                                                                                                                  |
-| ------------------------------------------------------------------------------------ | -------------------------------------------- | --------------- | ---------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Ministry of Economy and Digital Transformation** (various historical incarnations) | —                                            | —               | —                            | Spanish Government  | Oversees economic policy, fiscal policy, industrial strategy, digitalization. Historically, its predecessor institutions managed economic planning, especially post‑EU integration. ([Wikipedia][10])                                    |
-| **Ministry of Industry** (now “Industry and Tourism”)                                | 20th century (industrial ministries evolved) | —               | —                            | Spanish Government  | Historically responsible for industrial policy, infrastructure, energy, manufacturing. Post-2000s, oversees industrial competitiveness, connected industry, PERTEs (Spain's Recovery Projects). ([Ministry of Industry and Tourism][11]) |
-| **Instituto Nacional de Industria (INI)**                                            | 25 September 1941                            | 1995 (replaced) | Juan Antonio Suanzes (first) | Spanish State       | Holding company to direct, finance, and coordinate state-owned enterprises in strategic industries: steel, energy, transport, automotive, shipbuilding. ([Wikipedia][7])                                                                 |
-| **Sociedad Estatal de Participaciones Industriales (SEPI)**                          | After INI dissolution                        | —               | —                            | Spanish State       | Successor to INI; manages state-owned industrial assets; steers industrial policy, restructuring, privatization. ([SEPI][12])                                                                                                            |
-
-## Development Agencie(s)
+### Development Agencie(s)
 
 | **Agency Name** | **Scope** | **Description** |
 | --- | --- | --- |
@@ -70,41 +187,9 @@ tags: [note, social]
 | **Spanish Tourism Institute (TURESPAÑA)** | National | Promotes Spain as a tourist destination and supports tourism development. |
 | **Spanish Agricultural Guarantee Fund (FEGA)** | National | Supports agricultural development and rural innovation. |
 
-## 🔬 Research & Development (R&D) Actors
-
-| **Category** | **Name** | **Description** |
-| --- | --- | --- |
-| **Technology Centers** | **TECNALIA** | Largest applied research and technology center in Spain, working across sectors. |
-|  | **LEITAT Technological Center** | Based in Catalonia, focuses on industrial innovation, sustainability, and health. |
-|  | **Eurecat** | Catalan technology center specializing in digital, industrial, and biotech R&D. |
-|  | **ITAINNOVA** | Aragon Institute of Technology, focusing on Industry 4.0 and advanced manufacturing. |
-|  | **AIMEN Technology Center** | Specializes in materials, manufacturing, and industrial processes (Galicia). |
-|  | **CIRCE Foundation** | Research center for energy resources and consumption (Zaragoza). |
-|  | **CTAG (Galician Automotive Technology Center)** | Focuses on automotive R&D and innovation. |
-|  | **CARTIF** | Technology center in Valladolid, working on energy, ICT, and smart cities. |
-|  | **CEIT** | Basque research center for engineering and applied technologies. |
-|  | **Gaiker** | Basque technology center specializing in environmental and materials research. |
-| **Regional Initiatives (Catalonia)** | **Barcelona Activa** | Promotes innovation and entrepreneurship in Barcelona. |
-|  | **Parc de Recerca Biomèdica de Barcelona (PRBB)** | Hub for biomedical research in Barcelona. |
-|  | **Parc Científic de Barcelona (PCB)** | Science park fostering biotech and biomedicine research. |
-|  | **CataloniaBio & HealthTech** | Cluster for life sciences and healthcare innovation in Catalonia. |
-|  | **Parc de l’Alba (Synchrotron ALBA)** | Hosts the ALBA Synchrotron, a major research infrastructure in Catalonia. |
-| **Regional Initiatives (Other)** | **Valencia Innovation Agency (AVI)** | Promotes R&D in the Valencia region. |
-|  | **Basque Research and Technology Alliance (BRTA)** | Network of technology centers in the Basque Country. |
-|  | **Andalusian Knowledge Agency** | Supports R&D and innovation in Andalusia. |
-|  | **Madri+d** | Regional innovation network in Madrid, supporting research and entrepreneurship. |
-| **Collaborative Platforms** | **IK4 Research Alliance** | Network of technology centers collaborating on industrial R&D. |
-|  | **Fedit (Spanish Federation of Technology Centers)** | Represents over 40 technology centers across Spain. |
-|  | **Red OTRI España** | Network of Technology Transfer Offices (OTRI) in Spanish universities and research centers. |
-| **Private Sector R&D Hubs** | **SEAT Martorell Innovation Hub** | SEAT’s R&D center for automotive innovation. |
-|  | **HP R&D Center (Barcelona)** | HP’s global hub for printing and digital manufacturing innovation. |
-|  | **Amazon Development Center (Madrid)** | Focuses on software development and cloud computing. |
-|  | **Siemens R&D Center (Barcelona)** | Specializes in smart infrastructure and digitalization. |
-
-## Human Capacity Profile
+### Human Capacity Profile
 
 > España fue una potencia literaria, jurídica y filosófica en un país semiindustrial y científicamente subdesarrollado.
->
 
 | Área | Situación |
 | --- | --- |
@@ -133,39 +218,7 @@ tags: [note, social]
 | **1990s–2025**  | Research Institutes & Universities (ICN2, Biotech centers, Robotics Labs) | High-Tech / Science / Innovation | Nanotech, biotechnology, advanced robotics, software engineering; public-private research collaboration.      | Active / Emerging   | Supported Spain’s high-tech, renewable energy, and biotech sectors; global engagement.  |
 | **Ongoing**     | Formaciones Profesionales (FP)                                            | Vocational / Technical           | Secondary and post-secondary professional training; practical skills across trades, technology, and services. | Active              | Key pathway for skilled labor, complementing universities and technical institutes.     |
 
-## 🏭 Industrial Policy History
-
-**Guiding Questions Recap:** How industries were promoted, state role, protectionism, sectors prioritized.
-
-| **Period**                                              | **Key Policies and Developments**                                                                                                                                                                                                                                                                                                                                                       |
-| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1700–1760 (Bourbon Reforms, early industrial thought)   | - Bourbon monarchs promoted economic modernization via **mercantilist policies**: tariffs, monopolies, and subsidies for key industries (textiles, shipbuilding, armaments). <br>- Creation of **royal manufactories** and support for industrial guilds. <br>- Theoretical influence from **mercantilist writers** advocating state-led economic promotion.                            |
-| 1760–1800 (Late mercantilism / proto-industrialization) | - Promotion of **textile, glass, and paper industries** in Catalonia, Valencia, and Seville. <br>- State funding of technical schools, apprenticeship programs. <br>- Proposals for **industrial colonies** and infrastructural improvements (roads, canals) to facilitate commerce. <br>- Increasing awareness of the need for industrial development to reduce dependence on imports. |
-| 1800–1850 (Post-Napoleonic recovery / liberal reforms)  | - Limited industrial promotion due to political instability, wars, and loss of colonies. <br>- Early **protectionist tariffs** to shield emerging industries. <br>- Proposals from thinkers on modernizing manufacturing and promoting mechanization.                                                                                                                                   |
-| 1850–1898 (Industrial lag / selective modernization)    | - Some state support for **railways, mining, and basic metallurgy**. <br>- Public-private partnerships in infrastructure to support industrial clusters. <br>- Influence of **classical economic thought**: debates between laissez-faire and interventionism. <br>- Industrial policy mainly **ad hoc**, with localized development (Catalonia textile industry, Basque steel).        |
-| 1898–1936 (Regeneration / interwar modernization)       | - Post-1898 “Regenerationism” promoted industrial modernization as a response to national decline. <br>- Support for **hydroelectric power, chemical industries, and mechanical engineering**. <br>- State-financed institutes of technology, industrial exhibitions, and technical education. <br>- Theoretical proposals on industrial rationalization.                               |
-| 1936–1939 (Civil War)                                   | - Industrial policy halted; focus on war production. <br>- Destruction of industrial capacity in key regions.                                                                                                                                                                                                                                                                           |
-| 1941–1959 (Autarky)                                     | - Using INI to build state-owned heavy industry. <br>- Import-substitution: limited imports, state control of industrial investment. <br>- Focus on “industrializing trilogy”: coal, steel, electricity.                                                                                                                                                                                |
-| 1959–1974 (Development / Miracle)                       | - Plan de Estabilización opened the economy. <br>- Massive state investment via INI in big industrial firms (e.g., SEAT, Ensidesa, shipyards). <br>- Protectionist policies remained, but foreign capital began to play role; tourism was encouraged. <br>- Internal migrations supplied labor; urbanization.                                                                           |
-| 1975–1985                                               | - Industrial restructuring in face of crisis. State started retrenchment. <br>- Political transition reduced interventionist policies; social pacts. <br>- Preparations for EEC integration.                                                                                                                                                                                            |
-| 1986–2000s                                              | - EU structural funds used to modernize industry and infrastructure. <br>- Privatization of many former state-owned enterprises. <br>- Promotion of R&D, technology transfer, innovation. <br>- Emergence of industrial clusters and more globally competitive sectors.                                                                                                                 |
-| 2010–present                                            | - Recovery plans (especially post-2008) with industrial policy tighter, more strategic. <br>- Emphasis on green transition, digitalization: connected industry, PERTEs (Strategic Projects for Recovery and Economic Transformation). <br>- Use of EU funds to support industrial modernization and innovation.                                                                         |
-
-
-## 📊 Key Economic Sectors
-
-**Guiding Questions Recap:** Main sectors, exports vs dependence, emerging industries.
-
-| **Sector**                 | **Description and Key Developments**                                                                                                                                                                            | **Approx. GDP Contribution / Notes**                                               |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **Tourism / Services**     | Tourism is a flagship sector for Spain. Foreign tourism drives a large part of service exports. ([Wikipedia][20]) <br>Services more broadly (retail, finance, real estate) dominate the modern Spanish economy. | Services make up a very large share of GDP; tourism significant but fluctuates.    |
-| **Automotive**             | Car manufacturing (e.g., SEAT, foreign multinationals) is a key industrial export. <br>Developed under INI, now very competitive globally.                                                                      | High export orientation; contributes significantly to industrial GDP.              |
-| **Energy / Utilities**     | Historically, state-led electricity (ENDESA) and energy utilities. <br>Currently, Spain is pushing renewables, energy transition.                                                                               | Strategic sector; contributes to GDP and strategic autonomy.                       |
-| **Steel / Heavy Industry** | Steel (Basque Country, Asturias), shipbuilding, petrochemicals were central under INI. <br>Some decline, but specialized heavy industry remains.                                                                | Historically significant; less dominant than in “miracle” era, but still relevant. |
-| **Agriculture / Agrifood** | Traditional agriculture transitioned slowly. <br>Modern agri-food research via INIA; exports of olive oil, wine, fruits.                                                                                        | Medium‑low share of GDP; but value‐added in agri-tech and food exports growing.    |
-| **Technology / R&D**       | Growing innovation sector: robotics, nanotech, biotech, sustainability. <br>R&D institutions (CSIC and others) integrate with universities and private companies.                                               | Emerging sector; increasing share of GDP via knowledge-intensive industries.       |
-
-## 🧭 Strategic Challenges and Opportunities
+### What are the strategic challenges and opportunities?
 
 | **Domain**                       | **Key Challenges**                                                                            | **Strategic Opportunities**                                                                                                            |
 | -------------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -176,33 +229,7 @@ tags: [note, social]
 | **Sustainability / Climate**     | Dependence on fossil fuel infrastructure; need to decarbonize.                                | Renewable energy leadership, green industrial policy, circular economy, energy transition leveraging Spain’s solar and wind potential. |
 | **Global Economic Integration**  | Competition from low-cost economies; exposure to global slowdowns; trade tensions.            | Strengthen export competitiveness; deepen integration with EU value chains; invest in resilient sectors; boost digital exports.        |
 
-## Techno-Productive Profile
-
-### What is the productive technical mastery in both constitutive and operative techniques? Which technical objects and operative techniques are mastered?
-
-> * **Note**: Spain’s techno-productive mastery is a hybrid: historically strong in heavy industry (thanks to INI), but increasingly leveraging R&D hubs (CSIC and others) to build advanced, knowledge-intensive capacities in robotics, nanotech, and sustainable energy.
-
-| Year(s)                       | Industry                             | Firm(s)                                           | Technical Core                                      | Operative Technique(s)                             | Technical Object                            | Status (2025)               | Note                                                                                              |
-| ----------------------------- | ------------------------------------ | ------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------- | ------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------- |
-| **1830s–1860s**               | **Textile (Cotton)**                 | Bonaplata (“El Vapor”)                            | Mechanized spinning & weaving (steam & water power) | Steam-powered machines, water-powered mills        | Cotton yarn & woven textiles                | Legacy / Transformed        | First steam-powered textile factory in Catalonia; cornerstone of early Spanish industrialization. |
-| **1826–1870s**                | **Siderurgy / Iron**                 | Early forges in Málaga                            | Blast furnace iron production                       | Charcoal-fired furnaces                            | Pig iron, iron bars                         | Mature / Industrial Core    | Initial iron industry limited by local coal availability.                                         |
-| **1860s–1880s**               | **Siderurgy / Steel**                | Altos Hornos y Fábrica de Hierro y Acero (Bilbao) | Modern steelmaking (Bessemer & Martin-Siemens)      | Coke blast furnaces, rolling, converter processes  | Steel rails, girders                        | Mature / Industrial Core    | Basque steel became internationally competitive with imported coke.                               |
-| **Mid-19th c.**               | **Mining – Coal**                    | Asturias coal mines                               | Coal extraction                                     | Shaft mining, rail-linked transport                | Coal                                        | Active / Strategic          | Coal powered industrialization; liberalized by 1868 Mining Law.                                   |
-| **Mid-19th c.**               | **Mining – Iron**                    | Basque mines                                      | Iron ore extraction                                 | Shaft mining, rail transport                       | Iron ore                                    | Active / Strategic          | Feedstock for Basque steel industry.                                                              |
-| **Mid-19th c.**               | **Mining – Lead & Other Minerals**   | Regional mines                                    | Mineral extraction                                  | Deep mining, ore processing                        | Lead, mercury, other minerals               | Active / Strategic          | Supported construction, chemicals, and export markets.                                            |
-| **1850s–1900**                | **Railways / Transport Engineering** | Spanish & foreign railway companies               | Rail construction & steam locomotion                | Track laying, steam engines                        | Rails, locomotives, railway infrastructure  | Still Relevant / Modernized | Rail expansion facilitated industrial growth; many companies later merged or privatized.          |
-| **Mid–Late 19th c.**          | **Chemical Industry**                | Dye & fertilizer firms                            | Industrial chemical synthesis                       | Laboratory & industrial processes                  | Dyes, fertilizers, explosives               | Active / Diversified        | Emerged from textile & agriculture needs.                                                         |
-| **Late 19th – Early 20th c.** | **Gas / Utilities**                  | Gas companies (Barcelona, Madrid, Bilbao)         | Gas production & distribution                       | Gasification, pipeline networks                    | Town gas infrastructure                     | Obsolete / Evolved          | Urban gas replaced by electricity.                                                                |
-| **20th c. (mid)**             | **Heavy Industry**                   | INI, ENSIDESA                                     | Steel, shipbuilding, automotive, energy             | Mass production, assembly lines, ship construction | Cars, steel, ships, power plants            | Legacy / Transformed        | Centralized under Franco; privatized/restructured later.                                          |
-| **20th c. (mid)**             | **Automotive**                       | SEAT                                              | Automobile assembly                                 | Assembly lines, robotic automation                 | Cars                                        | Major Export Sector         | SEAT was cornerstone of Spanish automotive industry.                                              |
-| **20th c. (mid)**             | **Shipbuilding**                     | Bazán shipyards                                   | Shipbuilding, welding                               | Modular assembly, precision fabrication            | Commercial & naval ships                    | Declining / Niche           | Once strategic; now specialized.                                                                  |
-| **20th c. (late)**            | **Energy – Electricity**             | ENDESA, Iberduero                                 | Thermal & hydro power generation                    | Turbine operation, grid management                 | Generators, turbines                        | Core / Strategic            | Electricity became strategic; renewable expansion later.                                          |
-| **Late 20th – 21st c.**       | **Electronics / High-Tech**          | CSIC spin-offs, private tech firms                | Microelectronics, robotics, automation              | R&D, precision fabrication, automation             | Robotics, electronic devices, nanomaterials | Emerging / Growing          | Knowledge-intensive sector with strong academia-industry collaboration.                           |
-| **21st c.**                   | **Renewable Energy**                 | Iberdrola, Acciona, other green energy firms      | Wind, solar, hydropower                             | Grid integration, smart grids, turbine control     | Wind turbines, solar farms                  | Strategic / High Growth     | Spain transformed its energy profile towards renewables.                                          |
-| **21st c.**                   | **Biotechnology / Pharma**           | Biotech startups, research institutes             | Genetic engineering, biopharma                      | Bioprocessing, R&D, public-private collaboration   | Biologics, vaccines, bio-platforms          | Emerging / Innovation       | Supported by research institutions and EU funds.                                                  |
-| **21st c.**                   | **Digital / Software**               | Spanish tech firms, startups, multinationals      | Software development & digital services             | Agile development, cloud, AI                       | Software products, digital platforms        | Core / Growing              | “Industry without chimneys”; critical for modern Spanish economy.                                 |
-
-## Evolution of Industrial Research
+### Evolution of Industrial Research
 
 | Etapa     | Rasgo dominante                |
 | --------- | ------------------------------ |

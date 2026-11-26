@@ -131,7 +131,7 @@ readable as epistemic — models and warrants about it under the epistemicarum g
 
 ## Related
 
-- [Cognition](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/cognition.md)
+- [Cognition](/view.html?p=notes/nature/life/organism/human/cognitive/cognition.md)
 - [Name](/view.html?p=notes/nature/life/organism/human/language/name.md)
 - [Castellano](/view.html?p=notes/nature/life/organism/human/language/castellano.md)
 - [Latin](/view.html?p=notes/nature/life/organism/human/language/latin.md)

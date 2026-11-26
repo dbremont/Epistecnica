@@ -1,14 +1,13 @@
 ---
 tags: [note, social, unfinished]
+qa:
+- What is ontological nature of **Value**?
+- Which are the types of conceptions of value?
 ---
-# Value
+
+# Economic Value
 
 > ...
-
-Guiding Questions:
-
-* What is ontological nature of **Value**?
-* Which are the types of conceptions of value?
 
 ## History
 

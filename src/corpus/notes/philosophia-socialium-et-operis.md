@@ -166,7 +166,7 @@ Social Element (parent)
 
 ### Where do goals, intentions, and problematization decompose?
 
-> Under `Interaction Unit -> Agency -> Intention`. `Intention` is the intentional structure of agency — directed commitment toward an end held prior to and through action. `Goal` and `Objective / Target` are its objects (desired states, specified measurably); `Problem / Problematization` is the gap between conditions and a norm as apprehended and formed by an agency — the social form of [Problematization](/view.html?p=notes/epistemica/problematization.md), documented as an element at [Problem](/view.html?p=notes/social/collective/governance/action/problem/readme.md) and specialized for policy in [Problem](/view.html?p=notes/social/collective/governance/action/problem/readme.md#sec-the-policy-problem). `Goal` no longer sits as a flat root: a goal coordinates effort only as the object of some agency's intention.
+> Under `Interaction Unit -> Agency -> Intention`. `Intention` is the intentional structure of agency — directed commitment toward an end held prior to and through action. `Goal` and `Objective / Target` are its objects (desired states, specified measurably); `Problem / Problematization` is the gap between conditions and a norm as apprehended and formed by an agency — the social form of [Problematization](/view.html?p=notes/epistemica/problematization.md), documented as an element at [Problem](/view.html?p=notes/social/collective/governance/problem.md) and specialized for policy in [Problem](/view.html?p=notes/social/collective/governance/problem.md#sec-the-policy-problem). `Goal` no longer sits as a flat root: a goal coordinates effort only as the object of some agency's intention.
 
 ### Where does joint agency decompose?
 
@@ -283,10 +283,10 @@ Social Element (parent)
 - [Initiative](/view.html?p=notes/social/dynamic/action/organization/initiative.md)
 - [Roadmap](/view.html?p=notes/social/dynamic/action/organization/roadmap.md)
 - [Charter](/view.html?p=notes/social/dynamic/action/organization/charter.md)
-- [Agency](/view.html?p=notes/social/collective/governance/action/public-agency.md)
-- [Problem](/view.html?p=notes/social/collective/governance/action/problem/readme.md)
+- [Agency](/view.html?p=notes/social/collective/governance/actor/public-agency.md)
+- [Problem](/view.html?p=notes/social/collective/governance/problem.md)
 - [Problematization](/view.html?p=notes/epistemica/problematization.md)
-- [The Collective Action Problem](/view.html?p=notes/social/collective/governance/action/problem/collective-action-problem.md)
+- [The Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`)
 - [Synontic](/view.html?p=notes/social/synontic/synontic.md)
 - [Collective](/view.html?p=notes/social/collective/collective.md)

@@ -230,8 +230,8 @@ Then **learning** occurs when: $\exists \, t_1, t_2 \in \mathbb{T}, \, t_1 < t_2
 
 ## Related
 
-- [Space Repetition](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/space-repetition.md)
-- [Practice](/view.html?p=notes/nature/life/organism/human/cognitive/conceptual-model-cognition/practice.md)
+- [Space Repetition](/view.html?p=notes/nature/life/organism/human/cognitive/space-repetition.md)
+- [Practice](/view.html?p=notes/nature/life/organism/human/cognitive/practice.md)
 
 ## References
 

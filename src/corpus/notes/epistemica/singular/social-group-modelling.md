@@ -39,6 +39,66 @@ Some of the interesting questions about social groups include:
 - Stanford historian uncovers a grim correlation between violence and inequality ([stanford.edu](http://stanford.edu/))
 [https://news.ycombinator.com/item?id=13490866](https://news.ycombinator.com/item?id=13490866)
 
+## Which are the properies of social groups?
+
+> Note: The current state - value is not that useful the important part is the change in time, and its regularities.
+
+| Property category | Property | Description | Possible indicators |
+|---|---|---|---|
+| **1. Demographic** | Population size | Number of members belonging to the group. | Number of members |
+| | Population growth | Rate at which membership increases or decreases. | Growth rate, entry/exit rate |
+| | Age distribution | Distribution of members by age. | Age composition |
+| | Gender composition | Distribution of members by gender. | Gender proportions |
+| | Geographic distribution | Spatial distribution of members. | Geographic concentration |
+| | Membership turnover | Rate of membership replacement. | Entry and exit rates |
+| **2. Compositional** | Heterogeneity | Degree of diversity among members. | Diversity indices |
+| | Homogeneity | Degree of similarity among members. | Similarity indices |
+| | Specialization | Distribution of different competencies and functions. | Occupational and skill distribution |
+| | Resource endowment | Aggregate resources possessed by members. | Financial, material, human resources |
+| | Capability distribution | Distribution of capabilities across members. | Skill and knowledge distribution |
+| **3. Structural** | Differentiation | Extent to which members occupy distinct positions or functions. | Number of differentiated roles |
+| | Hierarchy | Degree of vertical ordering among members. | Authority levels |
+| | Centralization | Concentration of decision-making or influence. | Centralization indices |
+| | Stratification | Existence of differentiated social layers. | Status and wealth distribution |
+| | Specialization of roles | Distribution of specific responsibilities. | Role allocation |
+| | Structural complexity | Number and differentiation of internal components. | Organizational complexity |
+| **4. Relational** | Cohesion | Degree of connectedness and integration among members. | Network density, interpersonal ties |
+| | Trust | Expectations of reliability among members. | Trust surveys, reciprocal behaviour |
+| | Reciprocity | Degree of mutual exchange and assistance. | Reciprocal relationships |
+| | Solidarity | Willingness to support other members. | Mutual assistance |
+| | Social distance | Degree of separation between members or subgroups. | Network distance |
+| | Internal conflict | Degree of disagreement or antagonism. | Conflict frequency |
+| **5. Cognitive and cultural** | Collective identity | Extent to which members identify with the group. | Identification measures |
+| | Shared beliefs | Degree of agreement about relevant propositions. | Belief distributions |
+| | Shared knowledge | Knowledge collectively possessed or accessible. | Knowledge inventories |
+| | Normative integration | Degree of adherence to shared norms. | Norm compliance |
+| | Collective memory | Shared representations of past experiences. | Historical narratives |
+| | Cultural coherence | Degree of compatibility between cultural elements. | Cultural similarity |
+| **6. Organizational** | Coordination capacity | Ability to synchronize activities among members. | Coordination efficiency |
+| | Decision-making capacity | Ability to reach and implement collective decisions. | Decision latency, implementation rate |
+| | Leadership capacity | Ability to organize and direct collective activity. | Leadership effectiveness |
+| | Information-processing capacity | Ability to acquire, process and distribute information. | Information flows |
+| | Institutionalization | Degree to which group practices are formalized. | Rules, procedures, established institutions |
+| | Accountability | Ability to monitor and sanction members or representatives. | Monitoring and enforcement |
+| **7. Behavioural** | Cooperation | Degree of coordinated action toward shared objectives. | Cooperative activity |
+| | Competition | Degree of rivalry over resources or objectives. | Competitive interactions |
+| | Collective action propensity | Likelihood of undertaking coordinated action. | Participation rates |
+| | Mobilization capacity | Ability to activate members and resources. | Mobilization rate |
+| | Compliance | Degree of conformity with collective decisions. | Compliance rate |
+| | Collective efficacy | Shared belief in the group's ability to achieve objectives. | Collective efficacy measures |
+| **8. Political and power-related** | Internal power distribution | Distribution of influence and decision-making power. | Power concentration |
+| | Bargaining capacity | Ability to negotiate with external actors. | Negotiating outcomes |
+| | Representation capacity | Ability to articulate and transmit collective preferences. | Representational coverage |
+| | Legitimacy | Acceptance of the group's authority or decisions. | Perceived legitimacy |
+| | Autonomy | Capacity to act independently of external actors. | External dependency |
+| | Political influence | Capacity to affect decisions outside the group. | Policy influence |
+| **9. Adaptive and evolutionary** | Learning capacity | Ability to acquire and incorporate new knowledge. | Learning rate |
+| | Adaptability | Ability to adjust to changing circumstances. | Adaptation rate |
+| | Resilience | Ability to maintain or recover functioning after disturbances. | Recovery time |
+| | Innovation capacity | Ability to generate and adopt new practices. | Innovation rate |
+| | Reproductive capacity | Ability to maintain membership and reproduce group structures. | Membership replacement |
+| | Transformative capacity | Ability to fundamentally change its structure or functions. | Structural transformation |
+
 ## References
 
 - The Five Dysfunctions of a Team by Patrick Lencioni

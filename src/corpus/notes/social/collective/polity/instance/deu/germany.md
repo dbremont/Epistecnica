@@ -4,12 +4,132 @@ tags: [note, social]
 
 # Germany
 
-> …
+> This profile records Germany as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## Economic History
+## Overview
 
-> Here's a table summarizing key periods and events in Germany's economic history:
-> 
+**What is this collective?** The profile records Germany as a polity; the table gives the identity entry that the sections below expand.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Germany | Polity | Collective under study. |
+
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 16 elements — Bavarian Statistical Office, Prussian Central Statistical Office, Bavarian State Bank, Deutsche Bundesbank (German Federal Bank), Federal Ministry for Economic Affairs and Energy (BMWi), and 11 more. The table sets out each with its type and description and context.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+| Bavarian Statistical Office | Public Agency | Role: Provides statistical information to support decision-making and policy; Notable Contributions and Impact: Collects and publishes essential economic data, supports evidence-based policy making | Establishment Year: 1809 |
+| Prussian Central Statistical Office | Public Agency | Role: Provides statistical data for economic planning and policy; Notable Contributions and Impact: Essential in planning and implementing economic policies in Prussia | Establishment Year: 1805 |
+| Bavarian State Bank | Bank | Role: Central bank functions for Bavaria; Notable Contributions and Impact: Early central banking, supported economic development in Bavaria | Establishment Year: 1835 |
+| Deutsche Bundesbank (German Federal Bank) | Bank | Role: Central bank, responsible for monetary policy and financial stability; Notable Contributions and Impact: Maintains price stability, regulates money supply, key role in European Central Bank system | Establishment Year: 1957 |
+| Federal Ministry for Economic Affairs and Energy (BMWi) | Ministry | Role: Develops economic policy, promotes energy transition and innovation; Notable Contributions and Impact: Key player in economic planning, supports industrial policy and energy sustainability | Establishment Year: 1949 |
+| Federal Statistical Office of Germany (Destatis) | Public Agency | Role: Provides statistical information to support decision-making and policy; Notable Contributions and Impact: Collects and publishes essential economic data, supports evidence-based policy making | Establishment Year: 1948 |
+| KfW (Kreditanstalt für Wiederaufbau) | Public Agency | Role: Government-owned development bank, provides financing for domestic and international projects; Notable Contributions and Impact: Supports economic development, infrastructure projects, and SME financing | Establishment Year: 1948 |
+| German Council of Economic Experts (Sachverständigenrat) | Council | Role: Provides independent economic analysis and policy recommendations; Notable Contributions and Impact: Influences economic policy through reports and recommendations to the government | Establishment Year: 1963 |
+| Leibniz Association | Public Agency | Role: Network of research institutions across various disciplines; Notable Contributions and Impact: Conducts research to inform economic policy, innovation, and scientific advancements | Establishment Year: 1990 |
+| German Institute for Economic Research (DIW Berlin) | Public Agency | Role: Conducts applied economic research and policy advice; Notable Contributions and Impact: Influences economic policy through research on economic and social issues | Establishment Year: 1925 |
+| IFO Institute for Economic Research | Public Agency | Role: Conducts research on economic trends and policy issues; Notable Contributions and Impact: Provides key economic indicators, influences public policy and economic decisions | Establishment Year: 1949 |
+| Max Planck Society | Public Agency | Role: Supports scientific research in various fields, including economics; Notable Contributions and Impact: Promotes advanced research, contributes to innovation and technological development | Establishment Year: 1948 |
+| Fraunhofer Society | Public Agency | Role: Applied research organization, supports industrial innovation; Notable Contributions and Impact: Develops practical solutions for industry, supports technology transfer and innovation | Establishment Year: 1949 |
+| Federal Ministry of Finance (BMF) | Ministry | Role: Manages federal budget, tax policy, and financial regulations; Notable Contributions and Impact: Ensures fiscal stability, oversees tax legislation, plays a key role in economic governance | Establishment Year: 1949 |
+| Federal Employment Agency (Bundesagentur für Arbeit) | Public Agency | Role: Manages labor market policies, provides employment services; Notable Contributions and Impact: Implements labor market policies, reduces unemployment, supports job matching and training programs | Establishment Year: 1952 (as Federal Labour Office) |
+| German Academic Exchange Service (DAAD) | Public Agency | Role: Promotes international academic exchange; Notable Contributions and Impact: Enhances international cooperation in education and research, supports global networking of German institutions | Establishment Year: 1925 |
+
+## Production Facet
+
+**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 17 elements — Friedrich-Alexander University Erlangen-Nürnberg (FAU), Humboldt University of Berlin, Technical University of Munich (TUM), RWTH Aachen University, Technical University of Berlin, and 12 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Friedrich-Alexander University Erlangen-Nürnberg (FAU) | University | Establishment Year: 1743; Role: Comprehensive research university; Notable Contributions and Impact: Strong research output in engineering, natural sciences, and humanities; Partner Organization(s): Various industries and academic institutions |
+| Humboldt University of Berlin | University | Establishment Year: 1810; Role: Leading research university, strong focus on science and humanities; Notable Contributions and Impact: Significant contributions to various fields, numerous Nobel laureates; Partner Organization(s): Various national and international universities and institutes |
+| Technical University of Munich (TUM) | University | Establishment Year: 1868; Role: Focuses on engineering, technology, and applied sciences; Notable Contributions and Impact: Pioneered advancements in engineering and technology, strong industry collaboration; Partner Organization(s): Various industries and universities |
+| RWTH Aachen University | University | Establishment Year: 1870; Role: Focuses on engineering, technology, and applied sciences; Notable Contributions and Impact: Leading technical university, significant contributions to engineering and technology; Partner Organization(s): Various industries and research institutions |
+| Technical University of Berlin | University | Establishment Year: 1879; Role: Comprehensive technical university; Notable Contributions and Impact: Strong research in engineering and computer science, collaborations with industry; Partner Organization(s): Various industries and universities |
+| German Institute for Economic Research (DIW Berlin) | Research Institute | Establishment Year: 1925; Role: Conducts applied economic research and policy advice; Notable Contributions and Impact: Influences economic policy through research on economic and social issues; Partner Organization(s): Various academic and governmental institutions |
+| Fraunhofer Society | Research Institute | Establishment Year: 1949; Role: Applied research organization, supports industrial innovation; Notable Contributions and Impact: Develops practical solutions for industry, supports technology transfer and innovation; Partner Organization(s): Industry partners, government agencies |
+| IFO Institute for Economic Research | Research Institute | Establishment Year: 1949; Role: Conducts research on economic trends and policy issues; Notable Contributions and Impact: Provides key economic indicators, influences public policy and economic decisions; Partner Organization(s): Various research and governmental organizations |
+| Max Planck Society | Research Institute | Establishment Year: 1948; Role: Supports scientific research in various fields, including economics; Notable Contributions and Impact: Promotes advanced research, numerous Nobel laureates, contributes to innovation and scientific advancements; Partner Organization(s): International research institutions |
+| Helmholtz Association | Research Institute | Establishment Year: 1958; Role: Largest scientific organization in Germany, conducts high-impact research; Notable Contributions and Impact: Focuses on solving major challenges in society, science, and industry; Partner Organization(s): International research institutions, government agencies |
+| German Research Foundation (DFG) | Organization | Establishment Year: 1951; Role: Central research funding organization; Notable Contributions and Impact: Provides funding for research projects across all disciplines, promotes academic excellence; Partner Organization(s): Academic institutions, government agencies |
+| German Aerospace Center (DLR) | Research Institute | Establishment Year: 1969; Role: Research center for aeronautics, space, energy, and transportation; Notable Contributions and Impact: Significant contributions to aerospace and energy research, supports industrial innovation; Partner Organization(s): European Space Agency, NASA, industry partners |
+| Institute for the Study of Labor (IZA) | Research Institute | Establishment Year: 1998; Role: Conducts research on labor economics; Notable Contributions and Impact: Influences labor market policy through research on employment, education, and labor market dynamics; Partner Organization(s): Various universities and labor organizations |
+| Hasso Plattner Institute | Research Institute | Establishment Year: 1998; Role: Focuses on IT-systems engineering and design thinking; Notable Contributions and Impact: Pioneering research in digital engineering and innovation, collaboration with industry; Partner Organization(s): Industry partners, academic institutions |
+| Leibniz Association | Research Institute | Establishment Year: 1990; Role: Network of research institutions across various disciplines; Notable Contributions and Impact: Conducts research to inform economic policy, innovation, and scientific advancements; Partner Organization(s): Various research institutions and universities |
+| Karlsruhe Institute of Technology (KIT) | Research Institute | Establishment Year: 2009 (as KIT); Role: Research university and national research center in natural and engineering sciences; Notable Contributions and Impact: Advances in energy, mobility, and information technologies, strong industry partnerships; Partner Organization(s): Various industries and research institutions |
+| Kaiser Wilhelm Society | Research Institute | — |
+
+## Human Training Facet
+
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Productive Facet
+
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## QA
+
+**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+
+### What is the economic history?
 
 | Period | Key Events/Policies | Description | Impact and Notes |
 | --- | --- | --- | --- |
@@ -27,7 +147,6 @@ tags: [note, social]
 
 ### 19th Century Cartels
 
-Here is a table outlining some of the notable German economic cartels in the late 19th century, including their industries, descriptions, and key characteristics:
 
 | **Name of Cartel** | **Industry** | **Description** | **Key Characteristics** |
 | --- | --- | --- | --- |
@@ -41,55 +160,6 @@ Here is a table outlining some of the notable German economic cartels in the lat
 | **Maschinenbau-Kartell (Machine Building Cartel)** | Machinery | A cartel of machine builders that coordinated pricing and production strategies to avoid competition and stabilize the market. | Collaborative pricing, market sharing, standardization |
 | **Braunkohlen-Syndikat (Brown Coal Syndicate)** | Brown Coal | It was formed to control the brown coal industry, which was essential for energy production and industrial processes. | Price regulation, production coordination, market influence |
 | **Glasindustrie-Verband (Glass Industry Association)** | Glass | This cartel aimed to stabilize the glass market by regulating prices and production among its members. | Price agreements, production control, market division |
-
-## Economic Statecraft Institutions
-
-> Here's a table summarizing key economic statecraft institutions in Germany (including Prussia and Bavaria) from 1800 onwards, ordered by establishment year:
-> 
-
-| **Institution** | **Establishment Year** | **Role/Function** | **Notable Contributions and Impact** |
-| --- | --- | --- | --- |
-| **Bavarian Statistical Office** | 1809 | Provides statistical information to support decision-making and policy | Collects and publishes essential economic data, supports evidence-based policy making |
-| **Prussian Central Statistical Office** | 1805 | Provides statistical data for economic planning and policy | Essential in planning and implementing economic policies in Prussia |
-| **Bavarian State Bank** | 1835 | Central bank functions for Bavaria | Early central banking, supported economic development in Bavaria |
-| **Deutsche Bundesbank (German Federal Bank)** | 1957 | Central bank, responsible for monetary policy and financial stability | Maintains price stability, regulates money supply, key role in European Central Bank system |
-| **Federal Ministry for Economic Affairs and Energy (BMWi)** | 1949 | Develops economic policy, promotes energy transition and innovation | Key player in economic planning, supports industrial policy and energy sustainability |
-| **Federal Statistical Office of Germany (Destatis)** | 1948 | Provides statistical information to support decision-making and policy | Collects and publishes essential economic data, supports evidence-based policy making |
-| **KfW (Kreditanstalt für Wiederaufbau)** | 1948 | Government-owned development bank, provides financing for domestic and international projects | Supports economic development, infrastructure projects, and SME financing |
-| **German Council of Economic Experts (Sachverständigenrat)** | 1963 | Provides independent economic analysis and policy recommendations | Influences economic policy through reports and recommendations to the government |
-| **Leibniz Association** | 1990 | Network of research institutions across various disciplines | Conducts research to inform economic policy, innovation, and scientific advancements |
-| **German Institute for Economic Research (DIW Berlin)** | 1925 | Conducts applied economic research and policy advice | Influences economic policy through research on economic and social issues |
-| **IFO Institute for Economic Research** | 1949 | Conducts research on economic trends and policy issues | Provides key economic indicators, influences public policy and economic decisions |
-| **Max Planck Society** | 1948 | Supports scientific research in various fields, including economics | Promotes advanced research, contributes to innovation and technological development |
-| **Fraunhofer Society** | 1949 | Applied research organization, supports industrial innovation | Develops practical solutions for industry, supports technology transfer and innovation |
-| **Federal Ministry of Finance (BMF)** | 1949 | Manages federal budget, tax policy, and financial regulations | Ensures fiscal stability, oversees tax legislation, plays a key role in economic governance |
-| **Federal Employment Agency (Bundesagentur für Arbeit)** | 1952 (as Federal Labour Office) | Manages labor market policies, provides employment services | Implements labor market policies, reduces unemployment, supports job matching and training programs |
-| **German Academic Exchange Service (DAAD)** | 1925 | Promotes international academic exchange | Enhances international cooperation in education and research, supports global networking of German institutions |
-
-## R&D Actors
-
-> Here is the table of key R&D actors in Germany, ordered by their establishment year:
-> 
-
-| Institution | Establishment Year | Role/Function | Notable Contributions and Impact | Partner Organization(s) |
-| --- | --- | --- | --- | --- |
-| **Friedrich-Alexander University Erlangen-Nürnberg (FAU)** | 1743 | Comprehensive research university | Strong research output in engineering, natural sciences, and humanities | Various industries and academic institutions |
-| **Humboldt University of Berlin** | 1810 | Leading research university, strong focus on science and humanities | Significant contributions to various fields, numerous Nobel laureates | Various national and international universities and institutes |
-| **Technical University of Munich (TUM)** | 1868 | Focuses on engineering, technology, and applied sciences | Pioneered advancements in engineering and technology, strong industry collaboration | Various industries and universities |
-| **RWTH Aachen University** | 1870 | Focuses on engineering, technology, and applied sciences | Leading technical university, significant contributions to engineering and technology | Various industries and research institutions |
-| **Technical University of Berlin** | 1879 | Comprehensive technical university | Strong research in engineering and computer science, collaborations with industry | Various industries and universities |
-| **German Institute for Economic Research (DIW Berlin)** | 1925 | Conducts applied economic research and policy advice | Influences economic policy through research on economic and social issues | Various academic and governmental institutions |
-| **Fraunhofer Society** | 1949 | Applied research organization, supports industrial innovation | Develops practical solutions for industry, supports technology transfer and innovation | Industry partners, government agencies |
-| **IFO Institute for Economic Research** | 1949 | Conducts research on economic trends and policy issues | Provides key economic indicators, influences public policy and economic decisions | Various research and governmental organizations |
-| **Max Planck Society** | 1948 | Supports scientific research in various fields, including economics | Promotes advanced research, numerous Nobel laureates, contributes to innovation and scientific advancements | International research institutions |
-| **Helmholtz Association** | 1958 | Largest scientific organization in Germany, conducts high-impact research | Focuses on solving major challenges in society, science, and industry | International research institutions, government agencies |
-| **German Research Foundation (DFG)** | 1951 | Central research funding organization | Provides funding for research projects across all disciplines, promotes academic excellence | Academic institutions, government agencies |
-| **German Aerospace Center (DLR)** | 1969 | Research center for aeronautics, space, energy, and transportation | Significant contributions to aerospace and energy research, supports industrial innovation | European Space Agency, NASA, industry partners |
-| **Institute for the Study of Labor (IZA)** | 1998 | Conducts research on labor economics | Influences labor market policy through research on employment, education, and labor market dynamics | Various universities and labor organizations |
-| **Hasso Plattner Institute** | 1998 | Focuses on IT-systems engineering and design thinking | Pioneering research in digital engineering and innovation, collaboration with industry | Industry partners, academic institutions |
-| **Leibniz Association** | 1990 | Network of research institutions across various disciplines | Conducts research to inform economic policy, innovation, and scientific advancements | Various research institutions and universities |
-| **Karlsruhe Institute of Technology (KIT)** | 2009 (as KIT) | Research university and national research center in natural and engineering sciences | Advances in energy, mobility, and information technologies, strong industry partnerships | Various industries and research institutions |
-| **Kaiser Wilhelm Society** | … | … | … | … |
 
 ## References
 

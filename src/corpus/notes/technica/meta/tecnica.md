@@ -23,6 +23,8 @@ tags: [note, technica, meta]
 
 > Technology is a concept of great importance, yet one often surrounded by ambiguity, reductionism and confusion. Understanding what it signifies is essential for clarifying its role in development, policy and the organization of productive systems.
 
+The field that studies technique itself — its practitioners, its systematizers and its thinkers — is worked in [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md).
+
 ### Notions of Technology
 
 > What are the various levels at which the same element can be understood? How is technology commonly understood? What are the limits of this understanding?

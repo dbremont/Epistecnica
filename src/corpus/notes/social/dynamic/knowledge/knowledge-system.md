@@ -184,7 +184,7 @@ QA:
 
 ## References
 
-- [An Essay on Political Phenomena](../../../../miscellanea/unclassified/an-essay-on-political-phenomena.md)
+- [An Essay on Political Phenomena](../../../../social/collective/governance/writing/informe/an-essay-on-political-phenomena.md)
 - [A Guide To Academic Social Study](../../../../miscellanea/unclassified/guide-academic-social-study.md)
 - [Ricerca per l'innovazione della scuola italiana](https://www.indire.it/en/)
 - [Nuno Paulo de Sousa Arrobas Crato](https://en.wikipedia.org/wiki/Nuno_Crato)

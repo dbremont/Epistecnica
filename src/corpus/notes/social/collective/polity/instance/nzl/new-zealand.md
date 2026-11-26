@@ -1,78 +1,142 @@
 ---
 tags: [note, social, unfinished]
 ---
+
 # 🇳🇿 New Zealand
 
-> ...
+> This profile records New Zealand as a collective: its agency, the facets through which its collective life is read, and its geography.
 
-## R&D Actors
+## Overview
 
-> Here is a table summarizing some notable **Research and Development (R&D)** actors in New Zealand, including their foundation year, parent organization, roles, and current president or equivalent leader:
+**What is this collective?** The profile records New Zealand as a polity; the table gives the identity entry that the sections below expand.
 
-Here is the table of notable research and development (R&D) actors in New Zealand, ordered by their foundation year:
+| Element | Type | Description |
+| --- | --- | --- |
+| New Zealand | Polity | Collective under study. |
 
-| **Organization** | **Foundation Year** | **Defunct Date** | **Parent Organization** | **Roles** | **Key Focus Areas** |
-| --- | --- | --- | --- | --- | --- |
-| **University of Otago** | 1869 | N/A | Independent | Higher education, research | Health sciences, humanities, sciences, business |
-| **University of Canterbury** | 1873 | N/A | Independent | Higher education, research | Engineering, science, business, humanities |
-| **Lincoln University** | 1878 | N/A | Independent | Higher education, research | Agriculture, environmental science, commerce |
-| **University of Auckland** | 1883 | N/A | Independent | Higher education, research | Medicine, engineering, business, science |
-| **Auckland University of Technology (AUT)** | 1895 (as Auckland Technical School) | N/A | Independent | Higher education, research | Health sciences, engineering, business, arts |
-| **Victoria University of Wellington** | 1897 | N/A | Independent | Higher education, research | Humanities, science, business, law |
-| **Department of Scientific and Industrial Research** | 1926 | 1992 | Minister in Charge of the Department of Scientific and Industrial Research |  |  |
-| **Massey University** | 1927 | N/A | Independent | Higher education, research | Agriculture, veterinary science, business, engineering |
-| **Scion (New Zealand Forest Research Institute)** | 1947 | N/A | CRI | Forestry research | Forest industry, biomaterials, bioenergy |
-| **Crown Research Institutes (CRIs)** | 1992 | N/A | New Zealand Government | Scientific research, support for industry | Agriculture, environment, health, industry |
-| **AgResearch** | 1992 | N/A | CRI | Agricultural research | Livestock, pasture, agritech |
-| **GNS Science** | 1992 | N/A | CRI | Earth sciences, environmental research | Geology, geophysics, environmental science |
-| **Manaaki Whenua - Landcare Research** | 1992 | N/A | CRI | Environmental research | Biodiversity, land resources, sustainability |
-| **Industrial Research Limited (IRL)** | 1992 | 2013 | New Zealand Government | Scientific research, industrial support | Technology, manufacturing, materials science |
-| **Plant & Food Research** | 2008 | N/A | CRI | Scientific research | Horticulture, seafood, food innovation |
-| **Callaghan Innovation** | 2013 | N/A | New Zealand Government | Innovation agency, R&D support | Technology, engineering, manufacturing |
+## Collective Agency Overview
+
+**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description | Context |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## Production Facet
+
+**What does the collective produce?** The profile records 26 elements — Banking, Transportation, Construction, Building, Dairy, Aviation, and 21 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| Banking | Firm | Enterprise Name: **Bank of New Zealand (BNZ)**; Founded: 1861; Key Products/Services: Financial services, banking; Leader: Dan Huggins |
+| Transportation | Firm | Enterprise Name: **New Zealand Railways**; Founded: 1863; Defunct: 1990 (privatized); Key Products/Services: Rail transport services; Leader: N/A (privatized to KiwiRail) |
+| Construction, Building | Firm | Enterprise Name: **Fletcher Building**; Founded: 1909; Key Products/Services: Building products, construction services; Leader: Ross Taylor |
+| Dairy | Firm | Enterprise Name: **Fonterra**; Founded: 2001 (merger); Key Products/Services: Dairy products, milk processing; Leader: Miles Hurrell |
+| Aviation | Firm | Enterprise Name: **Air New Zealand**; Founded: 1940; Key Products/Services: Passenger and cargo air transport; Leader: Greg Foran |
+| Retail | Firm | Enterprise Name: **The Warehouse Group**; Founded: 1982; Key Products/Services: General merchandise retail; Leader: Nick Grayston |
+| Banking | Firm | Enterprise Name: **ANZ Bank New Zealand**; Founded: 1840 (as Union Bank of Australia); Key Products/Services: Financial services, banking; Leader: Antonia Watson |
+| Beverage | Firm | Enterprise Name: **Lion Nathan**; Founded: 1840 (as Brown Campbell & Co); Key Products/Services: Beer, wine, spirits; Leader: Stuart Irvine |
+| Medical Devices | Firm | Enterprise Name: **Fisher & Paykel Healthcare**; Founded: 1934; Key Products/Services: Healthcare products, medical devices; Leader: Lewis Gradon |
+| Transportation | Firm | Enterprise Name: **KiwiRail**; Founded: 2008 (re-established); Key Products/Services: Rail transport services; Leader: Peter Reidy |
+| Energy | Firm | Enterprise Name: **Z Energy**; Founded: 1995 (as Greenstone Energy); Key Products/Services: Fuel distribution, service stations; Leader: Mike Bennetts |
+| Telecommunications | Firm | Enterprise Name: **Spark New Zealand**; Founded: 1987 (as Telecom New Zealand); Key Products/Services: Telecommunication services; Leader: Jolie Hodson |
+| Energy | Firm | Enterprise Name: **Contact Energy**; Founded: 1996; Key Products/Services: Electricity generation, natural gas supply; Leader: Mike Fuge |
+| Manufacturing | Firm | Enterprise Name: **Skellerup Holdings**; Founded: 1910; Key Products/Services: Industrial rubber products; Leader: David Mair |
+| Security Systems | Firm | Enterprise Name: **Gallagher Group**; Founded: 1938; Key Products/Services: Electric fencing, security solutions; Leader: Sir William Gallagher |
+| Manufacturing | Firm | Enterprise Name: **Methven**; Founded: 1886; Key Products/Services: Plumbing fixtures, showerware; Leader: David Banfield |
+| Postal Services | Firm | Enterprise Name: **New Zealand Post**; Founded: 1840; Key Products/Services: Postal and courier services; Leader: David Walsh |
+| Manufacturing | Firm | Enterprise Name: **New Zealand Steel**; Founded: 1965; Key Products/Services: Steel production, flat-rolled steel; Leader: Robin Davies (Acting CEO) |
+| Manufacturing, Technology | Firm | Enterprise Name: **Fisher & Paykel**; Founded: 1934; Key Products/Services: Home appliances, healthcare devices; Leader: Lewis Gradon (Healthcare) |
+| Technology, Manufacturing | Firm | Enterprise Name: **Gallagher Group**; Founded: 1938; Key Products/Services: Security systems, animal management; Leader: Sir William Gallagher (Chairman) |
+| Technology, Communications | Firm | Enterprise Name: **Tait Communications**; Founded: 1969; Key Products/Services: Radio communications, mobile radios; Leader: Garry Diack |
+| Technology, Manufacturing | Firm | Enterprise Name: **Wellington Drive Technologies**; Founded: 1986; Key Products/Services: Electronic motors, refrigeration solutions; Leader: Gregory Allen |
+| Dairy Industry | Firm | Enterprise Name: **Fonterra**; Founded: 2001 (as Fonterra Co-operative Group); Key Products/Services: Dairy products, milk production; Leader: Miles Hurrell |
+| Technology, GPS | Firm | Enterprise Name: **Navman**; Founded: 1988; Key Products/Services: GPS navigation devices, fleet management; Leader: David Goeke |
+| Biotechnology | Firm | Enterprise Name: **LanzaTech**; Founded: 2005; Key Products/Services: Sustainable fuels and chemicals production; Leader: Jennifer Holmgren |
+| Energy | Firm | Enterprise Name: **Meridian Energy**; Founded: 1999; Key Products/Services: Renewable energy generation, electricity retail; Leader: Neal Barclay |
+
+This table includes some of the prominent enterprises in New Zealand founded from the 1800s onwards, highlighting their foundation year, defunct date (if applicable), industry, key products or services, and current CEO or equivalent leader.
+
+## Infrastructure Facet
+
+**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Security Facet
+
+**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Technical Facet
+
+**Which techniques, technical objects and systems does the collective command?** The profile records 16 elements — University of Otago, University of Canterbury, Lincoln University, University of Auckland, Auckland University of Technology (AUT), and 11 more. The table sets out each with its type and description.
+
+| Element | Type | Description |
+| --- | --- | --- |
+| University of Otago | University | Founded: 1869; Parent: Independent; Role: Higher education, research; Focus: Health sciences, humanities, sciences, business |
+| University of Canterbury | University | Founded: 1873; Parent: Independent; Role: Higher education, research; Focus: Engineering, science, business, humanities |
+| Lincoln University | University | Founded: 1878; Parent: Independent; Role: Higher education, research; Focus: Agriculture, environmental science, commerce |
+| University of Auckland | University | Founded: 1883; Parent: Independent; Role: Higher education, research; Focus: Medicine, engineering, business, science |
+| Auckland University of Technology (AUT) | University | Founded: 1895 (as Auckland Technical School); Parent: Independent; Role: Higher education, research; Focus: Health sciences, engineering, business, arts |
+| Victoria University of Wellington | University | Founded: 1897; Parent: Independent; Role: Higher education, research; Focus: Humanities, science, business, law |
+| Department of Scientific and Industrial Research | Research Institute | Founded: 1926; Defunct: 1992; Parent: Minister in Charge of the Department of Scientific and Industrial Research |
+| Massey University | University | Founded: 1927; Parent: Independent; Role: Higher education, research; Focus: Agriculture, veterinary science, business, engineering |
+| Scion (New Zealand Forest Research Institute) | Research Institute | Founded: 1947; Parent: CRI; Role: Forestry research; Focus: Forest industry, biomaterials, bioenergy |
+| Crown Research Institutes (CRIs) | Research Institute | Founded: 1992; Parent: New Zealand Government; Role: Scientific research, support for industry; Focus: Agriculture, environment, health, industry |
+| AgResearch | Research Institute | Founded: 1992; Parent: CRI; Role: Agricultural research; Focus: Livestock, pasture, agritech |
+| GNS Science | Research Institute | Founded: 1992; Parent: CRI; Role: Earth sciences, environmental research; Focus: Geology, geophysics, environmental science |
+| Manaaki Whenua - Landcare Research | Research Institute | Founded: 1992; Parent: CRI; Role: Environmental research; Focus: Biodiversity, land resources, sustainability |
+| Industrial Research Limited (IRL) | Research Institute | Founded: 1992; Defunct: 2013; Parent: New Zealand Government; Role: Scientific research, industrial support; Focus: Technology, manufacturing, materials science |
+| Plant & Food Research | Research Institute | Founded: 2008; Parent: CRI; Role: Scientific research; Focus: Horticulture, seafood, food innovation |
+| Callaghan Innovation | Research Institute | Founded: 2013; Parent: New Zealand Government; Role: Innovation agency, R&D support; Focus: Technology, engineering, manufacturing |
 
 This table includes the notable R&D actors in New Zealand, ordered by their foundation year, their defunct date (if applicable), parent organization, roles, and critical focus areas.
 
-## Industrial Policy
+## Human Training Facet
 
-> …
+**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
-- Álvarez, Jorge, et al. "Agricultural institutions, industrialization and growth: The case of New Zealand and Uruguay in 1870–1940." Explorations in Economic History 48.2 (2011): 151-168.
-- Greasley, David, and Les Oxley. "Knowledge, natural resource abundance and economic development: Lessons from New Zealand 1861–1939." Explorations in Economic History 47.4 (2010): 443-459.
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-## Enterprises
+## Productive Facet
 
-Here is a table summarizing some notable enterprises in New Zealand founded from the 1800s onwards, including their foundation year, defunct date (if applicable), industry, key products or services, and current CEO or equivalent leader:
+**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding. - Álvarez, Jorge, et al. "Agricultural institutions, industrialization and growth: The case of New Zealand and Uruguay in 1870–1940." Explorations in Economic History 48.2 (2011): 151-168. - Greasley, David, and Les Oxley. "Knowledge, natural resource abundance and economic development: Lessons from New Zealand 1861–1939." Explorations in Economic History 47.4 (2010): 443-459.
 
-| **Enterprise Name** | **Foundation Year** | **Defunct Date** | **Industry** | **Key Products/Services** | **CEO/Leader** |
-| --- | --- | --- | --- | --- | --- |
-| **Bank of New Zealand (BNZ)** | 1861 | N/A | Banking | Financial services, banking | Dan Huggins |
-| **New Zealand Railways** | 1863 | 1990 (privatized) | Transportation | Rail transport services | N/A (privatized to KiwiRail) |
-| **Fletcher Building** | 1909 | N/A | Construction, Building | Building products, construction services | Ross Taylor |
-| **Fonterra** | 2001 (merger) | N/A | Dairy | Dairy products, milk processing | Miles Hurrell |
-| **Air New Zealand** | 1940 | N/A | Aviation | Passenger and cargo air transport | Greg Foran |
-| **The Warehouse Group** | 1982 | N/A | Retail | General merchandise retail | Nick Grayston |
-| **ANZ Bank New Zealand** | 1840 (as Union Bank of Australia) | N/A | Banking | Financial services, banking | Antonia Watson |
-| **Lion Nathan** | 1840 (as Brown Campbell & Co) | N/A | Beverage | Beer, wine, spirits | Stuart Irvine |
-| **Fisher & Paykel Healthcare** | 1934 | N/A | Medical Devices | Healthcare products, medical devices | Lewis Gradon |
-| **KiwiRail** | 2008 (re-established) | N/A | Transportation | Rail transport services | Peter Reidy |
-| **Z Energy** | 1995 (as Greenstone Energy) | N/A | Energy | Fuel distribution, service stations | Mike Bennetts |
-| **Spark New Zealand** | 1987 (as Telecom New Zealand) | N/A | Telecommunications | Telecommunication services | Jolie Hodson |
-| **Contact Energy** | 1996 | N/A | Energy | Electricity generation, natural gas supply | Mike Fuge |
-| **Skellerup Holdings** | 1910 | N/A | Manufacturing | Industrial rubber products | David Mair |
-| **Gallagher Group** | 1938 | N/A | Security Systems | Electric fencing, security solutions | Sir William Gallagher |
-| **Methven** | 1886 | N/A | Manufacturing | Plumbing fixtures, showerware | David Banfield |
-| **New Zealand Post** | 1840 | N/A | Postal Services | Postal and courier services | David Walsh |
-| **New Zealand Steel** | 1965 | N/A | Manufacturing | Steel production, flat-rolled steel | Robin Davies (Acting CEO) |
-| **Fisher & Paykel** | 1934 | N/A | Manufacturing, Technology | Home appliances, healthcare devices | Lewis Gradon (Healthcare) |
-| **Gallagher Group** | 1938 | N/A | Technology, Manufacturing | Security systems, animal management | Sir William Gallagher (Chairman) |
-| **Tait Communications** | 1969 | N/A | Technology, Communications | Radio communications, mobile radios | Garry Diack |
-| **Wellington Drive Technologies** | 1986 | N/A | Technology, Manufacturing | Electronic motors, refrigeration solutions | Gregory Allen |
-| **Fonterra** | 2001 (as Fonterra Co-operative Group) | N/A | Dairy Industry | Dairy products, milk production | Miles Hurrell |
-| **Navman** | 1988 | N/A | Technology, GPS | GPS navigation devices, fleet management | David Goeke |
-| **LanzaTech** | 2005 | N/A | Biotechnology | Sustainable fuels and chemicals production | Jennifer Holmgren |
-| **Meridian Energy** | 1999 | N/A | Energy | Renewable energy generation, electricity retail | Neal Barclay |
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
-This table includes some of the prominent enterprises in New Zealand founded from the 1800s onwards, highlighting their foundation year, defunct date (if applicable), industry, key products or services, and current CEO or equivalent leader.
+## Political Facet
+
+**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Cultural Dimension
+
+**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
+
+## Geography
+
+**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+
+| Element | Type | Description |
+| --- | --- | --- |
+|  |  |  |
 
 ## References
 

@@ -131,7 +131,7 @@ tags: [note, production]
 
 ## References
 
-- [Good Nomenclature System](/view.html?p=notes/epistemica/singular/industry/data/nomenclature.md)
+- [Good Nomenclature System](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md)
 - Technology Catalog
 - [Good Catalog](/view.html?p=notes/social/good/readme.md)
 - [Product](https://en.wikipedia.org/wiki/Product_(business))

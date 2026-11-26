@@ -11,8 +11,9 @@ This is the shelf master. It defines the type, carries the decomposition, and in
 ## The shelf
 
 - **The type** — this note.
-- **[`type/`](/explorer.html?dir=notes/social/collective/governance/actor/type)** — the public-actor kinds: government, municipal government, statutory corporation, incorporated administrative agency, public inquiry, royal commission and the public research institute.
+- **[`type/`](/explorer.html?dir=notes/social/collective/governance/actor/type)** — the public-actor kinds: government, municipal government, statutory corporation, incorporated administrative agency, public inquiry, royal commission, scientific council and the public research institute.
 - **[`instance/`](/explorer.html?dir=notes/social/collective/governance/actor/instance)** — the named organizations, by domain: finance, development, research, administration and international.
+- [Representative](/view.html?p=notes/social/collective/governance/actor/representative.md) — the representative figures, from the Athenian citizen and estate delegate to the 2021 career politician.
 
 ## Formulation
 
@@ -156,7 +157,7 @@ It is the government subtype of Organization: what individuates it is not its in
 - Demir (2008) — The Politics–Administration Dichotomy: An Empirical Search for Correspondence between Theory and Practice.
 - Wynen, Verhoest, and Rübecksen (2014) — Decentralization in Public Sector Organizations: Do Organizational Autonomy and Result Control Lead to Decentralization Toward Lower Hierarchical Levels?
 - Aubert and Bourdeau (2012) — Public Sector Performance and Decentralization of Decision Rights.
-- [Audit](/view.html?p=notes/social/collective/governance/action/instrument/evaluation/audit.md) — the audit types, and the *supreme audit institution* among the public-organization forms
+- [Audit](/view.html?p=notes/social/collective/governance/evaluation/audit.md) — the audit types, and the *supreme audit institution* among the public-organization forms
 - [Government Accountability Office](/view.html?p=notes/social/collective/governance/actor/instance/administration/government-accountability-office.md) — the legislative audit institution: the High-Risk List as a third audit product, and GAGAS as standard-setting
 
 ## Atlas
@@ -167,4 +168,4 @@ It is the government subtype of Organization: what individuates it is not its in
 ## Read it with
 
 - [Actor shelf](/view.html?p=notes/social/actor/readme.md) — the generic actor typology.
-- [Collective](/view.html?p=notes/social/collective/collective.md) — the plural branch of the actor shelf.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the plural branch of the actor shelf.
