@@ -158416,5 +158416,15 @@
     "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
    }
   ]
+ },
+ {
+  "file_path": "social/actor/private/persona/oliver-heaviside.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Oliver Heaviside persona note: the self-taught telegraph operator, Maxwell's equations in vector form, the distortionless condition and loading coil, the operational calculus, the ionosphere, and his place as a practitioner-theorist."
+   }
+  ]
  }
 ]
