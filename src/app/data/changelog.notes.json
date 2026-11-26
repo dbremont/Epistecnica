@@ -158650,5 +158650,15 @@
     "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/protofabrica.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the protofabrica note: definition, the gap it fills, functions, distinctions, design choices, and a sorted examples table."
+   }
+  ]
  }
 ]
