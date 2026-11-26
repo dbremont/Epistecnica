@@ -98779,7 +98779,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the French salon case note from the lineage and References."
+    "summary": "Link the French salon case note from the lineage and References.",
+    "commit": "4e1e9de0b81369f0de86f080da39c11b2d371070",
+    "before": "64be46bb1d3b8d5d43f9b64ae0f090117c87583a"
    }
   ]
  },
@@ -158674,7 +158676,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the French salon case note: the French chronology, the salonnières, how the salon worked, and the historiographical debate."
+    "summary": "Add the French salon case note: the French chronology, the salonnières, how the salon worked, and the historiographical debate.",
+    "commit": "4e1e9de0b81369f0de86f080da39c11b2d371070"
    }
   ]
  }
