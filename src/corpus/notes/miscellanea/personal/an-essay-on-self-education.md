@@ -206,7 +206,7 @@ It is not merely the accumulation of information. Instead, it involves:
 
 | Author | Work | Year | What it contributes |
 | --- | --- | ---: | --- |
-| Ramon Llull | *Ars magna* | c. 1305 | A combinatorial system for generating propositions and exploring relationships between concepts. |
+| [Ramon Llull](/view.html?p=notes/social/actor/private/persona/ramon-llull.md) | *Ars magna* | c. 1305 | A combinatorial system for generating propositions and exploring relationships between concepts. |
 | Petrus Ramus | *Dialecticae libri duo* | 1556 | Reorganizes logic and dialectical reasoning around methods of division, classification, and demonstration. |
 | Jacopo Zabarella | *Opera logica* | 1578 | Examines demonstrative and investigative reasoning, particularly the methods of resolution and composition. |
 | Francis Bacon | *Novum Organum* | 1620 | Proposes a systematic method of scientific investigation based on induction, experimentation, and the correction of intellectual errors. |

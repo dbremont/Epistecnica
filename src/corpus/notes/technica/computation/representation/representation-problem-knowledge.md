@@ -74,6 +74,7 @@ tags: [note, domain]
 - Knowledge graph embedding: A survey of approaches and applications. TKDE 2017. Wang, Quan and Mao, Zhendong and Wang, Bin and Guo, Li. [Paper]
 - Knowledge graph refinement: A survey of approaches and evaluation methods. Semantic Web 2017. Paulheim, Heiko. [Paper]
 - [Constructing Knowledge through Geometry: Ramon Llull’s Figures in Ars Magna, 1305](https://socks-studio.com/2021/11/03/constructing-knowledge-through-geometry-ramon-llulls-figures-in-ars-magna-1305/)
+- [Ramon Llull](/view.html?p=notes/social/actor/private/persona/ramon-llull.md) — the persona note.
 - Davis, Randall, Howard Shrobe, and Peter Szolovits. “What is a knowledge representation?.” AI magazine 14.1 (1993): 17-17.
 - Bobrow, Daniel G., and Terry Winograd. “An overview of KRL, a knowledge representation language.” Cognitive science 1.1 (1977): 3-46.
 - [CS 227: Knowledge Representation and Reasoning](http://web.stanford.edu/class/cs227/)
@@ -82,6 +83,7 @@ tags: [note, domain]
 - Knowledge graph embedding: A survey of approaches and applications. TKDE 2017. Wang, Quan and Mao, Zhendong and Wang, Bin and Guo, Li. [Paper]
 - Knowledge graph refinement: A survey of approaches and evaluation methods. Semantic Web 2017. Paulheim, Heiko. [Paper]
 - [Constructing Knowledge through Geometry: Ramon Llull’s Figures in Ars Magna, 1305](https://socks-studio.com/2021/11/03/constructing-knowledge-through-geometry-ramon-llulls-figures-in-ars-magna-1305/)
+- [Ramon Llull](/view.html?p=notes/social/actor/private/persona/ramon-llull.md) — the persona note.
 
 ## Representation
 

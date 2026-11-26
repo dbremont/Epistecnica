@@ -18,7 +18,7 @@ tags: [note, epistemology, agency, practice, method]
 - Jungius, J. (1638). *Logica Hamburgensis*. Hamburg.
 - Kircher, A. (1669). *Ars magna sciendi*. Amsterdam.
 - Leibniz, G. W. (1666). *Dissertatio de arte combinatoria*. Leipzig.
-- Llull, R. (ca. 1305). *Ars magna, generalis et ultima*.
+- [Llull, R.](/view.html?p=notes/social/actor/private/persona/ramon-llull.md) (ca. 1305). *Ars magna, generalis et ultima*.
 - Locke, J. (1690). *An essay concerning human understanding*. London.
 - Marr, D. (1982). *Vision: A computational investigation into the human representation and processing of visual information*. W. H. Freeman.
 - Mersenne, M. (1625). *La vérité des sciences*. Paris.

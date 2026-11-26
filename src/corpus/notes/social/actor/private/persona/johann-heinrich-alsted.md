@@ -21,7 +21,7 @@ The work digested the authors of the entire European tradition, from Aristotle t
 
 ## Ramism, Lullism, and Method
 
-Alsted was a distinctive methodologist. His *Clavis artis Lullianae* (1609) expounded Raymond Lull's combinatory art; the *Panacea philosophica* (1610) sought common ground among Aristotle, Lull, and Petrus Ramus; and the *Logicae Systema Harmonicum* (1614) set out a semi-Ramist logic. In building his encyclopedia he added the Lullist topical art of memory to Ramist topical logic, reversing one of Ramus's original conceptions.
+Alsted was a distinctive methodologist. His *Clavis artis Lullianae* (1609) expounded [Raymond Lull](/view.html?p=notes/social/actor/private/persona/ramon-llull.md)'s combinatory art; the *Panacea philosophica* (1610) sought common ground among Aristotle, Lull, and Petrus Ramus; and the *Logicae Systema Harmonicum* (1614) set out a semi-Ramist logic. In building his encyclopedia he added the Lullist topical art of memory to Ramist topical logic, reversing one of Ramus's original conceptions.
 
 His contemporaries ranked him among the "mixt" methodologists — those who blended Aristotelian, Ramist, and Lullian elements rather than following a single school. John Prideaux in 1639 listed the "Mixt, whether indeed in the manner of Keckermann or of Alsted" as one of the seven dialectical theories of method in use.
 

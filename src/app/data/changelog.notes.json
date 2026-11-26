@@ -12397,6 +12397,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/guidance/memory.md to epistemica/epistemic/guidance/memory.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add a see-also link to Ramon Llull and Yates's The Art of Memory."
    }
   ]
  },
@@ -21509,6 +21514,11 @@
     "summary": "Carry the essay's source list into the note: the same APA 7 references, from Llull's Ars magna to Curren's SEP entry on the philosophy of education, plus the six psychological sources (Piaget, Vygotsky, Newell, Marr, Stanovich, Simon) and the local Cognitive Development note. Front matter added so the note is indexed with its tags.",
     "commit": "4aca02349cc82c6bf8765e6ea4b027d90106989f",
     "before": "4aca02349cc82c6bf8765e6ea4b027d90106989f"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Llull Ars magna reference to the new persona note."
    }
   ]
  },
@@ -29409,6 +29419,11 @@
     "summary": "Documents-corpus README link repointed to the static /corpus route.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Raymond Lull row to the new persona note."
    }
   ]
  },
@@ -75073,6 +75088,11 @@
     "kind": "docs",
     "summary": "Add the Johann Heinrich Alsted persona note: the Herborn Academy, the Encyclopaedia, Ramism and Lullism, Calvinist millenarianism, and the Transylvanian academy.",
     "commit": "2f0df8dd7600f42a838365d537dd38ce70c3f95f"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link Raymond Lull to the new persona note in the Lullism section."
    }
   ]
  },
@@ -129728,6 +129748,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/representation/conceptual-model-computational-representation/ into technica/computation/representation/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link Ramon Llull to the new persona note beside the Ars Magna article."
    }
   ]
  },
@@ -158278,6 +158303,26 @@
     "summary": "Reclassify Go Global as a Strategic Initiative under the grand strategy of reform and opening, with Strategy as the secondary reading; update the intro, type section and narrative phrasing.",
     "commit": "83b5af78cc8166cb4e76c48675c1a903802edfae",
     "before": "d917c863cbb3cbb0728b3b612df596e08c5da3a6"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/ramon-llull.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Ramon Llull persona note: life, the Art's quaternary and ternary phases, works, and his place as a systematizer of knowledge."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/personal/an-essay-on-self-education.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Ramon Llull row to the new persona note."
    }
   ]
  }

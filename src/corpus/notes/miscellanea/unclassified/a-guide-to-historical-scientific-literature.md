@@ -208,7 +208,7 @@ tags: [note, science, history-of-science, bibliography]
 | Abelard | *Dialectica*; *Sic et Non* (no scan verified) | c. 1120 | The logic of terms and propositions — the medieval nominalist logic |
 | William of Sherwood | *Introductiones in Logicam* (no scan verified) | c. 1245 | The Oxford textbooks of logical syntax and inference |
 | Peter of Spain (Pope John XXI) | *Tractatus* (*Summulae Logicales*) (no scan verified) | c. 1230 | The standard medieval manual of logic taught for centuries |
-| Raymond Lull | *Ars Magna* (no scan verified) | c. 1305 | The combinatorial art of discovery — a mechanical logic of concepts |
+| [Raymond Lull](/view.html?p=notes/social/actor/private/persona/ramon-llull.md) | *Ars Magna* (no scan verified) | c. 1305 | The combinatorial art of discovery — a mechanical logic of concepts |
 | John Buridan | *Summulae de Dialectica* (no scan verified) | c. 1330 | The logic of consequences and supposition — medieval semantics |
 | William of Ockham | *Summa Logicae* (no scan verified) | c. 1323 | The logic of terms and the nominalist thesis |
 | Ramus (Pierre de la Ramée) | *Dialecticae Institutiones* (no scan verified) | 1543 | The humanist logic of method and the Ramist reform |

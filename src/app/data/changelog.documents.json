@@ -41094,5 +41094,15 @@
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
+ },
+ {
+  "file_path": "books/yates-1966-the-art-of-memory.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Yates 1966 The Art of Memory book note: the classical art of memory, Lullism, Bruno, Fludd, the Globe Theatre, the scientific method, the table of contents and the sources."
+   }
+  ]
  }
 ]
