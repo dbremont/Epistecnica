@@ -97254,7 +97254,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Retarget the Money link to the coordinator root."
+    "summary": "Retarget the Money link to the coordinator root.",
+    "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
+    "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
    }
   ]
  },
@@ -97396,7 +97398,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Retarget the Money links to the coordinator root."
+    "summary": "Retarget the Money links to the coordinator root.",
+    "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
+    "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
    }
   ]
  },
@@ -97425,7 +97429,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Move the full Money note to the coordinator root; this duplicate is retired."
+    "summary": "Move the full Money note to the coordinator root; this duplicate is retired.",
+    "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
+    "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
    }
   ]
  },
@@ -158405,7 +158411,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Consolidate the full Money note at the coordinator root and link the monetary sub-shelf."
+    "summary": "Consolidate the full Money note at the coordinator root and link the monetary sub-shelf.",
+    "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
+    "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
    }
   ]
  }
