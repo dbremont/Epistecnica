@@ -30805,7 +30805,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Cross-link Steuart’s *Inquiry* as the state-directed alternative."
+    "summary": "Cross-link Steuart’s *Inquiry* as the state-directed alternative.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -41128,7 +41130,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Steuart *Inquiry* book note: the 1767 first edition, the five books, the 1966 Skinner edition and the cameralism question."
+    "summary": "Add the Steuart *Inquiry* book note: the 1767 first edition, the five books, the 1966 Skinner edition and the cameralism question.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e"
    }
   ]
  }

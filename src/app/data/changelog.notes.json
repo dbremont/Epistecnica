@@ -28831,7 +28831,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add Steuart’s state-directed political oeconomy to the theory–praxis space."
+    "summary": "Add Steuart’s state-directed political oeconomy to the theory–praxis space.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -29202,7 +29204,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add Steuart as the first systematic English treatise and a key thinker."
+    "summary": "Add Steuart as the first systematic English treatise and a key thinker.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -75009,7 +75013,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the *Inquiry* and replace the cameralism check with the documented state of the question."
+    "summary": "Link the *Inquiry* and replace the cameralism check with the documented state of the question.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -98561,7 +98567,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the supply-and-demand attribution to the *Inquiry*."
+    "summary": "Link the supply-and-demand attribution to the *Inquiry*.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -157471,7 +157479,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link Steuart’s *Inquiry* in the state-economist table and references."
+    "summary": "Link Steuart’s *Inquiry* in the state-economist table and references.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -158560,7 +158570,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add Steuart’s *Inquiry* as the systematic statement of state-directed mercantilism."
+    "summary": "Add Steuart’s *Inquiry* as the systematic statement of state-directed mercantilism.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  },
@@ -158570,7 +158582,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the Steuart rows to the *Inquiry*."
+    "summary": "Link the Steuart rows to the *Inquiry*.",
+    "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
+    "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
    }
   ]
  }
