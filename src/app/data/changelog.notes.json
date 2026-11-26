@@ -86216,7 +86216,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Fill the CAS note: identity, the 1949 founding and the KIP-to-Pioneer history, the three-in-one research/academy/university structure, the big-science facilities, the Pioneer Initiative, the innovation-system role, and the sources."
+    "summary": "Fill the CAS note: identity, the 1949 founding and the KIP-to-Pioneer history, the three-in-one research/academy/university structure, the big-science facilities, the Pioneer Initiative, the innovation-system role, and the sources.",
+    "commit": "767a750a4a9848386b005e39baf263e061b0d1c9",
+    "before": "9059f3d99c6bd2afd3d75b1a1744d4fff174ef5e"
    }
   ]
  },
