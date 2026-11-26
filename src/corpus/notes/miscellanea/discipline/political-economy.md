@@ -6,6 +6,8 @@ tags: [note, discipline]
 
 > Political Economy is the interdisciplinary study of how political forces, economic systems, and social institutions interact and influence each other. It explores the ways in which power, governance, and economic structures shape policies, distribution of resources, and societal outcomes.
 
+The first book in English to carry “political oeconomy” in its title is [James Steuart’s *An Inquiry into the Principles of Political Oeconomy*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md) (1767); Adam Smith’s *Wealth of Nations* followed nine years later.
+
 QA:
 - ¿Political Economy Philosophy Schools?
 - ¿What is a Market?
@@ -99,6 +101,7 @@ QA:
 | **Bernard Mandeville**    | Suggested private vices lead to public benefits; proto-behavioral economics  | *The Fable of the Bees* (1714)                                                    |
 | **David Hume**            | Price-specie-flow mechanism; emphasized empirical foundations of economics   | *Essays, Moral, Political, and Literary* (1741–52)                                |
 | **Jean-Baptiste Colbert** | Architect of French mercantilism; industrial subsidies and protectionism     | *Colbertisme* (policy framework, not a single work)                               |
+| **James Steuart**         | First systematic English treatise on political oeconomy; the statesman and state-directed development | [*An Inquiry into the Principles of Political Oeconomy*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md) (1767) |
 | **Adam Smith**            | Founder of classical economics; invisible hand, division of labor            | *The Wealth of Nations* (1776)                                                    |
 | **Karl Marx**             | Historical materialism, class struggle, critique of capitalism               | *Capital* (1867)                                                                  |
 | **John Stuart Mill**      | Reconciled classical economics with moral philosophy and social reform       | *Principles of Political Economy* (1848)                                          |

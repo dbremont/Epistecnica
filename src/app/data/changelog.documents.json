@@ -30801,6 +30801,11 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Cross-link Steuart’s *Inquiry* as the state-directed alternative."
    }
   ]
  },
@@ -41114,6 +41119,16 @@
     "kind": "docs",
     "summary": "Add the Chiang 1991 Government funding strategy in technology programs article note: competition and cost sharing, the 50-50 rule, full-funding exceptions, and the limits.",
     "commit": "a23f7962f27481fa33ec4699f5fb1b2da809c867"
+   }
+  ]
+ },
+ {
+  "file_path": "books/steuart-1767-inquiry-principles-political-oeconomy.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Steuart *Inquiry* book note: the 1767 first edition, the five books, the 1966 Skinner edition and the cameralism question."
    }
   ]
  }

@@ -28827,6 +28827,11 @@
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from epistemica/epistemic/discipline/history-of-economic-thinking.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add Steuart’s state-directed political oeconomy to the theory–praxis space."
    }
   ]
  },
@@ -29193,6 +29198,11 @@
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from epistemica/epistemic/discipline/political-economy.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add Steuart as the first systematic English treatise and a key thinker."
    }
   ]
  },
@@ -74995,6 +75005,11 @@
     "kind": "docs",
     "summary": "Add the James Steuart persona note for the economic statecraft table.",
     "commit": "5b189dcc436aa0bca0c8b7b337aa9406316907c0"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the *Inquiry* and replace the cameralism check with the documented state of the question."
    }
   ]
  },
@@ -98542,6 +98557,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/consumption/demand.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the supply-and-demand attribution to the *Inquiry*."
    }
   ]
  },
@@ -157447,6 +157467,11 @@
     "kind": "update",
     "summary": "Correct the Hungarian entry from Károly Kautz to Kautz Gyula and retarget the link after the persona rename.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link Steuart’s *Inquiry* in the state-economist table and references."
    }
   ]
  },
@@ -158526,6 +158551,26 @@
     "summary": "Retarget the Capital links to the coordinator root.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/ideational/mercantilism.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add Steuart’s *Inquiry* as the systematic statement of state-directed mercantilism."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/alexander-hamilton.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Steuart rows to the *Inquiry*."
    }
   ]
  }

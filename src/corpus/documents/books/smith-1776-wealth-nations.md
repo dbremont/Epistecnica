@@ -39,6 +39,9 @@ tags: [document]
 > A similar issue appears in the work of Karl Marx. Like Smith's use of **"mercantilism," Marx's** concept of "capitalism" aggregates a vast range of institutions, historical arrangements, and economic systems under a single label. While Marx emphasized production, technology, and the organization of labor, critics argue that this framework underemphasized the role of distributed coordination mechanisms—especially markets, price systems, entrepreneurship, and decentralized decision-making. In this view, both "mercantilism" and "capitalism" function partly as broad abstractions that can obscure significant differences among the historical systems and actors grouped under those terms.
 > 
 
+> The systematic state-directed alternative is [Steuart's *Inquiry*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md) (1767), published nine years before *The Wealth of Nations*. Smith does not cite the *Inquiry*; the book was quickly overshadowed by Smith's.
+> 
+
 > **TODO:**  I Need to Create a Catalog of the Economic Literature - Tracing the Most Relevant Ideas. - So Take Spacio Investigaciones - to Spacio Literatura.
 > 
 

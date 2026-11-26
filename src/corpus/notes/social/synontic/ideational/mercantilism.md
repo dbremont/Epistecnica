@@ -28,3 +28,7 @@ Advanced economies can unintentionally **reproduce beggar-thy-neighbor outcomes*
 | **Loss of Technological Sovereignty** | Dependence on imported machinery, inputs, and standards. | Limits development of **endogenous innovation capacity**. |
 | **Brain Drain and Talent Extraction** | High-skilled labor migrates to advanced economies for better opportunities. | Weakens the rising country’s **human capital base** and innovation system. |
 | **Financial Volatility** | Advanced nations attract capital; rising economies experience capital flight or boom-bust cycles. | **Macroeconomic instability**, currency crises. |
+
+## The systematic statement: Steuart
+
+[James Steuart](/view.html?p=notes/social/actor/private/persona/james-steuart.md)'s [*An Inquiry into the Principles of Political Oeconomy*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md) (1767) is the most complete systematic statement in English of the state-directed position later labelled mercantilist. It is not a bullionist tract: Steuart treats demand, competition, money, credit and taxation as parts of one circulation, and gives the statesman the task of balancing agriculture, manufactures and employment. The book appeared nine years before Smith's *Wealth of Nations* and was overshadowed by it; Marx treated Steuart as a “scientific” mercantilist and one of the last representatives of the school.

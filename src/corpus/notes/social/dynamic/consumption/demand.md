@@ -233,7 +233,7 @@ Several consumer demand models are used in economics and marketing to analyze an
 > If desire for goods increases while its availability decreases, its price rises. On the other hand, if availability of the good increases and the desire for it decreases, the price comes down. - [Ibn Taymiyyah](https://en.wikipedia.org/wiki/Ibn_Taymiyyah).
 > 
 
-> It was not until 1767 that the phrase "supply and demand" was first used by Scottish writer James Denham-Steuart in his Inquiry into the Principles of Political Economy.  Previous ideas by Jhon Locke and Francis Hutcheson.
+> It was not until 1767 that the phrase "supply and demand" was first used by Scottish writer James Denham-Steuart in his [*Inquiry into the Principles of Political Economy*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md).  Previous ideas by John Locke and Francis Hutcheson.
 > 
 
 ### Limitations

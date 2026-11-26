@@ -123,7 +123,7 @@ The entry also stresses that early modern economics was a mature inquiry: price 
 | 🇷🇺 Russia                | 18th c.      | [Ivan Pososhkov](/view.html?p=notes/social/actor/private/persona/ivan-pososhkov.md)                                  | *Book of Poverty and Wealth* (1724); manufactures, commerce, money and taxation. |
 |                          | 18th c.      | [Vasily Tatishchev](/view.html?p=notes/social/actor/private/persona/vasily-tatishchev.md)                               | *History of Russia* and administrative writings; mining, industry and territorial development. |
 |                          | 19th c.      | [Sergei Witte](/view.html?p=notes/social/actor/private/persona/sergei-witte.md)                                    | Railway industrialization and finance modernization.              |
-| 🏴 Scotland              | 18th c.      | [James Steuart](/view.html?p=notes/social/actor/private/persona/james-steuart.md)                                    | *An Inquiry into the Principles of Political Oeconomy* (1767); pre-Smithian planner. |
+| 🏴 Scotland              | 18th c.      | [James Steuart](/view.html?p=notes/social/actor/private/persona/james-steuart.md)                                    | [*An Inquiry into the Principles of Political Oeconomy*](/view.html?p=documents/books/steuart-1767-inquiry-principles-political-oeconomy.md) (1767); pre-Smithian planner. |
 |                          | 19th c.      | [Patrick Geddes](/view.html?p=notes/social/actor/private/persona/patrick-geddes.md)                                  | Regional planning and urban-industrial revitalization.            |
 | 🇰🇷 South Korea           | 21st c.      | [Ha-Joon Chang](/view.html?p=notes/social/actor/private/persona/ha-joon-chang.md)                                   | *Kicking Away the Ladder*; critic of free-market dogma.           |
 | 🇪🇸 Spain                 | 16th c.      | [Luis Ortiz](/view.html?p=notes/social/actor/private/persona/luis-ortiz.md)                                      | *Memorial* (1558); import substitution and industry.              |
@@ -199,6 +199,7 @@ The entry also stresses that early modern economics was a mature inquiry: price 
 - Learning to Industrialize: From Given Growth to Policy-aided Value Creation
 - What is Economic Statecraft?
 [https://bush.tamu.edu/economic-statecraft/what-is-economic-statecraft/](https://bush.tamu.edu/economic-statecraft/what-is-economic-statecraft/)
+- Steuart, J. (1767). *An Inquiry into the Principles of Political Oeconomy*. London: A. Millar and T. Cadell.
 - Baker, Scott R., Nicholas Bloom, and Steven J. Davis. "Measuring economic policy uncertainty." The quarterly journal of economics 131.4 (2016): 1593-1636.
 - Das, I. P. S. I. T. A., et al. "A virtuous cycle." *Reviewing the evidence on women’s empowerment and energy access, frameworks, metrics and methods* (2020).
 - [Fernando Fajnzylber Waissbluth](https://es.wikipedia.org/wiki/Fernando_Fajnzylber)
