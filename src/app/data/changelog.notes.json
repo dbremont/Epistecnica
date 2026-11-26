@@ -35976,7 +35976,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the catalyst concept in the process definition."
+    "summary": "Link the catalyst concept in the process definition.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  },
@@ -41859,7 +41861,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the catalyst concept in the enzyme definition and references."
+    "summary": "Link the catalyst concept in the enzyme definition and references.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  },
@@ -51708,7 +51712,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the activation barrier to the catalyst that lowers it."
+    "summary": "Link the activation barrier to the catalyst that lowers it.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  },
@@ -58484,7 +58490,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the catalyst term to the new note."
+    "summary": "Link the catalyst term to the new note.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  },
@@ -158614,7 +158622,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the catalyst concept: the substance/role, the IUPAC definition, the decomposition, the types and the catalyst/catalysis/mechanism distinction."
+    "summary": "Add the catalyst concept: the substance/role, the IUPAC definition, the decomposition, the types and the catalyst/catalysis/mechanism distinction.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33"
    }
   ]
  },
@@ -158624,7 +158633,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the catalyst substance note and distinguish the process from the substance."
+    "summary": "Link the catalyst substance note and distinguish the process from the substance.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  },
@@ -158634,7 +158645,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the catalysts mention to the new note."
+    "summary": "Link the catalysts mention to the new note.",
+    "commit": "25625147d7c91a988be2da8446e0809c2b1dac33",
+    "before": "f047c52bae5aaa1588a01dd554490c505af62bda"
    }
   ]
  }
