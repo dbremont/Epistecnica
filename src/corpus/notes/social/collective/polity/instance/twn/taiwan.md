@@ -8,7 +8,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records Taiwan as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records Taiwan as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 14 elements — Ministry of Economic Affairs (MOEA), Taiwan External Trade Development Council (TAITRA), National Development Council (NDC), Central Bank of the Republic of China (Taiwan) (CBC), Financial Supervisory Commission (FSC), and 9 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records 14 elements — Ministry of Economic Affairs (MOEA), Taiwan External Trade Development Council (TAITRA), National Development Council (NDC), Central Bank of the Republic of China (Taiwan) (CBC), Financial Supervisory Commission (FSC), and 9 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -37,7 +41,9 @@ tags: [note, social]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 13 elements — Electronics and Semiconductors, Information and Communication Technology (ICT), Machinery and Equipment, Biotechnology and Pharmaceuticals, Textiles and Apparel, and 8 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 13 elements — Electronics and Semiconductors, Information and Communication Technology (ICT), Machinery and Equipment, Biotechnology and Pharmaceuticals, Textiles and Apparel, and 8 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -57,7 +63,9 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -65,7 +73,9 @@ tags: [note, social]
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -73,7 +83,9 @@ tags: [note, social]
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Industrial Technology Research Institute (ITRI), Academia Sinica, National Applied Research Laboratories (NARLabs), Institute for Information Industry (III), Hsinchu Science Park (HSP), and 10 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 15 elements — Industrial Technology Research Institute (ITRI), Academia Sinica, National Applied Research Laboratories (NARLabs), Institute for Information Industry (III), Hsinchu Science Park (HSP), and 10 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -95,7 +107,9 @@ tags: [note, social]
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -103,7 +117,9 @@ tags: [note, social]
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -111,7 +127,9 @@ tags: [note, social]
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -119,7 +137,9 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -127,7 +147,9 @@ tags: [note, social]
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -135,7 +157,9 @@ tags: [note, social]
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### Economic Strategist
 

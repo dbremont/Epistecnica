@@ -8,7 +8,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records Canada as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records Canada as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 14 elements — Hudson's Bay Company (HBC), Bank of Montreal (BMO), Royal Bank of Canada (RBC), Dominion Bureau of Statistics (now Statistics Canada), Bank of Canada (BoC), and 9 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records 14 elements — Hudson's Bay Company (HBC), Bank of Montreal (BMO), Royal Bank of Canada (RBC), Dominion Bureau of Statistics (now Statistics Canada), Bank of Canada (BoC), and 9 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -39,7 +43,9 @@ This table provides an overview of significant economic statecraft institutions 
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 14 elements — Agriculture and Agri-Food, Mining and Quarrying, Energy, Manufacturing, Forestry and Wood Products, and 9 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 14 elements — Agriculture and Agri-Food, Mining and Quarrying, Energy, Manufacturing, Forestry and Wood Products, and 9 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -67,7 +73,9 @@ This table provides an overview of the major economic sectors in Canada, highlig
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -75,7 +83,9 @@ This table provides an overview of the major economic sectors in Canada, highlig
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -83,7 +93,9 @@ This table provides an overview of the major economic sectors in Canada, highlig
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 14 elements — National Research Council Canada (NRC), Natural Sciences and Engineering Research Council (NSERC), Social Sciences and Humanities Research Council (SSHRC), Canadian Institutes of Health Research (CIHR), Canada Foundation for Innovation (CFI), and 9 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 14 elements — National Research Council Canada (NRC), Natural Sciences and Engineering Research Council (NSERC), Social Sciences and Humanities Research Council (SSHRC), Canadian Institutes of Health Research (CIHR), Canada Foundation for Innovation (CFI), and 9 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -106,7 +118,9 @@ This table provides an overview of significant R&D actors in Canada, highlightin
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -114,7 +128,9 @@ This table provides an overview of significant R&D actors in Canada, highlightin
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records 6 elements — Pre-Confederation (Before 1867), Confederation to World War I (1867-1914), World War I and Interwar Period (1914-1939), World War II and Post-War Boom (1939-1960s), Modernization and Globalization (1970s-1990s), and 1 more. The table sets out each with its type and description. Creating a detailed table of Canada's industrial policy since 1500 involves summarizing key periods and developments over several centuries. Here’s an overview highlighting major milestones and policy shifts in Canada's industrial history:
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records 6 elements — Pre-Confederation (Before 1867), Confederation to World War I (1867-1914), World War I and Interwar Period (1914-1939), World War II and Post-War Boom (1939-1960s), Modernization and Globalization (1970s-1990s), and 1 more. The table sets out each with its type and description. Creating a detailed table of Canada's industrial policy since 1500 involves summarizing key periods and developments over several centuries. Here’s an overview highlighting major milestones and policy shifts in Canada's industrial history:
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -129,7 +145,9 @@ This table provides an overview of significant periods and developments in Canad
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -137,7 +155,9 @@ This table provides an overview of significant periods and developments in Canad
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -145,7 +165,9 @@ This table provides an overview of significant periods and developments in Canad
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -153,7 +175,9 @@ This table provides an overview of significant periods and developments in Canad
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 

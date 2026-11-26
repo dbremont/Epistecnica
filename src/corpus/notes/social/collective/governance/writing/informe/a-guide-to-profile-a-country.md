@@ -14,7 +14,7 @@ How to use the template?
 2. **Then the facets.** Read the country through one facet at a time. A facet is a dimension, not a container.
 3. **Then geography.** Record the territory, boundaries, jurisdiction and spatial distribution that bound the collective.
 4. **Leave blanks.** An empty table is a finding: it says the dimension has not been studied, not that it does not exist.
-5. **Each section** of the resulting document consists of an introductory questio, an explanatory paragraph; both in one each paragraph blockquote,  and a table.
+5. **Each section** of the resulting document consists of an introductory questio, an explanatory paragraph; both in one paragraph each blockquote,  and a table.
 6. **Unclassified information.** Information that cannot be accommodated in any of the existing sections should be recorded as a question-and-answer entry in the Q&A section.
 
 # <Country Name>

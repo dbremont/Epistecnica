@@ -10,7 +10,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records México as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records México as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -18,7 +20,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -26,7 +30,9 @@ tags: [note, social]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding. [**List of companies of Mexico**](https://en.wikipedia.org/wiki/List_of_companies_of_Mexico)
+> **What does the collective produce?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding. [**List of companies of Mexico**](https://en.wikipedia.org/wiki/List_of_companies_of_Mexico)
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -34,7 +40,9 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -42,7 +50,9 @@ tags: [note, social]
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -50,7 +60,9 @@ tags: [note, social]
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records no elements for this dimension yet; the table is left empty as a finding. Research and development (R&D) activities in Mexico involve various actors from the public and private sectors, as well as academic and research institutions. Here are some key players in Mexico's R&D landscape: 1. **National Council of Science and Technology (CONACYT):** CONACYT is the government agency responsible for promoting and coordinating scientific and technological activities in Mexico. It funds research projects, scholarships, and infrastructure development. 2. **Universities and Research Institutions:** Mexico has several universities and research institutions that contribute significantly to R&D. Some prominent ones include the National Autonomous University of Mexico (UNAM), Monterrey Institute of Technology and Higher Education (ITESM), and the Center for Research and Advanced Studies of the National Polytechnic Institute (CINVESTAV). 3. **Private Sector:** Many Mexican companies invest in R&D to enhance their competitiveness. Industries such as automotive, aerospace, pharmaceuticals, and telecommunications have a strong presence in research and innovation. 4. **Technology Parks and Innovation Hubs:** Mexico has established technology parks and innovation hubs to foster collaboration between academia, industry, and government. Examples include the Technology Park of Monterrey (Parque Tecnológico de Monterrey) and the Innovation and Technology Transfer Center (CITT) in Mexico City. 5. **International Collaboration:** Mexico collaborates with international organizations, research institutions, and companies to enhance its R&D capabilities. This includes partnerships with organizations such as the European Commission, the United Nations, and various countries around the world. 6. **Small and Medium-sized Enterprises (SMEs):** SMEs play a crucial role in R&D, particularly in sectors such as technology and innovation. These businesses often contribute to the development of new products and processes. 7. **Science and Technology Clusters:** Mexico has established science and technology clusters in specific regions to promote collaboration and innovation. For example, the Guadalajara Cluster in Jalisco focuses on information technology and electronics. It's worth noting that the landscape may evolve over time, and new actors may emerge. Additionally, government policies and initiatives can influence the level of investment and collaboration in R&D. For the most up-to-date information, it is recommended to refer to official sources and reports on Mexico's science and technology ecosystem.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding. Research and development (R&D) activities in Mexico involve various actors from the public and private sectors, as well as academic and research institutions. Here are some key players in Mexico's R&D landscape: 1. **National Council of Science and Technology (CONACYT):** CONACYT is the government agency responsible for promoting and coordinating scientific and technological activities in Mexico. It funds research projects, scholarships, and infrastructure development. 2. **Universities and Research Institutions:** Mexico has several universities and research institutions that contribute significantly to R&D. Some prominent ones include the National Autonomous University of Mexico (UNAM), Monterrey Institute of Technology and Higher Education (ITESM), and the Center for Research and Advanced Studies of the National Polytechnic Institute (CINVESTAV). 3. **Private Sector:** Many Mexican companies invest in R&D to enhance their competitiveness. Industries such as automotive, aerospace, pharmaceuticals, and telecommunications have a strong presence in research and innovation. 4. **Technology Parks and Innovation Hubs:** Mexico has established technology parks and innovation hubs to foster collaboration between academia, industry, and government. Examples include the Technology Park of Monterrey (Parque Tecnológico de Monterrey) and the Innovation and Technology Transfer Center (CITT) in Mexico City. 5. **International Collaboration:** Mexico collaborates with international organizations, research institutions, and companies to enhance its R&D capabilities. This includes partnerships with organizations such as the European Commission, the United Nations, and various countries around the world. 6. **Small and Medium-sized Enterprises (SMEs):** SMEs play a crucial role in R&D, particularly in sectors such as technology and innovation. These businesses often contribute to the development of new products and processes. 7. **Science and Technology Clusters:** Mexico has established science and technology clusters in specific regions to promote collaboration and innovation. For example, the Guadalajara Cluster in Jalisco focuses on information technology and electronics. It's worth noting that the landscape may evolve over time, and new actors may emerge. Additionally, government policies and initiatives can influence the level of investment and collaboration in R&D. For the most up-to-date information, it is recommended to refer to official sources and reports on Mexico's science and technology ecosystem.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -58,7 +70,9 @@ tags: [note, social]
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -66,7 +80,9 @@ tags: [note, social]
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -74,7 +90,9 @@ tags: [note, social]
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -82,7 +100,9 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -90,7 +110,9 @@ tags: [note, social]
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -98,7 +120,9 @@ tags: [note, social]
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### Leyes de "Reforma"
 

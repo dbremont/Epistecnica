@@ -8,7 +8,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records Ireland as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records Ireland as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -24,7 +28,9 @@ tags: [note, social]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 16 elements — Agriculture, Mining and Quarrying, Manufacturing, Utilities, Construction, and 11 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 16 elements — Agriculture, Mining and Quarrying, Manufacturing, Utilities, Construction, and 11 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -47,7 +53,9 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -55,7 +63,9 @@ tags: [note, social]
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -63,7 +73,9 @@ tags: [note, social]
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Science Foundation Ireland (SFI), Enterprise Ireland, IDA Ireland, Irish Research Council (IRC), Health Research Board (HRB), and 10 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 15 elements — Science Foundation Ireland (SFI), Enterprise Ireland, IDA Ireland, Irish Research Council (IRC), Health Research Board (HRB), and 10 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -85,7 +97,9 @@ tags: [note, social]
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -93,7 +107,9 @@ tags: [note, social]
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -114,7 +130,9 @@ tags: [note, social]
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -122,7 +140,9 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -130,7 +150,9 @@ tags: [note, social]
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -138,7 +160,9 @@ tags: [note, social]
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 

@@ -8,7 +8,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records Finland as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records Finland as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 11 elements — Ministry of Finance, Bank of Finland, Finnish Innovation Fund (Sitra), Finnvera, Finnish Customs (Tulli), and 6 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records 11 elements — Ministry of Finance, Bank of Finland, Finnish Innovation Fund (Sitra), Finnvera, Finnish Customs (Tulli), and 6 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -34,7 +38,9 @@ tags: [note, social]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 15 elements — Agriculture, Forestry and Wood Products, Mining and Metals, Manufacturing, Technology and Electronics, and 10 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 15 elements — Agriculture, Forestry and Wood Products, Mining and Metals, Manufacturing, Technology and Electronics, and 10 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -56,7 +62,9 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -64,7 +72,9 @@ tags: [note, social]
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -72,7 +82,9 @@ tags: [note, social]
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 11 elements — Ministry of Finance, Bank of Finland, Finnish Innovation Fund (Sitra), Finnvera, Finnish Customs (Tulli), and 6 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 11 elements — Ministry of Finance, Bank of Finland, Finnish Innovation Fund (Sitra), Finnvera, Finnish Customs (Tulli), and 6 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -90,7 +102,9 @@ tags: [note, social]
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -98,7 +112,9 @@ tags: [note, social]
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records 10 elements — 1500-1809, 1809-1917, 1917-1945, 1945-1960s, 1970s, and 5 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records 10 elements — 1500-1809, 1809-1917, 1917-1945, 1945-1960s, 1970s, and 5 more. The table sets out each with its type and description.
 
 > Creating a comprehensive table for Finland's industrial policy since 1500 is challenging due to the long historical span and evolving nature of industrial activities. However, here's a summarized table focusing on key periods and milestones in Finland's industrial policy:
 
@@ -117,7 +133,9 @@ tags: [note, social]
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -125,7 +143,9 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -133,7 +153,9 @@ tags: [note, social]
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -141,7 +163,9 @@ tags: [note, social]
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 

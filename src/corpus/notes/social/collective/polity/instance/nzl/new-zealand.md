@@ -8,7 +8,9 @@ tags: [note, social, unfinished]
 
 ## Overview
 
-> **What is this collective?** The profile records New Zealand as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records New Zealand as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social, unfinished]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -24,7 +28,9 @@ tags: [note, social, unfinished]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 26 elements — Banking, Transportation, Construction, Building, Dairy, Aviation, and 21 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 26 elements — Banking, Transportation, Construction, Building, Dairy, Aviation, and 21 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -59,7 +65,9 @@ This table includes some of the prominent enterprises in New Zealand founded fro
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -67,7 +75,9 @@ This table includes some of the prominent enterprises in New Zealand founded fro
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -75,7 +85,9 @@ This table includes some of the prominent enterprises in New Zealand founded fro
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 16 elements — University of Otago, University of Canterbury, Lincoln University, University of Auckland, Auckland University of Technology (AUT), and 11 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 16 elements — University of Otago, University of Canterbury, Lincoln University, University of Auckland, Auckland University of Technology (AUT), and 11 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -100,7 +112,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -108,7 +122,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding. - Álvarez, Jorge, et al. "Agricultural institutions, industrialization and growth: The case of New Zealand and Uruguay in 1870–1940." Explorations in Economic History 48.2 (2011): 151-168. - Greasley, David, and Les Oxley. "Knowledge, natural resource abundance and economic development: Lessons from New Zealand 1861–1939." Explorations in Economic History 47.4 (2010): 443-459.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding. - Álvarez, Jorge, et al. "Agricultural institutions, industrialization and growth: The case of New Zealand and Uruguay in 1870–1940." Explorations in Economic History 48.2 (2011): 151-168. - Greasley, David, and Les Oxley. "Knowledge, natural resource abundance and economic development: Lessons from New Zealand 1861–1939." Explorations in Economic History 47.4 (2010): 443-459.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -116,7 +132,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -124,7 +142,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -132,7 +152,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |

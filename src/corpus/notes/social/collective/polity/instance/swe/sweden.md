@@ -8,7 +8,9 @@ tags: [note, social]
 
 ## Overview
 
-> **What is this collective?** The profile records Sweden as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?**
+
+> The profile records Sweden as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +18,9 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 15 elements — Ministry of Finance (Finansdepartementet), Sveriges Riksbank (Central Bank of Sweden), Manufakturkontoret (Riksens ständers manufactur-contoir), Kommerskollegium (National Board of Trade), Swedish Tax Agency (Skatteverket), and 10 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?**
+
+> The profile records 15 elements — Ministry of Finance (Finansdepartementet), Sveriges Riksbank (Central Bank of Sweden), Manufakturkontoret (Riksens ständers manufactur-contoir), Kommerskollegium (National Board of Trade), Swedish Tax Agency (Skatteverket), and 10 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -38,7 +42,9 @@ tags: [note, social]
 
 ## Production Facet
 
-> **What does the collective produce?** The profile records 13 elements — Manufacturing, Information and Communication Technology (ICT), Finance and Insurance, Healthcare and Pharmaceuticals, Automotive, and 8 more. The table sets out each with its type and description.
+> **What does the collective produce?**
+
+> The profile records 13 elements — Manufacturing, Information and Communication Technology (ICT), Finance and Insurance, Healthcare and Pharmaceuticals, Automotive, and 8 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -60,7 +66,9 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -68,7 +76,9 @@ tags: [note, social]
 
 ## Security Facet
 
-> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -76,7 +86,9 @@ tags: [note, social]
 
 ## Technical Facet
 
-> **Which techniques, technical objects and systems does the collective command?** The profile records 22 elements — Uppsala University, Lund University, Royal Swedish Academy of Sciences, Royal Institute of Technology (KTH), Chalmers University of Technology, and 17 more. The table sets out each with its type and description. The university–firm collaboration system behind these actors — the third task, the holding companies, the innovation offices, the incubators and the science parks — is worked in [A Report on University–Firm Collaboration in Sweden](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-university-firm-collaboration-in-sweden.md).
+> **Which techniques, technical objects and systems does the collective command?**
+
+> The profile records 22 elements — Uppsala University, Lund University, Royal Swedish Academy of Sciences, Royal Institute of Technology (KTH), Chalmers University of Technology, and 17 more. The table sets out each with its type and description. The university–firm collaboration system behind these actors — the third task, the holding companies, the innovation offices, the incubators and the science parks — is worked in [A Report on University–Firm Collaboration in Sweden](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-university-firm-collaboration-in-sweden.md).
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -105,7 +117,9 @@ tags: [note, social]
 
 ## Human Training Facet
 
-> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 - ...
 
@@ -162,7 +176,9 @@ Would you like more information on any specific document or agency?
 
 ## Productive Facet
 
-> **Through which policies and organizations does the collective raise productivity?** The profile records 8 elements — 1500s-1600s, 1700s, 1800-1850, 1850-1900, 1900-1945, and 3 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?**
+
+> The profile records 8 elements — 1500s-1600s, 1700s, 1800-1850, 1850-1900, 1900-1945, and 3 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -179,7 +195,9 @@ Would you like more information on any specific document or agency?
 
 ## Political Facet
 
-> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -187,7 +205,9 @@ Would you like more information on any specific document or agency?
 
 ## Cultural Dimension
 
-> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -195,7 +215,9 @@ Would you like more information on any specific document or agency?
 
 ## Geography
 
-> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?**
+
+> The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -203,7 +225,9 @@ Would you like more information on any specific document or agency?
 
 ## QA
 
-> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?**
+
+> The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
