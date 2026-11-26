@@ -86212,6 +86212,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the CAS note: identity, the 1949 founding and the KIP-to-Pioneer history, the three-in-one research/academy/university structure, the big-science facilities, the Pioneer Initiative, the innovation-system role, and the sources."
    }
   ]
  },
