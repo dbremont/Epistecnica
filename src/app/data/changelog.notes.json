@@ -158345,7 +158345,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Neutral Fuels firm note: the UAE waste-to-biodiesel loop, the Dubai and Abu Dhabi refineries, UCO collection and B5–B100 products, certifications, the McDonald's and Dubai Municipality cases, and the sources."
+    "summary": "Add the Neutral Fuels firm note: the UAE waste-to-biodiesel loop, the Dubai and Abu Dhabi refineries, UCO collection and B5–B100 products, certifications, the McDonald's and Dubai Municipality cases, and the sources.",
+    "commit": "8a901748cc8e624626006ac580403c6b3743440f"
    }
   ]
  }
