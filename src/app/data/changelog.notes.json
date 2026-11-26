@@ -158360,5 +158360,15 @@
     "commit": "3e4f785569d3435a3515fce8efebf7842cfa6302"
    }
   ]
+ },
+ {
+  "file_path": "social/actor/private/persona/jong-tsong-chiang.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Jong-Tsong Chiang persona note: MIT Sloan PhD, ITRI/STAG/IIASA, government funding, national technology targeting, spin-offs, cooperative research, and his place as a policy systematizer."
+   }
+  ]
  }
 ]
