@@ -158254,7 +158254,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Reclassify Go Global as a Strategic Initiative under the grand strategy of reform and opening, with Strategy as the secondary reading; update the intro, type section and narrative phrasing."
+    "summary": "Reclassify Go Global as a Strategic Initiative under the grand strategy of reform and opening, with Strategy as the secondary reading; update the intro, type section and narrative phrasing.",
+    "commit": "83b5af78cc8166cb4e76c48675c1a903802edfae",
+    "before": "d917c863cbb3cbb0728b3b612df596e08c5da3a6"
    }
   ]
  }
