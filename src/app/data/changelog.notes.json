@@ -85206,6 +85206,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Freddie Mac note: the 1970 creation and 1989 recharter, the GSE form, the securitisation and guarantee business, the 2008 conservatorship and PSPA, the secondary-market reading, and the sources."
    }
   ]
  },
@@ -104169,6 +104174,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add a one-line definition of citizenship as a status of an element of a collective."
    }
   ]
  },

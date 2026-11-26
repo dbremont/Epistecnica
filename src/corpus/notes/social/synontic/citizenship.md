@@ -4,6 +4,8 @@ tags: [note, social, social-element, citizenship, status, polity]
 
 # Citizenship
 
+> A kind of statutus of an element of a collective.
+
 > **Citizenship** is membership standing in a polity: a relationship between an individual and a state to which the individual owes allegiance and in turn is entitled to its protection (T. H. Marshall) — a Status realized as a bundle of rights and obligations and occupied through the Citizen member role.
 
 ## Formulation
