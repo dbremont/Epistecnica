@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Overview
 
-**What is this collective?** The profile records Switzerland as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Switzerland as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Swiss Federal Customs Administration, Swiss National Bank (SNB), Swiss Federal Department of Economic Affairs, Education and Research (EAER), Federal Office for Agriculture (FOAG), Federal Office for National Economic Supply (FONES), and 5 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Swiss Federal Customs Administration, Swiss National Bank (SNB), Swiss Federal Department of Economic Affairs, Education and Research (EAER), Federal Office for Agriculture (FOAG), Federal Office for National Economic Supply (FONES), and 5 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ tags: [note, social]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 12 elements — Financial Services, Pharmaceuticals and Chemicals, Machinery, Electronics, and Precision Instruments, Tourism, Food and Beverage, and 7 more. The table sets out each with its type and description.
+> **What does the collective produce?** The profile records 12 elements — Financial Services, Pharmaceuticals and Chemicals, Machinery, Electronics, and Precision Instruments, Tourism, Food and Beverage, and 7 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ tags: [note, social]
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ tags: [note, social]
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 14 elements — Swiss Federal Institute of Technology Zurich (ETH Zurich), École Polytechnique Fédérale de Lausanne (EPFL), Swiss Federal Laboratories for Materials Science and Technology (Empa), F. Hoffmann-La Roche Ltd (Roche), Swiss National Science Foundation (SNSF), and 9 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 14 elements — Swiss Federal Institute of Technology Zurich (ETH Zurich), École Polytechnique Fédérale de Lausanne (EPFL), Swiss Federal Laboratories for Materials Science and Technology (Empa), F. Hoffmann-La Roche Ltd (Roche), Swiss National Science Foundation (SNSF), and 9 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -134,7 +134,7 @@ tags: [note, social]
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -142,7 +142,7 @@ tags: [note, social]
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 7 elements — Industrialization and Economic Development, Reconstruction and Modernization, Export Promotion and Trade Liberalization, High-Technology Industry Promotion, Economic Liberalization and EU Relations, and 2 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 7 elements — Industrialization and Economic Development, Reconstruction and Modernization, Export Promotion and Trade Liberalization, High-Technology Industry Promotion, Economic Liberalization and EU Relations, and 2 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ tags: [note, social]
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -164,7 +164,7 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -172,7 +172,7 @@ tags: [note, social]
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -180,7 +180,7 @@ tags: [note, social]
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -407,3 +407,14 @@ Need help finding a pilot plant for your SME’s technology? I can guide you!
 - Reggiani, Noa Gino. "Quantifying the Swiss Custom Strategy and Its Impact on Economic Development from 1870 to 1913." (2023).
 - Zimmermann, Thomas A. "A case of unilateral trade liberalization: The autonomous abolition of industrial tariffs by Switzerland in 2024." Aussenwirtschaft-Schweizerische Zeitschrift für internationale Wirtschaftsbeziehungen-The Swiss Review of International Economic Relations 73 (2023): 113-169.
 - …
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

@@ -259,5 +259,5 @@ Readable secondarily as an `Interaction Unit` — a bounded entity that negotiat
 - [Eurostat](https://ec.europa.eu/eurostat)
 - [Polity](/view.html?p=notes/social/collective/polity/polity.md)
 - [Belgium](/view.html?p=notes/social/collective/polity/instance/bel/belgium.md)
-- [A Collective Overview: A Template to Study a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md)
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md)
 - [Technology](/view.html?p=notes/technica/meta/tecnica.md)

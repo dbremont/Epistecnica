@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Overview
 
-**What is this collective?** The profile records South Korea as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records South Korea as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Bank of Korea (BOK), Economic Planning Board (EPB), Korea Development Bank (KDB), Korea Trade-Investment Promotion Agency (KOTRA), Ministry of Trade, Industry and Energy (MOTIE), and 8 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Bank of Korea (BOK), Economic Planning Board (EPB), Korea Development Bank (KDB), Korea Trade-Investment Promotion Agency (KOTRA), Ministry of Trade, Industry and Energy (MOTIE), and 8 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ tags: [note, social]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 12 elements — Manufacturing, Information and Communication Technology (ICT), Automotive, Shipbuilding, Finance and Insurance, and 7 more. The table sets out each with its type and description.
+> **What does the collective produce?** The profile records 12 elements — Manufacturing, Information and Communication Technology (ICT), Automotive, Shipbuilding, Finance and Insurance, and 7 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ tags: [note, social]
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ tags: [note, social]
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Korea Institute of Science and Technology Information (KISTI), Korea Institute of Science and Technology (KIST), Korea Research Institute of Standards and Science (KRISS), Korea Institute of Energy Research (KIER), Electronics and Telecommunications Research Institute (ETRI), and 13 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Korea Institute of Science and Technology Information (KISTI), Korea Institute of Science and Technology (KIST), Korea Research Institute of Standards and Science (KRISS), Korea Institute of Energy Research (KIER), Electronics and Telecommunications Research Institute (ETRI), and 13 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ tags: [note, social]
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ tags: [note, social]
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 9 elements — Colonial Industrialization, Reconstruction and Foreign Aid, Five-Year Economic Plans, Heavy and Chemical Industry (HCI) Drive, Economic Liberalization, and 4 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 9 elements — Colonial Industrialization, Reconstruction and Foreign Aid, Five-Year Economic Plans, Heavy and Chemical Industry (HCI) Drive, Economic Liberalization, and 4 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ tags: [note, social]
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -136,7 +136,7 @@ tags: [note, social]
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -144,7 +144,7 @@ tags: [note, social]
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -189,10 +189,23 @@ tags: [note, social]
 | **2000s-2010s** | **Lee Myung-bak** | President | Promoted green growth, Four Major Rivers Project, focused on economic revitalization | Emphasized sustainable development, improved infrastructure, maintained economic stability |
 | **2010s-Present** | **Moon Jae-in** | President | Emphasized income-led growth, innovation, and social welfare improvements | Focused on reducing inequality, supporting innovation, and enhancing social welfare programs |
 
-### References
+#
+
+## References
 
 - [List of companies of South Korea](https://en.wikipedia.org/wiki/List_of_companies_of_South_Korea)
 - [¿Cómo se desarrolló Corea del Sur?](https://cenital.com/como-se-desarrollo-corea-del-sur/)
 - Kim, Kwan S. *The Korean miracle (1962-1980) revisited: myths and realities in strategy and development*. Notre Dame, IN: Helen Kellogg Institute for International Studies, University of Notre Dame, 1991.
 - Korea Export-Import Bank (KEXIM)
 - [Lau (1986) — Models of Development: South Korea and Taiwan](/view.html?p=documents/books/lau-1986-models-development-korea-taiwan.md) — two strategies, one export orientation, 1965–1981
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

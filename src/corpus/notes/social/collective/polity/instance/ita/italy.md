@@ -8,7 +8,7 @@ tags: [note, social, unfinished]
 
 ## Overview
 
-**What is this collective?** The profile records Italy as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Italy as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social, unfinished]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ tags: [note, social, unfinished]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What does the collective produce?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ tags: [note, social, unfinished]
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ tags: [note, social, unfinished]
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ tags: [note, social, unfinished]
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Consiglio Nazionale delle Ricerche (CNR), Istituto Nazionale di Fisica Nucleare (INFN), Agenzia Spaziale Italiana (ASI), Istituto Nazionale di Geofisica e Vulcanologia (INGV), Stazione Zoologica Anton Dohrn (SZN), and 10 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Consiglio Nazionale delle Ricerche (CNR), Istituto Nazionale di Fisica Nucleare (INFN), Agenzia Spaziale Italiana (ASI), Istituto Nazionale di Geofisica e Vulcanologia (INGV), Stazione Zoologica Anton Dohrn (SZN), and 10 more. The table sets out each with its type and description.
 
 > (1990) Italy has two innovation systems one for **small firms** and a **core one**.
 
@@ -74,7 +74,7 @@ tags: [note, social, unfinished]
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ tags: [note, social, unfinished]
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Through which policies and organizations does the collective raise productivity?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ tags: [note, social, unfinished]
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ tags: [note, social, unfinished]
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -106,7 +106,7 @@ tags: [note, social, unfinished]
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -123,3 +123,14 @@ Spain." *Industry and Innovation* 21.5 (2014): 359-379.
 - Del Monte, Alfredo, and Erasmo Papagni. "R&D and the growth of firms: empirical analysis of a panel of Italian firms." Research Policy 32.6 (2003): 1003-1014.
 - Cohen, Jon S. "Financing industrialization in Italy, 1894–1914: The partial transformation of a late-comer." The Journal of Economic History 27.3 (1967): 363-382.
 - [Pichler (2001)](/view.html?p=documents/papers/pichler-2001-economic-policy-austrian-lombardy.md) — economic policy and development in Austrian Lombardy, 1815–1859: growth inside, and limited by, the Habsburg frame.
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

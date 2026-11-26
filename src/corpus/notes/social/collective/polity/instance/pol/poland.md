@@ -31,7 +31,7 @@ Notes:
 
 ## Overview
 
-**What is this collective?** The profile records Poland as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Poland as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Notes:
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Ministry of Finance, National Bank of Poland (NBP), Polish Investment and Trade Agency (PAIH), Polish Agency for Enterprise Development (PARP), Industrial Development Agency (ARP), and 5 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 10 elements — Ministry of Finance, National Bank of Poland (NBP), Polish Investment and Trade Agency (PAIH), Polish Agency for Enterprise Development (PARP), Industrial Development Agency (ARP), and 5 more. The table sets out each with its type and description and context.
 
 > Here is the updated table including defunct dates for key economic statecraft institutions in Poland, where applicable:
 
@@ -58,7 +58,7 @@ Notes:
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 33 elements — Agriculture, Mining and Quarrying, Manufacturing, Energy, Construction, and 28 more. The table sets out each with its type and description. Here is an updated table summarizing the key economic sectors in Poland, including their importance and contribution to GDP:
+> **What does the collective produce?** The profile records 33 elements — Agriculture, Mining and Quarrying, Manufacturing, Energy, Construction, and 28 more. The table sets out each with its type and description. Here is an updated table summarizing the key economic sectors in Poland, including their importance and contribution to GDP:
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Notes:
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Notes:
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ Notes:
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Polish Academy of Sciences (PAN), National Centre for Research and Development (NCBR), Institute of Fundamental Technological Research (IPPT PAN), Łukasiewicz Research Network, Institute of Physics, PAN, and 13 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 18 elements — Polish Academy of Sciences (PAN), National Centre for Research and Development (NCBR), Institute of Fundamental Technological Research (IPPT PAN), Łukasiewicz Research Network, Institute of Physics, PAN, and 13 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Notes:
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ Notes:
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 5 elements — Pre-World War II (1918-1939), Post-World War II (1945-1989), Transition Period (1989-2004), EU Membership (2004-Present), Recent Developments (2010s-2020s). The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 5 elements — Pre-World War II (1918-1939), Post-World War II (1945-1989), Transition Period (1989-2004), EU Membership (2004-Present), Recent Developments (2010s-2020s). The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -172,7 +172,7 @@ Notes:
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -180,7 +180,7 @@ Notes:
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -188,7 +188,7 @@ Notes:
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ Notes:
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -449,3 +449,14 @@ Poland's living standards appear to be, in fact, midway between China's and Mexi
 - [https://press.wz.uw.edu.pl/cgi/viewcontent.cgi?article=1032&context=monographs](https://press.wz.uw.edu.pl/cgi/viewcontent.cgi?article=1032&context=monographs)
 - [Weresa (2004) — FDI and catch-up](https://doi.org/10.1016/j.postcomstud.2004.06.007)
 - [Domański & Gwosdz (2009) — automotive supply networks](https://doi.org/10.1111/j.1468-2257.2009.00490.x)
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

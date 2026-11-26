@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Overview
 
-**What is this collective?** The profile records Ireland as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Ireland as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ tags: [note, social]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 16 elements — Agriculture, Mining and Quarrying, Manufacturing, Utilities, Construction, and 11 more. The table sets out each with its type and description.
+> **What does the collective produce?** The profile records 16 elements — Agriculture, Mining and Quarrying, Manufacturing, Utilities, Construction, and 11 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ tags: [note, social]
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ tags: [note, social]
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Science Foundation Ireland (SFI), Enterprise Ireland, IDA Ireland, Irish Research Council (IRC), Health Research Board (HRB), and 10 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 15 elements — Science Foundation Ireland (SFI), Enterprise Ireland, IDA Ireland, Irish Research Council (IRC), Health Research Board (HRB), and 10 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ tags: [note, social]
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ tags: [note, social]
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -114,7 +114,7 @@ tags: [note, social]
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ tags: [note, social]
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ tags: [note, social]
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -182,3 +182,14 @@ tags: [note, social]
 [https://scholar.google.com/citations?user=0dJORVgAAAAJ&hl=en](https://scholar.google.com/citations?user=0dJORVgAAAAJ&hl=en)
 - …
 - [Cullen (1968)](/view.html?p=documents/books/cullen-1968-anglo-irish-trade-1660-1800.md) — Anglo-Irish trade, 1660–1800: the composition of the trade and the legislative frame, and how restriction redirected rather than suppressed it.
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

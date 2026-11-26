@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Overview
 
-**What is this collective?** The profile records United Arab Emirates (UAE) as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records United Arab Emirates (UAE) as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 5 elements — Ministry of Economy (MoE), Central Bank of the UAE (CBUAE), Abu Dhabi Department of Economic Development (ADDED), Dubai Department of Economy and Tourism (DET), UAE National Competitiveness Council. The table sets out each with its type and description and context. - What are the main economic governance bodies? - How centralized or decentralized is economic policy? - How are finance, trade, and innovation coordinated? - Are institutions independent or politically controlled?
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 5 elements — Ministry of Economy (MoE), Central Bank of the UAE (CBUAE), Abu Dhabi Department of Economic Development (ADDED), Dubai Department of Economy and Tourism (DET), UAE National Competitiveness Council. The table sets out each with its type and description and context. - What are the main economic governance bodies? - How centralized or decentralized is economic policy? - How are finance, trade, and innovation coordinated? - Are institutions independent or politically controlled?
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ tags: [note, social]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 7 elements — Oil & Gas, Financial Services, Trade & Logistics, Tourism & Real Estate, Renewables & Cleantech, and 2 more. The table sets out each with its type and description. - What are the dominant productive sectors? - Which sectors are export-oriented or import-dependent? - How diversified or concentrated is the economy? - Are there emerging high-value sectors?
+> **What does the collective produce?** The profile records 7 elements — Oil & Gas, Financial Services, Trade & Logistics, Tourism & Real Estate, Renewables & Cleantech, and 2 more. The table sets out each with its type and description. - What are the dominant productive sectors? - Which sectors are export-oriented or import-dependent? - How diversified or concentrated is the economy? - Are there emerging high-value sectors?
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ tags: [note, social]
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ tags: [note, social]
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ tags: [note, social]
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Khalifa University, Technology Innovation Institute (TII), UAE Space Agency, Dubai Future Foundation. The table sets out each with its type and description. - What are the major centers of scientific and technological production? - How is R&D funded (public, private, international)? - Is there strong academia–industry collaboration? - What are the country’s flagship scientific domains?
+> **Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Khalifa University, Technology Innovation Institute (TII), UAE Space Agency, Dubai Future Foundation. The table sets out each with its type and description. - What are the major centers of scientific and technological production? - How is R&D funded (public, private, international)? - Is there strong academia–industry collaboration? - What are the country’s flagship scientific domains?
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ tags: [note, social]
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records 5 elements — Institute of Applied Technology (IAT), UAE University, Khalifa University (merged from KUSTAR, UOS, HCT), AI Camps & National Program for Coders, Emirati Talent Competitiveness Council. The table sets out each with its type and description. - Which institutions were responsible for technical and vocational education? - How was scientific education structured? - What policies influenced access to technical/scientific education? - How did education contribute to national human capital?
+> **How does the collective form the capacities of its members?** The profile records 5 elements — Institute of Applied Technology (IAT), UAE University, Khalifa University (merged from KUSTAR, UOS, HCT), AI Camps & National Program for Coders, Emirati Talent Competitiveness Council. The table sets out each with its type and description. - Which institutions were responsible for technical and vocational education? - How was scientific education structured? - What policies influenced access to technical/scientific education? - How did education contribute to national human capital?
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -86,7 +86,7 @@ tags: [note, social]
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 4 elements — 1970s–1990s, 2000s, 2010–2020, 2021–Present. The table sets out each with its type and description. - How did the country promote or protect its industries? - Was industrialization state-led or market-driven? - What incentives exist for investment and innovation? - What sectors were targeted for development?
+> **Through which policies and organizations does the collective raise productivity?** The profile records 4 elements — 1970s–1990s, 2000s, 2010–2020, 2021–Present. The table sets out each with its type and description. - How did the country promote or protect its industries? - Was industrialization state-led or market-driven? - What incentives exist for investment and innovation? - What sectors were targeted for development?
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ tags: [note, social]
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ tags: [note, social]
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ tags: [note, social]
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ tags: [note, social]
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -203,3 +203,14 @@ tags: [note, social]
 - [Emirate of Abu Dhabi](https://en.wikipedia.org/wiki/Emirate_of_Abu_Dhabi)
 - https://idb.added.gov.ae/
 - https://stratrich.com/ae/wp-content/uploads/2024/11/Stratrich-Insights-UAE-Manufacturing-Sector-2024.pdf
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

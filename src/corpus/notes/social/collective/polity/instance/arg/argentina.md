@@ -14,7 +14,7 @@ tags: [note, social]
 
 ## Overview
 
-**What is this collective?** The profile records Argentina as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Argentina as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ tags: [note, social]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 5 elements — Ministry of Economy, Central Bank of the Argentine Republic (BCRA), National Institute of Statistics and Censuses (INDEC), National Commission for the Defense of Competition (CNDC), Argentine Agency for Investment and International Trade. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 5 elements — Ministry of Economy, Central Bank of the Argentine Republic (BCRA), National Institute of Statistics and Censuses (INDEC), National Commission for the Defense of Competition (CNDC), Argentine Agency for Investment and International Trade. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ tags: [note, social]
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 13 elements — Services, Manufacturing, Agriculture & Agro-industry, Mining & Energy, Agro-industrial, and 8 more. The table sets out each with its type and description.
+> **What does the collective produce?** The profile records 13 elements — Services, Manufacturing, Agriculture & Agro-industry, Mining & Energy, Agro-industrial, and 8 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — National Scientific and Technical Research Council (CONICET), National Institute of Agricultural Technology (INTA), National Agency for the Promotion of Research, Technological Development and Innovation (Agencia I+D+i), Balseiro Institute, Y-TEC (YPF Tecnología). The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 5 elements — National Scientific and Technical Research Council (CONICET), National Institute of Agricultural Technology (INTA), National Agency for the Promotion of Research, Technological Development and Innovation (Agencia I+D+i), Balseiro Institute, Y-TEC (YPF Tecnología). The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records 5 elements — "Normalist" Schools & Public Universities, National Technological University (UTN), CONICET & Public University Expansion, Decentralization, "Scientific Vacations". The table sets out each with its type and description.
+> **How does the collective form the capacities of its members?** The profile records 5 elements — "Normalist" Schools & Public Universities, National Technological University (UTN), CONICET & Public University Expansion, Decentralization, "Scientific Vacations". The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 4 elements — Import-Substitution Industrialization (ISI) (c. 1930-1975), The "Process" and Neoliberal Turn (1976-2001), Post-2001 Heterodox Intervention (2002-2015), Current Era (2015-Present). The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 4 elements — Import-Substitution Industrialization (ISI) (c. 1930-1975), The "Process" and Neoliberal Turn (1976-2001), Post-2001 Heterodox Intervention (2002-2015), Current Era (2015-Present). The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -137,7 +137,7 @@ This profile details Argentina's mastery of specific technical cores and operati
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -203,3 +203,14 @@ This profile details Argentina's mastery of specific technical cores and operati
   - ….
 - https://en.wikipedia.org/wiki/David_Kelly_(diplomat)
 - [Por qué Vaca Muerta y la minería no alcanzan para un desarrollo sostenido](https://www.lanacion.com.ar/economia/por-que-vaca-muerta-y-la-mineria-no-alcanzan-para-un-desarrollo-sostenido-nid16112025/)
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.

@@ -8,7 +8,7 @@ tags: [note, social, unfinished]
 
 ## Overview
 
-**What is this collective?** The profile records Netherlands as a polity; the table gives the identity entry that the sections below expand.
+> **What is this collective?** The profile records Netherlands as a polity; the table gives the identity entry that the sections below expand.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [note, social, unfinished]
 
 ## Collective Agency Overview
 
-**What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Ministry of Finance (Ministerie van Financiën), De Nederlandsche Bank (DNB), Netherlands Bureau for Economic Policy Analysis (CPB), Statistics Netherlands (CBS), Netherlands Authority for the Financial Markets (AFM), and 8 more. The table sets out each with its type and description and context.
+> **What can the collective do, and through which guidance, organization, instruments and capacities?** The profile records 13 elements — Ministry of Finance (Ministerie van Financiën), De Nederlandsche Bank (DNB), Netherlands Bureau for Economic Policy Analysis (CPB), Statistics Netherlands (CBS), Netherlands Authority for the Financial Markets (AFM), and 8 more. The table sets out each with its type and description and context.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ This table provides an overview of significant economic statecraft institutions 
 
 ## Production Facet
 
-**What does the collective produce?** The profile records 11 elements — Agriculture and Horticulture, Energy, Manufacturing, Trade and Logistics, Financial Services, and 6 more. The table sets out each with its type and description.
+> **What does the collective produce?** The profile records 11 elements — Agriculture and Horticulture, Energy, Manufacturing, Trade and Logistics, Financial Services, and 6 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ This table provides an overview of significant economic statecraft institutions 
 
 ## Infrastructure Facet
 
-**Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which long-lived technical systems carry the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ This table provides an overview of significant economic statecraft institutions 
 
 ## Security Facet
 
-**What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What coercive and defensive capacity does the collective keep?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ This table provides an overview of significant economic statecraft institutions 
 
 ## Technical Facet
 
-**Which techniques, technical objects and systems does the collective command?** The profile records 17 elements — Leiden University, University of Groningen, University of Amsterdam (UvA), Utrecht University, Royal Netherlands Academy of Arts and Sciences (KNAW), and 12 more. The table sets out each with its type and description.
+> **Which techniques, technical objects and systems does the collective command?** The profile records 17 elements — Leiden University, University of Groningen, University of Amsterdam (UvA), Utrecht University, Royal Netherlands Academy of Arts and Sciences (KNAW), and 12 more. The table sets out each with its type and description.
 
 > Here's the table of key Research and Development (R&D) actors in the Netherlands, ordered by their establishment years:
 
@@ -100,7 +100,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## Human Training Facet
 
-**How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How does the collective form the capacities of its members?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## Productive Facet
 
-**Through which policies and organizations does the collective raise productivity?** The profile records 7 elements — Mercantilist Policies, Reconstruction and Modernization, Industrial Diversification and High-Tech Development, Privatization and Deregulation, Innovation Policy and Knowledge Economy, and 2 more. The table sets out each with its type and description.
+> **Through which policies and organizations does the collective raise productivity?** The profile records 7 elements — Mercantilist Policies, Reconstruction and Modernization, Industrial Diversification and High-Tech Development, Privatization and Deregulation, Innovation Policy and Knowledge Economy, and 2 more. The table sets out each with its type and description.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## Political Facet
 
-**How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **How are power, authority and collective decision arranged?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## Cultural Dimension
 
-**Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **Which culture-bearing elements does the collective carry?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## Geography
 
-**What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
+> **What territory, boundaries and spatial distribution bound the collective?** The profile records no elements for this dimension yet; the table is left empty as a finding.
 
 | Element | Type | Description |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 
 ## QA
 
-**What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
+> **What does not fit the facets above?** The entries below record the material that the fixed facet set cannot hold.
 
 ### What is the economic history?
 
@@ -183,3 +183,14 @@ This table provides an overview of significant periods and milestones in the eco
 - [Pieter de la Court](https://en.wikipedia.org/wiki/Pieter_de_la_Court)
 - Age of Invention: The Dutch Salten Age
 [https://www.ageofinvention.xyz/p/age-of-invention-the-dutch-salten](https://www.ageofinvention.xyz/p/age-of-invention-the-dutch-salten)
+
+- [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
+- [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.
+- [Polity](/view.html?p=notes/social/collective/polity/polity.md) — the political collective a country is studied as.
+- [Facet](/view.html?p=notes/social/meta/facet.md) — what a facet is, and why culture is not one.
+- [Social Action](/view.html?p=notes/social/dynamic/action/action.md) · [Instrument](/view.html?p=notes/social/dynamic/action/instrument.md) — the action vocabulary.
+- [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
+- [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
+- [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
+- [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
+- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.
