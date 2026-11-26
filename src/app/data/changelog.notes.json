@@ -85120,7 +85120,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Fill the SBA note with its mandate and instruments and a mechanism-design critique: non-viable firm support, adverse selection and lender moral hazard, additionality, soft budget constraints, the size bracket, political economy, measurement and fraud."
+    "summary": "Fill the SBA note with its mandate and instruments and a mechanism-design critique: non-viable firm support, adverse selection and lender moral hazard, additionality, soft budget constraints, the size bracket, political economy, measurement and fraud.",
+    "commit": "363ad43f7b42b78bba2cf8f67a4810765a94326e",
+    "before": "927712b72c322f57abde8e714a5e90f8e0bdcfbb"
    }
   ]
  },
