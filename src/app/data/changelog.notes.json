@@ -158657,7 +158657,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Fill the protofabrica note: definition, the gap it fills, functions, distinctions, design choices, and a sorted examples table."
+    "summary": "Fill the protofabrica note: definition, the gap it fills, functions, distinctions, design choices, and a sorted examples table.",
+    "commit": "b230124de7d9376ae918da394d4813a1795caaad",
+    "before": "79933ff654ecd6cbe8ade666a99dd5ff54fd9998"
    }
   ]
  }
