@@ -10,11 +10,23 @@ tags: [note, social]
 
 > **What is this collective?**
 
-> The profile records Malaysia as a polity; the table gives the identity entry that the sections below expand.
+> Malaysia is a federal constitutional monarchy in Southeast Asia, formed in 1963, with 13 states and three federal territories, a bicameral parliament, and a rotating elected head of state; Kuala Lumpur is the capital and Putrajaya the administrative centre. It is an upper-middle-income, export-oriented economy: electronics and electrical products, machinery, petroleum and palm oil dominate merchandise exports, while finance, tourism and digital services carry the services sector. Real GDP grew 5.1% in 2024 and 5.2% in 2025; inflation eased from 1.8% to 1.4%, and unemployment fell from 3.2% to 2.9% by Q4 2025. The policy debate centres on productivity, the middle-income trap, fiscal consolidation and the energy transition.
 
 | Element | Type | Description |
 | --- | --- | --- |
-| Malaysia | Polity | Collective under study. |
+| Malaysia | Polity | Federal constitutional monarchy; 13 states and 3 federal territories; capital Kuala Lumpur, administrative centre Putrajaya. |
+| Population | Indicator | 34.1 million (2024, DOSM/IMF). |
+| Area | Indicator | 330,876 km². |
+| Nominal GDP | Indicator | US$422.2 billion / RM1,933.2 billion (2024, IMF/DOSM). |
+| GDP per capita | Indicator | US$12,397 (2024, IMF); US$13,125 nominal and US$41,498 PPP (2025, World Bank). |
+| Real GDP growth | Indicator | 5.1% (2024); 5.2% (2025, DOSM). |
+| Inflation | Indicator | 1.8% (2024); 1.4% (2025, DOSM). |
+| Unemployment | Indicator | 3.2% (2024); 2.9% (Q4 2025, DOSM). |
+| Currency | Indicator | Ringgit (MYR); RM4.576/US$ (2024 average), RM4.053 (2025). |
+| HDI | Indicator | 0.819, rank 67 of 193 (2023, UNDP). |
+| Poverty | Indicator | 6.2% at the national poverty line (2022, IMF). |
+| Main exports | Indicator | Machinery and transport equipment 45.6%; manufactured goods and miscellaneous manufactures 20.4%; mineral fuels 14.4% (2024, IMF). |
+| Current account | Indicator | 1.8% of GNI (2024, DOSM). |
 
 ## Collective Agency Overview
 
@@ -176,6 +188,11 @@ tags: [note, social]
 
 ## References
 
+* International Monetary Fund. (2026). *Malaysia: 2026 Article IV consultation* (IMF Country Report No. 26/55). [PDF](https://www.imf.org/-/media/files/publications/cr/2026/english/1mysea2026001-source-pdf.pdf).
+* Ministry of Economy. (2026). *The Malaysian economy in figures 2025*. [PDF](https://ekonomi.gov.my/sites/default/files/2026-09/The%20Malaysian%20Economy%20In%20Figures%202025.pdf).
+* Department of Statistics Malaysia. (2025). *Malaysia Human Development Index 2024*. [dosm.gov.my](https://www.dosm.gov.my/portal-main/release-content/malaysia-human-development-index-2024).
+* World Bank. (2026). *Malaysia* [Data set]. [data.worldbank.org](https://data.worldbank.org/country/malaysia).
+* United Nations Development Programme. (2025). *Human development report 2025*. [hdr.undp.org](https://hdr.undp.org/).
 * Bank Negara Malaysia. (2022). Annual Report 2021. Kuala Lumpur: Bank Negara Malaysia.
 * Department of Statistics Malaysia. (2022). Gross Domestic Product Fourth Quarter 2022. Putrajaya: DOSM.
 * Economic Planning Unit. (2021). Twelfth Malaysia Plan 2021-2025. Putrajaya: Prime Minister's Department.

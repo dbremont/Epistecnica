@@ -94643,6 +94643,11 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Malaysia Overview with a substantive country summary and key indicators (population, GDP, GDP per capita, growth, inflation, unemployment, currency, HDI, poverty, exports, current account), and add the sources to References."
    }
   ]
  },
