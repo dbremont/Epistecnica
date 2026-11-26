@@ -16,25 +16,9 @@
     previewIcons.Corpus = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="10" y="16" width="28" height="24" rx="2"/><path d="M16 16v-4a2 2 0 012-2h20v24"/></svg>`;
     previewIcons.note = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 6h14l8 8v28H14z" stroke-linejoin="round"/><path d="M28 6v8h8" stroke-linejoin="round"/></svg>`;
 
-    // Theme & Scroll Logic
-    const themeToggle = document.getElementById('themeToggle');
+    // Scroll Logic
     const scrollProgress = document.getElementById('scrollProgress');
     const projectHeader = document.getElementById('projectHeader');
-    const htmlElement = document.documentElement;
-
-    const getStoredTheme = () => localStorage.getItem('naturgnosis-theme');
-
-    function setTheme(theme) {
-      htmlElement.classList.toggle('dark', theme === 'dark');
-      localStorage.setItem('naturgnosis-theme', theme);
-    }
-    
-    setTheme(getStoredTheme() || 'dark');
-
-    themeToggle.addEventListener('click', () => {
-      const newTheme = htmlElement.classList.contains('dark') ? 'light' : 'dark';
-      setTheme(newTheme);
-    });
 
     function updateScrollProgress() {
       const scrollTop = window.scrollY;
