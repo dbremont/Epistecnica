@@ -85116,6 +85116,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the SBA note with its mandate and instruments and a mechanism-design critique: non-viable firm support, adverse selection and lender moral hazard, additionality, soft budget constraints, the size bracket, political economy, measurement and fraud."
    }
   ]
  },
