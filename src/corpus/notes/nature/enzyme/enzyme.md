@@ -67,7 +67,7 @@ It is also an instance of `Entity` when a single molecule is counted or tracked,
 
 ## What is an enzyme?
 
-An enzyme is a **catalyst that is a macromolecule**. The catalyst part is straightforward: it lowers the activation energy of a reaction by providing a path through a stabilised transition state, and it emerges unchanged afterwards. The macromolecule part is what makes it biological: it is a folded chain whose shape, and the arrangement of a few residues in a pocket on that shape, is what does the catalysis.
+An enzyme is a **[catalyst](/view.html?p=notes/nature/catalyst.md) that is a macromolecule**. The catalyst part is straightforward: it lowers the activation energy of a reaction by providing a path through a stabilised transition state, and it emerges unchanged afterwards. The macromolecule part is what makes it biological: it is a folded chain whose shape, and the arrangement of a few residues in a pocket on that shape, is what does the catalysis.
 
 That pocket is the **active site**. It binds the substrate, holds it in the geometry the reaction needs, and — on the account Pauling gave in 1948 — it is complementary not to the substrate but to the transition state the substrate must become. The enzyme is not a template for what the molecule is; it is a template for what the molecule is about to be.
 
@@ -144,6 +144,7 @@ Three details are worth keeping. First, **RuBisCO is a lyase, not a ligase** —
 
 ## References
 
+- [Catalyst](/view.html?p=notes/nature/catalyst.md)
 - [Protein](/view.html?p=notes/nature/life/molecular/protein.md)
 - [Enzyme Regulation](/view.html?p=notes/nature/enzyme/enzyme-regulation.md)
 - [Enzyme Catalysis](/view.html?p=notes/nature/enzyme/enzyme-catalysis.md)

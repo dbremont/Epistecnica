@@ -14,7 +14,7 @@ tags: [note, nature, natural-process]
 
 ### What is this natural instance?
 
-**Catalytic Reforming**: natural instance imported from the Notion export; definition not yet worked.
+**Catalytic Reforming**: natural instance imported from the Notion export; definition not yet worked. The process uses a [catalyst](/view.html?p=notes/nature/catalyst.md) to rearrange hydrocarbon molecules.
 
 ### What is the recursive instance decomposition of this natural instance?
 

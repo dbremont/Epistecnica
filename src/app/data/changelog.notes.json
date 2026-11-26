@@ -35972,6 +35972,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the catalyst concept in the process definition."
    }
   ]
  },
@@ -41850,6 +41855,11 @@
     "summary": "Retarget the links into the restructured natural tree: nature/bio/ → nature/life/, ecosystem out to nature/ecosystem/, human under life/organism/human/, physical-object → nature/body/, and the general organism notes up to life/organism/.",
     "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0",
     "before": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the catalyst concept in the enzyme definition and references."
    }
   ]
  },
@@ -51694,6 +51704,11 @@
     "kind": "move",
     "summary": "Move from nature/transformation-of-matter.md and retitle Matter Change: the note is about matter changing, and the `change` shelf word belongs to the natural scope rather than to a single transformation.",
     "commit": "cf270cae66506d0fac2400eda17196c6bbff40c9"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the activation barrier to the catalyst that lowers it."
    }
   ]
  },
@@ -58465,6 +58480,11 @@
     "summary": "Retarget the Transformation of Matter link to nature/matter/change.md, where the note now lives.",
     "commit": "cf270cae66506d0fac2400eda17196c6bbff40c9",
     "before": "cf270cae66506d0fac2400eda17196c6bbff40c9"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the catalyst term to the new note."
    }
   ]
  },
@@ -158585,6 +158605,36 @@
     "summary": "Link the Steuart rows to the *Inquiry*.",
     "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
     "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
+   }
+  ]
+ },
+ {
+  "file_path": "nature/catalyst.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the catalyst concept: the substance/role, the IUPAC definition, the decomposition, the types and the catalyst/catalysis/mechanism distinction."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/catalysis.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the catalyst substance note and distinguish the process from the substance."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/chemical-synthesis.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the catalysts mention to the new note."
    }
   ]
  }

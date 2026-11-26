@@ -24,7 +24,7 @@ Chemical synthesis involves several key steps:
 
 1. **Design:** The process begins with designing the desired compound or target molecule. This involves determining the final product's chemical structure, properties, and desired characteristics.
 2. **Selection of Starting Materials:** Next, suitable starting materials, reactants, or reagents are selected based on availability, cost, and compatibility with the desired synthetic pathway.
-3. **Reaction:** The selected starting materials are subjected to one or more chemical reactions under specific conditions, such as temperature, pressure, and catalysts or solvents. These reactions may involve bond formation, bond cleavage, or other transformations to create the desired product.
+3. **Reaction:** The selected starting materials are subjected to one or more chemical reactions under specific conditions, such as temperature, pressure, and [catalysts](/view.html?p=notes/nature/catalyst.md) or solvents. These reactions may involve bond formation, bond cleavage, or other transformations to create the desired product.
 4. **Purification:** After the reaction, the crude product is often purified to remove impurities and by-products. Purification techniques may include filtration, distillation, chromatography, and recrystallization.
 5. **Characterization:** The purified product is then characterized using analytical techniques such as spectroscopy (e.g., NMR, IR, UV-Vis), chromatography, mass spectrometry, and elemental analysis to confirm its identity and purity.
 

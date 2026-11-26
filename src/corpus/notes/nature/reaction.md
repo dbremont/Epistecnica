@@ -40,7 +40,7 @@ tags: [note, nature, natural-process, chemical-reaction, chemistry]
 5. **Balanced Equation**: A chemical equation where the number of atoms of each element is equal on both sides.
 6. **Exothermic Reaction**: A reaction that releases heat to the surroundings.
 7. **Endothermic Reaction**: A reaction that absorbs heat from the surroundings.
-8. **Catalyst**: A substance that increases the rate of a chemical reaction without being consumed in the process.
+8. **[Catalyst](/view.html?p=notes/nature/catalyst.md)**: A substance that increases the rate of a chemical reaction without being consumed in the process.
 9. **Reaction Rate**: The speed at which reactants are converted into products.
 10. **Activation Energy**: The minimum energy required for a reaction to occur.
 11. **Collision Theory**: The theory that chemical reactions occur when reactant molecules collide with sufficient energy and proper orientation.

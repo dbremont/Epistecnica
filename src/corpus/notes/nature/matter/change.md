@@ -59,7 +59,7 @@ The choice matters, and it is worth stating why the other readings fail. The tra
 | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` | Grouping: what limits which transformations are possible. |
 | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Conservation Law | A transformation that violates a conservation law does not occur, whatever its apparent rate. |
 | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Entropy Production | The irreversibility that fixes the arrow of time for the transformation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Activation Barrier | The energy the path must clear before it can proceed, which rate alone measures. |
+| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Activation Barrier | The energy the path must clear before it can proceed, which rate alone measures; a [catalyst](/view.html?p=notes/nature/catalyst.md) lowers it by opening an alternative path. |
 
 ## Which are the types of transformation?
 

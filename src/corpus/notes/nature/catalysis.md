@@ -10,6 +10,8 @@ tags: [note, nature, natural-system, chemistry, system]
 > Catalysis encompasses various models and theories to describe the mechanisms and kinetics of catalytic reactions.
 >
 
+The substance that performs catalysis is the [catalyst](/view.html?p=notes/nature/catalyst.md); this note treats the process, its models and its mechanisms.
+
 Some common models of catalysis include:
 
 1. **Langmuir-Hinshelwood Mechanism**: This model proposes that catalysis occurs through the adsorption of reactant molecules onto the catalyst surface, followed by their reaction to form products.
@@ -26,6 +28,7 @@ These models are often employed to elucidate the mechanisms of catalytic reactio
 
 - [Catalysis](https://en.wikipedia.org/wiki/Catalysis)
 - [Chemical Reaction Engineering](https://en.wikipedia.org/wiki/Chemical_reaction_engineering)
+- [Catalyst](/view.html?p=notes/nature/catalyst.md) — the substance that performs catalysis
 - …
 
 ## Provenance
