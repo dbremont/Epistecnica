@@ -158356,7 +158356,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add The Architecture of Knowledge note: the finite/generative answer, the seven system types, the thinker and modern-continuation tables, the ten comparative dimensions, and the verdict."
+    "summary": "Add The Architecture of Knowledge note: the finite/generative answer, the seven system types, the thinker and modern-continuation tables, the ten comparative dimensions, and the verdict.",
+    "commit": "3e4f785569d3435a3515fce8efebf7842cfa6302"
    }
   ]
  }
