@@ -158349,5 +158349,15 @@
     "commit": "8a901748cc8e624626006ac580403c6b3743440f"
    }
   ]
+ },
+ {
+  "file_path": "epistemica/meta/guidance/knowledge-architecture.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add The Architecture of Knowledge note: the finite/generative answer, the seven system types, the thinker and modern-continuation tables, the ten comparative dimensions, and the verdict."
+   }
+  ]
  }
 ]
