@@ -158372,5 +158372,15 @@
     "before": "9c00acf310f7ab207ef2d267775b0ea87be04782"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/informe/a-report-on-prussian-colonization-programs.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the report on Prussian colonization programs: the 18th-century Peuplierung and the 1886 Settlement Commission, the reclamation, village and Rentengut techniques, the demographic and economic-productive results, the anti-urban and urban effects, and the sources."
+   }
+  ]
  }
 ]
