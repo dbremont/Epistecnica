@@ -9110,7 +9110,8 @@
    {
     "date": "2026-11-24",
     "kind": "update",
-    "summary": "Move the book from the articles folder to the books corpus, add the book citation and notes, and link the author, the atlas and the catch-up report."
+    "summary": "Move the book from the articles folder to the books corpus, add the book citation and notes, and link the author, the atlas and the catch-up report.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -15523,7 +15524,9 @@
    {
     "date": "2026-11-25",
     "kind": "update",
-    "summary": "Point the Cambridge edition at the new original-work note and the Botero persona."
+    "summary": "Point the Cambridge edition at the new original-work note and the Botero persona.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
+    "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
    }
   ]
  },
@@ -16311,7 +16314,9 @@
    {
     "date": "2026-11-22",
     "kind": "edit",
-    "summary": "Retarget the economic-statecraft link after the note moved into governance/informe/."
+    "summary": "Retarget the economic-statecraft link after the note moved into governance/informe/.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
+    "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
    }
   ]
  },
@@ -22747,7 +22752,9 @@
    {
     "date": "2026-11-23",
     "kind": "edit",
-    "summary": "Link Sahashi Shigeru to the new persona note in the policy-thinkers list and the references."
+    "summary": "Link Sahashi Shigeru to the new persona note in the policy-thinkers list and the references.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
+    "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
    }
   ]
  },
@@ -40638,7 +40645,8 @@
    {
     "date": "2026-11-21",
     "kind": "feat",
-    "summary": "Add Robert Wade’s UNCTAD 2014 statement “Industrial Policy — Better, Not Less”, with the argument summary and links to the PDF and related governance notes."
+    "summary": "Add Robert Wade’s UNCTAD 2014 statement “Industrial Policy — Better, Not Less”, with the argument summary and links to the PDF and related governance notes.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40648,7 +40656,8 @@
    {
     "date": "2026-11-21",
     "kind": "feat",
-    "summary": "Add Taleb’s Principia Politica (2019 third draft): scale, fractal localism, skin in the game, centralization and the complexity of political systems."
+    "summary": "Add Taleb’s Principia Politica (2019 third draft): scale, fractal localism, skin in the game, centralization and the complexity of political systems.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40658,7 +40667,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add the standard survey of the Chinese economy as a source for the country-study note."
+    "summary": "Add the standard survey of the Chinese economy as a source for the country-study note.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40668,7 +40678,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add the multi-author assessment of China's reform-era transformation as a source for the country-study note."
+    "summary": "Add the multi-author assessment of China's reform-era transformation as a source for the country-study note.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40678,7 +40689,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Lardy's account of private-sector growth as a counterweight to state-centred readings of the Chinese model."
+    "summary": "Add Lardy's account of private-sector growth as a counterweight to state-centred readings of the Chinese model.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40688,7 +40700,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Lardy's later critique of state capitalism and the retreat from market reform."
+    "summary": "Add Lardy's later critique of state capitalism and the retreat from market reform.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40698,7 +40711,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Vogel's political biography of Deng and the reform-era decision sequence."
+    "summary": "Add Vogel's political biography of Deng and the reform-era decision sequence.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40708,7 +40722,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Heilmann's article on experimentation under hierarchy and the pilot-to-policy process."
+    "summary": "Add Heilmann's article on experimentation under hierarchy and the pilot-to-policy process.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40718,7 +40733,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Xu's institutional account of regional decentralisation, dual-track reform and local government."
+    "summary": "Add Xu's institutional account of regional decentralisation, dual-track reform and local government.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40728,7 +40744,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Song, Storesletten and Zilibotti's growth model of China's structural transformation."
+    "summary": "Add Song, Storesletten and Zilibotti's growth model of China's structural transformation.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40738,7 +40755,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Zhi and Pearson's study of the 863 Program and China's hybrid adaptive bureaucracy as a technical-research source."
+    "summary": "Add Zhi and Pearson's study of the 863 Program and China's hybrid adaptive bureaucracy as a technical-research source.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40748,7 +40766,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Liu et al.'s survey of the evolution and institutional structure of China's innovation policies."
+    "summary": "Add Liu et al.'s survey of the evolution and institutional structure of China's innovation policies.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40758,7 +40777,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add König et al.'s analysis of Chinese R&D allocation and the shift from imitation to innovation."
+    "summary": "Add König et al.'s analysis of Chinese R&D allocation and the shift from imitation to innovation.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40768,7 +40788,8 @@
    {
     "date": "2026-11-22",
     "kind": "create",
-    "summary": "Add Schwaag Serger's critical assessment of China's 2006–2020 medium- and long-term S&T plan."
+    "summary": "Add Schwaag Serger's critical assessment of China's 2006–2020 medium- and long-term S&T plan.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40778,7 +40799,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40788,7 +40810,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40798,7 +40821,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40808,7 +40832,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40818,7 +40843,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40828,7 +40854,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40838,7 +40865,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40848,7 +40876,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40858,7 +40887,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40868,7 +40898,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40878,7 +40909,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40888,7 +40920,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40898,7 +40931,8 @@
    {
     "date": "2026-11-22",
     "kind": "docs",
-    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail."
+    "summary": "Add the source entry for the Chinese techno-productivity policy toolbox genealogy, with the Eastern European joint-venture and Chinese reform-learning trail.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40908,7 +40942,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add the National Research Council study of U.S.-Japan semiconductor alliances: the technology-flow asymmetry, the learning-curve versus quick-fix contrast, and MITI's collective-infrastructure role."
+    "summary": "Add the National Research Council study of U.S.-Japan semiconductor alliances: the technology-flow asymmetry, the learning-curve versus quick-fix contrast, and MITI's collective-infrastructure role.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40918,7 +40953,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add Engineering Cybernetics: the controller and controlled-object formulation behind the task-specific reading of the catch-up system."
+    "summary": "Add Engineering Cybernetics: the controller and controlled-object formulation behind the task-specific reading of the catch-up system.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40928,7 +40964,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add the Goto and Odagiri chapter on building technological capabilities without inward FDI: licensing, the virtuous circle with domestic R&D, and gradual liberalisation."
+    "summary": "Add the Goto and Odagiri chapter on building technological capabilities without inward FDI: licensing, the virtuous circle with domestic R&D, and gradual liberalisation.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40938,7 +40975,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add the Martin dissertation on acquisition strategies: state-business alignment and justifiability in licensed versus indigenous production."
+    "summary": "Add the Martin dissertation on acquisition strategies: state-business alignment and justifiability in licensed versus indigenous production.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40948,7 +40986,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add the evaluation of METI's 2001 Industrial Cluster Policy: transaction-network, sales and employment effects, and heterogeneity by main bank."
+    "summary": "Add the evaluation of METI's 2001 Industrial Cluster Policy: transaction-network, sales and employment effects, and heterogeneity by main bank.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40958,7 +40997,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add the RIETI review of MITI's item-by-item technology-acquisition screening: the incumbency bias of the benchmarks and the Sony transistor case."
+    "summary": "Add the RIETI review of MITI's item-by-item technology-acquisition screening: the incumbency bias of the benchmarks and the Sony transistor case.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40968,7 +41008,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add Wang's history of the 1956 twelve-year science and technology plan: contestation, compromise and Cold War influence."
+    "summary": "Add Wang's history of the 1956 twelve-year science and technology plan: contestation, compromise and Cold War influence.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40978,7 +41019,8 @@
    {
     "date": "2026-11-23",
     "kind": "create",
-    "summary": "Add Baez's reading guide to Masullo's Riemann-hypothesis draft: the trace-formula strategy, the objections, and the draft status."
+    "summary": "Add Baez's reading guide to Masullo's Riemann-hypothesis draft: the trace-formula strategy, the objections, and the draft status.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40988,7 +41030,8 @@
    {
     "date": "2026-11-24",
     "kind": "create",
-    "summary": "Add the Pacheco master's thesis on the Portuguese footwear cluster: upgrade to design and branding, the collective infrastructure, and the success-story question."
+    "summary": "Add the Pacheco master's thesis on the Portuguese footwear cluster: upgrade to design and branding, the collective infrastructure, and the success-story question.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -40998,7 +41041,8 @@
    {
     "date": "2026-11-24",
     "kind": "create",
-    "summary": "Add Behuria on the domestic political economy of GVC upgrading: Rwanda's coffee sector and the political settlement behind the available upgrading pathway."
+    "summary": "Add Behuria on the domestic political economy of GVC upgrading: Rwanda's coffee sector and the political settlement behind the available upgrading pathway.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -41008,7 +41052,8 @@
    {
     "date": "2026-11-24",
     "kind": "create",
-    "summary": "Add Stellinga and Bulfone on paradigms constraining instruments, with the Dutch National Growth Fund as the case."
+    "summary": "Add Stellinga and Bulfone on paradigms constraining instruments, with the Dutch National Growth Fund as the case.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -41018,7 +41063,8 @@
    {
     "date": "2026-11-25",
     "kind": "create",
-    "summary": "Add the book note for Botero's Delle cause della grandezza delle citta (1588) and Della ragion di Stato (1589): the publishing history of the two works, the industry-against-nature argument, the raw-material and artisan policy, the population argument, and the diffusion."
+    "summary": "Add the book note for Botero's Delle cause della grandezza delle citta (1588) and Della ragion di Stato (1589): the publishing history of the two works, the industry-against-nature argument, the raw-material and artisan policy, the population argument, and the diffusion.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -41028,7 +41074,8 @@
    {
     "date": "2026-11-26",
     "kind": "create",
-    "summary": "Add the edition note for Colbert's Lettres, instructions et memoires (Clement, 1861-1873, seven volumes in nine): the edition and its thematic arrangement; the nine-volume table with the Internet Archive identifiers and contents; the fiscal core of vol. 2 pt. 1; what the edition is good for; and the caveats (selection, attribution, scan dates, OCR)."
+    "summary": "Add the edition note for Colbert's Lettres, instructions et memoires (Clement, 1861-1873, seven volumes in nine): the edition and its thematic arrangement; the nine-volume table with the Internet Archive identifiers and contents; the fiscal core of vol. 2 pt. 1; what the edition is good for; and the caveats (selection, attribution, scan dates, OCR).",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  },
@@ -41043,7 +41090,8 @@
    {
     "date": "2026-11-26",
     "kind": "update",
-    "summary": "Link the Societe d'emulation note in the References."
+    "summary": "Link the Societe d'emulation note in the References.",
+    "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
    }
   ]
  }
