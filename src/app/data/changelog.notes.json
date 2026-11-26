@@ -98775,6 +98775,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the French salon case note from the lineage and References."
    }
   ]
  },
@@ -158660,6 +158665,16 @@
     "summary": "Fill the protofabrica note: definition, the gap it fills, functions, distinctions, design choices, and a sorted examples table.",
     "commit": "b230124de7d9376ae918da394d4813a1795caaad",
     "before": "79933ff654ecd6cbe8ade666a99dd5ff54fd9998"
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/cultural/french-salon.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the French salon case note: the French chronology, the salonnières, how the salon worked, and the historiographical debate."
    }
   ]
  }
