@@ -97250,6 +97250,11 @@
     "kind": "create",
     "summary": "New note on the money market as a market instance beside financial-market, stock and consumer: the wholesale market for short-term debt whose product is liquidity and whose price is a rate. Instruments table (Treasury bills, commercial paper, CDs, repo, interbank, acceptances, money market funds), then the four features that make it a market apart — short maturity, wholesale size, engineered low credit risk, collateral — each of which is also a source of fragility. Functions: liquidity management, bank and corporate funding, policy transmission, benchmarking, cash-collateral transformation. The pathologies are the substance: the 2007-08 freeze in the market whose instruments were supposed to be as good as cash, where the assumption was the collateral; LIBOR as a survey rather than a transaction, and what transaction-based benchmarks do and do not fix; the fund that breaks the buck; and the shadow boundary that reappears whenever the regulated market tightens.",
     "commit": "db6a16652bb5b26698bb2d9873d1fe64981847d4"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Retarget the Money link to the coordinator root."
    }
   ]
  },
@@ -97387,6 +97392,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Retarget the Money links to the coordinator root."
    }
   ]
  },
@@ -97411,6 +97421,11 @@
     "summary": "References: interest rate linked as the price of money over time.",
     "commit": "db6a16652bb5b26698bb2d9873d1fe64981847d4",
     "before": "c0b645f5e3ec02fabce4e5763f84ed055c28077e"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Move the full Money note to the coordinator root; this duplicate is retired."
    }
   ]
  },
@@ -158381,6 +158396,16 @@
     "kind": "docs",
     "summary": "Add the report on Prussian colonization programs: the 18th-century Peuplierung and the 1886 Settlement Commission, the reclamation, village and Rentengut techniques, the demographic and economic-productive results, the anti-urban and urban effects, and the sources.",
     "commit": "66bc573b561fc4defd3449fa6d3e037c576f479f"
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/money.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Consolidate the full Money note at the coordinator root and link the monetary sub-shelf."
    }
   ]
  }

@@ -55,7 +55,7 @@ From the family's shape comes the **yield curve**: the set of yields across matu
 
 | **Concept** | **Relation** |
 | --- | --- |
-| [Money](/view.html?p=notes/social/coordinator/money/money.md) | What the rate is the price of — over time, and across risk |
+| [Money](/view.html?p=notes/social/coordinator/money.md) | What the rate is the price of — over time, and across risk |
 | [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) | The system whose policy rate anchors the family |
 | [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) | The market where the short rates are actually made |
 | [Price](/view.html?p=notes/social/coordinator/price-asset/price.md) | The general concept a rate is the temporal form of |
@@ -72,5 +72,5 @@ From the family's shape comes the **yield curve**: the set of yields across matu
 - Taylor, J. B. (1993). Discretion versus policy rules in practice. *Carnegie-Rochester Conference Series on Public Policy*, 39, 195–214. — the policy rate as a rule rather than a discretion
 - Mishkin, F. S. (2019). *The economics of money, banking, and financial markets* (12th ed.). Pearson. — the textbook account of the family and the transmission
 - [Interest rate](https://en.wikipedia.org/wiki/Interest_rate)
-- [Money](/view.html?p=notes/social/coordinator/money/money.md) · [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — what the rate is the price of
+- [Money](/view.html?p=notes/social/coordinator/money.md) · [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — what the rate is the price of
 - [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) — where short rates are made

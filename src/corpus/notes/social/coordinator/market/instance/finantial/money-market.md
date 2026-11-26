@@ -59,7 +59,7 @@ Four features separate it from the capital market next door, and each is a sourc
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena; this is the short-term debt instance |
 | [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) | The price by which everything here is quoted |
 | [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) | The system whose policy rate this market transmits |
-| [Money](/view.html?p=notes/social/coordinator/money/money.md) | What the instruments are near-substitutes for, and why the market exists |
+| [Money](/view.html?p=notes/social/coordinator/money.md) | What the instruments are near-substitutes for, and why the market exists |
 
 ## References
 
