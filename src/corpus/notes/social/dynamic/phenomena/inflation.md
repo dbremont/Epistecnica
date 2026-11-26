@@ -43,5 +43,5 @@ These models provide different lenses through which economists analyze and under
 ## References
 
 - [Inertial Inflation](https://en.wikipedia.org/wiki/Inertial_inflation)
-- [Labor](../../coordinator/capital-labor/labor.md)
+- [Labor](/view.html?p=notes/social/collective/governance/domain/labor/labor.md)
 - [GDP deflator — Wikipedia](https://en.wikipedia.org/wiki/GDP_deflator)

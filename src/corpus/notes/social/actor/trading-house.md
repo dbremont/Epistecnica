@@ -55,7 +55,7 @@ Its layer is **Ontic**: houses exist with desks, offices, and books. Its facet i
 ## Read it with
 
 - **Actor**: [Actor](/view.html?p=notes/social/actor/private-actor.md) · [Firm](/view.html?p=notes/social/actor/firm.md) · [Organization](/view.html?p=notes/social/actor/organization.md)
-- **Coordination**: [Market](/view.html?p=notes/social/coordinator/market/market.md) · [Capital](/view.html?p=notes/social/coordinator/capital-labor/capital.md)
+- **Coordination**: [Market](/view.html?p=notes/social/coordinator/market/market.md) · [Capital](/view.html?p=notes/social/coordinator/capital.md)
 - **Commerce**: [Commerce](/view.html?p=notes/social/dynamic/trade/commerce-economic-activity.md) · [Trade](/view.html?p=notes/social/dynamic/trade/trade.md) · [Exchange](/view.html?p=notes/social/dynamic/trade/exchange.md) · [International Trade](/view.html?p=notes/social/dynamic/trade/international-trade.md)
 - **Policy**: [Trade](/view.html?p=notes/social/collective/governance/domain/international/trade/trade.md) · [Export](/view.html?p=notes/social/collective/governance/domain/international/trade/export.md) · [Industry](/view.html?p=notes/social/collective/governance/domain/production/industry/industry.md)
 - **Japan**: [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md) · [JETRO](/view.html?p=notes/social/collective/governance/actor/instance/development/japan-external-trade-organization.md) · [MITI](/view.html?p=notes/social/collective/governance/actor/instance/development/ministry-of-international-trade-and-industry.md)

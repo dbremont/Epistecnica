@@ -20,7 +20,7 @@ qa:
 | --- | --- | --- |
 | **Financial or real** | A claim on someone else's cash flow, or a productive asset itself | [Security](/view.html?p=notes/technica/production/industry/finance/asset/security.md), [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md), [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md); real estate, commodities |
 | **Direct or portfolio** | The state lends or holds the asset itself, or holds it through a fund | [Mother Fund](/view.html?p=notes/social/collective/governance/domain/finance/instrument/mother-fund.md), [Fund of Funds](/view.html?p=notes/social/collective/governance/domain/finance/instrument/fund-of-funds.md) |
-| **Equity, debt, grant, guarantee** | The claim the state takes in return | [Capital](/view.html?p=notes/social/coordinator/capital-labor/capital.md), [Loan](/view.html?p=notes/technica/production/industry/finance/asset/loan.md), tax expenditure |
+| **Equity, debt, grant, guarantee** | The claim the state takes in return | [Capital](/view.html?p=notes/social/coordinator/capital.md), [Loan](/view.html?p=notes/technica/production/industry/finance/asset/loan.md), tax expenditure |
 | **Domestic or foreign** | Where the asset sits | FDI, portfolio flows, export credit |
 
 ## The allocation problem
@@ -109,7 +109,7 @@ Four instruments of discipline, in ascending order of how rarely they are used:
 | [State Finance](/view.html?p=notes/social/collective/governance/domain/finance/state-finance.md) | The state's own financial position — the envelope the investment draws on |
 | [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) | The generic activity; this note is its state-directed form |
 | [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) | The other side of the household decision — income not consumed |
-| [Capital](/view.html?p=notes/social/coordinator/capital-labor/capital.md) | What the investment commits |
+| [Capital](/view.html?p=notes/social/coordinator/capital.md) | What the investment commits |
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena the instruments are priced in, and the allocation it departs from |
 | [Finance Actor](/view.html?p=notes/social/actor/finance.md) | The bodies that carry the allocation: banks, funds, holdings |
 | [Mother Fund](/view.html?p=notes/social/collective/governance/domain/finance/instrument/mother-fund.md) | The intermediated route's anchor, and its mandate problem in miniature |

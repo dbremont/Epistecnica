@@ -77517,6 +77517,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Capital link to the coordinator root."
    }
   ]
  },
@@ -97122,6 +97127,11 @@
     "kind": "refactor",
     "summary": "Move from social/capital.md to coordinator/capital-labor/ in the social shelf cleanup.",
     "commit": "f7d49ba52cc07e6e9ef91ee399db635af3ed754f"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Moved to social/coordinator/capital.md; the capital-labor shelf is retired."
    }
   ]
  },
@@ -97140,6 +97150,11 @@
     "kind": "refactor",
     "summary": "Move from social/labor.md to coordinator/capital-labor/ in the social shelf cleanup.",
     "commit": "f7d49ba52cc07e6e9ef91ee399db635af3ed754f"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Moved to social/collective/governance/domain/labor/labor.md; the capital-labor shelf is retired."
    }
   ]
  },
@@ -97451,6 +97466,11 @@
     "summary": "Drop technique from the coordination list; the note moved to the technica meta shelf.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a",
     "before": "73a5695a2f9f93066c551e1eb334be8e02b5b2f6"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Split the capital-labor pair into the capital root note and the labor-domain note."
    }
   ]
  },
@@ -99330,6 +99350,11 @@
     "summary": "References now link the GDP deflator article.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Labor link to the labor-domain factor note."
    }
   ]
  },
@@ -104206,6 +104231,11 @@
     "summary": "References: the corpus material on property rights gathered under the note — Property Rights (the claim held over an asset), Rights (the construct it is a species of), and the property-regime axis in Capital that classifies an asset by who holds it; plus Good, the comparison the note's own GQ asks for, and the guide and synontic hub.",
     "commit": "3c2081f2ce21d5c046ea0da867c39d693c3938a2",
     "before": "8fbba69bdcf9626cec2e955b6452255e70141ee8"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Capital link to the coordinator root."
    }
   ]
  },
@@ -158426,6 +158456,56 @@
     "summary": "Fill the Oliver Heaviside persona note: the self-taught telegraph operator, Maxwell's equations in vector form, the distortionless condition and loading coil, the operational calculus, the ionosphere, and his place as a practitioner-theorist.",
     "commit": "f6fdad9fb50dabbaf08840b7d8204efdbe335693",
     "before": "47ec964162a1645ad0afbd0389bc58f74faa83d2"
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/capital.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Move the capital concept from capital-labor/ to the coordinator root."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/labor/labor.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Move the labor concept from capital-labor/ to the labor domain beside the labor-market note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/labor/labor-market.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Labor link to the labor-domain factor note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/ideational/capitalism.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Capital link to the coordinator root."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/investment.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "refactor",
+    "summary": "Retarget the Capital links to the coordinator root."
    }
   ]
  }

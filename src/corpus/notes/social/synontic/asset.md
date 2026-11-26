@@ -20,5 +20,5 @@ GQ:
 - [Asset](https://en.wikipedia.org/wiki/Asset)
 - [Property Rights](/view.html?p=notes/social/normative/property-right.md) — the claim held over an asset; the asset is what the right is a right *to*
 - [Rights](/view.html?p=notes/social/normative/right.md) — the relational construct a property right is a species of
-- [Capital](/view.html?p=notes/social/coordinator/capital-labor/capital.md) — the property-regime axis (private · public · cooperative · mixed) that classifies an asset by who holds it
+- [Capital](/view.html?p=notes/social/coordinator/capital.md) — the property-regime axis (private · public · cooperative · mixed) that classifies an asset by who holds it
 - [Good](/view.html?p=notes/social/synontic/good.md) — the comparison the note's own GQ asks for
