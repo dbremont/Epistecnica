@@ -41101,7 +41101,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Yates 1966 The Art of Memory book note: the classical art of memory, Lullism, Bruno, Fludd, the Globe Theatre, the scientific method, the table of contents and the sources."
+    "summary": "Add the Yates 1966 The Art of Memory book note: the classical art of memory, Lullism, Bruno, Fludd, the Globe Theatre, the scientific method, the table of contents and the sources.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817"
    }
   ]
  }

@@ -12401,7 +12401,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add a see-also link to Ramon Llull and Yates's The Art of Memory."
+    "summary": "Add a see-also link to Ramon Llull and Yates's The Art of Memory.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  },
@@ -21518,7 +21520,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the Llull Ars magna reference to the new persona note."
+    "summary": "Link the Llull Ars magna reference to the new persona note.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  },
@@ -29423,7 +29427,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the Raymond Lull row to the new persona note."
+    "summary": "Link the Raymond Lull row to the new persona note.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  },
@@ -75092,7 +75098,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link Raymond Lull to the new persona note in the Lullism section."
+    "summary": "Link Raymond Lull to the new persona note in the Lullism section.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  },
@@ -129752,7 +129760,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link Ramon Llull to the new persona note beside the Ars Magna article."
+    "summary": "Link Ramon Llull to the new persona note beside the Ars Magna article.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  },
@@ -158312,7 +158322,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Ramon Llull persona note: life, the Art's quaternary and ternary phases, works, and his place as a systematizer of knowledge."
+    "summary": "Add the Ramon Llull persona note: life, the Art's quaternary and ternary phases, works, and his place as a systematizer of knowledge.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817"
    }
   ]
  },
@@ -158322,7 +158333,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the Ramon Llull row to the new persona note."
+    "summary": "Link the Ramon Llull row to the new persona note.",
+    "commit": "fb226522e71d852a1c784f268a2cf49153d23817",
+    "before": "c0ddd5c1aeac3d909aec98809bdfa945753ac15f"
    }
   ]
  }
