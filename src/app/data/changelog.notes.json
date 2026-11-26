@@ -77521,7 +77521,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Capital link to the coordinator root."
+    "summary": "Retarget the Capital link to the coordinator root.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -97131,7 +97133,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Moved to social/coordinator/capital.md; the capital-labor shelf is retired."
+    "summary": "Moved to social/coordinator/capital.md; the capital-labor shelf is retired.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -97154,7 +97158,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Moved to social/collective/governance/domain/labor/labor.md; the capital-labor shelf is retired."
+    "summary": "Moved to social/collective/governance/domain/labor/labor.md; the capital-labor shelf is retired.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -97470,7 +97476,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Split the capital-labor pair into the capital root note and the labor-domain note."
+    "summary": "Split the capital-labor pair into the capital root note and the labor-domain note.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -99354,7 +99362,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Labor link to the labor-domain factor note."
+    "summary": "Retarget the Labor link to the labor-domain factor note.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -104235,7 +104245,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Capital link to the coordinator root."
+    "summary": "Retarget the Capital link to the coordinator root.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -158465,7 +158477,8 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Move the capital concept from capital-labor/ to the coordinator root."
+    "summary": "Move the capital concept from capital-labor/ to the coordinator root.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9"
    }
   ]
  },
@@ -158475,7 +158488,8 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Move the labor concept from capital-labor/ to the labor domain beside the labor-market note."
+    "summary": "Move the labor concept from capital-labor/ to the labor domain beside the labor-market note.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9"
    }
   ]
  },
@@ -158485,7 +158499,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Labor link to the labor-domain factor note."
+    "summary": "Retarget the Labor link to the labor-domain factor note.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -158495,7 +158511,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Capital link to the coordinator root."
+    "summary": "Retarget the Capital link to the coordinator root.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  },
@@ -158505,7 +158523,9 @@
    {
     "date": "2026-11-26",
     "kind": "refactor",
-    "summary": "Retarget the Capital links to the coordinator root."
+    "summary": "Retarget the Capital links to the coordinator root.",
+    "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
+    "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
    }
   ]
  }
