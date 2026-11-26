@@ -41112,7 +41112,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Chiang 1991 Government funding strategy in technology programs article note: competition and cost sharing, the 50-50 rule, full-funding exceptions, and the limits."
+    "summary": "Add the Chiang 1991 Government funding strategy in technology programs article note: competition and cost sharing, the 50-50 rule, full-funding exceptions, and the limits.",
+    "commit": "a23f7962f27481fa33ec4699f5fb1b2da809c867"
    }
   ]
  }

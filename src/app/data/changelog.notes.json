@@ -158367,7 +158367,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Fill the Jong-Tsong Chiang persona note: MIT Sloan PhD, ITRI/STAG/IIASA, government funding, national technology targeting, spin-offs, cooperative research, and his place as a policy systematizer."
+    "summary": "Fill the Jong-Tsong Chiang persona note: MIT Sloan PhD, ITRI/STAG/IIASA, government funding, national technology targeting, spin-offs, cooperative research, and his place as a policy systematizer.",
+    "commit": "a23f7962f27481fa33ec4699f5fb1b2da809c867",
+    "before": "9c00acf310f7ab207ef2d267775b0ea87be04782"
    }
   ]
  }
