@@ -94647,7 +94647,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Fill the Malaysia Overview with a substantive country summary and key indicators (population, GDP, GDP per capita, growth, inflation, unemployment, currency, HDI, poverty, exports, current account), and add the sources to References."
+    "summary": "Fill the Malaysia Overview with a substantive country summary and key indicators (population, GDP, GDP per capita, growth, inflation, unemployment, currency, HDI, poverty, exports, current account), and add the sources to References.",
+    "commit": "ab18c57fcd9bfb735a67c2923f1c2df94a016872",
+    "before": "b52ef1f4569629e3e1b6bf322a21a21e8f7e0c7d"
    }
   ]
  },
