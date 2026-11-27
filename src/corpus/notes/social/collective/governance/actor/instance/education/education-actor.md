@@ -1,5 +1,5 @@
 ---
-tags: [note, social, actor, university, education, knowledge-transmission, history]
+tags: [note, social, actor, university, education, knowledge-transmission, history, governance]
 ---
 
 # Education Actor
