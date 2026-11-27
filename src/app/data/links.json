@@ -437,6 +437,30 @@
    "to": "social/representation/collective-action-instruments.html",
    "label": "Instrument Representation",
    "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/actor/instance/education/",
+   "to": "social/actor/private/education/",
+   "label": "Private Education Actors",
+   "kind": "related"
+  },
+  {
+   "from": "social/actor/private/education/",
+   "to": "social/collective/governance/actor/instance/education/",
+   "label": "Public Education Actors",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/education/",
+   "to": "social/collective/governance/actor/instance/education/education-actor.md",
+   "label": "Education Actor",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/actor/instance/research/",
+   "to": "social/collective/governance/actor/instance/research/wood-research-institutions.md",
+   "label": "Wood Research Institutions",
+   "kind": "related"
   }
  ]
 }

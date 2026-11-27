@@ -8444,6 +8444,11 @@
     "kind": "refactor",
     "summary": "Move into the structure scope and repoint links.",
     "commit": "12c217ca42a7cc460bacbfd21e123496bd5311af"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the generating-set phrase in the Generation section to the new note."
    }
   ]
  },
@@ -8481,6 +8486,11 @@
     "kind": "refactor",
     "summary": "Move into the structure scope and repoint links.",
     "commit": "12c217ca42a7cc460bacbfd21e123496bd5311af"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Replace the two Generator stubs with a definition and a link to the Generating Set note."
    }
   ]
  },
@@ -71782,6 +71792,11 @@
     "summary": "Retarget the scholarly-journal links and prose to the Publishing shelf.",
     "commit": "0712703c95ddb6d74be90bfbb94d06b7826c5f96",
     "before": "bcccf250e71950cad5dadd1f6c331b8ea3bcd1fa"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -71826,6 +71841,11 @@
     "kind": "docs",
     "summary": "Add the University of Basel instance under the education family (che/), the civic constitution: founded 4 April 1460 out of the Council of Basel and endowed by the town, with the closure debated from 1497 and refused in 1501, the decline to sixty students in 1785, the 1833 cantonal split that took two-thirds of the assets including the library, the three faculties added 1937-2003, and independence from the cantonal government in 1996 followed by parity sponsorship in 2007.",
     "commit": "f4c04fcc21d9a98f2b5d9d355aa9ed7586edb804"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -71877,6 +71897,11 @@
     "summary": "Rewrite the Ecole Centrale note in English and go deep into its model of operation: the private founding and governance, the funding, the admission by concours, the common-core curriculum, the pedagogy (laboratories, workshops, factory visits, projects, generalism), the examinations and discipline, the 1862 diploma and the Centralien profession; the history from 1829 to the 1857 bequest and the 2015 CentraleSupelec merger; the Centralien model against Polytechnique and Arts et Metiers; the assessment; and the five-work source table.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -71895,6 +71920,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -71906,6 +71936,11 @@
     "kind": "docs",
     "summary": "Add the University of Bologna instance under the education family (ita/): the founding instance of the student-run constitution, typed Education Actor -> University, decomposing its corporations of students and their nations, the elected council and the student strike, the colleges of doctors, faculties and departments, degree authority, the Authentica habita and relief from collective punishment, the colleges, and the student-run, chartered public, and state university structures.",
     "commit": "cbc0ac7ba1f3e078605f7bdb5acacfc851a90b88"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -72026,6 +72061,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -72044,6 +72084,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -74341,6 +74386,11 @@
     "summary": "Fill the Barthélemy de Laffemas persona note for the economic statecraft table.",
     "commit": "5b189dcc436aa0bca0c8b7b337aa9406316907c0",
     "before": "f9ac81d9047aad64a8b280b3d0bd49d26dbc05e1"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Laffemas note: the Dauphine career and the 1601-02 offices, the manufactures programme and the silk and Gobelins ventures, the argument, the genealogy through Montchrestien and Colbert to List and Prebisch, and the critique."
    }
   ]
  },
@@ -74603,6 +74653,21 @@
     "kind": "docs",
     "summary": "Add the Duarte Ribeiro de Macedo persona note for the economic statecraft table.",
     "commit": "5b189dcc436aa0bca0c8b7b337aa9406316907c0"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Duarte Ribeiro de Macedo note: the diplomatic career, the Discurso and its argument, Ericeira's programme and the gold windfall, the intellectual genealogy from the arbitristas through List to Prebisch, and the 1817 Internet Archive edition."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Correct the Sancho de Moncada title in the genealogy table to Restauración política de España."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Ericeira programme section and the genealogy row to the new 3rd Count of Ericeira note."
    }
   ]
  },
@@ -75629,6 +75694,11 @@
     "kind": "docs",
     "summary": "Add the Luis Ortiz persona note for the economic statecraft table.",
     "commit": "5b189dcc436aa0bca0c8b7b337aa9406316907c0"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Luis Ortiz note: the Burgos treasury office, the 1558 Memorial and its quotes, the argument, the genealogy from Ortiz to Moncada, List and Prebisch, and the critique of the bullionist and price-revolution claims."
    }
   ]
  },
@@ -76133,6 +76203,11 @@
     "kind": "docs",
     "summary": "Add the Sancho de Moncada persona note for the economic statecraft table.",
     "commit": "5b189dcc436aa0bca0c8b7b337aa9406316907c0"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Sancho de Moncada note: the Toledo career and the 1618-19 consultation, the nine discourses and their remedies, the diagnosis, the reception, the genealogy, and the critique; correct the work's title to Restauración política de España."
    }
   ]
  },
@@ -77443,6 +77518,11 @@
     "summary": "Link the scientific council from the research-actor references.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -77481,6 +77561,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -77605,6 +77690,11 @@
     "summary": "Reference KTH Royal Institute of Technology from the University kind, which now names the state constitution alongside the students', the masters' and the civic ones.",
     "commit": "801b6b019ece6e0def4610315533617004b6012c",
     "before": "cb5ca91fb408a599092feaa2e5806324a0564275"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -77667,6 +77757,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -84421,6 +84516,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Fill the stub as a full instance note: profile (statutory board under MTI, formed 1 April 2018, 1,400+ staff, 30+ overseas centres in 21 countries), the IE Singapore and SPRING Singapore lineages from the Trade Development Board (1983) and the National Productivity Board and SISIR, mandate and governance, the three programme sets (enterprise development with the EDGE Grant replacing EDG, MRA and PSG from 30 September 2026; standards and accreditation; internationalisation), the one-stop model and its certification conflict, assessment, and references."
    }
   ]
  },
@@ -84496,6 +84596,16 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Fill the GTAI stub: profile, history (1951 BfA → 1953 BfAI → 1960 GfAI → 1991 ZfA → 2003 Invest in Germany → 2009 merger), mandate, organisation and position, the German networked model of promotion (1971 three-pillar concept, AHKs, Länder agencies, KfW, BAFA, Euler Hermes), and an assessment of the merger, the GmbH form and the informational mandate."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the AHK note from the 1971 three-pillar passage and from See also."
    }
   ]
  },
@@ -86448,6 +86558,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the SIAT note: the 2006 tripartite founding by CAS, Shenzhen and CUHK, the new-type research model, the eleven sub-institutes and the 2006-2026 timeline, education and technology transfer, and the critique."
    }
   ]
  },
@@ -90958,6 +91073,11 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Real Fabrica de Ferro Sao Joao de Ipanema row to the production table, linked to the case study."
    }
   ]
  },
@@ -96298,6 +96418,11 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Economic Strategist: replace the two bare Wikipedia URLs with links to the new Li Kwoh-ting and Sun Yun-suan persona notes and one sentence on what each supplied."
    }
   ]
  },
@@ -98647,6 +98772,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/crisis/case/asian-financial-crisis.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Asian financial crisis note: the 1997-1998 chronology, the causes linked to foreign exchange, pegs, banking and trade, the peg-debt mechanism, the IMF response, and the aftermath."
    }
   ]
  },
@@ -98689,6 +98819,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/crisis/case/great-depression.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Great Depression note: the 1929-1939 chronology, the causes, the debt-deflation and credit-channel mechanisms, the gold standard, the country-by-country response, the competing interpretations, and the legacy."
    }
   ]
  },
@@ -100849,6 +100984,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/trade/international.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Prebisch–Singer hypothesis section: the mechanism, the import-substitution policy reading, the empirical dispute and the East Asian counter-example."
    }
   ]
  },
@@ -100860,6 +101000,11 @@
     "kind": "feat",
     "summary": "Add the terms-of-trade note: the net-barter ratio, the income and factorial variants, the Prebisch-Singer claim, and the Deardorff reference.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Prebisch–Singer thesis to the Raúl Prebisch and Hans Singer notes."
    }
   ]
  },
@@ -101080,6 +101225,11 @@
     "kind": "move",
     "summary": "Move from social/good/wood.md: the agricultural goods are filed with the agricultural product space, which the new readme now indexes, rather than loose at the goods root.",
     "commit": "7054d732bd71ffd46986a17aeba6a9a7dce2c9cc"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "Fill the stub as a goods note: what is traded (roundwood, fuel and residues, sawn timber, veneer, panels, plywood, engineered structural timber, joinery) with HS headings including 4418.81; the four specification variables (species group, strength class, moisture content, grade) and the nominal-versus-actual and volume-versus-mass conventions; the value chain from stumpage to engineered member with the sawmill yield and the residue stream; and the trade and regulation section (housing starts, China's import weight, the 2022 Russian log-export ban, FSC/PEFC, ISPM 15, the EUDR, CITES)."
    }
   ]
  },
@@ -103209,6 +103359,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -103375,6 +103530,16 @@
     "kind": "feat",
     "summary": "Add the technical facet profile and comparison note: corrected title, front matter, and the profile-element and ecosystem checklists with spelling and hyphenation fixed.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Technical Element Production Activity Set element to its section."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Re-point the activity-set element link to the new note."
    }
   ]
  },
@@ -103553,6 +103718,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -152209,6 +152379,16 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the realization-paths question, linking the activity set section."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Re-point the realization-paths question to the new note."
    }
   ]
  },
@@ -152220,6 +152400,31 @@
     "kind": "feat",
     "summary": "New meta note on the technical element: the reflexive formulation, the realization chain and its transactions, the evolution of the element space, and the life cycle — twelve analytical phases and seven observable states.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Answer 'which are the relation paths of a technical element?' in a new QA section, and link the new relation-path note from the references."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Rephrase the QA as 'Which are the set of technical element realization paths?', answered by the activity set, the chain and the transactions, with in-page links."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Reduce the production activity set section to a pointer to the new realization note, and link it from the QA and the references."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Drop the links to the removed Technical Relation Path note: the chain/relation-path/life-cycle contrast stays in prose, and the realisation section and references already point at Technical Element Realization."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the fundamental-results section: the storable and transmittable kinds (object, system, set, method, technique, knowledge, standard, configuration) with their storage and transmission, and the exclusions (practice, activity, scaffold). Rewrite the life cycle around realization and circulation — states, transitions, terminal routes and drivers — so a result that is stored and handed on is modelled, not just produced."
    }
   ]
  },
@@ -152246,6 +152451,16 @@
     "kind": "content",
     "summary": "Recast as the meta note: intro on the naming problem (technica, not technology), the guiding questions tied to Meta Tecnica, the terminology deduplicated against the Glossarium (six linked, five kept), and the 25-row forms-of-technical-change table retained whole.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the element's realization paths section from the references."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Re-point the realization-paths link to the new note."
    }
   ]
  },
@@ -152336,6 +152551,26 @@
     "summary": "Point the On Technology section at the study-of-technique field guide.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Technical Relation Path note from the references."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the realization chain glossary entry to the activity set section."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Re-point the realization-chain glossary link to the new note."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Drop the Technical Relation Path reference; list Technical Element Realization in its place, the surviving meta note the path was read through."
    }
   ]
  },
@@ -152878,6 +153113,11 @@
     "summary": "Retarget the Breviarium links after technica/breviarium/ moved under technica/general/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "References: link the sector to the wood good, the wood natural-element note and the wood-science discipline note."
    }
   ]
  },
@@ -157524,6 +157764,86 @@
     "summary": "Link Steuart’s *Inquiry* in the state-economist table and references.",
     "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
     "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Correct the Sancho de Moncada title in the Spain row to Restauración política de España."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Carry the full title of Luis Ortiz's 1558 Memorial in the Spain row."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the 18th-century Italy row for Antonio Genovesi."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Reorder the State Economist Strategist table by country (earliest thinker first) and by year, add the missing thinkers (Bodin, Botero, Quesnay, Turgot, Say, Jovellanos, Engels, Marx, Schmoller, Weber, Schumpeter, Lundvall, Hirschman, Gerschenkron, Amsden, Rodrik, Nelson, Prebisch, Furtado, Cardoso, Sun Yat-sen, Chen Yun, Shibusawa, Keynes, Freeman, Ericeira), add the China and Japan groups, and add the corpus see-also block to the references."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add Thomas Smith to the England group of the State Economist Strategist table."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Italian City-State Practitioners section: the Florentine bankers, merchants and writers (Medici, Alberti, Cotrugli, Pacioli, Machiavelli, Guicciardini, Davanzati), the Venetian ambassadors and consultants (Contarini, Paruta, Sarpi), the Casa di San Giorgio and Ludovico Sforza."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the high-cameralist gap in the Germany group: Wolff, Zincke, Pfeiffer, Beckmann, Thunen, Hildebrand and Roscher, in chronological order."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Brazilian colonial and imperial economic thinkers to the Brazil group of the State Economist Strategist table (Brandao, Macedo's Maranhao discourse, Antonil, Rodrigo de Sousa Coutinho, Claudio Manuel, Bonifacio, Azeredo Coutinho, Cairu, Hipolito da Costa) and move the group to its 1618 position."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Jose Bonifacio row in the Brazil group to the new persona note."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Merge the Latin American groups into a single Hispanic America group under the cross symbol, sorted by year: add Belgrano, Restrepo and Alberdi, move Hidalgo and Hausmann in, and carry the country in each thinker's parenthetical."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Split the merged group into Lusitanian America (Brazil, 1618) and Hispanic America (Spanish America, 1790s); add Unanue, Baquijano, Arango y Parreno, Manuel de Salas, Mariano Moreno and Lucas Alaman from the patriotic societies."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Expand the Hispanic America group to the colonial and national economic thinkers and practitioners (Quiroga, Zumarraga, Olivan Rebolledo, Jijon, Ulloa, Olavide, Velazquez, Alzate, Sanchez Valverde, Villarroel, Espejo, Villaurrutia, Mejia Lequerica, Mora, Bono, Molina Enriquez, Limantour, Urquidi) and move the group to its 1530s position."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the QA question on which books by these authors were found in Spanish America, with the evidence table (Moncada, Uztariz, Campillo, Ulloa, Smith, Genovesi and the two periodicals) and the caveats on ownership, negative cases and geography."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add Bernardo Ward to the Spain group and the Spanish America library table, and Ferdinando Galiani to the Italy group."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Alzate row to his note and add the Galvez memorial and the Torales Pacheco book to the references."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "State Economist Strategist: add the Taiwan group with Li Kwoh-ting (sequenced liberalisation, fiscal discipline, guided market) and Sun Yun-suan (infrastructure-first industrialisation, ITRI, Hsinchu, the 1974 integrated-circuit bet)."
    }
   ]
  },
@@ -157864,6 +158184,11 @@
     "kind": "update",
     "summary": "Add the applications section: R&D, upgrading, industry formation, clusters, indigenization, export and FDI, skills, infrastructure, regional, agriculture, health and digital, with the fit test and the cases where TILC does not apply.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Repoint the export-promotion application at the new export-promotion note and correct the tax base: exports are VAT zero-rated, so the increment must be measured on corporate income, payroll and property rather than VAT and customs; link the promotion agency instead of the investment promotion note."
    }
   ]
  },
@@ -158344,6 +158669,11 @@
     "kind": "create",
     "summary": "Add the CNAM note in English: the 1794 foundation by Gregoire as one of the Revolution's three science-and-technique creations; the triumvirate of demonstrators and the collections (Vaucanson, the Academie des sciences, the seized objects, the depots litteraires); the 1798 Saint-Martin-des-Champs transfer and the 1802 public galleries; and the deep section on research near the founding (the museum as instrument, the Bureau de consultation 1791-1796 and its papers, the 1798 publication of expired patents, the essais et experiences, the 1819 chairs and Clement-Desormes's laboratory, the library, and the 1852 first research laboratories); the model of operation and the assessment.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
    }
   ]
  },
@@ -158355,6 +158685,26 @@
     "kind": "create",
     "summary": "Move the history-of-technology guide to the discipline shelf and reframe it as the study of technique: the three levels (practitioners, systematizers, thinkers), the pre-Beckmann genealogy, the evidence problem, the interpretive traditions, and the writing method.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Technical Relation Path note from the see-also list."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the activity set section to the see-also list."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Re-point the realization-paths see-also link to the new note."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Drop the Technical Relation Path link from See also; Technical Element Realization already carries the element's process account there."
    }
   ]
  },
@@ -158685,6 +159035,486 @@
     "kind": "docs",
     "summary": "Add the French salon case note: the French chronology, the salonnières, how the salon worked, and the historiographical debate.",
     "commit": "4e1e9de0b81369f0de86f080da39c11b2d371070"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/raul-prebisch.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Raúl Prebisch note: the career, centre–periphery and the terms-of-trade thesis, the import-substitution programme and its revision, the critique, and the corpus links."
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/ideational/civilization.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Civilization note: the term and its two senses, the unit problem, the standard of civilization and its legal form, the collapse dynamics, the critique, and the alternatives."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/representation/system/electoral-system.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Electoral System note: the six design decisions, the family table, the formulas, quotas and divisors, the effects on party systems, the trade-offs and the failure modes, with a component decomposition."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/representation/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Electoral System note to the representation shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/representation/system/system.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the electoral-system phrase to the new Electoral System note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/montesquieu.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Montesquieu note: the life, The Spirit of the Laws and its typology, the separation-of-powers chapter and its reception, commerce and climate, the critique, and the corpus links."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "merge",
+    "summary": "Consolidate the duplicate long-named persona file into montesquieu.md."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/charles-louis-de-secondat-baron-de-la-brede-et-de-montesquieu.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "delete",
+    "summary": "Remove the duplicate Montesquieu stub: it carried only front matter and a title; the content lives at montesquieu.md."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/party/policy-research-council-of-the-ldp.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the LDP Policy Research Council note: the organ typing against the policy institute, its place in the party decision chain, its subcommittees, the policy process and the Kantei-led shift, and the critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/party/liberal-democratic-party.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the Policy Research Council mentions to the new council note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-emergence-of-sweden-textile-productive.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Swedish textile case study: the four phases from protected manufactures to mechanised export production and the post-1970 adjustment, the mechanism-by-mechanism answer, the open questions, and a deduplicated source list."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Point the Finnish thread in the open questions at the new Finland textile case note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-emergence-of-finland-textile-productive.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Finland textile case study: the Finlayson mill and the imperial market, the customs frontier, the 1917 break, the Soviet substitute market, the design and technical-textile exit, and the comparison with Sweden."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/product-space.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Product Space note: the capability reading, the RCA/proximity/density construction, the core-periphery shape, the policy use and the long-jump caveat, the neighbouring concepts, and the critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/diversification/economic-diversification.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Link the product-space models entry to the new Product Space note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/generating-set.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Generating Set note: the generated subgroup, rank, Schreier and Nielsen-Schreier, the 2-generation results, Burnside's basis theorem, presentations and the word problem, Cayley graphs, and the generators of other structures."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/luis-de-meneses-3rd-count-of-ericeira.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the 3rd Count of Ericeira note: the war career, the Vedoria 1675-1690, the Covilha manufacture and the pragmaticas, the gold collapse, the Historia de Portugal Restaurado, the mercantilist genealogy, and the critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/antonio-genovesi.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Antonio Genovesi note: the Naples career and the 1754 Intieri chair, the civil-economy argument, the Lezioni, the genealogy from Vico to the modern revival, and the critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/thomas-smith.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Thomas Smith note: the Cambridge civil lawyer and secretary of state, De Republica Anglorum, the disputed attribution of the Discourse of the Common Weal, and the 1549 economic crisis."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-real-fabrica-de-ferro-sao-joao-de-ipanema.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Real Fabrica de Ferro Sao Joao de Ipanema case: the 1810 charter and mixed company, the Swedish and German technicians, the 1818 blast furnaces, slave labour, Mursa's reforms, the end and the site, and the transplant-model reading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/meta/technical-relation-path.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Technical Relation Path note: the eighteen licensed link types, the path form and its rules, typing versus linking, the failure modes, and the worked CRM path."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Cross-link the realization note and state the difference between the link grammar and the realization process."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "remove",
+    "summary": "Remove the Technical Relation Path note: its eighteen relation types and their families are the canonical technica guide's, which the note restated as a local grammar. The four notes that linked it now describe the path in prose or point at the guide; the note had no unique content left."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/meta/technical-element-realization.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Technical Element Realization note: the activity set, the realization chain and its qualifications, the transactions, and the chain/set/cycle/path distinction."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Drop the links to the removed Technical Relation Path note; the Chain/set/cycle/path table now points the relation grammar at the canonical guide. Remove a duplicated paragraph on technology transfer versus technical element transfer."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/jose-bonifacio-de-andrada-e-silva.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Jose Bonifacio note: the Coimbra and European scientific career, the Portuguese mining administration and Foz d'Alge, the independence ministry and exile, the development program and the abolitionist and indigenous projects, and the reception."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/type/society.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the Society note: the inclusive collective type, its four readings, the constituent orders and historical forms, its neighbours, the theories and the critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/jose-antonio-alzate.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Spanish Wikipedia link."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/textile/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Add the Espinas and Pirenne documentary collection to the textile ecosystem references."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/market/instance/market-instance.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "docs",
+    "summary": "Fill the market instance index: what a market instance is, the type/instance/system/state distinction, the corpus's 15 instances by product family, the forms (auction, prediction, technology transfer), the notes filed beside them, and the gaps."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/chamber-of-commerce.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "New type note: chamber of commerce as the territorial business association — the voluntary/private-law and compulsory/public-law constitutions, its advocacy, certification, arbitration and training functions, the history from Marseille 1599, the forms (community to bilateral and multilateral), and its distinctions from boards of trade, chambers of trades, trade associations and promotion agencies."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/german-chambers-of-commerce-abroad.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "New instance note: the AHK network — profile (Brussels 1894, 150 locations in 93 countries, 48,000 memberships, DIHK umbrella, c. €60m direct and €25m indirect federal funding), history (1894, the 1971 three-pillar concept, post-1990 expansion, DEinternational), roles, organisation and funding, the German model, and the 2024–25 audit, executive-pay and mandate criticism."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/market/export-promotion.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "New standalone note on export promotion: the ecosystem and its actors; the mechanism-design problem and a fourteen-mechanism toolkit (screening, signaling, scoring auctions, contests, matching, incentive contracts, risk-sharing, club goods, public-good information, delegation, reputation, dynamic mechanisms, bundling, decentralisation) with each instrument's failure mode; the design sequence; eight organisational models of the ecosystem with country cases (three-pillar Germany, one-stop TPO Singapore/Chile/New Zealand/Australia, TPO plus ECA Japan/Korea/Canada, chamber network, federal/regional, consortium, FTA-utilisation, platform) and the mechanisms each relies on; the analytic models from gravity and Melitz to learning-by-exporting, self-discovery and the political economy of capture; and the evaluation evidence. References split into scholarship and institutional/web sources: added the mechanism-design foundations (Akerlof, Rothschild & Stiglitz, Spence, Holmström, Tullock, Buchanan, Ostrom, Gale & Shapley), Tullock's contest chapter, the Van Biesebroeck–Konings–Volpe Martincus crisis evaluation, the 2025 Bundesrechnungshof AHK audit, the ITC Export Potential Map and the agency sources for the eight ecosystem models. Added the delivery architecture: the three layers (mechanism property, instrument, contract) with the firm-side instrument table; the six roles (state, fund, intermediary, firm, tax authority, auditor) with decision rights, money flows, the six bilateral contracts and the two levels of tax-increment payment; a fund-scale example; the three-party instrument catalog with its entry schema; and the three-layer audit. Restructured the delivery architecture as a named model: the Fiscal-Return Export Fund (FREF) is now the ninth row of the ecosystem-models table and a section of its own, with the six roles, the contracts, the two payment levels, the fund-scale example, the instrument catalog and the audit as its subsections. Link the Singapore case to the new Enterprise Singapore instance note and correct it: the merger joined trade promotion with standards and enterprise development, not inward and outward promotion."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/li-kwoh-ting.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New persona note on Li Kwoh-ting as an economic strategist: profile (Nanjing 1910, physics at National Central University, Cavendish under Rutherford, China Shipbuilding 1951, IDC 1953, IDIC 1959, economics minister 1965-69, finance minister 1969-76, minister without portfolio 1976-88), and the strategy in five parts — pragmatism over ideology and the timing rule, fiscal and monetary discipline, the state as a removable scaffold, his two roles for government (opening the economy to competition, identifying externality-rich production), and sequencing rather than shock; the instrument table, the outcome table with the Little/Wade fiscal dispute, his own transferability argument, and an assessment that counts US aid, the authoritarian precondition and Ha-Joon Chang's critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/sun-yun-suan.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New persona note on Sun Yun-suan as the engineering half of the same strategy: profile (Penglai 1913 with the lead/body birth-date discrepancy flagged, Harbin Institute of Technology, TVA 1942, Taipower 1946-64 including the 80% grid restoration, Nigeria 1964-67, transport minister 1967-69, economics minister 1969-78, premier 1978-84, stroke 1984), and the strategy in five parts — infrastructure as precondition, technology institutions outside the ordinary state (ITRI 1973, KIST model), the 1974 integrated-circuit bet and the RCA transfer, the conversion to a single full price increase, and the plan as a schedule; the ITRI-Hsinchu pipeline table, an assessment that pairs the semiconductor success with the eight-key-technologies and Ford-not-Toyota failures, and the environmental and moral-education regrets."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/matter/wood.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New natural-element note on wood as a substance: boundary against the tree, the cell wall's biomolecules, the good and the forest; composition (cellulose, hemicellulose, lignin, extractives); structure (cell wall and S2, tracheids, vessels, fibres, rays, growth rings, heartwood and sapwood, reaction wood); properties (density, orthotropy, hygroscopicity, fibre saturation point, shrinkage anisotropy, stiffness, permeability, microfibril angle); states, situation, substrate and bounds; with the recursive ontic table, levels, limitation checklist and secondary readings."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/wood-science.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New discipline note on wood science as an Epistemic Practice: five formulation answers (instance, type, ambiguity against forestry, materials science, timber engineering, botany and pulp science; the recursive decomposition of orientation, segment, agency, organisation, infrastructure, access, representation, evaluation, communication, context, guidance, constructions and member sub-practices; and the conceptuum evaluation), a research-organisations section tracing the arc from the German forestry academies (Dreißigacker 1801, Tharandt 1811) through the testing stations (Berlin 1871, Empa 1880) and the USDA Forest Products Laboratory (1909-1910) to IAWA, Holzforschung (1947) and the IAWS, and the references anchored on Sandberg and Niemz (2025)."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "References: link the sampled wood research institutions that carry the discipline."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/education-actor.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/education-actor.md into the public education-actor directory, so that the public and private education-actor trees are paired as directories; front-matter tags gain governance."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/educational-field.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/wood-research-institutions.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New representation note for the wood-research sample: the population and sampling frame (unit, inclusion, exclusions), the nine strata by operation model, the comparison matrix (legal form, funding mix, core technology, industry interface, characteristic problem), what the sample can and cannot show, and the three arguments that make it relevant to the discipline, the good and the forest sector."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/usa/forest-products-laboratory.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on the USDA Forest Products Laboratory: the 1909-1910 founding and Cline, the eight original divisions, the state-owned national-laboratory operation model, the technology and instruments (timber physics, preservation, engineering, the Wood Handbook, pilot lines), industry interaction through standards and publication, appropriation funding, and the mass-timber and wood-water research agenda."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/nzl/scion.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on Scion: the 1947 Forest Experiment Station lineage, the 1992 Crown Research Institute and 2005 name, the 2025 merger into the New Zealand Institute for Bioeconomy Science, the CRI operation model and purchase funding, the radiata-pine technology set, the sector-programme industry interface, and the single-species research problem."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/research/can/fpinnovations.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on FPInnovations: the 2007 amalgamation of Forintek (1918), FERIC (1975) and Paprican (1925), the not-for-profit consortium model (400+ specialists, about CA$76 million, 180 members, board with industry and governments), the four technology areas, membership as the industry interface, the tripartite funding mix and the consensus problem."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/deu/fraunhofer-institute-for-wood-research-wki.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on Fraunhofer WKI: the 1946 founding by Wilhelm Klauditz, the 1949 renaming, the 1952 TU Braunschweig affiliation and the 1972 Fraunhofer accession; the contract-research operation model and base-plus-contract funding; composites, binders, surfaces, preservation, emissions and recycling; InnovaWood and the Lower Saxony network; and the emissions, bio-binder and panel-recycling problems."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/research/fra/fcba.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on FCBA: the 2007 AFOCEL-CTBA merger and the 1949 CTBA lineage, the industrial-technical-centre operation model with a board and ministers appointing the director general, 350 specialists and 25,000 square metres of laboratories, the parafiscal funding split (29.6 million euros in 2024, half collective and half private), the construction, fire, furniture and cellulose technology set, and the tall-timber and eco-design research problems."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/pol/wood-technology-institute.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on the Wood Technology Institute in Poznan: the 1951-1953 founding and 1958 building, the 2019 accession to the Lukasiewicz Research Network, the eight departments, the accredited nine-section laboratory and certification centre, the state-institute operation model, the certification interface, and the furniture, biocomposite, protection and bioenergy research problems."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/jpn/forestry-and-forest-products-research-institute.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on FFPRI: the 1905 forest experiment station origin, the 2017 reorganisation into the Forest Research and Management Organization, the Tsukuba headquarters and regional branches, the forestry-agency operation model, the CLT and durability technology set, the standards and prefectural-extension interface, and the seismic-code and domestic-species research problems."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/chn/research-institute-of-wood-industry.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on the Research Institute of Wood Industry of the Chinese Academy of Forestry: the 1939 wood laboratory in Chongqing, its 1940 move to Leshan and 1952 move to Beijing, the 1953-1958 academy lineage, the 1970 abolition and 1978 restoration, the academy operation model and standards interface, and the specification-at-scale, bamboo-engineering and panel research problems."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/research/swe/lulea-wood-science-and-engineering.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New research-actor note on Wood Science and Engineering at Lulea University of Technology: the 1971-1997 university lineage and the Skelleftea campus, the university-centre operation model (teaching plus grants), the anatomy, physics, modification and timber-engineering technology set, the industrial-doctoral and regional industry interface, the funding floor from teaching, and the doctoral-reproduction role in the sample."
    }
   ]
  }
