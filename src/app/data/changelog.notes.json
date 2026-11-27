@@ -160132,5 +160132,35 @@
     "summary": "New domain note on firm research and its promotion: the three non-substitutable functions (problem formulation, absorptive capacity, integration), the division of labour between public institutes, semi-public institutes, contract research organisations and firm laboratories, the five capabilities that must stay in the firm and the four that should leave, the instrument table with its failure modes, the additionality problem, the Thai counter-case, and the Brazilian open question."
    }
   ]
+ },
+ {
+  "file_path": "technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New guide: the four questions for reading a firm technically — the technical element set (inventory and typing of the arsenal, with provenance), usage (act, duty, utilisation, idle assets), realization (the capacity to generate new technical elements, measured by depth, share and rate, with the first-of-kind test), and production evolution (design, installed, actual and effective capacity, the announced-versus-built gap, and the assembly-to-generation ladder); with VinFast as the worked example."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/vinfast.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New firm note on VinFast: the 2017 founding and Cat Hai plant, the licensed combustion platforms and the 2021-22 electric pivot, the make/buy table (platform, battery, motor, software, retail), the localisation caveat, the capacity bet ahead of demand, the overseas plant, and the assessment that it is an integrator at adaptation on the capability ladder."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/vingroup-joint-stock-company.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "Fill the stub as a conglomerate note: the 1993 Technocom origin in Ukraine and the 2012 merger, the ecosystem table (Vinhomes, Vincom, Vinpearl, VinFast, VinES, VinAI, VinBigData, VinBrain, Vinschool, Vinmec, VinUniversity), the property-funds-industry financial logic, the technology units, and the assessment of the group as an industrial-policy substitute with uneven realization capacity."
+   }
+  ]
  }
 ]
