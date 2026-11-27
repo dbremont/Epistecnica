@@ -461,6 +461,18 @@
    "to": "social/collective/governance/actor/instance/research/wood-research-institutions.md",
    "label": "Wood Research Institutions",
    "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/education/",
+   "to": "social/collective/governance/actor/instance/education/",
+   "label": "Public Education Actors",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/education/",
+   "to": "social/actor/private/education/",
+   "label": "Private Education Actors",
+   "kind": "related"
   }
  ]
 }

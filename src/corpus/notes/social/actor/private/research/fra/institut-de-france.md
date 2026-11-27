@@ -4,7 +4,7 @@ tags: [note, social, actor, learned-society, academy, france]
 
 # Institut de France
 
-> The **Institut de France** is the umbrella body of the French academies — the *Académie française*, the *Académie des inscriptions et belles-lettres*, the *Académie des sciences*, the *Académie des beaux-arts* and the *Académie des sciences morales et politiques* — created in 1795 to replace the royal academies the Revolution had suppressed, and housed since 1805 in the [Collège des Quatre-Nations](/view.html?p=notes/social/actor/private/education/fra/college-des-quatre-nations.md) on the quai de Conti.
+> The **Institut de France** is the umbrella body of the French academies — the *Académie française*, the *Académie des inscriptions et belles-lettres*, the *Académie des sciences*, the *Académie des beaux-arts* and the *Académie des sciences morales et politiques* — created in 1795 to replace the royal academies the Revolution had suppressed, and housed since 1805 in the [Collège des Quatre-Nations](/view.html?p=notes/social/collective/governance/actor/instance/education/fra/college-des-quatre-nations.md) on the quai de Conti.
 
 ## What it is
 
@@ -25,5 +25,5 @@ tags: [note, social, actor, learned-society, academy, france]
 
 - [Institut de France — Wikipedia](https://en.wikipedia.org/wiki/Institut_de_France)
 - [Institut de France — website](https://www.institutdefrance.fr/)
-- [Collège des Quatre-Nations](/view.html?p=notes/social/actor/private/education/fra/college-des-quatre-nations.md) — the building and the college it replaced
+- [Collège des Quatre-Nations](/view.html?p=notes/social/collective/governance/actor/instance/education/fra/college-des-quatre-nations.md) — the building and the college it replaced
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the comparative reading of the form

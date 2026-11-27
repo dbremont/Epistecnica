@@ -8,6 +8,8 @@ tags: [note, social, actor, university, education, knowledge-transmission, histo
 
 > The instances follow the [List of oldest higher-learning institutions](https://en.wikipedia.org/wiki/List_of_oldest_higher-learning_institutions) and honor its framing: these bodies are *not* Western-style universities. Sponsorship — by courts, by mosques and monasteries, by observatories and hospitals — is the comparison axis, and where the record is thin (a temple campus known from decrees, a North African university known from ruins), the note says so rather than presenting an even coverage it does not have.
 
+> **Filing rule.** The education actors are split by **ownership**, not by function: a body chartered or owned by a state, canton, region or municipality sits in the [public education directory](/explorer.html?dir=notes/social/collective/governance/actor/instance/education), a body founded and owned by private persons, a company, a foundation or a religious order in the [private education directory](/explorer.html?dir=notes/social/actor/private/education). The research tree splits on a different axis — universities count there as private *research* actors because the question is who does inquiry, not who owns the ground — so the two trees are not expected to agree on the same body.
+
 ## Formulation
 
 ### What social element type does this social instance belong to?

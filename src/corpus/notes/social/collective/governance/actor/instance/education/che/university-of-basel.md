@@ -70,7 +70,7 @@ It is distinct from a **Education Actor** bound to a court or a church: Basel's 
 
 - [University of Basel — Wikipedia](https://en.wikipedia.org/wiki/University_of_Basel) (founding 1460, the Council of Basel, faculties, enrollment decline, the 1833 split, 1996 independence, 2007 parity, the seal)
 - [University](/view.html?p=notes/social/actor/university.md) (the kind this instance realizes; the civic constitution)
-- [Alma Mater Studiorum – Università di Bologna](/view.html?p=notes/social/actor/private/education/ita/university-of-bologna.md) (the students' constitution)
-- [Leiden University](/view.html?p=notes/social/actor/private/education/nld/leiden-university.md) (the masters' and later state's constitution)
+- [Alma Mater Studiorum – Università di Bologna](/view.html?p=notes/social/collective/governance/actor/instance/education/ita/university-of-bologna.md) (the students' constitution)
+- [Leiden University](/view.html?p=notes/social/collective/governance/actor/instance/education/nld/leiden-university.md) (the masters' and later state's constitution)
 - [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

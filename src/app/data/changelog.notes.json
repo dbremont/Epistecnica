@@ -76894,6 +76894,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -77695,6 +77700,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -103225,6 +103235,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -157378,6 +157393,11 @@
     "kind": "refactor",
     "summary": "Move the governance essay from the unclassified shelf to the informe shelf.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -158319,6 +158339,11 @@
     "kind": "update",
     "summary": "Repoint the technology-acquisition link to the research domain.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -158457,6 +158482,11 @@
     "summary": "Fill the Polhem persona note: profile; the self-taught formation and the 1694-1696 European tour; the mechanical alphabet (80 wooden models, 32 at Tekniska museet, 13 at Falun); the Laboratorium mechanicum and the KTH lineage; Stjärnsund (clocks, locks, rolling mills, interchangeable parts, the 1734 fire, the unviable economics); the machine table (mining, water, war, textiles, agriculture, the Polhem lock and knot); the Patriotiska testamente (1761) and the autobiography; patronage and the state (pensions, the Kommerskollegium, the 1716 ennoblement); and the assessment.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
    }
   ]
  },
@@ -159395,6 +159425,11 @@
     "date": "2026-11-27",
     "kind": "move",
     "summary": "Move from social/actor/education-actor.md into the public education-actor directory, so that the public and private education-actor trees are paired as directories; front-matter tags gain governance."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add the filing rule: education actors are split by ownership (public tree) rather than by function (research tree), with links to both directories."
    }
   ]
  },
@@ -159515,6 +159550,156 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on Wood Science and Engineering at Lulea University of Technology: the 1971-1997 university lineage and the Skelleftea campus, the university-centre operation model (teaching plus grants), the anatomy, physics, modification and timber-engineering technology set, the industrial-doctoral and regional industry interface, the funding floor from teaching, and the doctoral-reproduction role in the sample."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/bel/antwerp-industrial-school.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/bel/antwerp-industrial-school.md into the public education directory: Antwerp industrial school, a municipal/state institution, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/bra/sebrae.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/bra/sebrae.md into the public education directory: SEBRAE, a servico social autonomo created by law and funded by a compulsory levy, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/bra/servico-nacional-de-aprendizagem-industrial.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/bra/servico-nacional-de-aprendizagem-industrial.md into the public education directory: SENAI, a servico social autonomo created by law and funded by a compulsory levy, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/che/university-of-basel.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/che/university-of-basel.md into the public education directory: the University of Basel, a public cantonal university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/dnk/copenhagen-business-school.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/dnk/copenhagen-business-school.md into the public education directory: Copenhagen Business School, a state university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/esp/centro-superior-de-hosteleria-de-galicia.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/esp/centro-superior-de-hosteleria-de-galicia.md into the public education directory: the Centro Superior de Hosteleria de Galicia, a regional public centre, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/fra/college-des-quatre-nations.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/fra/college-des-quatre-nations.md into the public education directory: the College des Quatre-Nations, a royal foundation, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/fra/conservatoire-national-des-arts-et-metiers.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/fra/conservatoire-national-des-arts-et-metiers.md into the public education directory: the CNAM, a public grand etablissement, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/fra/ecole-centrale-des-arts-et-manufactures.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/fra/ecole-centrale-des-arts-et-manufactures.md into the public education directory: the Ecole Centrale, a public engineering school, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/ita/university-of-bologna.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/ita/university-of-bologna.md into the public education directory: the University of Bologna, a public university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/jpn/kyoto-university.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/jpn/kyoto-university.md into the public education directory: Kyoto University, a national university corporation, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/nld/leiden-university.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/nld/leiden-university.md into the public education directory: Leiden University, a public state-funded university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/sgp/nanyang-technological-university.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/sgp/nanyang-technological-university.md into the public education directory: NTU, an autonomous public university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/swe/karolinska-institute.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/swe/karolinska-institute.md into the public education directory: the Karolinska Institute, a state institution, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/education/swe/royal-institute-of-technology.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/actor/private/education/swe/royal-institute-of-technology.md into the public education directory: KTH, a state technical university, so the education actors are filed by ownership."
    }
   ]
  }

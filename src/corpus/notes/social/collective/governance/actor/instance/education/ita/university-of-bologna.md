@@ -72,5 +72,5 @@ Readable secondarily as a `Research Actor` — the observatory of 1711 and the i
 - [Authentica habita](https://en.wikipedia.org/wiki/Authentica_habita) (Frederick I Barbarossa's document of c. 1155, setting out the rights of students and scholars; dated 1158 for Bologna)
 - [University](/view.html?p=notes/social/actor/university.md) (the kind this instance realizes; the students' constitution)
 - [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md)
-- [Leiden University](/view.html?p=notes/social/actor/private/education/nld/leiden-university.md) (the masters' constitution, in 1575)
+- [Leiden University](/view.html?p=notes/social/collective/governance/actor/instance/education/nld/leiden-university.md) (the masters' constitution, in 1575)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

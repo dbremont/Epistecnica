@@ -46,7 +46,7 @@ The idea is easy to underestimate because it is now ordinary. Before the alphabe
 
 > In 1697, back from his European tour, Polhem founded the **Laboratorium mechanicum** in Stockholm: a school for engineers, a laboratory for testing designs, and an exhibition of the model collection. It was Sweden's first engineering school.
 
-The lineage runs through it. The laboratory became the **School of Mechanics** (*Mekaniska skolan*) in 1798, the **Technological Institute** (*Teknologiska institutet*) in 1827, and eventually the [Royal Institute of Technology](/view.html?p=notes/social/actor/private/education/swe/royal-institute-of-technology.md) — which still treats Polhem's school as its origin. The claim is institutional rather than direct: the school's models and its mandate to teach mechanics by demonstration are the part that carried forward.
+The lineage runs through it. The laboratory became the **School of Mechanics** (*Mekaniska skolan*) in 1798, the **Technological Institute** (*Teknologiska institutet*) in 1827, and eventually the [Royal Institute of Technology](/view.html?p=notes/social/collective/governance/actor/instance/education/swe/royal-institute-of-technology.md) — which still treats Polhem's school as its origin. The claim is institutional rather than direct: the school's models and its mandate to teach mechanics by demonstration are the part that carried forward.
 
 ## Stjärnsund
 
@@ -133,7 +133,7 @@ Polhem matters to this corpus for four reasons:
 - [Tekniska museet — Christopher Polhem: the mechanical alphabet](https://www.tekniskamuseet.se/en/learn-more/swedish-inventors/christopher-polhem-the-mechanical-alphabet/).
 - Grimberg, C. *Svenska folkets underbara öden*, vol. 5 — the Polhem chapters.
 - [Sweden](/view.html?p=notes/social/collective/polity/instance/swe/sweden.md) — the polity.
-- [KTH Royal Institute of Technology](/view.html?p=notes/social/actor/private/education/swe/royal-institute-of-technology.md) — the institutional descendant of the Laboratorium mechanicum.
+- [KTH Royal Institute of Technology](/view.html?p=notes/social/collective/governance/actor/instance/education/swe/royal-institute-of-technology.md) — the institutional descendant of the Laboratorium mechanicum.
 - [Axel Oxenstierna](/view.html?p=notes/social/actor/private/persona/axel-gustafsson-oxenstierna.md) — the administrative statebuilder, as contrast.
 - [Carl Linnaeus](/view.html?p=notes/social/actor/private/persona/carl-linnaeus.md) — the visitor who called Stjärnsund speculative.
 - [Johan Risingh](/view.html?p=notes/social/actor/private/persona/johan-risingh.md) · [Urban Hiärne](/view.html?p=notes/social/actor/private/persona/urban-hiarne.md) · [Anders Nordencrantz](/view.html?p=notes/social/actor/private/persona/anders-nordencrantz.md) · [Anders Berch](/view.html?p=notes/social/actor/private/persona/anders-berch.md) — the Swedish economic-statecraft neighbours.

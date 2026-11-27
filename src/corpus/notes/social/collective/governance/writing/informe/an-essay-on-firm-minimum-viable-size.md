@@ -88,7 +88,7 @@ The instruments that follow are not exotic:
 
 ## Cases
 
-The [United States Small Business Administration](/view.html?p=notes/social/collective/governance/actor/instance/development/united-states-small-business-administration.md) and [Sebrae](/view.html?p=notes/social/actor/private/education/bra/sebrae.md) are the canonical SME agencies, and the corpus's notes on them are still stubs. Their instruments — credit guarantees, counseling, training, procurement set-asides — are mostly volume instruments: the metric is loans guaranteed or firms assisted, not the firm's position relative to its threshold. That is the diagnosis problem in institutional form.
+The [United States Small Business Administration](/view.html?p=notes/social/collective/governance/actor/instance/development/united-states-small-business-administration.md) and [Sebrae](/view.html?p=notes/social/collective/governance/actor/instance/education/bra/sebrae.md) are the canonical SME agencies, and the corpus's notes on them are still stubs. Their instruments — credit guarantees, counseling, training, procurement set-asides — are mostly volume instruments: the metric is loans guaranteed or firms assisted, not the firm's position relative to its threshold. That is the diagnosis problem in institutional form.
 
 The [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-swedish-agency-performance-and-accountability.md) is the accountability analogue: an agency cannot be held to a performance standard it does not have. For SME support, the minimum-viable-size scorecard is that standard — the thing against which "did the support work?" can be answered without counting disbursements.
 
@@ -128,7 +128,7 @@ The firm-size failure is a diagnostic cluster in the [Atlas of Collective Action
 - [The Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md) — the coordination failure
 - [A Defense of Industrial Policy](/view.html?p=notes/social/collective/governance/writing/informe/a-defense-of-industrial-policy.md) — the industrial-policy frame
 - [United States Small Business Administration](/view.html?p=notes/social/collective/governance/actor/instance/development/united-states-small-business-administration.md)
-- [Sebrae](/view.html?p=notes/social/actor/private/education/bra/sebrae.md)
+- [Sebrae](/view.html?p=notes/social/collective/governance/actor/instance/education/bra/sebrae.md)
 - [A Report on Swedish Agency Performance and Accountability](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-swedish-agency-performance-and-accountability.md)
 - Kornai, János. "The Soft Budget Constraint." *Kyklos* 39, no. 1 (1986): 3–30.
 - Marwell, Gerald, and Pamela Oliver. *The Critical Mass in Collective Action*. Cambridge University Press, 1993.

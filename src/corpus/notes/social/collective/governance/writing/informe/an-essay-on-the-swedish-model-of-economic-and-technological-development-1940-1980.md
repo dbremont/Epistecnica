@@ -115,7 +115,7 @@ That is why the Swedish model is neither a universal template nor a simple welfa
 ## See also
 
 - [Sweden](/view.html?p=notes/social/collective/polity/instance/swe/sweden.md)
-- [KTH Royal Institute of Technology](/view.html?p=notes/social/actor/private/education/swe/royal-institute-of-technology.md)
+- [KTH Royal Institute of Technology](/view.html?p=notes/social/collective/governance/actor/instance/education/swe/royal-institute-of-technology.md)
 - [Swedish Defence Research Agency (FOI)](/view.html?p=notes/social/collective/governance/actor/instance/research/swe/swedish-defence-research-agency.md)
 - [RISE: Research Institutes of Sweden](/view.html?p=notes/social/collective/governance/actor/instance/research/swe/rise-research-institutes-of-sweden.md)
 - [Rehn-Meidner model — Wikipedia](https://en.wikipedia.org/wiki/Rehn%E2%80%93Meidner_model)
