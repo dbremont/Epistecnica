@@ -60,6 +60,22 @@ This table provides an overview of significant economic statecraft institutions 
 | Construction | Industry | Key Characteristics: Infrastructure development, residential and commercial construction; Contribution to GDP: Moderate (~5%); Notable Aspects: Strong focus on sustainable building practices, urban development projects |
 | Water Management | Industry | Key Characteristics: Expertise in flood control, water purification, and sustainable water solutions; Contribution to GDP: Not directly measured but highly influential; Notable Aspects: Global leader in water management technology, extensive experience in dealing with sea-level rise |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Agri-food and horticulture | Westland, Noord-Brabant | 1950–present | Greenhouses, dairy, seeds | Cooperatives with growers and suppliers | Glasshouse parks, ports, Wageningen | Cooperative and research → yield → export → more research |
+| Ports and logistics | Rotterdam, Amsterdam | 1600–present | Port, distribution, trade | Port authority with terminals and logistics firms | Deep-water port, rail, the Rhine | Trade volume → logistics depth → lower cost → more volume |
+| Semiconductors | Veldhoven, Eindhoven | 1984–present | Lithography and equipment; ASML with suppliers | Anchor firm with a high-tech supplier park | Brainport ecosystem, universities | Anchor and supplier co-location → R&D → node leadership |
+| Chemicals and refining | Botlek, Terneuzen | 1950–present | Petrochemicals and refining | Integrated complexes | Port, pipelines | Port and feedstock → scale |
+| Water technology | Delft, Leeuwarden | 1900–present | Delta works, water management | Engineering firms with research institutes | Delta infrastructure | Flood risk → engineering demand → export |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

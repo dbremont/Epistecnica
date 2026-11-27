@@ -58,6 +58,22 @@ Principles
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aerospace | Toulouse, Bordeaux | 1950–present | Aircraft, launchers, satellites; Airbus, Ariane | Primes with supplier tiers and the state as anchor | Airports, test facilities, engineering schools | State anchor and primes → supplier chain → exports |
+| Luxury and cosmetics | Paris, Orléans, Grasse | 1850–present | Luxury goods, cosmetics, fragrance | Brand houses with suppliers and retail | Craft tradition, retail, tourism | Brand and craft → margin → reinvestment |
+| Nuclear | Flamanville, La Hague, Cadarache | 1970–present | Reactors, fuel cycle, engineering | State utility with EDF and the supplier chain | Grid, fuel-cycle plants, engineering schools | State programme → fleet → supplier capability |
+| Agri-food | Brittany, Normandy | 1950–present | Dairy, meat, processed food | Cooperatives with processors | Ports, rail | Cooperative scale → export |
+| Pharmaceuticals | Lyon, Paris | 1950–present | Vaccines and therapeutics | Sanofi with biotech and universities | Research hospitals, universities | Research and industry co-location |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

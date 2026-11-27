@@ -64,6 +64,22 @@ tags: [note, social]
 
 - AB Motala Verkstad
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Automobiles and trucks | Gothenburg | 1927–present | Vehicles and trucks; Volvo, Saab (closed 2011) | OEM with suppliers | Ports, engineering schools | Engineering and export → supplier depth |
+| Telecom | Kista (Stockholm) | 1950–2000 | Mobile systems; Ericsson | Anchor firm with suppliers | Research institutes, KTH | Standard leadership → export |
+| Steel and mining | Kiruna, Boden | 1900–present | Iron ore and specialty steel | Mines and mills | Rail to Narvik and Luleå, hydropower | Ore, power and rail → export |
+| Forestry and pulp | Norrland | 1850–present | Pulp, paper, sawn timber | Mills with forestry | Rail, ports, hydropower | Forest and power → pulp → export |
+| Pharma and biotech | Uppsala, Stockholm | 1950–present | Pharmaceuticals and medtech | Firms with universities | Uppsala University, Karolinska | Research and industry co-location |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

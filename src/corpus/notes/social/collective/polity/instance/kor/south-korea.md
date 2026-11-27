@@ -59,6 +59,22 @@ tags: [note, social]
 | Biotechnology and Pharmaceuticals | Industry | Key Characteristics: Research and development of medical devices, pharmaceuticals, and biotechnologies; Contribution to GDP: Growing (~2%); Notable Aspects: Increasing investment in biotech research, home to companies like Celltrion and Samsung Biologics |
 | Energy | Industry | Key Characteristics: Production and distribution of energy, including renewable energy sources; Contribution to GDP: Growing (~3%); Notable Aspects: Emphasis on renewable energy, with significant investments in solar and wind power |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Semiconductors | Giheung, Hwaseong, Pyeongtaek | 1983–present | Memory and foundry; Samsung, SK Hynix | Chaebol fabs with equipment and materials suppliers | Industrial power and water, science parks | Chaebol scale → process leadership → supplier localisation → cost |
+| Automobiles | Ulsan, Asan | 1975–present | Complete vehicles and parts; Hyundai, Kia | Chaebol assembler with tiered suppliers | Ports, steel supply, industrial complexes | Scale and export → supplier tiering → quality → more export |
+| Shipbuilding | Ulsan, Geoje, Mokpo | 1970–present | Ships and offshore structures | Large yards with equipment suppliers | Deep-water yards, steel supply | Order book → yard scale → steel and equipment localisation |
+| Steel | Pohang, Gwangyang | 1970–present | Crude steel, plates, auto sheet | Integrated mills | Ports, rail, power | Steel → autos and shipbuilding demand → reinvestment |
+| Chemicals and refining | Yeosu, Ulsan, Daesan | 1970–present | Petrochemicals and refining | Integrated complexes | Ports, pipelines | Downstream demand → cracker scale |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

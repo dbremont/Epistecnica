@@ -36,6 +36,22 @@ tags: [note, social]
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| IT services | Bengaluru, Hyderabad, Pune | 1990–present | Software services, business-process services, global capability centres | Firms with engineering colleges | Campuses, telecom, airports | Talent pool → scale → client co-location → more talent |
+| Pharmaceuticals | Hyderabad, Ahmedabad | 1970–present | Generics, active ingredients, vaccines | Firms with suppliers | Regulatory system, ports | Generics demand → scale → ingredient integration |
+| Automobiles | Chennai, Pune, Gujarat | 1990–present | Vehicles and components | OEMs with suppliers | Ports, industrial corridors | Scale and localisation |
+| Textiles | Tiruppur, Surat | 1980–present | Knitwear and synthetic textiles | SME clusters | Ports, power | Export orders → cluster depth |
+| Electronics assembly | Noida, Chennai | 2015–present | Phone assembly and components | FDI assemblers with suppliers | Industrial parks, incentives | Incentives → assembly → localisation |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

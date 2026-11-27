@@ -38,6 +38,22 @@ tags: [note, social, unfinished]
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Software and cloud | Bay Area, Seattle | 1970–present | Platforms, cloud, SaaS | Firms with venture capital and research universities | Research universities, venture capital, data centres | Talent and capital → platform → ecosystem → more talent |
+| Semiconductors | Austin, Phoenix, Hillsboro | 1960–present | Design and fabrication | Fab clusters with design firms and equipment makers | Universities, water, power | Design and fab co-location → process leadership → reinvestment |
+| Aerospace | Seattle, Wichita, Los Angeles | 1950–present | Aircraft, engines, defence | Prime contractors with supplier tiers | Airports, test ranges, engineering schools | Prime and supplier co-location → scale → exports |
+| Biopharma | Boston, San Diego, Research Triangle | 1980–present | Therapeutics and devices | Universities, biotech firms and pharma | NIH funding, hospitals, venture capital | Research and funding → spin-outs → acquisition → reinvestment |
+| Automobiles | Detroit, the Southeast | 1910–present | Vehicles, parts, electric vehicles | Assemblers with suppliers | Rail, ports, power | Scale → supplier tiers → cost |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

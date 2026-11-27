@@ -53,6 +53,21 @@ e trading activities and improving logistics infrastructure​
 
 [Category:Government-owned companies of Singapore](https://en.wikipedia.org/wiki/Category:Government-owned_companies_of_Singapore)
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Electronics and semiconductors | Woodlands, Tampines, Pasir Ris | 1970–present | Fabs, test and assembly | Fab cluster with suppliers | Ports, airport, industrial estates | FDI and incentives → fab → supplier depth |
+| Chemicals and refining | Jurong Island | 1970–present | Refining and petrochemicals | Integrated island complex | Port, pipelines, reclaimed land | Integration → scale |
+| Biomedical | Biopolis, Tuas | 2000–present | Pharmaceuticals, biotech, medtech | Research institutes with firms | Biopolis, hospitals, universities | A*STAR and incentives → anchor firms → biotech spin-outs |
+| Finance and logistics | Central business district, Changi | 1970–present | Banking, trade finance, logistics | Hubs with firms | Port, airport, legal system | Trade and finance co-location → hub status |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

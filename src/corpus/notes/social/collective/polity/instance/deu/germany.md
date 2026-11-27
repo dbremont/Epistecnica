@@ -51,6 +51,22 @@ tags: [note, social]
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Automobiles | Stuttgart, Wolfsburg, Munich | 1920–present | Vehicles, parts, electric vehicles | OEMs with Mittelstand suppliers | Autobahn, ports, engineering schools | Engineering and supplier depth → premium position → export |
+| Machinery | Baden-Württemberg, Bavaria | 1870–present | Machine tools and automation | Mittelstand firms with Fraunhofer institutes | Industrial estates, dual training | Specialisation and training → export leadership |
+| Chemicals | Ludwigshafen, Leverkusen | 1870–present | Chemicals and pharmaceuticals | Integrated Verbund complexes | Rail, the Rhine, pipelines | Verbund integration → cost → reinvestment |
+| Electronics and semiconductors | Dresden, Munich | 1990–present | Fabs and power electronics | Fab cluster with suppliers | Incentives, universities, power | Fab anchor → supplier park → more fabs |
+| Renewables | North Sea coast, Brandenburg | 2000–present | Wind turbines and solar | Manufacturers with installation firms | Grid, ports, feed-in tariffs | Tariff → installation → manufacturing scale |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

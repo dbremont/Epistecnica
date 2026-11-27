@@ -36,6 +36,22 @@ tags: [note, social, unfinished]
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Electronics assembly | Shenzhen, Dongguan | 1980–present | Consumer electronics, components, EMS | Assembly plants with component suppliers and design houses | Special economic zones, ports, expressways | FDI and zone incentives → supplier depth → faster iteration → export |
+| EVs and batteries | Changzhou, Hefei, Ningde, Shenzhen | 2010–present | Vehicles, cells and packs; BYD, CATL | Integrated battery–vehicle clusters | Industrial parks, power, ports | Policy and scale → cell cost → vehicle price → volume |
+| Solar and wind | Jiangsu, Zhejiang, Inner Mongolia | 2005–present | PV modules, polysilicon, turbines | Manufacturing clusters with an installation base | Ports, grids, industrial parks | Scale → cost → installation → more scale |
+| Steel | Tangshan (Hebei) | 1950–present | Crude steel | Integrated mills | Ports, rail | Construction demand → mill scale |
+| Shipbuilding | Shanghai, Dalian, Jiangsu | 2000–present | Ships and offshore structures | Large yards | Ports, steel | Order book and steel → yard scale |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

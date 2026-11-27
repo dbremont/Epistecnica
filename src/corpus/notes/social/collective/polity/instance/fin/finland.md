@@ -60,6 +60,22 @@ tags: [note, social]
 | Healthcare and Biotechnology | Industry | Advanced healthcare services and a growing biotech industry focused on research and development. |
 | Creative Industries | Industry | Includes media, design, gaming, and cultural industries; known for innovation and global presence. |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Forestry and pulp | Eastern Finland | 1850–present | Pulp, paper, packaging | Mills with forestry | Rail, ports, hydropower | Forest and power → pulp → export |
+| Telecom | Espoo, Oulu | 1990–2010 | Mobile handsets and networks; Nokia | Anchor firm with suppliers | Universities, the Oulu cluster | Standard and scale → supplier cluster, collapsed after 2010 |
+| Machinery | Tampere, Helsinki | 1900–present | Machinery, ships, engines | Firms with suppliers | Ports, engineering schools | Engineering → export |
+| Shipbuilding | Turku | 1950–present | Cruise ships and icebreakers | Yards with suppliers | Ports, steel | Specialisation → order book |
+| Cleantech and energy | Vaasa, Helsinki | 2000–present | Energy technology and smart grids | Firms with research institutes | Grid, ports | Energy-transition demand → exports |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

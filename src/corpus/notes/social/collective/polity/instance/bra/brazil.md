@@ -62,6 +62,23 @@ tags: [note, social]
 
 This table includes some of Brazil's prominent industrial and technology enterprises from the 1800s onwards, highlighting their foundation year, defunct date (if applicable), industry, essential products or services, and current CEO or equivalent leader.
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Coffee | São Paulo hinterland, Santos | 1830–1930 | Coffee for export; the first export cluster | Plantations, railways and the port of Santos | Railways, port, immigrant labour | Export earnings → railways → frontier expansion → more coffee |
+| Sugar and ethanol | Ribeirão Preto, Northeast | 1550–present; ethanol 1975–present | Sugar, ethanol, bagasse power | Mills, cane fields and distilleries | Ports, roads, the Proálcool programme | Cane → sugar or ethanol optionality → scale → mechanisation |
+| Agribusiness | Mato Grosso, Paraná, Rio Grande do Sul | 1970–present | Soy, maize, beef, poultry, cotton | Large farms with input suppliers, trading houses and ports | Embrapa research, roads, ports, storage | Embrapa varieties and credit on frontier land → yield → export scale → more investment |
+| Aerospace | São José dos Campos | 1969–present | Embraer regional jets and defence aircraft | Anchor firm with a supplier park and the ITA engineering school | Airport, test facilities, ITA | Anchor firm and talent → supplier chain → exports → more talent |
+| Oil and gas | Campos and Santos basins, Rio de Janeiro | 1953–present | Deep-water upstream, shipbuilding, equipment | Petrobras as operator with a supplier network | Deep-water technology, ports, shipyards | State operator and local content → supplier capability → deeper water |
+| Steel and mining | Minas Gerais, Pará | 1940–present | Iron ore, steel, pellets | Mines, mills, rail and ports | The Vitória–Minas railway, ports, hydropower | Resource, energy and logistics → export scale |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

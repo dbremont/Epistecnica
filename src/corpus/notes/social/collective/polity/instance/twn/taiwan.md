@@ -61,6 +61,23 @@ tags: [note, social]
 | Logistics and Transportation | Industry | Key Characteristics: Shipping, air transport, and logistics services; Contribution to GDP: Moderate (~4%); Notable Aspects: Major ports like Kaohsiung and Taichung, Taoyuan International Airport |
 | Food Processing | Industry | Key Characteristics: Production and processing of food products; Contribution to GDP: Moderate (~3-4%); Notable Aspects: Known for processed food exports, including instant noodles and beverages |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Semiconductors | Hsinchu Science Park, Tainan | 1980–present | Foundry, IC design, packaging and test; TSMC, UMC, MediaTek | Foundry and design houses with OSAT, clustered around the science parks | Science parks, water and power, ITRI, engineering universities | Talent and supplier density → node leadership → customer co-design → reinvestment |
+| ICT design and ODM | Taipei, Hsinchu, Taoyuan | 1990–present | Laptops, servers, boards and handsets; Quanta, Wistron, Acer, Asus | Brand firms with ODM/EMS and component suppliers | Taoyuan airport, ports, industrial parks | Global orders → volume → supplier depth → faster design cycles → more orders |
+| Machine tools and precision machinery | Taichung, Changhua | 1970–present | Machine tools, bicycle and auto parts, fasteners | SME cluster with dense subcontracting | Industrial estates, precision-machinery parks | SME specialisation → export competitiveness → reinvestment in tooling |
+| Petrochemicals | Mailiao (Yunlin), Kaohsiung | 1970–present | Naphtha cracking, plastics, synthetic fibres | Integrated refinery–cracker–downstream complex | Ports, pipelines, industrial parks | Downstream textile and plastics demand → cracker scale → feedstock integration → lower cost |
+| Bicycles | Changhua, Taichung | 1970–present | Complete bicycles and components; Giant, Merida | Lead assemblers with a component supplier cluster | Component supplier park, export logistics | Lead-firm co-location → cost and quality → export share → more suppliers |
+| Textiles (early) | Northern Taiwan | 1950–1990 | Cotton and synthetic textiles, apparel | Labour-intensive mills | Ports, power, export-processing zones | Export processing → labour → capital for upgrading → exit |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

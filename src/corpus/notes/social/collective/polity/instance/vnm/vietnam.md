@@ -42,6 +42,22 @@ tags: [note, social]
 | Agriculture | Industry | Description: Rice, coffee, seafood; declining share in GDP but remains vital for rural employment ([The Shiv][3]); GDP contribution: 14.5% |
 | Construction & Real Estate | Industry | Description: Significant growth driven by urbanization and infrastructure development ([The Shiv][3]); GDP contribution: 10.2% |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Electronics | Bac Ninh, Thai Nguyen, Ho Chi Minh City | 2010–present | Assembly of phones and components; Samsung and Apple suppliers | FDI assemblers with local suppliers | Industrial parks, ports, power | FDI and incentives → assembly → supplier localisation |
+| Textiles and footwear | Ho Chi Minh City, Binh Duong | 1990–present | Garments and footwear | Cut-make-trim firms with suppliers | Ports, industrial parks | Export orders → scale → backward integration |
+| Agro-fisheries | Mekong Delta, Central Highlands | 1990–present | Rice, shrimp, pangasius, coffee | Farms with processors | Ports, irrigation, cold chain | Export demand → processing → scale |
+| Steel | Ha Tinh, Ba Ria–Vung Tau | 2000–present | Steel and pellets | Integrated mills | Ports, power | Construction demand → mill scale |
+| Vehicles | Hai Phong (Cat Hai) | 2017–present | VinFast vehicles and e-scooters | Integrator with licensed platforms and suppliers | Port, industrial park, the Vingroup ecosystem | Group capital and anchor demand → plant → localisation |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**

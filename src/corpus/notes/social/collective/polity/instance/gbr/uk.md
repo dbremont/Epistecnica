@@ -36,6 +36,22 @@ tags: [note, social]
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location | Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+| --- | --- | --- | --- | --- | --- | --- |
+| Finance | London | 1690–present | Banking, insurance, markets | Cluster of firms with law and regulators | Legal system, time zone, talent | Liquidity → more listings → more liquidity |
+| Pharmaceuticals | Cambridge, Oxford, Stevenage | 1950–present | Pharmaceuticals, biotech, vaccines | Universities, biotech and pharma | Research hospitals, venture capital | Research and funding → spin-outs → pharma |
+| Aerospace | Bristol, Derby, Lancashire | 1910–present | Engines, wings, defence | Primes with suppliers | Airports, engineering schools | Prime and supplier depth |
+| Creative and digital | London, Salford | 1990–present | Film, games, publishing, digital | Studios with talent and broadcasters | Universities, infrastructure | Talent and demand → cluster |
+| Automotive | Midlands, Sunderland | 1900–present | Vehicles, engines, electric vehicles | OEMs with suppliers | Rail, ports, engineering | Scale and engineering |
+
 ## Infrastructure Facet
 
 > **Which long-lived technical systems carry the collective?**
