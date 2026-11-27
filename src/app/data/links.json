@@ -473,6 +473,18 @@
    "to": "social/actor/private/education/",
    "label": "Private Education Actors",
    "kind": "related"
+  },
+  {
+   "from": "social/synontic/ideational/",
+   "to": "social/dynamic/action/guidance/",
+   "label": "Action Guidance",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/action/guidance/",
+   "to": "social/synontic/ideational/",
+   "label": "Schools of Thought",
+   "kind": "related"
   }
  ]
 }
