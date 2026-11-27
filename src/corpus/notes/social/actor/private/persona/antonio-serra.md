@@ -9,7 +9,7 @@ qa:
 
 # Antonio Serra
 
-> **Antonio Serra** (late 16th century – after 1613) was a Calabrian writer on political economy in the service of the Kingdom of Naples, author of the *Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere* — a short treatise on why kingdoms without mines do or do not abound in gold and silver — printed in Naples in 1613. He is the first economist to make the **structure of production**, rather than the quantity of money, the cause of the wealth of nations.
+> **Antonio Serra** (late 16th century – after 1613) was a Calabrian writer on political economy in the service of the Kingdom of Naples, author of the *[Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere](/view.html?p=documents/books/serra-1803-breve-trattato-delle-cause-che.md)* — a short treatise on why kingdoms without mines do or do not abound in gold and silver — printed in Naples in 1613. He is the first economist to make the **structure of production**, rather than the quantity of money, the cause of the wealth of nations.
 
 > His argument is a comparison. Naples, rich in land and poor in coin; Venice, poor in land and rich in money. The difference, he says, is not the exchange rate, not the mines and not the balance of trade as such, but the **multiplicity of manufactures** — the number of trades, the division of labour and the returns they yield. Two centuries before Smith and three before Marshall, the mechanism of increasing returns is stated through the count of artisans.
 
@@ -19,7 +19,7 @@ qa:
 |---|---|
 | **Born** | Cosenza, late sixteenth century; the dates of birth and death are unknown |
 | **Context** | The Kingdom of Naples under the Spanish viceroyalty |
-| **Work** | *Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere* (Naples, 1613) |
+| **Work** | *[Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere](/view.html?p=documents/books/serra-1803-breve-trattato-delle-cause-che.md)* (Naples, 1613; the corpus holds the 1803 Destefanis edition) |
 | **Imprisonment** | 1613, for reasons unknown — possibly involvement in Tommaso Campanella's conspiracy to free Calabria from Spanish rule |
 | **Translation** | Sophus A. Reinert (ed.), *A Short Treatise on the Wealth and Poverty of Nations*. Anthem Press, 2011 |
 | **Tradition** | Mercantilism, read as a structural theory of production rather than a bullionist doctrine |
@@ -86,7 +86,7 @@ That is why he belongs beside the later strategists: the [export-promotion](/vie
 
 ## References
 
-- Serra, A. (1613). *Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere*. Naples. — the treatise.
+- Serra, A. (1613). *Breve trattato delle cause che possono far abbondare li regni d'oro e d'argento dove non sono miniere*. Naples. — the treatise; in the corpus: [Serra (1803), Destefanis edition](/view.html?p=documents/books/serra-1803-breve-trattato-delle-cause-che.md).
 - Serra, A. (2011). *A Short Treatise on the Wealth and Poverty of Nations* (S. A. Reinert, Ed.). Anthem Press. — the English translation, with the editor's introduction.
 - Schumpeter, J. A. (1954). *History of Economic Analysis*. Oxford University Press. — the chapter on Serra as an early analytical case.
 - Reinert, E. S. (2007). *How Rich Countries Got Rich… and Why Poor Countries Stay Poor*. Constable. — the revival of Serra in the manufactures-matters tradition.

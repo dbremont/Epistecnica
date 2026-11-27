@@ -18,12 +18,9 @@ tags: [document]
 
 ## Notes
 
----
-
-> …
-> 
+> The 1803 Destefanis printing of Antonio Serra's 1613 *Breve trattato* — the treatise that made the structure of production, rather than the money supply, the cause of the wealth of nations. The argument is worked in the [persona note](/view.html?p=notes/social/actor/private/persona/antonio-serra.md).
 
 ## References
 
-- [Antonio Serra](https://app.notion.com/p/Antonio-Serra-10e598edb7908156affde87c7f9fff05?pvs=21)
+- [Antonio Serra](/view.html?p=notes/social/actor/private/persona/antonio-serra.md) — the person and the argument
 - https://es.wikipedia.org/wiki/Sixto_V
