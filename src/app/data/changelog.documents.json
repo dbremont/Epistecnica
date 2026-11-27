@@ -41134,5 +41134,45 @@
     "commit": "535dff105a9e0133cf560373be8b57f133aefe8e"
    }
   ]
+ },
+ {
+  "file_path": "books/smith-1581-discourse-of-the-common-weal-lamond.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Library entry: Lamond's 1893 edition of A Discourse of the Common Weal (1581), with the economic crisis of 1549, the dialogue and remedies, and the authorship question (Smith, Hales, Stafford)."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/colom-gonzalez-2003-discurso-vasallo-galvez.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Library entry: Jose de Galvez's c. 1760 memorial on the decline of the Indies, in Colom Gonzalez's Araucaria extracts, with the Navarro edition and the digitised copies."
+   }
+  ]
+ },
+ {
+  "file_path": "books/torales-pacheco-2001-ilustrados-en-la-nueva-espana.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Library entry: Torales Pacheco's study of the New Spanish members of the Real Sociedad Bascongada de los Amigos del Pais."
+   }
+  ]
+ },
+ {
+  "file_path": "books/espinas-pirenne-1920-recueil-documents-industrie-drapiere-flandre.md",
+  "logs": [
+   {
+    "date": "2026-11-26",
+    "kind": "create",
+    "summary": "Library entry: Espinas and Pirenne's Recueil de documents relatifs a l'histoire de l'industrie drapiere en Flandre (vol. 2, pt. 2, 1920), the documentary base of the medieval Flemish cloth industry."
+   }
+  ]
  }
 ]
