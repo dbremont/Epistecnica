@@ -64,7 +64,7 @@ The choice is not a free optimisation. It follows the **OLI** logic — ownershi
 
 ### Leapfrogging — entering at the newest generation
 
-> Leapfrogging is the first row of the technology-strategy table, and it deserves its own treatment because it is the entry mode most often claimed and least often verified.
+> Leapfrogging is the first row of the technology-strategy table, and it deserves its own treatment because it is the entry mode most often claimed and least often verified — see [Leapfrogging](/view.html?p=notes/social/collective/governance/domain/production/leapfrogging.md).
 
 - **What has been skipped**: fixed-line telephony in Africa and Asia (mobile), centralised grids in parts of the South (solar and storage), the combustion-engine supply chain in China (electric vehicles).
 - **Why it works**: the incumbent's sunk capital is the barrier, and the new technology does not need it. Lee and Lim call this a change of technological regime; Steinmueller shows the same for ICTs.

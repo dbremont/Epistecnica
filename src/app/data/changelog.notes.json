@@ -160260,6 +160260,21 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Restructure entry into two axes: the ownership and contractual route (licensing to organic) and the technology strategy at entry (leapfrog, incremental imitation, niche, component-first, platform-dependent), with leapfrogging demoted from a separate topic to the elaboration of the first technology-strategy row; the windows section notes that a technological discontinuity is what makes the leapfrog possible."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the leapfrog entry-mode section to the new standalone note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/leapfrogging.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New note on leapfrogging: the definition against imitation, catch-up and upgrading; the five mechanisms (no sunk capital, regime change, mature imported technology, demand leap, policy); where it has worked (telephony, mobile money, payments, off-grid solar, EVs, vaccines, biofuels) and where it has not (machine tools, chemicals, shipbuilding, aerospace); the conditions; the test (value added vs technological independence) and four traps; and twelve references from Soete (1985) to Suri and Jack (2016)."
    }
   ]
  }
