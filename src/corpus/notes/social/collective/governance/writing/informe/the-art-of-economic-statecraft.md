@@ -214,7 +214,7 @@ TODO
 |                          | 1766 | [Anne Robert Jacques Turgot](/view.html?p=notes/social/actor/private/persona/anne-robert-jacques-turgot.md) | *Réflexions sur la formation et la distribution des richesses* (1766); liberal reform and the grain trade. |
 |                          | 1803 | [Jean-Baptiste Say](/view.html?p=notes/social/actor/private/persona/jean-baptiste-say.md) | *Traité d'économie politique* (1803); production, distribution and the entrepreneur. |
 | 🇮🇹 Italy                  | 1589 | [Giovanni Botero](/view.html?p=notes/social/actor/private/persona/giovanni-botero.md) | *Della ragion di stato* (1589); reason of state, population and resources. |
-|                          | 1613 | [Antonio Serra](/view.html?p=notes/social/actor/private/persona/antonio-serra.md) | *Breve trattato* (1613); the first treatise defending manufacturing for national wealth. |
+|                          | 1613 | [Antonio Serra](/view.html?p=notes/social/actor/private/persona/antonio-serra.md) | *Breve trattato* (1613); the first treatise to make the structure of production, not the money supply, the cause of wealth, and the first balance-of-payments analysis. |
 |                          | 1751 | Ferdinando Galiani | *Della moneta* (1751); *Dialogues sur le commerce des blés* (1770); monetary theory and the grain trade. |
 |                          | 1765 | [Antonio Genovesi](/view.html?p=notes/social/actor/private/persona/antonio-genovesi.md) | *Lezioni di commercio* (1765–67); civil economy, public happiness and trust. |
 |                          | 19th c. | [Camillo Benso di Cavour](/view.html?p=notes/social/actor/private/persona/camillo-benso-di-cavour.md) | Railways and modernization in Piedmont. |

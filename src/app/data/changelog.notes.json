@@ -157904,6 +157904,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "State Economist Strategist: add the Taiwan group with Li Kwoh-ting (sequenced liberalisation, fiscal discipline, guided market) and Sun Yun-suan (infrastructure-first industrialisation, ITRI, Hsinchu, the 1974 integrated-circuit bet)."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Extend the Antonio Serra row: the first treatise to make the structure of production, not the money supply, the cause of wealth, and the first balance-of-payments analysis."
    }
   ]
  },
@@ -159810,6 +159815,16 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New history note on the Carolingian Renaissance: the palace school at Aachen and Alcuin, the Admonitio generalis of 789, the seven liberal arts, the standardisation of Latin, Caroline minuscule and the scriptoria, the classical texts preserved, the technical side (parchment, metalwork, the Palatine Chapel, the organ), and the reading of the court as research organiser and the monastery as infrastructure."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/antonio-serra.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Rewrite the stub as a full persona note: profile (Cosenza, the Spanish viceroyalty, the 1613 treatise, the imprisonment and the Campanella connection, the Reinert translation), the balance-of-payments question, the four causes ranked with manufactures as principal, the Naples–Venice comparison and increasing returns avant la lettre, the export-promotion policy conclusion, the reception from Schumpeter to Reinert, and the assessment of what is argued and what is missing."
    }
   ]
  }
