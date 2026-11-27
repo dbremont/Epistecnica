@@ -17,7 +17,7 @@ qa:
 | Date | Inventor / engineer | Machine | Mechanism | Productive application |
 | --- | --- | --- | --- | --- |
 | c. 1st century AD | Hero of Alexandria | Aeolipile | Steam reaction turbine | Demonstration of rotary motion |
-| 1551 | Taqi al-Din | Steam jack | Steam-powered rotation | Mechanical demonstration |
+| 1551 | [Taqi al-Din](/view.html?p=notes/social/actor/private/persona/taqi-ad-din-muhammad-ibn-maruf.md) | Steam jack | Steam-powered rotation | Mechanical demonstration |
 | 1606 | Jerónimo de Ayanz | Steam-powered pumping devices | Steam pressure and vacuum | Mine drainage |
 | 1690 | Denis Papin | Piston-and-cylinder experiment | Steam pressure and condensation | Demonstration of mechanical lifting |
 | 1698 | Thomas Savery | Fire engine | Steam pressure and condensation | Mine-water pumping |

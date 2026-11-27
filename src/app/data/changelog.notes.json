@@ -159750,6 +159750,21 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Add A history of the machine: the seven-row lineage from Hero's aeolipile to Watt's separate condenser, read through the mechanism column, with the continuation to Trevithick, Parsons, Brayton, Otto, Diesel, Carrier and the 1929 heat pump; cite Ewing's The Steam-Engine and Other Heat-Engines."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the 1551 Taqi al-Din row of the history table to the new persona note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/taqi-ad-din-muhammad-ibn-maruf.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New persona note on Taqi ad-Din: profile (Damascus 1526 - Constantinople 1585, chief astronomer from 1571, ninety-plus books), the Dār al-Raṣad al-Jadīd observatory (Tophane 1577-1580, sixteen staff, armillary sphere, mechanical clocks, the comet of 1577, the Sidrat al-muntahā and its precision figures), the 1551 steam jack and why it is a demonstration rather than an engine, the optics, clock and mathematics work, and the assessment of the observatory as an instrument workshop and of the demonstration/machine line."
    }
   ]
  }
