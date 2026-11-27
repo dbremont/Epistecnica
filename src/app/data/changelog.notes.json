@@ -28510,6 +28510,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Chemical Thermodynamics Physical Chemistry is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -28548,6 +28553,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Classical Thermodynamics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -28876,6 +28886,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Information Theoretic Thermodynamics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -29094,6 +29109,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Non Equilibrium Thermodynamics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -29281,6 +29301,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Quantum Thermodynamics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -29382,6 +29407,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Thermodynamics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the placeholder: it was a 7-line imported stub with no content and no inbound links. Its subject is now a secondary reading in technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -63834,6 +63864,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "remove",
+    "summary": "Remove the duplicate placeholder: it repeated the imported thermodynamic-system stub and was mis-typed as Substance / Matter, with no inbound links. The material is now read as a Machine under technica/general/fisicatecnica/mechanical/thermodynamic-system.md."
    }
   ]
  },
@@ -159700,6 +159735,16 @@
     "date": "2026-11-27",
     "kind": "move",
     "summary": "Move from social/actor/private/education/swe/royal-institute-of-technology.md into the public education directory: KTH, a state technical university, so the education actors are filed by ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/fisicatecnica/mechanical/thermodynamic-system.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from nature/thermodynamic-system.md and rewrite as a technica element: the thermodynamic system is a Machine, not a natural element. Typed Machine, with the boundary and ports as Technical Interface, the components as Constitutive Technical Object, the machine kinds by direction of energy flow (heat engine, refrigerator, heat pump), and the cycles as Operative Technique; plus the epistemic readings of the six branches that previously had stub discipline notes."
    }
   ]
  }
