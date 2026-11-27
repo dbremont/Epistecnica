@@ -3312,7 +3312,7 @@
         }
       ],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "noteTitle": "Technical and Vocational Education and Training",
       "section": "Technical and Vocational Education and Training",
       "regime": "public"
     },
@@ -4240,7 +4240,7 @@
       "icon": "📋",
       "caseStudies": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "noteTitle": "National Skills Forecasting System",
       "section": "National Skills Forecasting System",
       "regime": "public"
     },
@@ -4840,7 +4840,7 @@
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "noteTitle": "Cluster Skills Centre",
       "section": "Cluster Skills Centre",
       "regime": "public"
     },
@@ -5049,8 +5049,8 @@
       "icon": "🎫",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/research/innovation-funding.md",
-      "noteTitle": "Innovation Funding",
+      "note": "social/collective/governance/domain/education/research-voucher.md",
+      "noteTitle": "Research Voucher",
       "section": "Research Voucher",
       "regime": "public"
     },
@@ -5091,8 +5091,8 @@
       "icon": "📜",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/doctoral-scholarship-program.md",
+      "noteTitle": "Doctoral Scholarship Program",
       "section": "Doctoral Scholarship Program",
       "regime": "public"
     },
@@ -5105,8 +5105,8 @@
       "icon": "🧑‍🔬",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/postdoctoral-fellowship.md",
+      "noteTitle": "Postdoctoral Fellowship Program",
       "section": "Postdoctoral Fellowship Program",
       "regime": "public"
     },
@@ -5119,8 +5119,8 @@
       "icon": "👑",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/research/innovation-funding.md",
-      "noteTitle": "Innovation Funding",
+      "note": "social/collective/governance/domain/education/research-chair.md",
+      "noteTitle": "Research Chair Program",
       "section": "Research Chair Program",
       "regime": "public"
     },
@@ -5147,8 +5147,8 @@
       "icon": "🔀",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/researcher-secondment.md",
+      "noteTitle": "Researcher Secondment Program",
       "section": "Researcher Secondment Program",
       "regime": "public"
     },
@@ -5217,8 +5217,8 @@
       "icon": "🪑",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/embedded-researcher-scheme.md",
+      "noteTitle": "Embedded Researcher Scheme",
       "section": "Embedded Researcher Scheme",
       "regime": "public"
     },
@@ -5315,8 +5315,8 @@
       "icon": "📤",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/technology-transfer-fellowship.md",
+      "noteTitle": "Technology Transfer Fellowship",
       "section": "Technology Transfer Fellowship",
       "regime": "public"
     },
@@ -5343,8 +5343,8 @@
       "icon": "🧑‍🎓",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "note": "social/collective/governance/domain/education/industry-doctoral-training-centre.md",
+      "noteTitle": "Industry Doctoral Training Centre",
       "section": "Industry Doctoral Training Centre",
       "regime": "public"
     },
@@ -5372,7 +5372,7 @@
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "noteTitle": "Apprenticeship Program",
       "section": "Apprenticeship Program",
       "regime": "public"
     },
@@ -5400,7 +5400,7 @@
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
-      "noteTitle": "Skills and Placements",
+      "noteTitle": "Skills Development Levy",
       "section": "Skills Development Levy",
       "regime": "public"
     },
@@ -5441,8 +5441,8 @@
       "icon": "🎟️",
       "caseStudies": [],
       "references": [],
-      "note": "social/collective/governance/domain/research/innovation-funding.md",
-      "noteTitle": "Innovation Funding",
+      "note": "social/collective/governance/domain/education/skills-and-placements.md",
+      "noteTitle": "Vocational Training Voucher",
       "section": "Vocational Training Voucher",
       "regime": "public"
     },
@@ -8455,7 +8455,7 @@
         }
       ],
       "note": "social/collective/governance/domain/education/firm-education-program.md",
-      "noteTitle": "Firm Education Program",
+      "noteTitle": "Sectoral Firm Education Service",
       "section": "Sectoral Firm Education Service",
       "regime": "public-private"
     },
@@ -8862,6 +8862,34 @@
       "noteTitle": "Supply Chain Early Warning System",
       "section": "",
       "regime": "public-private"
+    },
+    {
+      "id": 367,
+      "name": "Doctoral School",
+      "description": "The institutional unit that organises doctoral training: admission, supervision, methods curriculum, thesis and degree.",
+      "mechanism": "A school with a director and a scientific council admits candidates, assigns supervisors and runs the curriculum across the laboratories of a university or a research body.",
+      "hue": "#6B8CAA",
+      "icon": "🎓",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/domain/education/doctoral-school.md",
+      "noteTitle": "Doctoral School",
+      "section": "Doctoral School",
+      "regime": "public"
+    },
+    {
+      "id": 368,
+      "name": "Summer School",
+      "description": "An intensive short course of one to four weeks teaching a method, a technique or a field.",
+      "mechanism": "A host, a director and a faculty of invited lecturers; admission by application; lectures, practical sessions and a project.",
+      "hue": "#C9A227",
+      "icon": "☀️",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/domain/education/summer-school.md",
+      "noteTitle": "Summer School",
+      "section": "Summer School",
+      "regime": "public"
     }
   ],
   "relationships": [

@@ -17,3 +17,11 @@ Education instruments act on people rather than on machines, firms or markets. T
 
 - [Productive Policy](/view.html?p=notes/social/collective/governance/domain/production/productive-policy.md)
 - [Tecno-Productive Policy Toolbox](/view.html?p=notes/social/collective/governance/domain/production/tecno-productive-policy-toolbox.md)
+
+- [Doctoral School](/view.html?p=notes/social/collective/governance/domain/education/doctoral-school.md) · [Doctoral Scholarship Program](/view.html?p=notes/social/collective/governance/domain/education/doctoral-scholarship-program.md) · [Research Chair](/view.html?p=notes/social/collective/governance/domain/education/research-chair.md)
+- [Industrial Doctorate](/view.html?p=notes/social/collective/governance/domain/education/industrial-doctorate.md) · [Industry Doctoral Training Centre](/view.html?p=notes/social/collective/governance/domain/education/industry-doctoral-training-centre.md)
+- [Postdoctoral Fellowship](/view.html?p=notes/social/collective/governance/domain/education/postdoctoral-fellowship.md) · [Researcher Secondment](/view.html?p=notes/social/collective/governance/domain/education/researcher-secondment.md) · [Embedded Researcher Scheme](/view.html?p=notes/social/collective/governance/domain/education/embedded-researcher-scheme.md) · [Technology Transfer Fellowship](/view.html?p=notes/social/collective/governance/domain/education/technology-transfer-fellowship.md)
+- [Research Voucher](/view.html?p=notes/social/collective/governance/domain/education/research-voucher.md) · [Summer School](/view.html?p=notes/social/collective/governance/domain/education/summer-school.md)
+
+Research formation is the researcher-building family: see [Research Formation](/view.html?p=notes/social/collective/governance/domain/education/research-formation.md) for the horizon matrix.
+

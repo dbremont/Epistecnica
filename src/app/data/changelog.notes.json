@@ -158007,6 +158007,11 @@
     "kind": "create",
     "summary": "Create the education instrument index: the instrument notes filed in the domain, their atlas entries, the families they form, and the notes kept out of the index.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Rewrite the index on the two-family scheme: corrected atlas ids (287, 312, 350, 7 for the firm and skills rows, not 1, 2, 38), three research-formation tables by horizon with scientific/technical columns, and the family list extended with Research formation."
    }
   ]
  },
@@ -159495,6 +159500,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "List the research-formation instruments and point at the family note."
    }
   ]
  },
@@ -159830,6 +159840,146 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Link the treatise to the corpus book entry: the title in the intro and the Work row point at the 1803 Destefanis edition, and the references name it."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/research-formation.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New family note for the researcher-building instruments: the horizon axis (long, medium, short) crossed with the scientific and technical columns, the instrument table with durations and payers, and the argument that the career itself is the instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/doctoral-school.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the doctoral school as the long-term institutional form of doctoral training."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/doctoral-scholarship-program.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the funded doctoral position (atlas 134)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/research-chair.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the long-term senior chair that buys a field rather than a project (atlas 136)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/industrial-doctorate.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the CIFRE-type industrial doctorate, training and technology transfer in one instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/industry-doctoral-training-centre.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the cohort form of the industrial doctorate (atlas 152)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/postdoctoral-fellowship.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the postdoctoral mobility instrument (atlas 135)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/researcher-secondment.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the temporary placement that moves a person without moving a post (atlas 138)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/embedded-researcher-scheme.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the light form of the joint laboratory (atlas 143)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/technology-transfer-fellowship.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the fellowship that pays for the gap between a result and a product (atlas 150)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/research-voucher.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the short research voucher that buys an answer rather than a relationship (atlas 131)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/summer-school.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New instrument note: the short intensive course that moves a method between laboratories."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/education/skills-and-placements.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "refactor",
+    "summary": "Split the 38-section dump: the seventeen researcher-building sections move to the research-formation family and the three credit instruments move to finance/credit-and-guarantee.md; the note keeps the vocational and placement instruments and says where the rest went."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/credit-and-guarantee.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "refactor",
+    "summary": "Receive the three credit instruments misfiled under education: the Credit Guarantee System, the SME Credit Information System and the Agricultural Credit and Insurance System."
    }
   ]
  }

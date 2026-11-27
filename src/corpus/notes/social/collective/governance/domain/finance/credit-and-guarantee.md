@@ -131,3 +131,33 @@ tags: [note, social]
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)
 - [Instrument shelf master](/view.html?p=notes/social/collective/governance/instrument.md)
+
+## Credit Guarantee System
+
+> A scheme where the government or a public entity guarantees a portion of loans made by commercial banks to SMEs, reducing lender risk.
+
+**Mechanism.** Risk-sharing between government and banks, often combined with enterprise evaluation.
+
+**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md)
+
+**Atlas.** [Credit Guarantee System · #3](/corpus/notes/social/representation/collective-action-instruments.html#instrument/3)
+
+## SME Credit Information System
+
+> A system to collect and share credit information on SMEs, reducing information asymmetry.
+
+**Mechanism.** Databases, credit scoring, and sharing among banks.
+
+**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Market Domain](/view.html?p=notes/social/collective/governance/domain/market/market-policy.md)
+
+**Atlas.** [SME Credit Information System · #15](/corpus/notes/social/representation/collective-action-instruments.html#instrument/15)
+
+## Agricultural Credit and Insurance System
+
+> Finances agricultural investment and distributes production risks.
+
+**Mechanism.** Finances agricultural investment and distributes production risks.
+
+**Problems addressed.** —
+
+**Atlas.** [Agricultural Credit and Insurance System · #57](/corpus/notes/social/representation/collective-action-instruments.html#instrument/57)
