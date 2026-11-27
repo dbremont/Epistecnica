@@ -2,7 +2,7 @@
 tags: [note, social, actor, institution, development, industrial-policy]
 ---
 
-# Promotion Agency
+# Technical-Economic Promotion Agency
 
 > A **promotion agency** is an organisation chartered to improve a country's or region's **technical-productive capability** before a ministry of industry existed: it awards premiums for inventions and crops, runs schools and model farms, organises exhibitions, writes standards, inspects quality, and publishes statistics. The modern development agency is its **bureaucratised descendant** — the same instruments, a different legal form.
 
@@ -35,6 +35,20 @@ tags: [note, social, actor, institution, development, industrial-policy]
 
 > Because it shows that **industrial policy is older than the industrial ministry**. The instruments now administered by agencies — a prize, a school, a standard, an exhibition, a statistic — were invented by chartered societies and inspectors, at a time when the state had neither the budget nor the bureaucracy to run them. What changed was not the idea of promoting production but its **carrier**.
 
+## Which are the types of Technical-Economic Promotion Agency?
+
+| Type | Institutional function | Principal instruments | Historical / modern instances |
+|---|---|---|---|
+| **Improvement and Encouragement Society** | Encourage improvements in agriculture, manufacturing, and productive practices across multiple sectors. | Premiums, prizes, medals, competitions, exhibitions, commissions. | Royal Dublin Society (1731); Royal Society of Arts (1754); *Amigos del País*. |
+| **Industrial Inspection and Standards Authority** | Improve productive quality, enforce manufacturing requirements, and establish technical conformity. | Factory inspections, product marks, manufacturing regulations, quality controls, technical reports. | Inspection des manufactures (1669); later national standards and inspection institutions. |
+| **Technical Education and Extension Organization** | Increase the technical and practical capabilities of producers, workers, farmers, and enterprises. | Technical schools, drawing schools, agricultural instruction, demonstration farms, extension services. | RDS schools; *Amigos del País* schools; agricultural extension services. |
+| **Industrial Research and Technical Assistance Organization** | Generate, adapt, test, and diffuse technical knowledge applicable to productive activities. | Laboratories, technical investigations, experimental facilities, engineering assistance, technology transfer. | Franklin Institute; industrial research associations; modern industrial technology centres. |
+| **Industrial Information and Statistical Organization** | Produce and circulate information about productive activities, technologies, markets, and industrial performance. | Industrial surveys, statistics, technical journals, publications, economic reports, technical documentation. | Inspection des manufactures; Société d'encouragement's *Bulletin*; industrial statistical offices. |
+| **Industrial Promotion and Market Development Organization** | Improve market access and commercial opportunities for domestic producers. | Industrial exhibitions, export promotion, trade missions, commercial information, buyer-seller connections. | Royal Society of Arts; Franklin Institute; modern Austrade. |
+| **Industrial Development and Investment Organization** | Establish, expand, or upgrade productive activities through investment attraction and enterprise development. | Investment incentives, financial assistance, FDI attraction, industrial-site development, cluster development. | IDA Ireland (1949); modern development corporations and investment-promotion agencies. |
+| **Sectoral Industrial Development Organization** | Coordinate technical and economic improvements within a particular industry or productive sector. | Sectoral congresses, technical committees, standards, specialized publications, collective research, industry coordination. | Société de l'industrie minérale (1855); industrial research associations; sectoral productivity centres. |
+|...|...|
+
 ## References
 
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the institutional typology
@@ -42,3 +56,4 @@ tags: [note, social, actor, institution, development, industrial-policy]
 - [Royal Dublin Society](/view.html?p=notes/social/collective/governance/actor/instance/development/royal-dublin-society.md) — the earliest instance
 - [IDA Ireland](/view.html?p=notes/social/collective/governance/actor/instance/development/ida-ireland-industrial-development-authority.md) — the latest
 - [Bulletin de la Société d'Encouragement pour l'Industrie Nationale — CNAM (BSPI)](https://cnum.cnam.fr/pgi/redir.php?ident=BSPI) — the digitised run of the 1801 society's journal, a primary record of premiums and commission reports
+- ...

@@ -25,7 +25,7 @@ tags: [note, social]
 
 Here are some notable diversification path models:
 
-1. **Product Space Models:** 
+1. **[Product Space Models](/view.html?p=notes/social/collective/governance/domain/production/product-space.md):** 
     - **Hausmann-Klinger Model:** Developed by Ricardo Hausmann and Cesar A. Hidalgo, this model uses the concept of product space to analyze the capabilities of economies and predict their future diversification paths.
 2. **Structural Transformation Models:**
     - **Lewis Two-Sector Model:** Proposed by economist Arthur Lewis, this model suggests that economic development involves shifting labor from traditional, low-productivity sectors to modern, high-productivity sectors.

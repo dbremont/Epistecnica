@@ -4,8 +4,7 @@ tags: [note, social]
 
 # Internationalization
 
-Tags: Commerce, Policy
-: 20
+> Note: Internationzalization is not exports; internationaliation goes beyong and trie  to stablish a 'live abroad'.
 
 Models of Internationalization:
 
@@ -31,4 +30,4 @@ If "**Internationalization Models**" is the name of a company, it suggests a bus
 ## References
 
 - Powell, J.J., & Lo, M.W. (2016). Export sophistication and export-led growth: An analysis of the export basket of 82 countries. Journal of International Trade & Economic Development, 25(6), 838-871.
-- https://en.wikipedia.org/wiki/Trade_mission
+- [Trade Mission](https://en.wikipedia.org/wiki/Trade_mission)

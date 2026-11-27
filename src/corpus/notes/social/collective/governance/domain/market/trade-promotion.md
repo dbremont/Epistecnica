@@ -6,6 +6,8 @@ tags: [note, social]
 
 > Instruments that open and service export markets — promotion, missions, fairs, trade facilitation and the rules that govern exchange.
 
+> By Having a Trade Association - a Agency that order the entire trade ecosysetm in one place - its a probaby good institute to have.
+
 ## Export Processing Zone
 
 > Special zones with infrastructure and incentives for export-oriented manufacturing.

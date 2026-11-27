@@ -2,7 +2,7 @@
 tags: [note, social, governance, domain, market, instrument, catalog]
 ---
 
-# Market Instruments
+# Market Instrument
 
 > The instrument index of the [Market Policy](/view.html?p=notes/social/collective/governance/domain/market/market-policy.md) domain: the means through which a course of action keeps markets contestable and moves firms into external markets.
 
