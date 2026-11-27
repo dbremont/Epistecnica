@@ -22,7 +22,7 @@ tags: [note, social, facet, meta, method]
 - Role
 - Technical Domain
 - Technical Life Cycle Scope
-  - Technical Element Production Activity Set
+  - [Technical Element Production Activity Set](/view.html?p=notes/technica/meta/technical-element-realization.md)
   - Technical Element Output
 - Work-Unit Temporal Scope
 - Financing Model

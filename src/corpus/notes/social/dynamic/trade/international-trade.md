@@ -21,7 +21,9 @@ tags: [note, social, unfinished]
 
 ## Prebisch–Singer hypothesis
 
-> ...
+> The **Prebisch–Singer hypothesis** holds that the terms of trade of primary-commodity exporters deteriorate against manufactures over the long run, so the gains from trade and technical progress accrue mainly to the industrial centre. [Raúl Prebisch](/view.html?p=notes/social/actor/private/persona/raul-prebisch.md) and [Hans Singer](/view.html?p=notes/social/actor/private/persona/sir-hans-wolfgang-singer.md) reached it separately around 1950: in the centre, unions and firms retain productivity gains in wages and profits; in the periphery, surplus labour and weak bargaining pass them on as lower prices.
+
+> The policy reading was import-substitution industrialisation plus preferential access for peripheral exports, which made the thesis the analytical core of Latin American structuralism. Its empirical record is contested — it depends on the period, the commodity basket and the price indices chosen (see [Terms of Trade](/view.html?p=notes/social/dynamic/trade/terms-of-trade.md)) — and the export-led industrialisation of East Asia is the standing counter-example to its pessimism.
 
 ## Inter-National Trade
 

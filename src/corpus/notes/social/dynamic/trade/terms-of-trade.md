@@ -22,7 +22,7 @@ tags: [note, social, trade, terms-of-trade, economic]
 
 ## Interpretation
 
-> An **improvement** means a unit of exports buys more imports; a **deterioration** means it buys less. Commodity exporters experience large swings when the prices of their exports move against the prices of their imports. The Prebisch–Singer thesis argues that the terms of trade of primary-commodity exporters tend to deteriorate relative to manufactures over the long run — a claim that remains contested.
+> An **improvement** means a unit of exports buys more imports; a **deterioration** means it buys less. Commodity exporters experience large swings when the prices of their exports move against the prices of their imports. The Prebisch–Singer thesis, advanced by [Raúl Prebisch](/view.html?p=notes/social/actor/private/persona/raul-prebisch.md) and [Hans Singer](/view.html?p=notes/social/actor/private/persona/sir-hans-wolfgang-singer.md), argues that the terms of trade of primary-commodity exporters tend to deteriorate relative to manufactures over the long run — a claim that remains contested.
 
 ## Limitations
 

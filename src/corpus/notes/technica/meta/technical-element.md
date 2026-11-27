@@ -6,7 +6,7 @@ tags: [note, meta, technical]
 
 > A **technical element** is anything that occupies a role in a purposeful transformation of reality: the reality being transformed; the operation that transforms, constructs, controls or maintains it; or anything that enables, constrains, regulates or evaluates that operation. The type is the root of the technica ontology, and every note in this corpus decomposes one of its instances.
 
-> This note is the element's own account — what the type covers, how an element is realized, how the space of elements changes, and how an element's existence is phased. The decomposition of particular elements stays with the notes that own them and with the [Technica Atlas](/view.html?p=notes/technica/atlas.html); this note states the frame those decompositions presuppose.
+> This note is the element's own account — what the type covers, which results it admits, how an element is realized, how the space of elements changes, and how its existence is phased. The decomposition of particular elements stays with the notes that own them and with the [Technica Atlas](/view.html?p=notes/technica/atlas.html); this note states the frame those decompositions presuppose.
 
 ## Formulation
 
@@ -24,52 +24,44 @@ That broadness is deliberate. It is what lets a bridge, a protocol, a tolerance,
 
 ### What is the recursive instance decomposition of this technical instance?
 
-> No table is given here, and that is a decision rather than an omission. A decomposition table rooted at `Technical Element` would either duplicate the entire forest or degenerate into a list of kinds; the corpus already carries the forest, built from the decomposition tables of the notes that own each instance.
+> No table is given here, and that is a decision rather than an omission. A decomposition table rooted at `Technical Element` would either duplicate the entire forest or degenerate into a list of kinds; the corpus already carries the forest, built from the decomposition tables of the notes that own each instance. The kinds themselves are mapped in §The fundamental results; what is not given here is a decomposition tree.
 
 Read the [Technica Atlas](/view.html?p=notes/technica/atlas.html) for the merged instance tree, the [Technical-Object Taxonomy](/view.html?p=notes/technica/technical-object-taxonomy.html) for the classification of objects, and [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) for the vocabulary in which the decomposition is stated.
 
+## The fundamental results
+
+> The **fundamental results** are the technical elements that can be stored and transmitted: the kinds of thing that can be detached from the situation that produced them, kept, and handed on. Their nature is *detachability* — an object in a warehouse, a method in a manual, a standard in a code, a technique in a protocol — each persists as itself when the situation that made it is gone. What cannot be so detached is a doing or an instrument of description, not a result.
+
+The test has two parts. **Storability**: the element persists outside the situation that produced it. **Transmissibility**: it can be handed to another agent or place without that situation. An element that passes both is a result; one that fails either is named below with its reason. The distinction matters because a corpus can carry only results: a note can decompose them, an index can name them, and another agent can take them up.
+
+| Result | What it is | How it is stored | How it is transmitted |
+| --- | --- | --- | --- |
+| **Technical object** | a material or virtual artifact, component or material | inventory, warehouse, repository | sale, delivery, download |
+| **Technical system** | organized objects and interfaces realizing a capability | installation and configuration record | plant, project, licence |
+| **Technical element set** | a collection — a library, a toolkit, a standard family | catalog | package |
+| **Method** | an ordered procedure with checks and a stopping rule | procedure document, standard operating procedure | instruction, training |
+| **Technique** | a reproducible way of operating — general, operative, constitutive | protocol, recipe | demonstration plus codified instructions; a tacit residue resists full transmission |
+| **Technical knowledge, principle, framework** | codified understanding of how to make, transform or evaluate | text, textbook, standard | teaching, publication |
+| **Standard, specification, blueprint, design** | a normative or design document | document, data | publication, licence, contract |
+| **Configuration, interface, architecture** | the arrangement of components and relations | design record | specification |
+
+Three exclusions name what the test refuses:
+
+| Excluded | Why it is not a result |
+| --- | --- |
+| **Practice** | a situated, repeatable pattern of work — reproduced by participation, not stored; it is the situation, not a detachable result |
+| **Activity, task, act** | doings that occur and end; only their records are storable, and the record is not the doing |
+| **Scaffold** | the guide's reference tables, the taxonomy, the atlas — instruments of description, not technical results (on site, the temporary support is a means, not an output) |
+
+A service is performed, not kept: it is a result delivered in the act, and what a corpus keeps is its specification.
+
+The typing rules are the guide's, not this note's: one primary type per tree; secondary readings as `readable as …` prose; a multi-typed result gets one root per reading; type segments are backticked and no type terminates a branch; leaves are instances. The [Technical-Object Taxonomy](/view.html?p=notes/technica/technical-object-taxonomy.html) classifies the objects, the [Technica Atlas](/view.html?p=notes/technica/atlas.html) decomposes the instances, and the [guide](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) licenses the links.
+
 ## Technical Element Production Activity Set
 
-> The **realization chain** is the sequence through which a technical possibility becomes a working element: conception, invention, research, design, development, production and deployment.
+> The **activity set**, the **realization chain** and the **transactions** that move an element between chain positions are owned by **[Technical Element Realization](/view.html?p=notes/technica/meta/technical-element-realization.md)**. This note keeps the element's frame — the type, the space and the life cycle — and points there for the process account.
 
-> Technical Element Production Activity Set.
-
-| Category | Activity | Description | Output | Activity Linkage | Case |
-|---|---|---|---|---|---|
-| **Problem Formulation** | Conception | Identifying and formulating a technical problem, need or opportunity. | Technical problem, concept or opportunity. | Initiates research or realization activities. | Identifying the need for a new semiconductor fabrication process. |
-| **Technical Research** | Basic Research | Investigating fundamental phenomena, principles and relationships relevant to technical domains. | Fundamental technical knowledge and discoveries. | Provides knowledge for exploratory and applied research. | Investigating electron transport in semiconductor materials. |
-| **Technical Research** | Exploratory Research | Investigating insufficiently understood technical phenomena, possibilities and problem spaces. | New hypotheses, discoveries and research directions. | Can initiate further basic or applied research. | Exploring alternative semiconductor materials. |
-| **Technical Research** | Applied Research | Investigating specific technical problems to establish practical solutions. | Technical knowledge, methods, inventions and potential solutions. | Provides results for design and engineering realization. | Investigating a new transistor architecture. |
-| **Technical Specification** | Design | Establishing the technical architecture, configuration, properties, interfaces and requirements of an element. | Technical designs and specifications. | Guides engineering development. | Designing a transistor architecture. |
-| **Engineering Realization** | Development | Engineering and constructing a functional realization while resolving implementation problems. | Functional prototype or preliminary technical instance. | Implements and refines the technical design. | Developing a transistor prototype. |
-| **Technical Examination** | Testing | Examining technical characteristics, behavior and performance under defined conditions. | Test results and performance evidence. | Informs development, modification and validation. | Measuring transistor switching performance. |
-| **Technical Qualification** | Verification | Establishing whether the realization conforms to its specified requirements. | Verification results. | Supports validation and production approval. | Verifying transistor dimensions against specifications. |
-| **Technical Qualification** | Validation | Establishing whether the realization satisfies its intended purpose and operational requirements. | Validation results and qualified realization. | Supports industrialization and deployment. | Validating transistor performance in its intended circuit. |
-| **Industrial Preparation** | Industrialization | Establishing production processes, infrastructure, equipment and capabilities for reproducible manufacturing. | Industrial production capability. | Prepares the realization for production. | Establishing semiconductor fabrication processes. |
-| **Technical Production** | Production | Manufacturing or constructing reproducible instances of a technical element. | Produced technical instances. | Supplies elements for deployment or integration. | Manufacturing semiconductor chips. |
-| **Operational Introduction** | Deployment | Introducing a technical element into its intended operational environment. | Operational technical element. | Connects production or realization with operational use. | Integrating chips into electronic devices. |
-| **Technical Modification** | Modification | Changing the configuration, properties or structure of an existing element. | Modified technical element. | Can initiate further testing and validation. | Modifying a turbine blade geometry. |
-| **Technical Adaptation** | Adaptation | Changing an element to accommodate different requirements or operating environments. | Adapted technical element. | Often involves redesign and development. | Adapting industrial machinery to a different production environment. |
-| **Technical Improvement** | Improvement | Enhancing the properties, performance, reliability or capabilities of an existing element. | Improved technical element. | Can result from research, testing or operational feedback. | Improving battery energy density. |
-| **Technical Integration** | Integration | Combining technical elements into a functioning larger configuration. | Integrated technical system. | Depends on compatible component designs and interfaces. | Integrating sensors, controllers and actuators into an automation system. |
-| **Technical Maintenance** | Maintenance | Preserving or restoring the required condition and operational capabilities of an element. | Maintained or restored technical element. | Recurrent throughout operational existence. | Maintaining industrial machinery. |
-
-### The chain's transactions
-
-Between positions in the chain, elements move. These are the transactions, and they are defined separately because each fails differently:
-
-| Transaction | What moves | Its characteristic difficulty |
-| --- | --- | --- |
-| **Development** | A design becomes a working instance. | Iteration without a stopping rule. |
-| **Transfer** | An element, or the capability to make it, crosses a boundary. | The artifact arrives and the capability does not. |
-| **Commercialization** | A development becomes a product. | The market test rewrites the design after it is frozen. |
-| **Industrialization** | Production becomes industrial-scale. | Scaling changes the element's own tolerances and processes. |
-| **Diffusion** | An element spreads through a population. | Spread without absorption: use without capability. |
-| **Adoption** | One organization takes the element on. | The dependencies and maintenance are taken on too. |
-| **Integration** | The element meets an existing architecture. | Interface, envelope and failure-containment mismatches. |
-| **Absorption** | The capability to understand and develop the element. | The knowledge was never transferred with the artifact. |
-
-The distinction between [technology transfer](/glossarium/?t=technology-transfer) and [technical element transfer](/glossarium/?t=technical-element-transfer) is the distinction between the institutional relation and the thing that moves. Both are needed: a policy can organize the relation and still fail to move the capability.
+> The chain is a process concept: it is not the decomposition's relation path, and it is not the [life cycle](#sec-the-life-cycle), which records states rather than activities.
 
 ## The space of elements and its evolution
 
@@ -86,43 +78,88 @@ The population view matters because it explains what a biography cannot: why a f
 
 ## The life cycle
 
-> The **Technical Element Life Cycle** is the sequence of developmental states and transitions through which a technical element passes during its existence, from emergence to discontinuation.
+> The **Technical Element Life Cycle** is the trajectory of a technical element through its existence: the states it occupies and the transitions between them, from emergence to discontinuation. For a result it has two segments — **realization**, which brings it into being, and **circulation**, through which it outlives the situation that produced it.
 
-The phases below are **analytical**, not universal or strictly sequential stages. An element may skip commerce, loop back from operation to design, or persist indefinitely in a niche long after its replacement exists.
+The cycle is not the [realization chain](/view.html?p=notes/technica/meta/technical-element-realization.md). The chain is the entry: the ordered subset of activities that takes a possibility to a working element. The cycle is the whole existence, including what happens after the work is done. Nor is it the [space of elements](#sec-the-space-of-elements-and-its-evolution): the space is the population and its variety, the cycle is one member's trajectory.
 
-| Phase | What happens |
-| --- | --- |
-| 1. **Conception** | Initial identification of a possibility, need or technical problem. |
-| 2. **Invention** | Initial formulation of a new technical principle, method or arrangement. |
-| 3. **Research** | Investigation of the knowledge and mechanisms necessary for its realization. |
-| 4. **Design** | Specification of its structure, properties and operational characteristics. |
-| 5. **Development** | Construction and refinement of its technical realization. |
-| 6. **Production** | Materialization or reproduction. |
-| 7. **Deployment** | Introduction into an operational environment. |
-| 8. **Operation** | Execution of its intended functions. |
-| 9. **Maintenance** | Preservation or restoration of its operational condition. |
-| 10. **Modification** | Alteration of its configuration, properties or capabilities. |
-| 11. **Obsolescence** | Loss of relevance or adequacy. |
-| 12. **Discontinuation** | Termination of its production, operation or institutional support. |
+### The circulation
 
-A phase is what an account of the work narrates. A **state** is what a decomposition, a record or a measurement can observe, and the two are defined separately for that reason:
+The entry segment — emergence, development, maturation — is the chain's, and this note does not restate it. What the production-centric accounts leave out is **circulation**: the result becomes detachable, is kept, and is handed on. The same shape serves the material and the codified result, through different media:
 
-| State | What it marks |
-| --- | --- |
-| **Emergence** | A new configuration is recognized as a distinct possibility. |
-| **Development** | The element acquires its constitution and capabilities. |
-| **Maturation** | A relatively stable configuration, with its dominant design settled. |
-| **Deployment** | The element is in an operational environment. |
-| **Persistence** | The element continues across time, through maintenance and support. |
-| **Replacement** | Another element occupies the role. |
-| **Discontinuation** | Production, operation or institutional support ends. |
+| Moment | Material result | Codified result | What it marks |
+| --- | --- | --- | --- |
+| **Making** | production | codification | the result becomes detachable from the situation that produced it |
+| **Keeping** | storage | archive | it persists without being used |
+| **Handing on** | delivery | transmission | it crosses a boundary — sale, licence, teaching, publication |
+| **Taking up** | installation | adoption | it operates in a new situation |
+| **Sustaining** | maintenance | support and revision | it persists through time |
+| **Retiring** | decommissioning | withdrawal | it leaves the role |
 
-Two warnings belong with the concept. The cycle is not a law of nature: a craft element can persist for centuries without a design phase in the modern sense, and a software element can be modified continuously without ever re-entering production. And the cycle is not a verdict: discontinuation is a normal terminal state, reached by withdrawal, phase-out, retirement or decommissioning, and each route leaves a different residual — users, a maintenance burden, waste, or a capability that no longer exists anywhere.
+The two media fail differently. A technique transmitted by demonstration loses its tacit residue; a standard transmitted by publication loses the practice that made it work. Circulation is also where a result can be copied without being understood — the difference between [technology transfer](/glossarium/?t=technology-transfer) and [technical element transfer](/glossarium/?t=technical-element-transfer), and between diffusion and absorption.
+
+### States and transitions
+
+A **state** is what a record, a decomposition or a measurement can mark; a **phase** is a narrative grouping of states. The canonical states are:
+
+| State | Entry condition | Observable evidence | Normal exits |
+| --- | --- | --- | --- |
+| **Emergence** | a configuration is recognized as a distinct possibility | a concept, a patent, a first sketch | development; abandonment |
+| **Development** | work begins to make the possibility real | prototypes, test results, design iterations | development (loop); maturation; abandonment |
+| **Maturation** | a dominant configuration settles | design freeze, a stable specification | circulation; development (redesign) |
+| **Circulation** | the result exists as a detachable thing — codified or produced — and is kept or handed on | manuals, archives, inventories, deliveries | operation; decline; loss |
+| **Operation** | the element is in use | output, uptime, service records | persistence; decline; development (modification) |
+| **Persistence** | the element continues through maintenance and support | maintenance logs, spare-part supply, support contracts | operation; decline |
+| **Decline** | the element loses viability relative to alternatives | falling use, unavailable support, a successor in place | replacement; discontinuation |
+| **Replacement** | a successor occupies the role | migration records, decommissioning plans | discontinuation |
+| **Discontinuation** | production, operation or support ends | withdrawal notice, phase-out, site closure | terminal |
+
+The transitions that matter most are the ones that leave the sequence:
+
+| Transition | Trigger | Example |
+| --- | --- | --- |
+| Development → Development | modification or iteration | a prototype revised after tests |
+| Maturation → Development | redesign | a platform reopened for a new requirement |
+| Circulation → Development | adaptation by a recipient | a licensed process re-engineered locally |
+| Circulation → Operation | adoption or installation | a purchased machine enters service |
+| Operation → Development | modification | a field fix changes the design |
+| Operation → Persistence | a support regime is established | a maintenance contract signed |
+| Persistence → Operation | re-adoption after dormancy | a legacy system revived |
+| Persistence → Decline | a successor appears, or support is withdrawn | spares stop being made |
+| Decline → Replacement | migration | users move to the successor |
+| Decline → Discontinuation | withdrawal or phase-out | the product line is retired |
+| Replacement → Discontinuation | decommissioning | the old installation is dismantled |
+| Development → none | abandonment | a project is cancelled |
+
+### Terminal routes
+
+Discontinuation is a normal terminal state, not a failure. Each route ends something different and leaves a different residual:
+
+| Route | What ends | Residual |
+| --- | --- | --- |
+| **Withdrawal** | support and supply, while the element remains in use | stranded users, an unsupported installed base |
+| **Phase-out** | production, with a migration path | a declining stock, a replacement schedule |
+| **Retirement** | operation, at the end of a service life | decommissioned assets, waste, records |
+| **Decommissioning** | the installation itself | a site to restore, a capability that no longer exists |
+
+### Drivers and warnings
+
+The timing is not internal to the element. A **dominant design** stabilizes maturation; an **S-curve** of performance against effort bends development and marks the approach of a limit; **diffusion** and **adoption** set the pace of circulation; **lock-in** and path dependence can keep a worse element in operation after a better one exists; and the **support regime** — spare parts, skills, standards — decides how long persistence lasts.
+
+Two warnings belong with the concept. The cycle is not a law of nature: a craft element can persist for centuries without a design phase in the modern sense, and a software element can be modified continuously without ever re-entering production. And the cycle is not a verdict: discontinuation is reached by withdrawal, phase-out, retirement or decommissioning, and each route leaves a different residual.
+
+## QA
+
+### Which are the set of technical element realization paths?
+
+> A technical element is realized through a **set** of activities, not through a single act. The activities, the **realization chain** that orders the subset which takes a possibility to a working element, and the **transactions** that move an element between chain positions — development, transfer, commercialization, industrialization, diffusion, adoption, integration, absorption — are set out in [Technical Element Realization](/view.html?p=notes/technica/meta/technical-element-realization.md).
+
+> The chain and the set are not the same thing: the set is the vocabulary of activities, including post-realization ones such as modification, adaptation, improvement, integration and maintenance; the chain is the ordered subset that realizes an element; the [life cycle](#sec-the-life-cycle) is the trajectory of states the element passes through.
 
 ## References
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the schema, the licensed link forms and the decomposition contract
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) — the corpus vocabulary, by domain
+- [Technical Element Realization](/view.html?p=notes/technica/meta/technical-element-realization.md) — the activity set, the realization chain and its transactions
 - [Technica Atlas](/view.html?p=notes/technica/atlas.html) — the merged instance tree of the corpus
 - [Technical-Object Taxonomy](/view.html?p=notes/technica/technical-object-taxonomy.html) — the classification of technical objects
 - [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) — the social reading of the same mechanism

@@ -36,6 +36,7 @@ tags: [note, production]
 
 ## References
 
+- [Espinas, G. & Pirenne, H. (eds) (1920). *Recueil de documents relatifs à l'histoire de l'industrie drapière en Flandre*, vol. 2, pt. 2](/view.html?p=documents/books/espinas-pirenne-1920-recueil-documents-industrie-drapiere-flandre.md) — the documentary base of the medieval Flemish drapery.
 - Baltic Fashion. (2013). Baltic Sea Region Mapping of Local Production and Scenario
 Analysis in Textile, Clothing and Leather Sector (Tcl). Available:
 [http://www.balticfashion.eu//lib/files/BF_1091971089.pdf](http://www.balticfashion.eu//lib/files/BF_1091971089.pdf) [Accessed 10 April 2018]

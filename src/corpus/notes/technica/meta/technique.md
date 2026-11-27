@@ -76,7 +76,7 @@ The vocabulary of technique is defined in the Glossarium. This note lists the te
 ## References
 
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) — the reflexive scope and the vocabulary of technique
-- [Meta Technical Element](/view.html?p=notes/technica/meta/technical-element.md) — the element, its realization chain and life cycle
+- [Meta Technical Element](/view.html?p=notes/technica/meta/technical-element.md) — the element, its [realization paths](/view.html?p=notes/technica/meta/technical-element-realization.md) and life cycle
 - [Technique Space](/view.html?p=notes/nature/technique-space.md) — the natural-element reading of the technique landscape
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md)
 - [Technē](/glossarium/?t=techne) — the knowledge dimension of technique

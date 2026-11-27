@@ -36,6 +36,7 @@ tags: [note, social]
 
 | Element | Type | Description |
 | --- | --- | --- |
+| Steel Manufacturing | State enterprise | Company Name: **Real Fábrica de Ferro São João de Ipanema**; Founded: 1810; Defunct: 1895 (site to the War Ministry); Key Products/Services: Pig iron, castings, tools, sugar- and coffee-mill machinery; Note: the first integrated ironworks in Brazil — [case study](/view.html?p=notes/social/collective/governance/writing/case/case-study-real-fabrica-de-ferro-sao-joao-de-ipanema.md). |
 | Steel Manufacturing | Firm | Company Name: **Gerdau**; Founded: 1901; Key Products/Services: Steel products, long steel; Leader: Gustavo Werneck |
 | Energy | Firm | Company Name: **CPFL Energia**; Founded: 1912; Key Products/Services: Electricity distribution, renewable energy; Leader: Gustavo Estrella |
 | Pulp and Paper | Firm | Company Name: **Suzano**; Founded: 1924; Key Products/Services: Pulp, paper products, renewable materials; Leader: Walter Schalka |

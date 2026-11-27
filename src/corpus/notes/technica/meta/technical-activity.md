@@ -196,6 +196,10 @@ Readable secondarily as a `Technical Element` in Technique Space (the technique 
 
 > ...
 
+### Which are the set of technical element realization paths?
+
+> The activities, the chain that orders them and the transactions between chain positions are set out in [Technical Element Production Activity Set](/view.html?p=notes/technica/meta/technical-element-realization.md).
+
 ## References
 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

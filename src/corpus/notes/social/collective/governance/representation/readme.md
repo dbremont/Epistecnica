@@ -14,6 +14,7 @@ Representation is not execution, and it is not a domain. Its notes live here; ex
 
 - [Representation](/view.html?p=notes/social/relation/representation.md) — the concept.
 - [Representation System](/view.html?p=notes/social/collective/governance/representation/system/system.md) — the design space of selection, apportionment, level and accountability.
+- [Electoral System](/view.html?p=notes/social/collective/governance/representation/system/electoral-system.md) — the rules that translate votes into seats: districts, ballots, formulas, thresholds and tiers.
 - [Representative](/view.html?p=notes/social/collective/governance/actor/representative.md) — the figures of the representative, from delegate and trustee to the 2021 career politician.
 - [City-Based Representation](/view.html?p=notes/social/collective/governance/representation/system/city-based-representation.md) — the city as the fundamental unit; indirect selection and its downsides.
 

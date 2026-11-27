@@ -129,7 +129,7 @@ The field that studies technique itself — its practitioners, its systematizers
 
 | Term | Definition |
 | --- | --- |
-| **[Technical Element Realization Chain](/glossarium/?t=technical-element-realization-chain)** | The sequence through which a technical possibility becomes a working element — conception, invention, research, design, development, production and deployment. |
+| **[Technical Element Realization Chain](/glossarium/?t=technical-element-realization-chain)** | The sequence through which a technical possibility becomes a working element — conception, invention, research, design, development, production and deployment. See [the activity set and chain](/view.html?p=notes/technica/meta/technical-element-realization.md). |
 | **[Technical Element Space Evolution](/glossarium/?t=technical-element-space-evolution)** | The change over time of the set of technical elements available in a domain, and of the relations that make that set a space rather than a list. |
 | **[Technical Element Life Cycle](/glossarium/?t=technical-element-life-cycle)** | The sequence of developmental states and transitions through which an element passes, from emergence to discontinuation — analytical phases, not universal or strictly sequential stages. |
 | **[Technical Genesis](/glossarium/?t=technical-genesis)** | The process through which a technical possibility originates and becomes an identifiable technical element. |
@@ -390,6 +390,7 @@ The field that studies technique itself — its practitioners, its systematizers
 - [Philosophy of technology — Wikipedia](https://en.wikipedia.org/wiki/Philosophy_of_technology)
 - [Technique](/view.html?p=notes/technica/meta/technique.md) — the technica concept note
 - [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md) — the activity kind and its social reading
+- [Technical Element Realization](/view.html?p=notes/technica/meta/technical-element-realization.md) — the activity set, the realization chain and its transactions
 - [Epistemica](/view.html?p=notes/epistemica/meta/theory/epistemology.md) — the epistemic scope the mirror belongs to
 - [Technology — Wikipedia](https://en.wikipedia.org/wiki/Technology)
 - [Technolog Catalog](https://www.bremontix.xyz/lab/pro/Catalog/Technology/)
