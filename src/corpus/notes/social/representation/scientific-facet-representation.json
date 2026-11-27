@@ -12203,6 +12203,34 @@
    "facets": [
     "scientific"
    ]
+  },
+  {
+   "id": "carolingian-empire",
+   "name": "Carolingian Empire",
+   "country": "FR",
+   "note": "notes/social/collective/polity/instance/fra/carolingian-empire.md",
+   "profile": {
+    "type": "empire",
+    "country": "Francia",
+    "ownership": "public",
+    "legal-form": "monarchy",
+    "role": "polity and patron",
+    "mandate": "Carolingian Empire."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Context actors",
+   "kind": "empire",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 751,
+     "to": 843
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   }
  ],
  "facets": [
@@ -16705,7 +16733,8 @@
     "institut-d-optique",
     "fondation-curie",
     "institut-henri-poincare",
-    "ihes"
+    "ihes",
+    "carolingian-empire"
    ],
    "note": "",
    "profile": {

@@ -37880,6 +37880,34 @@
    "facets": [
     "technical"
    ]
+  },
+  {
+   "id": "carolingian-empire",
+   "name": "Carolingian Empire",
+   "country": "FR",
+   "note": "notes/social/collective/polity/instance/fra/carolingian-empire.md",
+   "profile": {
+    "type": "empire",
+    "country": "Francia",
+    "ownership": "public",
+    "legal-form": "monarchy",
+    "role": "polity and patron",
+    "mandate": "Carolingian Empire."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Context actors",
+   "kind": "empire",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 751,
+     "to": 843
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   }
  ],
  "facets": [
@@ -48603,7 +48631,8 @@
     "edf",
     "safran",
     "dassault-aviation",
-    "dassault-systemes"
+    "dassault-systemes",
+    "carolingian-empire"
    ],
    "note": "",
    "profile": {
@@ -48905,15 +48934,37 @@
    },
    "periods": [
     {
-     "id": "481-987",
-     "label": "481–987",
+     "id": "481-750",
+     "label": "481–750",
      "from": 481,
-     "to": 987,
-     "title": "Merovingian and Carolingian Workshops",
-     "tagline": "Monastic estates, scriptoria and the first machine books",
-     "approach": "The Frankish kingdoms ran on estates, monasteries and courts. Building in stone and timber, milling, ironworking, salt and glass were the technical base; the monastery was the institution that kept the texts and the workshops together. There was no research system, and no statistics before the ninth century at the earliest.",
+     "to": 750,
+     "title": "Merovingian Gaul",
+     "tagline": "Estates, monasteries and the first scriptoria",
+     "approach": "The Frankish kingdoms after Clovis ran on estates, monasteries and courts. Building in stone and timber, milling, ironworking, salt and glass were the technical base; the monastery was the institution that kept the texts and the workshops together. There was no research system, and no statistics before the ninth century at the earliest.",
      "sourceNote": "Dates and populations are approximate; no institutional record survives for most workshops.",
      "eraLabel": "Merovingian"
+    },
+    {
+     "id": "751-843",
+     "label": "751–843",
+     "from": 751,
+     "to": 843,
+     "title": "The Carolingian Empire and the Carolingian Renaissance",
+     "tagline": "The palace school, Caroline minuscule and the reform of the church",
+     "approach": "Pepin's coronation (751) and Charlemagne's imperial title (800) gave the Franks a court with a programme: the palace school at Aachen, Alcuin's curriculum of the seven liberal arts, the Admonitio generalis of 789 ordering schools in every monastery and cathedral, the standardisation of Latin, the creation of Caroline minuscule and the systematic copying of classical and patristic texts. The reform of learning was a reform of the church, and the church was the administration that carried it.",
+     "sourceNote": "Institutional dates are firm; the number of schools and manuscripts is estimated from surviving catalogues.",
+     "eraLabel": "Carolingian"
+    },
+    {
+     "id": "844-987",
+     "label": "844–987",
+     "from": 844,
+     "to": 987,
+     "title": "Late Carolingian and the Approach of the Capetians",
+     "tagline": "Partition, principalities and the monastic reform",
+     "approach": "The treaty of Verdun (843) divided the empire into three kingdoms and the imperial title lost its substance. In West Francia central power weakened as the counties became hereditary principalities; learning survived in the monasteries, and the reform of Cluny (910) became the model of a monastic revival that carried the schools through the collapse of the Carolingian order. The Capetians took the throne in 987.",
+     "sourceNote": "The period is conventionally dated from Verdun to the Capetian accession; internal chronology is contested.",
+     "eraLabel": "Late Carolingian"
     },
     {
      "id": "988-1200",
@@ -54784,6 +54835,101 @@
    "sources": [
     "src-fr-men"
    ]
+  },
+  {
+   "id": "fr-palace-school-782",
+   "country": "FR",
+   "year": 782,
+   "displayYear": "782",
+   "title": "Palace school at Aachen",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "Alcuin's school at the Carolingian court, the centre of the reform of learning.",
+   "showInTimeline": true,
+   "from": 782,
+   "to": 782,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-admonitio-789",
+   "country": "FR",
+   "year": 789,
+   "displayYear": "789",
+   "title": "Admonitio generalis",
+   "category": "standards",
+   "kind": "rule",
+   "facets": [
+    "joint"
+   ],
+   "note": "The 789 capitulary ordering schools in every monastery and cathedral and a corrected liturgy.",
+   "showInTimeline": true,
+   "from": 789,
+   "to": 789,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-caroline-minuscule-800",
+   "country": "FR",
+   "year": 800,
+   "displayYear": "800",
+   "title": "Caroline minuscule",
+   "category": "standards",
+   "kind": "standard",
+   "facets": [
+    "technical"
+   ],
+   "note": "The reformed script of the Corbie and Tours scriptoria, ancestor of the modern lower-case alphabet.",
+   "showInTimeline": true,
+   "from": 800,
+   "to": 800,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-palatine-chapel-805",
+   "country": "FR",
+   "year": 805,
+   "displayYear": "805",
+   "title": "Palatine Chapel, Aachen",
+   "category": "infrastructure",
+   "kind": "facility",
+   "facets": [
+    "technical"
+   ],
+   "note": "Charlemagne's chapel, built with imported columns and Byzantine models.",
+   "showInTimeline": true,
+   "from": 805,
+   "to": 805,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-cluny-910",
+   "country": "FR",
+   "year": 910,
+   "displayYear": "910",
+   "title": "Cluny",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "The monastic reform that carried the schools through the collapse of Carolingian order.",
+   "showInTimeline": true,
+   "from": 910,
+   "to": 910,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
   }
  ],
  "institutes": [
@@ -59567,6 +59713,42 @@
    "status": "ended",
    "sources": [
     "src-fr-men"
+   ]
+  },
+  {
+   "id": "act-fr-carolingian-learning",
+   "country": "FR",
+   "label": "Carolingian Reform of Learning",
+   "polity": "Carolingian Empire",
+   "from": 782,
+   "to": 814,
+   "facets": [
+    "joint"
+   ],
+   "guidance": [
+    {
+     "type": "doctrine",
+     "note": "social/dynamic/action/guidance/doctrine.md",
+     "label": "Reform of the church and of letters"
+    }
+   ],
+   "organization": {
+    "type": "program",
+    "note": "social/dynamic/action/organization/program.md",
+    "label": "Palace and monastic schools"
+   },
+   "operatedBy": [
+    "carolingian-empire"
+   ],
+   "instruments": [
+    "school",
+    "scriptorium",
+    "capitulary"
+   ],
+   "description": "Alcuin's programme at the palace school, the Admonitio generalis of 789 and the monastic and cathedral schools: a court-directed reform of learning carried by the church.",
+   "status": "ended",
+   "sources": [
+    "src-cambridge-history-france"
    ]
   }
  ],
