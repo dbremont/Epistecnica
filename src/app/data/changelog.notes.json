@@ -160150,6 +160150,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New firm note on VinFast: the 2017 founding and Cat Hai plant, the licensed combustion platforms and the 2021-22 electric pivot, the make/buy table (platform, battery, motor, software, retail), the localisation caveat, the capacity bet ahead of demand, the overseas plant, and the assessment that it is an integrator at adaptation on the capability ladder."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add how the group built the capacity: six mechanisms (licensed platform, Cat Hai plant, VinES, ecosystem demand, SPAC, overseas plant) with what each bought and cost, and the conclusion that they build installed capacity but not generation capability."
    }
   ]
  },
@@ -160160,6 +160165,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "Fill the stub as a conglomerate note: the 1993 Technocom origin in Ukraine and the 2012 merger, the ecosystem table (Vinhomes, Vincom, Vinpearl, VinFast, VinES, VinAI, VinBigData, VinBrain, Vinschool, Vinmec, VinUniversity), the property-funds-industry financial logic, the technology units, and the assessment of the group as an industrial-policy substitute with uneven realization capacity."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add the capacity-building mechanisms: eight mechanisms (capital recycling, listing the units, vertical integration, technology licensing, anchor demand, talent pipeline, land and sites, state alignment) with what each builds and its risk, and the finding that they buy installed capacity and integration but not generation capability."
    }
   ]
  }

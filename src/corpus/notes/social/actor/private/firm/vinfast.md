@@ -43,6 +43,21 @@ The localisation ratio is the number to watch, and it is the number most often r
 - **The usage** — the plant runs below its design capacity; the gap is the cost of entering an industry whose minimum efficient scale is far above Vietnam's domestic demand.
 - **The capacity trajectory** — announced capacity has consistently run ahead of installed and actual output; the overseas plant adds announced capacity before the home plant is full.
 
+## How the group built the capacity
+
+> VinFast is not a startup that grew a plant; it is a unit of a conglomerate that bought, built and borrowed the capacity. Six mechanisms did the work.
+
+| Mechanism | What it bought | What it cost |
+| --- | --- | --- |
+| **Licensed platform** | A car to sell from 2019: BMW-derived Lux, Opel-derived Fadil | no platform capability; the generating step stayed with the licensor |
+| **Cat Hai plant** | Installed capacity: press, body, paint, assembly, battery pack | a fixed cost installed before the market existed |
+| **VinES** | Vertical integration into the battery, the vehicle's costliest component | a subscale battery unit dependent on a joint-venture partner for cells |
+| **Ecosystem demand** | First volume: VinBus, Vinschool, Vinmec, Vinpearl, Vinhomes charging and Vincom showrooms | demand that proves the group, not the market |
+| **SPAC listing** | A war chest and a US currency for the North Carolina bet | disclosure, volatility, and a valuation that tracks the losses |
+| **Overseas plant** | The next capacity bet, announced in 2022 | announced capacity again ahead of the built and the used |
+
+> The mechanisms build **installed capacity and integration capability**; they do not build **generation capability**. VinFast can take a licensed architecture, adapt it, tool it, build it and sell it — and cannot yet design the platform or the cell it depends on. That is the [guide's](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) §3 verdict, and it is a verdict about the group, not only the carmaker.
+
 ## The strategy
 
 > Build the plant, buy the technology, integrate it at home, and use the group's other units — VinAI, VinBigData, VinES, the Vincom retail network — as the surrounding ecosystem.

@@ -43,6 +43,23 @@ qa:
 - **The capital structure is the strategy.** The industrial bets are financed by equity, land and debt raised on the property side — which is why a property downturn is an industrial risk.
 - **The listing of the units** (Vinhomes, Vincom Retail, VinFast on Nasdaq) is how the group recycles capital back into the next bet.
 
+## The capacity-building mechanisms
+
+> How the group builds capacity is more instructive than what it owns. Eight mechanisms recur across the units, and each one buys a different kind of capacity — and a different kind of risk.
+
+| Mechanism | What it builds | Evidence | Risk |
+| --- | --- | --- | --- |
+| **Capital recycling from property** | Industrial capex at a speed no startup could match | Vinhomes and Vincom cash funds VinFast and VinES | a property downturn becomes an industrial solvency risk |
+| **Listing the units** | A war chest and a valuation currency | Vinhomes and Vincom Retail listed; VinFast on Nasdaq (2023) | disclosure, volatility and minority shareholders in the loss-making unit |
+| **Vertical integration** | The components that carry the margin | VinES (cells and packs), VinAI (software), VinBigData (data), VinBrain | subscale units that must sell outside the group to survive |
+| **Technology acquisition and licensing** | A product without the design capability | BMW and Opel platforms, Magna engineering, Pininfarina styling, the Gotion cell joint venture | dependency: the firm never owns the generating step |
+| **Anchor demand inside the ecosystem** | Volume to fill the plant | VinBus fleets, Vinschool and Vinmec vehicles, Vinpearl and Vinhomes charging, Vincom showrooms | captive demand masks whether a market exists |
+| **Talent pipeline** | Absorptive capacity | VinUniversity, Vinschool, VinAI scholarships and diaspora recruitment | a decade before it pays; the plant needs people now |
+| **Land and industrial sites** | Installed capacity | Cat Hai, the Vinhomes industrial parks, state land and tax incentives | fixed cost installed ahead of demand |
+| **State alignment** | Legitimacy and cost advantage | “made in Vietnam”, the EV policy, localisation incentives | dependence on a policy that can change |
+
+> The pattern is consistent: the mechanisms buy **installed capacity and integration capability** quickly — a plant, a product, a distribution network, a battery pack — and they do not buy **generation capability**: the platform design, the cell chemistry and the process technology remain licensed or bought. That asymmetry is what the [guide's four questions](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) expose.
+
 ## The technology units
 
 - **VinAI** — a research lab with publications, not only a product team: the group's claim to realization capacity rather than assembly.
