@@ -159745,6 +159745,11 @@
     "date": "2026-11-27",
     "kind": "move",
     "summary": "Move from nature/thermodynamic-system.md and rewrite as a technica element: the thermodynamic system is a Machine, not a natural element. Typed Machine, with the boundary and ports as Technical Interface, the components as Constitutive Technical Object, the machine kinds by direction of energy flow (heat engine, refrigerator, heat pump), and the cycles as Operative Technique; plus the epistemic readings of the six branches that previously had stub discipline notes."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add A history of the machine: the seven-row lineage from Hero's aeolipile to Watt's separate condenser, read through the mechanism column, with the continuation to Trevithick, Parsons, Brayton, Otto, Diesel, Carrier and the 1929 heat pump; cite Ewing's The Steam-Engine and Other Heat-Engines."
    }
   ]
  }

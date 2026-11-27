@@ -12,6 +12,22 @@ qa:
 
 > The boundary is the design decision. What is put inside it (the fluid, the turbine, the boiler) and what is left outside (the furnace, the river, the room) decides which efficiency the machine can claim and which losses belong to whom. Thermodynamics supplies the accounting rule; the engineer supplies the boundary.
 
+## A history of the machine
+
+| Date | Inventor / engineer | Machine | Mechanism | Productive application |
+| --- | --- | --- | --- | --- |
+| c. 1st century AD | Hero of Alexandria | Aeolipile | Steam reaction turbine | Demonstration of rotary motion |
+| 1551 | Taqi al-Din | Steam jack | Steam-powered rotation | Mechanical demonstration |
+| 1606 | Jerónimo de Ayanz | Steam-powered pumping devices | Steam pressure and vacuum | Mine drainage |
+| 1690 | Denis Papin | Piston-and-cylinder experiment | Steam pressure and condensation | Demonstration of mechanical lifting |
+| 1698 | Thomas Savery | Fire engine | Steam pressure and condensation | Mine-water pumping |
+| 1712 | Thomas Newcomen | Atmospheric engine | Atmospheric pressure acting on a piston | Industrial mine drainage |
+| 1769 | James Watt | Improved steam engine | Separate condenser and improved steam cycle | Industrial mechanical power |
+
+> The `Mechanism` column is the real history. The reaction machine of Hero and the rotating jack of Taqi al-Din demonstrate that steam can turn a shaft; Savery and Papin put pressure and condensation to work, one lifting water by suction and the other lifting a piston; Newcomen lets the atmosphere do the pushing against a vacuum; Watt condenses outside the cylinder, so the cylinder stays hot and the machine stops paying to reheat itself every stroke. Each mechanism change is what makes the next `Productive application` possible — mine drainage in Cornwall until Watt makes power general.
+
+> The line continues past the table, and the decomposition below already carries its results. Trevithick's high-pressure engine (1801) takes steam to transport; Parsons' steam turbine (1884) turns it into electricity; Brayton (1872) and the gas turbine put combustion in a stream of air, and Otto (1876) and Diesel (1893) put it inside the cylinder; Carrier (1902) reverses the machine into refrigeration, and von Platen and Munters (1929) read the same cycle as a heat pump. Demonstration, drainage, power, transport, electricity, heat and cold: one schema, six applications.
+
 ## Formulation
 
 ### What technical element type does this technical instance belong to?
@@ -88,5 +104,6 @@ The measured quantities — thermal efficiency, coefficient of performance, the 
 - [Shannon Entropy](/view.html?p=notes/epistemica/observational/information/shannon-entropy.md) · [Principle of Maximum Entropy](/view.html?p=notes/epistemica/observational/probability/principle-of-maximum-entropy.md) — the information-theoretic reading
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the technica schema this note follows
 - [Thermodynamic system](https://en.wikipedia.org/wiki/Thermodynamic_system) · [Heat engine](https://en.wikipedia.org/wiki/Heat_engine)
+- Ewing, J. A. *The Steam-Engine and Other Heat-Engines* (4th ed., revised and enlarged). Cambridge University Press. [Excerpt](https://assets.cambridge.org/97811076/15632/excerpt/9781107615632_excerpt.pdf) — the historical account the lineage follows.
 - Moran, M. J., & Shapiro, H. N. *Fundamentals of Engineering Thermodynamics*. Wiley.
 - Callen, H. B. *Thermodynamics and an Introduction to Thermostatistics* (2nd ed.). Wiley.
