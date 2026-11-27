@@ -159982,5 +159982,115 @@
     "summary": "Receive the three credit instruments misfiled under education: the Credit Guarantee System, the SME Credit Information System and the Agricultural Credit and Insurance System."
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-nova-industria-brasil.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "Rewrite the stub as a case study: the 22 January 2024 launch and the CNDI, the six missions with their targets, the governance chain (CNDI, MDIC, sectoral ministries, financing agencies), the R$300bn Plano Mais Produção through BNDES, Finep and Embrapii, the instrument mix, the critique kept as the note's own argument (too many projects, unrealistic targets, no institutional design, not multidimensional, no transparency, mission-oriented frame as the wrong organising principle), and an assessment that the financing is the plan's real content while the missions are promises."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/ministry-of-development-industry-trade-and-services.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on the MDIC: the 2023 recreation from the Ministry of Economy, the portfolio (industry, trade, services, INPI, Inmetro, Camex), and its role as executive secretariat of the CNDI and coordinator of the Nova Indústria Brasil missions."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/national-council-for-industrial-development.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on the CNDI: the 2023 recreation, the vice-presidential chair, the membership and the MDIC secretariat, and the council that adopts missions it cannot deliver."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/finance/financiadora-de-estudos-e-projetos-finep.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on Finep: the 1967 agency, the grant-plus-credit model, the FNDCT and the role as one of the three financing arms of the industrial plan."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/brazilian-agency-for-industrial-development-abdi.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on ABDI: the 2004 agency without a financing instrument, its diagnostics and observatories, and its influence out of proportion to its budget."
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/ideational/mission-oriented-innovation-policy.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New concept note: the mission-oriented framework (Mazzucato, the EU missions), its four claims, the four critiques, and the Nova Indústria Brasil case as the worked test."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/bioeconomy.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New sector note: feedstock, processes, outputs and the policy claim; Brazil as the strongest case."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/transport-industry.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New sector note: road, rail, maritime, aerospace and the systems layer, and why the sector is the hardest to reposition."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/biofertiliser.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New sector note: inoculants, mechanism, advantage and the specificity limit; the strategic substitute for imported fertiliser."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/precision-agriculture.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New sector note: positioning, sensing, decision and actuation, and the uneven economics of adoption."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/cosmetics-industry.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New sector note: formulation, regulation, supply chain and the biodiversity input; the low-capital entry sector."
+   }
+  ]
  }
 ]
