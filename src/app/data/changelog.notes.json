@@ -159772,5 +159772,25 @@
     "summary": "New persona note on Taqi ad-Din: profile (Damascus 1526 - Constantinople 1585, chief astronomer from 1571, ninety-plus books), the Dār al-Raṣad al-Jadīd observatory (Tophane 1577-1580, sixteen staff, armillary sphere, mechanical clocks, the comet of 1577, the Sidrat al-muntahā and its precision figures), the 1551 steam jack and why it is a demonstration rather than an engine, the optics, clock and mathematics work, and the assessment of the observatory as an instrument workshop and of the demonstration/machine line."
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/fra/laboratoire-de-l-arsenal.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on Lavoisier's Arsenal laboratory (1775-1792): the laboratory inside the Régie des poudres, its staff and instruments, the oxygen theory, the conservation of mass, the 1787 nomenclature and the 1789 Traité, and the reading of the pre-institutional laboratory and the instrument as the argument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/fra/institut-du-radium.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New actor note on the Institut du Radium (1909): the Carnegie endowment, the Curie and Pasteur sections, the radium standard, the dosimetry that built radium therapy, the Nobel lineage, and the reading of the building as instrument and the foundation as the form that routed around the university."
+   }
+  ]
  }
 ]

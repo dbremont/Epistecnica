@@ -11811,6 +11811,398 @@
    "facets": [
     "technical"
    ]
+  },
+  {
+   "id": "laboratoire-de-l-arsenal",
+   "name": "Laboratoire de l'Arsenal (Régie des poudres)",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/laboratoire-de-l-arsenal.md",
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire de l'Arsenal (Régie des poudres)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "laboratory",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1775,
+     "to": 1792
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "laboratoire-de-chimie-du-jardin-du-roi",
+   "name": "Laboratoire de chimie du Jardin du Roi",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire de chimie du Jardin du Roi."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "laboratory",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1742,
+     "to": 1793
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "depot-des-cartes-et-plans-de-la-marine",
+   "name": "Dépôt des cartes et plans de la Marine",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "bureau",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "bureau",
+    "role": "research performer",
+    "mandate": "Dépôt des cartes et plans de la Marine."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "bureau",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1720,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "bureau-des-longitudes",
+   "name": "Bureau des longitudes",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Bureau des longitudes."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1795,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "laboratoire-central-des-ponts-et-chaussees",
+   "name": "Laboratoire central des Ponts et Chaussées",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire central des Ponts et Chaussées."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "laboratory",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1830,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-pratique-des-hautes-etudes",
+   "name": "École pratique des hautes études",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "college system",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "college system",
+    "role": "research performer",
+    "mandate": "École pratique des hautes études."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "college system",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1868,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "station-biologique-de-roscoff",
+   "name": "Station biologique de Roscoff",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Station biologique de Roscoff."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1872,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "observatoire-de-meudon",
+   "name": "Observatoire de Meudon",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Observatoire de Meudon."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1876,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "espci",
+   "name": "École supérieure de physique et de chimie industrielles (ESPCI)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École supérieure de physique et de chimie industrielles (ESPCI)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1882,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "institut-du-radium",
+   "name": "Institut du Radium",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/institut-du-radium.md",
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut du Radium."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1909,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "institut-d-optique",
+   "name": "Institut d'optique théorique et appliquée",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut d'optique théorique et appliquée."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1917,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "fondation-curie",
+   "name": "Fondation Curie",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Fondation Curie."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1920,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "institut-henri-poincare",
+   "name": "Institut Henri Poincaré",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut Henri Poincaré."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1928,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "ihes",
+   "name": "Institut des hautes études scientifiques (IHES)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut des hautes études scientifiques (IHES)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1958,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
   }
  ],
  "facets": [
@@ -16299,7 +16691,21 @@
     "college-de-france",
     "ecole-normale-superieure",
     "universite-paris-saclay",
-    "museum-national-d-histoire-naturelle"
+    "museum-national-d-histoire-naturelle",
+    "laboratoire-de-l-arsenal",
+    "laboratoire-de-chimie-du-jardin-du-roi",
+    "depot-des-cartes-et-plans-de-la-marine",
+    "bureau-des-longitudes",
+    "laboratoire-central-des-ponts-et-chaussees",
+    "ecole-pratique-des-hautes-etudes",
+    "station-biologique-de-roscoff",
+    "observatoire-de-meudon",
+    "espci",
+    "institut-du-radium",
+    "institut-d-optique",
+    "fondation-curie",
+    "institut-henri-poincare",
+    "ihes"
    ],
    "note": "",
    "profile": {
@@ -16309,37 +16715,53 @@
     "actor-types": [
      "universities",
      "research-institutes",
-     "government-programs"
+     "laboratories",
+     "academies"
     ],
-    "institutional-mix": "academies + research-institutes + universities",
+    "institutional-mix": "academies + EPSTs + laboratories + universities",
     "domains": [
      "basic-science-mathematics",
-     "biotechnology-medicine"
+     "biotechnology-medicine",
+     "materials-chemistry",
+     "computing-ai"
     ],
     "lifecycle": [
-     "basic research",
+     "curiosity-driven research",
+     "mission-oriented research",
      "applied research",
-     "development"
+     "evaluation",
+     "standardisation"
     ],
     "activities": [
      "research",
-     "evaluation"
+     "evaluation",
+     "training"
     ],
     "outputs": [
      "publications",
      "discoveries",
-     "standards"
+     "instruments"
     ],
     "financing": [
-     "public appropriation",
-     "project grant"
+     "state appropriation through the mission budgets (MIRES)",
+     "ANR project grants (2005–)",
+     "research tax credit (CIR, 1983–)",
+     "mission budgets of the EPSTs with multi-year contracts (CNRS, CEA, INRAE, INSERM)",
+     "industrial contracts and joint laboratories",
+     "foundations and endowments (Pasteur 1887, Curie 1920, IHES 1958)",
+     "EU framework programmes (FP1–Horizon Europe)",
+     "Idex endowments and the 2010 concentration policy"
     ],
     "interaction": [
-     "collaboration",
-     "peer review"
+     "CNRS–university joint units (UMR, 1966–)",
+     "public–private joint laboratories (labos communs)",
+     "competitiveness clusters (pôles de compétitivité, 2005–)",
+     "academy commissions, prizes and reports",
+     "European consortia (CERN, ESA, ESFRI)",
+     "industrial doctoral circulation and the CIFRE scheme"
     ],
-    "governance": "national research system",
-    "coordination": "ministries, academies, institutes",
+    "governance": "Ministry tutelage (MESRI); boards of the EPSTs; national evaluation by HCERES; academy evaluation of results; parliament sets the research budget.",
+    "coordination": "MESRI, ANR, the ten CNRS institutes, COMUE and Idex groupings, the régions, the academies.",
     "temporal-scope": [
      "programme",
      "career"
@@ -16348,6 +16770,7 @@
     "continuity": "continuous",
     "metrics": [
      "actors",
+     "laboratories",
      "domains",
      "publications"
     ],
@@ -16370,13 +16793,24 @@
     "composition": {
      "universities": [
       "École normale supérieure",
-      "Université Paris-Saclay"
+      "Université Paris-Saclay",
+      "ESPCI",
+      "École pratique des hautes études"
      ],
      "research-institutes": [
       "Observatoire de Paris",
+      "Observatoire de Meudon",
       "Institut Pasteur",
       "CNRS",
-      "INSERM"
+      "INSERM",
+      "Institut du Radium",
+      "Fondation Curie",
+      "Institut Henri Poincaré",
+      "IHES",
+      "Bureau des longitudes",
+      "Station biologique de Roscoff",
+      "Laboratoire de l'Arsenal",
+      "Laboratoire de chimie du Jardin du Roi"
      ],
      "industry-partners": [],
      "government-programs": [
@@ -16386,7 +16820,114 @@
      "people": [],
      "other": []
     },
-    "note": "Scientific outputs are counted only where the institution is datable; the medieval schools produced no publications in the modern sense."
+    "note": "Scientific outputs are counted only where the institution is datable; the medieval schools produced no publications in the modern sense.",
+    "glance": [
+     {
+      "label": "R&D intensity",
+      "value": "2.3%",
+      "note": "2020 · OECD",
+      "source": "src-oecd-fr"
+     },
+     {
+      "label": "Researchers",
+      "value": "~300k",
+      "note": "FTE · 2020",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "Fields medallists",
+      "value": "8",
+      "note": "French nationals · 1950–2022",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "Nobel laureates",
+      "value": "~70",
+      "note": "all categories · 1901–2024",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "World publication share",
+      "value": "3.9%",
+      "note": "2020 · estimate",
+      "source": "src-oecd-fr"
+     }
+    ],
+    "limits": [
+     "No continuous R&D series before 1963; earlier figures are reconstructions.",
+     "The medieval and early-modern periods are documented by institutions and buildings, not by statistics.",
+     "The grandes écoles and the universities keep separate accounting, so national totals mix two systems.",
+     "The 1939–1945 record is partly closed; the CNRS's wartime activity is known mainly from its own history.",
+     "Firm laboratories report little, so industrial research is measured by patents and by the firms' own accounts, not by a national series."
+    ],
+    "formulationNote": "French science is read across the same thirteen periods as the technical facet: the cathedral schools and the university, the academy and the observatory, the Muséum, the Pasteur Institute, the Radium institute, the CNRS, INSERM, IHES and the Idex groupings.",
+    "domainNote": "Four scientific domains are assessed across the periodisation: mathematics, medicine and biology, chemistry, and computing.",
+    "reportTitle": "The French Scientific Facet",
+    "reportSubtitle": "French scientific capacity, from the cathedral schools to the 2026 research system.",
+    "citation": "“The French Scientific Facet: An Evolution, 481–2026.” Epistecnica, 27 November 2026.",
+    "sources": [
+     {
+      "label": "Gillispie, Charles C",
+      "citation": "Gillispie, Charles C. Science and Polity in France: The Revolutionary and Napoleonic Years. Princeton University Press, 2004."
+     },
+     {
+      "label": "Fox, Robert, and George Weisz, eds",
+      "citation": "Fox, Robert, and George Weisz, eds. The Organization of Science and Technology in France, 1808–1914. Cambridge University Press, 1980."
+     },
+     {
+      "label": "Crosland, Maurice",
+      "citation": "Crosland, Maurice. Science under Control: The French Academy of Sciences, 1795–1914. Cambridge University Press, 1992."
+     },
+     {
+      "label": "Picard, Jean-François",
+      "citation": "Picard, Jean-François. La République des savants: la recherche française et le CNRS. Flammarion, 1990."
+     },
+     {
+      "label": "Pestre, Dominique",
+      "citation": "Pestre, Dominique. Science, argent et politique: un essai d'interprétation. INRA Éditions, 2003."
+     },
+     {
+      "label": "Charle, Christophe",
+      "citation": "Charle, Christophe. La République des universitaires, 1870–1940. Seuil, 1994."
+     },
+     {
+      "label": "Paul, Harry W",
+      "citation": "Paul, Harry W. From Knowledge to Power: The Rise of the Science Empire in France, 1860–1939. Cambridge University Press, 1985."
+     },
+     {
+      "label": "Weisz, George",
+      "citation": "Weisz, George. The Emergence of Modern Universities in France, 1863–1914. Princeton University Press, 1983."
+     },
+     {
+      "label": "Nye, Mary Jo",
+      "citation": "Nye, Mary Jo. Before Big Science: The Pursuit of Modern Chemistry and Physics, 1800–1940. Harvard University Press, 1999."
+     },
+     {
+      "label": "Ministère de l'Enseignement supérieur et de la Recherche",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/",
+      "citation": "Ministère de l'Enseignement supérieur et de la Recherche. (2024). Ministère de l'Enseignement supérieur et de la Recherche. https://www.enseignementsup-recherche.gouv.fr/"
+     },
+     {
+      "label": "OECD Science, Technology and Innovation Outlook",
+      "url": "https://www.oecd.org/sti/",
+      "citation": "OECD Science, Technology and Innovation Outlook. (2024). OECD Science, Technology and Innovation Outlook. https://www.oecd.org/sti/"
+     },
+     {
+      "label": "CNRS — history and organisation",
+      "url": "https://www.cnrs.fr/",
+      "citation": "CNRS — history and organisation. (2024). CNRS — history and organisation. https://www.cnrs.fr/"
+     },
+     {
+      "label": "Académie des sciences — history",
+      "url": "https://www.academie-sciences.fr/",
+      "citation": "Académie des sciences — history. (2024). Académie des sciences — history. https://www.academie-sciences.fr/"
+     },
+     {
+      "label": "Observatoire de Paris — history",
+      "url": "https://www.obspm.fr/",
+      "citation": "Observatoire de Paris — history. (2024). Observatoire de Paris — history. https://www.obspm.fr/"
+     }
+    ]
    },
    "sources": [
     {
@@ -16474,10 +17015,112 @@
      "citation": "Cambridge History of France. (2024). Cambridge History of France. https://www.cambridge.org/"
     }
    ],
-   "definitions": [],
-   "references": [],
+   "definitions": [
+    {
+     "id": "def-fr-epst",
+     "term": "EPST",
+     "definition": "Établissement public à caractère scientifique et technologique: a public research body with its own budget, boards and national evaluation.",
+     "caveat": "The category was formalised in the 1980s; earlier bodies are EPSTs by retrospection.",
+     "facets": [
+      "joint"
+     ]
+    },
+    {
+     "id": "def-fr-umr",
+     "term": "UMR",
+     "definition": "Unité mixte de recherche: a laboratory jointly supervised by the CNRS or another EPST and a university or school.",
+     "caveat": "Joint supervision makes the boundary between 'CNRS' and 'university' research impossible to draw.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "text": "Gillispie, Charles C. Science and Polity in France: The Revolutionary and Napoleonic Years. Princeton University Press, 2004.",
+     "facets": [
+      "joint",
+      "technical",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Fox, Robert, and George Weisz, eds. The Organization of Science and Technology in France, 1808–1914. Cambridge University Press, 1980.",
+     "facets": [
+      "joint",
+      "technical"
+     ]
+    },
+    {
+     "text": "Crosland, Maurice. Science under Control: The French Academy of Sciences, 1795–1914. Cambridge University Press, 1992.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Picard, Jean-François. La République des savants: la recherche française et le CNRS. Flammarion, 1990.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Pestre, Dominique. Science, argent et politique: un essai d'interprétation. INRA Éditions, 2003.",
+     "facets": [
+      "joint",
+      "technical"
+     ]
+    },
+    {
+     "text": "Charle, Christophe. La République des universitaires, 1870–1940. Seuil, 1994.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Paul, Harry W. From Knowledge to Power: The Rise of the Science Empire in France, 1860–1939. Cambridge University Press, 1985.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Weisz, George. The Emergence of Modern Universities in France, 1863–1914. Princeton University Press, 1983.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Nye, Mary Jo. Before Big Science: The Pursuit of Modern Chemistry and Physics, 1800–1940. Harvard University Press, 1999.",
+     "facets": [
+      "scientific"
+     ]
+    }
+   ],
    "periodisationRef": "technical-facet-representation.json#france-technical-research",
-   "seeAlso": [],
+   "seeAlso": [
+    {
+     "label": "France temporal view",
+     "href": "technical-scientific-facet-temporal-representation.html?country=FR",
+     "facets": [
+      "joint",
+      "technical",
+      "scientific"
+     ]
+    },
+    {
+     "label": "French technical facet",
+     "href": "technical-facet-representation.html#view=detail&type=facet&id=france-technical-research",
+     "facets": [
+      "technical",
+      "joint"
+     ]
+    }
+   ],
    "stats": [],
    "indicators": [
     {
@@ -16515,6 +17158,56 @@
        "source": "src-eurostat-fr"
       }
      ]
+    },
+    {
+     "id": "fr-fields-medals",
+     "label": "Fields medallists (cumulative)",
+     "facet": "scientific",
+     "unit": "medals",
+     "chart": "step",
+     "format": {
+      "style": "number",
+      "decimals": 0
+     },
+     "note": "Fields Medals won by French mathematicians, cumulative, 1950–2022.",
+     "sourceNote": "Counts French nationals; the IMU awards the medal every four years.",
+     "points": [
+      {
+       "x": 1950,
+       "y": 1,
+       "display": "1",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 1966,
+       "y": 4,
+       "display": "4",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 1982,
+       "y": 5,
+       "display": "5",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2010,
+       "y": 7,
+       "display": "7",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2022,
+       "y": 8,
+       "display": "8",
+       "confidence": "official",
+       "source": "src-fr-men"
+      }
+     ]
     }
    ],
    "domainAssessments": [
@@ -16536,16 +17229,16 @@
       "scientific"
      ],
      "from": 1201,
-     "to": 1666
+     "to": 1899
     },
     {
-     "id": "dom-fr-sci-basic-science-mathematics-1667",
+     "id": "dom-fr-sci-basic-science-mathematics-1900",
      "domain": "basic-science-mathematics",
      "level": "strong",
      "facets": [
       "scientific"
      ],
-     "from": 1667,
+     "from": 1900,
      "to": 2026
     },
     {
@@ -16576,6 +17269,36 @@
       "scientific"
      ],
      "from": 1871,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-sci-materials-chemistry-481",
+     "domain": "materials-chemistry",
+     "level": "limited",
+     "facets": [
+      "joint"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-sci-materials-chemistry-1201",
+     "domain": "materials-chemistry",
+     "level": "emerging",
+     "facets": [
+      "joint"
+     ],
+     "from": 1201,
+     "to": 1774
+    },
+    {
+     "id": "dom-fr-sci-materials-chemistry-1775",
+     "domain": "materials-chemistry",
+     "level": "strong",
+     "facets": [
+      "joint"
+     ],
+     "from": 1775,
      "to": 2026
     }
    ]

@@ -3,7 +3,7 @@
   "title": "Technical Facet Representation",
   "version": 1,
   "description": "Indicative profiles of technical-research facets (region × aspect) and the actors that compose them. Values are a representation, not an audit.",
-  "updated": "2026-11-22"
+  "updated": "2026-11-27"
  },
  "actors": [
   {
@@ -37040,6 +37040,846 @@
    "facets": [
     "joint"
    ]
+  },
+  {
+   "id": "laboratoire-de-l-arsenal",
+   "name": "Laboratoire de l'Arsenal (Régie des poudres)",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/laboratoire-de-l-arsenal.md",
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire de l'Arsenal (Régie des poudres)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "laboratory",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1775,
+     "to": 1792
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "laboratoire-de-chimie-du-jardin-du-roi",
+   "name": "Laboratoire de chimie du Jardin du Roi",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire de chimie du Jardin du Roi."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "laboratory",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1742,
+     "to": 1793
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "depot-des-cartes-et-plans-de-la-marine",
+   "name": "Dépôt des cartes et plans de la Marine",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "bureau",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "bureau",
+    "role": "research performer",
+    "mandate": "Dépôt des cartes et plans de la Marine."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "bureau",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1720,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "bureau-des-longitudes",
+   "name": "Bureau des longitudes",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Bureau des longitudes."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1795,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "laboratoire-central-des-ponts-et-chaussees",
+   "name": "Laboratoire central des Ponts et Chaussées",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "laboratory",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "laboratory",
+    "role": "research performer",
+    "mandate": "Laboratoire central des Ponts et Chaussées."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "laboratory",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1830,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-pratique-des-hautes-etudes",
+   "name": "École pratique des hautes études",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "college system",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "college system",
+    "role": "research performer",
+    "mandate": "École pratique des hautes études."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "college system",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1868,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "station-biologique-de-roscoff",
+   "name": "Station biologique de Roscoff",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Station biologique de Roscoff."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1872,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "observatoire-de-meudon",
+   "name": "Observatoire de Meudon",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Observatoire de Meudon."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1876,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "espci",
+   "name": "École supérieure de physique et de chimie industrielles (ESPCI)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École supérieure de physique et de chimie industrielles (ESPCI)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1882,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "institut-du-radium",
+   "name": "Institut du Radium",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/institut-du-radium.md",
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut du Radium."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1909,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "institut-d-optique",
+   "name": "Institut d'optique théorique et appliquée",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut d'optique théorique et appliquée."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1917,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "fondation-curie",
+   "name": "Fondation Curie",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Fondation Curie."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1920,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "institut-henri-poincare",
+   "name": "Institut Henri Poincaré",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut Henri Poincaré."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1928,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "ihes",
+   "name": "Institut des hautes études scientifiques (IHES)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Institut des hautes études scientifiques (IHES)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1958,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "saint-gobain",
+   "name": "Saint-Gobain",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Saint-Gobain."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1665,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "michelin",
+   "name": "Michelin",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Michelin."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1889,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "rhone-poulenc",
+   "name": "Rhône-Poulenc",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Rhône-Poulenc."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1919,
+     "to": 1999
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "air-liquide",
+   "name": "Air Liquide",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Air Liquide."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1902,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "l-oreal",
+   "name": "L'Oréal",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "L'Oréal."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1909,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "institut-francais-du-petrole",
+   "name": "IFP Énergies nouvelles",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "IFP Énergies nouvelles."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1944,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "cnet",
+   "name": "Centre national d'études des télécommunications (CNET)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Centre national d'études des télécommunications (CNET)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1944,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "bull",
+   "name": "Bull",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Bull."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1931,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "thomson",
+   "name": "Thomson",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Thomson."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1893,
+     "to": 2000
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "thales",
+   "name": "Thales",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Thales."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 2000,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "alcatel",
+   "name": "Alcatel",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Alcatel."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1898,
+     "to": 2006
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "stmicroelectronics",
+   "name": "STMicroelectronics",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "STMicroelectronics."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1987,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "edf",
+   "name": "EDF",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "EDF."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1946,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "safran",
+   "name": "Safran",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Safran."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 2005,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "dassault-aviation",
+   "name": "Dassault Aviation",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Dassault Aviation."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1929,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "dassault-systemes",
+   "name": "Dassault Systèmes",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "industrial lab",
+    "country": "France",
+    "ownership": "private",
+    "legal-form": "industrial lab",
+    "role": "research performer",
+    "mandate": "Dassault Systèmes."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Industry",
+   "kind": "industrial lab",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1981,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   }
  ],
  "facets": [
@@ -47733,49 +48573,104 @@
     "inserm",
     "institut-national-de-recherche-en-informatique-et-en",
     "agence-nationale-de-la-recherche",
-    "universite-paris-saclay"
+    "universite-paris-saclay",
+    "laboratoire-de-l-arsenal",
+    "laboratoire-de-chimie-du-jardin-du-roi",
+    "depot-des-cartes-et-plans-de-la-marine",
+    "bureau-des-longitudes",
+    "laboratoire-central-des-ponts-et-chaussees",
+    "ecole-pratique-des-hautes-etudes",
+    "station-biologique-de-roscoff",
+    "observatoire-de-meudon",
+    "espci",
+    "institut-du-radium",
+    "institut-d-optique",
+    "fondation-curie",
+    "institut-henri-poincare",
+    "ihes",
+    "saint-gobain",
+    "michelin",
+    "rhone-poulenc",
+    "air-liquide",
+    "l-oreal",
+    "institut-francais-du-petrole",
+    "cnet",
+    "bull",
+    "thomson",
+    "thales",
+    "alcatel",
+    "stmicroelectronics",
+    "edf",
+    "safran",
+    "dassault-aviation",
+    "dassault-systemes"
    ],
    "note": "",
    "profile": {
     "region": "France",
     "aspect": "technical research",
-    "scope": "the technical-research facet of France: its actors and domains",
+    "scope": "the technical-research facet of France: its laboratories, actors, domains and outputs across thirteen periods",
     "actor-types": [
      "universities",
      "research-institutes",
+     "laboratories",
+     "academies",
+     "industry-partners",
      "government-programs"
     ],
-    "institutional-mix": "universities + research-institutes + government-programs",
+    "institutional-mix": "universities + EPSTs + laboratories + academies + firm laboratories",
     "domains": [
-     "agriculture"
+     "basic-science-mathematics",
+     "materials-chemistry",
+     "biotechnology-medicine",
+     "transport-infrastructure",
+     "energy-environment",
+     "nuclear-space",
+     "computing-ai",
+     "semiconductors-electronics",
+     "manufacturing-robotics",
+     "agriculture-food"
     ],
     "lifecycle": [
-     "basic research",
+     "curiosity-driven research",
+     "mission-oriented research",
      "applied research",
-     "development",
-     "prototyping",
-     "testing"
+     "pilot and prototype",
+     "standardisation"
     ],
     "activities": [
      "research",
-     "development",
-     "testing"
+     "evaluation",
+     "standardisation",
+     "training"
     ],
     "outputs": [
      "publications",
-     "reports",
-     "prototypes"
+     "discoveries",
+     "standards",
+     "instruments",
+     "laboratories"
     ],
     "financing": [
-     "public appropriation",
-     "project grant"
+     "state appropriation through the mission budgets (MIRES)",
+     "ANR project grants (2005–)",
+     "research tax credit (CIR, 1983–)",
+     "mission budgets of the EPSTs with multi-year contracts (CNRS, CEA, INRAE, INSERM)",
+     "industrial contracts and joint laboratories",
+     "foundations and endowments (Pasteur 1887, Curie 1920, IHES 1958)",
+     "EU framework programmes (FP1–Horizon Europe)",
+     "Idex endowments and the 2010 concentration policy"
     ],
     "interaction": [
-     "collaboration",
-     "contract research"
+     "CNRS–university joint units (UMR, 1966–)",
+     "public–private joint laboratories (labos communs)",
+     "competitiveness clusters (pôles de compétitivité, 2005–)",
+     "academy commissions, prizes and reports",
+     "European consortia (CERN, ESA, ESFRI)",
+     "industrial doctoral circulation and the CIFRE scheme"
     ],
-    "governance": "national research system",
-    "coordination": "ministries, agencies, institutes",
+    "governance": "Ministry tutelage (MESRI); boards of the EPSTs; national evaluation by HCERES; academy evaluation of results; parliament sets the research budget.",
+    "coordination": "MESRI, ANR, the ten CNRS institutes, COMUE and Idex groupings, the régions, the academies.",
     "temporal-scope": [
      "programme",
      "project"
@@ -47784,7 +48679,9 @@
     "continuity": "continuous",
     "metrics": [
      "actors",
-     "domains"
+     "laboratories",
+     "domains",
+     "outputs"
     ],
     "notable": "thirteen periods from the Merovingian workshops to the 2026 research system",
     "confidence": "medium",
@@ -47797,10 +48694,10 @@
     "summary": "The technical-research landscape of France from the Merovingian workshops to the 2026 research system: the cathedral schools and the Gothic yard, the royal academies and the engineer corps, the revolutionary institutions, the grandes écoles and the university, and the postwar mission agencies.",
     "lifecycle-involvement": {},
     "metrics": {
-     "actors": 22,
+     "actors": 52,
      "domains": 10,
      "stages": 13,
-     "outputs": 16
+     "outputs": 36
     },
     "composition": {
      "universities": [
@@ -47811,19 +48708,50 @@
       "École normale supérieure",
       "École centrale des arts et manufactures",
       "Sciences Po",
-      "Université Paris-Saclay"
+      "Université Paris-Saclay",
+      "ESPCI",
+      "École pratique des hautes études"
      ],
      "research-institutes": [
       "Observatoire de Paris",
+      "Observatoire de Meudon",
       "Institut Pasteur",
       "CNRS",
       "INRAE",
       "INSERM",
       "INRIA",
       "ONERA",
-      "Muséum national d'histoire naturelle"
+      "Muséum national d'histoire naturelle",
+      "Institut du Radium",
+      "Fondation Curie",
+      "Institut Henri Poincaré",
+      "IHES",
+      "Institut d'optique",
+      "Bureau des longitudes",
+      "Station biologique de Roscoff",
+      "Laboratoire de l'Arsenal",
+      "Laboratoire de chimie du Jardin du Roi",
+      "Laboratoire central des Ponts et Chaussées",
+      "Dépôt des cartes et plans de la Marine"
      ],
-     "industry-partners": [],
+     "industry-partners": [
+      "Saint-Gobain",
+      "Michelin",
+      "Rhône-Poulenc",
+      "Air Liquide",
+      "L'Oréal",
+      "IFP Énergies nouvelles",
+      "Centre national d'études des télécommunications (CNET)",
+      "Bull",
+      "Thomson",
+      "Thales",
+      "Alcatel",
+      "STMicroelectronics",
+      "EDF",
+      "Safran",
+      "Dassault Aviation",
+      "Dassault Systèmes"
+     ],
      "government-programs": [
       "Académie des sciences",
       "Collège de France",
@@ -47837,11 +48765,143 @@
     },
     "sources": [
      {
-      "label": "Profile data",
-      "url": "technical-facet-representation.json"
+      "label": "Gillispie, Charles C",
+      "citation": "Gillispie, Charles C. Science and Polity in France: The Revolutionary and Napoleonic Years. Princeton University Press, 2004."
+     },
+     {
+      "label": "Fox, Robert, and George Weisz, eds",
+      "citation": "Fox, Robert, and George Weisz, eds. The Organization of Science and Technology in France, 1808–1914. Cambridge University Press, 1980."
+     },
+     {
+      "label": "Crosland, Maurice",
+      "citation": "Crosland, Maurice. Science under Control: The French Academy of Sciences, 1795–1914. Cambridge University Press, 1992."
+     },
+     {
+      "label": "Picard, Jean-François",
+      "citation": "Picard, Jean-François. La République des savants: la recherche française et le CNRS. Flammarion, 1990."
+     },
+     {
+      "label": "Pestre, Dominique",
+      "citation": "Pestre, Dominique. Science, argent et politique: un essai d'interprétation. INRA Éditions, 2003."
+     },
+     {
+      "label": "Charle, Christophe",
+      "citation": "Charle, Christophe. La République des universitaires, 1870–1940. Seuil, 1994."
+     },
+     {
+      "label": "Paul, Harry W",
+      "citation": "Paul, Harry W. From Knowledge to Power: The Rise of the Science Empire in France, 1860–1939. Cambridge University Press, 1985."
+     },
+     {
+      "label": "Weisz, George",
+      "citation": "Weisz, George. The Emergence of Modern Universities in France, 1863–1914. Princeton University Press, 1983."
+     },
+     {
+      "label": "Shinn, Terry",
+      "citation": "Shinn, Terry. Savoir scientifique et pouvoir social: l'École polytechnique, 1794–1914. Presses de la Fondation nationale des sciences politiques, 1980."
+     },
+     {
+      "label": "Nye, Mary Jo",
+      "citation": "Nye, Mary Jo. Before Big Science: The Pursuit of Modern Chemistry and Physics, 1800–1940. Harvard University Press, 1999."
+     },
+     {
+      "label": "INSEE",
+      "url": "https://www.insee.fr/en/accueil",
+      "citation": "INSEE. (2024). INSEE. https://www.insee.fr/en/accueil"
+     },
+     {
+      "label": "Ministère de l'Enseignement supérieur et de la Recherche",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/",
+      "citation": "Ministère de l'Enseignement supérieur et de la Recherche. (2024). Ministère de l'Enseignement supérieur et de la Recherche. https://www.enseignementsup-recherche.gouv.fr/"
+     },
+     {
+      "label": "OECD Science, Technology and Innovation Outlook",
+      "url": "https://www.oecd.org/sti/",
+      "citation": "OECD Science, Technology and Innovation Outlook. (2024). OECD Science, Technology and Innovation Outlook. https://www.oecd.org/sti/"
+     },
+     {
+      "label": "UNESCO Institute for Statistics",
+      "url": "https://uis.unesco.org/",
+      "citation": "UNESCO Institute for Statistics. (2024). UNESCO Institute for Statistics. https://uis.unesco.org/"
+     },
+     {
+      "label": "CNRS — history and organisation",
+      "url": "https://www.cnrs.fr/",
+      "citation": "CNRS — history and organisation. (2024). CNRS — history and organisation. https://www.cnrs.fr/"
+     },
+     {
+      "label": "Académie des sciences — history",
+      "url": "https://www.academie-sciences.fr/",
+      "citation": "Académie des sciences — history. (2024). Académie des sciences — history. https://www.academie-sciences.fr/"
      }
     ],
-    "note": "The medieval periods are documented by institutions and buildings rather than by statistics; the R&D series begins in 1963."
+    "note": "The medieval periods are documented by institutions and buildings rather than by statistics; the R&D series begins in 1963.",
+    "reportTitle": "The French Technical Facet",
+    "reportSubtitle": "France's technical and scientific capacity, from the Merovingian workshops to the 2026 research system.",
+    "citation": "“The French Technical Facet: An Evolution, 481–2026.” Epistecnica, 27 November 2026.",
+    "confidenceLegend": [
+     {
+      "id": "official",
+      "label": "official",
+      "description": "An official statistical or government source."
+     },
+     {
+      "id": "scholarly",
+      "label": "scholarly",
+      "description": "A peer-reviewed or specialist estimate."
+     },
+     {
+      "id": "estimate",
+      "label": "estimate",
+      "description": "A derived, interpolated or approximate value."
+     },
+     {
+      "id": "qualitative",
+      "label": "qualitative",
+      "description": "An assessment without a numeric series."
+     }
+    ],
+    "glance": [
+     {
+      "label": "R&D intensity",
+      "value": "2.3%",
+      "note": "2020 · OECD",
+      "source": "src-oecd-fr"
+     },
+     {
+      "label": "Researchers",
+      "value": "~300k",
+      "note": "FTE · 2020",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "Fields medallists",
+      "value": "8",
+      "note": "French nationals · 1950–2022",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "Nobel laureates",
+      "value": "~70",
+      "note": "all categories · 1901–2024",
+      "source": "src-fr-men"
+     },
+     {
+      "label": "World publication share",
+      "value": "3.9%",
+      "note": "2020 · estimate",
+      "source": "src-oecd-fr"
+     }
+    ],
+    "limits": [
+     "No continuous R&D series before 1963; earlier figures are reconstructions.",
+     "The medieval and early-modern periods are documented by institutions and buildings, not by statistics.",
+     "The grandes écoles and the universities keep separate accounting, so national totals mix two systems.",
+     "The 1939–1945 record is partly closed; the CNRS's wartime activity is known mainly from its own history.",
+     "Firm laboratories report little, so industrial research is measured by patents and by the firms' own accounts, not by a national series."
+    ],
+    "formulationNote": "France is treated as one technical system whose periods are institutional — a regime plus the institutions it created — rather than dynastic. The state, the universities, the academies, the EPSTs and the firm laboratories are separate actors; mergers and dissolutions are recorded as lineage.",
+    "domainNote": "Ten domains are assessed across the full periodisation. A level is a qualitative judgement about the French capacity in that domain in that period, not a share of world output: absent, limited, emerging, strong, core."
    },
    "periods": [
     {
@@ -48134,9 +49194,149 @@
      "citation": "Ministère de l'Éducation nationale — history of institutions. (2024). Ministère de l'Éducation nationale — history of institutions. https://www.education.gouv.fr/"
     }
    ],
-   "definitions": [],
-   "references": [],
-   "seeAlso": [],
+   "definitions": [
+    {
+     "id": "def-fr-epst",
+     "term": "EPST",
+     "definition": "Établissement public à caractère scientifique et technologique: a public research body with its own budget, boards and national evaluation.",
+     "caveat": "The category was formalised in the 1980s; earlier bodies are EPSTs by retrospection.",
+     "facets": [
+      "joint"
+     ]
+    },
+    {
+     "id": "def-fr-umr",
+     "term": "UMR",
+     "definition": "Unité mixte de recherche: a laboratory jointly supervised by the CNRS or another EPST and a university or school.",
+     "caveat": "Joint supervision makes the boundary between 'CNRS' and 'university' research impossible to draw.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "id": "def-fr-labo-commun",
+     "term": "Laboratoire commun",
+     "definition": "A joint laboratory between a public body and a firm, staffed and funded by both.",
+     "caveat": "The form is contractual and its population is not published as a national statistic.",
+     "facets": [
+      "technical"
+     ]
+    },
+    {
+     "id": "def-fr-cir",
+     "term": "Crédit d'impôt recherche (CIR)",
+     "definition": "The research tax credit created in 1983, which reimburses a share of firms' R&D spending.",
+     "caveat": "The CIR is a tax instrument, so its effects are measured by declared spending rather than by output.",
+     "facets": [
+      "technical"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "text": "Gillispie, Charles C. Science and Polity in France: The Revolutionary and Napoleonic Years. Princeton University Press, 2004.",
+     "facets": [
+      "joint",
+      "technical",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Fox, Robert, and George Weisz, eds. The Organization of Science and Technology in France, 1808–1914. Cambridge University Press, 1980.",
+     "facets": [
+      "joint",
+      "technical"
+     ]
+    },
+    {
+     "text": "Crosland, Maurice. Science under Control: The French Academy of Sciences, 1795–1914. Cambridge University Press, 1992.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Picard, Jean-François. La République des savants: la recherche française et le CNRS. Flammarion, 1990.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Pestre, Dominique. Science, argent et politique: un essai d'interprétation. INRA Éditions, 2003.",
+     "facets": [
+      "joint",
+      "technical"
+     ]
+    },
+    {
+     "text": "Charle, Christophe. La République des universitaires, 1870–1940. Seuil, 1994.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Paul, Harry W. From Knowledge to Power: The Rise of the Science Empire in France, 1860–1939. Cambridge University Press, 1985.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Weisz, George. The Emergence of Modern Universities in France, 1863–1914. Princeton University Press, 1983.",
+     "facets": [
+      "joint",
+      "scientific"
+     ]
+    },
+    {
+     "text": "Shinn, Terry. Savoir scientifique et pouvoir social: l'École polytechnique, 1794–1914. Presses de la Fondation nationale des sciences politiques, 1980.",
+     "facets": [
+      "technical"
+     ]
+    },
+    {
+     "text": "Nye, Mary Jo. Before Big Science: The Pursuit of Modern Chemistry and Physics, 1800–1940. Harvard University Press, 1999.",
+     "facets": [
+      "scientific"
+     ]
+    }
+   ],
+   "seeAlso": [
+    {
+     "label": "France temporal view",
+     "href": "technical-scientific-facet-temporal-representation.html?country=FR",
+     "facets": [
+      "joint",
+      "technical",
+      "scientific"
+     ]
+    },
+    {
+     "label": "French scientific facet",
+     "href": "scientific-facet-representation.html#view=detail&type=facet&id=france-scientific-research",
+     "facets": [
+      "scientific",
+      "joint"
+     ]
+    },
+    {
+     "label": "CNRS",
+     "href": "/view.html?p=notes/social/collective/governance/actor/instance/research/fra/cnrs/centre-national-de-la-recherche-scientifique.md",
+     "facets": [
+      "joint"
+     ]
+    },
+    {
+     "label": "Académie des sciences",
+     "href": "/view.html?p=notes/social/collective/governance/actor/instance/research/fra/french-academy-of-sciences.md",
+     "facets": [
+      "scientific"
+     ]
+    }
+   ],
    "stats": [
     {
      "id": "stat-fr-1700-population",
@@ -48360,6 +49560,92 @@
        "source": "src-oecd-fr"
       }
      ]
+    },
+    {
+     "id": "fr-fields-medals",
+     "label": "Fields medallists (cumulative)",
+     "facet": "scientific",
+     "unit": "medals",
+     "chart": "step",
+     "format": {
+      "style": "number",
+      "decimals": 0
+     },
+     "note": "Fields Medals won by French mathematicians, cumulative, 1950–2022.",
+     "sourceNote": "Counts French nationals; the IMU awards the medal every four years.",
+     "points": [
+      {
+       "x": 1950,
+       "y": 1,
+       "display": "1",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 1966,
+       "y": 4,
+       "display": "4",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 1982,
+       "y": 5,
+       "display": "5",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2010,
+       "y": 7,
+       "display": "7",
+       "confidence": "official",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2022,
+       "y": 8,
+       "display": "8",
+       "confidence": "official",
+       "source": "src-fr-men"
+      }
+     ]
+    },
+    {
+     "id": "fr-erc-grants",
+     "label": "ERC grants hosted in France",
+     "facet": "joint",
+     "unit": "grants",
+     "chart": "line",
+     "format": {
+      "style": "number",
+      "decimals": 0
+     },
+     "note": "European Research Council grants hosted by French institutions, cumulative, 2007–2020.",
+     "sourceNote": "Approximate; ERC publishes by call and by host institution.",
+     "points": [
+      {
+       "x": 2007,
+       "y": 50,
+       "display": "~50",
+       "confidence": "estimate",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2013,
+       "y": 500,
+       "display": "~500",
+       "confidence": "estimate",
+       "source": "src-fr-men"
+      },
+      {
+       "x": 2020,
+       "y": 1100,
+       "display": "~1,100",
+       "confidence": "estimate",
+       "source": "src-fr-men"
+      }
+     ]
     }
    ],
    "domainAssessments": [
@@ -48481,16 +49767,16 @@
       "scientific"
      ],
      "from": 1667,
-     "to": 1815
+     "to": 1870
     },
     {
-     "id": "dom-fr-biotechnology-medicine-1816",
+     "id": "dom-fr-biotechnology-medicine-1871",
      "domain": "biotechnology-medicine",
      "level": "strong",
      "facets": [
       "scientific"
      ],
-     "from": 1816,
+     "from": 1871,
      "to": 2026
     },
     {
@@ -48541,16 +49827,16 @@
       "technical"
      ],
      "from": 1201,
-     "to": 1666
+     "to": 1774
     },
     {
-     "id": "dom-fr-materials-chemistry-1667",
+     "id": "dom-fr-materials-chemistry-1775",
      "domain": "materials-chemistry",
      "level": "strong",
      "facets": [
       "technical"
      ],
-     "from": 1667,
+     "from": 1775,
      "to": 2026
     },
     {
@@ -48571,16 +49857,16 @@
       "technical"
      ],
      "from": 1790,
-     "to": 1815
+     "to": 1870
     },
     {
-     "id": "dom-fr-agriculture-food-1816",
+     "id": "dom-fr-agriculture-food-1871",
      "domain": "agriculture-food",
      "level": "strong",
      "facets": [
       "technical"
      ],
-     "from": 1816,
+     "from": 1871,
      "to": 2026
     },
     {
@@ -48661,16 +49947,16 @@
       "scientific"
      ],
      "from": 1201,
-     "to": 1666
+     "to": 1899
     },
     {
-     "id": "dom-fr-basic-science-mathematics-1667",
+     "id": "dom-fr-basic-science-mathematics-1900",
      "domain": "basic-science-mathematics",
      "level": "strong",
      "facets": [
       "scientific"
      ],
-     "from": 1667,
+     "from": 1900,
      "to": 2026
     }
    ]
@@ -53115,6 +54401,386 @@
    "showInTimeline": true,
    "from": 2006,
    "to": 2006,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-1950",
+   "country": "FR",
+   "year": 1950,
+   "displayYear": "1950",
+   "title": "Fields Medal — Laurent Schwartz",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Laurent Schwartz.",
+   "showInTimeline": true,
+   "from": 1950,
+   "to": 1950,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-1954",
+   "country": "FR",
+   "year": 1954,
+   "displayYear": "1954",
+   "title": "Fields Medal — Jean-Pierre Serre",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Jean-Pierre Serre.",
+   "showInTimeline": true,
+   "from": 1954,
+   "to": 1954,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-1958",
+   "country": "FR",
+   "year": 1958,
+   "displayYear": "1958",
+   "title": "Fields Medal — René Thom",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to René Thom.",
+   "showInTimeline": true,
+   "from": 1958,
+   "to": 1958,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-1966",
+   "country": "FR",
+   "year": 1966,
+   "displayYear": "1966",
+   "title": "Fields Medal — Alexander Grothendieck",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Alexander Grothendieck.",
+   "showInTimeline": true,
+   "from": 1966,
+   "to": 1966,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-1982",
+   "country": "FR",
+   "year": 1982,
+   "displayYear": "1982",
+   "title": "Fields Medal — Alain Connes",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Alain Connes.",
+   "showInTimeline": true,
+   "from": 1982,
+   "to": 1982,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-2006",
+   "country": "FR",
+   "year": 2006,
+   "displayYear": "2006",
+   "title": "Fields Medal — Wendelin Werner",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Wendelin Werner.",
+   "showInTimeline": true,
+   "from": 2006,
+   "to": 2006,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-2010",
+   "country": "FR",
+   "year": 2010,
+   "displayYear": "2010",
+   "title": "Fields Medal — Cédric Villani",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Cédric Villani.",
+   "showInTimeline": true,
+   "from": 2010,
+   "to": 2010,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-fields-2022",
+   "country": "FR",
+   "year": 2022,
+   "displayYear": "2022",
+   "title": "Fields Medal — Hugo Duminil-Copin",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Fields Medal awarded to Hugo Duminil-Copin.",
+   "showInTimeline": true,
+   "from": 2022,
+   "to": 2022,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1903",
+   "country": "FR",
+   "year": 1903,
+   "displayYear": "1903",
+   "title": "Nobel Prize — Becquerel and Curie: radioactivity",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Becquerel and Curie: radioactivity.",
+   "showInTimeline": true,
+   "from": 1903,
+   "to": 1903,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1911",
+   "country": "FR",
+   "year": 1911,
+   "displayYear": "1911",
+   "title": "Nobel Prize — Marie Curie: radium and polonium",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Marie Curie: radium and polonium.",
+   "showInTimeline": true,
+   "from": 1911,
+   "to": 1911,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1926",
+   "country": "FR",
+   "year": 1926,
+   "displayYear": "1926",
+   "title": "Nobel Prize — Jean Perrin: Brownian motion",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Jean Perrin: Brownian motion.",
+   "showInTimeline": true,
+   "from": 1926,
+   "to": 1926,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1929",
+   "country": "FR",
+   "year": 1929,
+   "displayYear": "1929",
+   "title": "Nobel Prize — Louis de Broglie: wave nature of matter",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Louis de Broglie: wave nature of matter.",
+   "showInTimeline": true,
+   "from": 1929,
+   "to": 1929,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1935",
+   "country": "FR",
+   "year": 1935,
+   "displayYear": "1935",
+   "title": "Nobel Prize — Joliot-Curie: induced radioactivity",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Joliot-Curie: induced radioactivity.",
+   "showInTimeline": true,
+   "from": 1935,
+   "to": 1935,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1966",
+   "country": "FR",
+   "year": 1966,
+   "displayYear": "1966",
+   "title": "Nobel Prize — Alfred Kastler: optical pumping",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Alfred Kastler: optical pumping.",
+   "showInTimeline": true,
+   "from": 1966,
+   "to": 1966,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1992",
+   "country": "FR",
+   "year": 1992,
+   "displayYear": "1992",
+   "title": "Nobel Prize — Georges Charpak: particle detectors",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Georges Charpak: particle detectors.",
+   "showInTimeline": true,
+   "from": 1992,
+   "to": 1992,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-1997",
+   "country": "FR",
+   "year": 1997,
+   "displayYear": "1997",
+   "title": "Nobel Prize — Claude Cohen-Tannoudji: laser cooling",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Claude Cohen-Tannoudji: laser cooling.",
+   "showInTimeline": true,
+   "from": 1997,
+   "to": 1997,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-nobel-2012",
+   "country": "FR",
+   "year": 2012,
+   "displayYear": "2012",
+   "title": "Nobel Prize — Serge Haroche: quantum measurement",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Nobel Prize: Serge Haroche: quantum measurement.",
+   "showInTimeline": true,
+   "from": 2012,
+   "to": 2012,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-ihes-1958",
+   "country": "FR",
+   "year": 1958,
+   "displayYear": "1958",
+   "title": "Institut des hautes études scientifiques",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "technical"
+   ],
+   "note": "The private mathematics institute at Bures-sur-Yvette, founded by Motchane with Dieudonné.",
+   "showInTimeline": true,
+   "from": 1958,
+   "to": 1958,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-ihp-1928",
+   "country": "FR",
+   "year": 1928,
+   "displayYear": "1928",
+   "title": "Institut Henri Poincaré",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "technical"
+   ],
+   "note": "Mathematics and theoretical physics institute, funded by the Rockefeller and the state.",
+   "showInTimeline": true,
+   "from": 1928,
+   "to": 1928,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-concorde-1969",
+   "country": "FR",
+   "year": 1969,
+   "displayYear": "1969",
+   "title": "Concorde",
+   "category": "infrastructure",
+   "kind": "system",
+   "facets": [
+    "technical"
+   ],
+   "note": "The Franco-British supersonic airliner, a state-industry engineering programme.",
+   "showInTimeline": true,
+   "from": 1969,
+   "to": 1969,
    "sources": [
     "src-fr-men"
    ]
