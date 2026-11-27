@@ -26,14 +26,16 @@ qa:
 > Entry is possible because the incumbent's advantage is never complete. The windows are specific and datable.
 
 - **Demand shifts** — a new segment, a new market or a new price point the incumbent's cost structure cannot serve.
-- **Technology discontinuities** — a new technology that devalues the incumbent's accumulated capital: the classic case is Perez and Soete's "windows of opportunity" in the downswing of a technological revolution.
+- **Technology discontinuities** — a new technology that devalues the incumbent's accumulated capital: the classic case is Perez and Soete's "windows of opportunity" in the downswing of a technological revolution. This is also the window that makes the **leapfrog** entry strategy possible.
 - **Policy** — public procurement, tariffs, local-content rules, export-processing zones and credit: the state can create the first order that the market would not place.
 - **Value-chain fragmentation** — the incumbent outsources the low-value stages, which is the entry point of most East Asian electronics firms (Gereffi's governance of global value chains).
 - **Diaspora and knowledge transfer** — engineers returning, joint ventures with a technology clause, licensing, and the movement of people that carries what documents do not.
 
-## Entry — the modes
+## Entry — the route in
 
-| Mode | Control | Capital at risk | Capability transferred |
+> The first axis is the **ownership and contractual form**: what the latecomer is allowed to do, and who controls the asset.
+
+| Route | Control | Capital at risk | Capability transferred |
 | --- | --- | --- | --- |
 | **Licensing / kit assembly** | Low | Low | Process only |
 | **Contract manufacturing (OEM)** | Low–medium | Medium | Process and quality systems |
@@ -44,7 +46,30 @@ qa:
 
 The choice is not a free optimisation. It follows the **OLI** logic — ownership, location and internalisation advantages (Dunning) — and, for most latecomers, the **Uppsala** sequence of incremental commitment (Johanson and Vahlne): export first, then agent, then sales subsidiary, then production. The born-global critique applies to digital and asset-light sectors, not to steel, ships or cars.
 
-> The rule that matters: **most latecomers enter at the bottom of the ladder and expand upward**. The mode is chosen for what it teaches, not for the control it gives.
+> The rule that matters: **most latecomers enter at the bottom of the ladder and expand upward**. The route is chosen for what it teaches, not for the control it gives.
+
+## Entry — the technology strategy
+
+> The second axis is where on the technology ladder the entrant comes in. It is independent of the first: a leapfrog can be done through a joint venture or organically, and an imitator can enter through acquisition.
+
+| Strategy | Where you enter | What makes it possible | What it costs |
+| --- | --- | --- | --- |
+| **Leapfrog** | The newest generation — mobile instead of fixed line, EV instead of the combustion engine, solar and storage instead of the central grid | A technological discontinuity that devalues the incumbent's sunk capital | The skipped rung's complementary capability; dependence on imported core technology |
+| **Incremental imitation** | The oldest generation, at the bottom of the cost curve | Mature, codified technology the incumbent has abandoned | A permanent follower position; low margin |
+| **Niche entry** | A segment the incumbent's cost structure cannot serve | Demand heterogeneity, a small market, a specialism | A ceiling; difficulty converting the niche into scale |
+| **Component-first (OEM)** | Upstream of the brand, as a supplier | Fragmented value chains, outsourcing by incumbents | A captive position; brand and design stay foreign |
+| **Platform-dependent** | Inside the incumbent's ecosystem, as a licensee or app provider | Standards, platforms, network effects | Rent paid to the platform owner; no control of the interface |
+
+> The two axes combine into a position, not a plan: *leapfrog through a joint venture*, *imitation through acquisition*, *OEM entry then functional upgrading*. Most real cases are a pair of choices, and the pair is what the case literature actually describes.
+
+### Leapfrogging — entering at the newest generation
+
+> Leapfrogging is the first row of the technology-strategy table, and it deserves its own treatment because it is the entry mode most often claimed and least often verified.
+
+- **What has been skipped**: fixed-line telephony in Africa and Asia (mobile), centralised grids in parts of the South (solar and storage), the combustion-engine supply chain in China (electric vehicles).
+- **Why it works**: the incumbent's sunk capital is the barrier, and the new technology does not need it. Lee and Lim call this a change of technological regime; Steinmueller shows the same for ICTs.
+- **The conditions**: absorptive capacity (the capability to use what is adopted), demand at the right price, policy that does not protect the old rung, and the complementary infrastructure the new technology needs.
+- **The risk**: the leapfrog can leave the value imported. The [Chinese EV value-added paper](/view.html?p=documents/articles/xing-2026-domestic-value-added-technological-independence-chinese-evs.md) asks exactly this — a high domestic value-added share is not technological independence.
 
 ## Expansion — the capability ladder
 
@@ -72,15 +97,6 @@ The **upgrading paths** the value-chain literature distinguishes are the ways up
 - **Volume** — scale and the learning curve: the classic cost decline that makes the latecomer competitive, and the reason plants are built ahead of demand.
 - **Scope** — diversification into adjacent products, governed by the [product space](/view.html?p=notes/social/collective/governance/domain/production/product-space.md): the capabilities a firm has decide which neighbours are reachable.
 - **Geography** — international expansion, which is the entry problem again from a position of strength: exports, then agents, then subsidiaries, then production abroad.
-
-## Leapfrogging
-
-> A latecomer can sometimes skip a rung — but only the **technology**, not the capability.
-
-- **What has been skipped**: fixed-line telephony in Africa and Asia (mobile), centralised grids in parts of the South (solar and storage), the combustion-engine supply chain in China (electric vehicles).
-- **Why it works**: the incumbent's sunk capital is the barrier, and the new technology does not need it. Lee and Lim call this a change of technological regime; Steinmueller shows the same for ICTs.
-- **The conditions**: absorptive capacity (the capability to use what is adopted), demand at the right price, policy that does not protect the old rung, and the complementary infrastructure the new technology needs.
-- **The risk**: the leapfrog can leave the value imported. The [Chinese EV value-added paper](/view.html?p=documents/articles/xing-2026-domestic-value-added-technological-independence-chinese-evs.md) asks exactly this — a high domestic value-added share is not technological independence.
 
 ## The national layer
 
