@@ -12,7 +12,7 @@ tags: [note, social, actor, state, social-element, individual, scholar-official,
 
 **Scholar-Official belongs to the `Interaction Unit` social element type, as an individual actor** — the office-holder himself, not the body of office-holders. Its layer is **Ontic** where the office, the seal and the yamen exist extra-mentally, **Synontic** where the degree and the moral authority are worth only what a collective honours, and **Noetic** where the canon, the commentary and the letters live. Its facet is political–administrative first, ideational second.
 
-> It is distinct from the [University](/view.html?p=notes/social/actor/university.md) and the [Education Actor](/view.html?p=notes/social/actor/education-actor.md), which are corporates that teach and certify, and from the **gentry** — the landholding families from which officials were drawn and to which they returned on retirement, and which the examinations never certified as such. The scholar-official is the *person*, not the examination, the family, or the bureau; those are his instruments, his base and his organization.
+> It is distinct from the [University](/view.html?p=notes/social/actor/university.md) and the [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md), which are corporates that teach and certify, and from the **gentry** — the landholding families from which officials were drawn and to which they returned on retirement, and which the examinations never certified as such. The scholar-official is the *person*, not the examination, the family, or the bureau; those are his instruments, his base and his organization.
 
 Readable secondarily as an aggregate: the corps of degree-holders read as a stratum ranked on canonical learning. That reading is what makes it the comparandum for the [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md); it is prose here, and the stratum shelf carries the comparison.
 
@@ -125,7 +125,7 @@ Readable secondarily as an aggregate: the corps of degree-holders read as a stra
 - [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md) (the comparative credential stratum: cultivation recognized rather than examined)
 - [Stratum](/view.html?p=notes/social/collective/class/stratum.md) (the gradational reading of the corps of degree-holders)
 - [University](/view.html?p=notes/social/actor/university.md) (the European corporate that certified learning; the examination certified without a corporation)
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md) (the transmission actor of which the examination academies are a case)
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) (the transmission actor of which the examination academies are a case)
 - [Selection](/view.html?p=notes/social/collective/governance/bureaucracy/selection.md) (merit-based selection as an instrument of public action)
 - Ho, P.-t. (1962). *The ladder of success in imperial China: Aspects of social mobility, 1368–1911*. Columbia University Press.
 - Elman, B. A. (2000). *A cultural history of civil examinations in late imperial China*. University of California Press.

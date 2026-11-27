@@ -107,7 +107,7 @@ The wager has been widely copied. The **Écoles centrales** network (Lille, Lyon
 ## See also
 
 - [France](/view.html?p=notes/social/collective/polity/instance/fra/france.md) — the polity
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md) — the element type
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) — the element type
 - [University](/view.html?p=notes/social/actor/university.md) — the neighbouring institution
 - [A Report on University–Firm Collaboration in Sweden](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-university-firm-collaboration-in-sweden.md) — the same question, a different national answer
 

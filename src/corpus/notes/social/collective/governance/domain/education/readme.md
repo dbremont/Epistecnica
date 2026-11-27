@@ -8,7 +8,7 @@ tags: [note, social]
 
 Education instruments act on people rather than on machines, firms or markets. They are filed here by what they educate, not by who delivers them: a standing [Firm Education Center](/view.html?p=notes/social/collective/governance/domain/education/firm-education-center.md) builds capability inside enterprises; a [Firm Education Program](/view.html?p=notes/social/collective/governance/domain/education/firm-education-program.md) is the time-bounded course form of the same work.
 
-> Boundary: this shelf holds the **means of education**. The problems it answers live under [education problems](/view.html?p=notes/social/collective/governance/domain/education/educational-field.md); the organizations that deliver education are actors under [education actors](/view.html?p=notes/social/actor/education-actor.md). The vocational reading of education as a technical practice stays in [technica education](/view.html?p=notes/technica/production/industry/education/education.md).
+> Boundary: this shelf holds the **means of education**. The problems it answers live under [education problems](/view.html?p=notes/social/collective/governance/domain/education/educational-field.md); the organizations that deliver education are actors under [education actors](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md). The vocational reading of education as a technical practice stays in [technica education](/view.html?p=notes/technica/production/industry/education/education.md).
 
 - [Firm Education Center](/view.html?p=notes/social/collective/governance/domain/education/firm-education-center.md)
 - [Firm Education Program](/view.html?p=notes/social/collective/governance/domain/education/firm-education-program.md)

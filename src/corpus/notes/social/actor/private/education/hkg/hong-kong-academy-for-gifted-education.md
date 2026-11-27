@@ -83,4 +83,4 @@ Two load-bearing caveats.
 - [HKAGE](https://www.hkage.org.hk/en/)
 - [Education Bureau of Hong Kong](https://www.edb.gov.hk/en/)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md) (the type this provider realizes)
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) (the type this provider realizes)

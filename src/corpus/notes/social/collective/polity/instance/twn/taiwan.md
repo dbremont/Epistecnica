@@ -163,8 +163,10 @@ tags: [note, social]
 
 ### Economic Strategist
 
-- https://en.wikipedia.org/wiki/Li_Kwoh-ting
-- https://en.wikipedia.org/wiki/Sun_Yun-suan
+> The two civil servants who ran the strategy: the economist who set the fiscal rule and the sequence, and the engineer who built the grid, the research institute and the science park.
+
+- [Li Kwoh-ting](/view.html?p=notes/social/actor/private/persona/li-kwoh-ting.md) — economics minister 1965–69 and finance minister 1969–76; fiscal discipline, gradual liberalisation, the guided market.
+- [Sun Yun-suan](/view.html?p=notes/social/actor/private/persona/sun-yun-suan.md) — economics minister 1969–78 and premier 1978–84; the Ten Major Construction Projects, ITRI, Hsinchu and the 1974 integrated-circuit project.
 
 ## References
 

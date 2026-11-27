@@ -136,7 +136,7 @@ Readable secondarily as an **Interaction Unit** where it organized — the profe
 - [Status](/view.html?p=notes/social/synontic/status.md) (the standing cultivation commanded)
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) (the patterns the stratum carried and enforced)
 - [University](/view.html?p=notes/social/actor/university.md) (the Humboldtian form as a kind, and the professor's institution)
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md) (the older transmission actor the Gymnasium and university descend from)
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) (the older transmission actor the Gymnasium and university descend from)
 - [Germany](/view.html?p=notes/social/collective/polity/instance/deu/germany.md) (the polity whose service employed the stratum)
 - [Salon](/view.html?p=notes/social/dynamic/cultural/salon.md) (the sociability in which cultivation was performed and recognized)
 - [Lübeck](/view.html?p=notes/social/collective/polity/instance/deu/region/lubeck.md) (the merchant city that is the stratum's mirror image)

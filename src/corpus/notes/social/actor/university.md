@@ -69,5 +69,5 @@ Readable secondarily as a `Research Actor` — from the nineteenth century the p
 - [KTH Royal Institute of Technology](/view.html?p=notes/social/actor/private/education/swe/royal-institute-of-technology.md) (the state constitution: the polytechnic ordered by the crown in 1825 to give an industrialising country its engineers)
 - [University of Bologna — Wikipedia](https://en.wikipedia.org/wiki/University_of_Bologna) (teaching from ca. 1088; *universitas scholarium*)
 - [University of Paris](https://en.wikipedia.org/wiki/University_of_Paris) (corporate from ca. 1150; chartered 1200, recognized 1215)
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md)
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

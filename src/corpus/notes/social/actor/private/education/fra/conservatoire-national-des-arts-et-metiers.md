@@ -89,7 +89,7 @@ The *dépôts littéraires* and the portfolios of drawings gave the Conservatoir
 - [École Centrale des Arts et Manufactures](/view.html?p=notes/social/actor/private/education/fra/ecole-centrale-des-arts-et-manufactures.md) — the private engineering school of the same industrial moment
 - [Société d'encouragement pour l'industrie nationale](/view.html?p=notes/social/collective/governance/actor/instance/development/societe-encouragement-industrie-nationale.md) — the 1801 society that worked alongside the Conservatoire
 - [France](/view.html?p=notes/social/collective/polity/instance/fra/france.md) — the polity
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md) — the element type
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) — the element type
 - [A Guide to Historical Technical Literature](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-technical-literature.md) — the corpus reading on technical texts
 
 ## References

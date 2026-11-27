@@ -71,6 +71,6 @@ Readable secondarily as a `Research Actor` — the observatory of 1711 and the i
 - [University of Bologna — Wikipedia](https://en.wikipedia.org/wiki/University_of_Bologna) (names, 1088 and the *Authentica habita* of 1158, the nations and student government, the Observatory, Bassi and Gozzadini, organization, 11 schools and 33 departments)
 - [Authentica habita](https://en.wikipedia.org/wiki/Authentica_habita) (Frederick I Barbarossa's document of c. 1155, setting out the rights of students and scholars; dated 1158 for Bologna)
 - [University](/view.html?p=notes/social/actor/university.md) (the kind this instance realizes; the students' constitution)
-- [Education Actor](/view.html?p=notes/social/actor/education-actor.md)
+- [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md)
 - [Leiden University](/view.html?p=notes/social/actor/private/education/nld/leiden-university.md) (the masters' constitution, in 1575)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
