@@ -159990,6 +159990,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "Rewrite the stub as a case study: the 22 January 2024 launch and the CNDI, the six missions with their targets, the governance chain (CNDI, MDIC, sectoral ministries, financing agencies), the R$300bn Plano Mais Produção through BNDES, Finep and Embrapii, the instrument mix, the critique kept as the note's own argument (too many projects, unrealistic targets, no institutional design, not multidimensional, no transparency, mission-oriented frame as the wrong organising principle), and an assessment that the financing is the plan's real content while the missions are promises."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Retarget the mission-oriented link to the guidance branch and drop 'innovation' from the label."
    }
   ]
  },
@@ -160090,6 +160095,16 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: formulation, regulation, supply chain and the biodiversity input; the low-capital entry sector."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/action/guidance/mission-oriented-policy.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "move",
+    "summary": "Move from social/synontic/ideational/mission-oriented-innovation-policy.md into the action-guidance branch: mission-oriented policy is normative guidance for public action, not a school of thought. Retitle to Mission-Oriented Policy, type it as an instance of Strategy, add the what-it-is-not boundary, the decomposition of components and failure modes, and the design rules and failure modes sections."
    }
   ]
  }
