@@ -3,7 +3,7 @@
   "title": "Scientific Facet Representation",
   "version": 1,
   "description": "Indicative profiles of scientific-research facets and the collective actors that compose them.",
-  "updated": "2026-11-22"
+  "updated": "2026-11-27"
  },
  "actors": [
   {
@@ -11303,6 +11303,514 @@
      }
     ]
    }
+  },
+  {
+   "id": "french-academy-of-sciences",
+   "name": "Académie des sciences",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/french-academy-of-sciences.md",
+   "profile": {
+    "type": "research institute",
+    "country": "France",
+    "nationality": "",
+    "founded": "",
+    "ownership": "public",
+    "legal-form": "research institute",
+    "scale": "",
+    "role": "research performer",
+    "mandate": "The French Academy of Sciences (Académie des sciences) is the scientific academy of the Institut de France, founded in Paris in 1666 under Louis XIV and Colbert. Suppressed in 1793, it was re-established in 1795 within the Institut national and has been one of the Institut de France’s five academies since 1803.",
+    "position": "France research system",
+    "domains": [],
+    "sectors": [],
+    "disciplines": [],
+    "lifecycle": [
+     "research",
+     "development"
+    ],
+    "dominant-stage": "research",
+    "upstream": "",
+    "downstream": "",
+    "activities": [
+     "research"
+    ],
+    "research-mode": "",
+    "development-mode": "",
+    "outputs": [
+     "publications",
+     "reports"
+    ],
+    "flagship-outputs": "",
+    "ip-regime": "",
+    "temporal-scope": [
+     "project",
+     "programme"
+    ],
+    "horizon": "",
+    "continuity": "",
+    "financing": [
+     "public appropriation"
+    ],
+    "main-funders": "",
+    "budget-share": "",
+    "interaction": [
+     "collaboration"
+    ],
+    "partners": "",
+    "openness": "",
+    "governance": "",
+    "coordination": "",
+    "autonomy": "",
+    "accountability": "",
+    "infrastructure": [],
+    "people": "",
+    "talent": "",
+    "notable": "mapped from the actor corpus",
+    "confidence": "low",
+    "tags": [
+     "country:FR",
+     "actor:french-academy-of-sciences"
+    ],
+    "timeline": []
+   },
+   "activityLevels": {
+    "problem-formulation": 5,
+    "basic-research": 6,
+    "exploratory-research": 7,
+    "applied-research": 8,
+    "technical-specification": 6,
+    "development": 7,
+    "technical-examination": 7,
+    "technical-production": 2,
+    "dissemination": 5,
+    "technology-transfer": 5,
+    "adoption": 3,
+    "commercialization": 2,
+    "modification": 2,
+    "adaptation": 2,
+    "improvement": 2,
+    "maintenance": 1,
+    "integration": 4
+   },
+   "detail": {
+    "summary": "The French Academy of Sciences (Académie des sciences) is the scientific academy of the Institut de France, founded in Paris in 1666 under Louis XIV and Colbert. Suppressed in 1793, it was re-established in 1795 within the Institut national and has been one of the Institut de France’s five academies since 1803.",
+    "metrics": {},
+    "sources": [
+     {
+      "label": "Corpus note",
+      "url": "/view.html?p=notes/social/collective/governance/actor/instance/research/fra/french-academy-of-sciences.md"
+     },
+     {
+      "label": "Profile data",
+      "url": "technical-facet-representation.json"
+     }
+    ]
+   },
+   "group": "Government and academies",
+   "kind": "academy",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1666,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "observatoire-de-paris",
+   "name": "Observatoire de Paris",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Observatoire de Paris."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1667,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "pasteur-institute",
+   "name": "Institut Pasteur",
+   "country": "FR",
+   "note": "notes/social/actor/private/research/fra/pasteur-institute.md",
+   "profile": {
+    "type": "research institute",
+    "country": "France",
+    "nationality": "",
+    "founded": "",
+    "ownership": "private",
+    "legal-form": "research institute",
+    "scale": "",
+    "role": "research performer",
+    "mandate": "ID: PRO-1413",
+    "position": "France research system",
+    "domains": [],
+    "sectors": [],
+    "disciplines": [],
+    "lifecycle": [
+     "research",
+     "development"
+    ],
+    "dominant-stage": "research",
+    "upstream": "",
+    "downstream": "",
+    "activities": [
+     "research"
+    ],
+    "research-mode": "",
+    "development-mode": "",
+    "outputs": [
+     "publications",
+     "reports"
+    ],
+    "flagship-outputs": "",
+    "ip-regime": "",
+    "temporal-scope": [
+     "project",
+     "programme"
+    ],
+    "horizon": "",
+    "continuity": "",
+    "financing": [],
+    "main-funders": "",
+    "budget-share": "",
+    "interaction": [
+     "collaboration"
+    ],
+    "partners": "",
+    "openness": "",
+    "governance": "",
+    "coordination": "",
+    "autonomy": "",
+    "accountability": "",
+    "infrastructure": [],
+    "people": "",
+    "talent": "",
+    "notable": "mapped from the actor corpus",
+    "confidence": "low",
+    "tags": [
+     "country:FR",
+     "actor:pasteur-institute"
+    ],
+    "timeline": []
+   },
+   "activityLevels": {
+    "problem-formulation": 5,
+    "basic-research": 6,
+    "exploratory-research": 7,
+    "applied-research": 8,
+    "technical-specification": 6,
+    "development": 7,
+    "technical-examination": 7,
+    "technical-production": 2,
+    "dissemination": 5,
+    "technology-transfer": 5,
+    "adoption": 3,
+    "commercialization": 2,
+    "modification": 2,
+    "adaptation": 2,
+    "improvement": 2,
+    "maintenance": 1,
+    "integration": 4
+   },
+   "detail": {
+    "summary": "ID: PRO-1413",
+    "metrics": {},
+    "sources": [
+     {
+      "label": "Corpus note",
+      "url": "/view.html?p=notes/social/actor/private/research/fra/pasteur-institute.md"
+     },
+     {
+      "label": "Profile data",
+      "url": "technical-facet-representation.json"
+     }
+    ]
+   },
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1887,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "centre-national-de-la-recherche-scientifique",
+   "name": "Centre national de la recherche scientifique (CNRS)",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/research/fra/cnrs/centre-national-de-la-recherche-scientifique.md",
+   "profile": {
+    "type": "research institute",
+    "country": "France",
+    "nationality": "",
+    "founded": "",
+    "ownership": "public",
+    "legal-form": "research institute",
+    "scale": "",
+    "role": "research performer",
+    "mandate": "Centre National de la Recherche Scientifique is a collective research actor in France.",
+    "position": "France research system",
+    "domains": [],
+    "sectors": [],
+    "disciplines": [],
+    "lifecycle": [
+     "research",
+     "development"
+    ],
+    "dominant-stage": "research",
+    "upstream": "",
+    "downstream": "",
+    "activities": [
+     "research"
+    ],
+    "research-mode": "",
+    "development-mode": "",
+    "outputs": [
+     "publications",
+     "reports"
+    ],
+    "flagship-outputs": "",
+    "ip-regime": "",
+    "temporal-scope": [
+     "project",
+     "programme"
+    ],
+    "horizon": "",
+    "continuity": "",
+    "financing": [
+     "public appropriation"
+    ],
+    "main-funders": "",
+    "budget-share": "",
+    "interaction": [
+     "collaboration"
+    ],
+    "partners": "",
+    "openness": "",
+    "governance": "",
+    "coordination": "",
+    "autonomy": "",
+    "accountability": "",
+    "infrastructure": [],
+    "people": "",
+    "talent": "",
+    "notable": "mapped from the actor corpus",
+    "confidence": "low",
+    "tags": [
+     "country:FR",
+     "actor:centre-national-de-la-recherche-scientifique"
+    ],
+    "timeline": []
+   },
+   "activityLevels": {
+    "problem-formulation": 5,
+    "basic-research": 6,
+    "exploratory-research": 7,
+    "applied-research": 8,
+    "technical-specification": 6,
+    "development": 7,
+    "technical-examination": 7,
+    "technical-production": 2,
+    "dissemination": 5,
+    "technology-transfer": 5,
+    "adoption": 3,
+    "commercialization": 2,
+    "modification": 2,
+    "adaptation": 2,
+    "improvement": 2,
+    "maintenance": 1,
+    "integration": 4
+   },
+   "detail": {
+    "summary": "Centre National de la Recherche Scientifique is a collective research actor in France.",
+    "metrics": {},
+    "sources": [
+     {
+      "label": "Corpus note",
+      "url": "/view.html?p=notes/social/collective/governance/actor/instance/research/fra/cnrs/centre-national-de-la-recherche-scientifique.md"
+     },
+     {
+      "label": "Profile data",
+      "url": "technical-facet-representation.json"
+     }
+    ]
+   },
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1939,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "inserm",
+   "name": "INSERM",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "INSERM."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1964,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "college-de-france",
+   "name": "Collège de France",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "college system",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "college system",
+    "role": "research performer",
+    "mandate": "Collège de France."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "college system",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1530,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-normale-superieure",
+   "name": "École normale supérieure",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École normale supérieure."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1794,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "universite-paris-saclay",
+   "name": "Université Paris-Saclay",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "Université Paris-Saclay."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 2019,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "museum-national-d-histoire-naturelle",
+   "name": "Muséum national d'histoire naturelle",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Muséum national d'histoire naturelle."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1793,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   }
  ],
  "facets": [
@@ -15776,6 +16284,301 @@
    "references": [],
    "seeAlso": [],
    "periodisationRef": "technical-facet-representation.json#us-technical-research"
+  },
+  {
+   "id": "france-scientific-research",
+   "name": "France — Scientific Research Facet",
+   "region": "France",
+   "aspect": "scientific research",
+   "actors": [
+    "french-academy-of-sciences",
+    "observatoire-de-paris",
+    "pasteur-institute",
+    "centre-national-de-la-recherche-scientifique",
+    "inserm",
+    "college-de-france",
+    "ecole-normale-superieure",
+    "universite-paris-saclay",
+    "museum-national-d-histoire-naturelle"
+   ],
+   "note": "",
+   "profile": {
+    "region": "France",
+    "aspect": "scientific research",
+    "scope": "the scientific-research facet of France: its actors, domains and outputs",
+    "actor-types": [
+     "universities",
+     "research-institutes",
+     "government-programs"
+    ],
+    "institutional-mix": "academies + research-institutes + universities",
+    "domains": [
+     "basic-science-mathematics",
+     "biotechnology-medicine"
+    ],
+    "lifecycle": [
+     "basic research",
+     "applied research",
+     "development"
+    ],
+    "activities": [
+     "research",
+     "evaluation"
+    ],
+    "outputs": [
+     "publications",
+     "discoveries",
+     "standards"
+    ],
+    "financing": [
+     "public appropriation",
+     "project grant"
+    ],
+    "interaction": [
+     "collaboration",
+     "peer review"
+    ],
+    "governance": "national research system",
+    "coordination": "ministries, academies, institutes",
+    "temporal-scope": [
+     "programme",
+     "career"
+    ],
+    "horizon": "long",
+    "continuity": "continuous",
+    "metrics": [
+     "actors",
+     "domains",
+     "publications"
+    ],
+    "notable": "the scientific side of the same periodisation",
+    "confidence": "medium",
+    "countryCode": "FR",
+    "status": "represented",
+    "coverage": "national",
+    "updated": "2026-11-27"
+   },
+   "detail": {
+    "summary": "French scientific research read across the same thirteen periods: the cathedral schools and the university, the royal academy and the observatory, the Muséum, the Pasteur Institute and the CNRS, then INSERM and the Idex groupings.",
+    "lifecycle-involvement": {},
+    "metrics": {
+     "actors": 8,
+     "domains": 2,
+     "stages": 13,
+     "outputs": 5
+    },
+    "composition": {
+     "universities": [
+      "École normale supérieure",
+      "Université Paris-Saclay"
+     ],
+     "research-institutes": [
+      "Observatoire de Paris",
+      "Institut Pasteur",
+      "CNRS",
+      "INSERM"
+     ],
+     "industry-partners": [],
+     "government-programs": [
+      "Académie des sciences",
+      "Collège de France"
+     ],
+     "people": [],
+     "other": []
+    },
+    "note": "Scientific outputs are counted only where the institution is datable; the medieval schools produced no publications in the modern sense."
+   },
+   "sources": [
+    {
+     "id": "src-fr-men",
+     "label": "Ministère de l'Enseignement supérieur et de la Recherche",
+     "url": "https://www.enseignementsup-recherche.gouv.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Research personnel, spending and institutional statistics.",
+     "citation": "Ministère de l'Enseignement supérieur et de la Recherche. (2024). Ministère de l'Enseignement supérieur et de la Recherche. https://www.enseignementsup-recherche.gouv.fr/"
+    },
+    {
+     "id": "src-oecd-fr",
+     "label": "OECD Science, Technology and Innovation Outlook",
+     "url": "https://www.oecd.org/sti/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "R&D intensity and researcher series used for the post-1960 indicator.",
+     "citation": "OECD Science, Technology and Innovation Outlook. (2024). OECD Science, Technology and Innovation Outlook. https://www.oecd.org/sti/"
+    },
+    {
+     "id": "src-cnrs-history",
+     "label": "CNRS — history and organisation",
+     "url": "https://www.cnrs.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1939 founding, the institutes and the unit network.",
+     "citation": "CNRS — history and organisation. (2024). CNRS — history and organisation. https://www.cnrs.fr/"
+    },
+    {
+     "id": "src-picard-cnrs",
+     "label": "Picard, J.-F., La République des savants (1990)",
+     "url": "https://www.cnrs.fr/",
+     "kind": "scholarly",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The standard history of the CNRS and the 'scientific Jacobinism' reading.",
+     "citation": "Picard, J.-F., La République des savants (1990). (2024). Picard, J.-F., La République des savants (1990). https://www.cnrs.fr/"
+    },
+    {
+     "id": "src-academie-sciences",
+     "label": "Académie des sciences — history",
+     "url": "https://www.academie-sciences.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1666 foundation and the academy's role in the state's technical enquiries.",
+     "citation": "Académie des sciences — history. (2024). Académie des sciences — history. https://www.academie-sciences.fr/"
+    },
+    {
+     "id": "src-observatoire-paris",
+     "label": "Observatoire de Paris — history",
+     "url": "https://www.obspm.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1667 foundation and the observatory's instruments.",
+     "citation": "Observatoire de Paris — history. (2024). Observatoire de Paris — history. https://www.obspm.fr/"
+    },
+    {
+     "id": "src-cambridge-history-france",
+     "label": "Cambridge History of France",
+     "url": "https://www.cambridge.org/",
+     "kind": "scholarly",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Medieval and early-modern institutional background.",
+     "citation": "Cambridge History of France. (2024). Cambridge History of France. https://www.cambridge.org/"
+    }
+   ],
+   "definitions": [],
+   "references": [],
+   "periodisationRef": "technical-facet-representation.json#france-technical-research",
+   "seeAlso": [],
+   "stats": [],
+   "indicators": [
+    {
+     "id": "fr-world-publication-share",
+     "label": "World share of scientific publications",
+     "facet": "scientific",
+     "unit": "% of world publications",
+     "chart": "line",
+     "format": {
+      "style": "percent",
+      "decimals": 1
+     },
+     "note": "France's share of world scientific publications, 1996–2020. Source: OST/NSF indicators.",
+     "sourceNote": "Bibliometric shares depend on the database; the series is indicative.",
+     "points": [
+      {
+       "x": 1996,
+       "y": 6.2,
+       "display": "6.2%",
+       "confidence": "estimate",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2010,
+       "y": 4.6,
+       "display": "4.6%",
+       "confidence": "estimate",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2020,
+       "y": 3.9,
+       "display": "3.9%",
+       "confidence": "estimate",
+       "source": "src-eurostat-fr"
+      }
+     ]
+    }
+   ],
+   "domainAssessments": [
+    {
+     "id": "dom-fr-sci-basic-science-mathematics-481",
+     "domain": "basic-science-mathematics",
+     "level": "limited",
+     "facets": [
+      "scientific"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-sci-basic-science-mathematics-1201",
+     "domain": "basic-science-mathematics",
+     "level": "emerging",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1201,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-sci-basic-science-mathematics-1667",
+     "domain": "basic-science-mathematics",
+     "level": "strong",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1667,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-sci-biotechnology-medicine-481",
+     "domain": "biotechnology-medicine",
+     "level": "limited",
+     "facets": [
+      "scientific"
+     ],
+     "from": 481,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-sci-biotechnology-medicine-1667",
+     "domain": "biotechnology-medicine",
+     "level": "emerging",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1667,
+     "to": 1870
+    },
+    {
+     "id": "dom-fr-sci-biotechnology-medicine-1871",
+     "domain": "biotechnology-medicine",
+     "level": "strong",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1871,
+     "to": 2026
+    }
+   ]
   }
  ],
  "actorDimensions": [
@@ -16540,6 +17343,101 @@
     "src-mext"
    ],
    "from": 2019
+  },
+  {
+   "id": "fr-sci-mecanique-celeste-1799",
+   "country": "FR",
+   "year": 1799,
+   "displayYear": "1799",
+   "title": "Laplace's Mécanique céleste",
+   "category": "publications",
+   "kind": "publication",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The five volumes that completed the Newtonian system.",
+   "showInTimeline": true,
+   "from": 1799,
+   "to": 1799,
+   "sources": [
+    "src-academie-sciences"
+   ]
+  },
+  {
+   "id": "fr-sci-pasteur-1881",
+   "country": "FR",
+   "year": 1881,
+   "displayYear": "1881",
+   "title": "Anthrax vaccine",
+   "category": "discoveries",
+   "kind": "discovery",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Pasteur's public demonstration at Pouilly-le-Fort.",
+   "showInTimeline": true,
+   "from": 1881,
+   "to": 1881,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-sci-radium-1898",
+   "country": "FR",
+   "year": 1898,
+   "displayYear": "1898",
+   "title": "Radium",
+   "category": "discoveries",
+   "kind": "discovery",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The Curies isolate radium.",
+   "showInTimeline": true,
+   "from": 1898,
+   "to": 1898,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-sci-annales-1929",
+   "country": "FR",
+   "year": 1929,
+   "displayYear": "1929",
+   "title": "Annales d'histoire économique et sociale",
+   "category": "publications",
+   "kind": "publication",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The journal that founded the Annales school.",
+   "showInTimeline": false,
+   "from": 1929,
+   "to": 1929,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-sci-soleil-2006",
+   "country": "FR",
+   "year": 2006,
+   "displayYear": "2006",
+   "title": "Soleil synchrotron",
+   "category": "infrastructure",
+   "kind": "facility",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The national synchrotron.",
+   "showInTimeline": true,
+   "from": 2006,
+   "to": 2006,
+   "sources": [
+    "src-fr-men"
+   ]
   }
  ],
  "actions": [
@@ -18330,6 +19228,151 @@
    ],
    "from": 2019,
    "polity": "Japan"
+  },
+  {
+   "id": "act-fr-sci-academie",
+   "country": "FR",
+   "label": "Foundation of the Académie des sciences",
+   "polity": "Kingdom of France",
+   "from": 1666,
+   "to": 1699,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Royal patronage of the sciences"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Academy charter"
+   },
+   "operatedBy": [
+    "french-academy-of-sciences"
+   ],
+   "instruments": [
+    "academy",
+    "prize",
+    "correspondence"
+   ],
+   "description": "Colbert's academy was chartered to advise the crown and to certify invention.",
+   "status": "ended",
+   "sources": [
+    "src-academie-sciences"
+   ]
+  },
+  {
+   "id": "act-fr-sci-museum",
+   "country": "FR",
+   "label": "Foundation of the Muséum",
+   "polity": "French Republic",
+   "from": 1793,
+   "to": 1793,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "doctrine",
+     "note": "social/dynamic/action/guidance/doctrine.md",
+     "label": "Public instruction and the collection as instrument"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Decree of 10 June 1793"
+   },
+   "operatedBy": [
+    "museum-national-d-histoire-naturelle"
+   ],
+   "instruments": [
+    "collection",
+    "chair",
+    "garden"
+   ],
+   "description": "The Jardin du Roi became the Muséum, a research and teaching institution with twelve chairs.",
+   "status": "ended",
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "act-fr-sci-pasteur",
+   "country": "FR",
+   "label": "Foundation of the Pasteur Institute",
+   "polity": "French Republic",
+   "from": 1887,
+   "to": 1888,
+   "facets": [
+    "scientific",
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "A private foundation for vaccination and microbiology"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Pasteur Institute charter"
+   },
+   "operatedBy": [
+    "pasteur-institute"
+   ],
+   "instruments": [
+    "laboratory",
+    "vaccine",
+    "subscription"
+   ],
+   "description": "The institute was founded by international subscription in 1887 and opened in 1888 as a vaccination and research centre.",
+   "status": "ended",
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "act-fr-sci-inserm",
+   "country": "FR",
+   "label": "Creation of INSERM",
+   "polity": "French Republic",
+   "from": 1964,
+   "to": 1964,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Medical research as a state mission"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Decree of 1964"
+   },
+   "operatedBy": [
+    "inserm"
+   ],
+   "instruments": [
+    "laboratory",
+    "grant",
+    "clinical research"
+   ],
+   "description": "INSERM consolidated the medical research institutes into a national mission agency.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
   }
  ],
  "actorRelations": [

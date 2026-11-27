@@ -3883,7 +3883,7 @@
   },
   {
    "id": "ecole-centrale-des-arts-et-manufactures",
-   "name": "École Centrale des Arts et Manufactures",
+   "name": "École centrale des arts et manufactures",
    "country": "FR",
    "note": "notes/social/actor/private/education/fra/ecole-centrale-des-arts-et-manufactures.md",
    "profile": {
@@ -3979,7 +3979,19 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1829,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "university-of-bologna",
@@ -7712,11 +7724,23 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Government and academies",
+   "kind": "academy",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1795,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "paris-institute-of-political-studies",
-   "name": "Paris Institute of Political Studies",
+   "name": "Sciences Po",
    "country": "FR",
    "note": "notes/social/actor/private/research/fra/paris-institute-of-political-studies.md",
    "profile": {
@@ -7812,11 +7836,23 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1872,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "pasteur-institute",
-   "name": "Pasteur Institute",
+   "name": "Institut Pasteur",
    "country": "FR",
    "note": "notes/social/actor/private/research/fra/pasteur-institute.md",
    "profile": {
@@ -7912,7 +7948,19 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1887,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   },
   {
    "id": "centre-for-advanced-structural-ceramics",
@@ -12928,7 +12976,19 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Government and academies",
+   "kind": "bureau",
+   "status": "dissolved",
+   "activeSpans": [
+    {
+     "from": 1669,
+     "to": 1791
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "industrial-development-bureau",
@@ -18749,7 +18809,7 @@
   },
   {
    "id": "centre-national-de-la-recherche-scientifique",
-   "name": "Centre National de la Recherche Scientifique",
+   "name": "Centre national de la recherche scientifique (CNRS)",
    "country": "FR",
    "note": "notes/social/collective/governance/actor/instance/research/fra/cnrs/centre-national-de-la-recherche-scientifique.md",
    "profile": {
@@ -18847,11 +18907,23 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1939,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   },
   {
    "id": "french-academy-of-sciences",
-   "name": "French Academy of Sciences",
+   "name": "Académie des sciences",
    "country": "FR",
    "note": "notes/social/collective/governance/actor/instance/research/fra/french-academy-of-sciences.md",
    "profile": {
@@ -18949,7 +19021,19 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "Government and academies",
+   "kind": "academy",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1666,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "inrae",
@@ -19055,11 +19139,23 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1946,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   },
   {
    "id": "institut-national-de-recherche-en-informatique-et-en",
-   "name": "Institut National de Recherche en Informatique et en Automatique (INRIA)",
+   "name": "INRIA",
    "country": "FR",
    "note": "notes/social/collective/governance/actor/instance/research/fra/institut-national-de-recherche-en-informatique-et-en.md",
    "profile": {
@@ -19157,11 +19253,23 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1967,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "office-national-d-etudes-et-de-recherches-aerospatiales-onera",
-   "name": "Office National d'Études et de Recherches Aérospatiales (ONERA)",
+   "name": "ONERA",
    "country": "FR",
    "note": "notes/social/collective/governance/actor/instance/research/fra/office-national-d-etudes-et-de-recherches-aerospatiales-onera.md",
    "profile": {
@@ -19259,7 +19367,19 @@
       "url": "technical-facet-representation.json"
      }
     ]
-   }
+   },
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1946,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
   },
   {
    "id": "agri-food-and-biosciences-institute-afbi",
@@ -36584,6 +36704,342 @@
      }
     ]
    }
+  },
+  {
+   "id": "observatoire-de-paris",
+   "name": "Observatoire de Paris",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Observatoire de Paris."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1667,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "college-de-france",
+   "name": "Collège de France",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "college system",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "college system",
+    "role": "research performer",
+    "mandate": "Collège de France."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "college system",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1530,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-nationale-des-ponts-et-chaussees",
+   "name": "École nationale des ponts et chaussées",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École nationale des ponts et chaussées."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1716,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-nationale-superieure-des-mines-de-paris",
+   "name": "École nationale supérieure des mines de Paris",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École nationale supérieure des mines de Paris."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1783,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "museum-national-d-histoire-naturelle",
+   "name": "Muséum national d'histoire naturelle",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "Muséum national d'histoire naturelle."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Government and academies",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1793,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-polytechnique",
+   "name": "École polytechnique",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École polytechnique."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1794,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "conservatoire-national-des-arts-et-metiers",
+   "name": "Conservatoire national des arts et métiers",
+   "country": "FR",
+   "note": "notes/social/collective/governance/actor/instance/education/fra/conservatoire-national-des-arts-et-metiers.md",
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "Conservatoire national des arts et métiers."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1794,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "ecole-normale-superieure",
+   "name": "École normale supérieure",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "École normale supérieure."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1794,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "commissariat-a-l-energie-atomique",
+   "name": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "agency",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "agency",
+    "role": "research performer",
+    "mandate": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "agency",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1945,
+     "to": null
+    }
+   ],
+   "facets": [
+    "technical"
+   ]
+  },
+  {
+   "id": "inserm",
+   "name": "INSERM",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "research-institute",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "research-institute",
+    "role": "research performer",
+    "mandate": "INSERM."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "National laboratories",
+   "kind": "research-institute",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 1964,
+     "to": null
+    }
+   ],
+   "facets": [
+    "scientific"
+   ]
+  },
+  {
+   "id": "agence-nationale-de-la-recherche",
+   "name": "Agence nationale de la recherche (ANR)",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "funder",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "funder",
+    "role": "research performer",
+    "mandate": "Agence nationale de la recherche (ANR)."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Modern institutions",
+   "kind": "funder",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 2005,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
+  },
+  {
+   "id": "universite-paris-saclay",
+   "name": "Université Paris-Saclay",
+   "country": "FR",
+   "note": null,
+   "profile": {
+    "type": "university",
+    "country": "France",
+    "ownership": "public",
+    "legal-form": "university",
+    "role": "research performer",
+    "mandate": "Université Paris-Saclay."
+   },
+   "activityLevels": {},
+   "detail": {},
+   "group": "Universities",
+   "kind": "university",
+   "status": "active",
+   "activeSpans": [
+    {
+     "from": 2019,
+     "to": null
+    }
+   ],
+   "facets": [
+    "joint"
+   ]
   }
  ],
  "facets": [
@@ -47256,16 +47712,28 @@
    "region": "France",
    "aspect": "technical research",
    "actors": [
-    "ecole-centrale-des-arts-et-manufactures",
+    "observatoire-de-paris",
+    "french-academy-of-sciences",
+    "college-de-france",
     "institut-de-france",
+    "france-inspection-des-manufactures",
+    "ecole-nationale-des-ponts-et-chaussees",
+    "ecole-nationale-superieure-des-mines-de-paris",
+    "museum-national-d-histoire-naturelle",
+    "ecole-polytechnique",
+    "conservatoire-national-des-arts-et-metiers",
+    "ecole-normale-superieure",
+    "ecole-centrale-des-arts-et-manufactures",
     "paris-institute-of-political-studies",
     "pasteur-institute",
-    "france-inspection-des-manufactures",
     "centre-national-de-la-recherche-scientifique",
-    "french-academy-of-sciences",
+    "commissariat-a-l-energie-atomique",
     "inrae",
+    "office-national-d-etudes-et-de-recherches-aerospatiales-onera",
+    "inserm",
     "institut-national-de-recherche-en-informatique-et-en",
-    "office-national-d-etudes-et-de-recherches-aerospatiales-onera"
+    "agence-nationale-de-la-recherche",
+    "universite-paris-saclay"
    ],
    "note": "",
    "profile": {
@@ -47318,35 +47786,51 @@
      "actors",
      "domains"
     ],
-    "notable": "mapped from the actor corpus",
-    "confidence": "low"
+    "notable": "thirteen periods from the Merovingian workshops to the 2026 research system",
+    "confidence": "medium",
+    "countryCode": "FR",
+    "status": "represented",
+    "coverage": "national",
+    "updated": "2026-11-27"
    },
    "detail": {
-    "summary": "The technical-research landscape of France, mapped from its collective research and industrial-development actors.",
+    "summary": "The technical-research landscape of France from the Merovingian workshops to the 2026 research system: the cathedral schools and the Gothic yard, the royal academies and the engineer corps, the revolutionary institutions, the grandes écoles and the university, and the postwar mission agencies.",
     "lifecycle-involvement": {},
     "metrics": {
-     "actors": 10,
-     "domains": 1,
-     "stages": 0,
-     "outputs": 0
+     "actors": 22,
+     "domains": 10,
+     "stages": 13,
+     "outputs": 16
     },
     "composition": {
      "universities": [
-      "École Centrale des Arts et Manufactures"
+      "École polytechnique",
+      "École nationale des ponts et chaussées",
+      "École nationale supérieure des mines de Paris",
+      "Conservatoire national des arts et métiers",
+      "École normale supérieure",
+      "École centrale des arts et manufactures",
+      "Sciences Po",
+      "Université Paris-Saclay"
      ],
      "research-institutes": [
-      "Institut de France",
-      "Paris Institute of Political Studies",
-      "Pasteur Institute",
-      "Centre National de la Recherche Scientifique",
-      "French Academy of Sciences",
+      "Observatoire de Paris",
+      "Institut Pasteur",
+      "CNRS",
       "INRAE",
-      "Institut National de Recherche en Informatique et en Automatique (INRIA)",
-      "Office National d'Études et de Recherches Aérospatiales (ONERA)"
+      "INSERM",
+      "INRIA",
+      "ONERA",
+      "Muséum national d'histoire naturelle"
      ],
      "industry-partners": [],
      "government-programs": [
-      "Inspection des manufactures"
+      "Académie des sciences",
+      "Collège de France",
+      "Institut de France",
+      "Inspection des manufactures",
+      "CEA",
+      "ANR"
      ],
      "people": [],
      "other": []
@@ -47356,8 +47840,840 @@
       "label": "Profile data",
       "url": "technical-facet-representation.json"
      }
-    ]
-   }
+    ],
+    "note": "The medieval periods are documented by institutions and buildings rather than by statistics; the R&D series begins in 1963."
+   },
+   "periods": [
+    {
+     "id": "481-987",
+     "label": "481–987",
+     "from": 481,
+     "to": 987,
+     "title": "Merovingian and Carolingian Workshops",
+     "tagline": "Monastic estates, scriptoria and the first machine books",
+     "approach": "The Frankish kingdoms ran on estates, monasteries and courts. Building in stone and timber, milling, ironworking, salt and glass were the technical base; the monastery was the institution that kept the texts and the workshops together. There was no research system, and no statistics before the ninth century at the earliest.",
+     "sourceNote": "Dates and populations are approximate; no institutional record survives for most workshops.",
+     "eraLabel": "Merovingian"
+    },
+    {
+     "id": "988-1200",
+     "label": "988–1200",
+     "from": 988,
+     "to": 1200,
+     "title": "Romanesque and the Cathedral Schools",
+     "tagline": "Building yards, cathedral schools and the beginning of the Latin translation movement",
+     "approach": "The great Romanesque and early Gothic yards organised labour, stone, timber and geometry at a scale no single master could hold in his head; the cathedral schools of Chartres, Laon and Paris taught the quadrivium in which geometry and astronomy were technical subjects. Arabic and Greek texts entered through Toledo and Sicily, and with them optics, algebra and the astrolabe.",
+     "sourceNote": "Dating of individual buildings is contested within decades.",
+     "eraLabel": "Romanesque"
+    },
+    {
+     "id": "1201-1348",
+     "label": "1201–1348",
+     "from": 1201,
+     "to": 1348,
+     "title": "The University of Paris and Gothic Construction",
+     "tagline": "A chartered university, the Gothic workshop and the optics of perspective",
+     "approach": "The University of Paris received its statutes around 1200 and became the model of the chartered studium; the mendicant orders built their own schools beside it. Gothic construction reached its structural limit in the great vaults; the perspectivist tradition — Bacon, Witelo, Pecham — made optics a mathematical discipline in the Latin West.",
+     "sourceNote": "The 'university' of 1200 is a process of charters, not a founding act.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1349-1453",
+     "label": "1349–1453",
+     "from": 1349,
+     "to": 1453,
+     "title": "Plague, War and Fortification",
+     "tagline": "Demographic collapse, artillery and the trace italienne in embryo",
+     "approach": "The Black Death removed a third or more of the population and with it much of the demand for building; the Hundred Years War turned the engineer toward artillery, gunpowder and the low, thick-walled fortification that would become the trace italienne. Technical knowledge survived in the arsenals and the masons' lodges rather than in the schools.",
+     "sourceNote": "Population estimates for 1348–1453 are ranges, not counts.",
+     "eraLabel": "Plague,"
+    },
+    {
+     "id": "1454-1610",
+     "label": "1454–1610",
+     "from": 1454,
+     "to": 1610,
+     "title": "Printing, the Collège Royal and Renaissance Engineering",
+     "tagline": "The printed book, the royal reader and the military engineer",
+     "approach": "Printing arrived in Paris in 1470 and made the technical book reproducible; François I founded the Collège royal in 1530 to teach outside the university's control — mathematics, Greek, Hebrew, medicine. The Italian wars imported the fortification engineer, and the royal corps of engineers began to form around the artillery.",
+     "sourceNote": "Print runs and readership before 1600 are poorly documented in France.",
+     "eraLabel": "Printing,"
+    },
+    {
+     "id": "1611-1666",
+     "label": "1611–1666",
+     "from": 1611,
+     "to": 1666,
+     "title": "The Republic of Letters",
+     "tagline": "Correspondence networks, instruments and the mathematical academy in the making",
+     "approach": "Mersenne's correspondence linked Paris to Galileo, Descartes, Hobbes and Gassendi; the Pascals built calculating machines; the telescope and microscope entered the cabinet. The academy was not yet an institution, but the network that would staff it was in place.",
+     "sourceNote": "The correspondence is the record; institutional membership is not.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1667-1789",
+     "label": "1667–1789",
+     "from": 1667,
+     "to": 1789,
+     "title": "The Académie des Sciences and the State Engineer",
+     "tagline": "Royal academies, the observatory, the engineer corps and the Encyclopédie",
+     "approach": "Colbert founded the Académie des sciences in 1666 and the Paris Observatory in 1667; the Corps des ponts et chaussées was created in 1716 and the École des mines in 1783. The state now employed savants and engineers and asked them for roads, canals, maps, standards and machines, and the Encyclopédie turned the trades into a public body of knowledge.",
+     "sourceNote": "Academy membership is documented; the number of practising engineers is not.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1790-1815",
+     "label": "1790–1815",
+     "from": 1790,
+     "to": 1815,
+     "title": "The Revolution's Institutions",
+     "tagline": "Polytechnique, the Conservatoire, the Muséum, the metric system",
+     "approach": "The Revolution dissolved the academies and then rebuilt the technical institutions: the Muséum national d'histoire naturelle (1793), the École polytechnique (1794), the Conservatoire national des arts et métiers (1794) and the Institut de France (1795). The metric system was legislated in 1795 and became the state's standard of measurement.",
+     "sourceNote": "Several institutions were founded, suppressed and refounded within five years.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1816-1870",
+     "label": "1816–1870",
+     "from": 1816,
+     "to": 1870,
+     "title": "Engineering State and Industrial Laboratory",
+     "tagline": "Corps, railways, chemistry and the laboratory beside the factory",
+     "approach": "The polytechnic corps built the railways, bridges, lighthouses and telegraph; the chemistry laboratory became the model of a research institution, with Lavoisier's inheritance turning into Liebig-style teaching at the École centrale and the Sorbonne. Pasteur's work on fermentation and germs (1860s) made the laboratory the source of an industrial process.",
+     "sourceNote": "Industrial R&D before 1870 is documented firm by firm, not as a national series.",
+     "eraLabel": "Engineering"
+    },
+    {
+     "id": "1871-1914",
+     "label": "1871–1914",
+     "from": 1871,
+     "to": 1914,
+     "title": "The Third Republic University",
+     "tagline": "Universities rebuilt, the École pratique, radium and the physics laboratory",
+     "approach": "The Third Republic rebuilt the universities as state institutions with laboratories and chairs, founded the École pratique des hautes études (1868) as a research school, and saw the Curies' radium work (1898) make Paris a centre of physics. The grandes écoles kept their separate, examination-based route.",
+     "sourceNote": "University budgets and student numbers are available from the 1880s.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1915-1945",
+     "label": "1915–1945",
+     "from": 1915,
+     "to": 1945,
+     "title": "War, ONRSII and the Founding of the CNRS",
+     "tagline": "Applied research offices, the 1939 merger and the Vichy years",
+     "approach": "The First World War created the offices of invention and the habit of mobilising scientists; the ONRSII (1922) and the Caisse nationale de la recherche scientifique (1930) prepared the merger that produced the CNRS on 19 October 1939. Vichy kept the CNRS and confirmed its director; the Liberation reorganised it under Joliot-Curie.",
+     "sourceNote": "The 1939–1945 record is partly closed or lost.",
+     "eraLabel": "War,"
+    },
+    {
+     "id": "1946-1981",
+     "label": "1946–1981",
+     "from": 1946,
+     "to": 1981,
+     "title": "The Planned Research State",
+     "tagline": "CEA, INRA, INSERM, INRIA and the grandes programmes",
+     "approach": "The postwar state built mission agencies: the CEA (1945), INRA (1946), ONERA (1946), INSERM (1964), INRIA (1967). The CNRS budget doubled between 1959 and 1962 and the unités associées (1966) put national staff inside university laboratories. The Plan Calcul (1966) tried to build a French computer industry.",
+     "sourceNote": "R&D statistics exist from the early 1960s; earlier figures are reconstructions.",
+     "eraLabel": "The"
+    },
+    {
+     "id": "1982-2026",
+     "label": "1982–2026",
+     "from": 1982,
+     "to": 2026,
+     "title": "Universities, Agencies and Concentration",
+     "tagline": "The research law, the ANR, the competitiveness clusters and the Idex",
+     "approach": "The 1982 Chevènement law gave researchers a civil-service status; the 2005 reform created the ANR and the pôles de compétitivité; the 2010 Idex policy concentrated universities into large groupings (Paris-Saclay, PSL, Aix-Marseille). The 2025 AI Action Summit marked the state's return as a convenor of industrial AI policy.",
+     "sourceNote": "The last two years are provisional.",
+     "eraLabel": "Universities,"
+    }
+   ],
+   "sources": [
+    {
+     "id": "src-fr-insee",
+     "label": "INSEE",
+     "url": "https://www.insee.fr/en/accueil",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Population, employment and historical series for France.",
+     "citation": "INSEE. (2024). INSEE. https://www.insee.fr/en/accueil"
+    },
+    {
+     "id": "src-fr-men",
+     "label": "Ministère de l'Enseignement supérieur et de la Recherche",
+     "url": "https://www.enseignementsup-recherche.gouv.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Research personnel, spending and institutional statistics.",
+     "citation": "Ministère de l'Enseignement supérieur et de la Recherche. (2024). Ministère de l'Enseignement supérieur et de la Recherche. https://www.enseignementsup-recherche.gouv.fr/"
+    },
+    {
+     "id": "src-oecd-fr",
+     "label": "OECD Science, Technology and Innovation Outlook",
+     "url": "https://www.oecd.org/sti/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "R&D intensity and researcher series used for the post-1960 indicator.",
+     "citation": "OECD Science, Technology and Innovation Outlook. (2024). OECD Science, Technology and Innovation Outlook. https://www.oecd.org/sti/"
+    },
+    {
+     "id": "src-unesco-fr",
+     "label": "UNESCO Institute for Statistics",
+     "url": "https://uis.unesco.org/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Cross-check for R&D and publication series.",
+     "citation": "UNESCO Institute for Statistics. (2024). UNESCO Institute for Statistics. https://uis.unesco.org/"
+    },
+    {
+     "id": "src-cnrs-history",
+     "label": "CNRS — history and organisation",
+     "url": "https://www.cnrs.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1939 founding, the institutes and the unit network.",
+     "citation": "CNRS — history and organisation. (2024). CNRS — history and organisation. https://www.cnrs.fr/"
+    },
+    {
+     "id": "src-picard-cnrs",
+     "label": "Picard, J.-F., La République des savants (1990)",
+     "url": "https://www.cnrs.fr/",
+     "kind": "scholarly",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The standard history of the CNRS and the 'scientific Jacobinism' reading.",
+     "citation": "Picard, J.-F., La République des savants (1990). (2024). Picard, J.-F., La République des savants (1990). https://www.cnrs.fr/"
+    },
+    {
+     "id": "src-academie-sciences",
+     "label": "Académie des sciences — history",
+     "url": "https://www.academie-sciences.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1666 foundation and the academy's role in the state's technical enquiries.",
+     "citation": "Académie des sciences — history. (2024). Académie des sciences — history. https://www.academie-sciences.fr/"
+    },
+    {
+     "id": "src-observatoire-paris",
+     "label": "Observatoire de Paris — history",
+     "url": "https://www.obspm.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "The 1667 foundation and the observatory's instruments.",
+     "citation": "Observatoire de Paris — history. (2024). Observatoire de Paris — history. https://www.obspm.fr/"
+    },
+    {
+     "id": "src-cambridge-history-france",
+     "label": "Cambridge History of France",
+     "url": "https://www.cambridge.org/",
+     "kind": "scholarly",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Medieval and early-modern institutional background.",
+     "citation": "Cambridge History of France. (2024). Cambridge History of France. https://www.cambridge.org/"
+    },
+    {
+     "id": "src-eurostat-fr",
+     "label": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Contemporary R&D and innovation series.",
+     "citation": "Eurostat. (2024). Eurostat. https://ec.europa.eu/eurostat"
+    },
+    {
+     "id": "src-inpi",
+     "label": "INPI — patents",
+     "url": "https://www.inpi.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Patent counts used as a proxy for industrial invention.",
+     "citation": "INPI — patents. (2024). INPI — patents. https://www.inpi.fr/"
+    },
+    {
+     "id": "src-fr-education",
+     "label": "Ministère de l'Éducation nationale — history of institutions",
+     "url": "https://www.education.gouv.fr/",
+     "kind": "official",
+     "facets": [
+      "technical",
+      "scientific"
+     ],
+     "note": "Founding dates of the grandes écoles and the universities.",
+     "citation": "Ministère de l'Éducation nationale — history of institutions. (2024). Ministère de l'Éducation nationale — history of institutions. https://www.education.gouv.fr/"
+    }
+   ],
+   "definitions": [],
+   "references": [],
+   "seeAlso": [],
+   "stats": [
+    {
+     "id": "stat-fr-1700-population",
+     "series": "population",
+     "label": "Population",
+     "display": "~21m",
+     "unit": "people (millions)",
+     "note": "1700 · estimate",
+     "confidence": "estimate",
+     "order": 0,
+     "year": 1700,
+     "source": "src-fr-insee",
+     "from": 1667,
+     "to": 1789,
+     "facets": [
+      "technical"
+     ],
+     "value": 21,
+     "estimate": true
+    },
+    {
+     "id": "stat-fr-1800-population",
+     "series": "population",
+     "label": "Population",
+     "display": "~29m",
+     "unit": "people (millions)",
+     "note": "1800 · estimate",
+     "confidence": "estimate",
+     "order": 1,
+     "year": 1800,
+     "source": "src-fr-insee",
+     "from": 1790,
+     "to": 1815,
+     "facets": [
+      "technical"
+     ],
+     "value": 29,
+     "estimate": true
+    },
+    {
+     "id": "stat-fr-1900-population",
+     "series": "population",
+     "label": "Population",
+     "display": "38.9m",
+     "unit": "people (millions)",
+     "note": "1901 census",
+     "confidence": "official",
+     "order": 2,
+     "year": 1901,
+     "source": "src-fr-insee",
+     "from": 1871,
+     "to": 1914,
+     "facets": [
+      "technical"
+     ],
+     "value": 38.9,
+     "estimate": false
+    },
+    {
+     "id": "stat-fr-1960-rd",
+     "series": "rd-spending",
+     "label": "R&D spending",
+     "display": "1.4% GDP",
+     "unit": "% of GDP",
+     "note": "1963 · first comparable estimate",
+     "confidence": "estimate",
+     "order": 3,
+     "year": 1963,
+     "source": "src-oecd-fr",
+     "from": 1946,
+     "to": 1981,
+     "facets": [
+      "technical"
+     ],
+     "value": 1.4,
+     "estimate": true
+    },
+    {
+     "id": "stat-fr-2020-rd",
+     "series": "rd-spending",
+     "label": "R&D spending",
+     "display": "2.3% GDP",
+     "unit": "% of GDP",
+     "note": "2020",
+     "confidence": "official",
+     "order": 4,
+     "year": 2020,
+     "source": "src-oecd-fr",
+     "from": 1982,
+     "to": 2026,
+     "facets": [
+      "technical"
+     ],
+     "value": 2.3,
+     "estimate": false
+    },
+    {
+     "id": "stat-fr-2020-researchers",
+     "series": "researchers",
+     "label": "Researchers",
+     "display": "~300,000 FTE",
+     "unit": "researchers (FTE)",
+     "note": "2020 · full-time equivalent",
+     "confidence": "official",
+     "order": 5,
+     "year": 2020,
+     "source": "src-fr-men",
+     "from": 1982,
+     "to": 2026,
+     "facets": [
+      "technical"
+     ],
+     "value": 300000,
+     "estimate": false
+    }
+   ],
+   "indicators": [
+    {
+     "id": "fr-rd-intensity",
+     "label": "R&D intensity",
+     "facet": "joint",
+     "unit": "% of GDP",
+     "chart": "line",
+     "format": {
+      "style": "percent",
+      "decimals": 1
+     },
+     "note": "Gross domestic expenditure on R&D as a share of GDP, 1945–2020. Sources: OECD, UNESCO, ministère.",
+     "sourceNote": "Pre-1963 points are reconstructions; the 1963 figure is the first comparable estimate.",
+     "points": [
+      {
+       "x": 1945,
+       "y": 0.8,
+       "display": "0.8%",
+       "confidence": "estimate",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 1963,
+       "y": 1.4,
+       "display": "1.4%",
+       "confidence": "estimate",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 1975,
+       "y": 1.8,
+       "display": "1.8%",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 1990,
+       "y": 2.3,
+       "display": "2.3%",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2000,
+       "y": 2.2,
+       "display": "2.2%",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2010,
+       "y": 2.2,
+       "display": "2.2%",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2020,
+       "y": 2.3,
+       "display": "2.3%",
+       "confidence": "official",
+       "source": "src-eurostat-fr"
+      }
+     ]
+    },
+    {
+     "id": "fr-researchers-per-thousand",
+     "label": "Researchers per 1,000 labour force",
+     "facet": "joint",
+     "unit": "researchers per 1,000",
+     "chart": "line",
+     "format": {
+      "style": "number",
+      "decimals": 1
+     },
+     "note": "Researchers per thousand of the labour force, 1960–2020. Source: OECD.",
+     "sourceNote": "The 1960 point is approximate; the series is OECD-harmonised.",
+     "points": [
+      {
+       "x": 1960,
+       "y": 1.5,
+       "display": "1.5",
+       "confidence": "estimate",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 1980,
+       "y": 4.5,
+       "display": "4.5",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2000,
+       "y": 7.0,
+       "display": "7.0",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      },
+      {
+       "x": 2020,
+       "y": 10.6,
+       "display": "10.6",
+       "confidence": "official",
+       "source": "src-oecd-fr"
+      }
+     ]
+    }
+   ],
+   "domainAssessments": [
+    {
+     "id": "dom-fr-nuclear-space-481",
+     "domain": "nuclear-space",
+     "level": "absent",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1870
+    },
+    {
+     "id": "dom-fr-nuclear-space-1871",
+     "domain": "nuclear-space",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1871,
+     "to": 1945
+    },
+    {
+     "id": "dom-fr-nuclear-space-1946",
+     "domain": "nuclear-space",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1946,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-computing-ai-481",
+     "domain": "computing-ai",
+     "level": "absent",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1945
+    },
+    {
+     "id": "dom-fr-computing-ai-1946",
+     "domain": "computing-ai",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1946,
+     "to": 1981
+    },
+    {
+     "id": "dom-fr-computing-ai-1982",
+     "domain": "computing-ai",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1982,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-semiconductors-electronics-481",
+     "domain": "semiconductors-electronics",
+     "level": "absent",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1914
+    },
+    {
+     "id": "dom-fr-semiconductors-electronics-1915",
+     "domain": "semiconductors-electronics",
+     "level": "limited",
+     "facets": [
+      "technical"
+     ],
+     "from": 1915,
+     "to": 1945
+    },
+    {
+     "id": "dom-fr-semiconductors-electronics-1946",
+     "domain": "semiconductors-electronics",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1946,
+     "to": 1981
+    },
+    {
+     "id": "dom-fr-semiconductors-electronics-1982",
+     "domain": "semiconductors-electronics",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1982,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-biotechnology-medicine-481",
+     "domain": "biotechnology-medicine",
+     "level": "limited",
+     "facets": [
+      "scientific"
+     ],
+     "from": 481,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-biotechnology-medicine-1667",
+     "domain": "biotechnology-medicine",
+     "level": "emerging",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1667,
+     "to": 1815
+    },
+    {
+     "id": "dom-fr-biotechnology-medicine-1816",
+     "domain": "biotechnology-medicine",
+     "level": "strong",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1816,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-energy-environment-481",
+     "domain": "energy-environment",
+     "level": "limited",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1453
+    },
+    {
+     "id": "dom-fr-energy-environment-1454",
+     "domain": "energy-environment",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1454,
+     "to": 1789
+    },
+    {
+     "id": "dom-fr-energy-environment-1790",
+     "domain": "energy-environment",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1790,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-materials-chemistry-481",
+     "domain": "materials-chemistry",
+     "level": "limited",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-materials-chemistry-1201",
+     "domain": "materials-chemistry",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1201,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-materials-chemistry-1667",
+     "domain": "materials-chemistry",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1667,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-agriculture-food-481",
+     "domain": "agriculture-food",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1789
+    },
+    {
+     "id": "dom-fr-agriculture-food-1790",
+     "domain": "agriculture-food",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1790,
+     "to": 1815
+    },
+    {
+     "id": "dom-fr-agriculture-food-1816",
+     "domain": "agriculture-food",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1816,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-manufacturing-robotics-481",
+     "domain": "manufacturing-robotics",
+     "level": "limited",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-manufacturing-robotics-1201",
+     "domain": "manufacturing-robotics",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1201,
+     "to": 1789
+    },
+    {
+     "id": "dom-fr-manufacturing-robotics-1790",
+     "domain": "manufacturing-robotics",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1790,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-transport-infrastructure-481",
+     "domain": "transport-infrastructure",
+     "level": "limited",
+     "facets": [
+      "technical"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-transport-infrastructure-1201",
+     "domain": "transport-infrastructure",
+     "level": "emerging",
+     "facets": [
+      "technical"
+     ],
+     "from": 1201,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-transport-infrastructure-1667",
+     "domain": "transport-infrastructure",
+     "level": "strong",
+     "facets": [
+      "technical"
+     ],
+     "from": 1667,
+     "to": 2026
+    },
+    {
+     "id": "dom-fr-basic-science-mathematics-481",
+     "domain": "basic-science-mathematics",
+     "level": "limited",
+     "facets": [
+      "scientific"
+     ],
+     "from": 481,
+     "to": 1200
+    },
+    {
+     "id": "dom-fr-basic-science-mathematics-1201",
+     "domain": "basic-science-mathematics",
+     "level": "emerging",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1201,
+     "to": 1666
+    },
+    {
+     "id": "dom-fr-basic-science-mathematics-1667",
+     "domain": "basic-science-mathematics",
+     "level": "strong",
+     "facets": [
+      "scientific"
+     ],
+     "from": 1667,
+     "to": 2026
+    }
+   ]
   },
   {
    "id": "united-kingdom-technical-research",
@@ -51498,6 +52814,310 @@
     "src-mext"
    ],
    "from": 2019
+  },
+  {
+   "id": "fr-observatoire-paris-1667",
+   "country": "FR",
+   "year": 1667,
+   "displayYear": "1667",
+   "title": "Observatoire de Paris",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "technical"
+   ],
+   "note": "The royal observatory founded under Colbert, still the national observatory.",
+   "showInTimeline": true,
+   "from": 1667,
+   "to": 1667,
+   "sources": [
+    "src-observatoire-paris"
+   ]
+  },
+  {
+   "id": "fr-academie-sciences-1666",
+   "country": "FR",
+   "year": 1666,
+   "displayYear": "1666",
+   "title": "Académie des sciences",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "Colbert's academy, the state's permanent body of savants.",
+   "showInTimeline": true,
+   "from": 1666,
+   "to": 1666,
+   "sources": [
+    "src-academie-sciences"
+   ]
+  },
+  {
+   "id": "fr-encyclopedie-1751",
+   "country": "FR",
+   "year": 1751,
+   "displayYear": "1751",
+   "title": "Encyclopédie",
+   "category": "publications",
+   "kind": "publication",
+   "facets": [
+    "technical"
+   ],
+   "note": "Diderot and d'Alembert's dictionary of the arts and trades, the trades made public.",
+   "showInTimeline": true,
+   "from": 1751,
+   "to": 1751,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-metric-system-1795",
+   "country": "FR",
+   "year": 1795,
+   "displayYear": "1795",
+   "title": "Metric system",
+   "category": "standards",
+   "kind": "standard",
+   "facets": [
+    "technical"
+   ],
+   "note": "The decimal metric system legislated in 1795, the state's standard of measurement.",
+   "showInTimeline": true,
+   "from": 1795,
+   "to": 1795,
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "fr-polytechnique-1794",
+   "country": "FR",
+   "year": 1794,
+   "displayYear": "1794",
+   "title": "École polytechnique",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "technical"
+   ],
+   "note": "The revolutionary engineering school that staffed the corps.",
+   "showInTimeline": true,
+   "from": 1794,
+   "to": 1794,
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "fr-carnot-1824",
+   "country": "FR",
+   "year": 1824,
+   "displayYear": "1824",
+   "title": "Carnot's Réflexions",
+   "category": "publications",
+   "kind": "publication",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Sadi Carnot's 1824 memoir on the motive power of fire, the founding text of thermodynamics.",
+   "showInTimeline": false,
+   "from": 1824,
+   "to": 1824,
+   "sources": [
+    "src-cambridge-history-france"
+   ]
+  },
+  {
+   "id": "fr-pasteur-germs-1864",
+   "country": "FR",
+   "year": 1864,
+   "displayYear": "1864",
+   "title": "Pasteur's germ theory and pasteurisation",
+   "category": "discoveries",
+   "kind": "discovery",
+   "facets": [
+    "scientific"
+   ],
+   "note": "Pasteur's fermentation and germ work, the laboratory as an industrial process.",
+   "showInTimeline": true,
+   "from": 1864,
+   "to": 1864,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-radium-1898",
+   "country": "FR",
+   "year": 1898,
+   "displayYear": "1898",
+   "title": "Radium",
+   "category": "discoveries",
+   "kind": "discovery",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The Curies' radium work, which made Paris a centre of physics.",
+   "showInTimeline": true,
+   "from": 1898,
+   "to": 1898,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-cnrs-1939",
+   "country": "FR",
+   "year": 1939,
+   "displayYear": "1939",
+   "title": "CNRS",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "The 1939 merger of the funding agency and the laboratory network.",
+   "showInTimeline": true,
+   "from": 1939,
+   "to": 1939,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-zoe-1948",
+   "country": "FR",
+   "year": 1948,
+   "displayYear": "1948",
+   "title": "Zoé, first French reactor",
+   "category": "infrastructure",
+   "kind": "facility",
+   "facets": [
+    "technical"
+   ],
+   "note": "The CEA's first reactor at Fontenay-aux-Roses, 1948.",
+   "showInTimeline": true,
+   "from": 1948,
+   "to": 1948,
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "fr-tgv-1981",
+   "country": "FR",
+   "year": 1981,
+   "displayYear": "1981",
+   "title": "TGV",
+   "category": "infrastructure",
+   "kind": "system",
+   "facets": [
+    "technical"
+   ],
+   "note": "The high-speed train, a state railway and engineering programme.",
+   "showInTimeline": true,
+   "from": 1981,
+   "to": 1981,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-ariane-1979",
+   "country": "FR",
+   "year": 1979,
+   "displayYear": "1979",
+   "title": "Ariane 1",
+   "category": "infrastructure",
+   "kind": "system",
+   "facets": [
+    "technical"
+   ],
+   "note": "The European launcher, with France as the lead partner.",
+   "showInTimeline": true,
+   "from": 1979,
+   "to": 1979,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-minitel-1980",
+   "country": "FR",
+   "year": 1980,
+   "displayYear": "1980",
+   "title": "Minitel",
+   "category": "infrastructure",
+   "kind": "system",
+   "facets": [
+    "technical"
+   ],
+   "note": "The state telematic terminal, an early mass network.",
+   "showInTimeline": true,
+   "from": 1980,
+   "to": 1980,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-anr-2005",
+   "country": "FR",
+   "year": 2005,
+   "displayYear": "2005",
+   "title": "ANR",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "The project-funding agency created in 2005.",
+   "showInTimeline": true,
+   "from": 2005,
+   "to": 2005,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-paris-saclay-2019",
+   "country": "FR",
+   "year": 2019,
+   "displayYear": "2019",
+   "title": "Université Paris-Saclay",
+   "category": "institutions",
+   "kind": "institution",
+   "facets": [
+    "joint"
+   ],
+   "note": "The Idex grouping that consolidated the plateau.",
+   "showInTimeline": true,
+   "from": 2019,
+   "to": 2019,
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "fr-soleil-2006",
+   "country": "FR",
+   "year": 2006,
+   "displayYear": "2006",
+   "title": "Soleil synchrotron",
+   "category": "infrastructure",
+   "kind": "facility",
+   "facets": [
+    "scientific"
+   ],
+   "note": "The national synchrotron at Saint-Aubin.",
+   "showInTimeline": true,
+   "from": 2006,
+   "to": 2006,
+   "sources": [
+    "src-fr-men"
+   ]
   }
  ],
  "institutes": [
@@ -55803,6 +57423,485 @@
    ],
    "from": 2019,
    "polity": "Japan"
+  },
+  {
+   "id": "act-fr-colbert-academies",
+   "country": "FR",
+   "label": "Colbert's Academies",
+   "polity": "Kingdom of France",
+   "from": 1666,
+   "to": 1683,
+   "facets": [
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Royal patronage of science in the service of the state"
+    }
+   ],
+   "organization": {
+    "type": "plan",
+    "note": "social/dynamic/action/organization/plan.md",
+    "label": "Academy and observatory programme"
+   },
+   "operatedBy": [
+    "french-academy-of-sciences",
+    "observatoire-de-paris"
+   ],
+   "instruments": [
+    "academy",
+    "observatory",
+    "chart"
+   ],
+   "description": "Colbert founded the Académie des sciences (1666) and the Paris Observatory (1667) and gave the crown a permanent body of savants to answer technical questions.",
+   "status": "ended",
+   "sources": [
+    "src-academie-sciences",
+    "src-observatoire-paris"
+   ]
+  },
+  {
+   "id": "act-fr-ponts-corps",
+   "country": "FR",
+   "label": "Corps des ponts et chaussées",
+   "polity": "Kingdom of France",
+   "from": 1716,
+   "to": 1789,
+   "facets": [
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "rule",
+     "note": "social/dynamic/action/guidance/rule.md",
+     "label": "A state corps of engineers for roads and bridges"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Charter of the engineer corps"
+   },
+   "operatedBy": [
+    "ecole-nationale-des-ponts-et-chaussees"
+   ],
+   "instruments": [
+    "road",
+    "bridge",
+    "map",
+    "standard"
+   ],
+   "description": "The creation of the Corps des ponts et chaussées gave the monarchy a permanent engineering service and the school that trained it (1716).",
+   "status": "ended",
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "act-fr-revolution-institutions",
+   "country": "FR",
+   "label": "The Revolutionary Institutions",
+   "polity": "French Republic",
+   "from": 1793,
+   "to": 1795,
+   "facets": [
+    "technical",
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "doctrine",
+     "note": "social/dynamic/action/guidance/doctrine.md",
+     "label": "Enlightenment and revolutionary doctrine of public instruction"
+    }
+   ],
+   "organization": {
+    "type": "program",
+    "note": "social/dynamic/action/organization/program.md",
+    "label": "Muséum, Polytechnique, Conservatoire, Institut"
+   },
+   "operatedBy": [
+    "ecole-polytechnique",
+    "conservatoire-national-des-arts-et-metiers",
+    "museum-national-d-histoire-naturelle",
+    "institut-de-france"
+   ],
+   "instruments": [
+    "school",
+    "museum",
+    "standard",
+    "decree"
+   ],
+   "description": "The Convention dissolved the academies and founded the Muséum (1793), the École polytechnique and the Conservatoire (1794), and the Institut de France (1795), then legislated the metric system.",
+   "status": "ended",
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "act-fr-cnrs-founding",
+   "country": "FR",
+   "label": "Founding of the CNRS",
+   "polity": "French Republic",
+   "from": 1939,
+   "to": 1939,
+   "facets": [
+    "technical",
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Coordination of the laboratories for a higher return"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Decree-law of 19 October 1939"
+   },
+   "operatedBy": [
+    "centre-national-de-la-recherche-scientifique"
+   ],
+   "instruments": [
+    "decree",
+    "laboratory network",
+    "grant"
+   ],
+   "description": "The 1939 decree-law merged the Caisse nationale de la recherche scientifique with the Centre national de la recherche scientifique appliquée into one body.",
+   "status": "ended",
+   "sources": [
+    "src-cnrs-history",
+    "src-picard-cnrs"
+   ]
+  },
+  {
+   "id": "act-fr-cea-founding",
+   "country": "FR",
+   "label": "Founding of the CEA",
+   "polity": "Provisional Government of the French Republic",
+   "from": 1945,
+   "to": 1945,
+   "facets": [
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Atomic energy as a state monopoly"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Ordinance of 18 October 1945"
+   },
+   "operatedBy": [
+    "commissariat-a-l-energie-atomique"
+   ],
+   "instruments": [
+    "reactor",
+    "uranium",
+    "laboratory"
+   ],
+   "description": "The CEA was created as a civil and military atomic-energy body directly under the government, with its own laboratories and reactors.",
+   "status": "ended",
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "act-fr-plan-calcul",
+   "country": "FR",
+   "label": "Plan Calcul",
+   "polity": "French Republic",
+   "from": 1966,
+   "to": 1975,
+   "facets": [
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "strategy",
+     "note": "social/dynamic/action/guidance/strategy.md",
+     "label": "A national computer industry"
+    }
+   ],
+   "organization": {
+    "type": "plan",
+    "note": "social/dynamic/action/organization/plan.md",
+    "label": "Plan Calcul"
+   },
+   "operatedBy": [
+    "institut-national-de-recherche-en-informatique-et-en"
+   ],
+   "instruments": [
+    "computer",
+    "subsidy",
+    "merger"
+   ],
+   "description": "The state tried to build a French computer industry by consolidating firms and funding research; INRIA (1967) came out of the same policy.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "act-fr-anr-clusters",
+   "country": "FR",
+   "label": "ANR and the Competitiveness Clusters",
+   "polity": "French Republic",
+   "from": 2005,
+   "to": 2005,
+   "facets": [
+    "joint"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Project funding and territorial innovation policy"
+    }
+   ],
+   "organization": {
+    "type": "program",
+    "note": "social/dynamic/action/organization/program.md",
+    "label": "ANR and pôles de compétitivité"
+   },
+   "operatedBy": [
+    "agence-nationale-de-la-recherche"
+   ],
+   "instruments": [
+    "grant",
+    "cluster",
+    "call for proposals"
+   ],
+   "description": "The 2005 reform created a project-funding agency and designated competitiveness clusters, shifting money from base grants to competitive projects.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "act-fr-idex",
+   "country": "FR",
+   "label": "Idex and University Concentration",
+   "polity": "French Republic",
+   "from": 2010,
+   "to": 2026,
+   "facets": [
+    "joint"
+   ],
+   "guidance": [
+    {
+     "type": "strategy",
+     "note": "social/dynamic/action/guidance/strategy.md",
+     "label": "Concentration of universities into world-ranked groupings"
+    }
+   ],
+   "organization": {
+    "type": "initiative",
+    "note": "social/dynamic/action/organization/initiative.md",
+    "label": "Initiative d'excellence"
+   },
+   "operatedBy": [
+    "universite-paris-saclay"
+   ],
+   "instruments": [
+    "endowment",
+    "merger",
+    "ranking"
+   ],
+   "description": "The Idex policy funded a small number of large university groupings — Paris-Saclay, PSL, Aix-Marseille — and reorganised the map of French higher education.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "act-fr-ai-summit",
+   "country": "FR",
+   "label": "AI Action Summit",
+   "polity": "French Republic",
+   "from": 2025,
+   "to": 2025,
+   "facets": [
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "strategy",
+     "note": "social/dynamic/action/guidance/strategy.md",
+     "label": "Industrial AI policy and international convening"
+    }
+   ],
+   "organization": {
+    "type": "roadmap",
+    "note": "social/dynamic/action/organization/roadmap.md",
+    "label": "AI Action Summit roadmap"
+   },
+   "operatedBy": [
+    "agence-nationale-de-la-recherche"
+   ],
+   "instruments": [
+    "summit",
+    "compute",
+    "standard"
+   ],
+   "description": "France convened the 2025 AI Action Summit and paired it with a national compute and AI investment programme.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
+  },
+  {
+   "id": "act-fr-sci-academie",
+   "country": "FR",
+   "label": "Foundation of the Académie des sciences",
+   "polity": "Kingdom of France",
+   "from": 1666,
+   "to": 1699,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Royal patronage of the sciences"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Academy charter"
+   },
+   "operatedBy": [
+    "french-academy-of-sciences"
+   ],
+   "instruments": [
+    "academy",
+    "prize",
+    "correspondence"
+   ],
+   "description": "Colbert's academy was chartered to advise the crown and to certify invention.",
+   "status": "ended",
+   "sources": [
+    "src-academie-sciences"
+   ]
+  },
+  {
+   "id": "act-fr-sci-museum",
+   "country": "FR",
+   "label": "Foundation of the Muséum",
+   "polity": "French Republic",
+   "from": 1793,
+   "to": 1793,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "doctrine",
+     "note": "social/dynamic/action/guidance/doctrine.md",
+     "label": "Public instruction and the collection as instrument"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Decree of 10 June 1793"
+   },
+   "operatedBy": [
+    "museum-national-d-histoire-naturelle"
+   ],
+   "instruments": [
+    "collection",
+    "chair",
+    "garden"
+   ],
+   "description": "The Jardin du Roi became the Muséum, a research and teaching institution with twelve chairs.",
+   "status": "ended",
+   "sources": [
+    "src-fr-education"
+   ]
+  },
+  {
+   "id": "act-fr-sci-pasteur",
+   "country": "FR",
+   "label": "Foundation of the Pasteur Institute",
+   "polity": "French Republic",
+   "from": 1887,
+   "to": 1888,
+   "facets": [
+    "scientific",
+    "technical"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "A private foundation for vaccination and microbiology"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Pasteur Institute charter"
+   },
+   "operatedBy": [
+    "pasteur-institute"
+   ],
+   "instruments": [
+    "laboratory",
+    "vaccine",
+    "subscription"
+   ],
+   "description": "The institute was founded by international subscription in 1887 and opened in 1888 as a vaccination and research centre.",
+   "status": "ended",
+   "sources": [
+    "src-cnrs-history"
+   ]
+  },
+  {
+   "id": "act-fr-sci-inserm",
+   "country": "FR",
+   "label": "Creation of INSERM",
+   "polity": "French Republic",
+   "from": 1964,
+   "to": 1964,
+   "facets": [
+    "scientific"
+   ],
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Medical research as a state mission"
+    }
+   ],
+   "organization": {
+    "type": "charter",
+    "note": "social/dynamic/action/organization/charter.md",
+    "label": "Decree of 1964"
+   },
+   "operatedBy": [
+    "inserm"
+   ],
+   "instruments": [
+    "laboratory",
+    "grant",
+    "clinical research"
+   ],
+   "description": "INSERM consolidated the medical research institutes into a national mission agency.",
+   "status": "ended",
+   "sources": [
+    "src-fr-men"
+   ]
   }
  ],
  "actorRelations": [
