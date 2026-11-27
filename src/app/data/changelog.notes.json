@@ -96473,6 +96473,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Economic Strategist: replace the two bare Wikipedia URLs with links to the new Li Kwoh-ting and Sun Yun-suan persona notes and one sentence on what each supplied."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the co-editor of the Taiwan industrial-development volume to his persona note."
    }
   ]
  },
@@ -160105,6 +160110,26 @@
     "date": "2026-11-27",
     "kind": "move",
     "summary": "Move from social/synontic/ideational/mission-oriented-innovation-policy.md into the action-guidance branch: mission-oriented policy is normative guidance for public action, not a school of thought. Retitle to Mission-Oriented Policy, type it as an instance of Strategy, add the what-it-is-not boundary, the decomposition of components and failure modes, and the design rules and failure modes sections."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/patarapong-intarakumnerd.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New persona note on Patarapong Intarakumnerd: GRIPS professor and GIST deputy director, SPRU-trained, and the scholar of innovation systems in less successful economies; the 2002 Research Policy diagnosis of Thailand, the 2018 paper with Goto on what public research institutes actually do, and the Taiwan volume co-edited with Gee San."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/research/firm-research.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New domain note on firm research and its promotion: the three non-substitutable functions (problem formulation, absorptive capacity, integration), the division of labour between public institutes, semi-public institutes, contract research organisations and firm laboratories, the five capabilities that must stay in the firm and the four that should leave, the instrument table with its failure modes, the additionality problem, the Thai counter-case, and the Brazilian open question."
    }
   ]
  }
