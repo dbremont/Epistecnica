@@ -21,7 +21,7 @@ tags: [note, cybernetics, adaptive-systems, control, catalog]
 ## The core notes
 
 - [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) — the circuit: sensor, comparator, controller, actuator, plant; gain and delay.
-- [Feedback](/view.html?p=notes/social/relation/economic/feedback.md) — the signal the circuit carries, in natural and economic systems.
+- [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md) — the signal the circuit carries, in natural and economic systems.
 - [Control Theory](/view.html?p=notes/epistemica/adaptative/control-theory.md) — the formal theory of the loop.
 - [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) — the engineering instantiation.
 - [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md) — the closed loop given a body to move.
@@ -31,4 +31,4 @@ tags: [note, cybernetics, adaptive-systems, control, catalog]
 
 The shelf was moved here from the technica corpus: cybernetics is a theory of control, not a technique for producing technical objects, so it belongs with the epistemic elements. The notes that carry instance tables no longer enter the technica atlas; their content stays here and the atlas footnote is the price of the move.
 
-The economic reading of feedback — prices, profits, credit — is in [Feedback](/view.html?p=notes/social/relation/economic/feedback.md); the incentive reading is in [Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md).
+The economic reading of feedback — prices, profits, credit — is in [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md); the incentive reading is in [Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md).

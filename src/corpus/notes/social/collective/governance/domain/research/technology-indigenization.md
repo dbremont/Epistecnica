@@ -6,6 +6,15 @@ tags: [note, social]
 
 > Instruments that turn imported technology into local capability and ownership. Acquiring a licence is not enough: the technology has to be absorbed, adapted, localized and eventually designed at home.
 
+QA:
+
+- On Its Recursive Nature.
+- Connection with Diversification.
+- How to organized temporal action?  Local Support Principle, Maximum Application Principle, Eay of Doing It Locally etc.
+- Production licensing
+- Subcontrading Licencing
+
+
 ## Technology Indigenization Program
 
 > A sequenced program that turns imported technology into local capability and ownership: acquire, absorb, adapt, localize and design.

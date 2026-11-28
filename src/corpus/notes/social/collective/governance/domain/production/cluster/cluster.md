@@ -96,6 +96,9 @@ Distance Measures:
 - Technology Mastery
 - Innovation:  Testing Facilities, …
 - I+D+I: Public, Universities, Private Centers
+- [Industry Collaboration](/view.html?p=notes/social/collective/governance/domain/production/cluster/industry-collaboration.md) — the cooperative work that turns proximity into capability
+- [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the entry-and-expansion sequence that creates a cluster where there was none
+- [Synergy](/view.html?p=notes/social/collective/governance/domain/production/cluster/synergy.md) — the joint effect the concentration produces
 
 ## Effects of Clustering in Industry
 

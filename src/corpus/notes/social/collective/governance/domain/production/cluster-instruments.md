@@ -138,6 +138,11 @@ tags: [note, social]
 **Atlas.** [Subcontracting Linkage Program · #304](/corpus/notes/social/representation/collective-action-instruments.html#instrument/304)
 
 
+## See also
+
+- [Industry Collaboration](/view.html?p=notes/social/collective/governance/domain/production/cluster/industry-collaboration.md) — the firm-to-firm work the instruments support
+- [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — the cluster concept
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

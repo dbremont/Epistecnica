@@ -8,6 +8,14 @@ tags: [note, meta, technical]
 
 > This note is the element's own account — what the type covers, which results it admits, how an element is realized, how the space of elements changes, and how its existence is phased. The decomposition of particular elements stays with the notes that own them and with the [Technica Atlas](/view.html?p=notes/technica/atlas.html); this note states the frame those decompositions presuppose.
 
+> Generation: How new technical elemetns are generated? Which technical elements are involved? (See recursion).
+
+> What is the nature and type of the resulting (generated) technical elements?
+
+> Package Technical Element: Software.
+
+> Naked Technical Element: An Algorithm.
+
 ## Formulation
 
 ### What technical element type does this technical instance belong to?

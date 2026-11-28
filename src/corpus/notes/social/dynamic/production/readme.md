@@ -34,13 +34,13 @@ tags: [note, social, dynamic, production, catalog]
 | `fordism.md` | [Fordism](/view.html?p=notes/technica/production/fordism.md) |
 | `servitization.md` | [Servitization](/view.html?p=notes/technica/production/servitization.md) |
 | `anagenesis.md` | [Creative Destruction](/view.html?p=notes/social/dynamic/phenomena/creative-destruction.md) |
-| `competitiveness.md` | [Competitiveness](/view.html?p=notes/social/dynamic/competition/competitiveness.md) |
+| `competitiveness.md` | [Competitiveness](/view.html?p=notes/social/collective/governance/domain/competition/competitiveness.md) |
 | `subsistence.md` | [Subsistence Agriculture](/view.html?p=notes/technica/production/industry/agriculture/subsistence-agriculture.md) |
 | `gvc.md` | [Global Value Chain](/view.html?p=notes/social/dynamic/trade/global-value-chain.md) |
 | `perishable-agricultural-products-economic-activity.md` | [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/trade/perishable-agricultural-products-economic-activity.md) |
-| `spillover.md` | [Spillover](/view.html?p=notes/social/relation/economic/spillover.md) |
+| `spillover.md` | [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md) |
 | `technical-change.md` | [Technical Change](/view.html?p=notes/technica/meta/technical-change.md) |
-| `technological-transfer.md` | [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md) |
+| `technological-transfer.md` | [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md) |
 | `technology-acquisition.md` | [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md) |
 
 ## References

@@ -15,6 +15,11 @@ tags: [note, nature, substance-matter, materials-science, matter]
 > A **non-conductive liquid** (also called an **insulating liquid**) is a liquid that does not allow the flow of electric current due to the absence of free ions or charged particles. Examples include **distilled water**, **oil**, and many **organic solvents**.
 >
 
+## QA
+
+- Which are the mechanical properties of liquids?
+- Liquid vs Fluid
+
 ## References
 
 - Barrat, J.-L., & Hansen, J.-P. (2003). *Basic concepts for simple and complex liquids*. Cambridge University Press. — the liquid as a many-body problem: structure factors, correlation functions, and the liquid–glass boundary.
@@ -24,12 +29,5 @@ tags: [note, nature, substance-matter, materials-science, matter]
 - van der Waals, J. D. (1873). *Over de continuïteit van den gas- en vloeistoftoestand* [On the continuity of the gaseous and liquid state] (Doctoral dissertation, University of Leiden). — the equation of state that treats liquid and gas as one continuous regime.
 - [Liquid](https://en.wikipedia.org/wiki/Liquid)
 - [Purified water](https://en.wikipedia.org/wiki/Purified_water)
-
-## Related
-
 - [Fluid](/view.html?p=notes/nature/body/fluid.md)
 
-## Provenance
-
-- Notion export: `Modelo/Nature/Conceptual Model Natural System/Liquid 21bc0f5171ec80fba418dc54bd3385ef.md`
-- Shelf: [State — the States of Matter](/view.html?p=notes/nature/matter/state/readme.md)

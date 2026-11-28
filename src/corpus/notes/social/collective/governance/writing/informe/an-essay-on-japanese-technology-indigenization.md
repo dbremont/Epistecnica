@@ -69,7 +69,7 @@ The lesson for a latecomer is not "import less" or "protect more." It is to trea
 - [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md)
 - [Technology Indigenization](/glossarium/?t=technology-indigenization)
 - [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)
-- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
 - [Ministry of International Trade and Industry (MITI)](/view.html?p=notes/social/collective/governance/actor/instance/development/ministry-of-international-trade-and-industry.md)
 - [Shibusawa Eiichi](/view.html?p=notes/social/actor/private/persona/shibusawa-eiichi.md) — the Meiji institution builder and “father of Japanese capitalism”
 - [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md)

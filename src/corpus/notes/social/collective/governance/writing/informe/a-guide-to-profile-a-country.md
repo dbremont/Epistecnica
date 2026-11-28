@@ -47,6 +47,17 @@ How to use the template?
 | --- | --- | --- |
 |  |  |  |
 
+### Production Module
+
+> Into which sets of **self-reinforcing** clusters is the production facet of the economy **modularized**?
+
+> **Structural**: What constitutes each productive cluster?
+
+> **Dynamic**: How does each cluster reproduce and expand itself?
+
+| Cluster | Location |  Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
+|---|---|---|---|---|---|
+
 ## Infrastructure Facet
 
 > The long-lived technical systems through which the collective moves people, energy, water, goods and information: transport, power, water, communications and public works.

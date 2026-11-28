@@ -6,7 +6,7 @@ qa:
  - Leapfrogging skips a rung. Who supplies the rung that was skipped when the leapfrog technology needs it after all?
 ---
 
-# Latecomer Industrial Entry and Expansion
+# Cluster Bootstrapping
 
 > A **latecomer** is a firm, a sector or a country that enters an industry already occupied by incumbents with scale, technology, brands and distribution. Its problem is double: **entry** — how to get in at all — and **expansion** — how to grow inside the sector without being pushed back out. The two are routinely merged in policy, and they are not the same: entry is opened by windows and modes, expansion is won by capabilities and markets.
 
@@ -29,7 +29,7 @@ qa:
 - **Technology discontinuities** — a new technology that devalues the incumbent's accumulated capital: the classic case is Perez and Soete's "windows of opportunity" in the downswing of a technological revolution. This is also the window that makes the **leapfrog** entry strategy possible.
 - **Policy** — public procurement, tariffs, local-content rules, export-processing zones and credit: the state can create the first order that the market would not place.
 - **Value-chain fragmentation** — the incumbent outsources the low-value stages, which is the entry point of most East Asian electronics firms (Gereffi's governance of global value chains).
-- **Diaspora and knowledge transfer** — engineers returning, joint ventures with a technology clause, licensing, and the movement of people that carries what documents do not.
+- **Diaspora and knowledge transfer** — engineers returning, joint ventures with a technology clause, licensing, and the movement of people that carries what documents do not. The return channel is treated in [Reverse Migration and the Evolution of the Technical-Productive Facet](/view.html?p=notes/social/collective/governance/domain/production/reverse-migration.md).
 
 ## Entry — the route in
 
@@ -47,6 +47,8 @@ qa:
 The choice is not a free optimisation. It follows the **OLI** logic — ownership, location and internalisation advantages (Dunning) — and, for most latecomers, the **Uppsala** sequence of incremental commitment (Johanson and Vahlne): export first, then agent, then sales subsidiary, then production. The born-global critique applies to digital and asset-light sectors, not to steel, ships or cars.
 
 > The rule that matters: **most latecomers enter at the bottom of the ladder and expand upward**. The route is chosen for what it teaches, not for the control it gives.
+
+> The licensing rung has its own treatment in [Licensed Production](/view.html?p=notes/social/collective/governance/domain/production/licensed-production.md), with the [F-104J Starfighter](/view.html?p=notes/social/collective/governance/writing/case/case-study-f-104j-licensed-production.md) as the worked case of a licence that bought a production line without buying design authority.
 
 ## Entry — the technology strategy
 

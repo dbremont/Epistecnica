@@ -30,7 +30,7 @@ The **Liberal Democratic Party (LDP)** of **Japan** is one of the **most sophist
 | **Party President**               | Top leader (usually Prime Minister if LDP is in power) |
 | **Secretary-General**             | Second-in-command, manages daily operations            |
 | **General Council**               | Approves decisions, budget, internal policy            |
-| **Policy Research Council (PRC)** | Develops legislation and party platforms               |
+| **[Policy Research Council (PRC)](/view.html?p=notes/social/actor/private/party/policy-research-council-of-the-ldp.md)** | Develops legislation and party platforms               |
 | **Executive Council**             | Coordinates between factions, settles disputes         |
 | **Party Convention**              | Elects leadership, approves big strategic shifts       |
 
@@ -73,7 +73,7 @@ Factions are **quasi-institutional** and often more important than ideology in s
 
 ## 🧠 4. **Policy Development and Bureaucratic Interface**
 
-* The **Policy Research Council (PRC)** is extremely powerful. It:
+* The **[Policy Research Council (PRC)](/view.html?p=notes/social/actor/private/party/policy-research-council-of-the-ldp.md)** is extremely powerful. It:
 
   * Coordinates with **ministries**
   * Shapes policy **before** it reaches the cabinet

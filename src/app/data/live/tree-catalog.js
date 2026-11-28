@@ -389,9 +389,12 @@
             if (T[id]) T[id].el.open = !!OPEN[id] && !CLOSED[id];
 
             renderDetail(byId[id]);
-            try {
-                history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(id));
-            } catch (e) { /* ignore */ }
+            if (typeof cfg.onSelect === 'function') cfg.onSelect(id);
+            if (cfg.hash !== false) {
+                try {
+                    history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(id));
+                } catch (e) { /* ignore */ }
+            }
             paint();
 
             /* the paint pass may have built the node during its own iteration;
@@ -476,7 +479,10 @@
                 CLOSED = {};
                 renderOverview();
                 paint();
-                try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* ignore */ }
+                if (typeof cfg.onSelect === 'function') cfg.onSelect(null);
+                if (cfg.hash !== false) {
+                    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* ignore */ }
+                }
                 treeEl.scrollTop = 0;
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             } else if (act === 'expand') {

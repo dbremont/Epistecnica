@@ -28865,6 +28865,11 @@
     "kind": "move",
     "summary": "Move from the nature corpus; Hydraulics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "Fill the hydraulics placeholder with a full discipline note: the epistemic-practice formulation, boundaries against fluid mechanics, hydrology, hydraulic engineering and pneumatics, the recursive decomposition of the practice, and the conceptual evaluation."
    }
   ]
  },
@@ -78827,6 +78832,16 @@
     "kind": "update",
     "summary": "Repoint the link to the flattened singular firm-clustering note; move the changelog path to the current informe shelf.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add see-also links to the national-technology-project note and the Japanese defense-buildup case."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the joint-project link after the move to research."
    }
   ]
  },
@@ -86557,6 +86572,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
    }
   ]
  },
@@ -86608,6 +86628,16 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Fill the SIAT note: the 2006 tripartite founding by CAS, Shenzhen and CUHK, the new-type research model, the eleven sub-institutes and the 2006-2026 timeline, education and technology transfer, and the critique."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -97663,6 +97693,16 @@
     "summary": "Repoint the technology transfer and acquisition links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer and absorptive-capacity links after the domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the absorptive-capacity link to the production domain."
    }
   ]
  },
@@ -98729,7 +98769,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/competition/competition.md",
+  "file_path": "social/collective/governance/domain/competition/competition.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -98746,6 +98786,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/competition/competition.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/competition/ to the competition domain."
    }
   ]
  },
@@ -98907,6 +98952,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Fill the Asian financial crisis note: the 1997-1998 chronology, the causes linked to foreign exchange, pegs, banking and trade, the peg-debt mechanism, the IMF response, and the aftermath."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -98954,6 +99004,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Fill the Great Depression note: the 1929-1939 chronology, the causes, the debt-deflation and credit-channel mechanisms, the gold standard, the country-by-country response, the competing interpretations, and the legacy."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -99200,7 +99255,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/interaction/collaboration.md",
+  "file_path": "social/collective/governance/domain/production/interaction/collaboration.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99217,11 +99272,21 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/interaction/collaboration.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from the interaction domain into production."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/interaction/interaction.md",
+  "file_path": "social/collective/governance/domain/production/interaction/interaction.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99238,11 +99303,21 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/interaction/interaction.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from the interaction domain into production."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/interaction/linkage.md",
+  "file_path": "social/collective/governance/domain/production/linkage.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99259,11 +99334,21 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/interaction/linkage.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Split out of the interaction domain into the shelf that owns the concept."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/interaction/synergy.md",
+  "file_path": "social/collective/governance/domain/production/cluster/synergy.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99280,6 +99365,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/interaction/synergy.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Split out of the interaction domain into the shelf that owns the concept."
    }
   ]
  },
@@ -99380,7 +99475,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/learning/absorptive-capacity.md",
+  "file_path": "social/collective/governance/domain/production/absorptive-capacity.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99397,11 +99492,21 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/learning/absorptive.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from the learning domain into production."
    }
   ]
  },
  {
-  "file_path": "social/dynamic/learning/learning.md",
+  "file_path": "social/collective/governance/domain/learning/learning.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99448,26 +99553,21 @@
     "summary": "Repoint the technological-transfer link to the research shelf.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
-   }
-  ]
- },
- {
-  "file_path": "social/dynamic/learning/technological-transfer.md",
-  "logs": [
-   {
-    "date": "2026-11-19",
-    "kind": "move",
-    "summary": "Move from social/dynamic/economic/technological-transfer.md. Move into the dynamic process shelves as the economic shelf was distributed."
    },
    {
-    "date": "2026-11-19",
-    "kind": "move",
-    "summary": "Move from social/dynamic/economic/dynamics/learning/technological-transfer.md into the flat economic shelf: the activity/ and dynamics/ branches were dissolved."
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
    },
    {
-    "date": "2026-11-19",
-    "kind": "move",
-    "summary": "Move from social/dynamic/economic/learning/technological-transfer.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/."
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Content merged into production.md; the standalone learning note is deleted."
    }
   ]
  },
@@ -99794,7 +99894,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/competition/competitiveness.md",
+  "file_path": "social/collective/governance/domain/competition/competitiveness.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -99829,6 +99929,16 @@
     "kind": "update",
     "summary": "Move out of the production signpost to social/dynamic/competition/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/competition/ to the competition domain."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -100080,7 +100190,7 @@
   ]
  },
  {
-  "file_path": "social/relation/economic/spillover.md",
+  "file_path": "social/dynamic/phenomena/spillover.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -100103,6 +100213,11 @@
     "kind": "update",
     "summary": "Move out of the production signpost to social/relation/economic/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
    }
   ]
  },
@@ -100134,8 +100249,23 @@
   ]
  },
  {
-  "file_path": "social/dynamic/research/technological-transfer.md",
+  "file_path": "social/collective/governance/domain/research/technological-transfer.md",
   "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/economic/technological-transfer.md. Move into the dynamic process shelves as the economic shelf was distributed."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/economic/dynamics/learning/technological-transfer.md into the flat economic shelf: the activity/ and dynamics/ branches were dissolved."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from social/dynamic/economic/learning/technological-transfer.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/."
+   },
    {
     "date": "2026-11-19",
     "kind": "edit",
@@ -100188,6 +100318,11 @@
     "kind": "update",
     "summary": "Move out of the production signpost to social/dynamic/research/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/research/ to the research domain."
    }
   ]
  },
@@ -100241,6 +100376,21 @@
     "kind": "update",
     "summary": "Move out of the production signpost to social/collective/governance/domain/research/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer and absorptive-capacity links after the domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the absorptive-capacity link to the production domain."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -100329,6 +100479,16 @@
     "summary": "Mark production/ as a signpost to the technica production and goods shelves.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Remove competition/ from the dynamic shelf list after the move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Update the dynamic shelf list after the interaction and learning moves."
    }
   ]
  },
@@ -100757,7 +100917,7 @@
   ]
  },
  {
-  "file_path": "social/dynamic/interaction/collaborative-partnership.md",
+  "file_path": "social/collective/governance/domain/research/collaborative-partnership.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -100775,6 +100935,16 @@
     "kind": "move",
     "summary": "Move out of the dynamic research shelf into its owning shelf.",
     "commit": "21dfd14ef3ff4a02be3f7835fb5f5429b37b04e2"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move from social/dynamic/ to the governance domain shelf."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Split out of the interaction domain into the shelf that owns the concept."
    }
   ]
  },
@@ -101510,6 +101680,11 @@
     "summary": "Retarget the links into the restructured natural tree: nature/bio/ → nature/life/, ecosystem out to nature/ecosystem/, human under life/organism/human/, physical-object → nature/body/, and the general organism notes up to life/organism/.",
     "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0",
     "before": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add McKesson to the related list as the distributor of the pharmaceutical product."
    }
   ]
  },
@@ -153338,6 +153513,11 @@
     "summary": "Repoint the GVC link and drop the dead LVC link.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -156738,6 +156918,11 @@
     "summary": "Absorb the duplicate/adjacent note from its former shelf.",
     "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
     "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Point the social-interaction link at the new dynamic process note."
    }
   ]
  },
@@ -157637,6 +157822,11 @@
     "kind": "update",
     "summary": "Link the Mechanism Design Playground from the mechanism-design note.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -157700,6 +157890,11 @@
     "kind": "update",
     "summary": "Link the grant and voucher notes from the subsidy references.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -157720,7 +157915,7 @@
   ]
  },
  {
-  "file_path": "social/relation/economic/externality.md",
+  "file_path": "social/coordinator/market/externality.md",
   "logs": [
    {
     "date": "2026-11-23",
@@ -157728,6 +157923,11 @@
     "summary": "Rewrite the externality note with both signs: the positive case, the Pigouvian subsidy, the measurement caveat, and the negative case with its corrections.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
    }
   ]
  },
@@ -157739,6 +157939,11 @@
     "kind": "create",
     "summary": "Add the public-good note: the four-cell classification, free-riding and under-provision, the three provision modes, the subsidy test, and the label problem.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -157765,11 +157970,16 @@
     "kind": "update",
     "summary": "Point the feedback references at the merged feedback note after the nature note was deleted.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
  {
-  "file_path": "social/relation/economic/feedback.md",
+  "file_path": "social/dynamic/phenomena/feedback.md",
   "logs": [
    {
     "date": "2026-11-24",
@@ -157777,6 +157987,11 @@
     "summary": "Merge the natural-systems catalogue into the economic feedback note: signals, mechanisms, both signs, feedback loops, modelling idioms and references; the nature note is deleted.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
    }
   ]
  },
@@ -157820,6 +158035,11 @@
     "kind": "create",
     "summary": "Add the adaptative scope readme after the cybernetics tree moved in from technica.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -157875,6 +158095,21 @@
     "kind": "update",
     "summary": "Repoint the competitiveness and technology links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Update the competitiveness link to the new competition domain path."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Linkage to the see-also list."
    }
   ]
  },
@@ -158266,6 +158501,31 @@
     "kind": "update",
     "summary": "Link the new Mechanism Design directory from the domain references.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Competition to the domain space table."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Learning and Interaction to the domain space table."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Remove the Learning domain row after merging learning into production."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Narrow the Interaction domain row to collaboration and reciprocal action."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Remove the Interaction row after the directory move into production."
    }
   ]
  },
@@ -158384,6 +158644,21 @@
     "kind": "create",
     "summary": "Replace the social/dynamic/production shelf with a signpost readme pointing to technica/production and social/good, with a map of the former production notes to their new homes.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Update the competitiveness link to the new competition domain path."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer mapping after the domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget links after the economic-relation shelf cleanup."
    }
   ]
  },
@@ -158485,6 +158760,11 @@
     "kind": "update",
     "summary": "Repoint the technology transfer and acquisition links to the research shelves.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
    }
   ]
  },
@@ -158496,6 +158776,11 @@
     "kind": "update",
     "summary": "Repoint the technology transfer and acquisition links to the research shelves.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
    }
   ]
  },
@@ -158646,6 +158931,16 @@
     "kind": "create",
     "summary": "Fill the technology-licensing instrument note: what a licence transfers (rights, not capability), the patent-licence/technology-transfer-agreement distinction, the modalities table (non-exclusive, exclusive, cross-licence, pool, field-of-use, territorial, know-how, FRAND, compulsory, defensive, grant-back), five cases (YMTC XTacking to Samsung and SK hynix 2026, ARM, China high-speed rail, RCA/DVD pools, pharmaceutical compulsory licensing), the conceptual analysis (bargaining, latecomer-as-licensor, patent versus yield, atoms versus rights, jurisdiction, undisclosed terms) and the implications.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add licensed production and the F-104J case to the see-also list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the technical-assistance-agreement note to the see-also list."
    }
   ]
  },
@@ -160249,7 +160544,7 @@
   ]
  },
  {
-  "file_path": "social/collective/governance/domain/production/latecomer-industrial-entry-and-expansion.md",
+  "file_path": "social/collective/governance/domain/production/cluster/cluster-bootstrapping.md",
   "logs": [
    {
     "date": "2026-11-27",
@@ -160265,6 +160560,21 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Link the leapfrog entry-mode section to the new standalone note."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the licensing entry route to the new licensed-production note and the F-104J case study."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the diaspora and knowledge-transfer window to the new reverse-migration note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move into the cluster shelf and rename the note Cluster Bootstrapping; content unchanged."
    }
   ]
  },
@@ -160275,6 +160585,301 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New note on leapfrogging: the definition against imitation, catch-up and upgrading; the five mechanisms (no sunk capital, regime change, mature imported technology, demand leap, policy); where it has worked (telephony, mobile money, payments, off-grid solar, EVs, vaccines, biofuels) and where it has not (machine tools, chemicals, shipbuilding, aerospace); the conditions; the test (value added vs technological independence) and four traps; and twelve references from Soete (1985) to Suri and Jack (2016)."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/research/chn/cas/institute-of-metal-research.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/licensed-production.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New note on licensed production: the licence as a manufacturing right rather than design authority, the transferred and withheld rights bundle, the forms from kit assembly to co-development, the commercial terms, what the arrangement buys and withholds, and the case index."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the technical-assistance-agreement note to the see-also list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-f-104j-licensed-production.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New case study of the F-104J Starfighter licensed production: Mitsubishi and Kawasaki under a Lockheed licence, the 1961 contract and royalty terms, the 210 F-104J and 20 F-104DJ programme, what transferred (airframe, tooling, J79, processes, suppliers) and what did not (design authority, export rights, most electronics), and the capability result."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/industry-collaboration.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New note on industry collaboration in clusters, with the DeepSeek-Huawei case: the complementarity between model lab and chip/cloud provider, the R&D co-design loop (TileLang, FlashMLA, CANN), the production serving stack (Huawei Cloud, SiliconFlow, CloudMatrix384, xDeepServe), the improvement cycle and the domestic AI stack cluster."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the technological-transfer link after the research-domain move."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/cluster.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Link the cluster synergies section to the new industry-collaboration note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Synergy to the cluster synergies list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Cluster Bootstrapping to the cluster synergies list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster-instruments.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Add a see-also link to the industry-collaboration note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/reverse-migration.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New note on reverse migration and the evolution of the technical-productive facet, with Piotech as the case: the returning US-trained semiconductor-equipment team, the CAS Shenyang instrument base, PECVD/ALD qualification at SMIC, the STAR IPO, and the US-person and Entity List reversal."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/mckesson-corporation.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New firm note on McKesson Corporation: the four segments and their revenue weights, the low-margin distribution model, the historical arc from botanical wholesaling through the 1938 and HBOC scandals to the 2022 opioid settlement and the planned Medical-Surgical separation, and the critique of channel power, concentration, cyber risk and portfolio narrowing."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/hydraulic-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New hydraulic technical domain note: the Technical Element Set of open-channel and pressurised flow, hydraulic structures, machinery, sediment, modelling, coastal and groundwater hydraulics, with its evolution, purposes, reality models, requirements, standards, practices and lifecycle."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/fisicatecnica/mechanical/hydraulic-machine.md",
+  "logs": [
+   {
+    "date": "2026-11-27",
+    "kind": "feat",
+    "summary": "New hydraulic machine note: the Machine decomposition of pumps, turbines, motors, cylinders and ram pumps, with ports, energy-exchange parts, machine families, parameters, requirements, standards and practices."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/competition/managed-competition.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on managed competition: Enthoven's health-care sponsor model, the East Asian industrial model, the common core of sponsor/field/resources/performance test, the mechanisms, and the risks of soft budgets, cartels and political selection."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/market/market-policy.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Update the competition link to the new competition domain path."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/interaction.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New process note on social interaction: interaction as reciprocal action, its distinction from the stabilised relation, and the cooperative, exchange, competitive, conflictual and communicative forms."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the collaboration, partnership, linkage and synergy links after the split."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the interaction and collaboration links after the directory move into production."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/production.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add a Learning section (learning by doing, learning curves, organizational learning, absorptive capacity) and its references."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add a See also section for interaction, collaboration, linkage, synergy and industry collaboration."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the national-technology-project note to the See also list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the joint-project link after the move to research."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the complex-project-management note to the see-also list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/research/joint-industry-research-development-project.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on national technology projects as learning opportunities: the project as a demand instrument and capability curriculum, the learning mechanisms, the conditions (lead customer, design authority, capability milestones, supplier development, cost discipline, outlet, exit), the failure modes, metrics and case index."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move to the research domain and rename to Joint Industry Research Development Project; reframe the title around the project type and its learning goal."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the complex-project-management note to the see-also list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-japanese-defense-buildup.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New case study of Japan's defense buildups as a learning ladder: the postwar buildup plans and the 2022 Defense Buildup Program, licensed production from the F-104J to the F-15J, co-development on the F-2, the XF9-1 engine, GCAP, and an assessment against the learning conditions."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the joint-project link after the move to research."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/research/technical-assistance-agreement.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on the technical assistance agreement: its boundary against patent licences, technology-transfer agreements, consultancy and turnkey contracts; the deliverables and clauses that decide the transfer; what it moves and withholds; the risks; and the F-104J, Gripen, Piotech and China JV cases."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/complex-technical-development-project-management.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on complex technical development project management: the sources of complexity, systems engineering and phased reviews, concurrency, configuration control, supplier governance, test, failure modes and metrics, with Apollo, Boeing 787, F-35, ITER and Japan F-2/GCAP as case studies."
    }
   ]
  }

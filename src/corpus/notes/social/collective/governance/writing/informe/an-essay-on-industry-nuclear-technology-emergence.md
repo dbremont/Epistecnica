@@ -703,6 +703,6 @@ These tables map the research, engineering and industrial base behind the countr
 
 - [Nuclear Technical Domain](/view.html?p=notes/technica/general/nuclear-technical-domain.md)
 - [Nuclear Industry](/view.html?p=notes/technica/production/industry/nuclear/readme.md)
-- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
 - [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md)
 - [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)

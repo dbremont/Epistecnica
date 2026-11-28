@@ -26,7 +26,7 @@ qa:
 
 The distinction is the contribution. **Value added measures where a stage is performed; technological independence measures who owns the knowledge of the stage.** A vehicle assembled in China with imported cells, power semiconductors, control software and machine tools can show a high domestic value-added share while the technologies that determine its performance and its margin remain foreign. The two measures can move in opposite directions, and conflating them is what allows an export success to be read as a capability.
 
-The paper is therefore the empirical counterpart of the corpus's own distinction between **production capacity** and **realization capacity** — the capacity to make an existing element versus the capacity to generate a new one — set out in [the firm guide](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) and applied to latecomers in [Latecomer Industrial Entry and Expansion](/view.html?p=notes/social/collective/governance/domain/production/latecomer-industrial-entry-and-expansion.md).
+The paper is therefore the empirical counterpart of the corpus's own distinction between **production capacity** and **realization capacity** — the capacity to make an existing element versus the capacity to generate a new one — set out in [the firm guide](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) and applied to latecomers in [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md).
 
 Its relevance to the corpus is threefold:
 
@@ -38,7 +38,7 @@ Its relevance to the corpus is threefold:
 
 ## See also
 
-- [Latecomer Industrial Entry and Expansion](/view.html?p=notes/social/collective/governance/domain/production/latecomer-industrial-entry-and-expansion.md) — the framework this paper tests
+- [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the framework this paper tests
 - [A Guide to a Firm's Technica Element Set, Usage, Realization and Production Evolution](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) — the realization reading
 - [Firm Research](/view.html?p=notes/social/collective/governance/domain/research/firm-research.md) — what capability stays in the firm
 - [China](/view.html?p=notes/social/collective/polity/instance/chn/prc/china.md) — the polity and its Production Module

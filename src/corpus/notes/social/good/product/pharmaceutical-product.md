@@ -117,6 +117,7 @@ The concept under evaluation is **Pharmaceutical Product**, defined above as *th
 - [Drug](/view.html?p=notes/social/good/product/drug.md) — the active substance the product delivers.
 - [Fine Chemical](/view.html?p=notes/social/good/product/fine-chemical.md) — the specification-sold substance the active ingredient starts as.
 - [Pharmaceutical Pipeline](/view.html?p=notes/technica/production/industry/pharma-pipeline.md) — the production system that makes and authorises the article.
+- [McKesson Corporation](/view.html?p=notes/social/actor/private/firm/mckesson-corporation.md) — the distributor that moves the article from manufacturer to provider.
 - [Pharmaceutical Technical Domain Set](/view.html?p=notes/technica/general/pharmaceutical-technical-domain-set.md) — the whole medicine-making ensemble.
 - [Biotech Production Ecosystem](/view.html?p=notes/technica/production/industry/biotech-production-ecosystem.md) — the production ecosystem biological products depend on.
 - [Human](/view.html?p=notes/nature/life/organism/human/human.md) — the organism the article is administered to.

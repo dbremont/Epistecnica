@@ -207,6 +207,7 @@ A note in this corpus should state which reading it is taking, and why the other
 
 - [Technology](/view.html?p=notes/social/history/technology/technology.md) — the corpus's history-of-technology note and atlas
 - [Technica](/view.html?p=notes/technica/meta/tecnica.md) — the corpus's technical vocabulary
+- [Technical Element Production Activity Set](/view.html?p=notes/technica/meta/technical-element-realization.md) — the element's realization paths
 - [Johann Beckmann](/view.html?p=notes/social/actor/private/persona/johann-beckmann.md) — the synthesis that named the field
 - [al-Jazarī](/view.html?p=notes/social/actor/private/persona/al-jazari.md) · [Song Yingxing](/view.html?p=notes/social/actor/private/persona/song-yingxing.md) · [Theophilus](/view.html?p=notes/social/actor/private/persona/theophilus.md) · [Ramelli](/view.html?p=notes/social/actor/private/persona/agostino-ramelli.md) · [Polydore Vergil](/view.html?p=notes/social/actor/private/persona/polydore-vergil.md) — the predecessors
 

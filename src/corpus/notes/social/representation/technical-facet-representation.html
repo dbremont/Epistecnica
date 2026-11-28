@@ -202,6 +202,29 @@ html[data-theme="light"] .dim-table tbody tr:nth-child(even){background:rgba(20,
 .facet-ind-card .m{font-family:var(--font-mono);font-size:.42rem;color:var(--text-muted);margin-bottom:.15rem}
 .facet-ind-card .n{font-size:.56rem;line-height:1.35;color:var(--text-secondary);margin:.2rem 0 .3rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .facet-ind-card .tags{display:flex;flex-wrap:wrap;gap:.2rem}.facet-ind-card .tags .chip{font-size:.4rem}
+.dossier-list{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.dossier-list>li{border-bottom:1px solid var(--border-subtle);padding-bottom:.55rem}
+.dossier-list>li:last-child{border-bottom:0;padding-bottom:0}
+.dossier-item-head{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.2rem}
+.dossier-item-head b{font-family:var(--font-display);font-size:1rem;font-weight:400}
+.dossier-list p{font-size:.72rem;line-height:1.45;color:var(--text-secondary);margin:.2rem 0}
+.dossier-links{margin-top:.3rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.dossier-links a{font-family:var(--font-mono);font-size:.52rem;color:var(--accent-cyan)}
+.dossier-basis{font-family:var(--font-mono);font-size:.48rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-ghost);margin:-.35rem 0 .5rem}
+.gen-rule{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;font-size:.72rem}
+.gen-arrow{color:var(--accent-gold);font-family:var(--font-mono)}
+.cap-row{display:grid;grid-template-columns:150px minmax(0,1fr) 42px;gap:.5rem;align-items:center;padding:.28rem 0;border-bottom:1px solid var(--border-subtle)}
+.cap-row:last-child{border-bottom:0}
+.cap-label{font-size:.66rem;color:var(--text-secondary)}
+.cap-track{height:6px;background:var(--bg-elevated);border-radius:999px;overflow:hidden}
+.cap-track i{display:block;height:100%;background:var(--accent-cyan);opacity:.75}
+.cap-value{font-family:var(--font-mono);font-size:.58rem;color:var(--accent-gold);text-align:right}
+.dossier-phase{display:grid;grid-template-columns:120px minmax(0,1fr);gap:.6rem;padding:.45rem 0;border-bottom:1px solid var(--border-subtle)}
+.dossier-phase:last-child{border-bottom:0}
+.dossier-phase .when{font-family:var(--font-mono);font-size:.52rem;color:var(--accent-copper)}
+.dossier-phase b{font-family:var(--font-display);font-weight:400;font-size:.98rem}
+.dossier-phase p{font-size:.7rem;color:var(--text-secondary);line-height:1.4}
+@media(max-width:700px){.cap-row{grid-template-columns:110px minmax(0,1fr) 38px}.dossier-phase{grid-template-columns:1fr;gap:.2rem}}
 @media (max-width: 1080px) {
   .ind-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .implicit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -598,13 +621,15 @@ body.teas-modal-open{overflow:hidden}
         <span class="here">Technical Facet Representation</span>
     </nav>
     <h1 class="note-title">Technical Facet Representation</h1>
-    <p class="subtitle">A living representation of technical-research facets — a social region and its technical-research aspect — with separate tabs for facets, actors and actions. Browse each entity type, open a full profile, and compare facets or actors across their full profile.</p>
+    <p class="subtitle">A living representation of technical-research facets — a social region and its technical-research aspect — with separate tabs for facets, actors, domains and the technical-element forest. Browse each entity type, open a full profile, and compare facets, actors or domains across their full profile.</p>
 </div>
 
 <main class="wrap">
     <div class="view-tabs" role="tablist">
         <button type="button" data-view="facets" class="active">Facets</button>
         <button type="button" data-view="actors">Actors</button>
+        <button type="button" data-view="domains">Domains</button>
+        <button type="button" data-view="forest">Forest</button>
         <button type="button" data-view="compare">Compare</button>
     </div>
 
@@ -618,13 +643,23 @@ body.teas-modal-open{overflow:hidden}
         <div class="pager" id="libPager"></div>
     </section>
 
+    <section id="view-forest" hidden>
+        <div class="lib-toolbar">
+            <label class="hint" for="forestDomain">Domain</label>
+            <select id="forestDomain"></select>
+            <span class="hint" id="forestCount"></span>
+        </div>
+        <div id="forestMount"></div>
+    </section>
+
     <section id="view-compare" hidden>
         <h2 class="sec">Compare</h2>
-        <p class="sec-desc">Select two to six facets or actors of the same type. Each column is a full profile.</p>
+        <p class="sec-desc">Select two to six facets, actors or domains of the same type. Each column is a full profile.</p>
         <div class="compare-layout">
             <aside class="compare-rail">
                 <div class="lib-tabs" id="compareMode" role="tablist">
                     <button type="button" data-cmode="actor" class="active">Actors</button>
+                    <button type="button" data-cmode="domain">Domains</button>
                     <button type="button" data-cmode="facet">Facets</button>
                 </div>
                 <div class="rail-actions"><span id="pickCount">0 / 6</span><button type="button" class="btn" id="clearSel">clear</button></div>
@@ -684,21 +719,23 @@ body.teas-modal-open{overflow:hidden}
     var DATA_URL = "technical-facet-representation.json";
     var PAGE_FACET = "technical";
     var MAX = 6, PAGE_SIZE = 12, CARD_MIN = 290, ROW_BASE = 210, RESERVE = 70;
-    var state = { data: null, view: "facets", detail: null, detailTab: "profile", compareMode: "actor", page: 1, layout: null, selected: [], quick: null, indicatorYear: null, indicatorFilter: "all", indicatorSelected: null, actorQuery: "", actorStatus: "all", activityBars: false };
+    var state = { data: null, view: "facets", detail: null, detailTab: "profile", compareMode: "actor", page: 1, layout: null, selected: [], quick: null, indicatorYear: null, indicatorFilter: "all", indicatorSelected: null, actorQuery: "", actorStatus: "all", activityBars: false, taxonomy: null, taxonomyPromise: null, taxonomyError: false, forestMounted: false, forestLoading: false, forestError: false, forestFilter: "", forestNode: null, forestNodes: null, forestData: null, forestTree: null };
 
     function $(s) { return document.querySelector(s); }
     function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
     function allItems() {
-        return (state.data ? state.data.facets.concat(state.data.actors, state.data.actions || []) : []);
+        return (state.data ? state.data.facets.concat(state.data.actors, state.data.domains || [], state.data.actions || []) : []);
     }
     function item(type, id) {
-        var arr = type === "facet" ? state.data.facets : type === "actor" ? state.data.actors : type === "action" ? (state.data.actions || []) : [];
+        var arr = type === "facet" ? state.data.facets : type === "actor" ? state.data.actors : type === "domain" ? (state.data.domains || []) : type === "action" ? (state.data.actions || []) : [];
         for (var i = 0; i < arr.length; i++) if (arr[i].id === id) return arr[i];
+        if (type === "domain") return domainById(id);
         return null;
     }
     function typeOf(obj) {
         if (state.data.facets.indexOf(obj) >= 0) return "facet";
+        if ((state.data.domains || []).indexOf(obj) >= 0) return "domain";
         if ((state.data.actions || []).indexOf(obj) >= 0) return "action";
         return "actor";
     }
@@ -754,6 +791,62 @@ body.teas-modal-open{overflow:hidden}
             "<h3>" + esc(a.name) + "</h3>" +
             '<div class="sub">' + esc(a.profile.type || "") + (a.status && a.status !== 'active' ? ' · ' + esc(a.status) : '') + "</div>" + actorYearChip(a) +
             '<div class="chips">' + (a.profile.domains || []).slice(0, 5).map(function (d) { return '<span class="chip">' + esc(d) + "</span>"; }).join("") + "</div>" +
+            "</article>";
+    }
+    function domainSlug(s) { return String(s == null ? "" : s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+    function domainLabel(term) {
+        var s = String(term == null ? "" : term);
+        if (/^[A-Z0-9]{2,6}$/.test(s)) return s;
+        return s.replace(/-/g, " ").replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); });
+    }
+    function domainAliases(d) {
+        return [d.id, d.name].concat(d.aliases || []).map(function (x) { return String(x).toLowerCase(); });
+    }
+    function domainMatches(value, d) {
+        return domainAliases(d).indexOf(String(value || "").toLowerCase()) >= 0;
+    }
+    function domainActors(d) {
+        return state.data.actors.filter(function (a) {
+            return ((a.profile && a.profile.domains) || []).some(function (x) { return domainMatches(x, d); });
+        });
+    }
+    function domainFacets(d) {
+        return state.data.facets.filter(function (f) {
+            return ((f.profile && f.profile.domains) || []).some(function (x) { return domainMatches(x, d); });
+        });
+    }
+    function synthDomain(term) {
+        return { id: domainSlug(term), name: domainLabel(term), kind: "technical domain", summary: "", definition: "", parent: "", related: [], aliases: [String(term)], confidence: "—", sources: [] };
+    }
+    function domainIndex() {
+        var by = {};
+        (state.data.domains || []).forEach(function (d) { by[domainSlug(d.id)] = d; });
+        function add(term) {
+            var k = domainSlug(term);
+            if (!by[k]) by[k] = synthDomain(term);
+        }
+        state.data.facets.forEach(function (f) { ((f.profile && f.profile.domains) || []).forEach(add); });
+        state.data.actors.forEach(function (a) { ((a.profile && a.profile.domains) || []).forEach(add); });
+        return by;
+    }
+    function allDomains() {
+        var by = domainIndex();
+        var curated = {};
+        (state.data.domains || []).forEach(function (d) { curated[d.id] = 1; });
+        return Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) {
+            var ca = curated[a.id] ? 0 : 1, cb = curated[b.id] ? 0 : 1;
+            return ca - cb || (a.name || "").localeCompare(b.name || "");
+        });
+    }
+    function domainById(id) { return domainIndex()[domainSlug(id)] || null; }
+    function domainCard(d) {
+        var actors = domainActors(d), facets = domainFacets(d);
+        return '<article class="card" data-type="domain" data-id="' + esc(d.id) + '">' +
+            '<button type="button" class="card-quick" title="Quick view" aria-label="Quick view">⤢</button>' +
+            '<span class="kind">Domain · Technical</span>' +
+            "<h3>" + esc(d.name) + "</h3>" +
+            '<div class="sub">' + actors.length + " actors · " + facets.length + " facets</div>" +
+            '<div class="chips">' + (d.related || []).slice(0, 4).map(function (x) { return '<span class="chip">' + esc(x) + "</span>"; }).join("") + "</div>" +
             "</article>";
     }
     function computeLayout() {
@@ -849,21 +942,27 @@ body.teas-modal-open{overflow:hidden}
     }
     function renderLibrary() {
         if (!state.data) return;
-        if (["facets","actors"].indexOf(state.view) < 0) return;
+        if (["facets","actors","domains"].indexOf(state.view) < 0) return;
         var layout = computeLayout();
         state.layout = layout;
         var q = ($("#libSearch").value || "").trim().toLowerCase();
         var items = [];
         if (state.view === "facets") state.data.facets.forEach(function (f) { items.push({ o: f, type: "facet" }); });
+        else if (state.view === "domains") allDomains().forEach(function (d) { items.push({ o: d, type: "domain" }); });
         else state.data.actors.forEach(function (a) { items.push({ o: a, type: "actor" }); });
         if (q) items = items.filter(function (x) {
             var o = x.o;
             var blob = (o.name || "") + " " + (o.region || "") + " " + (o.country || "") + " " + ((o.profile && o.profile.type) || "") + " " + (((o.profile && o.profile.domains) || []).join(" "));
+            if (x.type === "domain") blob += " " + (o.summary || "") + " " + (o.definition || "") + " " + ((o.related || []).join(" "));
             return blob.toLowerCase().indexOf(q) >= 0;
         });
-        items.sort(function (a, b) { return (a.o.name || "").localeCompare(b.o.name || ""); });
-        $("#libDesc").textContent = state.view === "facets" ? "Facets in the " + PAGE_FACET + "-research representation. Actors and actions have their own scopes; actions are inside each facet's detail." : "Actors in the representation. Actions are opened from a facet's Action tab.";
-        $("#libSearch").placeholder = state.view === "facets" ? "Search facets…" : "Search actors…";
+        if (state.view !== "domains") items.sort(function (a, b) { return (a.o.name || "").localeCompare(b.o.name || ""); });
+        $("#libDesc").textContent = state.view === "facets"
+            ? "Facets in the " + PAGE_FACET + "-research representation. Actors, domains, the forest and actions have their own scopes; actions are inside each facet's detail."
+            : state.view === "domains"
+                ? "Technical domains in the representation, with the actors and facets that declare them."
+                : "Actors in the representation. Actions are opened from a facet's Action tab.";
+        $("#libSearch").placeholder = state.view === "facets" ? "Search facets…" : state.view === "domains" ? "Search domains…" : "Search actors…";
         var total = items.length;
         var pages = Math.max(1, Math.ceil(total / layout.size));
         if (state.page > pages) state.page = pages;
@@ -872,7 +971,7 @@ body.teas-modal-open{overflow:hidden}
         var slice = items.slice(start, start + layout.size);
         $("#libCount").textContent = total ? (start + 1) + "–" + Math.min(start + layout.size, total) + " of " + total : "0 shown";
         $("#libGrid").style.gridAutoRows = layout.rowHeight + "px";
-        $("#libGrid").innerHTML = slice.length ? slice.map(function (x) { return x.type === "facet" ? facetCard(x.o) : actorCard(x.o); }).join("") : '<div class="empty-state"><b>Nothing matched.</b>Try another search.</div>';
+        $("#libGrid").innerHTML = slice.length ? slice.map(function (x) { return x.type === "facet" ? facetCard(x.o) : x.type === "domain" ? domainCard(x.o) : actorCard(x.o); }).join("") : '<div class="empty-state"><b>Nothing matched.</b>Try another search.</div>';
         $("#libGrid").querySelectorAll(".card").forEach(function (c) {
             c.addEventListener("click", function (e) { if (e.target.closest("button,select,a")) return; openDetail(c.dataset.type, c.dataset.id); });
         });
@@ -926,11 +1025,22 @@ body.teas-modal-open{overflow:hidden}
         });
     }
 
-    function dimensionsFor(type) { return type === "facet" ? state.data.facetDimensions : state.data.actorDimensions; }
+    function dimensionsFor(type) { return type === "facet" ? state.data.facetDimensions : type === "domain" ? (state.data.domainDimensions || []) : state.data.actorDimensions; }
     function selected(type, id) { return state.selected.some(function (s) { return s.type === type && s.id === id; }); }
 
     function value(obj, field) {
-        var v = obj.profile ? obj.profile[field.id] : null;
+        if (obj.kind === "technical domain") {
+            if (field.id === "actors") return String(domainActors(obj).length);
+            if (field.id === "facets") return String(domainFacets(obj).length);
+            if (field.id === "generators") return String(domainGeneratorIndex((domainSection(obj, "generator").rules) || []).length);
+            if (field.id === "organizationTypes") { var og = domainOrgGroups(obj); return String(Object.keys(og).filter(function (k) { return og[k].length; }).length); }
+            if (field.id === "gaps") return String((domainSection(obj, "technical-gaps").items || []).length);
+            if (field.id === "dependencies") return String((domainSection(obj, "external-dependencies").items || []).length);
+            if (field.id === "parent") { var par = domainById(obj.parent); return par ? par.name : (obj.parent || "—"); }
+            if (field.id === "related") return (obj.related || []).map(function (id) { var r = domainById(id); return r ? r.name : id; }).join(" · ") || "—";
+        }
+        var src = obj.profile || obj;
+        var v = src[field.id];
         if (Array.isArray(v)) return v.join(" · ");
         return v == null || v === "" ? "—" : String(v);
     }
@@ -939,18 +1049,18 @@ body.teas-modal-open{overflow:hidden}
         var list = $("#compareList");
         if (!list || !state.data) return;
         var q = ($("#compareSearch").value || "").trim().toLowerCase();
-        var items = mode === "facet" ? state.data.facets : state.data.actors;
+        var items = mode === "facet" ? state.data.facets : mode === "domain" ? allDomains() : state.data.actors;
         var chosen = state.selected.filter(function (s) { return s.type === mode; }).length;
         $("#pickCount").textContent = chosen + " / " + MAX;
         var filtered = items.filter(function (o) {
-            var blob = (o.name + " " + (o.region || "") + " " + (o.country || "") + " " + (o.profile.type || "")).toLowerCase();
+            var blob = (o.name + " " + (o.region || "") + " " + (o.country || "") + " " + ((o.profile && o.profile.type) || "") + " " + (o.definition || "") + " " + ((o.related || []).join(" "))).toLowerCase();
             return !q || blob.indexOf(q) >= 0;
         }).sort(function (a, b) {
             var sa = selected(mode, a.id) ? 0 : 1, sb = selected(mode, b.id) ? 0 : 1;
             return sa - sb || a.name.localeCompare(b.name);
         });
         list.innerHTML = filtered.length ? filtered.map(function (o) {
-            var meta = mode === "facet" ? (o.region || "") : (o.country || "");
+            var meta = mode === "facet" ? (o.region || "") : mode === "domain" ? (domainActors(o).length + " actors") : (o.country || "");
             return '<label class="pick-item' + (selected(mode, o.id) ? " selected" : "") + '"><input type="checkbox" data-id="' + esc(o.id) + '"' + (selected(mode, o.id) ? " checked" : "") + '><span>' + esc(o.name) + '</span><span class="meta">' + esc(meta) + '</span></label>';
         }).join("") : '<div class="empty-state">No matches.</div>';
         list.querySelectorAll("input[data-id]").forEach(function (cb) {
@@ -968,7 +1078,20 @@ body.teas-modal-open{overflow:hidden}
     }
 
     function valueHtml(obj, field) {
-        var v = obj.profile ? obj.profile[field.id] : null;
+        if (obj.kind === "technical domain") {
+            if (field.id === "actors") return esc(domainActors(obj).length);
+            if (field.id === "facets") return esc(domainFacets(obj).length);
+            if (field.id === "generators") return esc(domainGeneratorIndex((domainSection(obj, "generator").rules) || []).length);
+            if (field.id === "organizationTypes") { var og = domainOrgGroups(obj); return esc(Object.keys(og).filter(function (k) { return og[k].length; }).length); }
+            if (field.id === "gaps") return esc((domainSection(obj, "technical-gaps").items || []).length);
+            if (field.id === "dependencies") return esc((domainSection(obj, "external-dependencies").items || []).length);
+            if (field.id === "parent") { var par = domainById(obj.parent); return esc(par ? par.name : (obj.parent || "—")); }
+            if (field.id === "related") {
+                return (obj.related || []).map(function (id) { var r = domainById(id); return '<span class="chip">' + esc(r ? r.name : id) + '</span>'; }).join("") || "—";
+            }
+        }
+        var src = obj.profile || obj;
+        var v = src[field.id];
         if (Array.isArray(v)) return v.length ? v.map(function (x) { return '<span class="chip">' + esc(x) + '</span>'; }).join("") : "—";
         return esc(v == null || v === "" ? "—" : v);
     }
@@ -984,6 +1107,11 @@ body.teas-modal-open{overflow:hidden}
                 '<div class="meta">' + esc(o.profile.region || "") + ' · ' + actors.length + ' actors</div>' +
                 '<div class="chips">' + (o.profile.domains || []).slice(0, 4).map(function (d) { return '<span class="chip">' + esc(d) + '</span>'; }).join("") + '</div>' +
                 '<div class="mini-life">' + stages.map(function (s) { return '<i class="' + (life[s] === "significant" ? "on" : "") + '"></i>'; }).join("") + '</div></div>';
+        }
+        if (x.type === "domain") {
+            return '<div class="summary-card">' + remove + '<span class="kind">Domain</span><h4>' + esc(o.name) + '</h4>' +
+                '<div class="meta">' + domainActors(o).length + ' actors · ' + domainFacets(o).length + ' facets</div>' +
+                '<div class="chips">' + (o.related || []).slice(0, 4).map(function (id) { var r = domainById(id); return '<span class="chip">' + esc(r ? r.name : id) + '</span>'; }).join("") + '</div></div>';
         }
         return '<div class="summary-card">' + remove + '<span class="kind">Actor</span><h4>' + esc(o.name) + '</h4>' +
             '<div class="meta">' + esc(o.country || "") + ' · ' + esc(o.profile.type || "") + '</div>' +
@@ -2020,12 +2148,437 @@ body.teas-modal-open{overflow:hidden}
         setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
     }
 
+    function domainMemberLinks(type, arr) {
+        if (!arr.length) return '<p class="sec-desc">No ' + type + 's declare this domain.</p>';
+        return '<div class="member-list">' + arr.map(function (o) {
+            var meta = type === "actor" ? (o.country || "") : ((o.profile && o.profile.region) || "");
+            return '<a href="#view=detail&type=' + type + '&id=' + encodeURIComponent(o.id) + '" data-detail="' + type + '" data-id="' + esc(o.id) + '">' + esc(o.name) + (meta ? " · " + esc(meta) : "") + '</a>';
+        }).join("") + '</div>';
+    }
+    function domainSection(obj, id) { return ((obj.dossier || {})[id]) || {}; }
+    function domainBasisHtml(sec) { return sec && sec.basis ? '<p class="dossier-basis">Basis · ' + esc(sec.basis) + '</p>' : ''; }
+    function domainSectionHtml(title, sec, body) {
+        return facetSectionHtml(title, (sec.summary ? '<p class="sec-desc">' + esc(sec.summary) + '</p>' : '') + domainBasisHtml(sec) + body);
+    }
+    function domainNoteLink(item) {
+        return item && item.note ? '<a class="note-link" href="/view.html?p=notes/' + esc(item.note) + '">note</a>' : '';
+    }
+    function domainAtlasLink(item) {
+        return item && item.atlas ? '<a class="note-link" href="#view=forest&node=' + encodeURIComponent(item.atlas) + '" data-forest-node="' + esc(item.atlas) + '">forest</a>' : '';
+    }
+    function domainLinksHtml(item) {
+        var links = [];
+        if (domainNoteLink(item)) links.push(domainNoteLink(item));
+        if (domainAtlasLink(item)) links.push(domainAtlasLink(item));
+        ((item && item.links) || []).forEach(function (l) { if (l && l.url) links.push('<a class="note-link" href="' + esc(l.url) + '">' + esc(l.label || 'link') + '</a>'); });
+        return links.length ? '<div class="dossier-links">' + links.join('') + '</div>' : '';
+    }
+    function domainItemList(items) {
+        if (!items || !items.length) return '<p class="sec-desc">No entries recorded.</p>';
+        return '<ul class="dossier-list">' + items.map(function (it) {
+            var meta = (it.meta || []).map(function (x) { return '<span class="chip">' + esc(x) + '</span>'; }).join('');
+            return '<li><div class="dossier-item-head"><b>' + esc(it.label || '') + '</b>' + (it.kind ? '<span class="chip">' + esc(it.kind) + '</span>' : '') + '</div>' +
+                (it.desc ? '<p>' + esc(it.desc) + '</p>' : '') +
+                (meta ? '<div class="chips">' + meta + '</div>' : '') +
+                domainLinksHtml(it) + '</li>';
+        }).join('') + '</ul>';
+    }
+    function dedupeDomainItems(items) {
+        var seen = {};
+        return items.filter(function (it) {
+            var k = String(it.label || '').toLowerCase();
+            if (!k || seen[k]) return false;
+            seen[k] = 1; return true;
+        });
+    }
+    function ensureTaxonomy() {
+        if (state.taxonomy || state.taxonomyPromise || state.taxonomyError) return;
+        state.taxonomyPromise = fetch("../../technica/atlas-taxonomy.json", { cache: "no-cache" }).then(function (r) {
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            return r.json();
+        }).then(function (data) {
+            state.taxonomy = data; state.taxonomyPromise = null;
+            if (state.view === "detail" && state.detail && state.detail.type === "domain") renderDetail();
+            if (state.view === "forest" && state.forestMounted) renderForest();
+        }).catch(function () {
+            state.taxonomyError = true; state.taxonomyPromise = null;
+        });
+    }
+    function taxonomyObjectItems(ids) {
+        if (!ids || !ids.length || !state.taxonomy) return [];
+        var byParent = {};
+        state.taxonomy.forEach(function (n) { var p = n.parent == null ? "__root" : n.parent; (byParent[p] = byParent[p] || []).push(n); });
+        var out = [];
+        function walk(id) {
+            (byParent[id] || []).forEach(function (n) {
+                if (n.level === "object") {
+                    var meta = [];
+                    if (n.hs) meta.push("HS " + n.hs);
+                    if (n.good) meta.push(n.good);
+                    out.push({ label: n.label, kind: n.guide || "object", desc: n.desc, atlas: n.atlas, note: n.note, meta: meta });
+                }
+                walk(n.id);
+            });
+        }
+        ids.forEach(walk);
+        return out;
+    }
+    function domainElementSetHtml(obj) {
+        var sec = domainSection(obj, "element-set");
+        var items = (sec.items || []).slice();
+        items = dedupeDomainItems(items.concat(taxonomyObjectItems(obj.taxonomy)));
+        var loading = "";
+        if ((obj.taxonomy || []).length && !state.taxonomy && !state.taxonomyError) {
+            ensureTaxonomy();
+            loading = '<p class="sec-desc">Loading the technical-object taxonomy…</p>';
+        }
+        if ((obj.taxonomy || []).length && state.taxonomyError) loading = '<p class="sec-desc">The technical-object taxonomy could not be loaded; curated elements only.</p>';
+        return domainSectionHtml("Technical Element Set", sec, loading + domainItemList(items));
+    }
+    function domainGeneratorIndex(rules) {
+        var idx = {};
+        (rules || []).forEach(function (r) {
+            (r.inputs || []).forEach(function (i) {
+                var k = String(i.label || "").toLowerCase();
+                if (!k) return;
+                if (!idx[k]) idx[k] = { label: i.label, kinds: [], outputs: [] };
+                if (i.kind && idx[k].kinds.indexOf(i.kind) < 0) idx[k].kinds.push(i.kind);
+                if (r.output && r.output.label && idx[k].outputs.indexOf(r.output.label) < 0) idx[k].outputs.push(r.output.label);
+            });
+        });
+        return Object.keys(idx).map(function (k) { return idx[k]; }).sort(function (a, b) { return b.outputs.length - a.outputs.length || a.label.localeCompare(b.label); });
+    }
+    function domainActivityBars(obj, keys, caption) {
+        var actors = domainActors(obj).filter(function (a) { return a.activityLevels; });
+        if (!actors.length) return "";
+        var rows = keys.map(function (k) {
+            var vals = actors.map(function (a) { return Number(a.activityLevels[k[0]]); }).filter(function (v) { return isFinite(v); });
+            var avg = vals.length ? vals.reduce(function (s, v) { return s + v; }, 0) / vals.length : 0;
+            return '<div class="cap-row"><span class="cap-label">' + esc(k[1]) + '</span><span class="cap-track"><i style="width:' + Math.round(avg / 10 * 100) + '%"></i></span><span class="cap-value">' + avg.toFixed(1) + '</span></div>';
+        }).join("");
+        return '<p class="sec-desc" style="margin:.8rem 0 .3rem">' + esc(caption) + ' · ' + actors.length + ' actor' + (actors.length === 1 ? "" : "s") + '</p>' + rows;
+    }
+    function domainGeneratorHtml(obj) {
+        var sec = domainSection(obj, "generator");
+        var rules = sec.rules || [];
+        var rulesHtml = rules.length ? '<ul class="dossier-list">' + rules.map(function (r) {
+            var inputs = (r.inputs || []).map(function (i) { return '<span class="chip" title="' + esc(i.kind || '') + '">' + esc(i.label) + '</span>'; }).join(' <span class="gen-arrow">+</span> ');
+            var output = r.output ? '<span class="chip gold">' + esc(r.output.label) + '</span>' : '';
+            var inputLinks = (r.inputs || []).map(domainLinksHtml).join("");
+            var links = domainLinksHtml(r.output) + inputLinks;
+            return '<li><div class="gen-rule">' + inputs + ' <span class="gen-arrow">→</span> ' + output + '</div>' +
+                (r.note ? '<p>' + esc(r.note) + '</p>' : '') +
+                (links ? '<div class="dossier-links">' + links + '</div>' : '') + '</li>';
+        }).join('') + '</ul>' : '<p class="sec-desc">No generation rules recorded.</p>';
+        var index = domainGeneratorIndex(rules);
+        var reused = index.length ? '<p class="sec-desc" style="margin:.8rem 0 .45rem">Most reused generating elements</p><div class="chips">' + index.slice(0, 10).map(function (x) {
+            return '<span class="chip" title="' + esc((x.kinds || []).join(' · ')) + '">' + esc(x.label) + ' ×' + x.outputs.length + '</span>';
+        }).join('') + '</div>' : "";
+        var genesis = domainActivityBars(obj, [["problem-formulation","Problem formulation"],["basic-research","Basic research"],["exploratory-research","Exploratory research"],["applied-research","Applied research"],["technical-specification","Specification"],["development","Development"],["technical-examination","Examination"]], "Generation profile · actor-set average of the Genesis block");
+        return domainSectionHtml("Technical Element Generator", sec, rulesHtml + reused + genesis);
+    }
+    function domainResearchActors(obj) {
+        return domainActors(obj).filter(function (a) {
+            var p = a.profile || {};
+            var blob = ((p.type || "") + " " + (p.role || "") + " " + ((p.activities || []).join(" "))).toLowerCase();
+            return /research|university|academy|laborator|scientist/.test(blob);
+        });
+    }
+    function domainOrgKey(a) {
+        var t = String(((a.profile || {}).type || a.kind || "")).toLowerCase();
+        if (/person/.test(t)) return "people";
+        if (/university|college/.test(t)) return "universities";
+        if (/agency|ministry|government|bureau|funder|court|military/.test(t)) return "government-programs";
+        if (/firm|company|corporate|industry|foundry|manufactur/.test(t)) return "industry-partners";
+        if (/institute|laborator|academy|research/.test(t)) return "research-institutes";
+        return "other";
+    }
+    var DOMAIN_ORG_LABELS = { "universities": "University", "research-institutes": "Research Institute", "industry-partners": "Industry", "government-programs": "Government Agency", "people": "Researcher", "other": "Other" };
+    function domainOrgGroups(obj) {
+        var groups = {}; Object.keys(DOMAIN_ORG_LABELS).forEach(function (k) { groups[k] = []; });
+        domainActors(obj).forEach(function (a) { groups[domainOrgKey(a)].push(a); });
+        return groups;
+    }
+    function domainInstitutionHtml(obj) {
+        var sec = domainSection(obj, "institutional-system");
+        var groups = domainOrgGroups(obj);
+        var rows = Object.keys(DOMAIN_ORG_LABELS).filter(function (k) { return groups[k].length; }).map(function (k) {
+            return '<tr><td class="field">' + esc(DOMAIN_ORG_LABELS[k]) + '</td><td class="val">' + groups[k].length + '</td><td class="val">' + groups[k].map(function (a) {
+                return '<a class="note-link" href="#view=detail&type=actor&id=' + encodeURIComponent(a.id) + '" data-detail="actor" data-id="' + esc(a.id) + '">' + esc(a.name) + '</a>';
+            }).join(" · ") + '</td></tr>';
+        }).join("");
+        var table = rows ? '<div class="lineage-table-wrap"><table class="lineage-table"><thead><tr><th>Type</th><th>Count</th><th>Actors</th></tr></thead><tbody>' + rows + '</tbody></table></div>' : '<p class="sec-desc">No organizations declare this domain.</p>';
+        var countries = {};
+        domainActors(obj).forEach(function (a) { var c = a.country || ""; if (c) countries[c] = (countries[c] || 0) + 1; });
+        var countryChips = Object.keys(countries).sort().map(function (c) { return '<span class="chip">' + esc(c) + ' · ' + countries[c] + '</span>'; }).join("");
+        var functions = (sec.items || []).length ? '<p class="sec-desc" style="margin:.7rem 0 .35rem">Functions</p>' + domainItemList(sec.items) : "";
+        return domainSectionHtml("Institutional System", sec, table + (countryChips ? '<p class="sec-desc" style="margin:.7rem 0 .35rem">Countries</p><div class="chips">' + countryChips + '</div>' : "") + functions);
+    }
+    function domainInfrastructureHtml(obj) {
+        var sec = domainSection(obj, "technical-infrastructure");
+        var items = (sec.items || []).slice();
+        domainActors(obj).forEach(function (a) {
+            (((a.profile || {}).infrastructure) || []).forEach(function (x) { items.push({ label: x, kind: "actor infrastructure", desc: a.name }); });
+        });
+        items = dedupeDomainItems(items);
+        return domainSectionHtml("Technical Infrastructure", sec, domainItemList(items));
+    }
+    function domainCapabilityHtml(obj) {
+        var sec = domainSection(obj, "technical-capabilities");
+        var bars = domainActivityBars(obj, [["technical-specification","Design and specification"],["development","Development"],["technical-production","Production"],["technology-transfer","Reproduction and transfer"],["adaptation","Adaptation"],["improvement","Improvement"],["maintenance","Maintenance"],["integration","Integration"]], "Capability profile · actor-set average");
+        return domainSectionHtml("Technical Capabilities", sec, bars || '<p class="sec-desc">No activity levels recorded for the domain actors.</p>');
+    }
+    function domainTrajectoryHtml(obj) {
+        var sec = domainSection(obj, "development-trajectory");
+        var phases = sec.phases || [];
+        if (!phases.length) return domainSectionHtml("Development Trajectory", sec, '<p class="sec-desc">No trajectory recorded.</p>');
+        function y(v) { return v == null ? "" : (v <= 0 ? Math.abs(v) + 1 + " BCE" : String(v)); }
+        var body = '<div class="dossier-timeline">' + phases.map(function (p) {
+            var range = y(p.from) + (p.to != null && p.to !== p.from ? "–" + y(p.to) : "");
+            return '<div class="dossier-phase"><span class="when">' + esc(range) + '</span><div><b>' + esc(p.label || "") + '</b>' + (p.desc ? '<p>' + esc(p.desc) + '</p>' : '') + '</div></div>';
+        }).join("") + '</div>';
+        return domainSectionHtml("Development Trajectory", sec, body);
+    }
+    function domainDossierIndexHtml(obj) {
+        var labels = {
+            "element-set": "Technical Element Set",
+            "generator": "Technical Element Generator",
+            "knowledge-base": "Knowledge Base",
+            "research-system": "Research System",
+            "institutional-system": "Institutional System",
+            "technical-infrastructure": "Technical Infrastructure",
+            "technical-capabilities": "Technical Capabilities",
+            "technical-gaps": "Technical Gaps",
+            "development-trajectory": "Development Trajectory",
+            "external-dependencies": "External Dependencies"
+        };
+        return '<ul class="value-list">' + Object.keys(labels).map(function (id) {
+            var sec = domainSection(obj, id);
+            return '<li><b>' + esc(labels[id]) + '</b> · ' + esc(sec.basis || "derived") + '</li>';
+        }).join("") + '</ul>';
+    }
+    function flattenForest(roots) {
+        var SEP = " → ";
+        var nodes = [];
+        function rec(node, parentId) {
+            var id = parentId == null ? node.label : parentId + SEP + node.label;
+            nodes.push({
+                id: id, label: node.label, parent: parentId,
+                level: node.type || node.kind || "", kind: node.kind, type: node.type || "",
+                description: node.description || "", sources: node.sources || [],
+                hasChildren: !!(node.children && node.children.length)
+            });
+            (node.children || []).forEach(function (c) { rec(c, id); });
+        }
+        roots.forEach(function (r) { rec(r, null); });
+        return nodes;
+    }
+    function loadForestScript() {
+        return new Promise(function (resolve, reject) {
+            if (window.TreeCatalog) return resolve();
+            var s = document.createElement("script");
+            s.src = "../../../../data/live/tree-catalog.js";
+            s.onload = function () { resolve(); };
+            s.onerror = function () { reject(new Error("Could not load TreeCatalog")); };
+            document.head.appendChild(s);
+        });
+    }
+    function forestPathsForDomain(id) {
+        var d = domainById(id);
+        if (!d) return [];
+        var paths = [];
+        var sec = domainSection(d, "element-set");
+        (sec.items || []).forEach(function (i) { if (i.atlas) paths.push(i.atlas); });
+        var gen = domainSection(d, "generator");
+        (gen.rules || []).forEach(function (r) {
+            (r.inputs || []).concat([r.output || {}]).forEach(function (x) { if (x && x.atlas) paths.push(x.atlas); });
+        });
+        taxonomyObjectItems(d.taxonomy).forEach(function (x) { if (x.atlas) paths.push(x.atlas); });
+        return paths;
+    }
+    function filterForestNodes(nodes, paths) {
+        if (!paths || !paths.length) return [];
+        var keep = {}, exact = {};
+        paths.forEach(function (p) {
+            if (!p) return;
+            var parts = String(p).split(" → "), cur = "";
+            parts.forEach(function (seg, i) {
+                cur = i ? cur + " → " + seg : seg;
+                keep[cur] = 1;
+                if (i === parts.length - 1) exact[cur] = 1;
+            });
+        });
+        var prefixes = Object.keys(exact);
+        nodes.forEach(function (n) {
+            if (keep[n.id]) return;
+            for (var i = 0; i < prefixes.length; i++) {
+                if (n.id.indexOf(prefixes[i] + " → ") === 0) { keep[n.id] = 1; break; }
+            }
+        });
+        return nodes.filter(function (n) { return keep[n.id]; });
+    }
+    function forestDomainOptions() {
+        var opts = ['<option value="">All technical elements</option>'];
+        (state.data.domains || []).forEach(function (d) {
+            opts.push('<option value="' + esc(d.id) + '"' + (state.forestFilter === d.id ? " selected" : "") + '>' + esc(d.name) + '</option>');
+        });
+        return opts.join("");
+    }
+    function forestNoteHref(p) { return "/view.html?p=notes/" + String(p).split("/").map(encodeURIComponent).join("/"); }
+    function forestDetailBody(n) {
+        var h = "";
+        var desc = String(n.description || "").replace(/^Type grouping:\s*/, "");
+        if (desc) h += '<h4>What it is</h4><p class="desc">' + esc(desc) + '</p>';
+        if (n.kind === "grouping" && n.type) h += '<h4>Type grouping</h4><p>Instances below are typed <code>' + esc(n.type) + '</code> by their nearest grouping segment.</p>';
+        if (n.kind === "instance" && n.type) h += '<h4>Typed as</h4><p><code>' + esc(n.type) + '</code> in the technica corpus.</p>';
+        if ((n.sources || []).length) {
+            h += '<h4>Decomposed in</h4><ul class="srcs">' + n.sources.map(function (s) {
+                return '<li><a href="' + esc(forestNoteHref(s)) + '">' + esc(s) + ' ↗</a></li>';
+            }).join("") + '</ul>';
+        }
+        if (!n.hasChildren) h += '<h4>Leaf instance</h4><p>No further decomposition in the corpus.</p>';
+        return h;
+    }
+    function renderForest() {
+        var host = $("#forestMount");
+        if (!host || !state.forestNodes) return;
+        var fd = state.forestFilter ? domainById(state.forestFilter) : null;
+        if (fd && (fd.taxonomy || []).length && !state.taxonomy && !state.taxonomyError) ensureTaxonomy();
+        var nodes = state.forestNodes;
+        if (state.forestFilter) nodes = filterForestNodes(nodes, forestPathsForDomain(state.forestFilter));
+        $("#forestDomain").innerHTML = forestDomainOptions();
+        $("#forestCount").textContent = nodes.length ? nodes.length.toLocaleString() + " nodes" : "";
+        host.innerHTML = "";
+        state.forestTree = null;
+        if (!nodes.length) {
+            host.innerHTML = '<p class="sec-desc">No forest nodes for this domain.</p>';
+            return;
+        }
+        if (!window.TreeCatalog) {
+            host.innerHTML = '<p class="err">The tree component did not load.</p>';
+            return;
+        }
+        state.forestTree = window.TreeCatalog.mount("#forestMount", {
+            rootLabel: "Technical Elements",
+            openDepth: 2,
+            nodes: nodes,
+            subtitle: "decomposition forest",
+            searchPlaceholder: "Search instance, grouping, or path…",
+            hash: false,
+            onSelect: function (id) { state.forestNode = id || null; sync(); },
+            detail: {
+                code: function (n) { return n.kind === "instance" ? "" : (n.type || ""); },
+                chips: function (n) {
+                    var out = [n.kind];
+                    if (n.kind === "grouping" && n.type && n.type !== n.label) out.push(n.type);
+                    return out;
+                },
+                body: forestDetailBody
+            }
+        });
+        if (state.forestNode) state.forestTree.select(state.forestNode, true);
+    }
+    function mountForest() {
+        if (state.forestMounted) { renderForest(); return; }
+        if (state.forestLoading) return;
+        state.forestLoading = true;
+        state.forestError = false;
+        var host = $("#forestMount");
+        if (host) host.innerHTML = '<p class="sec-desc">Loading the Technical Element Forest…</p>';
+        Promise.all([
+            loadForestScript(),
+            fetch("../../technica/atlas.json", { cache: "no-cache" }).then(function (r) {
+                if (!r.ok) throw new Error("HTTP " + r.status);
+                return r.json();
+            })
+        ]).then(function (res) {
+            state.forestData = res[1];
+            state.forestNodes = flattenForest(res[1].roots || []);
+            state.forestLoading = false;
+            state.forestMounted = true;
+            renderForest();
+        }).catch(function (e) {
+            state.forestLoading = false;
+            state.forestError = true;
+            if (host) host.innerHTML = '<p class="err">Could not load the Technical Element Forest: ' + esc(e.message) + '</p>';
+        });
+    }
+    function openForestNode(path) {
+        state.forestNode = path || null;
+        state.view = "forest";
+        state.detail = null;
+        sync();
+        if (state.forestMounted && state.forestTree) state.forestTree.select(path, true);
+    }
+
+    function renderDomainDetail(obj) {
+        if ((obj.taxonomy || []).length && !state.taxonomy && !state.taxonomyError) ensureTaxonomy();
+        var tabs = [["profile", "Overview"], ["elements", "Element Set & Generator"], ["knowledge", "Knowledge & Research"], ["institutions", "Institutions & Infrastructure"], ["capabilities", "Capabilities, Gaps & Dependencies"], ["trajectory", "Trajectory"]];
+        if (tabs.map(function (t) { return t[0]; }).indexOf(state.detailTab) < 0) state.detailTab = "profile";
+        var actors = domainActors(obj), facets = domainFacets(obj);
+        var parent = obj.parent ? domainById(obj.parent) : null;
+        var parentHtml = obj.parent ? (parent ? '<a class="note-link" href="#view=detail&type=domain&id=' + encodeURIComponent(parent.id) + '" data-detail="domain" data-id="' + esc(parent.id) + '">' + esc(parent.name) + '</a>' : esc(obj.parent)) : "—";
+        var relatedHtml = (obj.related || []).length ? (obj.related || []).map(function (id) {
+            var r = domainById(id);
+            return r ? '<a class="note-link" href="#view=detail&type=domain&id=' + encodeURIComponent(r.id) + '" data-detail="domain" data-id="' + esc(r.id) + '">' + esc(r.name) + '</a>' : esc(id);
+        }).join(" · ") : "—";
+        var secs = obj.dossier || {};
+        var elementCount = dedupeDomainItems(((secs["element-set"] || {}).items || []).concat(taxonomyObjectItems(obj.taxonomy))).length;
+        var generatorCount = domainGeneratorIndex((secs["generator"] || {}).rules || []).length;
+        var groups = domainOrgGroups(obj);
+        var orgCount = Object.keys(groups).filter(function (k) { return groups[k].length; }).length;
+        $("#detailTabs").innerHTML = tabs.map(function (t) { return '<button type="button" data-dtab="' + t[0] + '"' + (t[0] === state.detailTab ? ' class="active"' : "") + '>' + t[1] + '</button>'; }).join("");
+        $("#detailHeader").innerHTML = '<div class="detail-header"><div class="top"><div><div class="detail-name">' + esc(obj.name) + '</div><div class="detail-type">Technical domain</div></div>' + detailCloseButtonHtml() + '</div>' +
+            '<div class="detail-meta"><span><b>Actors</b> ' + actors.length + '</span><span><b>Facets</b> ' + facets.length + '</span><span><b>Elements</b> ' + elementCount + '</span><span><b>Generators</b> ' + generatorCount + '</span><span><b>Organization types</b> ' + orgCount + '</span>' +
+            (obj.confidence ? '<span><b>Confidence</b> ' + esc(obj.confidence) + '</span>' : '') + '</div>' +
+            '<blockquote class="detail-summary">' + esc(obj.summary || obj.definition || 'No definition recorded for this domain.') + '</blockquote></div>';
+        var body = "";
+        if (state.detailTab === "elements") {
+            body = domainElementSetHtml(obj) + domainGeneratorHtml(obj);
+        } else if (state.detailTab === "knowledge") {
+            var knowledge = domainSection(obj, "knowledge-base");
+            var research = domainSection(obj, "research-system");
+            var researchItems = research.items || [];
+            body = domainSectionHtml("Knowledge Base", knowledge, domainItemList(knowledge.items || [])) +
+                domainSectionHtml("Research System", research, domainMemberLinks("actor", domainResearchActors(obj)) + (researchItems.length ? domainItemList(researchItems) : ""));
+        } else if (state.detailTab === "institutions") {
+            body = domainInstitutionHtml(obj) + domainInfrastructureHtml(obj);
+        } else if (state.detailTab === "capabilities") {
+            body = domainCapabilityHtml(obj) +
+                domainSectionHtml("Technical Gaps", domainSection(obj, "technical-gaps"), domainItemList(domainSection(obj, "technical-gaps").items || [])) +
+                domainSectionHtml("External Dependencies", domainSection(obj, "external-dependencies"), domainItemList(domainSection(obj, "external-dependencies").items || []));
+        } else if (state.detailTab === "trajectory") {
+            body = domainTrajectoryHtml(obj);
+        } else {
+            body = facetSectionHtml("Definition", obj.definition ? '<p>' + esc(obj.definition) + '</p>' : '<p class="sec-desc">No definition recorded for this domain.</p>') +
+                facetSectionHtml("Position", '<div class="detail-fields"><div class="detail-field"><b>Parent domain</b>' + parentHtml + '</div><div class="detail-field"><b>Related domains</b> ' + relatedHtml + '</div></div>') +
+                facetSectionHtml("Facets", domainMemberLinks("facet", facets)) +
+                facetSectionHtml("Dossier", domainDossierIndexHtml(obj)) +
+                referencesBody(obj, { type: "domain" }, { sources: obj.sources || [] });
+        }
+        $("#detailBody").innerHTML = body;
+        var layout = document.querySelector(".detail-layout");
+        if (layout) layout.classList.add("no-rail");
+        $("#detailRail").innerHTML = "";
+        document.querySelectorAll("[data-detail-close]").forEach(function (b) { b.addEventListener("click", closeDetail); });
+        document.querySelectorAll("#detailTabs button").forEach(function (b) {
+            b.onclick = function () { state.detailTab = b.dataset.dtab; renderDomainDetail(obj); };
+        });
+        document.querySelectorAll("#view-detail a[data-detail]").forEach(function (a) {
+            a.addEventListener("click", function (e) { e.preventDefault(); openDetail(a.dataset.detail, a.dataset.id); });
+        });
+        document.querySelectorAll("#view-detail a[data-forest-node]").forEach(function (a) {
+            a.addEventListener("click", function (e) { e.preventDefault(); openForestNode(a.dataset.forestNode); });
+        });
+    }
+
     function renderDetail() {
         closeActivityModal();
         var d = state.detail;
         var obj = d ? item(d.type, d.id) : null;
         if (!obj) { state.view = "facets"; renderView(); return; }
         if (d.type === "action") { renderActionDetail(obj); return; }
+        if (d.type === "domain") { renderDomainDetail(obj); return; }
         var dd = d.type === "facet" ? facetData(obj) : detailData(obj);
         if (d.type === "facet" && ["specialization", "ecosystem", "action", "timeline", "related", "composition", "coordination", "lineage", "references"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
         if (d.type === "actor" && ["actors", "domain", "timeline", "composition", "coverage", "coordination", "related", "references"].indexOf(state.detailTab) >= 0) state.detailTab = "profile";
@@ -2080,6 +2633,20 @@ body.teas-modal-open{overflow:hidden}
             $("#drawer").classList.add("open"); $("#drawerBackdrop").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false");
             return;
         }
+        if (type === "domain") {
+            var dActors = domainActors(obj), dFacets = domainFacets(obj);
+            $("#drawerKind").textContent = "Domain";
+            $("#drawerTitle").textContent = obj.name;
+            $("#drawerSub").textContent = "Technical domain";
+            $("#drawerBody").innerHTML = '<div class="drawer-card"><h4>Definition</h4><p>' + esc(obj.definition || obj.summary || "No definition recorded.") + '</p></div>' +
+                '<div class="drawer-card"><h4>Position</h4><p>' + esc([obj.parent ? "Parent: " + obj.parent : "", (obj.related || []).length ? "Related: " + obj.related.join(", ") : ""].filter(Boolean).join(" · ") || "—") + '</p></div>' +
+                '<div class="drawer-card"><h4>Membership</h4><p>' + dActors.length + ' actors · ' + dFacets.length + ' facets</p></div>';
+            $("#drawerActions").innerHTML = '<button type="button" class="btn" id="drawerOpen">open full detail</button><button type="button" class="btn" id="drawerExport">export</button>';
+            $("#drawerOpen").onclick = function () { closeQuick(); openDetail(type, id); };
+            $("#drawerExport").onclick = function () { exportDetail(obj); };
+            $("#drawer").classList.add("open"); $("#drawerBackdrop").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false");
+            return;
+        }
         var p = obj.profile || {}, d = obj.detail || {};
         $("#drawerKind").textContent = type === "facet" ? "Facet" : "Actor";
         $("#drawerTitle").textContent = obj.name;
@@ -2123,11 +2690,13 @@ body.teas-modal-open{overflow:hidden}
 
     function renderView() {
         var active = state.view;
-        if (state.view === "detail" && state.detail) active = state.detail.type === "facet" ? "facets" : "actors";
+        if (state.view === "detail" && state.detail) active = state.detail.type === "facet" ? "facets" : state.detail.type === "domain" ? "domains" : "actors";
         document.querySelectorAll(".view-tabs button").forEach(function (b) { b.classList.toggle("active", b.dataset.view === active); });
-        $("#view-library").hidden = ["facets","actors"].indexOf(state.view) < 0;
+        $("#view-library").hidden = ["facets","actors","domains"].indexOf(state.view) < 0;
+        $("#view-forest").hidden = state.view !== "forest";
         $("#view-compare").hidden = state.view !== "compare";
         $("#view-detail").hidden = state.view !== "detail";
+        if (state.view === "forest" && !state.forestMounted && !state.forestLoading) mountForest();
         if (state.view === "compare") renderCompare();
         if (state.view === "detail") renderDetail();
     }
@@ -2137,6 +2706,8 @@ body.teas-modal-open{overflow:hidden}
         var h = "#view=" + (state.view === "library" ? "facets" : state.view);
         if (state.view === "detail" && state.detail) h += "&type=" + state.detail.type + "&id=" + encodeURIComponent(state.detail.id) + (state.detailTab && state.detailTab !== "profile" ? "&dtab=" + encodeURIComponent(state.detailTab) : "");
         if (state.view === "compare") h += "&mode=" + state.compareMode;
+        if (state.view === "forest" && state.forestNode) h += "&node=" + encodeURIComponent(state.forestNode);
+        if (state.view === "forest" && state.forestFilter) h += "&domain=" + encodeURIComponent(state.forestFilter);
         if (state.selected.length) h += "&sel=" + state.selected.map(function (s) { return s.type + ":" + s.id; }).join(",");
         try { history.replaceState(null, "", h); } catch (e) {}
     }
@@ -2147,10 +2718,12 @@ body.teas-modal-open{overflow:hidden}
         var parts = h.split("&"), dt = null, di = null, quick = null;
         parts.forEach(function (p) {
             var kv = p.split("=");
-            if (kv[0] === "view" && ["library", "facets", "actors", "compare", "detail"].indexOf(kv[1]) >= 0) state.view = kv[1] === "library" || kv[1] === "actions" ? "facets" : kv[1];
-            if (kv[0] === "mode") state.compareMode = kv[1] === "facet" ? "facet" : "actor";
+            if (kv[0] === "view" && ["library", "facets", "actors", "domains", "forest", "compare", "detail"].indexOf(kv[1]) >= 0) state.view = kv[1] === "library" || kv[1] === "actions" ? "facets" : kv[1];
+            if (kv[0] === "mode") state.compareMode = ["facet", "domain"].indexOf(kv[1]) >= 0 ? kv[1] : "actor";
             if (kv[0] === "type") dt = kv[1];
-            if (kv[0] === "dtab" && ["profile","actors","actions","coverage","domain","evidence","references","specialization","ecosystem","action","lineage"].indexOf(kv[1]) >= 0) state.detailTab = kv[1];
+            if (kv[0] === "node") state.forestNode = decodeURIComponent(kv[1] || "");
+            if (kv[0] === "domain") state.forestFilter = decodeURIComponent(kv[1] || "");
+            if (kv[0] === "dtab" && ["profile","actors","facets","actions","coverage","domain","evidence","references","specialization","ecosystem","action","lineage","elements","knowledge","institutions","capabilities","trajectory"].indexOf(kv[1]) >= 0) state.detailTab = kv[1];
             if (kv[0] === "id") di = decodeURIComponent(kv[1] || "");
             if (kv[0] === "quick") quick = decodeURIComponent(kv[1] || "");
             if (kv[0] === "sel" && kv[1]) {
@@ -2169,16 +2742,17 @@ body.teas-modal-open{overflow:hidden}
         b.addEventListener("click", function () { state.view = b.dataset.view; sync(); });
     });
     $("#libSearch").addEventListener("input", function () { state.page = 1; renderLibrary(); });
+    $("#forestDomain").addEventListener("change", function () { state.forestFilter = this.value; state.forestNode = null; renderForest(); sync(); });
     var resizeTimer = null;
     window.addEventListener("resize", function () {
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function () {
-            if (state.data && ["facets","actors"].indexOf(state.view) >= 0) renderLibrary();
+            if (state.data && ["facets","actors","domains"].indexOf(state.view) >= 0) renderLibrary();
         }, 150);
     });
     function closeDetail() {
         var t = state.detail ? state.detail.type : "facet";
-        state.view = (t === "facet" || t === "action") ? "facets" : "actors";
+        state.view = t === "domain" ? "domains" : (t === "facet" || t === "action") ? "facets" : "actors";
         state.detail = null; sync();
     }
     $("#clearSel").addEventListener("click", function () { state.selected = []; sync(); });

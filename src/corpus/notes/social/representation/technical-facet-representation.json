@@ -5,6 +5,932 @@
   "description": "Indicative profiles of technical-research facets (region × aspect) and the actors that compose them. Values are a representation, not an audit.",
   "updated": "2026-11-27"
  },
+ "domains": [
+  {
+   "id": "materials",
+   "name": "Materials",
+   "kind": "technical domain",
+   "summary": "The technical domain of the substances from which artefacts are made and of the structures built from them: metals, ceramics, polymers, composites and semiconductors, with their processing, properties and performance.",
+   "definition": "The technical domain that treats materials as its object: the composition and structure of metals, ceramics, polymers, composites and semiconductors; the processes that produce and shape them; and the properties and service behaviour that follow. It is the parent domain of the more specific material families, including metallurgy.",
+   "parent": "",
+   "related": [
+    "metallurgy",
+    "materials-chemistry",
+    "manufacturing"
+   ],
+   "aliases": [
+    "materials",
+    "material"
+   ],
+   "confidence": "medium",
+   "sources": [],
+   "taxonomy": [
+    "dom-materials"
+   ],
+   "dossier": {
+    "element-set": {
+     "summary": "Materials are the substance side of the technical domain: metals, ceramics, polymers, composites and semiconductors, with the processing that turns them into usable stock and parts.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Steel",
+       "kind": "Constitutive Technical Object",
+       "desc": "The iron-carbon alloy family, classified by composition, microstructure, treatment and use.",
+       "atlas": "Technical Element → Constitutive Technical Object → Steel",
+       "note": "technica/production/industry/steel.md"
+      },
+      {
+       "label": "Alloy",
+       "kind": "Constitutive Technical Object",
+       "desc": "A metal combined with other elements to obtain properties the base metal does not have.",
+       "atlas": "Technical Element → Constitutive Technical Object → Alloy",
+       "note": "technica/general/materiotecnia/alloy.md"
+      },
+      {
+       "label": "Ceramics",
+       "kind": "Constitutive Technical Object",
+       "desc": "Inorganic non-metallic materials shaped and fired for hardness, insulation or corrosion resistance.",
+       "note": "technica/production/industry/material-technology.md"
+      },
+      {
+       "label": "Polymers",
+       "kind": "Constitutive Technical Object",
+       "desc": "Long-chain organic materials shaped by moulding, extrusion or casting.",
+       "note": "technica/production/industry/plastics-production.md"
+      },
+      {
+       "label": "Semiconductor materials",
+       "kind": "Constitutive Technical Object",
+       "desc": "Crystalline materials whose controlled conductivity is the substrate of electronic devices.",
+       "note": "technica/production/industry/semiconductor-technology.md"
+      },
+      {
+       "label": "Composites",
+       "kind": "Constitutive Technical Object",
+       "desc": "A matrix reinforced by fibres or particles to combine properties no single material supplies.",
+       "note": "technica/production/industry/material-technology.md"
+      }
+     ]
+    },
+    "generator": {
+     "summary": "Materials are generated from raw substances through extraction, refining, synthesis and forming processes. The rules below are the domain's core generation paths; the actors and capabilities behind them are in the following sections.",
+     "basis": "mixed",
+     "rules": [
+      {
+       "inputs": [
+        {
+         "label": "Ore",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Smelting",
+         "kind": "Technical Mechanism",
+         "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Technical Mechanism → Smelting"
+        }
+       ],
+       "output": {
+        "label": "Metal",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Ore is reduced to metal, then refined."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Iron",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Carbon",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Rolling",
+         "kind": "Technical Task"
+        },
+        {
+         "label": "Heat Treatment",
+         "kind": "Technical Practice",
+         "atlas": "Technical Element → Technical Practice → Heat Treatment"
+        }
+       ],
+       "output": {
+        "label": "Steel",
+        "kind": "Constitutive Technical Object",
+        "atlas": "Technical Element → Constitutive Technical Object → Steel",
+        "note": "technica/production/industry/steel.md"
+       },
+       "note": "Iron and carbon are alloyed, rolled and heat-treated into steel."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Clay",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Firing",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Ceramic",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Clay is shaped and fired into a ceramic body."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Monomer",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Polymerization",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Polymer",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Monomers are polymerized into a plastic."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Silicon",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Purification",
+         "kind": "Technical Process"
+        },
+        {
+         "label": "Crystal growth",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Silicon wafer",
+        "kind": "Constitutive Technical Object",
+        "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Constitutive Technical Object → Silicon Wafer",
+        "note": "technica/production/industry/semiconductor-technology.md"
+       },
+       "note": "Silicon is purified and grown into a wafer."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Fibre",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Matrix",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Curing",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Composite",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Fibres are consolidated in a matrix."
+      }
+     ]
+    },
+    "knowledge-base": {
+     "summary": "The knowledge base is metallurgy, ceramics, polymer science and solid-state physics applied to the selection, processing and service behaviour of materials.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "Material Technology",
+       "kind": "knowledge note",
+       "desc": "The technical domain note on material technology.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/material.md"
+        }
+       ]
+      },
+      {
+       "label": "Alloy",
+       "kind": "knowledge note",
+       "desc": "The alloy family and its constitutive reading.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/materiotecnia/alloy.md"
+        }
+       ]
+      },
+      {
+       "label": "Technical Abiogenic Material",
+       "kind": "knowledge note",
+       "desc": "The abiogenic material set and its technical mechanisms.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/production/industry/technical-abiogenic-material.md"
+        }
+       ]
+      },
+      {
+       "label": "Material Technology Set",
+       "kind": "knowledge note",
+       "desc": "The material technology set and its production objects.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/production/industry/material-technology.md"
+        }
+       ]
+      }
+     ]
+    },
+    "research-system": {
+     "summary": "Materials research is carried out by research institutes, universities and corporate laboratories; the actors that declare this domain are listed below.",
+     "basis": "derived"
+    },
+    "institutional-system": {
+     "summary": "The institutional mix of the domain: research institutes, universities, industry laboratories and the agencies that fund or coordinate them.",
+     "basis": "derived"
+    },
+    "technical-infrastructure": {
+     "summary": "Materials work depends on characterization, testing and pilot-processing facilities: electron microscopy, diffraction, mechanical testing, corrosion chambers and pilot plants.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Materials analysis and testing laboratories",
+       "kind": "facility",
+       "desc": "Electron microscopy, diffraction, spectroscopy and mechanical testing."
+      },
+      {
+       "label": "Pilot processing plants",
+       "kind": "facility",
+       "desc": "Small-scale melting, casting, rolling, extrusion and heat-treatment lines."
+      },
+      {
+       "label": "Corrosion and service-testing facilities",
+       "kind": "facility",
+       "desc": "Accelerated corrosion, environmental exposure and field stations."
+      }
+     ]
+    },
+    "technical-capabilities": {
+     "summary": "The domain's capability profile is the union of what its actors can design, produce, test, adapt and improve. The bars below are the actor-set average of the realization activity levels.",
+     "basis": "derived"
+    },
+    "technical-gaps": {
+     "summary": "The recurring gaps in a materials domain are not a single missing material but the process control, qualification and recycling capabilities that turn a laboratory material into a reproducible product.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "Process control at production scale",
+       "kind": "capability gap",
+       "desc": "A material demonstrated in the laboratory but not reproducible at yield."
+      },
+      {
+       "label": "Qualification and certification",
+       "kind": "institutional gap",
+       "desc": "The testing and standards capacity that lets a material enter a regulated application."
+      },
+      {
+       "label": "High-purity precursors",
+       "kind": "supply gap",
+       "desc": "Feedstocks whose purity determines the performance of the final material."
+      },
+      {
+       "label": "Recycling and scrap quality",
+       "kind": "capability gap",
+       "desc": "The sorting, refining and re-alloying capacity that closes the material cycle."
+      }
+     ]
+    },
+    "development-trajectory": {
+     "summary": "Materials history is a sequence of substitution and process shifts: craft materials, industrial materials, engineered materials and materials by design.",
+     "basis": "curated",
+     "phases": [
+      {
+       "from": -3000,
+       "to": 1800,
+       "label": "Craft materials",
+       "desc": "Metals, ceramics and glass worked by craft knowledge, without a separating science."
+      },
+      {
+       "from": 1800,
+       "to": 1945,
+       "label": "Industrial materials",
+       "desc": "Steel, chemicals and electrical materials produced at industrial scale."
+      },
+      {
+       "from": 1945,
+       "to": 2000,
+       "label": "Engineered materials",
+       "desc": "Polymers, semiconductors, composites and superalloys designed for specific service conditions."
+      },
+      {
+       "from": 2000,
+       "to": 2026,
+       "label": "Materials by design",
+       "desc": "Computational screening, characterization at the atomic scale and accelerated qualification."
+      }
+     ]
+    },
+    "external-dependencies": {
+     "summary": "Materials domains are exposed to dependencies on precursors, precision instruments, licensed process technology and the qualification regimes of downstream industries.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "Precision characterization instruments",
+       "kind": "equipment dependency",
+       "desc": "Electron microscopes, diffractometers and mass spectrometers."
+      },
+      {
+       "label": "Specialty precursors",
+       "kind": "material dependency",
+       "desc": "High-purity metals, monomers and ceramic powders."
+      },
+      {
+       "label": "Licensed process technology",
+       "kind": "knowledge dependency",
+       "desc": "Proprietary alloy, coating and heat-treatment routes."
+      },
+      {
+       "label": "Downstream qualification",
+       "kind": "market dependency",
+       "desc": "Acceptance by aerospace, medical or automotive certification regimes."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "metallurgy",
+   "name": "Metallurgy",
+   "kind": "technical domain",
+   "summary": "The technical domain that turns ores and scrap into usable metals and metal parts: extraction, refining, alloying, casting, forming, heat treatment and joining, with the structure and properties of the metal as the object controlled throughout.",
+   "definition": "The technical domain of producing and working metals: winning them from ores, refining and alloying them, and controlling their microstructure and properties through solidification, deformation, heat treatment, surface treatment and joining. Its practitioners range from extractive metallurgists and process engineers to foundry and materials engineers; its outputs are metals, alloys, semi-finished stock and finished metal components.",
+   "parent": "materials",
+   "related": [
+    "materials-chemistry",
+    "manufacturing",
+    "steel"
+   ],
+   "aliases": [
+    "metallurgy"
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "label": "Institute of Metal Research — Brief Introduction",
+     "url": "http://english.imr.cas.cn/aboutus/briefintroduction/"
+    },
+    {
+     "label": "Menaldo, V. (2021). Do Patents Foster International Technology Transfer? Evidence from Spanish Steelmaking, 1850–1930",
+     "url": "https://doi.org/10.1093/oso/9780197576151.003.0003"
+    }
+   ],
+   "taxonomy": [
+    "cls-metals"
+   ],
+   "dossier": {
+    "element-set": {
+     "summary": "Metallurgy's realized elements are the metals, alloys and practices through which ore becomes stock and stock becomes a part.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Steel",
+       "kind": "Constitutive Technical Object",
+       "desc": "The iron-carbon alloy family, classified by composition, microstructure, treatment and use.",
+       "atlas": "Technical Element → Constitutive Technical Object → Steel",
+       "note": "technica/production/industry/steel.md"
+      },
+      {
+       "label": "Alloy",
+       "kind": "Constitutive Technical Object",
+       "desc": "A metal combined with other elements to obtain properties the base metal does not have.",
+       "atlas": "Technical Element → Constitutive Technical Object → Alloy",
+       "note": "technica/general/materiotecnia/alloy.md"
+      },
+      {
+       "label": "Heat Treatment",
+       "kind": "Technical Practice",
+       "desc": "Controlled heating and cooling to set microstructure and properties.",
+       "atlas": "Technical Element → Technical Practice → Heat Treatment",
+       "note": "technica/general/materiotecnia/heat-treatment.md"
+      },
+      {
+       "label": "Metals Production",
+       "kind": "Production Technical System",
+       "desc": "The production system that turns ore and scrap into metal stock.",
+       "atlas": "Technical Element → Production Technical System → Metals Production",
+       "note": "technica/production/industry/metals-production.md"
+      },
+      {
+       "label": "Welding",
+       "kind": "Technical Practice",
+       "desc": "Joining metal by heat, pressure or both, with or without filler.",
+       "atlas": "Technical Element → Technical Practice → Welding",
+       "note": "technica/general/welding.md"
+      },
+      {
+       "label": "Smelting",
+       "kind": "Technical Mechanism",
+       "desc": "Reducing and melting ore to separate metal from gangue.",
+       "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Technical Mechanism → Smelting",
+       "note": "technica/production/industry/technical-abiogenic-material.md"
+      },
+      {
+       "label": "Melting-casting Practice",
+       "kind": "Technical Practice",
+       "desc": "Melting metal and casting it into a mould.",
+       "atlas": "Technical Element → Technical Element Set → Physical Material Technology → Technical Practice → Practice → Technical Practice → Melting-casting Practice",
+       "note": "technica/general/physical-material-technology.md"
+      },
+      {
+       "label": "Metallurgist",
+       "kind": "Technical Agent",
+       "desc": "The technical agent who selects, controls and interprets metal processes.",
+       "atlas": "Technical Element → Technical Element Set → Physical Material Technology → Technical Agent → Metallurgist",
+       "note": "technica/general/physical-material-technology.md"
+      }
+     ]
+    },
+    "generator": {
+     "summary": "Metallurgy is generated from ores, energy, furnaces and the practices that control composition and structure. The rules below are the domain's generation paths.",
+     "basis": "mixed",
+     "rules": [
+      {
+       "inputs": [
+        {
+         "label": "Ore",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Coke",
+         "kind": "Raw material"
+        },
+        {
+         "label": "Smelting",
+         "kind": "Technical Mechanism",
+         "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Technical Mechanism → Smelting"
+        }
+       ],
+       "output": {
+        "label": "Iron",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Ore is reduced with coke in a smelter."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Iron",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Carbon",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Rolling",
+         "kind": "Technical Task"
+        },
+        {
+         "label": "Heat Treatment",
+         "kind": "Technical Practice",
+         "atlas": "Technical Element → Technical Practice → Heat Treatment"
+        }
+       ],
+       "output": {
+        "label": "Steel",
+        "kind": "Constitutive Technical Object",
+        "atlas": "Technical Element → Constitutive Technical Object → Steel",
+        "note": "technica/production/industry/steel.md"
+       },
+       "note": "Iron and carbon are alloyed, rolled and heat-treated."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Base metal",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Alloying element",
+         "kind": "Constitutive Technical Object"
+        },
+        {
+         "label": "Melting",
+         "kind": "Technical Process"
+        },
+        {
+         "label": "Casting",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Alloy",
+        "kind": "Constitutive Technical Object",
+        "atlas": "Technical Element → Constitutive Technical Object → Alloy",
+        "note": "technica/general/materiotecnia/alloy.md"
+       },
+       "note": "The base metal is alloyed, melted and cast."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Steel",
+         "kind": "Constitutive Technical Object",
+         "atlas": "Technical Element → Constitutive Technical Object → Steel"
+        },
+        {
+         "label": "Heat-treatment furnace",
+         "kind": "Constitutive Technical Object",
+         "atlas": "Technical Element → Technical Practice → Heat Treatment → Constitutive Technical Object → Heat-Treatment Furnace"
+        }
+       ],
+       "output": {
+        "label": "Heat-treated steel",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Steel is heated and cooled under a controlled cycle."
+      },
+      {
+       "inputs": [
+        {
+         "label": "Steel",
+         "kind": "Constitutive Technical Object",
+         "atlas": "Technical Element → Constitutive Technical Object → Steel"
+        },
+        {
+         "label": "Filler metal",
+         "kind": "Constitutive Technical Object",
+         "atlas": "Technical Element → Technical Practice → Welding → Constitutive Technical Object → Filler Metal"
+        },
+        {
+         "label": "Heat source",
+         "kind": "Technical Process"
+        }
+       ],
+       "output": {
+        "label": "Welded joint",
+        "kind": "Constitutive Technical Object"
+       },
+       "note": "Steel and filler are fused at the joint."
+      }
+     ]
+    },
+    "knowledge-base": {
+     "summary": "The knowledge base is physical metallurgy, thermodynamics, heat treatment and welding practice, carried by the technica notes below.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "Alloy",
+       "kind": "knowledge note",
+       "desc": "The alloy family and its constitutive reading.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/materiotecnia/alloy.md"
+        }
+       ]
+      },
+      {
+       "label": "Heat Treatment",
+       "kind": "knowledge note",
+       "desc": "The heat-treatment practice, its furnace and its constraints.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md"
+        }
+       ]
+      },
+      {
+       "label": "Steel",
+       "kind": "knowledge note",
+       "desc": "The steel material and its production context.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/production/industry/steel.md"
+        }
+       ]
+      },
+      {
+       "label": "Metals Production",
+       "kind": "knowledge note",
+       "desc": "The metals production system, smelter line and metalworking operations.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/production/industry/metals-production.md"
+        }
+       ]
+      },
+      {
+       "label": "Welding",
+       "kind": "knowledge note",
+       "desc": "The welding practice and its techniques.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/welding.md"
+        }
+       ]
+      },
+      {
+       "label": "Physical Material Technology",
+       "kind": "knowledge note",
+       "desc": "The physical material technology set, including the metallurgist agent.",
+       "links": [
+        {
+         "label": "note",
+         "url": "/view.html?p=notes/technica/general/physical-material-technology.md"
+        }
+       ]
+      }
+     ]
+    },
+    "research-system": {
+     "summary": "The research system is the actors and programmes that investigate metal behaviour, process control and new alloys.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Physical metallurgy and alloy design",
+       "kind": "research line",
+       "desc": "Composition, microstructure and property relations in metals and alloys."
+      },
+      {
+       "label": "Superalloys and titanium",
+       "kind": "research line",
+       "desc": "High-temperature and lightweight alloys for aerospace, energy and transport."
+      },
+      {
+       "label": "Corrosion and protection",
+       "kind": "research line",
+       "desc": "Degradation mechanisms, coatings and corrosion control for service environments."
+      },
+      {
+       "label": "Process metallurgy",
+       "kind": "research line",
+       "desc": "Smelting, refining, casting, rolling and heat treatment at production scale."
+      },
+      {
+       "label": "Materials characterization",
+       "kind": "research line",
+       "desc": "Electron microscopy, diffraction and mechanical testing of metal structures."
+      }
+     ]
+    },
+    "institutional-system": {
+     "summary": "The institutional system mixes research institutes, industrial development agencies and the firms that operate production.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Research and development",
+       "kind": "function",
+       "desc": "IMR carries the research, development and doctoral training functions."
+      },
+      {
+       "label": "Industrial development",
+       "kind": "function",
+       "desc": "INI carried state-led industrial development and manufacturing promotion in Spain."
+      },
+      {
+       "label": "Testing and standards",
+       "kind": "function",
+       "desc": "The national engineering centres and analysis and testing facilities qualify alloys and processes."
+      },
+      {
+       "label": "Training",
+       "kind": "function",
+       "desc": "Graduate training through UCAS and the USTC materials school reproduces the technical workforce."
+      }
+     ]
+    },
+    "technical-infrastructure": {
+     "summary": "Metallurgy runs on furnaces, casting lines, rolling mills, heat-treatment equipment, corrosion facilities and characterization laboratories.",
+     "basis": "mixed",
+     "items": [
+      {
+       "label": "Shenyang National Laboratory for Materials Science",
+       "kind": "laboratory",
+       "desc": "The national materials research centre operated by IMR."
+      },
+      {
+       "label": "Shi Changxu Innovation Center for Advanced Materials",
+       "kind": "research centre",
+       "desc": "IMR's centre for advanced materials for national projects."
+      },
+      {
+       "label": "Materials Corrosion and Protection Center",
+       "kind": "research centre",
+       "desc": "IMR's corrosion research and protection engineering centre."
+      },
+      {
+       "label": "National Engineering Research Center for High Performance Homogenized Alloys",
+       "kind": "pilot facility",
+       "desc": "Engineering centre for homogenized alloy production."
+      },
+      {
+       "label": "National Engineering Research Center for Corrosion Control of Metals",
+       "kind": "pilot facility",
+       "desc": "Engineering centre for corrosion control."
+      },
+      {
+       "label": "Analysis and Testing Center",
+       "kind": "laboratory",
+       "desc": "IMR's shared microscopy, diffraction, spectroscopy and mechanical-testing facility."
+      },
+      {
+       "label": "Liaoning Shenyang field station",
+       "kind": "field station",
+       "desc": "National field observation and research station for material corrosion in soil and atmosphere."
+      }
+     ]
+    },
+    "technical-capabilities": {
+     "summary": "The capability profile is the actor-set average of realization activities: research and development are strong, production and maintenance weaker.",
+     "basis": "derived"
+    },
+    "technical-gaps": {
+     "summary": "The recurring gaps are the process-control, qualification and recycling capabilities that separate a metallurgical result from a reproducible industrial material.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "High-end alloy process control",
+       "kind": "capability gap",
+       "desc": "Reproducible composition and microstructure at production yield."
+      },
+      {
+       "label": "Qualification and certification",
+       "kind": "institutional gap",
+       "desc": "Testing and standards capacity for regulated applications."
+      },
+      {
+       "label": "Scrap sorting and re-alloying",
+       "kind": "supply gap",
+       "desc": "The capacity to keep secondary metal within specification."
+      },
+      {
+       "label": "Energy and emissions intensity",
+       "kind": "process gap",
+       "desc": "The energy and carbon cost of smelting and heat treatment."
+      }
+     ]
+    },
+    "development-trajectory": {
+     "summary": "Metallurgy's modern trajectory runs from the steel mission to alloy development, corrosion control and materials-by-design.",
+     "basis": "curated",
+     "phases": [
+      {
+       "from": 1850,
+       "to": 1930,
+       "label": "Steelmaking transfer",
+       "desc": "Patent licensing and foreign engineers transfer Bessemer and Siemens-Martin steelmaking to late industrializers such as Spain."
+      },
+      {
+       "from": 1953,
+       "to": 1966,
+       "label": "Steel mission",
+       "desc": "IMR is founded to recover the iron and steel industry, then widens into superalloys, refractory metals and ceramics."
+      },
+      {
+       "from": 1982,
+       "to": 1999,
+       "label": "Corrosion split and remerger",
+       "desc": "The corrosion institute is separated in 1982 and folded back into IMR in 1999."
+      },
+      {
+       "from": 2000,
+       "to": 2026,
+       "label": "National materials centre",
+       "desc": "SYNL, the Shi Changxu centre and the corrosion centre consolidate the institute's materials portfolio."
+      }
+     ]
+    },
+    "external-dependencies": {
+     "summary": "Metallurgy depends on imported precision equipment, specialty feedstocks and licensed process routes, and on downstream qualification regimes.",
+     "basis": "curated",
+     "items": [
+      {
+       "label": "Precision characterization equipment",
+       "kind": "equipment dependency",
+       "desc": "Electron microscopes, diffractometers and mass spectrometers."
+      },
+      {
+       "label": "Specialty alloys and precursors",
+       "kind": "material dependency",
+       "desc": "High-purity metals and master alloys."
+      },
+      {
+       "label": "Licensed process technology",
+       "kind": "knowledge dependency",
+       "desc": "Proprietary alloy, coating and heat-treatment routes."
+      },
+      {
+       "label": "Aerospace and energy qualification",
+       "kind": "market dependency",
+       "desc": "Acceptance by downstream certification regimes."
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "domainDimensions": [
+  {
+   "id": "identity",
+   "label": "Identity",
+   "fields": [
+    {
+     "id": "kind",
+     "label": "Domain kind",
+     "type": "text"
+    },
+    {
+     "id": "parent",
+     "label": "Parent domain",
+     "type": "text"
+    },
+    {
+     "id": "related",
+     "label": "Related domains",
+     "type": "set"
+    },
+    {
+     "id": "confidence",
+     "label": "Confidence",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "id": "coverage",
+   "label": "Coverage",
+   "fields": [
+    {
+     "id": "actors",
+     "label": "Actors",
+     "type": "number"
+    },
+    {
+     "id": "facets",
+     "label": "Facets",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "id": "definition",
+   "label": "Definition",
+   "fields": [
+    {
+     "id": "definition",
+     "label": "Definition",
+     "type": "text"
+    },
+    {
+     "id": "summary",
+     "label": "Summary",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "id": "dossier",
+   "label": "Dossier",
+   "fields": [
+    {
+     "id": "generators",
+     "label": "Generators",
+     "type": "number"
+    },
+    {
+     "id": "organizationTypes",
+     "label": "Organization types",
+     "type": "number"
+    },
+    {
+     "id": "gaps",
+     "label": "Technical gaps",
+     "type": "number"
+    },
+    {
+     "id": "dependencies",
+     "label": "External dependencies",
+     "type": "number"
+    }
+   ]
+  }
+ ],
  "actors": [
   {
    "id": "bell-labs",
@@ -13110,7 +14036,9 @@
     "role": "industrial development and manufacturing promotion",
     "mandate": "The INI was a key instrument of Spain’s post-war industrial policy, embodying state-led industrialization and economic planning. It controlled and developed a broad portfolio of companies in sectors such as steel, shipbuilding, energy, and chemicals. The INI’s legacy influenced Spain’s industrial landscape and transition to a market economy. State-led industrialization.",
     "position": "Spain research system",
-    "domains": [],
+    "domains": [
+     "metallurgy"
+    ],
     "sectors": [],
     "disciplines": [],
     "lifecycle": [
@@ -15505,7 +16433,10 @@
     "role": "research performer",
     "mandate": "Institute of Metal Research (IMR) is a collective research actor in China.",
     "position": "China research system",
-    "domains": [],
+    "domains": [
+     "materials",
+     "metallurgy"
+    ],
     "sectors": [],
     "disciplines": [],
     "lifecycle": [
@@ -40475,7 +41406,8 @@
      "telecommunications",
      "semiconductors",
      "AI",
-     "devices"
+     "devices",
+     "metallurgy"
     ],
     "lifecycle": [
      "basic research",
@@ -48398,7 +49330,8 @@
     ],
     "institutional-mix": "research-institutes + government-programs",
     "domains": [
-     "materials"
+     "materials",
+     "metallurgy"
     ],
     "lifecycle": [
      "basic research",

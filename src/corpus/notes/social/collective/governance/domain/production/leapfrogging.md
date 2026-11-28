@@ -67,11 +67,11 @@ A car plant or a fab cannot be leapfrogged because the learning is in the doing.
 
 ## Reading it in the corpus
 
-> Leapfrogging is the first row of the technology-strategy table in [Latecomer Industrial Entry and Expansion](/view.html?p=notes/social/collective/governance/domain/production/latecomer-industrial-entry-and-expansion.md): a way of entering, not an outcome. The capability it does not skip is the one the [firm guide](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) measures as realization — the capacity to generate new technical elements. The rung that was skipped shows up there, or it does not show up at all.
+> Leapfrogging is the first row of the technology-strategy table in [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md): a way of entering, not an outcome. The capability it does not skip is the one the [firm guide](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) measures as realization — the capacity to generate new technical elements. The rung that was skipped shows up there, or it does not show up at all.
 
 ## See also
 
-- [Latecomer Industrial Entry and Expansion](/view.html?p=notes/social/collective/governance/domain/production/latecomer-industrial-entry-and-expansion.md) — the entry-mode framework
+- [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the entry-mode framework
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the climbing strategy it competes with
 - [Product Space](/view.html?p=notes/social/collective/governance/domain/production/product-space.md) — which jumps are adjacent
 - [Firm Research](/view.html?p=notes/social/collective/governance/domain/research/firm-research.md) — the capability that stays

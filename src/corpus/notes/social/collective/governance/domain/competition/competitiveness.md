@@ -56,7 +56,7 @@ The note therefore uses the term in the capability sense, and against the trade-
 | [Efficiency](/view.html?p=notes/social/observation/state/efficiency.md) | The static sibling: doing the given thing with the least waste |
 | [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) | The process through which competitiveness is actually built — technological, organizational and product capability |
 | [Production](/view.html?p=notes/social/dynamic/production/readme.md) | The activity whose capacity competitiveness names |
-| [Spillover](/view.html?p=notes/social/relation/economic/spillover.md) | One channel by which technique crosses into a system that did not create it |
+| [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md) | One channel by which technique crosses into a system that did not create it |
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena in which a position is held or lost, and the reason the concept cannot be defined without reference to it |
 
 ## References

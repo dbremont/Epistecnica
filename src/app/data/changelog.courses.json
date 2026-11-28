@@ -718,6 +718,11 @@
     "kind": "feat",
     "summary": "Course added from MIT OCW (Spring 2025, Rahmandad): twelve weeks of archetypes built from scratch - stocks, SIRSb with vaccination, energy-efficiency co-flows, predator-prey, drug pipeline, Ponzi, market growth, endogenous diffusion, field growth - with the reading that the pedagogy is the structure-to-behaviour mapping learned by construction, and co-flows, the Ponzi model and endogenous diffusion singled out as the archetypes carrying more than they appear to.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the feedback link after the economic-relation shelf cleanup."
    }
   ]
  },

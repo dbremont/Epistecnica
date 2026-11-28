@@ -48,6 +48,6 @@ Both are pathologies of the same kind: the good was public in the argument and p
 - Olson, M. (1965). *The Logic of Collective Action: Public Goods and the Theory of Groups*. Harvard University Press.
 - Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - [Good](/view.html?p=notes/social/good/good.md) — the goods taxonomy this note is one cell of
-- [Economic Externality](/view.html?p=notes/social/relation/economic/externality.md) — the neighbouring gap, with the opposite sign
+- [Economic Externality](/view.html?p=notes/social/coordinator/market/externality.md) — the neighbouring gap, with the opposite sign
 - [Subsidy](/view.html?p=notes/social/collective/governance/domain/finance/subsidy.md) — the instrument when a private producer supplies the public output
 - [Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md) — why the provision is a coordination problem

@@ -317,7 +317,7 @@ Under the specified equilibrium concept and implementation criterion.
 
 ## References
 
-- [Feedback](/view.html?p=notes/social/relation/economic/feedback.md)
+- [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md)
 - [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md)
 - [Incentive Structure](/view.html?p=notes/epistemica/mechanism/incentive-structure.md)
 - [CS286r: Computational Mechanism Design](http://www.eecs.harvard.edu/cs286r/courses/spring02/handout.pdf)

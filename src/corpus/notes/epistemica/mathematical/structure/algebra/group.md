@@ -14,7 +14,7 @@ tags: [note, mathematics, algebraic]
 > In **geometry groups** arise naturally in the study of symmetries and geometric transformations: The symmetries of an object from a group, called the symmetry group of the object, and the transformations of a given type form a general group.
 > 
 
-> **Generator**:  …
+> **Generator**: an element or subset whose products and inverses give the whole group — see [Generating Set](/view.html?p=notes/epistemica/mathematical/structure/algebra/generating-set.md).
 > 
 
 > **Semigroups**: Semigroups are sets equipped with an associative binary operation. They are used to model systems that exhibit associative behavior, such as string concatenation or composition of functions.
@@ -29,7 +29,7 @@ tags: [note, mathematics, algebraic]
 > In **geometry groups** arise naturally in the study of symmetries and geometric transformations: The symmetries of an object from a group, called the symmetry group of the object, and the transformations of a given type form a general group.
 > 
 
-> **Generator**:  …
+> **Generator**: an element or subset whose products and inverses give the whole group — see [Generating Set](/view.html?p=notes/epistemica/mathematical/structure/algebra/generating-set.md).
 > 
 
 ![image.png](/assets/note/epistemica/mathematical/group/image.png)

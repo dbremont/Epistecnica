@@ -41187,6 +41187,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New document entry for Xing, Yang, Cai and Wang (2026), the GRIPS discussion paper on domestic value-added and technological independence in Chinese EVs: the value-added versus independence distinction, the method, and its uses for the leapfrog and industrial-policy arguments."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping after the note move."
    }
   ]
  }

@@ -80,6 +80,17 @@ Innovation:
 | **Phase 4: Innovation and Technology** | Focusing on high-tech industries, research and development, and continuous innovation. | - Increase R&D spending.<br>- Foster partnerships between academia and industry.<br>- Promote digital transformation and advanced technologies. |
 | **Phase 5: Sustainable Development** | It is ensuring long-term economic sustainability by integrating environmental and social considerations. | - Implement sustainable practices and policies.<br>- Invest in green technologies.<br>- Promote inclusive growth and social equity. |
 
+### Learning
+
+> **Learning** is the production-side process through which experience becomes capability: a firm, a sector or a country does a thing repeatedly, observes what happens, and changes what it does next.
+
+- **Learning by doing.** Knowledge and skill are acquired through engagement in the task itself — experimentation, trial and error, and the accumulation of tacit process knowledge. Arrow's 1962 paper is the canonical statement.
+- **Learning and experience curves.** Unit cost falls as cumulative output rises. The curve is a production-planning instrument, not a law: it assumes a stable product and process, and it flattens as the easy gains are exhausted. It is why plants are built ahead of demand and why volume is a competitive weapon.
+- **Organizational learning.** The capability is held by the organization, not only by individuals: routines, documentation, quality systems and supplier relationships are the carriers. When the people leave and the routines do not, the learning leaves with them.
+- **Absorptive capacity.** The ability to acquire, assimilate and apply outside knowledge — the condition that decides whether a transferred technology becomes a capability. See [Absorptive Capacity](/view.html?p=notes/social/collective/governance/domain/production/absorptive-capacity.md).
+
+The production reading is deliberate: learning is not only a cognitive process. It is the mechanism by which a production system becomes cheaper, more reliable and more capable over time. It connects to [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md), [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) and [Production Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md).
+
 ### Technology
 
 > ...
@@ -95,6 +106,16 @@ Innovation:
 ## Problem Space
 
 > ...
+
+## See also
+
+- [Interaction](/view.html?p=notes/social/collective/governance/domain/production/interaction/interaction.md) — the relational form the production system runs on
+- [On Collaboration](/view.html?p=notes/social/collective/governance/domain/production/interaction/collaboration.md) — the cooperative form
+- [Linkage](/view.html?p=notes/social/collective/governance/domain/production/linkage.md) — the economic connection
+- [Synergy](/view.html?p=notes/social/collective/governance/domain/production/cluster/synergy.md) — the cluster effect
+- [Industry Collaboration](/view.html?p=notes/social/collective/governance/domain/production/cluster/industry-collaboration.md) — the firm-to-firm work
+- [Joint Industry Research Development Project](/view.html?p=notes/social/collective/governance/domain/research/joint-industry-research-development-project.md) — the project as a capability curriculum
+- [Complex Technical Development Project Management](/view.html?p=notes/social/collective/governance/domain/production/complex-technical-development-project-management.md) — how complex projects are managed
 
 ## References
 
@@ -141,3 +162,7 @@ Innovation:
     - Intarakumnerd, P., and T. Virasa. "Government policies and measures in  supporting technological capability development of latecomer firms: a
     tentative taxonomy." *Asian Journal of Technology Innovation* 12.2 (2004): 1-19.
 - An Essay on the Determination of the Minimal and Sufficient Conditions Required to Initiate the Development and Evolution of an Industrial Sector Toward Convergence and Overtaking
+- Learning:
+    - Arrow, K. J. (1962). The economic implications of learning by doing. *The Review of Economic Studies*, 29(3), 155–173.
+    - Klenow, P. J. (1998). Learning curves and the cyclical behavior of manufacturing industries. *Review of Economic Dynamics*, 1(2), 531–550.
+    - [Experience curve effects](https://en.wikipedia.org/wiki/Experience_curve_effects) · [Learning curve](https://en.wikipedia.org/wiki/Learning_curve) · [Organizational learning](https://en.wikipedia.org/wiki/Organizational_learning)

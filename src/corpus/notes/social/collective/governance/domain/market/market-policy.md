@@ -22,7 +22,7 @@ Growth is largely the entry and survival of better firms. Market policy decides 
 ## Read it with
 
 - [Market](/view.html?p=notes/social/coordinator/market/market.md) — the coordination mechanism; this note is the policy that keeps it contestable.
-- [Competition](/view.html?p=notes/social/dynamic/competition/competition.md) — the process the policy protects.
+- [Competition](/view.html?p=notes/social/collective/governance/domain/competition/competition.md) — the process the policy protects.
 - [Regulation](/view.html?p=notes/social/collective/governance/domain/regulation/regulation.md) — the wider rule-making family.
 - [Firm policy](/view.html?p=notes/social/collective/governance/domain/production/firm/firm-policy.md) — the supply-side counterpart.
 

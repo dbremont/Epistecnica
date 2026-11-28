@@ -47,12 +47,12 @@ The sequence is also not strictly linear. A firm may reproduce before it fully a
 
 ## See also
 
-- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
 - [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)
 - [An Essay on Industry — Nuclear Technology Emergence](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-industry-nuclear-technology-emergence.md) — country paths through acquisition and indigenization
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md)
-- [Spillover](/view.html?p=notes/social/relation/economic/spillover.md)
-- [Absorptive Capacity](/view.html?p=notes/social/dynamic/learning/absorptive-capacity.md)
+- [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md)
+- [Absorptive Capacity](/view.html?p=notes/social/collective/governance/domain/production/absorptive-capacity.md)
 - [Technical Learning](/glossarium/?t=technical-learning)
 - [Technical Element Acquisition](/glossarium/?t=technical-element-acquisition)
 - [Technical Element Adoption](/glossarium/?t=technical-element-adoption)
@@ -74,5 +74,5 @@ The sequence is also not strictly linear. A firm may reproduce before it fully a
 - Lall, S. (1992). Technological capabilities and industrialization. *World Development*, 20(2), 165–186.
 - Kim, L. (1997). *Imitation to Innovation: The Dynamics of Korea's Technological Learning*. Harvard Business School Press.
 - Cohen, W. M., & Levinthal, D. A. (1990). Absorptive capacity: A new perspective on learning and innovation. *Administrative Science Quarterly*, 35(1), 128–152.
-- [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
 - [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)

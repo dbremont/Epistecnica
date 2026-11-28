@@ -56,7 +56,7 @@ tags: [note, social, governance, subsidy, fiscal, instrument]
 - [Collective Action Instrument](/view.html?p=notes/social/collective/governance/instrument.md) — the instrument library
 - [Problem × Instrument Atlas](/corpus/notes/social/representation/collective-action-atlas.html) 
 · [Atlas of Incentive Structure](/corpus/notes/social/representation/collective-action-incentive-atlas.html)
-- [Economic Externality](/view.html?p=notes/social/relation/economic/externality.md)
+- [Economic Externality](/view.html?p=notes/social/coordinator/market/externality.md)
 - [Public Good](/view.html?p=notes/social/good/public-good.md)
 - [Rent Capture](/corpus/notes/social/representation/collective-action-antipatterns.html#antipattern/rent-capture)
 - [Capture](/corpus/notes/social/representation/collective-action-antipatterns.html#pathology/capture)

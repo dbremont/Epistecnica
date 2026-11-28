@@ -112,6 +112,9 @@ TRIPS Article 31 allows a state to authorise use of a patented medicine without 
 ## See also
 
 - [Licensing](/view.html?p=notes/social/collective/governance/domain/research/licensing.md) — the IP-business-model view of the same instrument
+- [Licensed Production](/view.html?p=notes/social/collective/governance/domain/production/licensed-production.md) — the industrial form of the licence, and what it withholds
+- [Technical Assistance Agreement](/view.html?p=notes/social/collective/governance/domain/research/technical-assistance-agreement.md) — the service layer that carries the know-how
+- [F-104J Starfighter Licensed Production](/view.html?p=notes/social/collective/governance/writing/case/case-study-f-104j-licensed-production.md) — the worked case
 - [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md) — the capability ladder the licence enters at stage 3
 - [Technology Transfer Requirement](/view.html?p=notes/social/collective/governance/domain/research/technology-transfer-requirement.md) — the condition that turns a licence into a transfer obligation
 - [Technology Indigenization](/view.html?p=notes/social/collective/governance/domain/research/technology-indigenization.md) — what comes after the licence

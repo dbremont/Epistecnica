@@ -4,7 +4,7 @@ tags: [note, feedback, cybernetics, control]
 
 # Feedback Loop
 
-> A **feedback loop** is the structure in which a system's output is measured and used to modify its input. The signal is [*feedback*](/view.html?p=notes/social/relation/economic/feedback.md); the loop is the circuit that carries it. Once the circuit exists, the system stops being a chain of causes and becomes a dynamic object: it can correct, amplify, oscillate or run away, and its behaviour depends as much on the loop's gain and delay as on the parts inside it.
+> A **feedback loop** is the structure in which a system's output is measured and used to modify its input. The signal is [*feedback*](/view.html?p=notes/social/dynamic/phenomena/feedback.md); the loop is the circuit that carries it. Once the circuit exists, the system stops being a chain of causes and becomes a dynamic object: it can correct, amplify, oscillate or run away, and its behaviour depends as much on the loop's gain and delay as on the parts inside it.
 
 > Basic structure:  Xₜ → Actionₜ → Outputₜ → Feedbackₜ → Update(Xₜ) → Xₜ₊₁.
 
@@ -55,11 +55,11 @@ That is why [mechanism design](/view.html?p=notes/epistemica/mechanism/mechanism
 - **System dynamics** — the loop as stocks and flows with delays; the idiom for policy resistance and overshoot.
 - **Agent-based modelling** — the loop as agents responding to local signals; the idiom for heterogeneity and emergence.
 
-The catalogue of signals — natural and economic — lives in [Feedback](/view.html?p=notes/social/relation/economic/feedback.md). This note is the structure it runs through.
+The catalogue of signals — natural and economic — lives in [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md). This note is the structure it runs through.
 
 ## Read it with
 
-- [Feedback](/view.html?p=notes/social/relation/economic/feedback.md) — the catalogue of signals in natural and economic systems.
+- [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md) — the catalogue of signals in natural and economic systems.
 - [Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md) — the theory of loops with strategic agents.
 - [Incentive](/view.html?p=notes/epistemica/mechanism/incentive.md) — the action → feedback pair.
 - [Incentive Structure](/view.html?p=notes/epistemica/mechanism/incentive-structure.md) — the arrangement the loop runs through.

@@ -151,8 +151,8 @@ Denmark
 
 - [Productive Policy](/view.html?p=notes/social/collective/governance/domain/production/productive-policy.md)
 - [Enterprise Development Services](/view.html?p=notes/social/collective/governance/domain/production/enterprise-development-services.md) — kaizen and extension
-- [Competitiveness](/view.html?p=notes/social/dynamic/competition/competitiveness.md)
-- [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md) · [Technological Transfer](/view.html?p=notes/social/dynamic/research/technological-transfer.md)
+- [Competitiveness](/view.html?p=notes/social/collective/governance/domain/competition/competitiveness.md) · [Linkage](/view.html?p=notes/social/collective/governance/domain/production/linkage.md)
+- [Technology Acquisition](/view.html?p=notes/social/collective/governance/domain/research/technology-acquisition.md) · [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
 - [Cluster Instruments](/view.html?p=notes/social/collective/governance/domain/production/cluster-instruments.md) · [Industry Association](/view.html?p=notes/social/collective/governance/domain/production/industry-association.md)
 
 - [Grant](/view.html?p=notes/social/collective/governance/domain/finance/grant.md) · [Voucher](/view.html?p=notes/social/collective/governance/domain/finance/voucher.md) · [Subsidy](/view.html?p=notes/social/collective/governance/domain/finance/subsidy.md) · [Innovation Funding](/view.html?p=notes/social/collective/governance/domain/research/innovation-funding.md)
