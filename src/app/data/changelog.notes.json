@@ -8448,7 +8448,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the generating-set phrase in the Generation section to the new note."
+    "summary": "Link the generating-set phrase in the Generation section to the new note.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -8490,7 +8492,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Replace the two Generator stubs with a definition and a link to the Generating Set note."
+    "summary": "Replace the two Generator stubs with a definition and a link to the Generating Set note.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -28869,7 +28873,9 @@
    {
     "date": "2026-11-27",
     "kind": "feat",
-    "summary": "Fill the hydraulics placeholder with a full discipline note: the epistemic-practice formulation, boundaries against fluid mechanics, hydrology, hydraulic engineering and pneumatics, the recursive decomposition of the practice, and the conceptual evaluation."
+    "summary": "Fill the hydraulics placeholder with a full discipline note: the epistemic-practice formulation, boundaries against fluid mechanics, hydrology, hydraulic engineering and pneumatics, the recursive decomposition of the practice, and the conceptual evaluation.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -78841,7 +78847,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the joint-project link after the move to research."
+    "summary": "Retarget the joint-project link after the move to research.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -86576,7 +86584,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the technological-transfer link after the research-domain move."
+    "summary": "Retarget the technological-transfer link after the research-domain move.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -86637,7 +86647,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -97702,7 +97714,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the absorptive-capacity link to the production domain."
+    "summary": "Retarget the absorptive-capacity link to the production domain.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -98790,7 +98804,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move from social/dynamic/competition/ to the competition domain."
+    "summary": "Move from social/dynamic/competition/ to the competition domain.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -98956,7 +98971,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -99008,7 +99025,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -99281,7 +99300,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move from the interaction domain into production."
+    "summary": "Move from the interaction domain into production.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -99312,7 +99332,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move from the interaction domain into production."
+    "summary": "Move from the interaction domain into production.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -99343,7 +99364,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Split out of the interaction domain into the shelf that owns the concept."
+    "summary": "Split out of the interaction domain into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -99374,7 +99396,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Split out of the interaction domain into the shelf that owns the concept."
+    "summary": "Split out of the interaction domain into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -99501,7 +99524,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move from the learning domain into production."
+    "summary": "Move from the learning domain into production.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -99938,7 +99962,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -100217,7 +100242,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -100322,7 +100348,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move from social/dynamic/research/ to the research domain."
+    "summary": "Move from social/dynamic/research/ to the research domain.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -100390,7 +100417,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -100488,7 +100517,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Update the dynamic shelf list after the interaction and learning moves."
+    "summary": "Update the dynamic shelf list after the interaction and learning moves.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -100944,7 +100975,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Split out of the interaction domain into the shelf that owns the concept."
+    "summary": "Split out of the interaction domain into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -101684,7 +101716,9 @@
    {
     "date": "2026-11-27",
     "kind": "docs",
-    "summary": "Add McKesson to the related list as the distributor of the pharmaceutical product."
+    "summary": "Add McKesson to the related list as the distributor of the pharmaceutical product.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -152734,7 +152768,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the fundamental-results section: the storable and transmittable kinds (object, system, set, method, technique, knowledge, standard, configuration) with their storage and transmission, and the exclusions (practice, activity, scaffold). Rewrite the life cycle around realization and circulation — states, transitions, terminal routes and drivers — so a result that is stored and handed on is modelled, not just produced."
+    "summary": "Add the fundamental-results section: the storable and transmittable kinds (object, system, set, method, technique, knowledge, standard, configuration) with their storage and transmission, and the exclusions (practice, activity, scaffold). Rewrite the life cycle around realization and circulation — states, transitions, terminal routes and drivers — so a result that is stored and handed on is modelled, not just produced.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -153517,7 +153553,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -156922,7 +156960,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Point the social-interaction link at the new dynamic process note."
+    "summary": "Point the social-interaction link at the new dynamic process note.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -157826,7 +157866,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -157894,7 +157936,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -157927,7 +157971,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -157943,7 +157988,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -157974,7 +158021,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -157991,7 +158040,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept."
+    "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -158039,7 +158089,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158109,7 +158161,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add Linkage to the see-also list."
+    "summary": "Add Linkage to the see-also list.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158525,7 +158579,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Remove the Interaction row after the directory move into production."
+    "summary": "Remove the Interaction row after the directory move into production.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158658,7 +158714,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget links after the economic-relation shelf cleanup."
+    "summary": "Retarget links after the economic-relation shelf cleanup.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158764,7 +158822,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the technological-transfer link after the research-domain move."
+    "summary": "Retarget the technological-transfer link after the research-domain move.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158780,7 +158840,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the technological-transfer link after the research-domain move."
+    "summary": "Retarget the technological-transfer link after the research-domain move.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -158940,7 +159002,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the technical-assistance-agreement note to the see-also list."
+    "summary": "Add the technical-assistance-agreement note to the see-also list.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -159159,7 +159223,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Drop the Technical Relation Path link from See also; Technical Element Realization already carries the element's process account there."
+    "summary": "Drop the Technical Relation Path link from See also; Technical Element Realization already carries the element's process account there.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -159519,7 +159585,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Electoral System note: the six design decisions, the family table, the formulas, quotas and divisors, the effects on party systems, the trade-offs and the failure modes, with a component decomposition."
+    "summary": "Add the Electoral System note: the six design decisions, the family table, the formulas, quotas and divisors, the effects on party systems, the trade-offs and the failure modes, with a component decomposition.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -159564,7 +159631,9 @@
    {
     "date": "2026-11-26",
     "kind": "delete",
-    "summary": "Remove the duplicate Montesquieu stub: it carried only front matter and a title; the content lives at montesquieu.md."
+    "summary": "Remove the duplicate Montesquieu stub: it carried only front matter and a title; the content lives at montesquieu.md.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -159574,7 +159643,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the LDP Policy Research Council note: the organ typing against the policy institute, its place in the party decision chain, its subcommittees, the policy process and the Kantei-led shift, and the critique."
+    "summary": "Add the LDP Policy Research Council note: the organ typing against the policy institute, its place in the party decision chain, its subcommittees, the policy process and the Kantei-led shift, and the critique.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -159584,7 +159654,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Link the Policy Research Council mentions to the new council note."
+    "summary": "Link the Policy Research Council mentions to the new council note.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -159639,7 +159711,8 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Generating Set note: the generated subgroup, rank, Schreier and Nielsen-Schreier, the 2-generation results, Burnside's basis theorem, presentations and the word problem, Cayley graphs, and the generators of other structures."
+    "summary": "Add the Generating Set note: the generated subgroup, rank, Schreier and Nielsen-Schreier, the 2-generation results, Burnside's basis theorem, presentations and the word problem, Cayley graphs, and the generators of other structures.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160574,7 +160647,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move into the cluster shelf and rename the note Cluster Bootstrapping; content unchanged."
+    "summary": "Move into the cluster shelf and rename the note Cluster Bootstrapping; content unchanged.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160589,7 +160663,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160599,7 +160675,9 @@
    {
     "date": "2026-11-27",
     "kind": "docs",
-    "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references."
+    "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160624,7 +160702,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160644,7 +160723,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160664,7 +160744,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160684,7 +160765,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add Cluster Bootstrapping to the cluster synergies list."
+    "summary": "Add Cluster Bootstrapping to the cluster synergies list.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160694,7 +160777,9 @@
    {
     "date": "2026-11-27",
     "kind": "docs",
-    "summary": "Add a see-also link to the industry-collaboration note."
+    "summary": "Add a see-also link to the industry-collaboration note.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160709,7 +160794,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160719,7 +160805,8 @@
    {
     "date": "2026-11-27",
     "kind": "feat",
-    "summary": "New firm note on McKesson Corporation: the four segments and their revenue weights, the low-margin distribution model, the historical arc from botanical wholesaling through the 1938 and HBOC scandals to the 2022 opioid settlement and the planned Medical-Surgical separation, and the critique of channel power, concentration, cyber risk and portfolio narrowing."
+    "summary": "New firm note on McKesson Corporation: the four segments and their revenue weights, the low-margin distribution model, the historical arc from botanical wholesaling through the 1938 and HBOC scandals to the 2022 opioid settlement and the planned Medical-Surgical separation, and the critique of channel power, concentration, cyber risk and portfolio narrowing.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160729,7 +160816,8 @@
    {
     "date": "2026-11-27",
     "kind": "feat",
-    "summary": "New hydraulic technical domain note: the Technical Element Set of open-channel and pressurised flow, hydraulic structures, machinery, sediment, modelling, coastal and groundwater hydraulics, with its evolution, purposes, reality models, requirements, standards, practices and lifecycle."
+    "summary": "New hydraulic technical domain note: the Technical Element Set of open-channel and pressurised flow, hydraulic structures, machinery, sediment, modelling, coastal and groundwater hydraulics, with its evolution, purposes, reality models, requirements, standards, practices and lifecycle.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160739,7 +160827,8 @@
    {
     "date": "2026-11-27",
     "kind": "feat",
-    "summary": "New hydraulic machine note: the Machine decomposition of pumps, turbines, motors, cylinders and ram pumps, with ports, energy-exchange parts, machine families, parameters, requirements, standards and practices."
+    "summary": "New hydraulic machine note: the Machine decomposition of pumps, turbines, motors, cylinders and ram pumps, with ports, energy-exchange parts, machine families, parameters, requirements, standards and practices.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160754,7 +160843,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160764,7 +160854,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Update the competition link to the new competition domain path."
+    "summary": "Update the competition link to the new competition domain path.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160784,7 +160876,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the interaction and collaboration links after the directory move into production."
+    "summary": "Retarget the interaction and collaboration links after the directory move into production.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160819,7 +160912,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the complex-project-management note to the see-also list."
+    "summary": "Add the complex-project-management note to the see-also list.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -160844,7 +160939,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the complex-project-management note to the see-also list."
+    "summary": "Add the complex-project-management note to the see-also list.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160859,7 +160955,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the joint-project link after the move to research."
+    "summary": "Retarget the joint-project link after the move to research.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160869,7 +160966,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New note on the technical assistance agreement: its boundary against patent licences, technology-transfer agreements, consultancy and turnkey contracts; the deliverables and clauses that decide the transfer; what it moves and withholds; the risks; and the F-104J, Gripen, Piotech and China JV cases."
+    "summary": "New note on the technical assistance agreement: its boundary against patent licences, technology-transfer agreements, consultancy and turnkey contracts; the deliverables and clauses that decide the transfer; what it moves and withholds; the risks; and the F-104J, Gripen, Piotech and China JV cases.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  },
@@ -160879,7 +160977,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New note on complex technical development project management: the sources of complexity, systems engineering and phased reviews, concurrency, configuration control, supplier governance, test, failure modes and metrics, with Apollo, Boeing 787, F-35, ITER and Japan F-2/GCAP as case studies."
+    "summary": "New note on complex technical development project management: the sources of complexity, systems engineering and phased reviews, concurrency, configuration control, supplier governance, test, failure modes and metrics, with Apollo, Boeing 787, F-35, ITER and Japan F-2/GCAP as case studies.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
    }
   ]
  }

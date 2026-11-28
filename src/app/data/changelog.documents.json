@@ -41191,7 +41191,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Retarget the latecomer link to Cluster Bootstrapping after the note move."
+    "summary": "Retarget the latecomer link to Cluster Bootstrapping after the note move.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  }
