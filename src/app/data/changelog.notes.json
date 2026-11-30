@@ -14789,7 +14789,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Add the Biondo General Theory simulation paper to See also and References."
+    "summary": "Add the Biondo General Theory simulation paper to See also and References.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -15754,7 +15756,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the product links to the goods shelf under technica/production."
+    "summary": "Retarget the product links to the goods shelf under technica/production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28423,7 +28427,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28456,7 +28462,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/behavioral.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/behavioral.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28515,7 +28523,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Industrial Organization link to the economy discipline shelf."
+    "summary": "Repoint the Industrial Organization link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28699,7 +28709,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/econometrics.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/econometrics.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28737,7 +28749,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/economy.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/economy.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28812,7 +28826,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/financial.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/financial.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28910,7 +28926,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/industrial.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/industrial.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28953,7 +28971,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/institutional.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/institutional.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -28963,7 +28983,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/international.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/international.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -29038,7 +29060,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/macroeconomia.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/macroeconomia.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -29090,7 +29114,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/microeconomia.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/microeconomia.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -29325,7 +29351,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from epistemica/epistemic/discipline/public.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory."
+    "summary": "Moved from epistemica/epistemic/discipline/public.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -30042,7 +30070,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the product links to the goods shelf under technica/production."
+    "summary": "Retarget the product links to the goods shelf under technica/production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -49284,7 +49314,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the product links to the goods shelf under technica/production."
+    "summary": "Retarget the product links to the goods shelf under technica/production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -52903,7 +52935,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -67576,7 +67610,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the `Technical Domain` technical-element type and the QA on what makes a technical element a technical domain (a field aggregate, never a `Domain Set`); update the composite-naming rule."
+    "summary": "Add the `Technical Domain` technical-element type and the QA on what makes a technical element a technical domain (a field aggregate, never a `Domain Set`); update the composite-naming rule.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -71597,7 +71633,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Name the Export Credit Agency kind and link it to the type note."
+    "summary": "Name the Export Credit Agency kind and link it to the type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -72622,7 +72660,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership."
+    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -73099,7 +73139,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -74909,7 +74951,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the welfare-economics links to the economy discipline shelf."
+    "summary": "Repoint the welfare-economics links to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -76814,7 +76858,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Cross-link the Fondo de Cultura Económica as the publicly owned instance of the publishing kind."
+    "summary": "Cross-link the Fondo de Cultura Económica as the publicly owned instance of the publishing kind.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -87070,7 +87116,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the GIRE type note."
+    "summary": "Link the GIRE type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -87770,7 +87818,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the GIRE type note."
+    "summary": "Link the GIRE type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -88389,7 +88439,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the GIRE type note."
+    "summary": "Link the GIRE type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -89754,7 +89806,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add export credit agency to the type list and the See also block."
+    "summary": "Add export credit agency to the type list and the See also block.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -90697,7 +90751,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -90756,7 +90812,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -90827,7 +90885,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -90898,7 +90958,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -90957,7 +91019,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91016,7 +91080,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91075,7 +91141,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91173,7 +91241,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91298,7 +91368,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91357,7 +91429,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91431,7 +91505,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add Sarti & Laplane (2016) on foreign direct investment and the inward internationalization of Brazilian manufacturing in the 1990s."
+    "summary": "Add Sarti & Laplane (2016) on foreign direct investment and the inward internationalization of Brazilian manufacturing in the 1990s.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91490,7 +91566,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91549,7 +91627,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91608,7 +91688,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91690,7 +91772,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91749,7 +91833,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91808,7 +91894,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91867,7 +91955,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -91942,7 +92032,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92082,7 +92174,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92141,7 +92235,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92200,7 +92296,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92259,7 +92357,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92318,7 +92418,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92377,7 +92479,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92436,7 +92540,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92502,7 +92608,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92561,7 +92669,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92620,7 +92730,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92679,7 +92791,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92744,7 +92858,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92843,7 +92959,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -92961,7 +93079,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93625,7 +93745,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93684,7 +93806,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93765,7 +93889,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93824,7 +93950,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93906,7 +94034,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -93970,7 +94100,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94041,7 +94173,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94113,7 +94247,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94206,7 +94342,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the Advisory Committee for Aeronautics to the UK technical-facet actors table."
+    "summary": "Add the Advisory Committee for Aeronautics to the UK technical-facet actors table.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94265,7 +94403,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94324,7 +94464,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94383,7 +94525,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94562,7 +94706,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94621,7 +94767,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94680,7 +94828,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94739,7 +94889,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94798,7 +94950,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94857,7 +95011,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94921,7 +95077,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -94987,7 +95145,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95056,7 +95216,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add a further-reading subsection on steel, technological catch-up and industrial diversification: the two Iranian steel catch-up papers (Soltanzadeh et al. 2024; Attarpour et al. 2023), the world-steel catch-up literature (Lee & Ki 2017; Lee & Malerba 2017; Kwak & Yoon 2020; Lema et al. 2020) and the Iran industrial-diversification paper (Mohammadi 2026)."
+    "summary": "Add a further-reading subsection on steel, technological catch-up and industrial diversification: the two Iranian steel catch-up papers (Soltanzadeh et al. 2024; Attarpour et al. 2023), the world-steel catch-up literature (Lee & Ki 2017; Lee & Malerba 2017; Kwak & Yoon 2020; Lema et al. 2020) and the Iran industrial-diversification paper (Mohammadi 2026).",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95122,7 +95284,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95188,7 +95352,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95369,7 +95535,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add the 1982 CIA Directorate of Intelligence report on Japan's industrial policy (EA 82-10103) to the references in APA format."
+    "summary": "Add the 1982 CIA Directorate of Intelligence report on Japan's industrial policy (EA 82-10103) to the references in APA format.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95445,7 +95613,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95504,7 +95674,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95568,7 +95740,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Record the Fondo de Cultura Económica as the first agency-table actor, replacing the empty placeholder row, and add its official site to the references."
+    "summary": "Record the Fondo de Cultura Económica as the first agency-table actor, replacing the empty placeholder row, and add its official site to the references.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95627,7 +95801,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95686,7 +95862,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95745,7 +95923,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95818,7 +95998,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95882,7 +96064,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -95999,7 +96183,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96058,7 +96244,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96124,7 +96312,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96183,7 +96373,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96242,7 +96434,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96376,7 +96570,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the BGK row to its new note with the full name and the PFR Group context."
+    "summary": "Link the BGK row to its new note with the full name and the PFR Group context.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96435,7 +96631,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96494,7 +96692,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96553,7 +96753,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96612,7 +96814,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96671,7 +96875,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96772,7 +96978,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96831,7 +97039,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96890,7 +97100,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -96949,7 +97161,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97050,7 +97264,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97144,7 +97360,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97232,7 +97450,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97291,7 +97511,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97487,7 +97709,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97546,7 +97770,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97605,7 +97831,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97686,7 +97914,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97745,7 +97975,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97804,7 +98036,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97863,7 +98097,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -97922,7 +98158,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98003,7 +98241,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98069,7 +98309,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98128,7 +98370,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98187,7 +98431,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98251,7 +98497,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -98873,7 +99121,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Reference the Fichtner et al. paper on the Big Three and the re-concentration of corporate ownership."
+    "summary": "Reference the Fichtner et al. paper on the Big Three and the re-concentration of corporate ownership.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -100234,7 +100484,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Point the History of Economic Thinking link at the merged Economic Research note."
+    "summary": "Point the History of Economic Thinking link at the merged Economic Research note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -101175,7 +101427,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the comparative advantage, competitive advantage and national competitiveness notes now filed beside it."
+    "summary": "Link the comparative advantage, competitive advantage and national competitiveness notes now filed beside it.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -101312,7 +101566,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102686,7 +102942,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "Repaired the Agriculture reference to its current technica path."
+    "summary": "Repaired the Agriculture reference to its current technica path.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102778,7 +103036,9 @@
    {
     "date": "2026-11-27",
     "kind": "feat",
-    "summary": "Fill the stub as a goods note: what is traded (roundwood, fuel and residues, sawn timber, veneer, panels, plywood, engineered structural timber, joinery) with HS headings including 4418.81; the four specification variables (species group, strength class, moisture content, grade) and the nominal-versus-actual and volume-versus-mass conventions; the value chain from stumpage to engineered member with the sawmill yield and the residue stream; and the trade and regulation section (housing starts, China's import weight, the 2022 Russian log-export ban, FSC/PEFC, ISPM 15, the EUDR, CITES)."
+    "summary": "Fill the stub as a goods note: what is traded (roundwood, fuel and residues, sawn timber, veneer, panels, plywood, engineered structural timber, joinery) with HS headings including 4418.81; the four specification variables (species group, strength class, moisture content, grade) and the nominal-versus-actual and volume-versus-mass conventions; the value chain from stumpage to engineered member with the sawmill yield and the residue stream; and the trade and regulation section (housing starts, China's import weight, the 2022 Russian log-export ban, FSC/PEFC, ISPM 15, the EUDR, CITES).",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102801,7 +103061,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Point the directory note at the goods shelf and the catalog after the goods moved under technica/production."
+    "summary": "Point the directory note at the goods shelf and the catalog after the goods moved under technica/production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102863,7 +103125,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New product note: the antibiotic as an action-defined drug class. Decomposes the families by mechanism (cell wall, 30S and 50S ribosome, nucleic-acid synthesis, folate pathway, membrane), the mechanisms (selective toxicity, bactericidal and bacteriostatic action), the parameters (spectrum, pharmacokinetics, tissue penetration, toxicity) and the constraints (resistance, the shared resistance gene pool, stewardship); adds the family, spectrum and resistance-mechanism tables, the selectivity and stewardship sections, and the common-pool reading of the class."
+    "summary": "New product note: the antibiotic as an action-defined drug class. Decomposes the families by mechanism (cell wall, 30S and 50S ribosome, nucleic-acid synthesis, folate pathway, membrane), the mechanisms (selective toxicity, bactericidal and bacteriostatic action), the parameters (spectrum, pharmacokinetics, tissue penetration, toxicity) and the constraints (resistance, the shared resistance gene pool, stewardship); adds the family, spectrum and resistance-mechanism tables, the selectivity and stewardship sections, and the common-pool reading of the class.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102886,7 +103150,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "Adds the Antibiotic as an action-defined drug kind, flagged as a cross-cutting reading of the kinds above, and links the class note from Related."
+    "summary": "Adds the Antibiotic as an action-defined drug kind, flagged as a cross-cutting reading of the kinds above, and links the class note from Related.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -102945,7 +103211,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -103005,7 +103273,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Reduce the catalog to the single directory link to the goods shelf; the classification stores, product spaces and concept notes are reached through it."
+    "summary": "Reduce the catalog to the single directory link to the goods shelf; the classification stores, product spaces and concept notes are reached through it.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -105120,7 +105390,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -105537,7 +105809,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Add Income to the observation shelf members beside Wealth, the period flow paired with the stock reading."
+    "summary": "Add Income to the observation shelf members beside Wealth, the period flow paired with the stock reading.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -105607,7 +105881,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Expand the Income stub into a full note on income as a period flow and distributive relation: Haig–Simons and full income, factor income, legal, accounting and national-accounts readings, distribution and inequality, measurement, basic income, health and ethics; based on the Wikipedia Income article."
+    "summary": "Expand the Income stub into a full note on income as a period flow and distributive relation: Haig–Simons and full income, factor income, legal, accounting and national-accounts readings, distribution and inequality, measurement, basic income, health and ethics; based on the Wikipedia Income article.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -106785,7 +107061,9 @@
    {
     "date": "2026-11-29",
     "kind": "delete",
-    "summary": "Remove the 11-line stub with placeholder content and a firm tag; the real Product Lifecycle note lives in technica/production/industry/."
+    "summary": "Remove the 11-line stub with placeholder content and a firm tag; the real Product Lifecycle note lives in technica/production/industry/.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -148473,7 +148751,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -148503,7 +148783,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -148622,7 +148904,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -151080,7 +151364,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -152935,7 +153221,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -153063,7 +153351,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "References now link Boote et al., the process crop model that integrates the management variables this set runs."
+    "summary": "References now link Boote et al., the process crop model that integrates the management variables this set runs.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -153080,7 +153370,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -153097,7 +153389,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -154380,7 +154674,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -154760,7 +155056,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -155025,7 +155323,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add a Light Industry table with the Textile Industry as its first row."
+    "summary": "Add a Light Industry table with the Textile Industry as its first row.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -155079,7 +155379,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -155147,7 +155449,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the product-taxonomy link to the goods shelf."
+    "summary": "Retarget the product-taxonomy link to the goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -155181,7 +155485,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Point the production references at the goods shelf under production instead of the social good catalog, now that the goods live inside production."
+    "summary": "Point the production references at the goods shelf under production instead of the social good catalog, now that the goods live inside production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -156215,7 +156521,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Update the country-profile template: production and technical policy in Collective Agency, remove the Productive Facet, add QA, and forbid blockquotes after tables."
+    "summary": "Update the country-profile template: production and technical policy in Collective Agency, remove the Productive Facet, add QA, and forbid blockquotes after tables.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -156777,7 +157085,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the innovation-economics link to the economy discipline shelf."
+    "summary": "Repoint the innovation-economics link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -158922,7 +159232,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the firm-to-firm collaboration essay."
+    "summary": "Link the firm-to-firm collaboration essay.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -158949,7 +159261,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the GIRE type note."
+    "summary": "Link the GIRE type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -158965,7 +159279,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the GIRE type note."
+    "summary": "Link the GIRE type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159062,7 +159378,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add Government Failure to the shelf's Cases."
+    "summary": "Add Government Failure to the shelf's Cases.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159324,7 +159642,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Link the note to Market Failure as the broader diagnosis it is one case of."
+    "summary": "Link the note to Market Failure as the broader diagnosis it is one case of.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159634,7 +159954,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159699,7 +160021,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159773,7 +160097,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Add the success-conditional loan to the finance instrument index."
+    "summary": "Add the success-conditional loan to the finance instrument index.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159800,7 +160126,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the Tax-Kicker Bond to the infrastructure instrument index."
+    "summary": "Add the Tax-Kicker Bond to the infrastructure instrument index.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159882,7 +160210,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the Offset Agreement to the production instrument index."
+    "summary": "Add the Offset Agreement to the production instrument index.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159963,7 +160293,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the cross-domain interaction section and link the Government–Private Sector Interaction top note."
+    "summary": "Add the cross-domain interaction section and link the Government–Private Sector Interaction top note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -159994,7 +160326,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link the contingent-loan mechanism model to the success-conditional loan instrument."
+    "summary": "Link the contingent-loan mechanism model to the success-conditional loan instrument.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -160073,7 +160407,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the PTAB technical-advice type."
+    "summary": "Link the PTAB technical-advice type.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -160123,7 +160459,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Open the shelf with the new Production Resource note and name the resource side as what the shelf carries."
+    "summary": "Open the shelf with the new Production Resource note and name the resource side as what the shelf carries.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -160254,7 +160592,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the firm-to-firm collaboration essay."
+    "summary": "Link the firm-to-firm collaboration essay.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161108,7 +161448,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add the Technical Product Cycle to the neighbours table as the time axis of movement through the space."
+    "summary": "Add the Technical Product Cycle to the neighbours table as the time axis of movement through the space.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161123,7 +161465,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161294,7 +161638,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Link the ecosystem's export credit agency row and add the ECA type note to See also."
+    "summary": "Link the ecosystem's export credit agency row and add the ECA type note to See also.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161329,7 +161675,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161349,7 +161697,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161404,7 +161754,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161469,7 +161821,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161494,7 +161848,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -161884,7 +162240,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Cross-link the loan family to the success-conditional loan."
+    "summary": "Cross-link the loan family to the success-conditional loan.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162110,7 +162468,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162132,7 +162492,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162163,7 +162525,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link the licensing ladder to technical design in co-development."
+    "summary": "Link the licensing ladder to technical design in co-development.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162210,7 +162574,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link industry collaboration to the development consortium."
+    "summary": "Link industry collaboration to the development consortium.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162247,7 +162613,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the cluster promotion and representation model."
+    "summary": "Link the cluster promotion and representation model.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162291,7 +162659,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the product links to the goods shelf under technica/production."
+    "summary": "Retarget the product links to the goods shelf under technica/production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162307,7 +162677,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162409,7 +162781,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Link the Technical Product Cycle from the Catching Up section and See also."
+    "summary": "Link the Technical Product Cycle from the Catching Up section and See also.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162445,7 +162819,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link the joint project type to technical design in co-development."
+    "summary": "Link the joint project type to technical design in co-development.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162493,7 +162869,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the abstract product-space note from the social production domain to the epistemic representation shelf, beside the input-output representation."
+    "summary": "Move the abstract product-space note from the social production domain to the epistemic representation shelf, beside the input-output representation.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162503,7 +162880,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/behavioral.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/behavioral.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162513,7 +162891,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/developmental.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/developmental.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162523,7 +162902,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/econometrics.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/econometrics.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162538,7 +162918,8 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "Merge in the History of Economic Thinking note: a historical blockquote on the object space, then What economic science has studied (seven periods, from Aquinas to Brynjolfsson), Theory and praxis (the praxis/theory warning and seven-row placement table) and Manufacturing as the source of wealth (the existing table, demoted to a subsection). The Historic heading is corrected to History."
+    "summary": "Merge in the History of Economic Thinking note: a historical blockquote on the object space, then What economic science has studied (seven periods, from Aquinas to Brynjolfsson), Theory and praxis (the praxis/theory warning and seven-row placement table) and Manufacturing as the source of wealth (the existing table, demoted to a subsection). The Historic heading is corrected to History.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162563,7 +162944,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/economy.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/economy.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162573,7 +162955,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/financial.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/financial.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162598,7 +162981,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/industrial.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/industrial.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162608,7 +162992,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/innovation.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/innovation.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162618,7 +163003,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/institutional.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/institutional.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162628,7 +163014,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/international.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/international.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162638,7 +163025,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/macroeconomia.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/macroeconomia.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162648,7 +163036,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/microeconomia.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/microeconomia.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162658,7 +163047,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/political-economy.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/political-economy.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162673,7 +163063,8 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Name the branch's two working diagnoses, market failure and government failure, with links to the concept notes."
+    "summary": "Name the branch's two working diagnoses, market failure and government failure, with links to the concept notes.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162698,7 +163089,8 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add a Concepts group to the shelf with market failure and government failure."
+    "summary": "Add a Concepts group to the shelf with market failure and government failure.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162708,7 +163100,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Moved from miscellanea/discipline/welfare.md into the economy discipline shelf; the old path no longer exists."
+    "summary": "Moved from miscellanea/discipline/welfare.md into the economy discipline shelf; the old path no longer exists.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162718,7 +163111,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162728,7 +163123,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Fill the CNNC stub: identity, the Ministry of Nuclear Industry lineage and 1988 corporatisation, the reactor line (CNP-300/600/1000, ACP-1000, Hualong One, Hualong Two), the fuel cycle, engineering, the Linglong One SMR, the group structure (CNNP, CNEC, CNPE, CNNC International, CNIUC, Nuctech), the duopoly with CGN, and the reading on the fuel-cycle moat, the forced Hualong merger, and the sanctions record."
+    "summary": "Fill the CNNC stub: identity, the Ministry of Nuclear Industry lineage and 1988 corporatisation, the reactor line (CNP-300/600/1000, ACP-1000, Hualong One, Hualong Two), the fuel cycle, engineering, the Linglong One SMR, the group structure (CNNP, CNEC, CNPE, CNNC International, CNIUC, Nuctech), the duopoly with CGN, and the reading on the fuel-cycle moat, the forced Hualong merger, and the sanctions record.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162738,7 +163135,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership."
+    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162748,7 +163147,9 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "Fill the Keynes persona note: profile, probability and uncertainty, the move from the Treatise on Money to the General Theory, effective demand and liquidity preference, the clearing union and Bretton Woods, the Keynesian revolution and its critics, and an assessment; the references now point at the corpus documents instead of the old Notion link."
+    "summary": "Fill the Keynes persona note: profile, probability and uncertainty, the move from the Treatise on Money to the General Theory, effective demand and liquidity preference, the clearing union and Bretton Woods, the Keynesian revolution and its critics, and an assessment; the references now point at the corpus documents instead of the old Notion link.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162758,7 +163159,9 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "Fill the Max Weber persona note: profile, Verstehen and the ideal type, the four types of social action, value-freedom, rationalization and disenchantment with the stahlhartes Gehaeuse translation, the three dominations and bureaucracy, the state, class/status/party, the Protestant Ethic and the comparative religion studies, the two vocation lectures, and an assessment."
+    "summary": "Fill the Max Weber persona note: profile, Verstehen and the ideal type, the four types of social action, value-freedom, rationalization and disenchantment with the stahlhartes Gehaeuse translation, the three dominations and bureaucracy, the state, class/status/party, the Protestant Ethic and the comparative religion studies, the two vocation lectures, and an assessment.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -162788,7 +163191,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the firm-to-firm collaboration essay."
+    "summary": "Link the firm-to-firm collaboration essay.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162798,7 +163202,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New public-organization instance note: the UK Advisory Committee for Aeronautics (ACA) - founded 1909 to superintend the NPL's aeronautical research and advise the Admiralty and War Office; mandate and explicit limit, the NPL relationship, the 1919 Aeronautical Research Committee and 1945 Aeronautical Research Council renaming, the 1980 abolition, the report series, and the reading as the PTRPO archetype."
+    "summary": "New public-organization instance note: the UK Advisory Committee for Aeronautics (ACA) - founded 1909 to superintend the NPL's aeronautical research and advise the Admiralty and War Office; mandate and explicit limit, the NPL relationship, the 1919 Aeronautical Research Committee and 1945 Aeronautical Research Council renaming, the 1980 abolition, the report series, and the reading as the PTRPO archetype.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162808,7 +163213,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New actor instance note: the Agency for Restructuring and Modernisation of Agriculture (ARMA) - the 1993 executive agency, the only EU paying agency in Poland since 2017, its direct payments, rural development, national aid and three-level structure."
+    "summary": "New actor instance note: the Agency for Restructuring and Modernisation of Agriculture (ARMA) - the 1993 executive agency, the only EU paying agency in Poland since 2017, its direct payments, rural development, national aid and three-level structure.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162847,7 +163253,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Move Agriculture and Agri-Food Canada from the research shelf to the administration shelf and retype it as a Public Organization / Ministry: the federal department combines policy, programmes, research and trade analysis; its research centres are a branch, not the actor; the CFIA is the separate inspection agency."
+    "summary": "Move Agriculture and Agri-Food Canada from the research shelf to the administration shelf and retype it as a Public Organization / Ministry: the federal department combines policy, programmes, research and trade analysis; its research centres are a branch, not the actor; the CFIA is the separate inspection agency.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162857,7 +163264,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New actor instance note: the Centre for EU Transport Projects (CUPT) - the 2007 state budgetary unit implementing EU-cofinanced transport infrastructure programmes across every mode."
+    "summary": "New actor instance note: the Centre for EU Transport Projects (CUPT) - the 2007 state budgetary unit implementing EU-cofinanced transport infrastructure programmes across every mode.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162867,7 +163275,8 @@
    {
     "date": "2026-11-29",
     "kind": "feat",
-    "summary": "New actor instance note: the Fondo de Cultura Económica (FCE) - the 1934 trust, the 1994 decentralized public organism, its board and mandate, the catalogue, bookstores and foreign branches, the legal-form arc from trust to company to OPD, and the 1965 Orfila episode."
+    "summary": "New actor instance note: the Fondo de Cultura Económica (FCE) - the 1934 trust, the 1994 decentralized public organism, its board and mandate, the catalogue, bookstores and foreign branches, the legal-form arc from trust to company to OPD, and the 1965 Orfila episode.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162882,7 +163291,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the National Development Bank (BGK) from the see-also list."
+    "summary": "Link the National Development Bank (BGK) from the see-also list.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162897,7 +163307,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the National Development Bank (BGK) from the see-also list."
+    "summary": "Link the National Development Bank (BGK) from the see-also list.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162912,7 +163323,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the National Development Bank (BGK) from the see-also list."
+    "summary": "Link the National Development Bank (BGK) from the see-also list.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162932,7 +163344,8 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Add the Export Credit Agency type note to See also."
+    "summary": "Add the Export Credit Agency type note to See also.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162942,7 +163355,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New actor instance note: the National Development Bank (BGK) - the 1924 state bank, its statutory mandate under the 2003 act, its infrastructure, local-government, export, housing, guarantee and EU-fund instruments, the interwar history and the PRL marginalisation, and its place in the PFR Group."
+    "summary": "New actor instance note: the National Development Bank (BGK) - the 1924 state bank, its statutory mandate under the 2003 act, its infrastructure, local-government, export, housing, guarantee and EU-fund instruments, the interwar history and the PRL marginalisation, and its place in the PFR Group.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162952,7 +163366,8 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "New type note: the export credit agency as a public agency that finances and insures cross-border trade, with the two books, the instrument set and who bears the risk, the OECD Arrangement and WTO SCM discipline, the bank and insurer forms, and the additionality and pricing questions."
+    "summary": "New type note: the export credit agency as a public agency that finances and insures cross-border trade, with the two books, the instrument set and who bears the risk, the OECD Arrangement and WTO SCM discipline, the bank and insurer forms, and the additionality and pricing questions.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162962,7 +163377,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New public-organization type note: the government action coordinating body - the committee that aligns ministries, agencies and subnational units around one action and gives the outside counterpart a single government."
+    "summary": "New public-organization type note: the government action coordinating body - the committee that aligns ministries, agencies and subnational units around one action and gives the outside counterpart a single government.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -162987,7 +163403,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Add the NACA annual reports archive."
+    "summary": "Add the NACA annual reports archive.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163007,7 +163424,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the PTAB technical-advice type."
+    "summary": "Link the PTAB technical-advice type.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163022,7 +163440,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Point the BGK reference at the new instance note instead of Wikipedia."
+    "summary": "Point the BGK reference at the new instance note instead of Wikipedia.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163032,7 +163451,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New public-organization type note: the Public Technical Advisory Body (PTAB) - technical advice in a domain without executive power; the forms, the 1969 Hansard Ministry of Technology network of ~50 advisory committees with ~700 members, the 1863 Permanent Commission of the Navy Department, the design dimensions, the risks and the distinctions from policy advisory, scientific council, PTRPO and GIRE/RBPO."
+    "summary": "New public-organization type note: the Public Technical Advisory Body (PTAB) - technical advice in a domain without executive power; the forms, the 1969 Hansard Ministry of Technology network of ~50 advisory committees with ~700 members, the 1863 Permanent Commission of the Navy Department, the design dimensions, the risks and the distinctions from policy advisory, scientific council, PTRPO and GIRE/RBPO.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163052,7 +163472,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the PTAB technical-advice type."
+    "summary": "Link the PTAB technical-advice type.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163067,7 +163488,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the PTRPO contrast type."
+    "summary": "Link the PTRPO contrast type.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163082,7 +163504,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Japanese public-private interaction note."
+    "summary": "Link the Japanese public-private interaction note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163092,7 +163515,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163102,7 +163526,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163112,7 +163537,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163122,7 +163548,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Point the Export Credit Agency section at the new type note."
+    "summary": "Point the Export Credit Agency section at the new type note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163132,7 +163560,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New instrument note on the success-conditional loan: its loan and repayable-subsidy forms, design variables, boundary against grant/soft loan/prize/equity/guarantee, the MITI VLSI and CTDC cases, the incentive and verification problems, and the GAO 1982 source."
+    "summary": "New instrument note on the success-conditional loan: its loan and repayable-subsidy forms, design variables, boundary against grant/soft loan/prize/equity/guarantee, the MITI VLSI and CTDC cases, the incentive and verification problems, and the GAO 1982 source.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163157,7 +163586,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Japanese instance in the Japan case and references."
+    "summary": "Link the Japanese instance in the Japan case and references.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163172,7 +163602,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Tax-Kicker Bond financing instrument."
+    "summary": "Link the Tax-Kicker Bond financing instrument.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163182,7 +163614,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New infrastructure instrument note: the Tax-Kicker Bond (ADBI Policy Brief 2017-3) - a bond paying investors a back-end share of the future tax growth attributable to the project, held in a trust fund; the mechanism (wealth creation, attribution, control zone, lockbox, dual tranching, independent certifier, guarantees), the conditions, the risks, the relation to project bonds and PPPs, and the reading on pricing a spillover."
+    "summary": "New infrastructure instrument note: the Tax-Kicker Bond (ADBI Policy Brief 2017-3) - a bond paying investors a back-end share of the future tax growth attributable to the project, held in a trust fund; the mechanism (wealth creation, attribution, control zone, lockbox, dual tranching, independent certifier, guarantees), the conditions, the risks, the relation to project bonds and PPPs, and the reading on pricing a spillover.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163192,7 +163625,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link Anchor Firm Attraction to the anchor-firm strategy note."
+    "summary": "Link Anchor Firm Attraction to the anchor-firm strategy note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163212,7 +163647,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the cluster promotion and representation model."
+    "summary": "Link the cluster promotion and representation model.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163227,7 +163664,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Local Content Requirement instrument."
+    "summary": "Link the Local Content Requirement instrument.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163242,7 +163680,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link the anchor-management policy line to the anchor-firm strategy note."
+    "summary": "Link the anchor-management policy line to the anchor-firm strategy note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163272,7 +163711,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Japanese public-private interaction note in the Japan case."
+    "summary": "Link the Japanese public-private interaction note in the Japan case.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163282,7 +163722,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New social note: the multi-stakeholder cluster association model - the patronato (government policy advisory body, government action coordinating body, private industry associations, professionals technical association, VC sector association, research and policy centres), the departments (events, projects, observatory, policy research, market research), the expansion rule, decision structure, failure modes and indicators."
+    "summary": "New social note: the multi-stakeholder cluster association model - the patronato (government policy advisory body, government action coordinating body, private industry associations, professionals technical association, VC sector association, research and policy centres), the departments (events, projects, observatory, policy research, market research), the expansion rule, decision structure, failure modes and indicators.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163302,7 +163743,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Offset Agreement note."
+    "summary": "Link the Offset Agreement note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163317,7 +163760,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Government–Private Sector Interaction top note."
+    "summary": "Link the Government–Private Sector Interaction top note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163337,7 +163782,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Offset Agreement note."
+    "summary": "Link the Offset Agreement note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163347,7 +163794,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New production instrument note: the Offset Agreement - definition and structure (core and side contracts, obligation, credit value, supervision, penalties), direct and indirect offsets, the multiplier example, the actors (prime contractor, offset fulfiller, certificates, pre-offset activities), country policies (Poland, Austria, Belgium, Brazil, Australia), the criticism (protectionism, the buyer pays, corruption, opacity), the EU Code of Conduct and the reading."
+    "summary": "New production instrument note: the Offset Agreement - definition and structure (core and side contracts, obligation, credit value, supervision, penalties), direct and indirect offsets, the multiplier example, the actors (prime contractor, offset fulfiller, certificates, pre-offset activities), country policies (Poland, Austria, Belgium, Brazil, Australia), the criticism (protectionism, the buyer pays, corruption, opacity), the EU Code of Conduct and the reading.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163357,7 +163805,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Link the Industry Entry Program to the anchor-firm strategy note."
+    "summary": "Link the Industry Entry Program to the anchor-firm strategy note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163367,7 +163817,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New note on technical design in co-development: why design authority is the scarce good, design work versus design-build responsibility versus authority, the two protections that make co-development possible, the ladder, and the Boeing-Japan 767/777/787/777X case."
+    "summary": "New note on technical design in co-development: why design authority is the scarce good, design work versus design-build responsibility versus authority, the two protections that make co-development possible, the ladder, and the Boeing-Japan 767/777/787/777X case.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163382,7 +163833,8 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Add Keun Lee to See also, linking the cycle-length argument to the new persona note."
+    "summary": "Add Keun Lee to See also, linking the cycle-length argument to the new persona note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163397,7 +163849,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Add see-also links for technical design in co-development and JADC."
+    "summary": "Add see-also links for technical design in co-development and JADC.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163407,7 +163860,8 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "New concept note: government failure as nonmarket failure against the counterfactual, the failure modes (information, incentive, rent-seeking, capture, principal-agent chains, time inconsistency, coordination, measurement), their placement on the shelf's four levels, and the comparative-institutions reading (Demsetz, Winston, institutional design)."
+    "summary": "New concept note: government failure as nonmarket failure against the counterfactual, the failure modes (information, incentive, rent-seeking, capture, principal-agent chains, time inconsistency, coordination, measurement), their placement on the shelf's four levels, and the comparative-institutions reading (Demsetz, Winston, institutional design).",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163417,7 +163871,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Government–Private Sector Interaction top note."
+    "summary": "Link the Government–Private Sector Interaction top note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163427,7 +163883,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the Government–Private Sector Interaction top note."
+    "summary": "Link the Government–Private Sector Interaction top note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163442,7 +163900,8 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Link the firm-to-firm collaboration essay."
+    "summary": "Link the firm-to-firm collaboration essay.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163452,7 +163911,9 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Fill the China financing policy case: the apparatus (policy banks, government guidance funds, LGFVs, special bonds, the Big Fund, state capital companies, subsidies, STAR Market), the guidance-fund mechanics, the Big Fund phases I-III, the LGFV channel and its debt bill, the allocation logic (local tournament, matching funds, parks, exit), outcomes and the reading on financing policy as the operating system of industrial policy."
+    "summary": "Fill the China financing policy case: the apparatus (policy banks, government guidance funds, LGFVs, special bonds, the Big Fund, state capital companies, subsidies, STAR Market), the guidance-fund mechanics, the Big Fund phases I-III, the LGFV channel and its debt bill, the allocation logic (local tournament, matching funds, parks, exit), outcomes and the reading on financing policy as the operating system of industrial policy.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163462,7 +163923,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New informe: Japanese firm-to-firm collaboration strategy - the general logic, the forms (supplier network, joint venture, consortium, risk-and-revenue sharing, joint research, association, council, policy finance), the governance and the costs, with the jet-engine case study (JAEC IHI/KHI/MHI, the domestic vehicle, the dual channel, the licence-to-RSP ladder, the firm niches, the military anchor) and the lessons."
+    "summary": "New informe: Japanese firm-to-firm collaboration strategy - the general logic, the forms (supplier network, joint venture, consortium, risk-and-revenue sharing, joint research, association, council, policy finance), the governance and the costs, with the jet-engine case study (JAEC IHI/KHI/MHI, the domestic vehicle, the dual channel, the licence-to-RSP ladder, the firm niches, the military anchor) and the lessons.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163472,7 +163934,8 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "New concept note: market failure as a failure against a welfare criterion, the standard taxonomy (public goods, externalities, market power, information asymmetry, incomplete markets, coordination failure, merit goods), the first-theorem assumptions it names, and what the diagnosis does not establish (Coase, the nirvana fallacy, the comparative question)."
+    "summary": "New concept note: market failure as a failure against a welfare criterion, the standard taxonomy (public goods, externalities, market power, information asymmetry, incomplete markets, coordination failure, merit goods), the first-theorem assumptions it names, and what the diagnosis does not establish (Coase, the nirvana fallacy, the comparative question).",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163482,7 +163945,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Link the Market Failure component and the market-failure limit in the Function section to the new concept notes."
+    "summary": "Link the Market Failure component and the market-failure limit in the Function section to the new concept notes.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163492,7 +163957,8 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "New note on the production resource: what a resource is, its types (human, machinery, land, materials, energy, knowledge, organization), utilization and underutilization, distribution and the wage share, human employment, nominal and real wages, resource prices, and the economic cycle and recession read as a utilization cycle."
+    "summary": "New note on the production resource: what a resource is, its types (human, machinery, land, materials, energy, knowledge, organization), utilization and underutilization, distribution and the wage share, human employment, nominal and real wages, resource prices, and the economic cycle and recession read as a utilization cycle.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163502,7 +163968,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163512,7 +163980,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163522,7 +163992,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163532,7 +164004,9 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Rename the nested `Marketing Technical Domain Set` to `Marketing Technical Domain` and type it as a `Technical Domain`; the demand-generation field is a domain aggregate, its operative model a separate `Technical Domain Reality Model`."
+    "summary": "Rename the nested `Marketing Technical Domain Set` to `Marketing Technical Domain` and type it as a `Technical Domain`; the demand-generation field is a domain aggregate, its operative model a separate `Technical Domain Reality Model`.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163542,7 +164016,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163552,7 +164027,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163562,7 +164038,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "Rename the empty propulsion-system stub to Propulsion Technical Domain and build it as a `Technical Domain`: the field that converts stored energy into directed momentum, its families (chemical rocket, air-breathing, electric, nuclear, marine propulsor, ground traction and launch), the systems that realise them, the shared constraints, evolution and evaluation, plus the application domains that carry propulsion."
+    "summary": "Rename the empty propulsion-system stub to Propulsion Technical Domain and build it as a `Technical Domain`: the field that converts stored energy into directed momentum, its families (chemical rocket, air-breathing, electric, nuclear, marine propulsor, ground traction and launch), the systems that realise them, the shared constraints, evolution and evaluation, plus the application domains that carry propulsion.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163572,7 +164049,8 @@
    {
     "date": "2026-11-28",
     "kind": "refactor",
-    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163582,7 +164060,8 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163592,7 +164071,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163602,7 +164082,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163612,7 +164093,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163622,7 +164104,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163632,7 +164115,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163642,7 +164126,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163652,7 +164137,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163662,7 +164148,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163672,7 +164159,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163682,7 +164170,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163692,7 +164181,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163702,7 +164192,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163712,7 +164203,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163722,7 +164214,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163732,7 +164225,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163742,7 +164236,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163752,7 +164247,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163762,7 +164258,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "The goods shelf now also carries the agricultural, semiconductor, software and telecom product spaces moved off the social good shelf."
+    "summary": "The goods shelf now also carries the agricultural, semiconductor, software and telecom product spaces moved off the social good shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163772,7 +164269,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163782,7 +164280,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163792,7 +164291,8 @@
    {
     "date": "2026-11-29",
     "kind": "content",
-    "summary": "New good note: the hand-held line trimmer (motoguadaña) — product formulation, good classification, petrol and electric classes, cutting head and parts, the market, the technical-object reading as a Machine, and the access/consumable/power-source reading."
+    "summary": "New good note: the hand-held line trimmer (motoguadaña) — product formulation, good classification, petrol and electric classes, cutting head and parts, the market, the technical-object reading as a Machine, and the access/consumable/power-source reading.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163802,7 +164302,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163812,7 +164313,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163822,7 +164324,8 @@
    {
     "date": "2026-11-29",
     "kind": "refactor",
-    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163832,7 +164335,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the upstream Textile Production."
+    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the upstream Textile Production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163842,7 +164347,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the goods link to the technica production goods shelf."
+    "summary": "Retarget the goods link to the technica production goods shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163852,7 +164359,8 @@
    {
     "date": "2026-11-28",
     "kind": "feat",
-    "summary": "New technical-element note: the machining system as a Production Technical System - the removal stations (turning, milling, drilling, boring, grinding, broaching, gear cutting, sawing), the non-conventional stations (EDM, ECM, laser, waterjet, ultrasonic), tooling, workholding, drive axes, the NC interface, in-process metrology, the material/part constraints, the conceptual evaluation, and the QA on why different materials and alloys select different machining systems."
+    "summary": "New technical-element note: the machining system as a Production Technical System - the removal stations (turning, milling, drilling, boring, grinding, broaching, gear cutting, sawing), the non-conventional stations (EDM, ECM, laser, waterjet, ultrasonic), tooling, workholding, drive axes, the NC interface, in-process metrology, the material/part constraints, the conceptual evaluation, and the QA on why different materials and alloys select different machining systems.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163862,7 +164370,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Cross-link the Technical Product Cycle as the cross-generation reading."
+    "summary": "Cross-link the Technical Product Cycle as the cross-generation reading.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163872,7 +164382,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163882,7 +164394,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163892,7 +164406,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163902,7 +164418,8 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+    "summary": "Retarget the Product Space link to the epistemic representation shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -163912,7 +164429,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the downstream Apparel Production."
+    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the downstream Apparel Production.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163922,7 +164441,9 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Fill the Roberto Torretti persona note: the Chilean and Puerto Rican career, the Kant book and the limits-of-knowledge position, the geometry and relativity reference works, the structuralist account of theories and pragmatic realism, The Philosophy of Physics and El Paraíso de Cantor, the editorial and translation work, and an assessment; references use the SEP curriculum vitae and the Cassini obituary."
+    "summary": "Fill the Roberto Torretti persona note: the Chilean and Puerto Rican career, the Kant book and the limits-of-knowledge position, the geometry and relativity reference works, the structuralist account of theories and pragmatic realism, The Philosophy of Physics and El Paraíso de Cantor, the editorial and translation work, and an assessment; references use the SEP curriculum vitae and the Cassini obituary.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -163932,7 +164453,8 @@
    {
     "date": "2026-11-30",
     "kind": "feat",
-    "summary": "Add the Keun Lee persona note: the Seoul National University and Chung-Ang economist of catch-up, the Lee–Malerba catch-up cycle, short-cycle and long-cycle strategies, leapfrogging, detours and the middle-income trap, with the AfricaLics 7th PhD Academy keynote in the references."
+    "summary": "Add the Keun Lee persona note: the Seoul National University and Chung-Ang economist of catch-up, the Lee–Malerba catch-up cycle, short-cycle and long-cycle strategies, leapfrogging, detours and the middle-income trap, with the AfricaLics 7th PhD Academy keynote in the references.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  }

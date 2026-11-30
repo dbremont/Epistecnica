@@ -681,7 +681,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Financial Economics link to the economy discipline shelf."
+    "summary": "Repoint the Financial Economics link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },

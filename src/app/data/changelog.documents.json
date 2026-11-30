@@ -17238,7 +17238,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Developmental Economics link to the economy discipline shelf."
+    "summary": "Repoint the Developmental Economics link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -21156,7 +21158,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Economic Research and Innovation Economics links to the economy discipline shelf."
+    "summary": "Repoint the Economic Research and Innovation Economics links to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -29712,7 +29716,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Innovation Economics link to the economy discipline shelf."
+    "summary": "Repoint the Innovation Economics link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -31549,7 +31555,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Point the History of Economic Thinking link at the merged Economic Research note."
+    "summary": "Point the History of Economic Thinking link at the merged Economic Research note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -33240,7 +33248,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Innovation and Economic Research links to the economy discipline shelf."
+    "summary": "Repoint the Innovation and Economic Research links to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -35096,7 +35106,8 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Add the Biondo arXiv paper reconstructing the General Theory as a sequential computational model (kcx), with its liquidity-preference threshold, animal-spirits and heterogeneity results, and its limits as a preprint."
+    "summary": "Add the Biondo arXiv paper reconstructing the General Theory as a sequential computational model (kcx), with its liquidity-preference threshold, animal-spirits and heterogeneity results, and its limits as a preprint.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -35177,7 +35188,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -36007,7 +36020,9 @@
    {
     "date": "2026-11-28",
     "kind": "docs",
-    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
@@ -36266,7 +36281,8 @@
    {
     "date": "2026-11-30",
     "kind": "content",
-    "summary": "Add the Fichtner-Heemskerk-Garcia-Bernardo paper on passive index funds, the Big Three and the re-concentration of corporate ownership, with the ownership and proxy-voting findings, the hidden-power channels and the new-risk argument."
+    "summary": "Add the Fichtner-Heemskerk-Garcia-Bernardo paper on passive index funds, the Big Three and the re-concentration of corporate ownership, with the ownership and proxy-voting findings, the hidden-power channels and the new-risk argument.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
    }
   ]
  },
@@ -36881,7 +36897,9 @@
    {
     "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Repoint the Financial Economics link to the economy discipline shelf."
+    "summary": "Repoint the Financial Economics link to the economy discipline shelf.",
+    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
+    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
    }
   ]
  },
