@@ -11,8 +11,8 @@ This is the shelf master. It defines the type, carries the decomposition, and in
 ## The shelf
 
 - **The type** — this note.
-- **[`type/`](/explorer.html?dir=notes/social/collective/governance/actor/type)** — the public-actor kinds: government, municipal government, statutory corporation, incorporated administrative agency, public inquiry, royal commission, scientific council and the public research institute.
-- **[`instance/`](/explorer.html?dir=notes/social/collective/governance/actor/instance)** — the named organizations, by domain: finance, development, research, administration and international.
+- **[`type/`](/explorer.html?dir=notes/social/collective/governance/actor/type)** — the public-actor kinds: government, municipal government, statutory corporation, incorporated administrative agency, export credit agency, public inquiry, royal commission, scientific council and the public research institute.
+- **[`instance/`](/explorer.html?dir=notes/social/collective/governance/actor/instance)** — the named organizations, by domain: finance, development, research, administration, education, culture and international.
 - [Representative](/view.html?p=notes/social/collective/governance/actor/representative.md) — the representative figures, from the Athenian citizen and estate delegate to the 2021 career politician.
 
 ## Formulation
@@ -151,6 +151,16 @@ It is the government subtype of Organization: what individuates it is not its in
 - [Municipal Government](/view.html?p=notes/social/collective/governance/actor/type/municipal-government.md) (the governing collective whose wielding body is the Municipal Organization kind)
 - [Royal Commission](/view.html?p=notes/social/collective/governance/actor/type/royal-commission.md) (the inquiry form the Task Group kind carries: appointed for one matter, dissolved on reporting)
 - [Public Inquiry](/view.html?p=notes/social/collective/governance/actor/type/public-inquiry.md) (the generic inquiry kind, with royal, statutory, parliamentary and departmental forms)
+- [Government Policy Advisory Body](/view.html?p=notes/social/collective/governance/actor/type/government-policy-advisory-body.md) (the council kind that brings private information into government advice)
+- [Government Action Coordinating Body](/view.html?p=notes/social/collective/governance/actor/type/government-action-coordinating-body.md) (the committee kind that aligns several public units around one action)
+- [Shingikai](/view.html?p=notes/social/collective/governance/actor/type/shingikai.md) (the Japanese statutory advisory council form, the Article 8 organ)
+- [Advisory Committee for Aeronautics (ACA)](/view.html?p=notes/social/collective/governance/actor/instance/administration/advisory-committee-for-aeronautics.md) (the UK promotion council, the PTRPO archetype)
+- [Public Technical Advisory Body (PTAB)](/view.html?p=notes/social/collective/governance/actor/type/public-technical-advisory-body.md) (the council type that gives technical advice in a domain, without executive power)
+- [Public Technical Research Promotion Organization (PTRPO)](/view.html?p=notes/social/collective/governance/actor/type/public-technical-research-promotion-organization.md) (the council type that promotes, commissions and publishes technical research in a field without owning the laboratories)
+- [Research-Bearing Public Organization (RBPO)](/view.html?p=notes/social/collective/governance/actor/type/research-bearing-public-organization.md) (the public organization that carries research as a first-class function of an operational mission)
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) (the public agency type that holds national capability in a strategic technical domain)
+- [Production Development Agency (PDA)](/view.html?p=notes/social/collective/governance/actor/type/production-development-agency.md) (the light-horizontal agency type that finances, restructures and houses firms without operating them)
+- [Export Credit Agency (ECA)](/view.html?p=notes/social/collective/governance/actor/type/export-credit-agency.md) (the state-backed body that finances and insures cross-border trade, in bank and insurer forms)
 - [Market](/view.html?p=notes/social/coordinator/market/market.md) (arena public organizations buy, employ, and regulate in)
 - Graph nodes of the same names: `public-organization`, `organization`, `government-agencies`, `executive-agency`, `statutory-boards-and-councils` (Social Space, dataset `social`)
 - González (2026) — When Politics Shapes Administration: Bureaucratic Autonomy, Policy Role Separation, and Organizational Capacity in an Institutionally Weak Public Administration.

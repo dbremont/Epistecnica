@@ -29,19 +29,20 @@ REPO = Path(__file__).resolve().parent.parent
 NOTE = REPO / "src" / "corpus" / "notes"
 GRAMMAR_URL = (
     "https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/"
-    "app/notes/data/meta/philosophia-artium-technicarum-et-operis.md"
+    "app/note/data/meta/philosophia-artium-technicarum-et-operis.md"
 )
 
 DEFAULT_FILES = [
-    NOTE / "app/data/technica/general/cto/es/multinode/openapi.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/java-ee-jakarta-ee.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/jobrunr.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/wildfly.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/biotechnology.md",
-    NOTE / "app/data/technica/general/pto/eclipse.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/energy-technology.md",
-    NOTE / "app/data/technica/general/cto/es/multinode/physical-material-technology.md",
-    NOTE / "app/data/technica/computation/representation.md",
+    NOTE / "technica/general/openapi.md",
+    NOTE / "technica/general/java-ee-jakarta-ee.md",
+    NOTE / "technica/general/jobrunr.md",
+    NOTE / "technica/general/wildfly.md",
+    NOTE / "technica/general/biotechnology.md",
+    NOTE / "technica/general/eclipse.md",
+    NOTE / "technica/general/energy-technology.md",
+    NOTE / "technica/general/physical-material-technology.md",
+    NOTE / "technica/computation/representation.md",
+    NOTE / "technica/production/industry/machining-system.md",
 ]
 
 HEADER = "| Instance Tree Path | Description |"
@@ -121,6 +122,21 @@ def fetch_guide(url=GRAMMAR_URL):
         print(f"ERROR: cannot fetch the technica guide ({url}): {exc}",
               file=sys.stderr)
         raise SystemExit(2)
+
+
+LOCAL_GUIDE = NOTE / "philosophia-artium-technicarum-et-operis.md"
+
+
+def load_local_types():
+    """Type names the local guide adds to the fetched canonical guide.
+
+    The remote guide is canonical; the corpus copy is where a new type is
+    introduced first (e.g. `Technical Domain`), so its Tabular rows are
+    read as an overlay until the canonical guide carries them.
+    """
+    if not LOCAL_GUIDE.is_file():
+        return set()
+    return load_types(LOCAL_GUIDE.read_text(encoding="utf-8"))
 
 
 def load_types(text):
@@ -219,6 +235,7 @@ def main(argv):
         print("ERROR: no types parsed from the technica guide",
               file=sys.stderr)
         return 2
+    types |= load_local_types()
     total = 0
     for path in files:
         errors = check_file(path, types)

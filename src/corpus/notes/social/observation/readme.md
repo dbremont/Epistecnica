@@ -13,6 +13,7 @@ tags: [note, social, observation]
 - [State](/view.html?p=notes/social/observation/state/state.md) — the state of a social system.
 - [State (Snapshot)](/view.html?p=notes/social/observation/state/state-snapshot.md) — a complete description of the relevant variables at a moment.
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the stock reading of the economic condition.
+- [Income](/view.html?p=notes/social/observation/state/income.md) — the period flow reading of receipts and claims, paired with wealth.
 
 ## References
 

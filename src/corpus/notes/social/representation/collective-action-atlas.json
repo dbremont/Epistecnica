@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "A policy problem-instrument map built from Ohno's Learning to Industrialize and the public-action problem shelf. Problems carry expected outcomes; the problem→instrument pairs carry the expected outcomes and, where authored, the underlying incentive structure (actors, actions, payoffs, information, enforcement, risks). The Atlas of Incentive Structure renders that pair-level layer.",
+    "description": "A policy problem-instrument map built from Ohno's Learning to Industrialize and the public-action problem shelf. Problems carry expected outcomes; the problem\u2192instrument pairs carry the expected outcomes and, where authored, the underlying incentive structure (actors, actions, payoffs, information, enforcement, risks). The Atlas of Incentive Structure renders that pair-level layer.",
     "version": 30
   },
   "problems": [
@@ -30,7 +30,7 @@
     {
       "id": 2,
       "parent": null,
-      "name": "FDI–Local Firm Linkage Domain",
+      "name": "FDI\u2013Local Firm Linkage Domain",
       "statement": "Domestic supporting industries are too weak to supply core firms, and FDI operates in enclaves with few local linkages.",
       "description": "Without supplier development and local absorptive capacity, FDI generates limited spillovers. Supporting industries are essential for clustering and value chain integration.",
       "granularity": "broad",
@@ -681,7 +681,7 @@
       "parent": 1,
       "name": "Suboptimal Firm Size",
       "statement": "Many firms operate below the minimum viable size, so support keeps them afloat without making them viable.",
-      "description": "Firm size is a threshold, not a continuum. Below the minimum viable size — the bundle of scale, capability, capital, demand access and coordination at which the firm reproduces itself — marginal support only postpones the choice between growth and consolidation. SME agencies often cannot separate a viability gap from a scale gap, and a portfolio-survival metric rewards keeping sub-scale firms alive instead of facilitating the merger that reaches the threshold.",
+      "description": "Firm size is a threshold, not a continuum. Below the minimum viable size \u2014 the bundle of scale, capability, capital, demand access and coordination at which the firm reproduces itself \u2014 marginal support only postpones the choice between growth and consolidation. SME agencies often cannot separate a viability gap from a scale gap, and a portfolio-survival metric rewards keeping sub-scale firms alive instead of facilitating the merger that reaches the threshold.",
       "granularity": "detailed",
       "policyDomain": "Enterprise Development",
       "targetGroup": "SMEs, Small Firms",
@@ -732,7 +732,7 @@
       "id": 38,
       "parent": 35,
       "name": "Research Career Bottlenecks",
-      "statement": "Postdocs and researchers face few permanent positions — a pyramid structure that pushes talent out.",
+      "statement": "Postdocs and researchers face few permanent positions \u2014 a pyramid structure that pushes talent out.",
       "description": "A research career with no permanent rung above the postdoc is a threshold failure: the system trains more people than it can retain, and the surplus leaves.",
       "expectedOutcomes": [
         "Create viable research careers",
@@ -759,7 +759,7 @@
     {
       "id": 39,
       "parent": 35,
-      "name": "Weak Industry–Academia Research Training",
+      "name": "Weak Industry\u2013Academia Research Training",
       "statement": "Research training is disconnected from industry needs; programmes mix research with routine training.",
       "description": "Training that is not aligned with industrial research demand produces credentials without absorptive capacity, and institutes that train but do not research.",
       "granularity": "detailed",
@@ -849,7 +849,7 @@
       "parent": null,
       "name": "Scientific Research Domain",
       "statement": "Fundamental science is underfunded and disconnected from the long horizon it needs.",
-      "description": "Scientific research is the creation of fundamental knowledge — the universities, laboratories and funding agencies whose output is the long-run input to technical research and innovation.",
+      "description": "Scientific research is the creation of fundamental knowledge \u2014 the universities, laboratories and funding agencies whose output is the long-run input to technical research and innovation.",
       "granularity": "broad",
       "policyDomain": "Research and Technology",
       "targetGroup": "Universities, Laboratories, Funders",
@@ -948,7 +948,7 @@
       "id": 49,
       "parent": null,
       "name": "Public Representation Domain",
-      "statement": "The representation system — who is authorized to speak for whom — is weakly designed, so preferences and accountability are poorly aggregated.",
+      "statement": "The representation system \u2014 who is authorized to speak for whom \u2014 is weakly designed, so preferences and accountability are poorly aggregated.",
       "description": "Public representation is the design of the representative link: the electoral and parliamentary arrangements through which preferences are aggregated and the executive is held to account.",
       "granularity": "broad",
       "policyDomain": "Public Representation",
@@ -1001,7 +1001,7 @@
       "parent": 7,
       "name": "Lack of Structural Change",
       "statement": "The structure of production does not shift toward higher-value activities; the economy stays in the same specialisation.",
-      "description": "Structural change is the movement of resources from lower- to higher-productivity activities. Without it, growth is extensive — more of the same — and the economy hits a ceiling.",
+      "description": "Structural change is the movement of resources from lower- to higher-productivity activities. Without it, growth is extensive \u2014 more of the same \u2014 and the economy hits a ceiling.",
       "granularity": "detailed",
       "policyDomain": "Production",
       "targetGroup": "National Economy",
@@ -1155,7 +1155,7 @@
       "id": 201,
       "parent": 100,
       "name": "High Energy Costs",
-      "statement": "Energy prices are above competitors’.",
+      "statement": "Energy prices are above competitors\u2019.",
       "description": "High energy costs erode the competitiveness of energy-intensive production.",
       "expectedOutcomes": [
         "Lower the cost of energy"
@@ -1713,7 +1713,7 @@
       "parent": 122,
       "name": "Weak Research Spin-off Formation",
       "statement": "Lab research rarely becomes an independent firm; the technology stays in the lab or is licensed to an incumbent.",
-      "description": "A spin-off needs a bundle that a lab or a single researcher rarely has: clear IP assignment, seed capital, management, lab access and a first customer. The gap between lab and market — the valley of death — kills most spin-offs before they reach scale.",
+      "description": "A spin-off needs a bundle that a lab or a single researcher rarely has: clear IP assignment, seed capital, management, lab access and a first customer. The gap between lab and market \u2014 the valley of death \u2014 kills most spin-offs before they reach scale.",
       "granularity": "detailed",
       "policyDomain": "Technology Commercialization",
       "targetGroup": "Research Labs, Researchers, Investors, New Firms",
@@ -1737,7 +1737,7 @@
       "parent": 122,
       "name": "Weak Civil-Military Technology Spillover",
       "statement": "Defense research opens new technical domains, but the resulting technology stays in the defense silo and does not become civil products, firms or sectors.",
-      "description": "Defense programs can absorb risk and create first demand in domains civilian firms cannot finance. Without a deliberate transition — dual-use licensing, civil procurement, spin-offs and standards — the technology remains classified or captive, and the civil economy gets neither the lead firms nor the new sectors.",
+      "description": "Defense programs can absorb risk and create first demand in domains civilian firms cannot finance. Without a deliberate transition \u2014 dual-use licensing, civil procurement, spin-offs and standards \u2014 the technology remains classified or captive, and the civil economy gets neither the lead firms nor the new sectors.",
       "granularity": "detailed",
       "policyDomain": "Technology Commercialization",
       "targetGroup": "Defense Agencies, Research Labs, Civil Firms, New Sectors",
@@ -1894,7 +1894,7 @@
     {
       "id": 230,
       "parent": 128,
-      "name": "Weak University–Firm Interaction",
+      "name": "Weak University\u2013Firm Interaction",
       "statement": "Universities and firms rarely collaborate.",
       "description": "Weak interaction blocks knowledge transfer.",
       "expectedOutcomes": [
@@ -1980,9 +1980,6 @@
       "name": "Thin Risk Capital",
       "statement": "Risk-bearing capital is scarce.",
       "description": "Thin equity keeps firms undercapitalized.",
-      "expectedOutcomes": [
-        "Deepen equity finance"
-      ],
       "granularity": "detailed",
       "policyDomain": "Equity Financing",
       "targetGroup": "National Economy, Firms",
@@ -2998,7 +2995,7 @@
     {
       "id": 329,
       "parent": 2,
-      "name": "Weak Maker–Industry Linkage",
+      "name": "Weak Maker\u2013Industry Linkage",
       "statement": "Makers and specialized service firms do not sell to lead firms; there is no qualification, procurement or matching pathway.",
       "description": "Lead firms need reliable suppliers and service providers. Without qualification, procurement and matching, makers remain outside the value chain.",
       "expectedOutcomes": [
@@ -3026,7 +3023,7 @@
       "id": 331,
       "parent": 5,
       "name": "Weak State Economic Intelligence",
-      "statement": "The state cannot see the economy: no reliable census, firm registry, input–output data or industrial statistics.",
+      "statement": "The state cannot see the economy: no reliable census, firm registry, input\u2013output data or industrial statistics.",
       "description": "Cameralist administration begins with statistics: population, firms, production, trade and prices. Without them, policy is guesswork and rents are invisible.",
       "granularity": "detailed",
       "policyDomain": "Policy Process",
@@ -3157,7 +3154,7 @@
       "description": "Continuous improvement of productivity and quality through small, incremental changes involving all workers.",
       "mechanism": "Hands-on training and practice on the factory floor, often supported by national movements and foreign experts.",
       "hue": "#2E8B57",
-      "icon": "⚙️",
+      "icon": "\u2699\ufe0f",
       "caseStudies": [
         {
           "label": "Ethiopia Kaizen Movement",
@@ -3184,7 +3181,7 @@
       "description": "A systematic enterprise evaluation and advice system where consultants diagnose management and technical problems and recommend improvements.",
       "mechanism": "Institutionalized diagnostic service provided by government or accredited consultants, often linked to SME finance.",
       "hue": "#4682B4",
-      "icon": "📋",
+      "icon": "\ud83d\udccb",
       "caseStudies": [
         {
           "label": "Japan Shindan System",
@@ -3207,7 +3204,7 @@
       "description": "A scheme where the government or a public entity guarantees a portion of loans made by commercial banks to SMEs, reducing lender risk.",
       "mechanism": "Risk-sharing between government and banks, often combined with enterprise evaluation.",
       "hue": "#DAA520",
-      "icon": "🛡️",
+      "icon": "\ud83d\udee1\ufe0f",
       "caseStudies": [
         {
           "label": "Taiwan SME Credit Guarantee Fund",
@@ -3230,7 +3227,7 @@
       "description": "Government funds are channeled through commercial banks to targeted firms at subsidized rates, with banks responsible for appraisal and monitoring.",
       "mechanism": "Wholesale funds from a development financial institution to retail banks for on-lending to priority sectors.",
       "hue": "#8B0000",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [
         {
           "label": "Japan Two-Step Loan",
@@ -3253,7 +3250,7 @@
       "description": "Fiscal and non-fiscal incentives such as tax holidays, duty exemptions, and subsidies targeted at priority activities.",
       "mechanism": "A list of priority activities linked to a system of incentives, often administered by investment promotion agencies.",
       "hue": "#FF8C00",
-      "icon": "💲",
+      "icon": "\ud83d\udcb2",
       "caseStudies": [
         {
           "label": "Singapore Economic Development Board",
@@ -3276,7 +3273,7 @@
       "description": "Dedicated estates with sufficient infrastructure and administrative services to facilitate industrial clustering and FDI.",
       "mechanism": "Provision of serviced land and facilities, often including one-stop administrative services.",
       "hue": "#6A5ACD",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [
         {
           "label": "Taiwan Export Processing Zones",
@@ -3299,7 +3296,7 @@
       "description": "Formal and non-formal training programs to build technical skills for new or current workers, often linked to industry needs.",
       "mechanism": "Curricula development, training delivery, skill certification, and industry partnerships.",
       "hue": "#20B2AA",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [
         {
           "label": "Singapore Vocational Training",
@@ -3322,7 +3319,7 @@
       "description": "Structured, continuous dialogue between government, private sector, and foreign experts to diagnose problems and formulate concrete policies.",
       "mechanism": "Regular meetings, joint working groups, study tours, and coaching by experts.",
       "hue": "#B22222",
-      "icon": "💬",
+      "icon": "\ud83d\udcac",
       "caseStudies": [
         {
           "label": "Ethiopia-Japan Policy Dialogue",
@@ -3345,7 +3342,7 @@
       "description": "A dedicated fund to finance training, technology transfer, and skill certification.",
       "mechanism": "Pooled resources from levies on firms or government budget used to subsidize training costs.",
       "hue": "#556B2F",
-      "icon": "👛",
+      "icon": "\ud83d\udc5b",
       "caseStudies": [
         {
           "label": "Malaysia Human Resource Development Fund",
@@ -3368,7 +3365,7 @@
       "description": "Targeted attraction of a large, globally competitive firm to catalyze local supplier development.",
       "mechanism": "Customized incentives and infrastructure provision for a single large investor, followed by supplier development.",
       "hue": "#8A2BE2",
-      "icon": "⚓",
+      "icon": "\u2693",
       "caseStudies": [
         {
           "label": "Malaysia Penang Cluster",
@@ -3391,7 +3388,7 @@
       "description": "Programs to upgrade local suppliers to meet the quality, cost, and delivery standards of large buyers.",
       "mechanism": "Diagnosis, training, technical assistance, and matching with MNCs.",
       "hue": "#CD5C5C",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [
         {
           "label": "Malaysia Vendor Development",
@@ -3414,7 +3411,7 @@
       "description": "Special zones with infrastructure and incentives for export-oriented manufacturing.",
       "mechanism": "Duty-free inputs, serviced land, and streamlined administration.",
       "hue": "#3CB371",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [
         {
           "label": "Taiwan Export Processing Zones",
@@ -3437,7 +3434,7 @@
       "description": "A dedicated government unit for comparative policy analysis, diagnosis, and policy adaptation.",
       "mechanism": "Research, study tours, expert networks, and policy experimentation.",
       "hue": "#8B4513",
-      "icon": "📖",
+      "icon": "\ud83d\udcd6",
       "caseStudies": [
         {
           "label": "Ethiopia Policy Learning",
@@ -3460,7 +3457,7 @@
       "description": "Public or publicly supported services that provide firms with technical advice and problem-solving support, delivered on the shop floor.",
       "mechanism": "Engineers visit the firm directly, diagnose the process where it runs, demonstrate the technique with the firm's staff, leave a reproducible procedure and follow up; the visit also links the firm to finance, suppliers and lead buyers.",
       "hue": "#1E90FF",
-      "icon": "🔧",
+      "icon": "\ud83d\udd27",
       "caseStudies": [
         {
           "label": "Japan Kogyo Shikenjo",
@@ -3487,7 +3484,7 @@
       "description": "A system to collect and share credit information on SMEs, reducing information asymmetry.",
       "mechanism": "Databases, credit scoring, and sharing among banks.",
       "hue": "#5F9EA0",
-      "icon": "🗄️",
+      "icon": "\ud83d\uddc4\ufe0f",
       "caseStudies": [
         {
           "label": "Japan Credit Information",
@@ -3510,7 +3507,7 @@
       "description": "A single agency or office that handles permits, licenses, and administrative procedures for investors.",
       "mechanism": "Co-location of officials, simplified procedures, and time-bound approvals.",
       "hue": "#FF6347",
-      "icon": "🏢",
+      "icon": "\ud83c\udfe2",
       "caseStudies": [
         {
           "label": "Singapore EDB One-Stop Service",
@@ -3533,7 +3530,7 @@
       "description": "Public investment in power, water, transport, and other infrastructure needed by industry.",
       "mechanism": "Direct public investment or public-private partnerships.",
       "hue": "#B8860B",
-      "icon": "🔌",
+      "icon": "\ud83d\udd0c",
       "caseStudies": [
         {
           "label": "East Asian Infrastructure",
@@ -3556,7 +3553,7 @@
       "description": "Policies to promote geographic concentration and interaction among firms, suppliers, and institutions.",
       "mechanism": "Infrastructure, shared services, supplier networks, and cluster governance.",
       "hue": "#9932CC",
-      "icon": "🕸️",
+      "icon": "\ud83d\udd78\ufe0f",
       "caseStudies": [
         {
           "label": "Penang Electronics Cluster",
@@ -3579,7 +3576,7 @@
       "description": "Measures to reduce logistics costs and improve transport and trade facilitation.",
       "mechanism": "Ports, roads, customs reform, and logistics services.",
       "hue": "#2F4F4F",
-      "icon": "🚚",
+      "icon": "\ud83d\ude9a",
       "caseStudies": [
         {
           "label": "Singapore Logistics",
@@ -3602,7 +3599,7 @@
       "description": "A strategic document that sets industrial priorities, targets, and policy measures.",
       "mechanism": "Diagnosis, vision, prioritized sectors, action plans, and monitoring.",
       "hue": "#A0522D",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [
         {
           "label": "Malaysia Industrial Master Plan",
@@ -3625,7 +3622,7 @@
       "description": "Reform of laws and regulations to reduce administrative burden and improve the business environment.",
       "mechanism": "Simplification, transparency, and legal modernization.",
       "hue": "#708090",
-      "icon": "⚖️",
+      "icon": "\u2696\ufe0f",
       "caseStudies": [
         {
           "label": "Vietnam Business Law Reform",
@@ -3648,7 +3645,7 @@
       "description": "Small groups of workers who meet regularly to solve quality and productivity problems.",
       "mechanism": "Worker participation, problem-solving, and continuous improvement.",
       "hue": "#00CED1",
-      "icon": "👥",
+      "icon": "\ud83d\udc65",
       "caseStudies": [
         {
           "label": "Japan QC Circles",
@@ -3671,7 +3668,7 @@
       "description": "A formal council for dialogue and coordination between government and private sector.",
       "mechanism": "Regular meetings, working groups, and joint policy recommendations.",
       "hue": "#DC143C",
-      "icon": "👥",
+      "icon": "\ud83d\udc65",
       "caseStudies": [
         {
           "label": "Japan Industrial Policy Councils",
@@ -3694,7 +3691,7 @@
       "description": "A system to assess and certify workers' skills, improving labor market information and training incentives.",
       "mechanism": "Standards, testing, and certification bodies.",
       "hue": "#FFD700",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [
         {
           "label": "Singapore Skill Certification",
@@ -3717,7 +3714,7 @@
       "description": "A public or semi-public financial institution that provides long-term industrial finance.",
       "mechanism": "Direct lending, wholesale funds, and policy-based finance.",
       "hue": "#8B008B",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [
         {
           "label": "Japan Development Bank",
@@ -3740,7 +3737,7 @@
       "description": "Leasing arrangements that allow firms to use equipment without large upfront collateral.",
       "mechanism": "Lease finance, tax incentives, and specialized leasing companies.",
       "hue": "#6B8E23",
-      "icon": "🚚",
+      "icon": "\ud83d\ude9a",
       "caseStudies": [
         {
           "label": "East Asian Leasing",
@@ -3763,7 +3760,7 @@
       "description": "Proactive targeting of specific foreign investors to fill gaps in the industrial structure.",
       "mechanism": "Investment promotion, customized incentives, and aftercare.",
       "hue": "#FF4500",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "caseStudies": [
         {
           "label": "Singapore EDB Targeting",
@@ -3786,7 +3783,7 @@
       "description": "Programs to facilitate the transfer of technology from foreign firms, research institutes, or experts to local firms.",
       "mechanism": "Technical cooperation, licensing support, and joint projects.",
       "hue": "#4169E1",
-      "icon": "🔄",
+      "icon": "\ud83d\udd04",
       "caseStudies": [
         {
           "label": "Japan Technology Transfer",
@@ -3809,7 +3806,7 @@
       "description": "Measures to help firms enter export markets and meet international standards.",
       "mechanism": "Export financing, trade fairs, market information, and quality certification.",
       "hue": "#00FA9A",
-      "icon": "🚢",
+      "icon": "\ud83d\udea2",
       "caseStudies": [
         {
           "label": "East Asian Export Promotion",
@@ -3832,7 +3829,7 @@
       "description": "A database of local suppliers that helps MNCs identify and source from domestic firms.",
       "mechanism": "Supplier registration, capability profiling, and matching services.",
       "hue": "#9ACD32",
-      "icon": "📃",
+      "icon": "\ud83d\udcc3",
       "caseStudies": [
         {
           "label": "Malaysia Supplier Database",
@@ -3855,7 +3852,7 @@
       "description": "Transfers agronomic and technological knowledge to producers.",
       "mechanism": "Transfers agronomic and technological knowledge to producers.",
       "hue": "#556B2F",
-      "icon": "🌾",
+      "icon": "\ud83c\udf3e",
       "caseStudies": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
@@ -3868,7 +3865,7 @@
       "description": "Develop improved crops, production techniques and agricultural technologies.",
       "mechanism": "Develop improved crops, production techniques and agricultural technologies.",
       "hue": "#6B8E23",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
@@ -3881,7 +3878,7 @@
       "description": "The instrument that produces technique: an institute that turns research into reproducible industrial procedures. The first principle is that wealth is production, production is technique in action, and technique is the product of research.",
       "mechanism": "A public or mixed institute conducts applied research on production problems, validates technique through testing and standards, demonstrates it in pilot facilities, and diffuses it to firms through extension, contracts, licensing and people. It is judged by the technique firms adopt and the production it enables, not by publications alone.",
       "hue": "#2F4F4F",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [
         {
           "label": "Japan's Kogyo Shikenjo",
@@ -3908,7 +3905,7 @@
           "label": "Freeman, C. (1987). Technology Policy and Economic Performance: Lessons from Japan. Pinter."
         },
         {
-          "label": "Lundvall, B.-Å. (ed.) (1992). National Systems of Innovation: Toward a Theory of Innovation and Interactive Learning. Pinter."
+          "label": "Lundvall, B.-\u00c5. (ed.) (1992). National Systems of Innovation: Toward a Theory of Innovation and Interactive Learning. Pinter."
         },
         {
           "label": "Mokyr, J. (2002). The Gifts of Athena: Historical Origins of the Knowledge Economy. Princeton University Press."
@@ -3925,7 +3922,7 @@
       "description": "Develops measurement standards and calibration capabilities.",
       "mechanism": "Develops measurement standards and calibration capabilities.",
       "hue": "#4682B4",
-      "icon": "📏",
+      "icon": "\ud83d\udccf",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -3938,7 +3935,7 @@
       "description": "Provide industrial testing and certification.",
       "mechanism": "Provide industrial testing and certification.",
       "hue": "#5F9EA0",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -3951,7 +3948,7 @@
       "description": "Support prototyping, engineering and industrial experimentation.",
       "mechanism": "Support prototyping, engineering and industrial experimentation.",
       "hue": "#708090",
-      "icon": "🛠",
+      "icon": "\ud83d\udee0",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -3964,7 +3961,7 @@
       "description": "Supports domestic machinery and equipment production.",
       "mechanism": "Supports domestic machinery and equipment production.",
       "hue": "#8B4513",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
       "noteTitle": "Development Finance",
@@ -3977,7 +3974,7 @@
       "description": "Identifies and negotiates acquisition of strategic foreign technologies.",
       "mechanism": "Identifies and negotiates acquisition of strategic foreign technologies.",
       "hue": "#1E90FF",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -3990,7 +3987,7 @@
       "description": "Facilitates acquisition and commercialization of external technologies.",
       "mechanism": "Facilitates acquisition and commercialization of external technologies.",
       "hue": "#4169E1",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
@@ -4003,7 +4000,7 @@
       "description": "Finances innovative companies and technology ventures.",
       "mechanism": "Finances innovative companies and technology ventures.",
       "hue": "#9370DB",
-      "icon": "💰",
+      "icon": "\ud83d\udcb0",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
@@ -4016,7 +4013,7 @@
       "description": "Provides financing and guarantees for exporters.",
       "mechanism": "Provides financing and guarantees for exporters.",
       "hue": "#20B2AA",
-      "icon": "🚢",
+      "icon": "\ud83d\udea2",
       "caseStudies": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
       "noteTitle": "Export Finance",
@@ -4029,7 +4026,7 @@
       "description": "Identifies foreign markets, demand, competitors and opportunities.",
       "mechanism": "Identifies foreign markets, demand, competitors and opportunities.",
       "hue": "#00CED1",
-      "icon": "🔎",
+      "icon": "\ud83d\udd0e",
       "caseStudies": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
       "noteTitle": "Trade Promotion",
@@ -4042,7 +4039,7 @@
       "description": "Investigates monopolies, cartels and anticompetitive conduct.",
       "mechanism": "Investigates monopolies, cartels and anticompetitive conduct.",
       "hue": "#B22222",
-      "icon": "⚖",
+      "icon": "\u2696",
       "caseStudies": [],
       "note": "social/collective/governance/domain/market/national-competition-authority.md",
       "noteTitle": "National Competition Authority",
@@ -4055,7 +4052,7 @@
       "description": "Facilitates restructuring of viable but financially distressed firms.",
       "mechanism": "Facilitates restructuring of viable but financially distressed firms.",
       "hue": "#A0522D",
-      "icon": "♻",
+      "icon": "\u267b",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
@@ -4068,7 +4065,7 @@
       "description": "Facilitates orderly exit and reallocation of productive assets.",
       "mechanism": "Facilitates orderly exit and reallocation of productive assets.",
       "hue": "#8B0000",
-      "icon": "⚖",
+      "icon": "\u2696",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
@@ -4081,7 +4078,7 @@
       "description": "Facilitates mergers, acquisitions and the achievement of minimum viable firm size.",
       "mechanism": "Facilitates mergers, acquisitions and the achievement of minimum viable firm size.",
       "hue": "#CD853F",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
@@ -4094,7 +4091,7 @@
       "description": "Uses government demand to stimulate domestic technological development.",
       "mechanism": "Uses government demand to stimulate domestic technological development.",
       "hue": "#DAA520",
-      "icon": "📦",
+      "icon": "\ud83d\udce6",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
@@ -4107,7 +4104,7 @@
       "description": "Finances long-term infrastructure projects.",
       "mechanism": "Finances long-term infrastructure projects.",
       "hue": "#696969",
-      "icon": "🏗",
+      "icon": "\ud83c\udfd7",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
@@ -4120,7 +4117,7 @@
       "description": "Collects information on firms, capabilities, suppliers and industrial gaps.",
       "mechanism": "Collects information on firms, capabilities, suppliers and industrial gaps.",
       "hue": "#2F4F4F",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
@@ -4133,7 +4130,7 @@
       "description": "Identifies emerging technologies and future industrial opportunities.",
       "mechanism": "Identifies emerging technologies and future industrial opportunities.",
       "hue": "#6A5ACD",
-      "icon": "🔮",
+      "icon": "\ud83d\udd2e",
       "caseStudies": [],
       "note": "social/collective/governance/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
@@ -4146,7 +4143,7 @@
       "description": "Commercialize university research and facilitate licensing.",
       "mechanism": "Commercialize university research and facilitate licensing.",
       "hue": "#7B68EE",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -4159,7 +4156,7 @@
       "description": "Support product design, engineering design and prototyping.",
       "mechanism": "Support product design, engineering design and prototyping.",
       "hue": "#C71585",
-      "icon": "🎨",
+      "icon": "\ud83c\udfa8",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -4172,7 +4169,7 @@
       "description": "Integrates standards, accreditation, testing and metrology.",
       "mechanism": "Integrates standards, accreditation, testing and metrology.",
       "hue": "#008B8B",
-      "icon": "✅",
+      "icon": "\u2705",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -4185,7 +4182,7 @@
       "description": "Finances advanced scientific and technical equipment.",
       "mechanism": "Finances advanced scientific and technical equipment.",
       "hue": "#483D8B",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
@@ -4198,7 +4195,7 @@
       "description": "Measures and investigates productivity across firms and sectors.",
       "mechanism": "Measures and investigates productivity across firms and sectors.",
       "hue": "#3CB371",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "note": "social/collective/governance/evaluation/monitoring-and-evaluation.md",
       "noteTitle": "Monitoring and Evaluation",
@@ -4211,7 +4208,7 @@
       "description": "Coordinate firms, universities, infrastructure and suppliers within clusters.",
       "mechanism": "Coordinate firms, universities, infrastructure and suppliers within clusters.",
       "hue": "#2E8B57",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/industrial-cluster-management-organization.md",
       "noteTitle": "Industrial Cluster Management Organization",
@@ -4224,7 +4221,7 @@
       "description": "Finances agricultural investment and distributes production risks.",
       "mechanism": "Finances agricultural investment and distributes production risks.",
       "hue": "#8FBC8F",
-      "icon": "🌿",
+      "icon": "\ud83c\udf3f",
       "caseStudies": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
@@ -4237,7 +4234,7 @@
       "description": "Anticipates future occupational and technical skill requirements.",
       "mechanism": "Anticipates future occupational and technical skill requirements.",
       "hue": "#00FA9A",
-      "icon": "📋",
+      "icon": "\ud83d\udccb",
       "caseStudies": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
       "noteTitle": "National Skills Forecasting System",
@@ -4250,7 +4247,7 @@
       "description": "Helps firms adopt software, automation and digital production systems.",
       "mechanism": "Helps firms adopt software, automation and digital production systems.",
       "hue": "#00BFFF",
-      "icon": "💻",
+      "icon": "\ud83d\udcbb",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
       "noteTitle": "Enterprise Development Services",
@@ -4263,7 +4260,7 @@
       "description": "Coordinates metropolitan infrastructure and productive urban development.",
       "mechanism": "Coordinates metropolitan infrastructure and productive urban development.",
       "hue": "#A9A9A9",
-      "icon": "🏙",
+      "icon": "\ud83c\udfd9",
       "caseStudies": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
       "noteTitle": "Zones and Infrastructure",
@@ -4276,7 +4273,7 @@
       "description": "Protects exporters and their financiers against non-payment by foreign buyers.",
       "mechanism": "A public or private insurer covers commercial and political non-payment risk, making banks willing to finance the sale.",
       "hue": "#8B3A3A",
-      "icon": "🛡️",
+      "icon": "\ud83d\udee1\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4290,7 +4287,7 @@
       "description": "Covers investors against expropriation, war, and convertibility or transfer restrictions.",
       "mechanism": "A guarantee pays out when political events prevent repatriation of capital or destroy the investment.",
       "hue": "#8B3A3A",
-      "icon": "🌍",
+      "icon": "\ud83c\udf0d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4304,7 +4301,7 @@
       "description": "Insures suppliers against buyer default on domestic and export receivables.",
       "mechanism": "The insurer assesses buyer creditworthiness and pays a share of covered losses.",
       "hue": "#8B3A3A",
-      "icon": "📄",
+      "icon": "\ud83d\udcc4",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4318,7 +4315,7 @@
       "description": "Guarantees foreign and domestic equity investment against defined political risks.",
       "mechanism": "A public agency issues long-term cover that lets investors commit capital in weak-risk environments.",
       "hue": "#8B3A3A",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4332,7 +4329,7 @@
       "description": "Purchases export receivables at a discount, providing immediate working capital.",
       "mechanism": "A factor collects from the foreign buyer and absorbs the credit risk, often with public support.",
       "hue": "#8B3A3A",
-      "icon": "💵",
+      "icon": "\ud83d\udcb5",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
@@ -4346,7 +4343,7 @@
       "description": "Discounts medium-term export receivables without recourse to the exporter.",
       "mechanism": "A bank or agency buys the notes, removing buyer risk from the exporter balance sheet.",
       "hue": "#8B3A3A",
-      "icon": "🧾",
+      "icon": "\ud83e\uddfe",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
@@ -4360,7 +4357,7 @@
       "description": "A member-owned cooperative that guarantees members' bank loans.",
       "mechanism": "Firms pool contributions and mutual guarantees, lowering collateral requirements for all members.",
       "hue": "#8B3A3A",
-      "icon": "🤲",
+      "icon": "\ud83e\udd32",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -4374,7 +4371,7 @@
       "description": "Pools catastrophe exposure across insurers and the state.",
       "mechanism": "A national reinsurance pool spreads extreme-event losses so private cover stays available.",
       "hue": "#8B3A3A",
-      "icon": "🌪️",
+      "icon": "\ud83c\udf2a\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4388,7 +4385,7 @@
       "description": "Guarantees payment and performance obligations in infrastructure projects.",
       "mechanism": "A public entity backstops contractual payments, lowering the cost of private infrastructure finance.",
       "hue": "#8B3A3A",
-      "icon": "🏗️",
+      "icon": "\ud83c\udfd7\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4402,7 +4399,7 @@
       "description": "Absorbs the first slice of losses in a lending portfolio.",
       "mechanism": "Public capital takes the earliest losses, shifting risk enough for banks to lend to new segments.",
       "hue": "#8B3A3A",
-      "icon": "🪙",
+      "icon": "\ud83e\ude99",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4416,7 +4413,7 @@
       "description": "Provides reinsurance capacity to local insurers.",
       "mechanism": "A state-backed facility cedes and spreads risk, letting domestic insurers write larger policies.",
       "hue": "#8B3A3A",
-      "icon": "♻️",
+      "icon": "\u267b\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/insurance-and-risk.md",
@@ -4430,7 +4427,7 @@
       "description": "Guarantees bank trade-finance lines for importers and exporters.",
       "mechanism": "A guarantee replaces missing collateral, unlocking letters of credit and working-capital lines.",
       "hue": "#8B3A3A",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
@@ -4444,7 +4441,7 @@
       "description": "Wholesale state funds flow through a mother fund and banks to firms on subsidised terms.",
       "mechanism": "The mother fund absorbs the cost of funds, banks originate and monitor, and firms receive long-term credit.",
       "hue": "#B8860B",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4458,7 +4455,7 @@
       "description": "A state investment fund capitalised from resource or fiscal surpluses.",
       "mechanism": "Surpluses are invested abroad or in strategic assets, stabilising revenue and building intergenerational wealth.",
       "hue": "#B8860B",
-      "icon": "💎",
+      "icon": "\ud83d\udc8e",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4472,7 +4469,7 @@
       "description": "A public registry recording security interests in movable assets.",
       "mechanism": "Lenders register claims on equipment and receivables, making movable collateral usable for credit.",
       "hue": "#B8860B",
-      "icon": "📚",
+      "icon": "\ud83d\udcda",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -4486,7 +4483,7 @@
       "description": "Channels migrant savings and remittances into productive investment.",
       "mechanism": "A dedicated fund pools diaspora capital and co-invests in firms and infrastructure.",
       "hue": "#B8860B",
-      "icon": "✈️",
+      "icon": "\u2708\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4500,7 +4497,7 @@
       "description": "Funds feasibility, design and structuring of bankable projects.",
       "mechanism": "Grants cover preparatory work so projects reach the investment stage with de-risked terms.",
       "hue": "#B8860B",
-      "icon": "📐",
+      "icon": "\ud83d\udcd0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -4514,7 +4511,7 @@
       "description": "Long-term finance for local infrastructure.",
       "mechanism": "A pooled fund on-lends to municipalities with technical support and repayment discipline.",
       "hue": "#B8860B",
-      "icon": "🏙️",
+      "icon": "\ud83c\udfd9\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4528,7 +4525,7 @@
       "description": "A debt instrument financing infrastructure with long maturities.",
       "mechanism": "Project revenues or government guarantees back bonds placed with institutional investors.",
       "hue": "#B8860B",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -4542,7 +4539,7 @@
       "description": "Provides subordinated capital between debt and equity.",
       "mechanism": "A public facility takes mezzanine risk to close the financing gap in growth firms and projects.",
       "hue": "#B8860B",
-      "icon": "🪜",
+      "icon": "\ud83e\ude9c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -4556,7 +4553,7 @@
       "description": "Pools bank lending into large structured credits.",
       "mechanism": "A lead arranger syndicates the loan, spreading exposure and enabling larger tickets.",
       "hue": "#B8860B",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -4570,7 +4567,7 @@
       "description": "Combines concessional and commercial capital in one structure.",
       "mechanism": "Public or philanthropic first-loss and technical assistance mobilise private investment.",
       "hue": "#B8860B",
-      "icon": "🧩",
+      "icon": "\ud83e\udde9",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -4584,7 +4581,7 @@
       "description": "One electronic entry point for customs and trade documents.",
       "mechanism": "Traders submit once; agencies share data and clear goods through a single system.",
       "hue": "#2E6F95",
-      "icon": "🪟",
+      "icon": "\ud83e\ude9f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4598,7 +4595,7 @@
       "description": "A warehouse where imported goods are stored duty-suspended.",
       "mechanism": "Duty is paid only on release into the domestic market, easing export production and re-export.",
       "hue": "#2E6F95",
-      "icon": "📦",
+      "icon": "\ud83d\udce6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4612,7 +4609,7 @@
       "description": "A port area with simplified customs and duty treatment.",
       "mechanism": "Goods enter, are stored, processed and re-exported under a light-touch customs regime.",
       "hue": "#2E6F95",
-      "icon": "⚓",
+      "icon": "\u2693",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4626,7 +4623,7 @@
       "description": "Certifies trusted traders for faster clearance.",
       "mechanism": "Compliant firms get reduced inspections and priority treatment in exchange for controls.",
       "hue": "#2E6F95",
-      "icon": "✅",
+      "icon": "\u2705",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4640,7 +4637,7 @@
       "description": "Groups firms to market and export jointly.",
       "mechanism": "Members share channels, branding and logistics costs they could not carry alone.",
       "hue": "#2E6F95",
-      "icon": "🚢",
+      "icon": "\ud83d\udea2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4654,7 +4651,7 @@
       "description": "Co-funds firms' entry into new export markets.",
       "mechanism": "Grants reimburse part of the cost of market research, certification and promotion.",
       "hue": "#2E6F95",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4668,7 +4665,7 @@
       "description": "Organises business delegations to target markets.",
       "mechanism": "Firms meet buyers and officials in organised visits, lowering the cost of first contact.",
       "hue": "#2E6F95",
-      "icon": "🧭",
+      "icon": "\ud83e\udded",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4682,7 +4679,7 @@
       "description": "Provides shared national stands at international fairs.",
       "mechanism": "Firms exhibit under one national pavilion, sharing cost and visibility.",
       "hue": "#2E6F95",
-      "icon": "🎪",
+      "icon": "\ud83c\udfaa",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4696,7 +4693,7 @@
       "description": "Supports first-time exporters through their first sales abroad.",
       "mechanism": "Coaching, market intelligence and finance are bundled until the firm exports regularly.",
       "hue": "#2E6F95",
-      "icon": "🌱",
+      "icon": "\ud83c\udf31",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -4710,7 +4707,7 @@
       "description": "A national agency that markets the country and services investors.",
       "mechanism": "It targets sectors, handles inquiries and guides approvals end to end.",
       "hue": "#9B7EB0",
-      "icon": "📣",
+      "icon": "\ud83d\udce3",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
@@ -4724,7 +4721,7 @@
       "description": "A delimited territory under a distinct regulatory, fiscal and customs regime.",
       "mechanism": "Zone-specific rules and infrastructure lower the cost of production for export.",
       "hue": "#9B7EB0",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -4738,7 +4735,7 @@
       "description": "Keeps existing investors and helps them expand.",
       "mechanism": "A team resolves operational problems and identifies reinvestment opportunities.",
       "hue": "#9B7EB0",
-      "icon": "🔁",
+      "icon": "\ud83d\udd01",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
@@ -4752,7 +4749,7 @@
       "description": "An independent channel for investor grievances.",
       "mechanism": "Disputes are mediated and escalated with binding timelines, reducing arbitrary treatment.",
       "hue": "#9B7EB0",
-      "icon": "⚖️",
+      "icon": "\u2696\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
@@ -4766,7 +4763,7 @@
       "description": "A time-bound programme that strengthens a cluster's firms and linkages.",
       "mechanism": "Diagnostics, joint projects and mentoring run for a fixed period with measurable targets.",
       "hue": "#7BA388",
-      "icon": "🚀",
+      "icon": "\ud83d\ude80",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -4780,7 +4777,7 @@
       "description": "Shared equipment and services that no single firm can afford.",
       "mechanism": "Members book machines, labs and services at cost, raising quality across the cluster.",
       "hue": "#7BA388",
-      "icon": "🛠️",
+      "icon": "\ud83d\udee0\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -4794,7 +4791,7 @@
       "description": "A dedicated fund financing shared cluster projects.",
       "mechanism": "Pooled public and member contributions finance facilities, skills and market projects.",
       "hue": "#7BA388",
-      "icon": "🪙",
+      "icon": "\ud83e\ude99",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4808,7 +4805,7 @@
       "description": "A joint brand and promotion effort for the cluster.",
       "mechanism": "Members market under one identity at fairs, in catalogues and through shared channels.",
       "hue": "#7BA388",
-      "icon": "📢",
+      "icon": "\ud83d\udce2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -4822,7 +4819,7 @@
       "description": "Firms exchange waste, heat, water and by-products.",
       "mechanism": "A broker matches streams between plants, turning disposal costs into inputs.",
       "hue": "#7BA388",
-      "icon": "♻️",
+      "icon": "\u267b\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -4836,7 +4833,7 @@
       "description": "Training tuned to the cluster's occupations.",
       "mechanism": "Employers and trainers co-design courses and share instructors and equipment.",
       "hue": "#7BA388",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -4850,7 +4847,7 @@
       "description": "Links lead firms with local suppliers as a group.",
       "mechanism": "Structured upgrading and shared standards raise the whole supplier tier together.",
       "hue": "#7BA388",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -4864,7 +4861,7 @@
       "description": "Monitors the cluster's firms, performance and bottlenecks.",
       "mechanism": "Regular data collection and analysis informs joint action and policy.",
       "hue": "#7BA388",
-      "icon": "🔭",
+      "icon": "\ud83d\udd2d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -4878,7 +4875,7 @@
       "description": "Competitive public funding for research projects.",
       "mechanism": "Grants are awarded by peer review against national priorities.",
       "hue": "#4E7A8C",
-      "icon": "💰",
+      "icon": "\ud83d\udcb0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4892,7 +4889,7 @@
       "description": "Project-based grants open to all eligible researchers.",
       "mechanism": "Calls, peer review and contracts allocate funds to the best proposals.",
       "hue": "#4E7A8C",
-      "icon": "📝",
+      "icon": "\ud83d\udcdd",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4906,7 +4903,7 @@
       "description": "A capital fund whose returns finance research permanently.",
       "mechanism": "The principal is preserved; income funds chairs, grants and infrastructure.",
       "hue": "#4E7A8C",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4920,7 +4917,7 @@
       "description": "A publicly funded laboratory serving public and private users.",
       "mechanism": "It provides large-scale equipment and expertise beyond any single institution.",
       "hue": "#4E7A8C",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -4934,7 +4931,7 @@
       "description": "A firm that performs research under contract.",
       "mechanism": "Companies outsource studies and trials to specialised providers.",
       "hue": "#4E7A8C",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -4948,7 +4945,7 @@
       "description": "Small grants to move a research result toward a product.",
       "mechanism": "Funds cover prototypes, testing and market validation at the riskiest stage.",
       "hue": "#4E7A8C",
-      "icon": "💡",
+      "icon": "\ud83d\udca1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -4962,7 +4959,7 @@
       "description": "Shared facilities to build and test physical prototypes.",
       "mechanism": "Designers and firms use machines and technicians without owning them.",
       "hue": "#4E7A8C",
-      "icon": "⚙️",
+      "icon": "\u2699\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -4976,7 +4973,7 @@
       "description": "A controlled environment for testing new products and processes.",
       "mechanism": "Realistic conditions and instrumentation let firms validate before market launch.",
       "hue": "#4E7A8C",
-      "icon": "🧫",
+      "icon": "\ud83e\uddeb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -4990,7 +4987,7 @@
       "description": "A user-centred test environment in a real setting.",
       "mechanism": "Innovations are co-designed and tested with users in their everyday context.",
       "hue": "#4E7A8C",
-      "icon": "🏘️",
+      "icon": "\ud83c\udfd8\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5004,7 +5001,7 @@
       "description": "A small-scale production line for validating a process.",
       "mechanism": "Firms test manufacturability and yields before committing to full plants.",
       "hue": "#4E7A8C",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5018,7 +5015,7 @@
       "description": "A full-scale plant proving a technology commercially.",
       "mechanism": "It resolves scale-up risk and provides reference costs for investors.",
       "hue": "#4E7A8C",
-      "icon": "🏗️",
+      "icon": "\ud83c\udfd7\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5032,7 +5029,7 @@
       "description": "Finances the gap between lab and market readiness.",
       "mechanism": "Milestone-based grants move technologies through readiness levels.",
       "hue": "#4E7A8C",
-      "icon": "📶",
+      "icon": "\ud83d\udcf6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5046,7 +5043,7 @@
       "description": "A voucher a firm spends on research services.",
       "mechanism": "Small firms buy expertise from universities and labs without procurement burden.",
       "hue": "#4E7A8C",
-      "icon": "🎫",
+      "icon": "\ud83c\udfab",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/research-voucher.md",
@@ -5060,7 +5057,7 @@
       "description": "A site co-locating universities, labs and technology firms.",
       "mechanism": "Shared infrastructure and proximity generate collaboration and spin-offs.",
       "hue": "#4E7A8C",
-      "icon": "🛰️",
+      "icon": "\ud83d\udef0\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5074,7 +5071,7 @@
       "description": "A doctorate conducted jointly with a company.",
       "mechanism": "The student works on a firm problem with academic supervision.",
       "hue": "#6B8CAA",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5088,7 +5085,7 @@
       "description": "Stipends for doctoral study in priority fields.",
       "mechanism": "Competitive scholarships cover living costs and research expenses.",
       "hue": "#6B8CAA",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/doctoral-scholarship-program.md",
@@ -5102,7 +5099,7 @@
       "description": "Funded postdoctoral positions in labs and firms.",
       "mechanism": "Fellowships support early-career researchers for fixed terms.",
       "hue": "#6B8CAA",
-      "icon": "🧑‍🔬",
+      "icon": "\ud83e\uddd1\u200d\ud83d\udd2c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/postdoctoral-fellowship.md",
@@ -5116,7 +5113,7 @@
       "description": "Endowed or funded chairs attracting leading researchers.",
       "mechanism": "Chairs bring senior researchers and their teams to institutions.",
       "hue": "#6B8CAA",
-      "icon": "👑",
+      "icon": "\ud83d\udc51",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/research-chair.md",
@@ -5130,7 +5127,7 @@
       "description": "A researcher placed in a firm for a defined project.",
       "mechanism": "The fellowship pays salary and research costs while the firm hosts the work.",
       "hue": "#6B8CAA",
-      "icon": "🧑‍🏭",
+      "icon": "\ud83e\uddd1\u200d\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5144,7 +5141,7 @@
       "description": "Temporary placement of researchers in another organisation.",
       "mechanism": "Secondments move staff between firms and labs, then back, with costs shared.",
       "hue": "#6B8CAA",
-      "icon": "🔀",
+      "icon": "\ud83d\udd00",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/researcher-secondment.md",
@@ -5154,16 +5151,16 @@
     },
     {
       "id": 139,
-      "name": "Joint University–Industry Appointment",
+      "name": "Joint University\u2013Industry Appointment",
       "description": "A single academic post split between a university and a firm.",
       "mechanism": "The appointee holds dual responsibilities, teaching and researching in both.",
       "hue": "#6B8CAA",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
       "noteTitle": "Skills and Placements",
-      "section": "Joint University–Industry Appointment",
+      "section": "Joint University\u2013Industry Appointment",
       "regime": "public"
     },
     {
@@ -5172,7 +5169,7 @@
       "description": "A university researcher spends a period working in a firm.",
       "mechanism": "The sabbatical keeps the academic post while the researcher works on applied problems.",
       "hue": "#6B8CAA",
-      "icon": "🏢",
+      "icon": "\ud83c\udfe2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5186,7 +5183,7 @@
       "description": "A firm researcher spends a period in a university or lab.",
       "mechanism": "The placement refreshes scientific skills and builds lasting links.",
       "hue": "#6B8CAA",
-      "icon": "🏫",
+      "icon": "\ud83c\udfeb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5200,7 +5197,7 @@
       "description": "A graduate embedded in a firm on a strategic project with academic support.",
       "mechanism": "A three-way contract funds the associate, the firm and the university supervisor.",
       "hue": "#6B8CAA",
-      "icon": "🌉",
+      "icon": "\ud83c\udf09",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5214,7 +5211,7 @@
       "description": "A researcher works inside a public or private organisation.",
       "mechanism": "The researcher is co-located with decision-makers to transfer methods and evidence.",
       "hue": "#6B8CAA",
-      "icon": "🪑",
+      "icon": "\ud83e\ude91",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/embedded-researcher-scheme.md",
@@ -5228,7 +5225,7 @@
       "description": "Short stays by external researchers in a host institution.",
       "mechanism": "Hosts provide access and facilities for defined periods.",
       "hue": "#6B8CAA",
-      "icon": "🚪",
+      "icon": "\ud83d\udeaa",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5242,7 +5239,7 @@
       "description": "A standing network that brokers exchanges between organisations.",
       "mechanism": "Members advertise positions and placements and share mobility funding.",
       "hue": "#6B8CAA",
-      "icon": "🕸️",
+      "icon": "\ud83d\udd78\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5256,7 +5253,7 @@
       "description": "Supports researchers to move abroad and return.",
       "mechanism": "Outbound and return grants keep international links without permanent loss.",
       "hue": "#6B8CAA",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5270,7 +5267,7 @@
       "description": "Incentives for expatriate researchers to return.",
       "mechanism": "Start-up grants, posts and relocation support bring back experienced researchers.",
       "hue": "#6B8CAA",
-      "icon": "🏠",
+      "icon": "\ud83c\udfe0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5284,7 +5281,7 @@
       "description": "A senior practitioner spends time in a university or lab.",
       "mechanism": "The residency brings applied problems and experience into research.",
       "hue": "#6B8CAA",
-      "icon": "💼",
+      "icon": "\ud83d\udcbc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5298,7 +5295,7 @@
       "description": "An academic spends time building a venture.",
       "mechanism": "The residency provides time, mentoring and access to finance and facilities.",
       "hue": "#6B8CAA",
-      "icon": "🚀",
+      "icon": "\ud83d\ude80",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5312,7 +5309,7 @@
       "description": "Training placements in technology transfer offices.",
       "mechanism": "Fellows learn licensing and spin-off practice by working in a TTO.",
       "hue": "#6B8CAA",
-      "icon": "📤",
+      "icon": "\ud83d\udce4",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/technology-transfer-fellowship.md",
@@ -5326,7 +5323,7 @@
       "description": "A long-term consortium of firms, universities and agencies.",
       "mechanism": "Shared funding and governance sustain research on an industry problem.",
       "hue": "#6B8CAA",
-      "icon": "🧭",
+      "icon": "\ud83e\udded",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5340,7 +5337,7 @@
       "description": "A cohort-based doctorate with industrial partners.",
       "mechanism": "Students combine coursework and company projects in a structured programme.",
       "hue": "#6B8CAA",
-      "icon": "🧑‍🎓",
+      "icon": "\ud83e\uddd1\u200d\ud83c\udf93",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/industry-doctoral-training-centre.md",
@@ -5354,7 +5351,7 @@
       "description": "A supervised placement for graduates in a firm.",
       "mechanism": "Short placements give firms access to talent and graduates to experience.",
       "hue": "#6B8CAA",
-      "icon": "🧳",
+      "icon": "\ud83e\uddf3",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5368,7 +5365,7 @@
       "description": "Structured work-based training with certification.",
       "mechanism": "Employers and training providers share the programme; apprentices earn while learning.",
       "hue": "#C47D8A",
-      "icon": "🔧",
+      "icon": "\ud83d\udd27",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5382,7 +5379,7 @@
       "description": "A common ladder of recognised skill levels.",
       "mechanism": "Qualifications are described by learning outcomes and linked across education and work.",
       "hue": "#C47D8A",
-      "icon": "🪜",
+      "icon": "\ud83e\ude9c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5396,7 +5393,7 @@
       "description": "A payroll levy that funds training.",
       "mechanism": "Firms pay a small percentage and reclaim grants for approved training.",
       "hue": "#C47D8A",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5410,7 +5407,7 @@
       "description": "Teachers and industry experts swap roles temporarily.",
       "mechanism": "Instructors update practice in firms; practitioners teach in training institutions.",
       "hue": "#C47D8A",
-      "icon": "🔄",
+      "icon": "\ud83d\udd04",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5424,7 +5421,7 @@
       "description": "Tracks demand, supply and wages by occupation.",
       "mechanism": "Surveys and administrative data are published to guide training and careers.",
       "hue": "#C47D8A",
-      "icon": "📉",
+      "icon": "\ud83d\udcc9",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5438,7 +5435,7 @@
       "description": "A voucher an individual or firm spends on training.",
       "mechanism": "Public funding follows the learner to an accredited provider.",
       "hue": "#C47D8A",
-      "icon": "🎟️",
+      "icon": "\ud83c\udf9f\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5452,7 +5449,7 @@
       "description": "Shared space, services and mentoring for start-ups.",
       "mechanism": "Early firms get cheap space, advice and access to networks.",
       "hue": "#C9956C",
-      "icon": "🐣",
+      "icon": "\ud83d\udc23",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -5466,7 +5463,7 @@
       "description": "A fixed-term programme with seed funding and mentoring.",
       "mechanism": "Cohorts receive capital, training and investor access in exchange for equity.",
       "hue": "#C9956C",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/startup-accelerator.md",
@@ -5480,7 +5477,7 @@
       "description": "Public co-funding of firm innovation projects.",
       "mechanism": "Firms contribute part of the cost; the grant matches the rest against milestones.",
       "hue": "#C9956C",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5494,7 +5491,7 @@
       "description": "A small grant for external expertise.",
       "mechanism": "Firms buy research or design services from accredited providers.",
       "hue": "#C9956C",
-      "icon": "🎫",
+      "icon": "\ud83c\udfab",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5508,7 +5505,7 @@
       "description": "A tax credit on qualifying research spending.",
       "mechanism": "Firms deduct a share of research costs from tax, rewarding sustained investment.",
       "hue": "#C9956C",
-      "icon": "🧾",
+      "icon": "\ud83e\uddfe",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5522,7 +5519,7 @@
       "description": "Time-limited supervised testing of new business models.",
       "mechanism": "Firms operate under relaxed rules with safeguards and close supervision.",
       "hue": "#C9956C",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/regulation/regulatory-sandbox.md",
@@ -5536,7 +5533,7 @@
       "description": "A result-based award for a defined target.",
       "mechanism": "Competitors race for a prize paid only on achieving the specification.",
       "hue": "#C9956C",
-      "icon": "🏆",
+      "icon": "\ud83c\udfc6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5550,7 +5547,7 @@
       "description": "Advisers help firms adopt better management practice.",
       "mechanism": "Trained advisers diagnose and coach firms on operations, finance and quality.",
       "hue": "#C9956C",
-      "icon": "🧑‍💼",
+      "icon": "\ud83e\uddd1\u200d\ud83d\udcbc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -5564,7 +5561,7 @@
       "description": "A voucher for professional services.",
       "mechanism": "Firms purchase accounting, marketing or quality advice from approved providers.",
       "hue": "#C9956C",
-      "icon": "🧮",
+      "icon": "\ud83e\uddee",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5578,7 +5575,7 @@
       "description": "Experienced entrepreneurs guide younger firms.",
       "mechanism": "Structured mentoring pairs founders with mentors over a fixed period.",
       "hue": "#C9956C",
-      "icon": "🧑‍🏫",
+      "icon": "\ud83e\uddd1\u200d\ud83c\udfeb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -5592,7 +5589,7 @@
       "description": "A brokered platform matching problems with solvers.",
       "mechanism": "Firms post challenges; researchers and suppliers propose solutions.",
       "hue": "#C9956C",
-      "icon": "💬",
+      "icon": "\ud83d\udcac",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5606,7 +5603,7 @@
       "description": "Accredits labs, certifiers and inspectors.",
       "mechanism": "Independent assessment certifies competence, making test results and certificates credible.",
       "hue": "#5C8A72",
-      "icon": "✔️",
+      "icon": "\u2714\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5620,7 +5617,7 @@
       "description": "Certifies products and management systems to standards.",
       "mechanism": "Audits and certificates give buyers confidence in quality and safety.",
       "hue": "#5C8A72",
-      "icon": "📋",
+      "icon": "\ud83d\udccb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5634,7 +5631,7 @@
       "description": "Calibrates instruments against national standards.",
       "mechanism": "Traceable calibration underpins reliable measurement across industry.",
       "hue": "#5C8A72",
-      "icon": "📏",
+      "icon": "\ud83d\udccf",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5648,7 +5645,7 @@
       "description": "A mark showing a product meets a standard.",
       "mechanism": "Testing and factory inspection license the mark, signalling compliance to buyers.",
       "hue": "#5C8A72",
-      "icon": "🏷️",
+      "icon": "\ud83c\udff7\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5662,7 +5659,7 @@
       "description": "Funds the writing of national standards.",
       "mechanism": "Technical committees draft standards in priority areas with industry participation.",
       "hue": "#5C8A72",
-      "icon": "📘",
+      "icon": "\ud83d\udcd8",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5676,7 +5673,7 @@
       "description": "A prize for excellence in quality management.",
       "mechanism": "Assessors benchmark firms and publicise winners as models.",
       "hue": "#5C8A72",
-      "icon": "🥇",
+      "icon": "\ud83e\udd47",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -5690,7 +5687,7 @@
       "description": "Registers and administers patents, trademarks and designs.",
       "mechanism": "Examination and registration secure rights and publish knowledge.",
       "hue": "#5C8A72",
-      "icon": "©️",
+      "icon": "\u00a9\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5704,7 +5701,7 @@
       "description": "Provides patent search and analysis to firms.",
       "mechanism": "Experts mine patent databases for technology and freedom-to-operate intelligence.",
       "hue": "#5C8A72",
-      "icon": "🔎",
+      "icon": "\ud83d\udd0e",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -5718,7 +5715,7 @@
       "description": "An independent regulator for one infrastructure sector.",
       "mechanism": "It sets tariffs, service standards and licences under a statutory mandate.",
       "hue": "#6E6A8A",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/regulation/sectoral-regulatory-agency.md",
@@ -5732,7 +5729,7 @@
       "description": "Enforces fair-market and product-safety rules.",
       "mechanism": "It investigates complaints, tests products and sanctions violations.",
       "hue": "#6E6A8A",
-      "icon": "🛒",
+      "icon": "\ud83d\uded2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/consumer-protection-agency.md",
@@ -5746,7 +5743,7 @@
       "description": "A small team that drives priority government programmes.",
       "mechanism": "It tracks milestones, unblocks issues and reports to the centre.",
       "hue": "#6E6A8A",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/system/delivery-unit.md",
@@ -5760,7 +5757,7 @@
       "description": "A structured appraisal of proposed regulation.",
       "mechanism": "Analysts assess costs, benefits and alternatives before rules are adopted.",
       "hue": "#6E6A8A",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/evaluation/monitoring-and-evaluation.md",
@@ -5774,7 +5771,7 @@
       "description": "Public land assembled, serviced and released for development.",
       "mechanism": "The bank acquires, plans and leases sites with infrastructure in place.",
       "hue": "#6E6A8A",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5788,7 +5785,7 @@
       "description": "Long-term contracts transferring infrastructure operation to private partners.",
       "mechanism": "Competitive tenders allocate construction and operation against service standards.",
       "hue": "#6E6A8A",
-      "icon": "🛤️",
+      "icon": "\ud83d\udee4\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5802,7 +5799,7 @@
       "description": "Manages and divests state-owned assets.",
       "mechanism": "It restructures, sells or repurposes assets to raise value and reduce losses.",
       "hue": "#6E6A8A",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/public-asset-management-company.md",
@@ -5816,7 +5813,7 @@
       "description": "A specialised court for commercial disputes.",
       "mechanism": "Judges with commercial expertise hear cases under accelerated procedures.",
       "hue": "#6E6A8A",
-      "icon": "⚖️",
+      "icon": "\u2696\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -5830,7 +5827,7 @@
       "description": "Arbitration and mediation for business disputes.",
       "mechanism": "Parties resolve disputes privately under agreed rules and enforceable awards.",
       "hue": "#6E6A8A",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -5844,7 +5841,7 @@
       "description": "A trusted digital identity for people and firms.",
       "mechanism": "Verified credentials enable online services, payments and contracts.",
       "hue": "#6E6A8A",
-      "icon": "🪪",
+      "icon": "\ud83e\udeaa",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5858,7 +5855,7 @@
       "description": "Public data published in reusable form.",
       "mechanism": "Agencies release datasets with licences and APIs for firms and researchers.",
       "hue": "#6E6A8A",
-      "icon": "🗃️",
+      "icon": "\ud83d\uddc3\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5872,7 +5869,7 @@
       "description": "Formal contracts between farmers and buyers.",
       "mechanism": "The buyer supplies inputs and standards; the farmer delivers agreed volumes at agreed prices.",
       "hue": "#7C8B3A",
-      "icon": "🌾",
+      "icon": "\ud83c\udf3e",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/agricultural-instruments.md",
@@ -5886,7 +5883,7 @@
       "description": "A dedicated zone for processing agricultural output.",
       "mechanism": "Shared utilities, cold storage and logistics colocate processors near production.",
       "hue": "#7C8B3A",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5900,7 +5897,7 @@
       "description": "Refrigerated storage and transport infrastructure.",
       "mechanism": "Temperature-controlled links reduce spoilage between farm, processor and market.",
       "hue": "#7C8B3A",
-      "icon": "❄️",
+      "icon": "\u2744\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5914,7 +5911,7 @@
       "description": "Receipts for stored commodities usable as collateral.",
       "mechanism": "Licensed warehouses issue receipts that banks accept for credit.",
       "hue": "#7C8B3A",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -5928,7 +5925,7 @@
       "description": "Shared power, water and gas infrastructure for industrial sites.",
       "mechanism": "A corridor delivers utilities at scale to clustered plants.",
       "hue": "#8A6E4B",
-      "icon": "🔌",
+      "icon": "\ud83d\udd0c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5942,7 +5939,7 @@
       "description": "A dedicated generation or supply arrangement for industry.",
       "mechanism": "Captive or priority supply insulates firms from grid shortages.",
       "hue": "#8A6E4B",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5956,7 +5953,7 @@
       "description": "An inland terminal linked to a seaport.",
       "mechanism": "Customs clearance and container handling move inland, cutting logistics costs.",
       "hue": "#8A6E4B",
-      "icon": "🚛",
+      "icon": "\ud83d\ude9b",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -5970,7 +5967,7 @@
       "description": "Industrial engineers diagnose and redesign plant processes.",
       "mechanism": "They balance lines, set work standards, lay out equipment and measure process capability with firm staff.",
       "hue": "#A0522D",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -5984,7 +5981,7 @@
       "description": "Shared capability in dies, molds, machining and metal treatment.",
       "mechanism": "The centre designs and produces tooling and runs precision processes that firms cannot afford alone.",
       "hue": "#A0522D",
-      "icon": "🔩",
+      "icon": "\ud83d\udd29",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -5998,7 +5995,7 @@
       "description": "Builds machine-level reliability across a plant.",
       "mechanism": "Operators take autonomous maintenance, planners schedule upkeep and overall equipment effectiveness is tracked.",
       "hue": "#A0522D",
-      "icon": "🛠️",
+      "icon": "\ud83d\udee0\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6012,7 +6009,7 @@
       "description": "Moves firms from inspection to process control.",
       "mechanism": "Advisers install quality management systems, statistical process control and Six Sigma methods and prepare certification.",
       "hue": "#A0522D",
-      "icon": "📐",
+      "icon": "\ud83d\udcd0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6026,7 +6023,7 @@
       "description": "Helps firms understand and adapt imported technology.",
       "mechanism": "Engineers teardown, benchmark and reverse-engineer equipment and products together with the firm.",
       "hue": "#A0522D",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6040,7 +6037,7 @@
       "description": "Diffuses the full lean production system.",
       "mechanism": "Coaches apply flow, pull, standard work, just-in-time and jidoka on the shop floor.",
       "hue": "#A0522D",
-      "icon": "📉",
+      "icon": "\ud83d\udcc9",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6054,7 +6051,7 @@
       "description": "Links suppliers to buyers' production schedules.",
       "mechanism": "Shared forecasts, vendor scheduling and just-in-time delivery are installed between firms.",
       "hue": "#A0522D",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -6068,7 +6065,7 @@
       "description": "Reduces material and energy waste at process level.",
       "mechanism": "Audits identify losses and the centre implements prevention measures with firms.",
       "hue": "#A0522D",
-      "icon": "♻️",
+      "icon": "\u267b\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6082,7 +6079,7 @@
       "description": "Audits and retrofits industrial energy use.",
       "mechanism": "Auditors measure consumption, prioritise savings and co-finance process retrofits.",
       "hue": "#A0522D",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/evaluation/monitoring-and-evaluation.md",
@@ -6096,7 +6093,7 @@
       "description": "Brings practical engineering help to plants.",
       "mechanism": "Contract engineers and retired specialists diagnose problems on site and transfer the fix to firm staff.",
       "hue": "#A0522D",
-      "icon": "🧑‍🔧",
+      "icon": "\ud83e\uddd1\u200d\ud83d\udd27",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6110,7 +6107,7 @@
       "description": "Keeps SME equipment accurate and running.",
       "mechanism": "Shared technicians perform preventive maintenance and calibration on a service contract.",
       "hue": "#A0522D",
-      "icon": "🔧",
+      "icon": "\ud83d\udd27",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6124,7 +6121,7 @@
       "description": "Qualifies local suppliers against lead-firm standards.",
       "mechanism": "Audits assess capability and certified suppliers enter buyer-approved lists.",
       "hue": "#A0522D",
-      "icon": "✅",
+      "icon": "\u2705",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6138,7 +6135,7 @@
       "description": "Solves process problems for one industry.",
       "mechanism": "Sector specialists run labs and pilot equipment for firms in that value chain.",
       "hue": "#A0522D",
-      "icon": "🧰",
+      "icon": "\ud83e\uddf0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6152,7 +6149,7 @@
       "description": "Applied research and analysis for public policy.",
       "mechanism": "Researchers produce evidence, evaluations and options for government decisions.",
       "hue": "#6E6A8A",
-      "icon": "📚",
+      "icon": "\ud83d\udcda",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/policy-research-institute.md",
@@ -6162,15 +6159,15 @@
     },
     {
       "id": 211,
-      "name": "Joint Public–Industry Policy Institute",
+      "name": "Joint Public\u2013Industry Policy Institute",
       "description": "A research body co-governed by government and industry.",
       "mechanism": "Both sides fund and steer a shared agenda of applied policy research.",
       "hue": "#6E6A8A",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/joint-public-industry-policy-institute.md",
-      "noteTitle": "Joint Public–Industry Policy Institute",
+      "noteTitle": "Joint Public\u2013Industry Policy Institute",
       "section": "",
       "regime": "public-private"
     },
@@ -6180,7 +6177,7 @@
       "description": "Sector research plus organised industry advocacy.",
       "mechanism": "The institute studies industry needs and represents them in policy debate.",
       "hue": "#6E6A8A",
-      "icon": "📣",
+      "icon": "\ud83d\udce3",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/industry-policy-and-advocacy-institute.md",
@@ -6194,7 +6191,7 @@
       "description": "Long-term loans for infrastructure, industry and strategic sectors.",
       "mechanism": "A state development bank lends patiently, de-risking capital-intensive projects.",
       "hue": "#B8860B",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -6208,7 +6205,7 @@
       "description": "Financing tied to a specific industrial or infrastructure project.",
       "mechanism": "Lenders rely on the project's cash flows and assets for repayment, enabling large projects.",
       "hue": "#B8860B",
-      "icon": "🏗️",
+      "icon": "\ud83c\udfd7\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -6222,7 +6219,7 @@
       "description": "Wholesale lending to commercial banks for on-lending to SMEs and targeted sectors.",
       "mechanism": "A development bank provides cheap lines with monitoring requirements, expanding credit where markets fail.",
       "hue": "#B8860B",
-      "icon": "🔁",
+      "icon": "\ud83d\udd01",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -6236,7 +6233,7 @@
       "description": "Joint public and private early-stage capital vehicle.",
       "mechanism": "State capital matches private investors and shares risk, crowding in venture capital.",
       "hue": "#B8860B",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6250,7 +6247,7 @@
       "description": "A concessional loan with low interest or conditional forgiveness.",
       "mechanism": "The state subsidises the cost of capital to de-risk technological experimentation.",
       "hue": "#B8860B",
-      "icon": "💧",
+      "icon": "\ud83d\udca7",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -6264,7 +6261,7 @@
       "description": "State-owned equity in strategic national firms.",
       "mechanism": "The state takes stakes to promote scale, control and stability of national champions.",
       "hue": "#B8860B",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6278,7 +6275,7 @@
       "description": "A mission-oriented capital pool for long-term structural programmes.",
       "mechanism": "A dedicated fund finances multi-decade industrial and technological upgrading.",
       "hue": "#B8860B",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6292,7 +6289,7 @@
       "description": "Loans of ten to thirty years to heavy and frontier industries.",
       "mechanism": "Universal banks provide patient capital where capital markets are underdeveloped.",
       "hue": "#B8860B",
-      "icon": "⏳",
+      "icon": "\u23f3",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6306,7 +6303,7 @@
       "description": "Channels household savings into long-term industrial investment.",
       "mechanism": "Savings institutions and regional banks convert dispersed deposits into patient capital.",
       "hue": "#B8860B",
-      "icon": "💰",
+      "icon": "\ud83d\udcb0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6320,7 +6317,7 @@
       "description": "A government-backed fund investing through venture and private-equity sub-funds.",
       "mechanism": "It allocates capital indirectly to funds, spreading risk and steering national priorities.",
       "hue": "#B8860B",
-      "icon": "🪆",
+      "icon": "\ud83e\ude86",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6334,7 +6331,7 @@
       "description": "A local government industrial fund matched with private capital.",
       "mechanism": "Local funds build ecosystems and clusters by co-investing with private managers.",
       "hue": "#B8860B",
-      "icon": "🏙️",
+      "icon": "\ud83c\udfd9\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6348,7 +6345,7 @@
       "description": "A fund-of-funds dedicated to one critical sector.",
       "mechanism": "Capital is concentrated in mission-critical sectors such as semiconductors or biomedicine.",
       "hue": "#B8860B",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6362,7 +6359,7 @@
       "description": "State sets priorities, anchors capital and requires private co-investment.",
       "mechanism": "Profits are reinvested, linking finance directly to industrial policy.",
       "hue": "#B8860B",
-      "icon": "🧭",
+      "icon": "\ud83e\udded",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6372,16 +6369,16 @@
     },
     {
       "id": 226,
-      "name": "Public–Private Co-Investment Fund",
+      "name": "Public\u2013Private Co-Investment Fund",
       "description": "State capital matches private venture and private-equity funds within policy boundaries.",
       "mechanism": "Private managers allocate capital while the state aligns incentives with development goals.",
       "hue": "#B8860B",
-      "icon": "🧩",
+      "icon": "\ud83e\udde9",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
       "noteTitle": "Innovation Funding",
-      "section": "Public–Private Co-Investment Fund",
+      "section": "Public\u2013Private Co-Investment Fund",
       "regime": "public-private"
     },
     {
@@ -6390,7 +6387,7 @@
       "description": "A regional fund-of-funds seeding sub-funds inside one industrial cluster.",
       "mechanism": "It finances design, equipment, packaging and materials firms as an ecosystem.",
       "hue": "#B8860B",
-      "icon": "🌱",
+      "icon": "\ud83c\udf31",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6404,7 +6401,7 @@
       "description": "Bank-centred financial groups linking manufacturers, suppliers and traders.",
       "mechanism": "Cross-holdings and policy banks stabilise long-term industrial planning.",
       "hue": "#B8860B",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6418,7 +6415,7 @@
       "description": "Loans to foreign buyers purchasing domestic capital goods.",
       "mechanism": "An export bank finances the buyer so domestic manufacturers win the order.",
       "hue": "#C9956C",
-      "icon": "🚢",
+      "icon": "\ud83d\udea2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
@@ -6432,7 +6429,7 @@
       "description": "Direct financial support to targeted industries.",
       "mechanism": "Subsidies encourage entry, scale and capability accumulation in priority sectors.",
       "hue": "#C9956C",
-      "icon": "💵",
+      "icon": "\ud83d\udcb5",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6446,7 +6443,7 @@
       "description": "Faster write-off of capital equipment.",
       "mechanism": "Tax rules let firms replace machinery sooner, modernising production capital.",
       "hue": "#C9956C",
-      "icon": "📉",
+      "icon": "\ud83d\udcc9",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6460,7 +6457,7 @@
       "description": "Payments tied to incremental output rather than investment promises.",
       "mechanism": "Firms receive rewards only when verified production rises, linking support to results.",
       "hue": "#C9956C",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
@@ -6474,7 +6471,7 @@
       "description": "Refund of duties on imported inputs used in exports.",
       "mechanism": "Exporters recover border taxes, lowering the cost of competing abroad.",
       "hue": "#C9956C",
-      "icon": "🧾",
+      "icon": "\ud83e\uddfe",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/export-finance.md",
@@ -6488,7 +6485,7 @@
       "description": "A share of public contracts reserved for qualifying domestic firms.",
       "mechanism": "Procurement rules guarantee a market for targeted suppliers.",
       "hue": "#C9956C",
-      "icon": "📋",
+      "icon": "\ud83d\udccb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/system/set-aside-program.md",
@@ -6502,7 +6499,7 @@
       "description": "Financing for industrial parks, zones and shared infrastructure.",
       "mechanism": "Dedicated capital lowers fixed costs and raises productivity inside the cluster.",
       "hue": "#7BA388",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6516,7 +6513,7 @@
       "description": "Lending to interconnected firms across a value chain.",
       "mechanism": "Banks finance suppliers, machine-tool makers and logistics together, upgrading the chain as a whole.",
       "hue": "#7BA388",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -6530,7 +6527,7 @@
       "description": "Redundancy and risk planning across supply chains.",
       "mechanism": "Firms map critical dependencies, qualify alternatives and hold strategic buffers.",
       "hue": "#7BA388",
-      "icon": "🛡️",
+      "icon": "\ud83d\udee1\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6544,7 +6541,7 @@
       "description": "A buyer widens its supplier base to include new firms.",
       "mechanism": "Lead firms mentor and qualify additional suppliers, reducing concentration.",
       "hue": "#7BA388",
-      "icon": "🧺",
+      "icon": "\ud83e\uddfa",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6558,7 +6555,7 @@
       "description": "Better inventory control across the chain.",
       "mechanism": "Shared demand data and replenishment rules reduce working capital and shortages.",
       "hue": "#7BA388",
-      "icon": "📦",
+      "icon": "\ud83d\udce6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6572,7 +6569,7 @@
       "description": "A formal agreement among cluster actors on shared goals.",
       "mechanism": "Members sign a charter or memorandum defining roles, contributions and governance.",
       "hue": "#7BA388",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -6586,7 +6583,7 @@
       "description": "A standing group focused on one cluster problem.",
       "mechanism": "Firms, agencies and researchers meet around a defined technical or market theme.",
       "hue": "#7BA388",
-      "icon": "💬",
+      "icon": "\ud83d\udcac",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-instruments.md",
@@ -6600,7 +6597,7 @@
       "description": "A counterfactual estimate of what private capital would have done.",
       "mechanism": "Analysts test whether public support changed behaviour before committing funds.",
       "hue": "#6E6A8A",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6614,7 +6611,7 @@
       "description": "A unit-cost measure of public support relative to results.",
       "mechanism": "Programmes report cost per verified outcome, making support comparable.",
       "hue": "#6E6A8A",
-      "icon": "📐",
+      "icon": "\ud83d\udcd0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/evaluation/monitoring-and-evaluation.md",
@@ -6628,7 +6625,7 @@
       "description": "Disclosure of who actually receives public support.",
       "mechanism": "Beneficiary data are published by size, sector and location to expose capture.",
       "hue": "#6E6A8A",
-      "icon": "🔍",
+      "icon": "\ud83d\udd0d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -6642,7 +6639,7 @@
       "description": "Automatic expiry of support unless renewed.",
       "mechanism": "A fixed end date forces periodic review and prevents permanent subsidies.",
       "hue": "#6E6A8A",
-      "icon": "⏳",
+      "icon": "\u23f3",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/zones-and-infrastructure.md",
@@ -6656,7 +6653,7 @@
       "description": "Published challenges with rewards for solutions.",
       "mechanism": "Societies and agencies pose a precise question and award the best answer.",
       "hue": "#4E7A8C",
-      "icon": "🏅",
+      "icon": "\ud83c\udfc5",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6670,7 +6667,7 @@
       "description": "Missions that identify and bring back useful technologies.",
       "mechanism": "Scouts visit leading firms and labs, then report and broker adoption.",
       "hue": "#4E7A8C",
-      "icon": "🔭",
+      "icon": "\ud83d\udd2d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6684,7 +6681,7 @@
       "description": "Structured exercises exploring alternative futures.",
       "mechanism": "Participants build explicit probability ranges and corresponding strategy options.",
       "hue": "#4E7A8C",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -6698,7 +6695,7 @@
       "description": "A physical or organisational node where innovators meet.",
       "mechanism": "The hub co-locates firms, researchers and services around a theme.",
       "hue": "#4E7A8C",
-      "icon": "💡",
+      "icon": "\ud83d\udca1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6712,7 +6709,7 @@
       "description": "A coordinated set of supports for new ventures.",
       "mechanism": "Incubation, capital, talent and markets are aligned around startup formation.",
       "hue": "#4E7A8C",
-      "icon": "🌱",
+      "icon": "\ud83c\udf31",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/skills-and-placements.md",
@@ -6726,7 +6723,7 @@
       "description": "Conducts applied research for firms and public missions.",
       "mechanism": "Institutes run contract research and shared laboratories that firms cannot build alone.",
       "hue": "#4E7A8C",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6740,7 +6737,7 @@
       "description": "A not-for-profit applied research body serving industry.",
       "mechanism": "It bridges research and market with shared facilities, standards and engineers.",
       "hue": "#4E7A8C",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6754,7 +6751,7 @@
       "description": "The state body that funds and steers innovation.",
       "mechanism": "It runs grants, tax incentives, incubators and collaboration programmes under one mandate.",
       "hue": "#4E7A8C",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6768,7 +6765,7 @@
       "description": "A dedicated agency for small and medium enterprise upgrading.",
       "mechanism": "It bundles finance, advisory, training and market access for SMEs.",
       "hue": "#4E7A8C",
-      "icon": "🏢",
+      "icon": "\ud83c\udfe2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/sme-development-agency.md",
@@ -6782,7 +6779,7 @@
       "description": "Helps research results reach the market.",
       "mechanism": "It funds commercialization, brokers licensing and supports spin-offs.",
       "hue": "#4E7A8C",
-      "icon": "🚀",
+      "icon": "\ud83d\ude80",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6796,7 +6793,7 @@
       "description": "A mission agency funding high-risk, high-payoff technology.",
       "mechanism": "Program managers run stage-gated projects with aggressive timelines and technical authority.",
       "hue": "#4E7A8C",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6810,7 +6807,7 @@
       "description": "Fast, flexible funding for breakthrough commercialization.",
       "mechanism": "It uses rapid calls and milestones and tolerates failure to back radical ideas.",
       "hue": "#4E7A8C",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6824,7 +6821,7 @@
       "description": "A company's central research lab for long-horizon work.",
       "mechanism": "It explores beyond products, publishing, patenting and spinning out ventures.",
       "hue": "#4E7A8C",
-      "icon": "🧫",
+      "icon": "\ud83e\uddeb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6838,7 +6835,7 @@
       "description": "A coordinated national programme for one technology goal.",
       "mechanism": "It pools funding, laboratories and firms behind a measurable mission.",
       "hue": "#4E7A8C",
-      "icon": "🛰️",
+      "icon": "\ud83d\udef0\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6852,7 +6849,7 @@
       "description": "A public repository for research data and metadata.",
       "mechanism": "It mandates deposit and standardizes metadata so results are reusable.",
       "hue": "#4E7A8C",
-      "icon": "🗄️",
+      "icon": "\ud83d\uddc4\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -6866,7 +6863,7 @@
       "description": "Public funding for agri-food innovation.",
       "mechanism": "Grants and pilots support farm technology, processing and value chains.",
       "hue": "#6B8CAA",
-      "icon": "🌾",
+      "icon": "\ud83c\udf3e",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6880,7 +6877,7 @@
       "description": "A local centre transferring farm technology to producers.",
       "mechanism": "It demonstrates practices, trains farmers and links them to research.",
       "hue": "#6B8CAA",
-      "icon": "🚜",
+      "icon": "\ud83d\ude9c",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/agricultural-instruments.md",
@@ -6894,7 +6891,7 @@
       "description": "A centre for digital technology adoption.",
       "mechanism": "It runs demonstrators, training and pilots for firms adopting digital production.",
       "hue": "#6B8CAA",
-      "icon": "💻",
+      "icon": "\ud83d\udcbb",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6908,7 +6905,7 @@
       "description": "Matches research supply with firm demand.",
       "mechanism": "Brokers scan patents, run matchmaking and negotiate licences.",
       "hue": "#6B8CAA",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6922,7 +6919,7 @@
       "description": "A competitive award funding SME research for public needs.",
       "mechanism": "Agencies set aside research funds; firms propose and keep the intellectual property.",
       "hue": "#6B8CAA",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6936,7 +6933,7 @@
       "description": "A national body driving productivity practice.",
       "mechanism": "It delivers diagnostics, training, standards and benchmarking to firms.",
       "hue": "#6B8CAA",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -6950,7 +6947,7 @@
       "description": "Markets the country and supports its traders abroad.",
       "mechanism": "It runs overseas offices, missions, fairs and business matching.",
       "hue": "#6B8CAA",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
@@ -6964,7 +6961,7 @@
       "description": "Funding for early ideas with transformative potential.",
       "mechanism": "Peer review selects high-risk proposals with staged support and tolerance for failure.",
       "hue": "#B8860B",
-      "icon": "🎲",
+      "icon": "\ud83c\udfb2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6978,7 +6975,7 @@
       "description": "A large flexible fund for innovation projects.",
       "mechanism": "It disburses by milestones, allows stacking and adapts to financing needs.",
       "hue": "#B8860B",
-      "icon": "💰",
+      "icon": "\ud83d\udcb0",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -6992,7 +6989,7 @@
       "description": "Funding released in stages against technical gates.",
       "mechanism": "Each phase is reviewed; funding continues only when milestones are met.",
       "hue": "#B8860B",
-      "icon": "🚪",
+      "icon": "\ud83d\udeaa",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7006,7 +7003,7 @@
       "description": "A grant tied to a defined mission outcome.",
       "mechanism": "Funding is awarded against measurable mission targets rather than inputs.",
       "hue": "#B8860B",
-      "icon": "🎯",
+      "icon": "\ud83c\udfaf",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7020,7 +7017,7 @@
       "description": "Public buyers purchase pre-market solutions.",
       "mechanism": "Procurement funds development of solutions that do not yet exist commercially.",
       "hue": "#B8860B",
-      "icon": "🛒",
+      "icon": "\ud83d\uded2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7034,7 +7031,7 @@
       "description": "A public or corporate lead customer de-risks innovation.",
       "mechanism": "The buyer commits to early purchases, giving innovators a first market.",
       "hue": "#7BA388",
-      "icon": "🛍️",
+      "icon": "\ud83d\udecd\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7048,7 +7045,7 @@
       "description": "A platform trading and licensing intellectual property.",
       "mechanism": "It lists rights, matches parties and standardizes terms.",
       "hue": "#7BA388",
-      "icon": "⚖️",
+      "icon": "\u2696\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7062,7 +7059,7 @@
       "description": "Firms and research bodies co-develop a technology.",
       "mechanism": "Costs, intellectual property and milestones are shared under contract.",
       "hue": "#7BA388",
-      "icon": "📄",
+      "icon": "\ud83d\udcc4",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7076,7 +7073,7 @@
       "description": "Rivals jointly fund research below the market.",
       "mechanism": "Members share precompetitive results and standards.",
       "hue": "#7BA388",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7090,7 +7087,7 @@
       "description": "A state-owned company holding strategic assets.",
       "mechanism": "It manages portfolios, reinvests returns and executes state shareholdings.",
       "hue": "#6E6A8A",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/development-finance.md",
@@ -7104,7 +7101,7 @@
       "description": "Reforms state enterprises for performance.",
       "mechanism": "It professionalizes boards, sets targets and restructures loss-makers.",
       "hue": "#6E6A8A",
-      "icon": "🔧",
+      "icon": "\ud83d\udd27",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/state-owned-enterprise-reform-program.md",
@@ -7118,7 +7115,7 @@
       "description": "A multi-year plan aligning budgets and reforms.",
       "mechanism": "It sets priorities, assigns agencies and tracks public investment.",
       "hue": "#6E6A8A",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/system/national-development-plan.md",
@@ -7132,7 +7129,7 @@
       "description": "Defence purchases conditioned on industrial return.",
       "mechanism": "Contracts require local content, technology transfer or countertrade.",
       "hue": "#6E6A8A",
-      "icon": "🛡️",
+      "icon": "\ud83d\udee1\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/defence-offset-program.md",
@@ -7146,7 +7143,7 @@
       "description": "Requires local assembly of imported technology.",
       "mechanism": "Licenses and tariffs reward firms that assemble and source locally.",
       "hue": "#6E6A8A",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -7160,7 +7157,7 @@
       "description": "A state factory demonstrating modern production.",
       "mechanism": "It trains workers and diffuses methods through imitation and transfer.",
       "hue": "#8A6E4B",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -7174,7 +7171,7 @@
       "description": "A state-chartered company with trade privileges.",
       "mechanism": "The charter grants monopoly or concession rights to build trade capacity.",
       "hue": "#8A6E4B",
-      "icon": "⛵",
+      "icon": "\u26f5",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/market/trade-promotion.md",
@@ -7188,7 +7185,7 @@
       "description": "A facility running many experiments in parallel.",
       "mechanism": "Automation screens materials and processes far faster than laboratory work.",
       "hue": "#8A6E4B",
-      "icon": "⚗️",
+      "icon": "\u2697\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7202,7 +7199,7 @@
       "description": "A body coordinating development in a region.",
       "mechanism": "It assembles projects, funds infrastructure and aligns local actors.",
       "hue": "#8A6E4B",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/urbanism/regional-development-agency.md",
@@ -7216,7 +7213,7 @@
       "description": "A local service centre that transfers productivity practice to firms.",
       "mechanism": "It runs diagnostics, training and demonstration for nearby SMEs.",
       "hue": "#C9956C",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -7230,7 +7227,7 @@
       "description": "A centre that educates firms, building the managerial and technical capabilities they need to upgrade.",
       "mechanism": "It delivers training, diagnosis and applied assistance so owners and managers can adopt better practice.",
       "hue": "#C9956C",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "references": [
         {
@@ -7249,7 +7246,7 @@
       "description": "A program that builds firms' in-house research and development capability.",
       "mechanism": "It funds R&D projects, equipment and researchers inside firms so they can absorb and generate technology.",
       "hue": "#4E7A8C",
-      "icon": "🏢",
+      "icon": "\ud83c\udfe2",
       "caseStudies": [],
       "references": [
         {
@@ -7268,7 +7265,7 @@
       "description": "A subsidy that lowers the cost to firms of acquiring foreign technology.",
       "mechanism": "It offsets licensing, consultancy and adaptation costs so absorbed technology is cheaper than imported alternatives.",
       "hue": "#6B8CAA",
-      "icon": "💸",
+      "icon": "\ud83d\udcb8",
       "caseStudies": [],
       "references": [
         {
@@ -7287,7 +7284,7 @@
       "description": "A funding program that expands science, technology, engineering and mathematics education.",
       "mechanism": "It funds places, curricula and teachers to build the technical workforce needed for technology absorption.",
       "hue": "#4E7A8C",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [
         {
@@ -7306,7 +7303,7 @@
       "description": "A program that recognises and deploys master craftspeople to transmit practical skill.",
       "mechanism": "Master artisans train workers and anchor hands-on knowledge transfer in workshops and firms.",
       "hue": "#6B8CAA",
-      "icon": "🛠️",
+      "icon": "\ud83d\udee0\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7325,7 +7322,7 @@
       "description": "A reform that relaxes intellectual-property licensing conditions to widen access to protected technology.",
       "mechanism": "It uses waivers, compulsory licensing and flexible terms to let domestic firms use protected knowledge.",
       "hue": "#7BA388",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [
         {
@@ -7344,7 +7341,7 @@
       "description": "A condition that obliges an investor or licensee to transfer technology to local partners.",
       "mechanism": "It attaches transfer obligations to FDI approval, contracts or licences, making absorption a condition of market access.",
       "hue": "#7BA388",
-      "icon": "📑",
+      "icon": "\ud83d\udcd1",
       "caseStudies": [],
       "references": [
         {
@@ -7363,7 +7360,7 @@
       "description": "A rule that requires a specified share of inputs or value to be sourced locally.",
       "mechanism": "It mandates domestic sourcing in procurement, licensing and investment agreements to build local supplier capability.",
       "hue": "#7BA388",
-      "icon": "🧩",
+      "icon": "\ud83e\udde9",
       "caseStudies": [],
       "references": [
         {
@@ -7382,7 +7379,7 @@
       "description": "A scoring scheme that awards points to SMEs for innovation activity and converts them into financing access.",
       "mechanism": "Points for R&D, patents and standards improve credit eligibility and lower the cost of loans.",
       "hue": "#B8860B",
-      "icon": "🅿️",
+      "icon": "\ud83c\udd7f\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7401,7 +7398,7 @@
       "description": "A portal that packages a location's investment conditions, incentives and procedures for investors.",
       "mechanism": "It publishes the data and contacts investors need to screen and enter a location, reducing search cost.",
       "hue": "#8A6E4B",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [],
       "references": [
         {
@@ -7420,7 +7417,7 @@
       "description": "A registry that discloses preferred investors, selection criteria and decision terms.",
       "mechanism": "Publication of who is sought and on what terms makes incentive negotiation visible and accountable.",
       "hue": "#8A6E4B",
-      "icon": "📋",
+      "icon": "\ud83d\udccb",
       "caseStudies": [],
       "references": [
         {
@@ -7439,7 +7436,7 @@
       "description": "The designation of a single lead ministry or agency accountable for a priority sector.",
       "mechanism": "One agency holds mandate, budget and coordination authority, cutting cross-agency fragmentation.",
       "hue": "#6E6A8A",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7458,7 +7455,7 @@
       "description": "A program that recruits and retains skilled people from abroad and from the diaspora.",
       "mechanism": "It uses visas, incentives and placement services to bring scarce skills into the economy.",
       "hue": "#6B8CAA",
-      "icon": "🧲",
+      "icon": "\ud83e\uddf2",
       "caseStudies": [],
       "references": [
         {
@@ -7477,7 +7474,7 @@
       "description": "A program that connects firms to buyers, partners and markets through matching and promotional events.",
       "mechanism": "It organises meetings, missions and linkages so firms find commercial partners.",
       "hue": "#C9956C",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [
         {
@@ -7496,7 +7493,7 @@
       "description": "A program that replaces imported goods with domestic production.",
       "mechanism": "It protects or supports local producers of imported goods until domestic supply can compete.",
       "hue": "#8A6E4B",
-      "icon": "🔁",
+      "icon": "\ud83d\udd01",
       "caseStudies": [],
       "references": [
         {
@@ -7511,11 +7508,11 @@
     },
     {
       "id": 302,
-      "name": "FDI–Local Firm Integration Incentive",
+      "name": "FDI\u2013Local Firm Integration Incentive",
       "description": "An incentive that rewards foreign investors for linkages with local firms.",
       "mechanism": "It ties benefits to sourcing, joint ventures or supplier development with domestic firms.",
       "hue": "#C9956C",
-      "icon": "🔗",
+      "icon": "\ud83d\udd17",
       "caseStudies": [],
       "references": [
         {
@@ -7525,7 +7522,7 @@
       ],
       "note": "social/collective/governance/domain/market/investment-promotion.md",
       "noteTitle": "Investment Promotion",
-      "section": "FDI–Local Firm Integration Incentive",
+      "section": "FDI\u2013Local Firm Integration Incentive",
       "regime": "public-private"
     },
     {
@@ -7534,7 +7531,7 @@
       "description": "An index that ranks the quality and depth of economic activities within a cluster.",
       "mechanism": "It scores activities on capability, linkage and quality metrics to guide cluster policy.",
       "hue": "#7BA388",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [
         {
@@ -7553,7 +7550,7 @@
       "description": "A program that facilitates subcontracting between large firms and SMEs.",
       "mechanism": "It publishes opportunities, brokers matches and certifies suppliers so small firms enter larger supply chains.",
       "hue": "#C9956C",
-      "icon": "🧵",
+      "icon": "\ud83e\uddf5",
       "caseStudies": [],
       "references": [
         {
@@ -7572,7 +7569,7 @@
       "description": "A program that targets a technological generation-skipping opportunity in a latecomer economy.",
       "mechanism": "It concentrates funding and missions on a new technology trajectory rather than incremental catch-up.",
       "hue": "#4E7A8C",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "caseStudies": [],
       "references": [
         {
@@ -7587,11 +7584,11 @@
     },
     {
       "id": 306,
-      "name": "Supply–Demand Matching Laboratory",
+      "name": "Supply\u2013Demand Matching Laboratory",
       "description": "A laboratory that matches offers of goods and skills with demand from firms and buyers.",
       "mechanism": "It maps supply and demand and brokers matches, revealing the gaps that policy must fill.",
       "hue": "#6B8CAA",
-      "icon": "🔀",
+      "icon": "\ud83d\udd00",
       "caseStudies": [],
       "references": [
         {
@@ -7601,7 +7598,7 @@
       ],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Supply–Demand Matching Laboratory",
+      "section": "Supply\u2013Demand Matching Laboratory",
       "regime": "public"
     },
     {
@@ -7610,7 +7607,7 @@
       "description": "A program that establishes and strengthens industry associations.",
       "mechanism": "It funds secretariats, training and representation so firms can act collectively.",
       "hue": "#6E6A8A",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7629,7 +7626,7 @@
       "description": "A scheme that rents ready-made factory space to local and foreign SMEs.",
       "mechanism": "It provides serviced premises at below-market rates so firms can start production without capital outlay on buildings.",
       "hue": "#C9956C",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [],
       "references": [
         {
@@ -7648,7 +7645,7 @@
       "description": "A program that supports recruitment, housing, commuting and healthcare for workers.",
       "mechanism": "It removes the non-wage obstacles that prevent firms from hiring and retaining workers.",
       "hue": "#6B8CAA",
-      "icon": "🧰",
+      "icon": "\ud83e\uddf0",
       "caseStudies": [],
       "references": [
         {
@@ -7667,7 +7664,7 @@
       "description": "Short-term finance that funds production and shipment before export receipts arrive.",
       "mechanism": "It advances cash against orders or receivables so exporters can fulfil overseas contracts.",
       "hue": "#B8860B",
-      "icon": "💵",
+      "icon": "\ud83d\udcb5",
       "caseStudies": [],
       "references": [
         {
@@ -7686,7 +7683,7 @@
       "description": "A bank loan earmarked for expanding export activity.",
       "mechanism": "It supplies credit to exporters for capacity, marketing and order fulfilment.",
       "hue": "#B8860B",
-      "icon": "💴",
+      "icon": "\ud83d\udcb4",
       "caseStudies": [],
       "references": [
         {
@@ -7705,7 +7702,7 @@
       "description": "A program that educates firm owners and managers in the business, technical and organizational knowledge needed to run and upgrade an enterprise.",
       "mechanism": "It delivers courses, mentoring and practical training inside firms, building managerial and technical capability.",
       "hue": "#6B8CAA",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [
         {
@@ -7724,7 +7721,7 @@
       "description": "A grant that funds innovation projects in firms or research bodies.",
       "mechanism": "It awards non-repayable funding on the merit of a proposed innovation, covering the risk of experimentation.",
       "hue": "#B8860B",
-      "icon": "💡",
+      "icon": "\ud83d\udca1",
       "caseStudies": [],
       "references": [
         {
@@ -7743,7 +7740,7 @@
       "description": "An award that recognises and publicises firms with outstanding business performance and practice.",
       "mechanism": "Public recognition and benchmarking reward high performers and spread their practice to peers.",
       "hue": "#C9956C",
-      "icon": "🏆",
+      "icon": "\ud83c\udfc6",
       "caseStudies": [],
       "references": [
         {
@@ -7762,7 +7759,7 @@
       "description": "A registry that records enterprises and their legal, ownership and activity data.",
       "mechanism": "A unique identification and filing point makes firms legible to administration, finance and policy.",
       "hue": "#8A6E4B",
-      "icon": "🗂️",
+      "icon": "\ud83d\uddc2\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7781,7 +7778,7 @@
       "description": "A fair that brings foreign buyers to domestic suppliers rather than sending exporters abroad.",
       "mechanism": "It inverts the usual trade-fair direction, matching inbound buyers with local firms.",
       "hue": "#B8860B",
-      "icon": "🛍️",
+      "icon": "\ud83d\udecd\ufe0f",
       "caseStudies": [],
       "references": [
         {
@@ -7800,7 +7797,7 @@
       "description": "A state-backed bank that finances activities and regions that commercial banks neglect.",
       "mechanism": "It takes on longer-horizon and riskier lending to open new productive activities and diversify the economy.",
       "hue": "#A0522D",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [
         {
@@ -7819,7 +7816,7 @@
       "description": "A program framing joint public-private delivery of infrastructure or services.",
       "mechanism": "Government supplies funding, infrastructure and regulatory support while businesses contribute expertise, resources and market insight.",
       "hue": "#6E6A8A",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/infrastructure/public-private-partnership-program.md",
@@ -7829,16 +7826,16 @@
     },
     {
       "id": 319,
-      "name": "Industry–Academia Collaboration Program",
+      "name": "Industry\u2013Academia Collaboration Program",
       "description": "A program funding joint research, knowledge exchange and talent development between firms and universities.",
       "mechanism": "Partnerships give firms access to research and graduates and give academics problems, data and routes to application.",
       "hue": "#4E7A8C",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
       "noteTitle": "Technology Infrastructure",
-      "section": "Industry–Academia Collaboration Program",
+      "section": "Industry\u2013Academia Collaboration Program",
       "regime": "public"
     },
     {
@@ -7847,7 +7844,7 @@
       "description": "A program brokering partnerships among firms from different sectors.",
       "mechanism": "It moves knowledge and complementary expertise across industry boundaries, enabling technology transfer, diversification and new markets.",
       "hue": "#6B8CAA",
-      "icon": "🔀",
+      "icon": "\ud83d\udd00",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7861,7 +7858,7 @@
       "description": "A program funding joint research and standardisation work with foreign partners.",
       "mechanism": "Cross-border projects and standards networks give domestic actors access to global talent, technology and markets.",
       "hue": "#6B8CAA",
-      "icon": "🌍",
+      "icon": "\ud83c\udf0d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7875,7 +7872,7 @@
       "description": "An alliance of firms and research bodies pooling resources around a technological domain.",
       "mechanism": "Members share costs and risks of joint R&D and commercialisation, accelerating innovation in fields like advanced manufacturing, clean energy or biotechnology.",
       "hue": "#4E7A8C",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/innovation-funding.md",
@@ -7889,7 +7886,7 @@
       "description": "A shared platform through which supply-chain partners exchange data on demand, capacity and quality.",
       "mechanism": "Common information and standards let suppliers, manufacturers and distributors coordinate and build resilience.",
       "hue": "#B8860B",
-      "icon": "📡",
+      "icon": "\ud83d\udce1",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/technology-infrastructure.md",
@@ -7903,7 +7900,7 @@
       "description": "A standing membership organization through which firms in one sector articulate common interests, coordinate action and represent themselves to government, buyers and the public.",
       "mechanism": "Members pool dues and staff a secretariat that supplies representation, information, training and collective services to its firms.",
       "hue": "#4682B4",
-      "icon": "🏢",
+      "icon": "\ud83c\udfe2",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/industry-association.md",
@@ -7917,7 +7914,7 @@
       "description": "The body through which the firms and institutions of a cluster speak and act together, coordinating shared infrastructure, skills, marketing and relations with government.",
       "mechanism": "Cluster members constitute a representative association with a secretariat and working groups that plan and deliver shared actions.",
       "hue": "#2E8B57",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/cluster-representative-association.md",
@@ -7931,7 +7928,7 @@
       "description": "A research institute dedicated to the study of industry and industrial policy, producing sector studies, competitiveness diagnostics and policy options for government and firms.",
       "mechanism": "Researchers and sector specialists conduct applied studies, convene firms and publish policy recommendations.",
       "hue": "#DAA520",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/research/policy-research-institute.md",
@@ -7945,7 +7942,7 @@
       "description": "A venture-capital vehicle with a sectoral mandate that takes equity stakes in firms of one sector, typically at an early or growth stage.",
       "mechanism": "A fund raises capital from public and private investors and invests equity, with sector specialists supplying governance and follow-on support.",
       "hue": "#9370DB",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/sectoral-investment-organizations.md",
@@ -7956,10 +7953,10 @@
     {
       "id": 328,
       "name": "Sectoral Investment Debt Organization",
-      "description": "An institution that supplies debt finance to firms of one sector, using a sectoral mandate and specialist assessment of that sector’s cash flows.",
+      "description": "An institution that supplies debt finance to firms of one sector, using a sectoral mandate and specialist assessment of that sector\u2019s cash flows.",
       "mechanism": "The organization raises funds and lends on terms adapted to the sector, often with public backing or a sectoral development remit.",
       "hue": "#20B2AA",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/sectoral-investment-organizations.md",
@@ -7973,7 +7970,7 @@
       "description": "An institution that provides both equity and debt under one sectoral mandate, combining investment and lending for firms of one sector.",
       "mechanism": "A single organization raises capital, takes equity positions and extends loans, applying one sectoral thesis across the capital structure.",
       "hue": "#FF8C00",
-      "icon": "💼",
+      "icon": "\ud83d\udcbc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/sectoral-investment-organizations.md",
@@ -7987,7 +7984,7 @@
       "description": "Combines two or more firms into one entity to reach minimum viable scale, consolidate capacity or create a larger competitor.",
       "mechanism": "Owners exchange or combine equity through merger or acquisition; legal, financial and regulatory work clears the transaction.",
       "hue": "#4682B4",
-      "icon": "🔀",
+      "icon": "\ud83d\udd00",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -8001,7 +7998,7 @@
       "description": "Assisted exit for a firm that cannot reach viable size or state: an orderly death process that winds it down, settles obligations and releases assets, workers and capabilities when rescue or restructuring is not viable.",
       "mechanism": "A public exit facility, insolvency practitioner or restructuring body guides the firm through liquidation, asset transfer and worker transition, offering help with the death rather than forcing survival.",
       "hue": "#CD5C5C",
-      "icon": "⚰️",
+      "icon": "\u26b0\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/production/enterprise-development-services.md",
@@ -8015,7 +8012,7 @@
       "description": "A program that deliberately creates a new industry by selecting a target, landing or incubating anchor firms, acquiring the technology, building the supplier base and opening the market.",
       "mechanism": "A sector team with a budget negotiates conditional incentives with anchor firms, ties support to technology transfer, local sourcing and export milestones, and coordinates infrastructure, skills and supplier development until the industry stands.",
       "hue": "#2E8B57",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [
         {
           "label": "Singapore EDB",
@@ -8038,7 +8035,7 @@
       "description": "A sequenced program that turns imported technology into local capability and ownership: acquire, absorb, adapt, localize and design.",
       "mechanism": "Firm-level contracts audit the technology, fund licensing or reverse engineering, embed engineers in the foreign source, qualify local suppliers, and pay on localization and design milestones, with public procurement as lead customer.",
       "hue": "#4682B4",
-      "icon": "🔬",
+      "icon": "\ud83d\udd2c",
       "caseStudies": [
         {
           "label": "Taiwan ITRI",
@@ -8061,7 +8058,7 @@
       "description": "Helps domestic firms enter global value chains and move from low-value supplier positions to design, services and lead-firm roles.",
       "mechanism": "Buyer-standard certification, lead-firm matchmaking, export incubators, GVC diagnostics and supplier upgrading, with support conditional on moving up the chain rather than staying in assembly.",
       "hue": "#20B2AA",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [
         {
           "label": "Vietnam supplier upgrading",
@@ -8080,7 +8077,7 @@
       "description": "Negotiates and implements trade agreements and market-access arrangements that open foreign markets and reduce border and regulatory barriers.",
       "mechanism": "A trade-negotiation unit works on tariffs, rules of origin, mutual recognition, services and investment; implementing agencies align customs, standards and regulation, and use dispute settlement when access is blocked.",
       "hue": "#1E90FF",
-      "icon": "🤝",
+      "icon": "\ud83e\udd1d",
       "caseStudies": [
         {
           "label": "ASEAN trade agreements",
@@ -8099,7 +8096,7 @@
       "description": "A permanent overseas commercial network that opens doors, gathers market intelligence and defends commercial interests abroad.",
       "mechanism": "Commercial officers in embassies and consulates, market intelligence, buyer matchmaking, trade missions, dispute advocacy and investment promotion, coordinated with the trade-agreement and export-promotion functions.",
       "hue": "#FF8C00",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "caseStudies": [
         {
           "label": "KOTRA",
@@ -8118,7 +8115,7 @@
       "description": "Moves firms and sectors from assembly and raw processing to design, branding, services and ownership.",
       "mechanism": "Value-chain diagnostics identify the upgrade path; matching grants fund design, branding, certification and capital equipment; lead firms mentor suppliers; support shifts contract manufacturers toward own-design and own-brand production.",
       "hue": "#2E8B57",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "caseStudies": [
         {
           "label": "Taiwan design centres",
@@ -8137,7 +8134,7 @@
       "description": "Builds domestic production of intermediate goods, machinery and specialised suppliers so that firms source more of the value chain locally.",
       "mechanism": "Maps missing intermediates and capital goods, targets their production, qualifies suppliers with lead firms, and combines technology, finance, land and public procurement to bring them to scale.",
       "hue": "#CD853F",
-      "icon": "⚙️",
+      "icon": "\u2699\ufe0f",
       "caseStudies": [
         {
           "label": "Korea's heavy-chemical drive",
@@ -8153,10 +8150,10 @@
     {
       "id": 339,
       "name": "Property Registry",
-      "description": "A general registry of property rights — immovable, movable and intellectual — that makes ownership verifiable and assets usable as collateral.",
+      "description": "A general registry of property rights \u2014 immovable, movable and intellectual \u2014 that makes ownership verifiable and assets usable as collateral.",
       "mechanism": "A public registry records titles, encumbrances and security interests under a unique property identifier, with digital access and interoperability with courts, tax and credit systems.",
       "hue": "#4682B4",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/credit-and-guarantee.md",
@@ -8170,7 +8167,7 @@
       "description": "A central monetary authority that issues money, sets the policy rate, supervises the payment and banking system and acts as lender of last resort.",
       "mechanism": "A statutory mandate, an independent policy committee, open-market operations, payment-system oversight and bank supervision, with fiscal discipline as the boundary.",
       "hue": "#FFD700",
-      "icon": "🏦",
+      "icon": "\ud83c\udfe6",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/finance/monetary-authority.md",
@@ -8184,7 +8181,7 @@
       "description": "A public or public-private fund that buys strategic foreign patents and holds them in a domestic pool for licensing to local firms.",
       "mechanism": "The fund identifies blocking or strategic patents, negotiates outright purchase or exclusive licences, holds the rights in a public trust, and licenses them to domestic firms on fair terms; the portfolio also supports cross-licensing and patent defence.",
       "hue": "#1E90FF",
-      "icon": "📜",
+      "icon": "\ud83d\udcdc",
       "caseStudies": [
         {
           "label": "Japan IP Bridge",
@@ -8211,7 +8208,7 @@
       "description": "A direct equity fund that finances spin-offs from research labs through the commercialization gap, across technology domains.",
       "mechanism": "Capitalized by the national fund-of-funds and cluster mother funds, it invests seed and early-stage equity in lab spin-offs, releases capital on commercialization milestones, supplies management, lab access and first-customer linkage, and recycles exits into the fund.",
       "hue": "#6A5ACD",
-      "icon": "🚀",
+      "icon": "\ud83d\ude80",
       "caseStudies": [
         {
           "label": "Taiwan ITRI spin-offs",
@@ -8234,7 +8231,7 @@
           "label": "Mazzucato, M. (2013). The Entrepreneurial State: Debunking Public vs. Private Sector Myths. Anthem Press."
         },
         {
-          "label": "Lerner, J. (2009). Boulevard of Broken Dreams: Why Public Efforts to Boost Entrepreneurship and Venture Capital Have Failed — and What to Do about It. Princeton University Press."
+          "label": "Lerner, J. (2009). Boulevard of Broken Dreams: Why Public Efforts to Boost Entrepreneurship and Venture Capital Have Failed \u2014 and What to Do about It. Princeton University Press."
         }
       ],
       "note": "social/collective/governance/domain/research/spin-offs.md",
@@ -8245,26 +8242,26 @@
     {
       "id": 343,
       "name": "Foreign Firm Acquisition Guidance Fund",
-      "description": "A fund that guides and co-finances domestic firms acquiring foreign companies for technology, brands, distribution and market access — the missing links in a weak local value chain.",
+      "description": "A fund that guides and co-finances domestic firms acquiring foreign companies for technology, brands, distribution and market access \u2014 the missing links in a weak local value chain.",
       "mechanism": "The fund provides deal sourcing, due diligence, legal and financial advisory, and co-investment capital; it targets foreign firms with strategic technology, brands or distribution, and ties support to technology transfer, local production and integration milestones.",
       "hue": "#1E90FF",
-      "icon": "🌐",
+      "icon": "\ud83c\udf10",
       "caseStudies": [
         {
           "label": "China's outbound technology acquisitions",
           "note": "Policy banks and state funds supported acquisitions of foreign technology and brands."
         },
         {
-          "label": "Tata–Jaguar Land Rover",
+          "label": "Tata\u2013Jaguar Land Rover",
           "note": "An emerging-market firm acquired a developed-market brand, technology and distribution network."
         }
       ],
       "references": [
         {
-          "label": "Luo, Y., & Tung, R. L. (2007). International expansion of emerging market enterprises: A springboard perspective. Journal of International Business Studies, 38(4), 481–498."
+          "label": "Luo, Y., & Tung, R. L. (2007). International expansion of emerging market enterprises: A springboard perspective. Journal of International Business Studies, 38(4), 481\u2013498."
         },
         {
-          "label": "Rui, H., & Yip, G. S. (2008). Foreign acquisitions by Chinese firms: A strategic intent perspective. Journal of World Business, 43(2), 213–226."
+          "label": "Rui, H., & Yip, G. S. (2008). Foreign acquisitions by Chinese firms: A strategic intent perspective. Journal of World Business, 43(2), 213\u2013226."
         }
       ],
       "note": "social/collective/governance/domain/research/technology-indigenization.md",
@@ -8278,7 +8275,7 @@
       "description": "A defense-led mission program that funds frontier research and prototypes in new technical domains, uses military procurement as first demand, and deliberately transitions dual-use technology to civil lead firms.",
       "mechanism": "A defense mission agency runs classified and unclassified projects with program managers and aggressive milestones; military procurement guarantees first demand; a civil-military transition office licenses, spins off or standards the technology for civil firms. The defense mandate gives the program access to the national-security carve-outs in procurement, subsidy and trade rules; the transition mandate keeps the spillover deliberate.",
       "hue": "#6B8CAA",
-      "icon": "🛰️",
+      "icon": "\ud83d\udef0\ufe0f",
       "caseStudies": [
         {
           "label": "DARPA",
@@ -8315,7 +8312,7 @@
       "description": "A public health buyer that commits volume for essential medicines, vaccines and devices, using health-emergency procurement to create first demand for domestic production.",
       "mechanism": "A central health procurement authority aggregates demand, signs multi-year offtake contracts, uses emergency procurement rules, and ties contracts to local production, technology transfer and supply security.",
       "hue": "#2E8B57",
-      "icon": "🏥",
+      "icon": "\ud83c\udfe5",
       "caseStudies": [
         {
           "label": "Brazil's public health procurement",
@@ -8338,14 +8335,14 @@
       "description": "A legal and technical facility that issues compulsory licences under TRIPS Art. 31/31bis and negotiates voluntary licences for essential medicines.",
       "mechanism": "A dedicated office prepares the legal case, notifies the rights holder, sets remuneration, coordinates domestic manufacturing or Art. 31bis imports, and defends the licence in trade and investment disputes.",
       "hue": "#8B0000",
-      "icon": "⚖️",
+      "icon": "\u2696\ufe0f",
       "caseStudies": [
         {
           "label": "Brazil efavirenz compulsory licence",
           "note": "Brazil issued a compulsory licence in 2007 to secure affordable HIV treatment."
         },
         {
-          "label": "Rwanda–Canada Art. 31bis import",
+          "label": "Rwanda\u2013Canada Art. 31bis import",
           "note": "The first use of the TRIPS Art. 31bis export mechanism supplied antiretrovirals to Rwanda."
         }
       ],
@@ -8361,7 +8358,7 @@
       "description": "A program that builds domestic API, fill-finish, generics and vaccine production for essential medicines.",
       "mechanism": "It combines capital grants, offtake contracts, technology licensing, quality systems and regulatory support to bring essential production to scale.",
       "hue": "#4682B4",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [
         {
           "label": "India's generic pharmaceutical industry",
@@ -8384,7 +8381,7 @@
       "description": "A hub that transfers vaccine and biologics technology to domestic manufacturers, with training, quality systems and licensing.",
       "mechanism": "It embeds engineers and scientists in the technology source, licenses the platform, builds a training and quality system, and qualifies local manufacturers for prequalification.",
       "hue": "#20B2AA",
-      "icon": "🧬",
+      "icon": "\ud83e\uddec",
       "caseStudies": [
         {
           "label": "WHO mRNA Technology Transfer Hub",
@@ -8404,10 +8401,10 @@
     {
       "id": 349,
       "name": "Health Security Mission Agency",
-      "description": "A mission agency that funds medical countermeasures — vaccines, therapeutics, diagnostics and devices — and connects them to public procurement.",
+      "description": "A mission agency that funds medical countermeasures \u2014 vaccines, therapeutics, diagnostics and devices \u2014 and connects them to public procurement.",
       "mechanism": "Program managers fund high-risk projects with milestones, use public health procurement as first demand, and run clinical, regulatory and manufacturing scale-up.",
       "hue": "#6B8CAA",
-      "icon": "🧪",
+      "icon": "\ud83e\uddea",
       "caseStudies": [
         {
           "label": "BARDA",
@@ -8434,7 +8431,7 @@
       "description": "A sector-specific education service that develops the managerial and technical capability of firms in one industry, from owner-managers to shop-floor supervisors.",
       "mechanism": "Sector associations, training providers and lead firms co-design curricula around the sector's technologies, standards and production problems; the service delivers courses, in-plant projects, coaching and peer learning, and certifies the capability.",
       "hue": "#20B2AA",
-      "icon": "🏫",
+      "icon": "\ud83c\udfeb",
       "caseStudies": [
         {
           "label": "German chambers of commerce (IHK)",
@@ -8465,7 +8462,7 @@
       "description": "A program that builds shared fabrication, prototyping and small-batch production infrastructure and moves makers and artisans into industrial supply.",
       "mechanism": "Shared fab labs and maker spaces, small-batch production lines, training in quality and design, and a qualification pathway that connects makers to lead-firm procurement.",
       "hue": "#20B2AA",
-      "icon": "🛠️",
+      "icon": "\ud83d\udee0\ufe0f",
       "caseStudies": [
         {
           "label": "Fab Labs",
@@ -8488,7 +8485,7 @@
       "description": "An accredited private or industry-led service that provides firms with specialized technical advice and problem-solving.",
       "mechanism": "Private advisers are accredited, matched to firms through vouchers or contracts, and paid for diagnosis, demonstration and follow-up; quality is monitored through outcomes.",
       "hue": "#1E90FF",
-      "icon": "🔧",
+      "icon": "\ud83d\udd27",
       "caseStudies": [
         {
           "label": "Steinbeis network",
@@ -8511,7 +8508,7 @@
       "description": "A program that builds firms supplying design, engineering, testing, maintenance, tooling and industrial-software services.",
       "mechanism": "It combines capital, skills, standards and anchor demand to create specialized service firms; lead firms qualify them and public procurement uses them.",
       "hue": "#4682B4",
-      "icon": "🧰",
+      "icon": "\ud83e\uddf0",
       "caseStudies": [
         {
           "label": "Taiwan's tooling and machine-tool service firms",
@@ -8534,7 +8531,7 @@
       "description": "A voucher that lets firms buy private technical, design, engineering, testing or maintenance services.",
       "mechanism": "The firm chooses an accredited provider; the voucher covers part of the cost; the provider is paid on delivery and the outcome is tracked.",
       "hue": "#B8860B",
-      "icon": "🎟️",
+      "icon": "\ud83c\udf9f\ufe0f",
       "caseStudies": [
         {
           "label": "European innovation vouchers",
@@ -8557,11 +8554,11 @@
       "description": "A program that sends engineers, managers and officials abroad for extended study and embedded practice, then requires them to return and diffuse the technique.",
       "mechanism": "Selection and language/technical preparation; placement in foreign firms, universities or laboratories; a counterpart project at home; a return-and-diffuse obligation with reporting and teaching.",
       "hue": "#7B68EE",
-      "icon": "✈️",
+      "icon": "\u2708\ufe0f",
       "caseStudies": [
         {
           "label": "Iwakura Mission",
-          "note": "The 1871–73 mission studied Western industry, institutions and technology for Meiji Japan."
+          "note": "The 1871\u201373 mission studied Western industry, institutions and technology for Meiji Japan."
         },
         {
           "label": "Meiji overseas students",
@@ -8592,9 +8589,9 @@
       "id": 356,
       "name": "Industrial Census and Economic Statistics",
       "description": "A periodic industrial census and statistical system that records firms, production, trade, prices and capabilities.",
-      "mechanism": "A statistical office runs a mandatory census, maintains a firm registry, links tax and customs data, publishes input–output tables, and feeds policy.",
+      "mechanism": "A statistical office runs a mandatory census, maintains a firm registry, links tax and customs data, publishes input\u2013output tables, and feeds policy.",
       "hue": "#4682B4",
-      "icon": "📊",
+      "icon": "\ud83d\udcca",
       "caseStudies": [
         {
           "label": "Colbert's intendants and surveys",
@@ -8607,10 +8604,10 @@
       ],
       "references": [
         {
-          "label": "Justi, J. H. G. von (1755). Staatswirtschaft. — the cameralist state economy and its statistical foundations."
+          "label": "Justi, J. H. G. von (1755). Staatswirtschaft. \u2014 the cameralist state economy and its statistical foundations."
         },
         {
-          "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750–1840. Cambridge University Press."
+          "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750\u20131840. Cambridge University Press."
         }
       ],
       "note": "social/collective/governance/system/industrial-census-and-economic-statistics.md",
@@ -8624,7 +8621,7 @@
       "description": "A state mining administration and geological survey that maps minerals, licenses and inspects mines, collects rents and links mining to processing.",
       "mechanism": "Geological mapping, mining licences, safety and environmental inspection, royalty collection, and a mining school or research unit.",
       "hue": "#8B4513",
-      "icon": "⛏️",
+      "icon": "\u26cf\ufe0f",
       "caseStudies": [
         {
           "label": "Colbert's mining regulation",
@@ -8641,10 +8638,10 @@
       ],
       "references": [
         {
-          "label": "Justi, J. H. G. von (1755). Staatswirtschaft. — the cameralist state economy and its statistical foundations."
+          "label": "Justi, J. H. G. von (1755). Staatswirtschaft. \u2014 the cameralist state economy and its statistical foundations."
         },
         {
-          "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750–1840. Cambridge University Press."
+          "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750\u20131840. Cambridge University Press."
         }
       ],
       "note": "social/collective/governance/domain/production/mining-administration-and-geological-survey.md",
@@ -8658,7 +8655,7 @@
       "description": "A state inspection corps and quality mark that enforces manufacture standards and protects the reputation of domestic goods.",
       "mechanism": "Inspectors visit workshops, test products against standards, apply a mark, publish results and penalize fraud; the mark is promoted at home and abroad.",
       "hue": "#DAA520",
-      "icon": "🏷️",
+      "icon": "\ud83c\udff7\ufe0f",
       "caseStudies": [
         {
           "label": "Colbert's inspection des manufactures",
@@ -8685,7 +8682,7 @@
       "description": "A public-private programme that maps critical inputs, supplier tiers, inventories and chokepoints, and stress-tests them against disruption scenarios.",
       "mechanism": "Firms report critical dependencies; a mapping unit traces tiers and chokepoints; scenario exercises test supplier loss, port closure, sanctions and cyberattack; results feed diversification and buffer decisions.",
       "hue": "#4E7A8C",
-      "icon": "🗺️",
+      "icon": "\ud83d\uddfa\ufe0f",
       "caseStudies": [
         {
           "label": "US 100-Day Supply Chain Review",
@@ -8708,7 +8705,7 @@
       "description": "Public reserves of medicines, minerals, energy, food or critical components, released on clear rules when supply is disrupted.",
       "mechanism": "The state buys and stores critical goods, sets release rules and rotation schedules, and coordinates with firms on what to hold privately.",
       "hue": "#B8860B",
-      "icon": "🏗️",
+      "icon": "\ud83c\udfd7\ufe0f",
       "caseStudies": [
         {
           "label": "Strategic petroleum reserves",
@@ -8731,7 +8728,7 @@
       "description": "A programme that qualifies second sources, supports dual sourcing and diversifies suppliers across regions.",
       "mechanism": "It funds supplier qualification, tooling and audits; lead firms commit to second-source volumes; the programme monitors concentration and rewards redundancy.",
       "hue": "#2E8B57",
-      "icon": "🔀",
+      "icon": "\ud83d\udd00",
       "caseStudies": [
         {
           "label": "Dual-sourcing in electronics",
@@ -8754,7 +8751,7 @@
       "description": "Incentives to relocate critical production closer to home or to trusted partners.",
       "mechanism": "Capital grants, tax credits, procurement commitments and land or energy support reduce the cost of moving critical production; eligibility is tied to resilience and local capability.",
       "hue": "#4682B4",
-      "icon": "🏭",
+      "icon": "\ud83c\udfed",
       "caseStudies": [
         {
           "label": "Semiconductor fab incentives",
@@ -8777,7 +8774,7 @@
       "description": "A stockpile and partner-alliance strategy for minerals critical to industry and the energy transition.",
       "mechanism": "The state stockpiles critical minerals, signs offtake and joint-venture agreements with trusted suppliers, funds processing capacity and recycles.",
       "hue": "#8B4513",
-      "icon": "⛏️",
+      "icon": "\u26cf\ufe0f",
       "caseStudies": [
         {
           "label": "IEA critical minerals review",
@@ -8800,7 +8797,7 @@
       "description": "A programme to secure industrial-control, ERP and logistics systems across the supply chain.",
       "mechanism": "It sets baseline standards, funds audits and incident response, shares threat intelligence and requires suppliers to meet security conditions.",
       "hue": "#6A5ACD",
-      "icon": "🔐",
+      "icon": "\ud83d\udd10",
       "caseStudies": [
         {
           "label": "Port and logistics cyberattacks",
@@ -8823,7 +8820,7 @@
       "description": "A legal and administrative regime that protects critical technology and prevents dependency-creating acquisitions.",
       "mechanism": "The state lists controlled technologies, screens inbound and outbound investment, licenses exports and coordinates with allies on controls.",
       "hue": "#8B0000",
-      "icon": "🛡️",
+      "icon": "\ud83d\udee1\ufe0f",
       "caseStudies": [
         {
           "label": "Semiconductor export controls",
@@ -8846,7 +8843,7 @@
       "description": "A monitoring system for chokepoints, sanctions, weather, inventory and supplier distress.",
       "mechanism": "It combines trade, shipping, inventory and financial data; sets thresholds; and issues alerts to firms and agencies before a shortage becomes a crisis.",
       "hue": "#20B2AA",
-      "icon": "🚨",
+      "icon": "\ud83d\udea8",
       "caseStudies": [
         {
           "label": "Shipping and port monitoring",
@@ -8869,7 +8866,7 @@
       "description": "The institutional unit that organises doctoral training: admission, supervision, methods curriculum, thesis and degree.",
       "mechanism": "A school with a director and a scientific council admits candidates, assigns supervisors and runs the curriculum across the laboratories of a university or a research body.",
       "hue": "#6B8CAA",
-      "icon": "🎓",
+      "icon": "\ud83c\udf93",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/doctoral-school.md",
@@ -8883,12 +8880,39 @@
       "description": "An intensive short course of one to four weeks teaching a method, a technique or a field.",
       "mechanism": "A host, a director and a faculty of invited lecturers; admission by application; lectures, practical sessions and a project.",
       "hue": "#C9A227",
-      "icon": "☀️",
+      "icon": "\u2600\ufe0f",
       "caseStudies": [],
       "references": [],
       "note": "social/collective/governance/domain/education/summer-school.md",
       "noteTitle": "Summer School",
       "section": "Summer School",
+      "regime": "public"
+    },
+    {
+      "id": 369,
+      "name": "Success-Conditional Loan",
+      "description": "A public loan or repayable subsidy for R&D that falls due only if the project reaches commercial success.",
+      "mechanism": "The state advances capital and forgives or converts repayment on failure; on success the firm repays from the project's commercial revenue.",
+      "hue": "#B8860B",
+      "icon": "\ud83e\uddfe",
+      "caseStudies": [
+        {
+          "label": "Japan MITI VLSI Programme",
+          "note": "MITI's VLSI Technology Research Association (1976-1980) received success-conditional funds, repayable only if the resulting commercial production became profitable."
+        },
+        {
+          "label": "Japan Civil Transport Development Corporation",
+          "note": "CTDC (1973-1982), the predecessor of JADC, was the second named recipient; its repayment schedule was still under negotiation in 1982."
+        }
+      ],
+      "references": [
+        {
+          "label": "U.S. General Accounting Office. (1982). Industrial policy: Japan's flexible approach (GAO/ID-82-32)."
+        }
+      ],
+      "note": "social/collective/governance/domain/finance/instrument/success-conditional-loan.md",
+      "noteTitle": "Success-Conditional Loan",
+      "section": "",
       "regime": "public"
     }
   ],
@@ -10404,10 +10428,10 @@
       "strength": 3,
       "name": "Links researchers to industry and carries research into production",
       "conditions": [
-        "University–industry agreements"
+        "University\u2013industry agreements"
       ],
       "functions": [
-        "Industry–academia projects",
+        "Industry\u2013academia projects",
         "Research translation"
       ],
       "expectedOutcomes": [
@@ -10695,7 +10719,7 @@
       "strength": 3,
       "name": "Links fundamental science to industrial application",
       "conditions": [
-        "University–industry agreements"
+        "University\u2013industry agreements"
       ],
       "functions": [
         "Research translation"
@@ -11143,7 +11167,7 @@
       "instrument": 23,
       "role": "secondary",
       "strength": 3,
-      "name": "Institutionalizes public–private coordination",
+      "name": "Institutionalizes public\u2013private coordination",
       "conditions": [
         "Political commitment"
       ],
@@ -16560,7 +16584,7 @@
       "functions": [
         "Run an industrial census",
         "Maintain a firm registry",
-        "Publish input–output and trade statistics"
+        "Publish input\u2013output and trade statistics"
       ],
       "actors": [
         "Statistical office",
@@ -17957,6 +17981,85 @@
         "Release buffers on clear rules",
         "Refresh stockpiles"
       ]
+    },
+    {
+      "problem": 223,
+      "instrument": 369,
+      "role": "primary",
+      "strength": 4,
+      "name": "Shares the downside of high-risk R&D",
+      "conditions": [
+        "Verifiable success trigger",
+        "Enforceable repayment on success",
+        "Firm capability to commercialise"
+      ],
+      "functions": [
+        "Financing pre-commercial R&D without an outright grant"
+      ],
+      "actors": [
+        "Public development bank or ministry",
+        "Firm or research association",
+        "Independent auditor"
+      ],
+      "outcome": "More private R&D financed, with public recovery on commercial success",
+      "implementation": "A loan or repayable subsidy with a defined success trigger, audited revenue and a repayment schedule.",
+      "expectedOutcomes": [
+        "Raise private R&D investment",
+        "Recover public funds from successful projects"
+      ],
+      "incentiveStructure": {
+        "actors": [
+          "State financier",
+          "Firm",
+          "Auditor"
+        ],
+        "actions": [
+          "Fund the project",
+          "Pursue commercial success",
+          "Verify and repay"
+        ],
+        "payoffs": [
+          "Public recovery on success",
+          "Risk absorption on failure",
+          "Reputation and future access"
+        ],
+        "information": [
+          "The firm knows the project's prospects better than the state",
+          "Success is observed through the firm's accounts"
+        ],
+        "enforcement": [
+          "Repayment clause",
+          "Audit of the success trigger",
+          "Minimum repayment terms"
+        ],
+        "distortions": [
+          "principal-agent-drift",
+          "soft-budget-constraint"
+        ]
+      }
+    },
+    {
+      "problem": 233,
+      "instrument": 369,
+      "role": "secondary",
+      "strength": 3,
+      "name": "Bears project risk that private capital avoids",
+      "conditions": [
+        "Public balance sheet can carry the contingent claim",
+        "Exit route on success"
+      ],
+      "functions": [
+        "Risk-bearing capital for projects with delayed or uncertain returns"
+      ],
+      "actors": [
+        "State financier",
+        "Firm"
+      ],
+      "outcome": "Risk capital reaches projects the market will not finance",
+      "implementation": "Contingent repayment converts the public outlay into risk capital without taking equity.",
+      "expectedOutcomes": [
+        "Deepen risk finance for innovation"
+      ]
     }
   ],
   "references": [
@@ -18089,7 +18192,7 @@
       "label": "Freeman, C. (1987). Technology Policy and Economic Performance: Lessons from Japan. Pinter."
     },
     {
-      "label": "Lundvall, B.-Å. (ed.) (1992). National Systems of Innovation: Toward a Theory of Innovation and Interactive Learning. Pinter."
+      "label": "Lundvall, B.-\u00c5. (ed.) (1992). National Systems of Innovation: Toward a Theory of Innovation and Interactive Learning. Pinter."
     },
     {
       "label": "Mokyr, J. (2002). The Gifts of Athena: Historical Origins of the Knowledge Economy. Princeton University Press."
@@ -18104,13 +18207,13 @@
       "label": "Mazzucato, M. (2013). The Entrepreneurial State: Debunking Public vs. Private Sector Myths. Anthem Press."
     },
     {
-      "label": "Lerner, J. (2009). Boulevard of Broken Dreams: Why Public Efforts to Boost Entrepreneurship and Venture Capital Have Failed — and What to Do about It. Princeton University Press."
+      "label": "Lerner, J. (2009). Boulevard of Broken Dreams: Why Public Efforts to Boost Entrepreneurship and Venture Capital Have Failed \u2014 and What to Do about It. Princeton University Press."
     },
     {
-      "label": "Luo, Y., & Tung, R. L. (2007). International expansion of emerging market enterprises: A springboard perspective. Journal of International Business Studies, 38(4), 481–498."
+      "label": "Luo, Y., & Tung, R. L. (2007). International expansion of emerging market enterprises: A springboard perspective. Journal of International Business Studies, 38(4), 481\u2013498."
     },
     {
-      "label": "Rui, H., & Yip, G. S. (2008). Foreign acquisitions by Chinese firms: A strategic intent perspective. Journal of World Business, 43(2), 213–226."
+      "label": "Rui, H., & Yip, G. S. (2008). Foreign acquisitions by Chinese firms: A strategic intent perspective. Journal of World Business, 43(2), 213\u2013226."
     },
     {
       "label": "Spin-offs",
@@ -18127,7 +18230,7 @@
       "label": "Block, F., & Keller, M. R. (2011). State of Innovation: The U.S. Government's Role in Technology Development. Paradigm Publishers."
     },
     {
-      "label": "World Trade Organization. (1994). Agreement on Trade-Related Aspects of Intellectual Property Rights. — Art. 31 and Art. 31bis."
+      "label": "World Trade Organization. (1994). Agreement on Trade-Related Aspects of Intellectual Property Rights. \u2014 Art. 31 and Art. 31bis."
     },
     {
       "label": "World Trade Organization. (2001). Doha Declaration on the TRIPS Agreement and Public Health."
@@ -18136,7 +18239,7 @@
       "label": "Correa, C. M. (2000). Intellectual Property Rights, the WTO and Developing Countries: The TRIPS Agreement and Policy Options. Zed Books."
     },
     {
-      "label": "’t Hoen, E. (2009). The Global Politics of Pharmaceutical Monopoly Power: Drug Patents, Access, Innovation and the Application of the WTO Doha Declaration on TRIPS and Public Health. AMB Publishers."
+      "label": "\u2019t Hoen, E. (2009). The Global Politics of Pharmaceutical Monopoly Power: Drug Patents, Access, Innovation and the Application of the WTO Doha Declaration on TRIPS and Public Health. AMB Publishers."
     },
     {
       "label": "Westney, D. E. (1987). Imitation and Innovation: The Transfer of Western Organizational Patterns to Meiji Japan. Harvard University Press."
@@ -18145,13 +18248,13 @@
       "label": "Jansen, M. B. (2000). The Making of Modern Japan. Harvard University Press."
     },
     {
-      "label": "Justi, J. H. G. von (1755). Staatswirtschaft. — the cameralist state economy and its statistical foundations."
+      "label": "Justi, J. H. G. von (1755). Staatswirtschaft. \u2014 the cameralist state economy and its statistical foundations."
     },
     {
-      "label": "Justi, J. H. G. von (1756). Grundsätze der Polizeiwissenschaft. — the cameralist science of administration and regulation."
+      "label": "Justi, J. H. G. von (1756). Grunds\u00e4tze der Polizeiwissenschaft. \u2014 the cameralist science of administration and regulation."
     },
     {
-      "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750–1840. Cambridge University Press."
+      "label": "Tribe, K. (1988). Governing Economy: The Reformation of German Economic Discourse 1750\u20131840. Cambridge University Press."
     },
     {
       "label": "Cole, C. W. (1939). Colbert and a Century of French Mercantilism. Columbia University Press."

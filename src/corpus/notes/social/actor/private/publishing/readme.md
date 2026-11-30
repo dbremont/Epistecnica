@@ -19,4 +19,5 @@ This shelf is a kind family under the [Organization](/view.html?p=notes/social/a
 - [Organization](/view.html?p=notes/social/actor/organization.md) — the compound unit this kind instantiates.
 - [Actor](/view.html?p=notes/social/actor/private-actor.md) — the root hub of the actor typology.
 - [The Royal Society of London for Improving Natural Knowledge](/view.html?p=notes/social/actor/private/research/gbr/the-royal-society-of-london-for-improving-natural-knowledge.md) — the learned society that publishes the founding journal without being it.
+- [Fondo de Cultura Económica (FCE)](/view.html?p=notes/social/collective/governance/actor/instance/culture/fondo-de-cultura-economica.md) — the same kind publicly owned: a state publisher with its own catalogue, bookstores and foreign branches, filed on the public-actor shelf.
 - [Research](/view.html?p=notes/social/meta/facet/research.md) — the facet under which the shelf's organizations sit.

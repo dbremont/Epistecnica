@@ -38,8 +38,16 @@ tags: [note, social]
 | Agriculture and Agri-Food Canada (AAFC) | Public Agency | Role: Supports agricultural development, research, and trade. | Established: 1867; Leader: Lawrence MacAulay; Parent: Government of Canada |
 | Natural Resources Canada (NRCan) | Public Agency | Role: Manages natural resources, supports energy development, and promotes sustainable practices. | Established: 1994 (formerly Department of Energy, Mines and Resources); Leader: Jonathan Wilkinson; Parent: Government of Canada |
 | Canada Revenue Agency (CRA) | Public Agency | Role: Administers tax laws, collects revenue, and ensures compliance with federal tax regulations. | Established: 1999 (formerly Revenue Canada); Leader: Bob Hamilton; Parent: Government of Canada |
+| Pre-Confederation (Before 1867) | Policy | - Indigenous economies based on trade, hunting, fishing, and agriculture.<br>- Early European settlement focused on fur trade and fishing.<br>- Development of Atlantic colonies’ shipbuilding and timber industries.<br>- Mercantilist policies under British and French rule. | Productive policy |
+| Confederation to World War I (1867-1914) | Policy | - Confederation in 1867 united colonies into the Dominion of Canada.<br>- National Policy (1879) introduced protective tariffs to foster domestic manufacturing.<br>- Expansion of railways, notably the Canadian Pacific Railway (CPR), spurred industrial growth.<br>- Growth of industries such as textiles, food processing, and steel. | Productive policy |
+| World War I and Interwar Period (1914-1939) | Policy | - Economic boom during WWI driven by demand for war supplies.<br>- Post-war transition and industrial diversification.<br>- The Great Depression prompted government intervention in the economy, including public works and relief programs.<br>- Formation of the Bank of Canada in 1934 to manage monetary policy. | Productive policy |
+| World War II and Post-War Boom (1939-1960s) | Policy | - Wartime mobilization led to industrial expansion and full employment.<br>- Post-war policies focused on economic expansion and infrastructure development.<br>- Development of key industries such as automotive, aerospace, and energy.<br>- Establishment of social welfare programs and public healthcare. | Productive policy |
+| Modernization and Globalization (1970s-1990s) | Policy | - Economic diversification with growth in the service sector and high-tech industries.<br>- Expansion of the oil and gas industry, particularly in Alberta.<br>- Canada-US Free Trade Agreement (1988) and NAFTA (1994) boosted trade and economic integration.<br>- Shift towards deregulation and privatization in various sectors. | Productive policy |
+| 21st Century (2000s-Present) | Policy | - Continued economic growth driven by technology, finance, and natural resources.<br>- Impact of the 2008 global financial crisis and subsequent recovery efforts.<br>- Emphasis on innovation, green technologies, and sustainable development.<br>- Comprehensive Economic and Trade Agreement (CETA) with the European Union (2016) and other trade agreements.<br>- Focus on digital economy and Industry 4.0 initiatives.<br>- Industrial policy initiatives to support clean energy and reduce carbon emissions. | Productive policy |
 
 This table provides an overview of significant economic statecraft institutions in Canada, highlighting their establishment dates, leadership, parent organizations, and key roles and functions. These institutions have played crucial roles in shaping Canada's economic policies, supporting trade, and fostering economic growth.
+
+
 
 ## Production Facet
 
@@ -125,23 +133,6 @@ This table provides an overview of significant R&D actors in Canada, highlightin
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 6 elements — Pre-Confederation (Before 1867), Confederation to World War I (1867-1914), World War I and Interwar Period (1914-1939), World War II and Post-War Boom (1939-1960s), Modernization and Globalization (1970s-1990s), and 1 more. The table sets out each with its type and description. Creating a detailed table of Canada's industrial policy since 1500 involves summarizing key periods and developments over several centuries. Here’s an overview highlighting major milestones and policy shifts in Canada's industrial history:
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Pre-Confederation (Before 1867) | Policy | - Indigenous economies based on trade, hunting, fishing, and agriculture.<br>- Early European settlement focused on fur trade and fishing.<br>- Development of Atlantic colonies’ shipbuilding and timber industries.<br>- Mercantilist policies under British and French rule. |
-| Confederation to World War I (1867-1914) | Policy | - Confederation in 1867 united colonies into the Dominion of Canada.<br>- National Policy (1879) introduced protective tariffs to foster domestic manufacturing.<br>- Expansion of railways, notably the Canadian Pacific Railway (CPR), spurred industrial growth.<br>- Growth of industries such as textiles, food processing, and steel. |
-| World War I and Interwar Period (1914-1939) | Policy | - Economic boom during WWI driven by demand for war supplies.<br>- Post-war transition and industrial diversification.<br>- The Great Depression prompted government intervention in the economy, including public works and relief programs.<br>- Formation of the Bank of Canada in 1934 to manage monetary policy. |
-| World War II and Post-War Boom (1939-1960s) | Policy | - Wartime mobilization led to industrial expansion and full employment.<br>- Post-war policies focused on economic expansion and infrastructure development.<br>- Development of key industries such as automotive, aerospace, and energy.<br>- Establishment of social welfare programs and public healthcare. |
-| Modernization and Globalization (1970s-1990s) | Policy | - Economic diversification with growth in the service sector and high-tech industries.<br>- Expansion of the oil and gas industry, particularly in Alberta.<br>- Canada-US Free Trade Agreement (1988) and NAFTA (1994) boosted trade and economic integration.<br>- Shift towards deregulation and privatization in various sectors. |
-| 21st Century (2000s-Present) | Policy | - Continued economic growth driven by technology, finance, and natural resources.<br>- Impact of the 2008 global financial crisis and subsequent recovery efforts.<br>- Emphasis on innovation, green technologies, and sustainable development.<br>- Comprehensive Economic and Trade Agreement (CETA) with the European Union (2016) and other trade agreements.<br>- Focus on digital economy and Industry 4.0 initiatives.<br>- Industrial policy initiatives to support clean energy and reduce carbon emissions. |
-
-This table provides an overview of significant periods and developments in Canada's industrial policy, reflecting the evolution of economic strategies and industrial growth from pre-Confederation times to the present day.
 
 ## Political Facet
 

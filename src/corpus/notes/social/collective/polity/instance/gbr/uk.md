@@ -25,6 +25,27 @@ tags: [note, social]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Statute of Artificers (1563) | Policy | Description: Regulated apprenticeships and employment in crafts and trades; Impact and Notes: Established control over labor markets and skill development; Period: 1500s | Productive policy |
+| Navigation Acts (1651-1660) | Policy | Description: Restricted colonial trade to English ships; Impact and Notes: Strengthened English maritime and commercial power; Period: 1600s | Productive policy |
+| Calico Acts (1700, 1721) | Policy | Description: Banned import of printed cotton fabrics to protect the domestic textile industry; Impact and Notes: Encouraged growth of the British textile industry; Period: 1700s | Productive policy |
+| Agricultural Reports | Policy | Description: Reports commissioned to study and recommend improvements in farming practices; Impact and Notes: Provided valuable data and recommendations for agricultural advancements; Period: 1770s-1800s | Productive policy |
+| Introduction of New Crops and Techniques | Policy | Description: Promotion of crops like turnips and clover and techniques such as crop rotation and selective breeding; Impact and Notes: Improved soil fertility, crop yields, and livestock quality; Period: 1800s | Productive policy |
+| Corn Laws (1815-1846) | Policy | Description: Imposed tariffs on imported grain to protect domestic agriculture; Impact and Notes: This led to the Anti-Corn Law League and its eventual repeal, promoting free trade; Period: 1800s | Productive policy |
+| Factory Acts (1833-1878) | Policy | Description: Series of laws regulating working conditions in factories; Impact and Notes: Improved labor conditions, particularly for women and children; Period: 1800s | Productive policy |
+| National Insurance Act (1911) | Policy | Description: Introduced social insurance for workers; Impact and Notes: An early form of social security and welfare; Period: 1900s | Productive policy |
+| Nationalization (1945-1951) | Policy | Description: Post-war Labour government nationalized key industries (coal, steel, rail); Impact and Notes: Aimed to rebuild and control essential industries; Period: 1940s | Productive policy |
+| Industrial Reorganization Corporation (1966) | Policy | Description: Promoted mergers and efficiency in key industries; Impact and Notes: Focused on modernizing and consolidating industries; Period: 1960s | Productive policy |
+| Privatization (1980s) | Policy | Description: Thatcher's government privatized many state-owned industries (telecom, energy); Impact and Notes: Shift towards free market economy, reduced government intervention; Period: 1980s | Productive policy |
+| Enterprise Zones (1981) | Policy | Description: Designated areas with tax incentives to encourage economic growth; Impact and Notes: Stimulated investment and job creation in targeted regions; Period: 1990s | Productive policy |
+| Science and Innovation Investment Framework (2004-2014) | Policy | Description: Long-term strategy to increase R&D investment and innovation; Impact and Notes: Strengthened UK's position in global science and technology sectors; Period: 2000s | Productive policy |
+| Industrial Strategy (2017) | Policy | Description: Focused on five foundations: ideas, people, infrastructure, business environment, and places; Impact and Notes: Aimed to boost productivity and ensure balanced regional growth; Period: 2010s | Productive policy |
+| UK Research and Development Roadmap (2020) | Policy | Description: Plan to increase R&D investment to 2.4% of GDP by 2027; Impact and Notes: Aims to position the UK as a global leader in science and technology; Period: 2020s | Productive policy |
+| 1785 | Policy | Name of the Act: Act to Prevent the Exportation of Utensils Made Use of in the Cotton, Linen, Woollen, and Silk Manufactures of this Kingdom; Description: It prohibited the export of machinery and tools used in textile manufacturing.; Impact: She maintained Britain's competitive edge in textile manufacturing. | Productive policy |
+| 1799 | Policy | Name of the Act: Exportation of Tools Act; Description: She expanded the 1785 Act to include more types of machinery and tools used in various manufacturing processes.; Impact: It strengthened Britain's position as a leading industrial nation. | Productive policy |
+| 1824 | Policy | Name of the Act: An Act to Amend the Laws Relating to the Exportation of Tools and Utensils Made Use of in the Manufactures of Great Britain; Description: Reinforced previous prohibitions and extended the list of restricted items.; Impact: It continued to enforce restrictions to maintain Britain's technological superiority. | Productive policy |
+| 1843 | Policy | Name of the Act: An Act to Amend an Act for the Further Prevention of the Exportation of Tools and Utensils Used in the Manufactures of Great Britain; Description: It was adjusted, and the enforcement of previous laws was clarified to prevent the exportation of advanced manufacturing equipment.; Impact: Ensured Britain's advanced manufacturing technology remained within the country. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -90,6 +111,7 @@ tags: [note, social]
 | University College London (UCL) | Academic Institution | Type: Academic Institution; Founded: 1826; Role: Conducts multidisciplinary research across various fields |
 | Imperial College London | Academic Institution | Type: Academic Institution; Founded: 1907; Role: Focuses on science, engineering, medicine, and business |
 | National Physical Laboratory (NPL) | Research Institution | Type: Research Institution; Founded: 1900; Role: Conducts research in physical sciences |
+| [Advisory Committee for Aeronautics (ACA)](/view.html?p=notes/social/collective/governance/actor/instance/administration/advisory-committee-for-aeronautics.md) | Public Research Promotion Organization | Type: Government research-promotion council; Founded: 1909; Defunct Year: 1980; Role: Superintended aeronautical research at the NPL and advised government |
 | Medical Research Council (MRC) | Research Council | Type: Research Council; Founded: 1913; Role: Funds and conducts medical research |
 | Cavendish Laboratory | Research Institution | Type: Research Institution; Founded: 1874; Role: Conducts research in physics |
 | SERC (Science and Engineering Research Council) | Research Council | Type: Research Council; Founded: 1965; Defunct Year: 1994; Role: Funded research in science and engineering |
@@ -109,39 +131,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 19 elements — Statute of Artificers (1563), Navigation Acts (1651-1660), Calico Acts (1700, 1721), Agricultural Reports, Introduction of New Crops and Techniques, and 14 more. The table sets out each with its type and description.
-
-> Here is a comprehensive table summarizing key industrial policies in the UK from the 1500s to the present, highlighting major initiatives and their impacts:
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Statute of Artificers (1563) | Policy | Description: Regulated apprenticeships and employment in crafts and trades; Impact and Notes: Established control over labor markets and skill development; Period: 1500s |
-| Navigation Acts (1651-1660) | Policy | Description: Restricted colonial trade to English ships; Impact and Notes: Strengthened English maritime and commercial power; Period: 1600s |
-| Calico Acts (1700, 1721) | Policy | Description: Banned import of printed cotton fabrics to protect the domestic textile industry; Impact and Notes: Encouraged growth of the British textile industry; Period: 1700s |
-| Agricultural Reports | Policy | Description: Reports commissioned to study and recommend improvements in farming practices; Impact and Notes: Provided valuable data and recommendations for agricultural advancements; Period: 1770s-1800s |
-| Introduction of New Crops and Techniques | Policy | Description: Promotion of crops like turnips and clover and techniques such as crop rotation and selective breeding; Impact and Notes: Improved soil fertility, crop yields, and livestock quality; Period: 1800s |
-| Corn Laws (1815-1846) | Policy | Description: Imposed tariffs on imported grain to protect domestic agriculture; Impact and Notes: This led to the Anti-Corn Law League and its eventual repeal, promoting free trade; Period: 1800s |
-| Factory Acts (1833-1878) | Policy | Description: Series of laws regulating working conditions in factories; Impact and Notes: Improved labor conditions, particularly for women and children; Period: 1800s |
-| National Insurance Act (1911) | Policy | Description: Introduced social insurance for workers; Impact and Notes: An early form of social security and welfare; Period: 1900s |
-| Nationalization (1945-1951) | Policy | Description: Post-war Labour government nationalized key industries (coal, steel, rail); Impact and Notes: Aimed to rebuild and control essential industries; Period: 1940s |
-| Industrial Reorganization Corporation (1966) | Policy | Description: Promoted mergers and efficiency in key industries; Impact and Notes: Focused on modernizing and consolidating industries; Period: 1960s |
-| Privatization (1980s) | Policy | Description: Thatcher's government privatized many state-owned industries (telecom, energy); Impact and Notes: Shift towards free market economy, reduced government intervention; Period: 1980s |
-| Enterprise Zones (1981) | Policy | Description: Designated areas with tax incentives to encourage economic growth; Impact and Notes: Stimulated investment and job creation in targeted regions; Period: 1990s |
-| Science and Innovation Investment Framework (2004-2014) | Policy | Description: Long-term strategy to increase R&D investment and innovation; Impact and Notes: Strengthened UK's position in global science and technology sectors; Period: 2000s |
-| Industrial Strategy (2017) | Policy | Description: Focused on five foundations: ideas, people, infrastructure, business environment, and places; Impact and Notes: Aimed to boost productivity and ensure balanced regional growth; Period: 2010s |
-| UK Research and Development Roadmap (2020) | Policy | Description: Plan to increase R&D investment to 2.4% of GDP by 2027; Impact and Notes: Aims to position the UK as a global leader in science and technology; Period: 2020s |
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1785 | Policy | Name of the Act: Act to Prevent the Exportation of Utensils Made Use of in the Cotton, Linen, Woollen, and Silk Manufactures of this Kingdom; Description: It prohibited the export of machinery and tools used in textile manufacturing.; Impact: She maintained Britain's competitive edge in textile manufacturing. |
-| 1799 | Policy | Name of the Act: Exportation of Tools Act; Description: She expanded the 1785 Act to include more types of machinery and tools used in various manufacturing processes.; Impact: It strengthened Britain's position as a leading industrial nation. |
-| 1824 | Policy | Name of the Act: An Act to Amend the Laws Relating to the Exportation of Tools and Utensils Made Use of in the Manufactures of Great Britain; Description: Reinforced previous prohibitions and extended the list of restricted items.; Impact: It continued to enforce restrictions to maintain Britain's technological superiority. |
-| 1843 | Policy | Name of the Act: An Act to Amend an Act for the Further Prevention of the Exportation of Tools and Utensils Used in the Manufactures of Great Britain; Description: It was adjusted, and the enforcement of previous laws was clarified to prevent the exportation of advanced manufacturing equipment.; Impact: Ensured Britain's advanced manufacturing technology remained within the country. |
 
 ## Political Facet
 
@@ -172,6 +161,9 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
+
+## QA
+
 
 ## References
 

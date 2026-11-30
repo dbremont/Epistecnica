@@ -10,7 +10,7 @@ tags: [note, social, facet, meta, method]
 
 ### Facet Profile
 
-- Technical Domain Set
+- Technical Domain
 - Technical Life Cycle Coverage
 - Financing Model Set
 - Inter-Actor Interaction Set

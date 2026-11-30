@@ -22,6 +22,7 @@ tags: [note, social, governance, domain, finance, instrument, catalog]
 | [Voucher](/view.html?p=notes/social/collective/governance/domain/finance/voucher.md) | The demand-side entitlement: mechanics, cream-skimming and the grant comparison | — |
 | [Fund of Funds](/view.html?p=notes/social/collective/governance/domain/finance/instrument/fund-of-funds.md) | The vehicle that selects, allocates to and monitors underlying funds | — |
 | [Mother Fund](/view.html?p=notes/social/collective/governance/domain/finance/instrument/mother-fund.md) | The public anchor that capitalises a family of daughter funds | — |
+| [Success-Conditional Loan](/view.html?p=notes/social/collective/governance/domain/finance/instrument/success-conditional-loan.md) | Public capital repaid only on commercial success; the MITI VLSI and CTDC cases | 1 |
 
 ## Instrument families
 

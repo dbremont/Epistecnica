@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Export Credit Agency
 
-> Provides financing and guarantees for exporters.
+> Provides financing and guarantees for exporters. The [Export Credit Agency](/view.html?p=notes/social/collective/governance/actor/type/export-credit-agency.md) type note carries the two books, the instrument set and the OECD Arrangement/WTO discipline.
 
 **Mechanism.** Provides financing and guarantees for exporters.
 

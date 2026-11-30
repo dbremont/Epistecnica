@@ -33,6 +33,8 @@ How japan master the internal combustion engine?
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -133,16 +135,6 @@ How japan master the internal combustion engine?
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -186,15 +178,15 @@ How japan master the internal combustion engine?
 | GRIPS Center for Science, Technology and Innovation Policy | Polity | Research focus: Research on the design and governance of science, technology, and innovation policy; Website: [GRIPS research centers](https://www.grips.ac.jp/en/) |
 | Academic research groups in public administration and public policy | Polity | Research focus: Bureaucratic organization, administrative reform, decentralization, and implementation; Website: [CiNii Research](https://cir.nii.ac.jp/) |
 
-> The three tables are the **mapping** of the field — who commissions, who produces, where it is published — and the caveat is the usual one: affiliation is not influence. The question worth asking of any body here is which one has a channel into a live decision, not which one publishes most.
+The three tables are the **mapping** of the field — who commissions, who produces, where it is published — and the caveat is the usual one: affiliation is not influence. The question worth asking of any body here is which one has a channel into a live decision, not which one publishes most.
 
-> Political Model
+Political Model
 
-> Governance Model
+Governance Model
 
-> The Higher Level Public Official Examination (国家公務員総合職試験, Kokka Komuin Sogoshoku Shiken).
+The Higher Level Public Official Examination (国家公務員総合職試験, Kokka Komuin Sogoshoku Shiken).
 
-> Seniority carried real institutional weight. In 1963 the retiring vice-minister recommended [Shigeru Sahashi](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md); the minister overruled the recommendation, the ministry's routine work came to a standstill in protest, and Sahashi took the post only after a new minister replaced the one who had blocked him.
+Seniority carried real institutional weight. In 1963 the retiring vice-minister recommended [Shigeru Sahashi](/view.html?p=notes/social/actor/private/persona/shigeru-sahashi.md); the minister overruled the recommendation, the ministry's routine work came to a standstill in protest, and Sahashi took the post only after a new minister replaced the one who had blocked him.
 
 [Liberal Democratic Party](https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan))
 
@@ -242,9 +234,9 @@ The postwar side has its counterpart in [Shigeru Sahashi](/view.html?p=notes/soc
 | Nakakita, T. (1993). Trade and capital liberalisation policy. In Kosai & Teranishi (Eds.), *Economic Reform in Post-war Japan* (pp. 275–306). University of Tokyo Press (in Japanese). | The Japanese-language account of liberalisation as policy |
 | Noland, M., & Pack, H. (2003). *Industrial Policy in an Era of Globalization: Lessons from Asia*. Peterson Institute. | The comparative lesson for later industrial policy |
 
-> Two lessons are worth carrying out of the table. The first is methodological: the effects are **heterogeneous across firms**, so a policy that looks good in the aggregate can be a transfer between firms in the same industry — the "cuts two ways" finding. The second is historical: much of what is credited to industrial policy was **liberalisation** (quota removal, technology imports, capital opening), which is a policy of *removing* an instrument rather than adding one.
+Two lessons are worth carrying out of the table. The first is methodological: the effects are **heterogeneous across firms**, so a policy that looks good in the aggregate can be a transfer between firms in the same industry — the "cuts two ways" finding. The second is historical: much of what is credited to industrial policy was **liberalisation** (quota removal, technology imports, capital opening), which is a policy of *removing* an instrument rather than adding one.
 
-> The institutional side — who produced the policy and who evaluated it — is mapped in [Public Policy Research Actors](#sec-public-policy-research-actors) above, and the evaluation question is the subject of [Yuasa (2025)](/view.html?p=documents/papers/yuasa-2025-policy-implementation-evaluation-japan.md).
+The institutional side — who produced the policy and who evaluated it — is mapped in [Public Policy Research Actors](#sec-public-policy-research-actors) above, and the evaluation question is the subject of [Yuasa (2025)](/view.html?p=documents/papers/yuasa-2025-policy-implementation-evaluation-japan.md).
 
 ### Japan Debt Riddle
 
@@ -486,6 +478,7 @@ During the Meiji period (1868–1912), the Japanese government established numer
 - [Sogo shosha](https://en.wikipedia.org/wiki/Sogo_shosha). Trading Companies ; Tool used by Japan to Increase Exports.
  - https://cepr.org/voxeu/columns/us-japanese-knowledge-transfer-programme-aftermath-wwii
 - [Green (1995) — Arming Japan](/view.html?p=documents/books/green-1995-arming-japan.md) — defence production as industrial policy under an alliance constraint
+- Central Intelligence Agency, Directorate of Intelligence. (1982). *Japan: Aims and instruments of industrial policy* (Report No. EA 82-10103). https://www.cia.gov/readingroom/docs/CIA-RDP84S00554R000100150001-1.pdf
 
 - [A Template to Profile a Country](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-a-country.md) — the template this profile follows.
 - [Collective](/view.html?p=notes/social/collective/readme.md) — the genus and its agency, membership, organization and territoriality.

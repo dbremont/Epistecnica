@@ -34,6 +34,18 @@ Readable secondarily through its Synontic offer reading (product-as-`Price / Ass
 | Price / Asset `(→ Part)` Product `(→ Part)` Price / Asset `(→ Part)` Cheese | Dairy good traded fresh and aged. |
 | Price / Asset `(→ Part)` Product `(→ Part)` Price / Asset `(→ Part)` Wine | Fermented beverage good traded bottled and bulk. |
 
+## How to Classify Products: Towards a Product Taxonomy
+
+- **Technical Goods:** Goods whose existence depends on the application and embodiment of techniques. They are not found in nature in their produced form; rather, they are created through purposeful technical intervention. Examples: machinery, automobiles, electronic devices, and synthetic materials.
+
+- **Non-Necessarily Technical Goods:** Goods that can be obtained directly from nature without requiring substantial technical transformation of the underlying resource. Their production can nevertheless be improved through the application of techniques, increasing yields, quality, or productivity. Examples: agricultural products, timber, and naturally occurring minerals.
+
+- **Quasi-Technical Goods:** Goods whose underlying forms or biological counterparts exist in nature but whose production or properties can be substantially transformed through technical intervention. Examples: genetically modified organisms (GMOs), selectively bred crops, and engineered biological materials.
+
+- **Short-Cycle Technical Goods**: Technical goods characterized by relatively short technological development and replacement cycles. Their technical specifications, components, designs, and production processes undergo frequent modification, improvement, or obsolescence. Examples: consumer electronics, smartphones, semiconductors, and certain software-intensive devices.
+
+- **Long-Cycle Technical Goods**: Technical goods characterized by relatively long technological development and replacement cycles. Their underlying technical architectures, engineering principles, and production systems tend to remain relevant over extended periods, even as incremental improvements occur. Examples: aircraft, industrial machinery, power-generation equipment, ships, and large infrastructure systems.
+
 ## References
 
 - Produceologia `docs/Catalog/Product.md` and `docs/Catalog/Good/Agriculture/`

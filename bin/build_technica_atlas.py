@@ -53,7 +53,7 @@ TAXONOMY_KEY = 'taxonomy'
 ARCHIVED = TECH / 'atlas-taxonomy.json'
 
 GUIDE = ('https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/'
-         'main/app/notes/data/meta/philosophia-artium-technicarum-et-operis.md')
+         'main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md')
 
 TWO = '| Instance Tree Path | Description |'
 TAGS = re.compile(r'^tags:\s*\[(.*?)\]', re.M)

@@ -100,7 +100,7 @@ What a market is not:
 | **Market Structure**      | Pattern of actor types, interaction forms, and distribution of roles          | Oligopoly; platform economy                                        | → State + Tagging System + Regulation                          |
 | **Information Asymmetry** | Unequal distribution of relevant market knowledge between actors              | Insider trading; used car market                                   | → Tagging System + Environment + Regulation                    |
 | **Trust**                 | Expectation of consistent, rule-abiding behavior in transactions              | Trusted seller on Amazon; brand reputation                         | → Regulation + Tagging System + Environment                    |
-| **Market Failure**        | Condition where allocation via market is suboptimal or breaks down            | Pollution externality; health insurance adverse selection          | → Dynamics + State + Environment + Regulation                  |
+| **[Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md)** | Condition where allocation via market is suboptimal or breaks down            | Pollution externality; health insurance adverse selection          | → Dynamics + State + Environment + Regulation                  |
 | **Market Design**         | Deliberate shaping of rules and mechanisms to achieve desired market outcomes | FCC spectrum auctions; kidney exchange market                      | → Regulation + Market Mechanism + Environment + Tagging System |
 |**Market Saturation**|A condition in which existing supply meets or exceeds potential demand, limiting growth|Smartphone market in developed countries; soda market in the U.S.|→ Demand + Supply + Dynamics + State|
 
@@ -178,7 +178,7 @@ What a market is not:
 | Investor Information | Financial markets allocate capital by providing investors with information about firms' financial health, performance, and prospects. Indicators like stock prices and bond yields guide decisions. |
 | Feedback Mechanism | Markets continually adjust to new information and changing conditions, with real-time adjustments in resource allocation based on news, innovations, and shifts in supply and demand factors. |
 | Risk Assessment | Markets provide information about investment risks and economic activities, with risk premiums in financial markets helping investors assess the level of risk and expected return of investments. |
-| Market Failures | Despite their effectiveness, markets can experience failures such as information asymmetry, externalities, and imperfect competition, which may distort resource allocation and require government intervention. |
+| [Market Failures](/view.html?p=notes/social/coordinator/market/market-failure.md) | Despite their effectiveness, markets can experience failures such as information asymmetry, externalities, and imperfect competition, which may distort resource allocation and require [government intervention](/view.html?p=notes/social/collective/governance/failure/government-failure.md). |
 
 This table captures the various roles that markets play in efficiently distributing information to economic agents, highlighting both market mechanisms' benefits and potential limitations.
 

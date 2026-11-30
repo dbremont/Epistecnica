@@ -63,5 +63,5 @@ exception): inputs consumed by technical activity, individuated by mineral feeds
 - [Technical Material](/view.html?p=notes/technica/production/industry/technical-material.md) (parent: all intentionally transformed matter)
 - [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/technical-biogenic-material.md) (sibling: living-feedstock family)
 - [Natural Abiogenic](/view.html?p=notes/nature/earth-material.md) (feedstock reading: all physical matter not made by life)
-- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain set)
+- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain)
 - [Materiotecnia](/view.html?p=notes/technica/production/industry/materiotecnia.md) (material investigation and design discipline)

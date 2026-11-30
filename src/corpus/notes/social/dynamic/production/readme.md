@@ -4,22 +4,24 @@ tags: [note, social, dynamic, production, catalog]
 
 # Production
 
-> The production shelf of the Dynamic branch is a **signpost**, not a collection. The production process — technologies, industries, techniques, productive systems and production models — is worked in [Technica / Production](/view.html?p=notes/technica/production/readme.md). The goods it produces are worked in [Good](/view.html?p=notes/social/good/readme.md). This note points to both and records where the former production notes now live.
+> The production shelf of the Dynamic branch carries the **resource side** of production and otherwise **signposts** the rest. The resources an economy draws on and the way they are used, underused, distributed and moved by the cycle are worked here in [Production Resource](/view.html?p=notes/social/dynamic/production/production-resource.md). The production process — technologies, industries, techniques, productive systems and production models — is worked in [Technica / Production](/view.html?p=notes/technica/production/readme.md). The goods it produces are worked in [Good](/view.html?p=notes/social/good/readme.md). This note points to both and records where the former production notes now live.
 
 ## Production
 
+- [Production Resource](/view.html?p=notes/social/dynamic/production/production-resource.md) — the resource side: types, utilization and underutilization, distribution, employment, wages, prices and the cycle.
 - [Production (technica)](/view.html?p=notes/technica/production/readme.md) — the process, industries, techniques and productive systems.
 - [Production Matrix](/view.html?p=notes/social/observation/state/matrix.md) — the state/observation reading and its change dynamics.
 - [Production Function](/view.html?p=notes/epistemica/singular/production-function.md) — the epistemic blueprint for input–output mappings.
 - [Industry Analysis](/view.html?p=notes/epistemica/singular/industry-analysis.md) — the framework for studying how an industry operates and evolves.
 - [Production Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the governance instrument that moves production up the value chain.
+- [Product Space](/view.html?p=notes/epistemica/representation/production/product-space.md) — the abstract product-space representation, on the epistemic representation shelf.
 
 ## Good
 
 - [Good](/view.html?p=notes/social/good/readme.md) — the goods catalog.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
-- [Agriculture](/view.html?p=notes/social/good/agriculture/readme.md) — the agricultural goods shelf.
-- [Good-Producing Good](/corpus/notes/social/good/good-producing-good.html) — the goods whose product is another good.
+- [Agriculture](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the agricultural goods shelf.
+- [Good-Producing Good](/corpus/notes/technica/production/good/good-producing-good.html) — the goods whose product is another good.
 - [Public Good](/view.html?p=notes/social/good/public-good.md) — the non-excludable, non-rival case.
 
 ## Where the former production notes went

@@ -34,6 +34,15 @@ tags: [note, social]
 | League of Nations Secretariat | Public Agency | Role: Facilitated international diplomacy and economic cooperation; Impact and Notes: Played a significant role in international diplomacy and economic collaboration | Establishment Year: 1919; Defunct Year: 1946 |
 | European Free Trade Association (EFTA) | Public Agency | Role: Promotes free trade and economic integration among member states; Impact and Notes: Enhances trade and economic cooperation among member countries, including Switzerland | Establishment Year: 1960 |
 | World Trade Organization (WTO) | Public Agency | Role: Regulates international trade, ensures trade compliance and dispute resolution; Impact and Notes: Switzerland is an active member, supporting global trade regulations and dispute resolutions | Establishment Year: 1995 (GATT since 1948) |
+| Industrialization and Economic Development | Policy | Period: **Late 19th Century**; Implementation Year: 1880s-1900s; Key Aspects: Focus on developing textile, machinery, and chemical industries; Impact and Notes: Rapid industrial growth, established Switzerland as an industrial economy, improved infrastructure | Productive policy |
+| Reconstruction and Modernization | Policy | Period: **Post-WWII (1945-1960s)**; Implementation Year: 1945-1960s; Key Aspects: Reconstruction of war-affected areas, modernization of industries; Impact and Notes: Economic recovery and modernization, growth in manufacturing and services sectors | Productive policy |
+| Export Promotion and Trade Liberalization | Policy | Period: **1950s-1970s**; Implementation Year: 1950s-1970s; Key Aspects: Policies to promote exports, reduce trade barriers; Impact and Notes: Increased international trade, strengthened global economic ties | Productive policy |
+| High-Technology Industry Promotion | Policy | Period: **1970s-1980s**; Implementation Year: 1970s-1980s; Key Aspects: Support for high-tech industries such as pharmaceuticals, biotech, and electronics; Impact and Notes: Growth in high-tech sectors, increased R&D investment, strengthened innovation capacity | Productive policy |
+| Economic Liberalization and EU Relations | Policy | Period: **1990s**; Implementation Year: 1990s; Key Aspects: Market liberalization, bilateral agreements with the European Union; Impact and Notes: Economic growth, increased integration with European markets, retention of non-EU status | Productive policy |
+| Sustainable Development and Green Technologies | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Focus on sustainability, renewable energy, and environmental technologies; Impact and Notes: Leadership in sustainable development, growth in green technology sectors | Productive policy |
+| Innovation and Digital Transformation | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Emphasis on digitalization, Industry 4.0, and innovation ecosystems; Impact and Notes: Enhanced global competitiveness in digital and high-tech industries, strong innovation ecosystem | Productive policy |
+
+
 
 ## Production Facet
 
@@ -154,22 +163,6 @@ tags: [note, social]
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 7 elements — Industrialization and Economic Development, Reconstruction and Modernization, Export Promotion and Trade Liberalization, High-Technology Industry Promotion, Economic Liberalization and EU Relations, and 2 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Industrialization and Economic Development | Policy | Period: **Late 19th Century**; Implementation Year: 1880s-1900s; Key Aspects: Focus on developing textile, machinery, and chemical industries; Impact and Notes: Rapid industrial growth, established Switzerland as an industrial economy, improved infrastructure |
-| Reconstruction and Modernization | Policy | Period: **Post-WWII (1945-1960s)**; Implementation Year: 1945-1960s; Key Aspects: Reconstruction of war-affected areas, modernization of industries; Impact and Notes: Economic recovery and modernization, growth in manufacturing and services sectors |
-| Export Promotion and Trade Liberalization | Policy | Period: **1950s-1970s**; Implementation Year: 1950s-1970s; Key Aspects: Policies to promote exports, reduce trade barriers; Impact and Notes: Increased international trade, strengthened global economic ties |
-| High-Technology Industry Promotion | Policy | Period: **1970s-1980s**; Implementation Year: 1970s-1980s; Key Aspects: Support for high-tech industries such as pharmaceuticals, biotech, and electronics; Impact and Notes: Growth in high-tech sectors, increased R&D investment, strengthened innovation capacity |
-| Economic Liberalization and EU Relations | Policy | Period: **1990s**; Implementation Year: 1990s; Key Aspects: Market liberalization, bilateral agreements with the European Union; Impact and Notes: Economic growth, increased integration with European markets, retention of non-EU status |
-| Sustainable Development and Green Technologies | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Focus on sustainability, renewable energy, and environmental technologies; Impact and Notes: Leadership in sustainable development, growth in green technology sectors |
-| Innovation and Digital Transformation | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Emphasis on digitalization, Industry 4.0, and innovation ecosystems; Impact and Notes: Enhanced global competitiveness in digital and high-tech industries, strong innovation ecosystem |
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -251,7 +244,7 @@ tags: [note, social]
 | **Swissnex** | 2000 | Connect Switzerland with global innovation hubs | Researchers, entrepreneurs, innovators | Promotes international exchange of knowledge and ideas, supports Swiss presence in global markets | Federal Act on the Presence of Switzerland Abroad (2000) |
 
 
-> ….
+….
 
 ### Innosuisse
 

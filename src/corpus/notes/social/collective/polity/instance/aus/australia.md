@@ -25,6 +25,25 @@ tags: [note, social]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Tariff Protection Policy | Policy | Founded: 1900s; Role: Protect domestic industries from foreign competition; Focus: Manufacturing, agriculture | Productive policy |
+| Federation of Australian Industries (FAI) | Policy | Founded: 1910; Role: Advocacy for industrial development; Focus: Industrial policy, economic protection | Productive policy |
+| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | Policy | Founded: 1926; Role: Scientific research, technology development; Focus: Agriculture, manufacturing, environment | Productive policy |
+| Post-War Reconstruction and Immigration Policy | Policy | Founded: 1945; Role: Economic recovery, industrial growth, population increase; Focus: Infrastructure, housing, industry development | Productive policy |
+| Snowy Mountains Scheme | Policy | Founded: 1949; Role: Hydro-electric power generation and irrigation; Focus: Energy, water resources | Productive policy |
+| Tariff Board | Policy | Founded: 1921; Role: Advise on tariffs, protect domestic industries; Focus: Manufacturing, trade protection | Productive policy |
+| National Industrial Development Scheme | Policy | Founded: 1960s; Role: Promote industrial development and diversification; Focus: Manufacturing, technology, regional development | Productive policy |
+| Whitlam Government Tariff Reductions | Policy | Founded: 1973; Role: Reduce tariff protection, promote competition; Focus: Manufacturing, trade liberalization | Productive policy |
+| Button Car Plan | Plan | Founded: 1984; Role: Restructure the automotive industry; Focus: Automotive manufacturing, trade policy | Productive policy |
+| Industry Research and Development Act | Policy | Founded: 1986; Role: Encourage R&D in industry; Focus: Innovation, technology development | Productive policy |
+| Cooperative Research Centres (CRC) Program | Program | Founded: 1990; Role: Enhance collaboration between researchers and industry; Focus: Various industry sectors and public good areas | Productive policy |
+| National Competition Policy | Policy | Founded: 1995; Role: Promote competition, economic reform; Focus: Market efficiency, deregulation | Productive policy |
+| Innovation Investment Fund (IIF) | Policy | Founded: 1998; Role: Support venture capital investment in early-stage companies; Focus: Innovation, entrepreneurship | Productive policy |
+| Backing Australia’s Ability | Policy | Founded: 2001; Role: Boost innovation, R&D funding; Focus: Science, technology, innovation | Productive policy |
+| Industry Growth Centres Initiative | Policy | Founded: 2015; Role: Drive innovation, productivity, and competitiveness in key sectors; Focus: Advanced Manufacturing, Food and Agribusiness, Medical Technologies and Pharmaceuticals, Mining Equipment, Technology and Services, Oil, Gas and Energy Resources | Productive policy |
+| Modern Manufacturing Strategy | Policy | Founded: 2020; Role: Transform and strengthen manufacturing; Focus: Technology adoption, industry resilience | Productive policy |
+| Digital Economy Strategy | Policy | Founded: 2021; Role: Position Australia as a leading digital economy by 2030; Focus: Digital infrastructure, skills, cybersecurity | Productive policy |
+
+
 
 ## Production Facet
 
@@ -112,34 +131,6 @@ This table includes some of the prominent R&D actors in Australia, highlighting 
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 17 elements — Tariff Protection Policy, Federation of Australian Industries (FAI), Commonwealth Scientific and Industrial Research Organisation (CSIRO), Post-War Reconstruction and Immigration Policy, Snowy Mountains Scheme, and 12 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Tariff Protection Policy | Policy | Founded: 1900s; Role: Protect domestic industries from foreign competition; Focus: Manufacturing, agriculture |
-| Federation of Australian Industries (FAI) | Policy | Founded: 1910; Role: Advocacy for industrial development; Focus: Industrial policy, economic protection |
-| Commonwealth Scientific and Industrial Research Organisation (CSIRO) | Policy | Founded: 1926; Role: Scientific research, technology development; Focus: Agriculture, manufacturing, environment |
-| Post-War Reconstruction and Immigration Policy | Policy | Founded: 1945; Role: Economic recovery, industrial growth, population increase; Focus: Infrastructure, housing, industry development |
-| Snowy Mountains Scheme | Policy | Founded: 1949; Role: Hydro-electric power generation and irrigation; Focus: Energy, water resources |
-| Tariff Board | Policy | Founded: 1921; Role: Advise on tariffs, protect domestic industries; Focus: Manufacturing, trade protection |
-| National Industrial Development Scheme | Policy | Founded: 1960s; Role: Promote industrial development and diversification; Focus: Manufacturing, technology, regional development |
-| Whitlam Government Tariff Reductions | Policy | Founded: 1973; Role: Reduce tariff protection, promote competition; Focus: Manufacturing, trade liberalization |
-| Button Car Plan | Plan | Founded: 1984; Role: Restructure the automotive industry; Focus: Automotive manufacturing, trade policy |
-| Industry Research and Development Act | Policy | Founded: 1986; Role: Encourage R&D in industry; Focus: Innovation, technology development |
-| Cooperative Research Centres (CRC) Program | Program | Founded: 1990; Role: Enhance collaboration between researchers and industry; Focus: Various industry sectors and public good areas |
-| National Competition Policy | Policy | Founded: 1995; Role: Promote competition, economic reform; Focus: Market efficiency, deregulation |
-| Innovation Investment Fund (IIF) | Policy | Founded: 1998; Role: Support venture capital investment in early-stage companies; Focus: Innovation, entrepreneurship |
-| Backing Australia’s Ability | Policy | Founded: 2001; Role: Boost innovation, R&D funding; Focus: Science, technology, innovation |
-| Industry Growth Centres Initiative | Policy | Founded: 2015; Role: Drive innovation, productivity, and competitiveness in key sectors; Focus: Advanced Manufacturing, Food and Agribusiness, Medical Technologies and Pharmaceuticals, Mining Equipment, Technology and Services, Oil, Gas and Energy Resources |
-| Modern Manufacturing Strategy | Policy | Founded: 2020; Role: Transform and strengthen manufacturing; Focus: Technology adoption, industry resilience |
-| Digital Economy Strategy | Policy | Founded: 2021; Role: Position Australia as a leading digital economy by 2030; Focus: Digital infrastructure, skills, cybersecurity |
-
-This table includes some of the critical industrial policies in Australia from 1900 onwards, highlighting their foundation years, parent organizations, roles, and essential areas of focus.
 
 ## Political Facet
 

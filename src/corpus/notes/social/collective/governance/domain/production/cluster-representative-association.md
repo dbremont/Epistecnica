@@ -16,3 +16,4 @@ tags: [note, social]
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)
 - [Instrument shelf master](/view.html?p=notes/social/collective/governance/instrument.md)
+- [Cluster Promotion and Representation Model](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-promotion-representation-model.md) — the arrangement of associations, patron bodies, advisory bodies and research centres that promotes and represents a cluster

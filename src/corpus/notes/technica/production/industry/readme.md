@@ -48,6 +48,12 @@ tags: [note, production]
 | **Railway Equipment Manufacturing**         | Production of locomotives, wagons, and rail infrastructure systems.                                            |
 | **Aerospace and Defense Manufacturing**     | Production of aircraft, spacecraft, and defense equipment—often overlapping with advanced heavy manufacturing. |
 
+## Light Industry
+
+| Industry | Description |
+| --- | --- |
+| **Textile Industry** | Fibre, yarn, fabric and finished-textile production: spinning, weaving, knitting, nonwovens, dyeing and finishing, technical textiles and recycling. |
+
 ## References
 
 - [Product Taxonomy](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md)

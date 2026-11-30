@@ -98,6 +98,7 @@ Distance Measures:
 - I+D+I: Public, Universities, Private Centers
 - [Industry Collaboration](/view.html?p=notes/social/collective/governance/domain/production/cluster/industry-collaboration.md) — the cooperative work that turns proximity into capability
 - [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the entry-and-expansion sequence that creates a cluster where there was none
+- [Cluster Feedback Loop](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-feedback-loop.md) — the loop that makes a cluster expand or collapse
 - [Synergy](/view.html?p=notes/social/collective/governance/domain/production/cluster/synergy.md) — the joint effect the concentration produces
 
 ## Effects of Clustering in Industry
@@ -142,137 +143,13 @@ Distance Measures:
 ## ¿What is the relation between a **cluster** and **firm competition**?
 
 > …
-> 
+
 - Delgado, Mercedes. "Do clusters really matter for companies’ competitive strategies? Evidence at the country level." Unpublish manuscript, at,< [http://astro](http://astro/). temple. edu/~ mdelga do/index_files/DelgadoPaper. pdf>,(2.9. 2014) (2005).
 - Jacobs, Dany, and Ard-Pieter De Man. "Clusters, industrial policy and firm strategy." *Technology Analysis & Strategic Management* 8.4 (1996): 425-438.
 - Li, Jun, and Shuai Geng. "Industrial clusters, shared resources and firm performance." *Entrepreneurship & Regional Development* 24.5-6 (2012): 357-381.
 - Delgado, Mercedes. "Do clusters really matter for companies’ competitive strategies? Evidence at the country level." Unpublish manuscript, at,< [http://astro](http://astro/). temple. edu/~ mdelga do/index_files/DelgadoPaper. pdf>,(2.9. 2014) (2005).
 - Karaev, Aleksandar, S. C. Lenny Koh, and Leslie T. Szamosi. "The cluster approach and SME competitiveness: a review." Journal of Manufacturing Technology Management 18.7 (2007): 818-835.
 - …
-
-## Cluster Development Tools
-
-> **Cluster Action Plans:** Developing action plans involves strategic goal-setting, resource allocation, and timelines for implementing initiatives that support cluster development. These plans provide a roadmap for stakeholders to work collaboratively toward common objectives.
-> 
-
-> **Industry Analysis and Benchmarking:** Conducting thorough industry analysis and benchmarking against global standards helps identify strengths, weaknesses, opportunities, and threats within a cluster. This analysis guides cluster development strategies and helps set realistic goals for improvement.
-> 
-
-> **Cluster Branding and Marketing:** Tools for branding and marketing the cluster can include the development of promotional materials, online platforms, and participation in trade shows and events. Effective branding helps attract investment, talent, and business opportunities to the cluster.
-> 
-
-> …
-> 
-
-| **Category** | **Tool** | **Description** |
-| --- | --- | --- |
-| **Financial Incentives** | Grants and Subsidies | Direct financial support for R&D, innovation, and infrastructure improvements. |
-|  | Tax Incentives | Tax credits or deductions for cluster firms in R&D, training, and green initiatives. |
-|  | Venture Capital and Investment Funds | Seed funding or venture capital programs for cluster startups and SMEs. |
-|  | Public-Private Partnerships (PPPs) | Funding for infrastructure or innovation projects through partnerships with the government. |
-|  | Export Financing and Guarantees | Financial support to help cluster companies enter international markets. |
-| **Knowledge & Innovation** | Research and Development (R&D) Grants | Funding for collaborative projects between firms and research institutions. |
-|  | Innovation Vouchers | Small grants for SMEs to collaborate with universities or research centers. |
-|  | Incubators and Accelerators | Facilities and programs offering mentorship, resources, and funding for startups. |
-|  | Centers of Excellence | Specialized research institutions advancing knowledge and technology in the cluster. |
-|  | Cluster-Based Intellectual Property Support | Assistance with patents and IP protection to foster innovation. |
-| **Human Capital** | Skills Training Programs | Workforce training programs tailored to develop skills needed in the cluster. |
-|  | Apprenticeships and Internships | Partnerships between educational institutions and cluster firms for hands-on experience. |
-|  | Talent Attraction Initiatives | Incentives to attract highly skilled workers to the cluster. |
-|  | Executive Education and Leadership Programs | Courses to improve management and innovation skills of cluster leadership. |
-| **Infrastructure** | Special Economic Zones (SEZs) | Designated areas with benefits to attract firms and investment. |
-|  | Industrial Parks and Innovation Hubs | Dedicated spaces with shared facilities to promote synergies. |
-|  | Digital Infrastructure | Investments in high-speed internet, data centers, and digital platforms. |
-|  | Transportation and Logistics Infrastructure | Improvements in logistics networks to enhance supply chain efficiency. |
-| **Market Access** | Export Promotion Programs | Initiatives to help cluster firms expand into international markets. |
-|  | Trade Missions and Fairs | Events for networking with foreign buyers and showcasing products. |
-|  | Branding and Marketing Initiatives | Strategies to build a recognizable brand for the cluster’s products and services. |
-|  | Global Cluster Alliances | Partnerships with international clusters for knowledge exchange and market access. |
-| **Networking** | Cluster Associations | Organizations that coordinate activities and advocate for the cluster’s interests. |
-|  | Innovation Platforms and Online Hubs | Digital tools for collaboration among firms and stakeholders. |
-|  | B2B Networking Events | Events to facilitate partnerships and knowledge sharing among cluster firms. |
-|  | Cross-Sectoral Collaboration Programs | Initiatives promoting interaction between different industry sectors within the cluster. |
-| **Policy Support** | Cluster-Focused Regulatory Adjustments | Adapted regulations to support specific cluster needs. |
-|  | Innovation-Friendly Policies | Laws and policies supporting R&D tax credits and streamlined approvals. |
-|  | Regional Development Programs | Government programs that allocate resources to support regional clusters. |
-|  | Environmental and Sustainability Standards | Guidelines for adopting sustainable practices within the cluster. |
-| **Social & Environmental** | Corporate Social Responsibility (CSR) Programs | Initiatives encouraging cluster firms to engage in community-focused projects. |
-|  | Green Cluster Certification | Certifications for clusters that adopt environmentally sustainable practices. |
-|  | Local Community Engagement | Partnerships and programs involving the community to strengthen social ties and workforce access. |
-|  | Environmental Grants and Subsidies | Financial incentives for cluster firms adopting green technologies or sustainable practices. |
-
-## On Entering New Industries and Lone-Starts Firms
-
-…
-
-## On The Use of Foreign Firm to Catalyze a New Cluster
-
-## Cluster Governance
-
-> Cluster governance refers to the structures, processes, and institutions that coordinate and guide the development of a cluster. Effective governance is essential to ensure that the collective interests of firms and stakeholders are advanced through strategic planning, joint investment, capability upgrading, and market access.
-
-### Governance Models
-
-| Model Type                | Characteristics                                                                    | Best Used When                                 |
-| ------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------- |
-| **Lead-Firm Model**       | A dominant firm coordinates supply chains and sets standards (e.g., Nestlé, Intel) | Clusters built around a strong anchor company  |
-| **Network Model**         | Horizontal coordination among SMEs or cooperatives; distributed leadership         | Clusters with high SME density and trust       |
-| **Facilitator-Led Model** | Public or NGO intermediary (e.g., cluster agency, university) drives coordination  | Early-stage clusters or fragmented ecosystems  |
-| **Hybrid Model**          | Combination of public and private leadership with shared platforms                 | Most effective in mature or strategic clusters |
-
-### Core Governance Functions
-
-- Export Market Development
-- Bulk Buy of Raw Materials
-- ...
-
-| Function                       | Activities                                                                       |
-| ------------------------------ | -------------------------------------------------------------------------------- |
-| **Strategic Coordination**     | Vision setting, roadmap creation, joint investment plans                         |
-| **Institutional Anchoring**    | Hosting organization (e.g., university, chamber, agency) that ensures continuity |
-| **Communication & Engagement** | Stakeholder forums, working groups, newsletters, events                          |
-| **Project Management**         | Managing joint R\&D, training programs, infrastructure proposals                 |
-| **Monitoring & Evaluation**    | Tracking metrics (KPIs), learning from experience, policy feedback               |
-
-### Key Actors in Cluster Governance
-
-| Actor Type                          | Role                                                    |
-| ----------------------------------- | ------------------------------------------------------- |
-| **Private Firms**                   | Define priorities, co-invest, lead initiatives          |
-| **Public Sector**                   | Policy alignment, regulatory support, funding leverage  |
-| **Universities/R\&D Centers**       | Knowledge generation, training, innovation facilitation |
-| **Financial Institutions**          | Provide tailored capital, de-risk innovation            |
-| **Intermediaries**                  | Coordinate, mediate interests, manage cluster platform  |
-| **Community / Labor Organizations** | Support local inclusion and sustainability              |
-
-### Governance Instruments
-
-| Instrument                                | Purpose                                                             |
-| ----------------------------------------- | ------------------------------------------------------------------- |
-| **Cluster Management Organization (CMO)** | Dedicated body to coordinate and implement cluster activities       |
-| **Cluster Charter or MOU**                | Formal agreement on shared goals and responsibilities               |
-| **Thematic Working Groups**               | Sub-groups on innovation, skills, exports, infrastructure, etc.     |
-| **Innovation Platforms / Observatories**  | Joint R\&D agenda, data platforms, foresight exercises              |
-| **Public–Private Dialogue (PPD)**         | Continuous negotiation and feedback loop between state and industry |
-
-### Success Factors
-
-✅ Neutral facilitator with legitimacy
-✅ Clear mandate and vision shared among members
-✅ Inclusive representation (SMEs, women, youth, indigenous actors, etc.)
-✅ Access to flexible funding (grants, pooled investment, PPPs)
-✅ Ability to deliver quick wins to build trust and momentum
-✅ Monitoring system to ensure transparency and course correction
-
-### Indicators of Effective Governance
-
-| Indicator                      | Description                                                              |
-| ------------------------------ | ------------------------------------------------------------------------ |
-| **Participation Rate**         | % of relevant firms and institutions actively engaged                    |
-| **Joint Initiatives Executed** | Number and scale of R\&D, training, export projects delivered            |
-| **Satisfaction Score**         | Stakeholder perception of cluster leadership                             |
-| **Policy Influence**           | Ability of the cluster to shape or benefit from regional/national policy |
-| **Resilience & Adaptability**  | Governance responds to shocks (e.g., price crashes, climate events)      |
 
 
 ## Cluster Diagnosis Matrix
@@ -318,6 +195,7 @@ Michael Porter's cluster analysis, as outlined in his seminal work on competitiv
 - Industry Supply Chain and Input Structure
 - Product Architecture and Systems Similarity
 - Scientific & Engineering Knowledge Base Overlap
+
 
 ## References
 
@@ -411,3 +289,4 @@ industry clusters: Resources, networks, and regional advantages." *Growth and Ch
 - Characterization of the community structure in a large-scale production network in Japan - https://arxiv.org/abs/1706.00203
 - [Invest in Tampere](https://investintampere.com/)
 
+- [Cluster Promotion and Representation Model](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-promotion-representation-model.md) — the arrangement of associations, patron bodies, advisory bodies and research centres that promotes and represents a cluster

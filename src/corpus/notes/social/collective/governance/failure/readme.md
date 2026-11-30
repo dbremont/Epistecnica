@@ -25,4 +25,5 @@ Conflating the levels is the most common failure of failure analysis: the instru
 
 ## Cases
 
+- [Government Failure](/view.html?p=notes/social/collective/governance/failure/government-failure.md) — the concept: the intervention that leaves the outcome worse than the failure it targeted, its failure modes, and the four levels it can sit at.
 - [Corruption](/view.html?p=notes/social/collective/governance/failure/corruption.md) — the governance failure case.

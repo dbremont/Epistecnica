@@ -87,6 +87,9 @@ The common form is a **lead customer, a research partner and a shared developmen
 
 ## See also
 
+- [Development Consortium](/view.html?p=notes/social/collective/governance/domain/research/development-consortium.md) — the organizational form that carries a joint project
+- [Technical Design in Co-development](/view.html?p=notes/social/collective/governance/domain/production/technical-design-in-co-development.md) — design authority and the protection bargain
+- [Japan Aircraft Development Corporation (JADC)](/view.html?p=notes/social/actor/private/research/jpn/japan-aircraft-development-corporation.md) — the Japanese civil-aircraft consortium
 - [The Defense Industry as Catalyst of General Technical Progress](/view.html?p=notes/social/collective/governance/writing/informe/the-defense-industry-as-catalyst-of-general-technical-progress.md) — the transmission-channel argument this note applies
 - [Licensed Production](/view.html?p=notes/social/collective/governance/domain/production/licensed-production.md) — the first rung of the ladder
 - [Technology Indigenization](/view.html?p=notes/social/collective/governance/domain/research/technology-indigenization.md) — acquire, absorb, adapt, localize, design

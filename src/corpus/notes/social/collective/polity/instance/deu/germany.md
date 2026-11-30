@@ -40,6 +40,8 @@ tags: [note, social]
 | Federal Ministry of Finance (BMF) | Ministry | Role: Manages federal budget, tax policy, and financial regulations; Notable Contributions and Impact: Ensures fiscal stability, oversees tax legislation, plays a key role in economic governance | Establishment Year: 1949 |
 | Federal Employment Agency (Bundesagentur für Arbeit) | Public Agency | Role: Manages labor market policies, provides employment services; Notable Contributions and Impact: Implements labor market policies, reduces unemployment, supports job matching and training programs | Establishment Year: 1952 (as Federal Labour Office) |
 | German Academic Exchange Service (DAAD) | Public Agency | Role: Promotes international academic exchange; Notable Contributions and Impact: Enhances international cooperation in education and research, supports global networking of German institutions | Establishment Year: 1925 |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -116,16 +118,6 @@ tags: [note, social]
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 

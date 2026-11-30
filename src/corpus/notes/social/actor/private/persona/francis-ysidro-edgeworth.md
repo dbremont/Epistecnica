@@ -10,7 +10,7 @@ tags: [note, social, actor, person, economics, statistics, philosophy]
 
 | Contribution | Where it lives now |
 | --- | --- |
-| **The Edgeworth box** and the contract curve | The standard picture of exchange efficiency in [welfare economics](/view.html?p=notes/miscellanea/discipline/welfare.md) |
+| **The Edgeworth box** and the contract curve | The standard picture of exchange efficiency in [welfare economics](/view.html?p=notes/miscellanea/discipline/economy/welfare.md) |
 | **Indifference curves** as the primitive of choice | The representation that replaced measurable utility in the twentieth century |
 | **Edgeworth's conjecture** — the core shrinks to the competitive allocation as the economy grows | Proved by Debreu and Scarf (1963); the foundation of core-equivalence results |
 | **Edgeworth expansions** — asymptotic series for distributions of sums | A workhorse of [statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) and econometrics |
@@ -28,5 +28,5 @@ tags: [note, social, actor, person, economics, statistics, philosophy]
 
 - [Francis Ysidro Edgeworth — Wikipedia](https://en.wikipedia.org/wiki/Francis_Ysidro_Edgeworth)
 - [Francis Ysidro Edgeworth — Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/edgeworth/)
-- [Welfare Economics](/view.html?p=notes/miscellanea/discipline/welfare.md) — where the box does its work
+- [Welfare Economics](/view.html?p=notes/miscellanea/discipline/economy/welfare.md) — where the box does its work
 - [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) — where the expansions do theirs

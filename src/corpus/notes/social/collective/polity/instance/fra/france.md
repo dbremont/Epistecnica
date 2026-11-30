@@ -36,6 +36,8 @@ tags: [note, social, unfinished]
 | Conseil d'Analyse Économique (CAE) | Advisory Body | Type: Advisory Body; Role: Provides economic policy analysis and advice to the government | Founded: 1997; Parent: Prime Minister's Office |
 | La French Tech | Government Initiative | Type: Government Initiative; Role: Supports the growth of French startups and tech companies | Founded: 2013; Parent: Ministry of Economy, Finance, and Recovery |
 | Régions de France | Regional Government Association | Type: Regional Government Association; Role: Represents the interests of regional governments in economic development | Founded: 1998; Parent: Government of France |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 Principles
 
@@ -124,16 +126,6 @@ Principles
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 

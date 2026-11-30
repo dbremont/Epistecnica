@@ -35,6 +35,18 @@ tags: [note, social]
 | Ministry of Economic Affairs and Employment | Ministry | Develops policies for employment, entrepreneurship, and economic growth. | — |
 | National Emergency Supply Agency (NESA) | Public Agency | Ensures the security of supply and prepares for emergencies affecting the economy. | — |
 | Financial Supervisory Authority (FIN-FSA) | Public Agency | Supervises Finland's financial and insurance sectors to ensure stability and trust. | — |
+| 1500-1809 | Policy | Under Swedish rule; economy largely agrarian with small-scale local industries. | Productive policy |
+| 1809-1917 | Policy | Autonomous Grand Duchy under Russian rule; beginnings of industrialization, sawmill industry growth. | Productive policy |
+| 1917-1945 | Policy | Independence in 1917; industrial growth in textiles, paper, and metal industries; WWII impacts. | Productive policy |
+| 1945-1960s | Policy | Post-WWII recovery; focus on heavy industries, reparations to Soviet Union, and infrastructure development. | Productive policy |
+| 1970s | Policy | Rapid industrialization; emphasis on electronics, machinery, and shipbuilding industries. | Productive policy |
+| 1980s | Policy | Economic liberalization; focus on high-tech and electronics sectors, particularly the rise of Nokia. | Productive policy |
+| 1990s | Policy | Severe recession followed by economic reforms; shift towards knowledge-based economy, joining the EU in 1995. | Productive policy |
+| 2000s | Policy | Growth of information technology and communications sectors; emphasis on innovation and global competitiveness. | Productive policy |
+| 2010s | Policy | Recovery from global financial crisis; focus on sustainability, green technologies, and digitalization. | Productive policy |
+| 2020s | Policy | Emphasis on circular economy, renewable energy, and smart technologies for sustainable industrial growth. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -125,27 +137,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 10 elements — 1500-1809, 1809-1917, 1917-1945, 1945-1960s, 1970s, and 5 more. The table sets out each with its type and description.
-
-> Creating a comprehensive table for Finland's industrial policy since 1500 is challenging due to the long historical span and evolving nature of industrial activities. However, here's a summarized table focusing on key periods and milestones in Finland's industrial policy:
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1500-1809 | Policy | Under Swedish rule; economy largely agrarian with small-scale local industries. |
-| 1809-1917 | Policy | Autonomous Grand Duchy under Russian rule; beginnings of industrialization, sawmill industry growth. |
-| 1917-1945 | Policy | Independence in 1917; industrial growth in textiles, paper, and metal industries; WWII impacts. |
-| 1945-1960s | Policy | Post-WWII recovery; focus on heavy industries, reparations to Soviet Union, and infrastructure development. |
-| 1970s | Policy | Rapid industrialization; emphasis on electronics, machinery, and shipbuilding industries. |
-| 1980s | Policy | Economic liberalization; focus on high-tech and electronics sectors, particularly the rise of Nokia. |
-| 1990s | Policy | Severe recession followed by economic reforms; shift towards knowledge-based economy, joining the EU in 1995. |
-| 2000s | Policy | Growth of information technology and communications sectors; emphasis on innovation and global competitiveness. |
-| 2010s | Policy | Recovery from global financial crisis; focus on sustainability, green technologies, and digitalization. |
-| 2020s | Policy | Emphasis on circular economy, renewable energy, and smart technologies for sustainable industrial growth. |
 
 ## Political Facet
 

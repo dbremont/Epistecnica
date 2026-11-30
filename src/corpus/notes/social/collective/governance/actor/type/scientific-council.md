@@ -109,3 +109,5 @@ The distinction that matters most is between the **advisory** and the **funding*
 - [Research Actor](/view.html?p=notes/social/actor/research.md) — the research-actor reading of the funding-council form.
 - [Policy Institute](/view.html?p=notes/social/actor/policy-institute.md) — the research-advice organisation next to the council.
 - [Public Inquiry](/view.html?p=notes/social/collective/governance/actor/type/public-inquiry.md) — the temporary advice body; the council is the standing one.
+- [Public Technical Research Promotion Organization (PTRPO)](/view.html?p=notes/social/collective/governance/actor/type/public-technical-research-promotion-organization.md) — the promotion type: programme, commission, assessment and publication without owning the laboratories
+- [Public Technical Advisory Body (PTAB)](/view.html?p=notes/social/collective/governance/actor/type/public-technical-advisory-body.md) — the technical-advice type: domain judgement without executive power

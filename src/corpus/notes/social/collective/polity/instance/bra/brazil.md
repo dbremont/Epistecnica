@@ -27,6 +27,8 @@ tags: [note, social]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -126,16 +128,6 @@ This table includes some of Brazil's prominent industrial and technology enterpr
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 
@@ -252,6 +244,7 @@ O estudo recente do Radar Tecnológico do Instituto Nacional de Propriedade Indu
 - Albuquerque, Eduardo M. "Brazil and the middle-income trap: Its historical roots." (2019).
 - [República Velha](https://es.wikipedia.org/wiki/República_Velha)
 - Bacha, E. L., Tombolo, G. A., & Versiani, F. R. (2023). [Reestimating Brazil’s GDP Growth From 1900 to 1980](https://www.scielo.br/j/rbe/a/pn7JsVqcdxG9kJxKfSxHZwB/#). Revista Brasileira de Economia, 77(3). [https://doi.org/10.5935/0034-7140.20230013](https://doi.org/10.5935/0034-7140.20230013)
+- [Sarti, F., & Laplane, M. F. (2016). O Investimento Direto Estrangeiro e a internacionalização da economia brasileira nos anos 1990. *Economia e Sociedade*, 11(1), 63–94.](https://periodicos.sbu.unicamp.br/ojs/index.php/ecos/article/view/8643088) — foreign direct investment and the "inward" internationalization of Brazilian manufacturing in the 1990s.
 - Manzano, Marcelo. "El desmantelamiento de Brasil por las olas de neoliberalismo." El trimestre económico 90.359 (2023): 805-826.
 - https://en.wikipedia.org/wiki/Otaviano_Canuto
 - https://pt.wikipedia.org/wiki/Francisco_João_de_Azevedo

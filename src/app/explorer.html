@@ -889,16 +889,41 @@
 
         /* ---------- render ---------- */
 
-        function browseFiles() {
+        /* Browse files: physical notes plus file links (links.json), merged
+           into one list. A link targeting a note already in the directory
+           replaces its plain card, so the label survives and no card doubles.
+           Without a query the order is lexicographic by title, physical or
+           linked alike; with a query relevance wins and links stay hidden. */
+        function browseEntries() {
             var q = state.q.trim().toLowerCase();
             var list = NOTES.filter(function (n) {
                 if (!passFilters(n)) return false;
                 if (!fileInBrowse(n)) return false;
                 if (!q) return true;
                 return score(n, q) >= 0;
+            }).map(function (n) { return { n: n, label: null }; });
+            if (q) {
+                return sortScored(list.map(function (e) { return e.n; }), q)
+                    .map(function (n) { return { n: n, label: null }; });
+            }
+            var lp = linkedParts();
+            var by = {};
+            var order = [];
+            list.forEach(function (e) { by[e.n.path] = e; order.push(e.n.path); });
+            lp.files.forEach(function (f) {
+                if (by[f.n.path]) {
+                    by[f.n.path] = { n: f.n, label: f.label || by[f.n.path].label };
+                } else {
+                    by[f.n.path] = { n: f.n, label: f.label };
+                    order.push(f.n.path);
+                }
             });
-            if (!q) list.sort(orderLess);
-            return q ? sortScored(list, q) : list;
+            var entries = order.map(function (p) { return by[p]; });
+            entries.sort(function (a, b) {
+                return a.n.title.localeCompare(b.n.title, undefined, { sensitivity: "base" }) ||
+                    a.n.path.localeCompare(b.n.path);
+            });
+            return entries;
         }
 
         function filteredList() {
@@ -989,22 +1014,6 @@
                 '</div></a></div>';
         }
 
-        function dirCards(subs) {
-            var q = state.q.trim().toLowerCase();
-            return subs.map(function (s) { return dirCard(s, q); }).join('');
-        }
-
-        function fileCards(list) {
-            var q = state.q.trim().toLowerCase();
-            var start = (state.page - 1) * state.pageSize;
-            return list.slice(start, start + state.pageSize).map(function (n) { return fileCard(n, q); }).join('');
-        }
-
-        /* Linked group (links.json): outgoing support links declared by the
-           notes strictly in the current browse dir, rendered as entries — a
-           file link (the target's own file card) or a dir link (a folder card
-           for the scope). Shown only without a search query, outside
-           pagination like folder cards. */
         function linksFrom(k) {
             return LINKS.filter(function (l) { return l && l.from === k; });
         }
@@ -1034,21 +1043,23 @@
             return out;
         }
 
-        function linkedGroup() {
-            if (state.view !== 'browse') return '';
-            var q = state.q.trim().toLowerCase();
-            if (q) return '';
+        /* Linked entries (links.json): outgoing support links declared by the
+           notes strictly in the current browse dir, split into directory and
+           file parts so they merge into the ordinary card order. Shown only
+           without a search query. */
+        function linkedParts() {
+            var out = { dirs: [], files: [] };
+            if (state.view !== 'browse') return out;
+            if (state.q.trim()) return out;
             var targets = linkedTargets();
-            if (!targets.length) return '';
-            var dirs = [];
-            var files = [];
             var labels = {};
             targets.forEach(function (l) {
+                if (!l.label) return;
+                if (labels[l.to] === undefined) labels[l.to] = [];
+                if (labels[l.to].indexOf(l.label) < 0) labels[l.to].push(l.label);
+            });
+            targets.forEach(function (l) {
                 var to = l.to;
-                if (l.label) {
-                    if (labels[to] === undefined) labels[to] = [];
-                    if (labels[to].indexOf(l.label) < 0) labels[to].push(l.label);
-                }
                 if (to.charAt(to.length - 1) === '/') {
                     var trim = to.replace(/\/$/, '');
                     var segs = trim.split('/');
@@ -1060,22 +1071,46 @@
                         if (isPinned(n.path)) anyPin = true;
                     });
                     if (state.section === 'pinned' && !anyPin) return;
-                    dirs.push({ name: segs[segs.length - 1], path: trim, count: count, _to: to });
+                    out.dirs.push({ name: segs[segs.length - 1], path: trim, count: count,
+                        label: (labels[to] || []).join(' \u00b7 ') });
                 } else {
                     var n = NOTE_BY_PATH[to];
                     if (!n) return;
                     if (state.section === 'pinned' && !isPinned(n.path)) return;
                     if (state.liveOnly && n.kind !== 'live') return;
                     if (state.unfinishedOnly && !isUnfinished(n)) return;
-                    files.push(n);
+                    out.files.push({ n: n, label: (labels[to] || []).join(' \u00b7 ') });
                 }
             });
-            if (!dirs.length && !files.length) return '';
-            dirs.sort(function (a, b) { return a.name.localeCompare(b.name); });
-            files.sort(function (a, b) { return orderLess(a, b) || a.title.localeCompare(b.title); });
-            function badgeFor(to) { return (labels[to] || []).join(' \u00b7 '); }
-            return dirs.map(function (s) { return dirCard(s, q, badgeFor(s._to)); }).join('') +
-                files.map(function (n) { return fileCard(n, q, badgeFor(n.path)); }).join('');
+            return out;
+        }
+
+        /* Directory cards: physical subfolders plus directory links, merged.
+           A link that targets an existing subfolder replaces its plain card
+           so the badge survives and no folder doubles. Inside a directory the
+           whole group is ordered lexicographically by name; the root keeps
+           its section order. */
+        function dirEntries(subs) {
+            var lp = linkedParts();
+            var by = {};
+            var order = [];
+            subs.forEach(function (s) { by[s.path] = { s: s, label: null }; order.push(s.path); });
+            lp.dirs.forEach(function (d) {
+                if (by[d.path]) {
+                    by[d.path] = { s: d, label: d.label || by[d.path].label };
+                } else {
+                    by[d.path] = { s: d, label: d.label || null };
+                    order.push(d.path);
+                }
+            });
+            var entries = order.map(function (p) { return by[p]; });
+            if (state.dir) {
+                entries.sort(function (a, b) {
+                    return a.s.name.localeCompare(b.s.name, undefined, { sensitivity: "base" }) ||
+                        a.s.path.localeCompare(b.s.path);
+                });
+            }
+            return entries.map(function (e) { return { s: e.s, label: e.label || null }; });
         }
 
         /* Immediate subfolders of state.dir, with counts. A folder shows when
@@ -1185,17 +1220,29 @@
 
         function render() {
             renderViewbar();
-            var list = state.view === 'browse' ? browseFiles() : filteredList();
             var subs = state.view === 'browse' ? (state.dir ? dirSubdirs() : rootSections()) : [];
-            renderCrumbbar(subs, list.length);
-            var totalPages = Math.max(1, Math.ceil(list.length / state.pageSize));
+            var files = state.view === 'browse'
+                ? browseEntries()
+                : filteredList().map(function (n) { return { n: n, label: null }; });
+            var dirs = state.view === 'browse' ? dirEntries(subs) : [];
+            /* One sequence: folders and dir links first, then the files.
+               Pagination runs over the whole sequence, so a folder or link
+               card appears exactly once, on the page where it falls. */
+            var items = dirs.map(function (d) { return { d: d }; })
+                .concat(files.map(function (f) { return { f: f }; }));
+            renderCrumbbar(subs, files.length);
+            var totalPages = Math.max(1, Math.ceil(items.length / state.pageSize));
             if (state.page > totalPages) state.page = totalPages;
             if (state.page < 1) state.page = 1;
-            var linkedHtml = linkedGroup();
-            resultsEl.innerHTML = (state.view === 'browse' ? dirCards(subs) : '') + fileCards(list) + linkedHtml;
+            var q = state.q.trim().toLowerCase();
+            var start = (state.page - 1) * state.pageSize;
+            resultsEl.innerHTML = items.slice(start, start + state.pageSize).map(function (it) {
+                return it.d
+                    ? dirCard(it.d.s, q, it.d.label)
+                    : fileCard(it.f.n, q, it.f.label);
+            }).join('');
             lastTotalPages = totalPages;
-            updatePager(list.length, totalPages);
-            if (!list.length && (subs.length || linkedHtml)) emptyEl.hidden = true;
+            updatePager(items.length, totalPages);
         }
 
         function goToPage(p) {

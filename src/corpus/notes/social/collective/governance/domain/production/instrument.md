@@ -2,7 +2,7 @@
 tags: [note, social, governance, domain, production, instrument, catalog]
 ---
 
-# Production Instruments
+# Production Instrument
 
 > The instrument index of the [Production](/view.html?p=notes/social/collective/governance/domain/production/production.md) domain: the means through which a course of action acts on material output, technology and productive capability. It is the largest instrument shelf in the corpus — firm capability, clusters, supply chains, territorial infrastructure and structural transformation.
 
@@ -19,6 +19,7 @@ tags: [note, social, governance, domain, production, instrument, catalog]
 | [Cluster Representative Association](/view.html?p=notes/social/collective/governance/domain/production/cluster-representative-association.md) | The body through which a cluster speaks and acts together | 1 |
 | [Critical Minerals Stockpile and Alliance](/view.html?p=notes/social/collective/governance/domain/production/critical-minerals-stockpile-and-alliance.md) | Stockpiling and partner-alliance strategy for critical minerals | 1 |
 | [Defence Offset Program](/view.html?p=notes/social/collective/governance/domain/production/defence-offset-program.md) | Defence purchases conditioned on industrial return | 1 |
+| [Offset Agreement](/view.html?p=notes/social/collective/governance/domain/production/offset-agreement.md) | The general offset form: direct and indirect obligations, credits and multipliers | — |
 | [Industrial Cluster Management Organization](/view.html?p=notes/social/collective/governance/domain/production/industrial-cluster-management-organization.md) | Coordination of firms, universities, infrastructure and suppliers within a cluster | 1 |
 | [Industrial Master Plan](/view.html?p=notes/social/collective/governance/domain/production/industrial-master-plan.md) | A strategic document setting industrial priorities, targets and measures | 1 |
 | [Industry Association](/view.html?p=notes/social/collective/governance/domain/production/industry-association.md) | The standing membership organization that articulates and represents a sector | 1 |

@@ -127,6 +127,10 @@ tags: [note, social]
 **Atlas.** [Property Registry · #339](/corpus/notes/social/representation/collective-action-instruments.html#instrument/339)
 
 
+## See also
+
+- [Success-Conditional Loan](/view.html?p=notes/social/collective/governance/domain/finance/instrument/success-conditional-loan.md) — the outcome-contingent member of the loan family
+
 ## References
 
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)

@@ -304,6 +304,21 @@ frontend-facing surface in the deployment; there is no database behind it
   sections. The phase plane opens on the **initial state** (no trajectories)
   and reveals as the user plays/steps.
 
+- **Goods and products** — a good is an article produced and exchanged, so
+  the product notes are filed on the **`technica/production/good/`** shelf:
+  the article, its parts, its market and its technical-object reading, each
+  classified against the good taxonomy, together with the product spaces
+  (`agriculture/`, `semiconductor/`, `software/`, `telecom/`). The
+  **`social/good/`** shelf keeps the
+  *economic reading* — `good.md`, `product.md`, `object.md`, `public-good.md`,
+  the product-safety store and its `readme.md` catalog — and carries a
+  `links.json` directory link (`social/good/` → `technica/production/good/`,
+  label `Goods`) so the catalog still reaches the articles. The classification
+  stores live with the goods, not with the economic reading:
+  `product-taxonomy.{json,html}`, `hs-explorer.html` (+ `hs-2022.json`,
+  `harmonized-system.csv`, `sections.csv`), `naics-explorer.html` (+
+  `naics-2022.json`) and `good-producing-good.{html,json}`.
+
 - **Product-safety store** — `social/good/safety.{json,html}` renders the
   product-safety hazard catalogue over the goods shelf: seven hazard classes
   (chemical, food contact, mechanical, thermal, electrical, child-specific,
@@ -313,12 +328,13 @@ frontend-facing surface in the deployment; there is no database behind it
   and its linked sources; the page also renders the grouped, annotated
   external references (`referenceGroups` + `references`). `make safety-check`
   validates the store and its companion page (part of `make check`). The page
-  is a live note reached through the catalog's `social/good/` folder beside
+  is a live note reached through the catalog's `social/good/` folder; the
+  goods shelf beside it (`technica/production/good/`) carries
   `product-taxonomy.html` and `hs-explorer.html`; `?hazard=` and `?class=`
   deep-link, and standards are indicative anchors rather than a conformity
   assessment.
 
-- **Good-producing goods** — `social/good/good-producing-good.{html,json}` is the
+- **Good-producing goods** — `technica/production/good/good-producing-good.{html,json}` is the
   catalogue of goods whose product is another good (the capital and
   intermediate side of the shelf), filed by the kind of good delivered —
   material, energy, information, service, **virtual** — and by implement role.
@@ -343,7 +359,12 @@ frontend-facing surface in the deployment; there is no database behind it
   actor and not an output: it pairs `guidance` (policy, strategy, doctrine,
   rule, framework) with `organization` (program, plan, initiative, project,
   charter) and is operated by actor IDs. The Jesuit mission is an action; the
-  Society of Jesus, Ming court and Qing court are its operators. The page
+  Society of Jesus, Ming court and Qing court are its operators. Japan carries
+  its award schemes as actions — the Japan Industrial Technology Award (Nikkan
+  Kogyo Shimbun, 1972) and the Monozukuri Nippon Grand Award (METI/MEXT, 2005) —
+  with the first decade of the Industrial Technology Award's Prime Minister's
+  Prize winners carried as `kind: "award"` outputs (the French Fields/Nobel
+  pattern). The page
   renders the directory as the **Action Guidance + Organization** section. The
   base technical and scientific facet pages
   (`technical-facet-representation.html`, `scientific-facet-representation.html`)
@@ -547,7 +568,21 @@ instance-decomposition table:
 - Grammar source: `bin/conform.py` fetches the guide above at
   runtime (stdlib `urllib`, no local snapshot) and validates the canonical
   two-column tables: every backticked segment names a type from the guide's
-  Tabular view, no type terminates a branch, paths are unique.
+  Tabular view, no type terminates a branch, paths are unique. It unions the
+  fetched types with the local guide
+  (`src/corpus/notes/philosophia-artium-technicarum-et-operis.md`), so a type
+  introduced in the local guide validates before the Naturgnosis copy catches
+  up.
+- **A technical domain is a field aggregate, not a set.** `Technical Domain`
+  is the guide type for the locus/module of technique — battery technology,
+  food production technology, hydraulics, nuclear technology — an aggregate of
+  technical elements organised around one technical field. It is named
+  `… Technical Domain`, never `… Domain Set`. `Technical Element Set` is any
+  coherent ensemble (OpenAPI, a drug-discovery set); `Technical Domain Reality
+  Model` is the bounded operative model of the field, a separate element. The
+  domain notes live at `technica/general/*-technical-domain.md`; a nested
+  aggregate inside a practice is still a `Technical Domain`, not a
+  `Technical Element Set`.
 - Table contract: 2 columns (`Instance Tree Path | Description`) under a
   Boundary / Stopping-rule / Identity / Verbs block. Paths split on `→`;
   backticked segments are type groupings, plain segments are instances

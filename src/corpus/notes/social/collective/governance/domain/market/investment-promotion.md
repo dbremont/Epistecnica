@@ -23,6 +23,8 @@ tags: [note, social]
 
 **Mechanism.** Customized incentives and infrastructure provision for a single large investor, followed by supplier development.
 
+The bargain — what the anchor is asked to give in return for the incentive — is worked in [Anchor Firm Strategy](/view.html?p=notes/social/collective/governance/domain/production/cluster/anchor-firm-strategy.md).
+
 **Problems addressed.** [FDI–Local Firm Linkage Domain](/view.html?p=notes/social/collective/governance/domain/production/structure.md) · [FDI–Local Firm Linkage Domain](/view.html?p=notes/social/collective/governance/domain/production/structure.md) · [FDI–Local Firm Linkage Domain](/view.html?p=notes/social/collective/governance/domain/production/structure.md)
 
 **Atlas.** [Anchor Firm Attraction · #10](/corpus/notes/social/representation/collective-action-instruments.html#instrument/10)

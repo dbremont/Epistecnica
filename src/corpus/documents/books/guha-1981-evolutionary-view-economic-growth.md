@@ -26,5 +26,5 @@ tags: [document, book, economics, evolutionary, growth]
 ## References
 
 - [Archive.org — An Evolutionary View of Economic Growth (Guha)](https://archive.org/details/evolutionaryview0000guha)
-- [Economic Research](/view.html?p=notes/miscellanea/discipline/economic-research.md) — the research practice it argues within
-- [Innovation](/view.html?p=notes/miscellanea/discipline/innovation.md) — the evolutionary account of technical change
+- [Economic Research](/view.html?p=notes/miscellanea/discipline/economy/economic-research.md) — the research practice it argues within
+- [Innovation](/view.html?p=notes/miscellanea/discipline/economy/innovation.md) — the evolutionary account of technical change

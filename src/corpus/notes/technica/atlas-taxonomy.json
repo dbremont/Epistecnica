@@ -923,8 +923,7 @@
   "parent": "cls-model-artifacts",
   "guide": "Production Virtual Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
-  "note": "technica/ais/architecture/transformer/transformer.md",
-  "atlas": "Technical Element → Production Technical System → Transformer System → Production Technical Object → Transformer Model",
+  "note": "epistemica/adaptative/architecture/transformer/transformer.md",
   "desc": "A stack of attention and feed-forward sublayers with learned weights — a virtual object whose identity is a checkpoint and a tokenizer."
  },
  {
@@ -958,7 +957,7 @@
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "8433.51",
   "note": "technica/general/industry/agriculture-system.md",
-  "atlas": "Technical Element → Technical Element Set → Plant Cultivation Technical Domain Set → Technical Element Set → Field Operations And Mechanization Set → Production Technical Object → Combine Harvester",
+  "atlas": "Technical Element → Technical Domain → Plant Cultivation Technical Domain → Technical Element Set → Field Operations And Mechanization Set → Production Technical Object → Combine Harvester",
   "desc": "A self-propelled machine that cuts, threshes and winnows grain in one pass — three classical operations fused into a single producing object."
  },
  {
@@ -1167,7 +1166,7 @@
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "8424.81",
   "note": "technica/general/industry/agriculture-system.md",
-  "atlas": "Technical Element → Technical Element Set → Plant Cultivation Technical Domain Set → Technical Element Set → Water And Irrigation Set → Production Technical Object → Drip Irrigation Assembly",
+  "atlas": "Technical Element → Technical Domain → Plant Cultivation Technical Domain → Technical Element Set → Water And Irrigation Set → Production Technical Object → Drip Irrigation Assembly",
   "desc": "Headworks, filter, mainline and emitters delivering metered water to roots — equipment that conveys rather than transforms."
  },
  {
@@ -1422,7 +1421,7 @@
   "good": "Public, Durable, Capital, Intermediate",
   "hs": "6810.99",
   "note": "technica/general/es/multinode/plant-cultivation-technical-domain-set.md",
-  "atlas": "Technical Element → Technical Element Set → Plant Cultivation Technical Domain Set → Technical Element Set → Water And Irrigation Set → Production Technical Object → Irrigation Canal",
+  "atlas": "Technical Element → Technical Domain → Plant Cultivation Technical Domain → Technical Element Set → Water And Irrigation Set → Production Technical Object → Irrigation Canal",
   "desc": "Open conduit carrying water by gravity from source to field, with its offtakes and gates."
  },
  {

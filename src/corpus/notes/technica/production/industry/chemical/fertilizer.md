@@ -113,7 +113,7 @@ The concept under evaluation is **Fertilizer Industry**, defined above as *the p
 - [Phosphorite](/view.html?p=notes/nature/matter/geological/phosphorite.md) — the rock the phosphorus chain dissolves
 - [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) — the yield the product is applied to raise
 - [Dhakal & Lange (2021)](/view.html?p=documents/papers/dhakal-2021-crop-yield-response-functions-nutrient-application-agronomy-journal.md) — the response-function review that decides the optimal nutrient rate
-- [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) — the nutrient regime the product feeds
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the nutrient regime the product feeds
 - [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

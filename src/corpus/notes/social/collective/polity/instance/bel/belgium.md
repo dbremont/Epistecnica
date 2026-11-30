@@ -34,6 +34,11 @@ qa:
 | Statistics Belgium (Statbel) | Public Agency | Role: National accounts, census, SDGs | Established: 1830; President/Leader (2025): General Director Bart Meganck; Parent: FPS Economy |
 | Belgian Foreign Trade Agency (BFTA) | Public Agency | Role: Export promotion, trade missions, FDI attraction | Established: 2002; President/Leader (2025): CEO Peter Moors; Parent: FPS Foreign Affairs + FPS Economy |
 | Federal Holding and Investment Company (SFPIM) | Public Agency | Role: Federal shareholdings, direct investment, anchoring strategic assets | Established: 2006; Parent: Federal Government (FPS Finance) |
+| Early Industrialization | Policy | 1820s–1870s: Laissez-faire, private coal & rail investment; the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md) finances industry. | Productive policy |
+| Post-war Reconstruction | Policy | 1945–1958: Marshall Plan + national reconstruction funds; creation of the Fédération des Industries Belges (FIB, 1946) as the employers' federation; coal and steel at the centre of reconstruction; ECSC (1951). | Productive policy |
+| Import Substitution/Export Promotion | Policy | 1960–1975: Regional development incentives (Wallonia), export credits via the Office national du ducroire (OND), and the first regional investment companies at the end of the period (SRIW 1979, GIMV 1980). | Productive policy |
+| Neoliberal Reforms | Policy | 1981–1999: De-indexation of wages, privatization (Sabena, Petrofina), 1993 federalization of industrial policy, creation of the Participatiemaatschappij Vlaanderen (PMV, 1995). | Productive policy |
+| Green/Innovation Economy | Policy | 2004–present: Flanders “Vlaams Actieplan Innovatie”, Wallonia “Marshall Plan 4.0”, EU Green Deal alignment (carbon contracts for difference 2023). | Productive policy |
 
 ### Historical: the Société Générale
 
@@ -42,6 +47,8 @@ The [Société Générale de Belgique](/view.html?p=notes/social/actor/private/f
 - High centralization at federal level for finance, monetary policy, and trade; regions handle employment, R&D, energy.  
 - NBB independent under ECB; tax authority semi-autonomous but politically accountable.  
 - Coordination via Inter-ministerial Conference for Economy & Climate.
+
+
 
 ## Production Facet
 
@@ -140,66 +147,6 @@ Classes were **evening or winter courses** (Oct–Mar) so apprentices could keep
 - Municipalities and provincial councils provided buildings; the **Ministry of Industry & Labour** issued national **programme regulations** (1867, 1872, 1894) and paid part-time teachers .  
 - Catholic and municipal **vocational schools** complemented the industrial schools, offering strictly practical day-time training for younger workers.
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 5 elements — Early Industrialization, Post-war Reconstruction, Import Substitution/Export Promotion, Neoliberal Reforms, Green/Innovation Economy. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Early Industrialization | Policy | 1820s–1870s: Laissez-faire, private coal & rail investment; the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md) finances industry. |
-| Post-war Reconstruction | Policy | 1945–1958: Marshall Plan + national reconstruction funds; creation of the Fédération des Industries Belges (FIB, 1946) as the employers' federation; coal and steel at the centre of reconstruction; ECSC (1951). |
-| Import Substitution/Export Promotion | Policy | 1960–1975: Regional development incentives (Wallonia), export credits via the Office national du ducroire (OND), and the first regional investment companies at the end of the period (SRIW 1979, GIMV 1980). |
-| Neoliberal Reforms | Policy | 1981–1999: De-indexation of wages, privatization (Sabena, Petrofina), 1993 federalization of industrial policy, creation of the Participatiemaatschappij Vlaanderen (PMV, 1995). |
-| Green/Innovation Economy | Policy | 2004–present: Flanders “Vlaams Actieplan Innovatie”, Wallonia “Marshall Plan 4.0”, EU Green Deal alignment (carbon contracts for difference 2023). |
-
-- Shift from state-led reconstruction (1945-1970) to region-led innovation ecosystems (2000s).  
-- Focused subsidies: biotech clusters in Flanders, aerospace in Wallonia.  
-- New instruments: green hydrogen valleys, Important Projects of Common European Interest (IPCEI) in batteries & microelectronics.
-
->  Yes, Belgium implemented several **forms of industrial policy during its period of industrialization**, particularly in the **19th
-century**, making it one of the **first countries in continental Europe to industrialize**—second only to Britain.
-
-> Before industrialization, Belgium’s productive structure was characterized by a predominantly agrarian economy with decentralized artisanal production, proto-industrial textile manufacturing in rural households (notably linen and wool), and regionally specialized sectors like coal extraction in Wallonia, operating under feudal land tenure patterns and limited market integration, but with latent infrastructural and institutional conditions—such as early canal networks and access to British technology—that facilitated a rapid transition to mechanized industry.
-
-Belgium **did not have a centralized, formal industrial policy** like modern industrial strategies, but it \*\*used a coordinated mix of:
-
-- Infrastructure investment,
-* Banking/financial institutions,
-* Technical education,
-* Selective trade protection,
-  to **create the conditions for industrial take-off**.
-
-1. **Proactive State Role in Infrastructure**
-
-* **Railroads**: The Belgian state financed and built a national railway network early (from the 1830s). By 1840, it had one of the densest railway systems in Europe. The state connected coal and steel-producing regions (like Wallonia) to ports and cities.
-* **Canals and Roads**: Continued investment in inland waterways and roads facilitated transport of heavy industrial goods.
-
-2. **Banking and Finance Support**
-
-* **[Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md)** (1822): founded by King William I of the Netherlands (before Belgian independence), this mixed bank provided long-term credit to industry, took equity and board seats, and played a quasi-industrial policy role. Its investment logic — deposits and note issue on one side, long-term industrial credit and control holdings on the other — is the mechanism that financed the Sillon industriel.
-* Financing was directed toward **coal mining, steelworks, glass**, and **mechanical industries**, especially in Wallonia.
-
-3. **Protectionist Tariff Measures**
-
-* While Belgium was more liberal than France, it still **used tariffs selectively** in the early period to protect budding industries, particularly **textiles and metalworking**.
-* Later on, **bilateral trade agreements** underpinned export strategies, especially with France and Germany.
-
-4. **Technical Education and Training**
-
-* The state **invested in technical schools** and **engineering institutions**, particularly in Wallonia.
-* Example: **École des Mines** and other specialized institutions trained the skilled workforce needed in coal and steel sectors.
-
-5. **Clustered Development in Wallonia**
-
-* The state **didn’t plan clusters per se**, but its infrastructure and credit policies **favored the emergence of the Sillon industriel** (Industrial Valley) in Wallonia: Charleroi, Liège, and Mons.
-* This region specialized in **coal, steel, glass, and rail equipment** production; the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md) supplied the credit and the equity that held the cluster together.
-
-6. **Innovation Promotion (indirect)**
-
-* Though the state did not have a formal R\&D policy, **private-public partnerships and bank-industry alliances** (e.g., with the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md)) promoted **technology transfer**, particularly from Britain.
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -231,6 +178,68 @@ Belgium **did not have a centralized, formal industrial policy** like modern ind
 |  |  |  |
 
 ## QA
+
+### What did the country's productive policy consist of?
+
+- Shift from state-led reconstruction (1945-1970) to region-led innovation ecosystems (2000s).
+
+- Focused subsidies: biotech clusters in Flanders, aerospace in Wallonia.
+
+- New instruments: green hydrogen valleys, Important Projects of Common European Interest (IPCEI) in batteries & microelectronics.
+
+Yes, Belgium implemented several **forms of industrial policy during its period of industrialization**, particularly in the **19th
+
+century**, making it one of the **first countries in continental Europe to industrialize**—second only to Britain.
+
+Before industrialization, Belgium’s productive structure was characterized by a predominantly agrarian economy with decentralized artisanal production, proto-industrial textile manufacturing in rural households (notably linen and wool), and regionally specialized sectors like coal extraction in Wallonia, operating under feudal land tenure patterns and limited market integration, but with latent infrastructural and institutional conditions—such as early canal networks and access to British technology—that facilitated a rapid transition to mechanized industry.
+
+Belgium **did not have a centralized, formal industrial policy** like modern industrial strategies, but it \*\*used a coordinated mix of:
+
+- Infrastructure investment,
+
+* Banking/financial institutions,
+
+* Technical education,
+
+* Selective trade protection,
+
+to **create the conditions for industrial take-off**.
+
+1. **Proactive State Role in Infrastructure**
+
+* **Railroads**: The Belgian state financed and built a national railway network early (from the 1830s). By 1840, it had one of the densest railway systems in Europe. The state connected coal and steel-producing regions (like Wallonia) to ports and cities.
+
+* **Canals and Roads**: Continued investment in inland waterways and roads facilitated transport of heavy industrial goods.
+
+2. **Banking and Finance Support**
+
+* **[Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md)** (1822): founded by King William I of the Netherlands (before Belgian independence), this mixed bank provided long-term credit to industry, took equity and board seats, and played a quasi-industrial policy role. Its investment logic — deposits and note issue on one side, long-term industrial credit and control holdings on the other — is the mechanism that financed the Sillon industriel.
+
+* Financing was directed toward **coal mining, steelworks, glass**, and **mechanical industries**, especially in Wallonia.
+
+3. **Protectionist Tariff Measures**
+
+* While Belgium was more liberal than France, it still **used tariffs selectively** in the early period to protect budding industries, particularly **textiles and metalworking**.
+
+* Later on, **bilateral trade agreements** underpinned export strategies, especially with France and Germany.
+
+4. **Technical Education and Training**
+
+* The state **invested in technical schools** and **engineering institutions**, particularly in Wallonia.
+
+* Example: **École des Mines** and other specialized institutions trained the skilled workforce needed in coal and steel sectors.
+
+5. **Clustered Development in Wallonia**
+
+* The state **didn’t plan clusters per se**, but its infrastructure and credit policies **favored the emergence of the Sillon industriel** (Industrial Valley) in Wallonia: Charleroi, Liège, and Mons.
+
+* This region specialized in **coal, steel, glass, and rail equipment** production; the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md) supplied the credit and the equity that held the cluster together.
+
+6. **Innovation Promotion (indirect)**
+
+* Though the state did not have a formal R\&D policy, **private-public partnerships and bank-industry alliances** (e.g., with the [Société Générale de Belgique](/view.html?p=notes/social/actor/private/firm/societe-generale-de-belgique.md)) promoted **technology transfer**, particularly from Britain.
+
+
 
 > **What does not fit the facets above?**
 

@@ -10,7 +10,7 @@ tags: [note, social]
 
 > A program that deliberately creates a new industry by selecting a target, landing or incubating anchor firms, acquiring the technology, building the supplier base and opening the market.
 
-**Mechanism.** A sector team with a budget negotiates conditional incentives with anchor firms, ties support to technology transfer, local sourcing and export milestones, and coordinates infrastructure, skills and supplier development until the industry stands.
+**Mechanism.** A sector team with a budget negotiates conditional incentives with anchor firms, ties support to technology transfer, local sourcing and export milestones, and coordinates infrastructure, skills and supplier development until the industry stands. The anchor bargain is worked in [Anchor Firm Strategy](/view.html?p=notes/social/collective/governance/domain/production/cluster/anchor-firm-strategy.md).
 
 **Problems addressed.** [Failure to Create New Sectors](/corpus/notes/social/representation/collective-action-atlas.html?v=217&sel=1) · [New Industry Formation](/corpus/notes/social/representation/collective-action-atlas.html?v=115&sel=1) · [Lack of Structural Change](/corpus/notes/social/representation/collective-action-atlas.html?v=52&sel=1) · [Narrow Production Base](/corpus/notes/social/representation/collective-action-atlas.html?v=54&sel=1) · [Low Value-Added Activity Concentration](/corpus/notes/social/representation/collective-action-atlas.html?v=51&sel=1)
 

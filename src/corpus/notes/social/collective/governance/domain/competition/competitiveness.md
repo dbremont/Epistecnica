@@ -54,6 +54,9 @@ The note therefore uses the term in the capability sense, and against the trade-
 | --- | --- |
 | [Productivity](/view.html?p=notes/social/observation/state/productivity.md) | The narrower measure: output per input within a technique — a component of competitiveness, not its rival |
 | [Efficiency](/view.html?p=notes/social/observation/state/efficiency.md) | The static sibling: doing the given thing with the least waste |
+| [Comparative Advantage](/view.html?p=notes/social/collective/governance/domain/competition/comparative-advantage.md) | The trade-theory ancestor: specialise where the opportunity cost is lowest |
+| [Competitive Advantage](/view.html?p=notes/social/collective/governance/domain/competition/competitive-advantage.md) | Porter's diamond: the national and industry sources of advantage |
+| [National Competitiveness](/view.html?p=notes/social/collective/governance/domain/competition/national-competitiveness.md) | The country-level measures and models |
 | [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) | The process through which competitiveness is actually built — technological, organizational and product capability |
 | [Production](/view.html?p=notes/social/dynamic/production/readme.md) | The activity whose capacity competitiveness names |
 | [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md) | One channel by which technique crosses into a system that did not create it |

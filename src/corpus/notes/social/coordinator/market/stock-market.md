@@ -36,4 +36,5 @@ Readable secondarily as a `Social Compound` (market-as-ensemble of listed firms,
 ## References
 
 - Produceologia `docs/Finance/Capital/Stock.md`
+- [Fichtner, Heemskerk & Garcia-Bernardo (2017)](/view.html?p=documents/papers/fichtner-2017-hidden-power-big-three-passive-index-funds.md) — the Big Three, passive index funds and the re-concentration of corporate ownership
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

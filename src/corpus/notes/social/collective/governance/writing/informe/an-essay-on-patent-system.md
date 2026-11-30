@@ -141,7 +141,7 @@ Firms should compete on production, operation, scale, supplier management and th
 - Teece, D. J. (1986). Profiting from technological innovation: Implications for integration, collaboration, licensing and public policy. *Research Policy*, 15(6), 285–305.
 - [Patent](/view.html?p=notes/epistemica/observation/dataset/patent.md) — the patent as a data object
 - [An Overview of Patent Analysis Tools](/view.html?p=notes/miscellanea/unclassified/an-overview-of-patent-analysis-tools.md)
-- [Innovation](/view.html?p=notes/miscellanea/discipline/innovation.md)
+- [Innovation](/view.html?p=notes/miscellanea/discipline/economy/innovation.md)
 - [Jaffe & Trajtenberg on patents and citations](/view.html?p=documents/books/jaffe-2005-patents-citations-innovations-window-knowledge.md)
 - [A Report on the Japanese Catch-Up System and Its Disaggregation](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-the-japanese-catch-up-system-and-its-disaggregation.md)
 - [A Report on MITI: Surplus Talent, Sectionalism and the Loss of Capacity](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-miti.md)

@@ -4,6 +4,6 @@ tags: [note, social, catalog]
 
 # Good Catalog
 
-- [Koinomia](/view.html?p=notes/social/collective/koinomia.md) — the commons as a governance regime, not a good type.
-- ...
+The **economic reading** of goods — what a good is as a social element, how it is classified, and the stores that govern it. The articles themselves are on the goods shelf under production.
 
+- [Goods](/view.html?p=notes/technica/production/good/readme.md) — the product notes, the product spaces and the classification stores.

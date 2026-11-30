@@ -3,7 +3,7 @@
   "title": "Technical Facet Representation",
   "version": 1,
   "description": "Indicative profiles of technical-research facets (region × aspect) and the actors that compose them. Values are a representation, not an audit.",
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
  },
  "domains": [
   {
@@ -37570,6 +37570,75 @@
    }
   },
   {
+   "id": "nikkan-kogyo-shimbun",
+   "name": "Nikkan Kogyo Shimbun",
+   "country": "JP",
+   "facets": [
+    "technical"
+   ],
+   "activeSpans": [
+    {
+     "from": 1915,
+     "to": null
+    }
+   ],
+   "group": "Industry",
+   "kind": "firm",
+   "order": 300,
+   "status": "active",
+   "showInActorSection": true,
+   "sampleSpans": [
+    {
+     "from": 1972,
+     "to": 2026,
+     "facets": [
+      "technical"
+     ]
+    }
+   ],
+   "profile": {
+    "type": "firm",
+    "country": "Japan",
+    "founded": "1915",
+    "ownership": "private",
+    "role": "Business and technology publisher",
+    "mandate": "Publishes the Japan Industrial Technology Award and other industrial honours.",
+    "domains": [],
+    "sectors": [
+     "media",
+     "publishing"
+    ],
+    "disciplines": [],
+    "lifecycle": [],
+    "activities": [],
+    "outputs": [],
+    "temporal-scope": [
+     "programme",
+     "long-term"
+    ],
+    "horizon": "mixed",
+    "continuity": "continuous",
+    "notable": "Organiser of the Japan Industrial Technology Award since 1972.",
+    "confidence": "official",
+    "tags": [
+     "country:JP",
+     "actor:nikkan-kogyo-shimbun"
+    ],
+    "timeline": []
+   },
+   "detail": {
+    "summary": "Business and technology publisher that organises the Japan Industrial Technology Award, the annual industrial-technology honour it founded in 1972.",
+    "roles": [],
+    "metrics": {},
+    "sources": [
+     {
+      "label": "Japan Industrial Technology Award",
+      "url": "https://corp.nikkan.co.jp/p/honoring/nihonsangyogijyutsutaishou"
+     }
+    ]
+   }
+  },
+  {
    "id": "shigeru-sahashi",
    "name": "Shigeru Sahashi",
    "country": "JP",
@@ -45748,6 +45817,7 @@
     "imperial-japanese-army",
     "imperial-japanese-navy",
     "ihi-corporation",
+    "nikkan-kogyo-shimbun",
     "shigeru-sahashi"
    ],
    "note": "",
@@ -45854,10 +45924,10 @@
      "Deployment": "limited"
     },
     "metrics": {
-     "actors": 70,
+     "actors": 72,
      "domains": 10,
      "stages": 8,
-     "outputs": 24
+     "outputs": 34
     },
     "composition": {
      "universities": [
@@ -45941,7 +46011,9 @@
       "Hiraga Gennai",
       "Shigeru Sahashi"
      ],
-     "other": []
+     "other": [
+      "Nikkan Kogyo Shimbun"
+     ]
     },
     "sources": [
      {
@@ -46165,6 +46237,28 @@
       "scientific"
      ],
      "note": "Postwar science advice and academic organisation."
+    },
+    {
+     "id": "src-nikkan-award",
+     "label": "Nikkan Kogyo Shimbun — Japan Industrial Technology Award",
+     "url": "https://corp.nikkan.co.jp/p/honoring/nihonsangyogijyutsutaishou",
+     "kind": "official",
+     "facets": [
+      "technical"
+     ],
+     "note": "Award scheme, prizes and the roll of Prime Minister's Prize winners since 1972.",
+     "citation": "Nikkan Kogyo Shimbun. (2026). 日本産業技術大賞 [Japan Industrial Technology Award]. https://corp.nikkan.co.jp/p/honoring/nihonsangyogijyutsutaishou"
+    },
+    {
+     "id": "src-monodzukuri-award",
+     "label": "METI — Monozukuri Nippon Grand Award",
+     "url": "https://www.monodzukuri.meti.go.jp/",
+     "kind": "official",
+     "facets": [
+      "technical"
+     ],
+     "note": "Biennial Prime Minister's award for manufacturing craft, established 2005.",
+     "citation": "Ministry of Economy, Trade and Industry. (2026). ものづくり日本大賞 [Monozukuri Nippon Grand Award]. https://www.monodzukuri.meti.go.jp/"
     }
    ],
    "definitions": [
@@ -46259,6 +46353,18 @@
     },
     {
      "text": "SCAP. Records of the Central Aeronautical Research Institute, 1945. National Diet Library.",
+     "facets": [
+      "technical"
+     ]
+    },
+    {
+     "text": "Nikkan Kogyo Shimbun. 2026. 日本産業技術大賞 [Japan Industrial Technology Award]. https://corp.nikkan.co.jp/p/honoring/nihonsangyogijyutsutaishou",
+     "facets": [
+      "technical"
+     ]
+    },
+    {
+     "text": "Ministry of Economy, Trade and Industry. 2026. ものづくり日本大賞 [Monozukuri Nippon Grand Award]. https://www.monodzukuri.meti.go.jp/",
      "facets": [
       "technical"
      ]
@@ -55086,6 +55192,196 @@
    "from": 2019
   },
   {
+   "id": "jp-industrial-technology-award-1972",
+   "country": "JP",
+   "year": 1972,
+   "displayYear": "1972",
+   "title": "Group-controlled machine-tool system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 1st Japan Industrial Technology Award: Fujitsu, Ikegai Iron Works, Okuma Iron Works, Toshiba Machine, Hitachi Seiki, Makino Milling Machine and the Mechanical Engineering Laboratory.",
+   "showInTimeline": true,
+   "from": 1972,
+   "to": 1972,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1973",
+   "country": "JP",
+   "year": 1973,
+   "displayYear": "1973",
+   "title": "Automatic casting system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 2nd Japan Industrial Technology Award: the automatic casting equipment development committee of the Synthetic Foundry Centre.",
+   "showInTimeline": true,
+   "from": 1973,
+   "to": 1973,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1974",
+   "country": "JP",
+   "year": 1974,
+   "displayYear": "1974",
+   "title": "High-performance computer system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 3rd Japan Industrial Technology Award: Oki Electric, Tokyo Shibaura Electric, NEC, Fujitsu, the Electrotechnical Laboratory, Toko, Hitachi and Mitsubishi Electric.",
+   "showInTimeline": true,
+   "from": 1974,
+   "to": 1974,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1975",
+   "country": "JP",
+   "year": 1975,
+   "displayYear": "1975",
+   "title": "Large-scale automatic voice-response system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 4th Japan Industrial Technology Award: Japanese National Railways and Hitachi.",
+   "showInTimeline": true,
+   "from": 1975,
+   "to": 1975,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1976",
+   "country": "JP",
+   "year": 1976,
+   "displayYear": "1976",
+   "title": "Ultra-large forged-steel manufacturing system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 5th Japan Industrial Technology Award: Japan Steel Works.",
+   "showInTimeline": true,
+   "from": 1976,
+   "to": 1976,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1977",
+   "country": "JP",
+   "year": 1977,
+   "displayYear": "1977",
+   "title": "High-purity terephthalic acid process for direct polymerisation",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 6th Japan Industrial Technology Award: Maruzen Oil and Matsuyama Petrochemical.",
+   "showInTimeline": true,
+   "from": 1977,
+   "to": 1977,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1978",
+   "country": "JP",
+   "year": 1978,
+   "displayYear": "1978",
+   "title": "Vision-guided LSI automatic assembly system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 7th Japan Industrial Technology Award: Hitachi.",
+   "showInTimeline": true,
+   "from": 1978,
+   "to": 1978,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1979",
+   "country": "JP",
+   "year": 1979,
+   "displayYear": "1979",
+   "title": "Closed-cycle geothermal power system",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 8th Japan Industrial Technology Award: Geological Survey of Japan, Nihon Jukagaku Kogyo, Tohoku Electric Power and Tokyo Shibaura Electric.",
+   "showInTimeline": true,
+   "from": 1979,
+   "to": 1979,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1980",
+   "country": "JP",
+   "year": 1980,
+   "displayYear": "1980",
+   "title": "Large-capacity underground LNG storage tank",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 9th Japan Industrial Technology Award: Tokyo Gas, Ishikawajima-Harima Heavy Industries, Mitsubishi Heavy Industries, Shimizu Corporation and Kajima.",
+   "showInTimeline": true,
+   "from": 1980,
+   "to": 1980,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
+   "id": "jp-industrial-technology-award-1981",
+   "country": "JP",
+   "year": 1981,
+   "displayYear": "1981",
+   "title": "Pattern information processing system prototype",
+   "category": "awards",
+   "kind": "award",
+   "facets": [
+    "technical"
+   ],
+   "note": "Prime Minister's Prize, 10th Japan Industrial Technology Award: the Pattern Information Processing System Technical Research Association, Tokyo Shibaura Electric, NEC, Hitachi, Fujitsu, Mitsubishi Electric and the Electrotechnical Laboratory.",
+   "showInTimeline": true,
+   "from": 1981,
+   "to": 1981,
+   "sources": [
+    "src-nikkan-award"
+   ]
+  },
+  {
    "id": "fr-observatoire-paris-1667",
    "country": "FR",
    "year": 1667,
@@ -60683,6 +60979,79 @@
    "sources": [
     "src-cambridge-history-france"
    ]
+  },
+  {
+   "id": "act-jp-industrial-technology-award",
+   "country": "JP",
+   "label": "Japan Industrial Technology Award",
+   "guidance": [
+    {
+     "type": "framework",
+     "note": "social/dynamic/action/guidance/framework.md",
+     "label": "Industrial technology recognition"
+    }
+   ],
+   "organization": {
+    "type": "program",
+    "note": "social/dynamic/action/organization/program.md",
+    "label": "Japan Industrial Technology Award"
+   },
+   "from": 1972,
+   "to": 2026,
+   "facets": [
+    "technical"
+   ],
+   "operatedBy": [
+    "nikkan-kogyo-shimbun"
+   ],
+   "instruments": [
+    "annual award",
+    "Prime Minister's Prize",
+    "ministerial prizes"
+   ],
+   "description": "Nikkan Kogyo Shimbun's annual award, founded in 1972, honours firms and groups that developed and commercialised outstanding industrial technology or large industrial plant in that year. The Prime Minister's Prize is its highest rank, alongside ministerial and committee prizes.",
+   "status": "ongoing",
+   "sources": [
+    "src-nikkan-award"
+   ],
+   "polity": "Japan"
+  },
+  {
+   "id": "act-jp-monodzukuri-grand-award",
+   "country": "JP",
+   "label": "Monozukuri Nippon Grand Award",
+   "guidance": [
+    {
+     "type": "policy",
+     "note": "social/dynamic/action/guidance/policy.md",
+     "label": "Manufacturing craft recognition"
+    }
+   ],
+   "organization": {
+    "type": "program",
+    "note": "social/dynamic/action/organization/program.md",
+    "label": "Monozukuri Nippon Grand Award"
+   },
+   "from": 2005,
+   "to": 2026,
+   "facets": [
+    "technical"
+   ],
+   "operatedBy": [
+    "meti",
+    "mext"
+   ],
+   "instruments": [
+    "biennial award",
+    "Prime Minister's Prize",
+    "ministerial prizes"
+   ],
+   "description": "Established in 2005 by four ministries — economy, trade and industry; education, science; health, labour; and land, infrastructure and transport — the biennial Prime Minister's award recognises individuals and teams who sustain Japanese manufacturing craft and production.",
+   "status": "ongoing",
+   "sources": [
+    "src-monodzukuri-award"
+   ],
+   "polity": "Japan"
   }
  ],
  "actorRelations": [

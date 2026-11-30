@@ -36,6 +36,16 @@ tags: [note, social]
 | Portuguese Institute for Quality (IPQ) | Public Agency | Role: Develops and manages standards to ensure quality and competitiveness in Portuguese products and services. | Established: 1986; Leader: António Mira dos Santos; Parent: Ministry of Economy |
 | Fundação para a Ciência e a Tecnologia (FCT) | Public Agency | Role: Funds and supports research and development in science and technology. | Established: 1997; Leader: Helena Pereira; Parent: Ministry of Science, Technology, and Higher Education |
 | Portuguese Institute for Sea and Atmosphere (IPMA) | Public Agency | Role: Research in marine science, weather forecasting, and climate studies. | Established: 2012; Leader: Jorge Miguel Miranda; Parent: Ministry of the Sea |
+| 1500-1600s | Policy | - Age of Discoveries policies promoting maritime exploration and colonial expansion.<br>- Establishment of trade monopolies and exploitation of colonies for resources.<br>- Focus on shipbuilding and naval industry. | Productive policy |
+| 1700s | Policy | - Marquis of Pombal's economic reforms post-1755 Lisbon earthquake.<br>- Modernization of industry and trade policies.<br>- Establishment of manufacturing industries such as textiles and ceramics.<br>- Promoted wine production, particularly Port wine. | Productive policy |
+| 1800s | Policy | - Slow industrialization compared to other European nations.<br>- Predominantly agrarian economy with some textile and cork industries.<br>- Establishment of limited railways and infrastructure. | Productive policy |
+| Early 20th Century | Policy | - Political instability and economic difficulties.<br>- Estado Novo regime under Salazar from 1933, focusing on economic autarky.<br>- Limited industrial growth, reliance on agriculture and colonial resources.<br>- Establishment of state-owned enterprises and industrial protectionism. | Productive policy |
+| 1940s-1970s | Policy | - Post-WWII economic growth and modest industrialization.<br>- Continued dependence on colonies for raw materials.<br>- Development of key industries such as textiles, footwear, and food processing.<br>- Infrastructure development, including expansion of railways and ports. | Productive policy |
+| 1974-1986 | Policy | - Transition to democracy post-Carnation Revolution.<br>- Decolonization leading to loss of overseas territories.<br>- Economic instability and high inflation.<br>- Nationalization of key industries followed by gradual privatization. | Productive policy |
+| 1986-2000 | Policy | - Joining the European Economic Community (EEC) in 1986.<br>- Structural reforms and modernization of the economy.<br>- Focus on infrastructure development, including highways and airports.<br>- Growth in tourism, services, and foreign investment.<br>- Privatization of state-owned enterprises. | Productive policy |
+| 2000s-Present | Policy | - Adoption of the Euro in 1999.<br>- Economic challenges during the 2008 global financial crisis.<br>- EU bailout in 2011 with subsequent austerity measures.<br>- Gradual economic recovery with emphasis on technology, renewable energy, and tourism.<br>- Implementation of policies to promote innovation, entrepreneurship, and digital transformation.<br>- Focus on sustainable development and green technologies. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -121,23 +131,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 8 elements — 1500-1600s, 1700s, 1800s, Early 20th Century, 1940s-1970s, and 3 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1500-1600s | Policy | - Age of Discoveries policies promoting maritime exploration and colonial expansion.<br>- Establishment of trade monopolies and exploitation of colonies for resources.<br>- Focus on shipbuilding and naval industry. |
-| 1700s | Policy | - Marquis of Pombal's economic reforms post-1755 Lisbon earthquake.<br>- Modernization of industry and trade policies.<br>- Establishment of manufacturing industries such as textiles and ceramics.<br>- Promoted wine production, particularly Port wine. |
-| 1800s | Policy | - Slow industrialization compared to other European nations.<br>- Predominantly agrarian economy with some textile and cork industries.<br>- Establishment of limited railways and infrastructure. |
-| Early 20th Century | Policy | - Political instability and economic difficulties.<br>- Estado Novo regime under Salazar from 1933, focusing on economic autarky.<br>- Limited industrial growth, reliance on agriculture and colonial resources.<br>- Establishment of state-owned enterprises and industrial protectionism. |
-| 1940s-1970s | Policy | - Post-WWII economic growth and modest industrialization.<br>- Continued dependence on colonies for raw materials.<br>- Development of key industries such as textiles, footwear, and food processing.<br>- Infrastructure development, including expansion of railways and ports. |
-| 1974-1986 | Policy | - Transition to democracy post-Carnation Revolution.<br>- Decolonization leading to loss of overseas territories.<br>- Economic instability and high inflation.<br>- Nationalization of key industries followed by gradual privatization. |
-| 1986-2000 | Policy | - Joining the European Economic Community (EEC) in 1986.<br>- Structural reforms and modernization of the economy.<br>- Focus on infrastructure development, including highways and airports.<br>- Growth in tourism, services, and foreign investment.<br>- Privatization of state-owned enterprises. |
-| 2000s-Present | Policy | - Adoption of the Euro in 1999.<br>- Economic challenges during the 2008 global financial crisis.<br>- EU bailout in 2011 with subsequent austerity measures.<br>- Gradual economic recovery with emphasis on technology, renewable energy, and tourism.<br>- Implementation of policies to promote innovation, entrepreneurship, and digital transformation.<br>- Focus on sustainable development and green technologies. |
 
 ## Political Facet
 

@@ -4,16 +4,18 @@ tags: [note, social, actor, research-institute]
 
 # National Institute of Advanced Industrial Science and Technology (AIST)
 
-Tags: Observatorio
-ID: PRO-1417
-L: 71
-Status: Not started
+
 
 > The **Ministry of International Trade and Industry (MITI)** of Japan, established in 1949 and reorganized into the **Ministry of Economy, Trade, and Industry (METI)** in 2001, was a government agency responsible for industrial policy, trade promotion, and technological development to support **Japan's** **economic growth**.
-> 
 
-> Here is a table summarizing the leading antecedent organizations of the National Institute of Advanced Industrial Science and Technology (AIST) in Japan, including their foundation years and roles:
-> 
+Project Selection Criteria:
+
+1. Maximie difufsion  (ghenerality).
+2. More complex, and high risk - that any individual firm can undertake; or is willing to.
+3. Technical Relevance
+
+## Origin
+
 
 | **Antecedent Organization** | **Foundation Year** | **Role/Function** |
 | --- | --- | --- |
@@ -29,5 +31,3 @@ Status: Not started
 ## References
 
 - [National Institute of Advanced Industrial Science and Technology (AIST)](https://www.aist.go.jp/index_en.html)
-
-**Ministry of International Trade and Industry (MITI)**

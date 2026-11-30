@@ -127,6 +127,8 @@ The government offers a portfolio of contracts:
 | Matching Grant | Matching contribution | Provide private co-financing | Increase private R&D investment |
 | R&D Loan | Preferential financing | Repay under agreed conditions | Finance technological development |
 | Contingent Loan | Financing with outcome-dependent repayment | Repay according to commercial or technical outcomes | Finance high-risk innovation |
+
+The implemented instrument is the [Success-Conditional Loan](/view.html?p=notes/social/collective/governance/domain/finance/instrument/success-conditional-loan.md): public capital that falls due only on commercial success, with MITI's VLSI and CTDC programmes as the worked cases.
 | Innovation Contract | Funding tied to technical milestones | Achieve specified technological objectives | Develop new products or processes |
 | Collaborative R&D Contract | Funding for joint research | Collaborate with universities or research institutes | Develop shared technological capabilities |
 | Commercialization Contract | Financial support and procurement commitment | Develop and deliver a qualifying technology | Accelerate commercialization |

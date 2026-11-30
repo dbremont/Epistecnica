@@ -42,5 +42,5 @@ The paper is a review, not a trial: it compares forms and their economic implica
 - [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) — the yield reading the response function quantifies
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) — the nutrient supply the function is fitted to
 - [Putting mechanisms into crop production models](/view.html?p=documents/papers/boote-2013-putting-mechanisms-crop-production-models-plant-cell-environment.md) — the process-model counterpart: mechanism rather than response curve
-- [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) — the nutrient regime the recommendation enters
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the nutrient regime the recommendation enters
 - [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note

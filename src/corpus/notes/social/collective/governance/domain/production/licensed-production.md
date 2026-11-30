@@ -83,6 +83,7 @@ The result is a **licensee position**: a real industrial capability that remains
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md) — the broader transfer relation
 - [Leapfrogging](/view.html?p=notes/social/collective/governance/domain/production/leapfrogging.md) — the strategy licensed production is usually contrasted with
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the climb after entry
+- [Technical Design in Co-development](/view.html?p=notes/social/collective/governance/domain/production/technical-design-in-co-development.md) — what changes when the licensee is allowed to design
 - [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md) — the polity whose aircraft industry used the ladder
 
 ## References

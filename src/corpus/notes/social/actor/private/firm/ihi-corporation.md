@@ -33,3 +33,4 @@ In 2024 the company disclosed that its subsidiary IHI Power Systems had falsifie
 - [Ministry of International Trade and Industry (MITI)](/view.html?p=notes/social/collective/governance/actor/instance/development/ministry-of-international-trade-and-industry.md)
 - [A Report on the Japanese Catch-Up System and Its Disaggregation](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-the-japanese-catch-up-system-and-its-disaggregation.md)
 - [Atlas of Collective Action Pathology and Antipattern](/corpus/notes/social/representation/collective-action-antipatterns.html)
+- [An Essay on Japanese Firm-to-Firm Collaboration Strategy](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-japanese-firm-to-firm-collaboration-strategy.md) — the general strategy, with the jet-engine case (IHI, KHI, MHI and JAEC)

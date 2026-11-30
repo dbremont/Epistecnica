@@ -6,7 +6,7 @@ tags: [note, plant, plant-health, plant-protection, diagnosis, quarantine]
 
 > **The Plant Health Technical Set** is the technical ensemble that finds, identifies, tracks, and stops the organisms that damage a crop: the diagnostic methods that turn a symptom into a named agent, the surveillance that says where it is, the forecasts that say when it will arrive, the control measures that hold it below the damage threshold, the propagation-material scheme that stops it travelling with the seed, the quarantine that stops it travelling with the trade, and the standards and institutions without which none of that is defensible.
 >
-> It is the inverse of [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md): cultivation establishes and harvests the crop, plant health keeps the crop standing. The two sets meet at the field boundary — scouting, the treatment decision, and the rotation — and this note takes the whole of that overlap rather than leaving it to a boundary line, which is why the Crop Protection Set inside the cultivation note now points here instead of repeating it.
+> It is the inverse of [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md): cultivation establishes and harvests the crop, plant health keeps the crop standing. The two sets meet at the field boundary — scouting, the treatment decision, and the rotation — and this note takes the whole of that overlap rather than leaving it to a boundary line, which is why the Crop Protection Set inside the cultivation note now points here instead of repeating it.
 >
 > Its knowledge base is epistemic and lives elsewhere: the pathogen populations, the isolation-and-inoculation test, and Koch's postulates are decomposed in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md), and the weather and climate that drive the forecast models in [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md). This note decomposes the apparatus, not the knowledge. Worked per [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md).
 
@@ -252,7 +252,7 @@ Lineage: disease attributed to a cause at all → isolation, culture, and Koch's
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (decomposition schema; No-repetition and Composite Instance Naming rules; default-root rule for secondary readings)
-- [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) (the inverse set; its Crop Protection Set now points here)
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) (the inverse set; its Crop Protection Set now points here)
 - [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) (resistance deployment — the genetic route through the control-measure set)
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) (pathogen populations, isolation-and-inoculation test, Koch's postulates — the knowledge this apparatus produces)
 - [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) (the climate, weather, and soils that drive infection pressure and the forecast models)

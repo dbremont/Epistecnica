@@ -247,6 +247,7 @@ tags: [note, social, actor, firm, unfinished]
 
 ## References
 
+- [Fichtner, Heemskerk & Garcia-Bernardo (2017)](/view.html?p=documents/papers/fichtner-2017-hidden-power-big-three-passive-index-funds.md) — the Big Three, passive index funds and the re-concentration of corporate ownership
 - [Firm – Bremontix](https://www.bremontix.xyz/lab/ar/Locus-Social-Realitatis/Unit/Type/Firm/)  
 - [Technology – Bremontix](/view.html?p=notes/technica/meta/tecnica.md)  
 - BlackRock Annual Reports (2023–2024)  

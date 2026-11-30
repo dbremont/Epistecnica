@@ -35,6 +35,19 @@ tags: [note, social]
 | Federal Ministry for Digital and Economic Affairs (BMDW) | Ministry | Role: Economic policy, digital transformation; Focus: Economic policy, digitalization | Founded: 1923 |
 | Austrian Institute of Economic Research (WIFO) | Public Agency | Role: Economic research and analysis; Focus: Economic trends, policy analysis | Founded: 1927 |
 | Imperial Royal Ministry of Commerce (K.k. Handelsministerium) | Ministry | Role: This ministry was responsible for trade regulation, industrial policy, and economic affairs. It played a central role in shaping industrial policy, promoting industrial development, and regulating commerce.; Focus: Trade, industry regulation, economic policy. | Founded: 1848; Defunct: 1918 |
+| Habsburg Monarchy's Chamber of Commerce | Policy | Founded: 1527; Defunct: 1867; Role: Economic regulation, trade policies, taxation; Focus: Trade, taxation, economic policy | Productive policy |
+| Austrian Industrialization Efforts | Policy | Founded: 1700s-1800s; Role: Promote early industrialization; Focus: Textile industry, manufacturing | Productive policy |
+| Austrian National Bank (Oesterreichische Nationalbank) | Policy | Founded: 1816; Role: Central banking, monetary policy; Focus: Currency stability, monetary policy | Productive policy |
+| Vienna Stock Exchange (Wiener Börse) | Policy | Founded: 1771; Role: Securities trading, financial markets; Focus: Stock trading, financial market regulation | Productive policy |
+| Imperial Royal Ministry of Commerce | Policy | Founded: 1848; Defunct: 1918; Role: Trade regulation, industrial policy; Focus: Trade, industry regulation, economic policy | Productive policy |
+| Post-War Reconstruction Policies | Policy | Founded: 1945; Role: Economic reconstruction, infrastructure development; Focus: Housing, infrastructure, employment | Productive policy |
+| Marshall Plan Implementation | Plan | Founded: 1948; Role: Economic aid, industrial rebuilding; Focus: Industrial recovery, economic stabilization | Productive policy |
+| National Industrialization Plans | Plan | Founded: 1950s; Role: Promote industrial growth; Focus: Heavy industries, manufacturing | Productive policy |
+| European Union Integration Policies | Policy | Founded: 1995; Role: Align with EU standards, economic integration; Focus: Trade liberalization, market reforms | Productive policy |
+| Research and Innovation Strategies | Policy | Founded: 2000s; Role: Promote R&D, technological advancements; Focus: Innovation, technology, research funding | Productive policy |
+| Austrian National Reform Program (NRP) | Program | Founded: 2010; Role: Economic modernization, competitiveness; Focus: Economic reforms, innovation, digitalization | Productive policy |
+
+
 
 ## Production Facet
 
@@ -108,26 +121,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 11 elements — Habsburg Monarchy's Chamber of Commerce, Austrian Industrialization Efforts, Austrian National Bank (Oesterreichische Nationalbank), Vienna Stock Exchange (Wiener Börse), Imperial Royal Ministry of Commerce, and 6 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Habsburg Monarchy's Chamber of Commerce | Policy | Founded: 1527; Defunct: 1867; Role: Economic regulation, trade policies, taxation; Focus: Trade, taxation, economic policy |
-| Austrian Industrialization Efforts | Policy | Founded: 1700s-1800s; Role: Promote early industrialization; Focus: Textile industry, manufacturing |
-| Austrian National Bank (Oesterreichische Nationalbank) | Policy | Founded: 1816; Role: Central banking, monetary policy; Focus: Currency stability, monetary policy |
-| Vienna Stock Exchange (Wiener Börse) | Policy | Founded: 1771; Role: Securities trading, financial markets; Focus: Stock trading, financial market regulation |
-| Imperial Royal Ministry of Commerce | Policy | Founded: 1848; Defunct: 1918; Role: Trade regulation, industrial policy; Focus: Trade, industry regulation, economic policy |
-| Post-War Reconstruction Policies | Policy | Founded: 1945; Role: Economic reconstruction, infrastructure development; Focus: Housing, infrastructure, employment |
-| Marshall Plan Implementation | Plan | Founded: 1948; Role: Economic aid, industrial rebuilding; Focus: Industrial recovery, economic stabilization |
-| National Industrialization Plans | Plan | Founded: 1950s; Role: Promote industrial growth; Focus: Heavy industries, manufacturing |
-| European Union Integration Policies | Policy | Founded: 1995; Role: Align with EU standards, economic integration; Focus: Trade liberalization, market reforms |
-| Research and Innovation Strategies | Policy | Founded: 2000s; Role: Promote R&D, technological advancements; Focus: Innovation, technology, research funding |
-| Austrian National Reform Program (NRP) | Program | Founded: 2010; Role: Economic modernization, competitiveness; Focus: Economic reforms, innovation, digitalization |
 
 ## Political Facet
 

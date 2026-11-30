@@ -26,3 +26,4 @@ JAXA is the institutional form of a choice the Japanese state made early: space 
 - [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md)
 - [IHI Corporation](/view.html?p=notes/social/actor/private/firm/ihi-corporation.md) — launch-vehicle structures, solid motors and propulsion
 - [A Report on the Japanese Catch-Up System and Its Disaggregation](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-the-japanese-catch-up-system-and-its-disaggregation.md)
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the public establishment type for national capability in a strategic technical domain

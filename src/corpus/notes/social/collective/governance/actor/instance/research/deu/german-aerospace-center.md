@@ -16,3 +16,4 @@ Status: Not started
 
 - https://www.dlr.de/de
 - https://en.wikipedia.org/wiki/German_Aerospace_Center
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the public establishment type for national capability in a strategic technical domain

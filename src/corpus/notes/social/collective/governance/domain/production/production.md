@@ -80,6 +80,8 @@ Innovation:
 | **Phase 4: Innovation and Technology** | Focusing on high-tech industries, research and development, and continuous innovation. | - Increase R&D spending.<br>- Foster partnerships between academia and industry.<br>- Promote digital transformation and advanced technologies. |
 | **Phase 5: Sustainable Development** | It is ensuring long-term economic sustainability by integrating environmental and social considerations. | - Implement sustainable practices and policies.<br>- Invest in green technologies.<br>- Promote inclusive growth and social equity. |
 
+The phases read as a ladder, but the ladder is not climbed at a steady rate. The [Technical Product Cycle](/view.html?p=notes/social/collective/governance/domain/production/technical-product-cycle.md) is what makes particular rungs enterable at particular moments: entry is cheap at a generation boundary, when the new product devalues the incumbent's knowledge, and expensive inside a generation, when scale and process knowledge decide. The sector's cycle length — short in electronics, long in pharmaceuticals and aero-engines — decides whether a latecomer gets many boundaries to use or only one.
+
 ### Learning
 
 > **Learning** is the production-side process through which experience becomes capability: a firm, a sector or a country does a thing repeatedly, observes what happens, and changes what it does next.
@@ -116,6 +118,7 @@ The production reading is deliberate: learning is not only a cognitive process. 
 - [Industry Collaboration](/view.html?p=notes/social/collective/governance/domain/production/cluster/industry-collaboration.md) — the firm-to-firm work
 - [Joint Industry Research Development Project](/view.html?p=notes/social/collective/governance/domain/research/joint-industry-research-development-project.md) — the project as a capability curriculum
 - [Complex Technical Development Project Management](/view.html?p=notes/social/collective/governance/domain/production/complex-technical-development-project-management.md) — how complex projects are managed
+- [Technical Product Cycle](/view.html?p=notes/social/collective/governance/domain/production/technical-product-cycle.md) — the generation boundary that opens catching up, and the cycle length that decides where
 
 ## References
 

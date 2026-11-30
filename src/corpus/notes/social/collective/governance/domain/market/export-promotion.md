@@ -20,7 +20,7 @@ qa:
 | --- | --- |
 | **Trade ministry** | Policy, budget, trade agreements, the mandate |
 | **Trade promotion organisation (TPO)** | Intelligence, missions, fairs, matching, grants |
-| **Export credit agency (ECA)** | Insurance, guarantees, buyer credit, working capital |
+| **[Export credit agency (ECA)](/view.html?p=notes/social/collective/governance/actor/type/export-credit-agency.md)** | Insurance, guarantees, buyer credit, working capital |
 | **Chambers and bilateral chambers** | Local contacts, member networks, certification |
 | **Diplomatic network** | Market access, protocol, political cover |
 | **Trade fairs and pavilions** | Visibility and first contact at scale |
@@ -290,6 +290,7 @@ If learning is private, the firm underinvests in the experiment and the state ca
 - [Trade Integration](/view.html?p=notes/social/collective/governance/domain/market/trade-integration.md) — the rules-of-access side
 - [Protectionism](/view.html?p=notes/social/collective/governance/domain/market/protectionism.md) — the opposite instrument
 - [Promotion Agency](/view.html?p=notes/social/collective/governance/actor/instance/development/promotion-agency.md) — the organisational form
+- [Export Credit Agency](/view.html?p=notes/social/collective/governance/actor/type/export-credit-agency.md) — the risk-bearing member: the two books, the instruments and the OECD/WTO discipline
 - [Chamber of Commerce](/view.html?p=notes/social/actor/chamber-of-commerce.md) — the voluntary and compulsory constitutions
 - [Germany Trade and Invest](/view.html?p=notes/social/collective/governance/actor/instance/development/germany-trade-and-invest.md) — the information pillar
 - [German Chambers of Commerce Abroad](/view.html?p=notes/social/collective/governance/actor/instance/development/german-chambers-of-commerce-abroad.md) — the chamber pillar

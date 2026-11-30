@@ -175,24 +175,6 @@
    "kind": "hierarchy"
   },
   {
-   "from": "social/good/",
-   "to": "technica/",
-   "label": "Technical Objects",
-   "kind": "related"
-  },
-  {
-   "from": "social/good/",
-   "to": "technica/production/",
-   "label": "Production",
-   "kind": "related"
-  },
-  {
-   "from": "technica/production/",
-   "to": "social/good/",
-   "label": "Goods",
-   "kind": "related"
-  },
-  {
    "from": "production/catalog/",
    "to": "social/good/",
    "label": "Goods",
@@ -290,12 +272,6 @@
   },
   {
    "from": "social/normative/",
-   "to": "social/collective/koinomia.md",
-   "label": "Koinomia",
-   "kind": "related"
-  },
-  {
-   "from": "social/good/",
    "to": "social/collective/koinomia.md",
    "label": "Koinomia",
    "kind": "related"
@@ -484,6 +460,42 @@
    "from": "social/dynamic/action/guidance/",
    "to": "social/synontic/ideational/",
    "label": "Schools of Thought",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/production/",
+   "to": "social/collective/governance/writing/case/case-study-japanese-public-private-interaction.md",
+   "label": "Case: Japanese Public–Private Interaction",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/production/",
+   "to": "social/collective/governance/writing/informe/an-essay-on-japanese-firm-to-firm-collaboration-strategy.md",
+   "label": "Essay: Japanese Firm-to-Firm Collaboration Strategy",
+   "kind": "related"
+  },
+  {
+   "from": "social/good/",
+   "to": "technica/production/good/",
+   "label": "Goods",
+   "kind": "related"
+  },
+  {
+   "from": "technica/production/good/",
+   "to": "social/good/",
+   "label": "Economic Reading",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/production/",
+   "to": "epistemica/representation/production/",
+   "label": "Production Representations",
+   "kind": "related"
+  },
+  {
+   "from": "social/collective/governance/domain/production/",
+   "to": "epistemica/representation/production/",
+   "label": "Production Representations",
    "kind": "related"
   }
  ]

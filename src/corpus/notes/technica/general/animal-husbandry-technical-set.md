@@ -6,7 +6,7 @@ tags: [note, animal, husbandry, livestock, production]
 
 > The **Animal Husbandry Technical Set** is the system, where [Dairy Husbandry Set](/view.html?p=notes/technica/general/dairy-husbandry.md) is one of its specialisms. It holds the animal side of [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md): everything an animal-production enterprise must do to turn an animal into a product while the animal remains alive, and to replace the animals it uses.
 >
-> It is the mirror of [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md), and the mirror is exact enough to be useful and inexact enough to matter. The crop stands in the field for its season and is sown again; the animal is a long-lived individual, it must be fed and housed and kept in health continuously, it reproduces or it does not, and the system's output is bounded by how fast it can replace itself. That single difference — continuous holding and self-replacement, rather than seasonal growth and annual sowing — is what makes animal technique a discipline of systems rather than of operations.
+> It is the mirror of [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md), and the mirror is exact enough to be useful and inexact enough to matter. The crop stands in the field for its season and is sown again; the animal is a long-lived individual, it must be fed and housed and kept in health continuously, it reproduces or it does not, and the system's output is bounded by how fast it can replace itself. That single difference — continuous holding and self-replacement, rather than seasonal growth and annual sowing — is what makes animal technique a discipline of systems rather than of operations.
 >
 > Worked per [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md).
 
@@ -148,6 +148,6 @@ Lineage: pastoral animals moved with the seasons → fixed housing and hand feed
 - [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) (the member that decides the next generation)
 - [Animal Health Technical Set](/view.html?p=notes/technica/general/animal-health-technical-set.md) (the member that decides whether the animal is still there)
 - [Dairy Husbandry Set](/view.html?p=notes/technica/general/dairy-husbandry.md) (the lactating-herd member, fully decomposed)
-- [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) (the crop-side counterpart, and the contrast that defines this set)
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) (the crop-side counterpart, and the contrast that defines this set)
 - [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) (the plant-side mirror of the health member)
 - [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) (the plant-side mirror of the breeding member)

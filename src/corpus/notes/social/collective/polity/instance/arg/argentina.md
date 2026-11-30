@@ -35,6 +35,12 @@ tags: [note, social]
 | National Institute of Statistics and Censuses (INDEC) | Public Agency | Role: Produces official statistics (CPI, GDP, poverty). Its credibility has been severely compromised by political interference in the past. | Established: 1968; Parent: Ministry of Economy |
 | National Commission for the Defense of Competition (CNDC) | Public Agency | Role: Enforces antitrust law and reviews mergers. Subject to political and corporate influence. | Established: 1999; Parent: Ministry of Economy |
 | Argentine Agency for Investment and International Trade | Public Agency | Role: Promotes exports and attracts foreign direct investment. | Established: 2020; Parent: Ministry of Foreign Affairs |
+| Import-Substitution Industrialization (ISI) (c. 1930-1975) | Policy | **State-led.** High tariffs and import quotas to protect domestic manufacturers. State-owned enterprises (SOEs) in steel, energy, and defense (e.g., SOMISA, YPF). Promotion of automotive, textile, and chemical industries. | Productive policy |
+| The "Process" and Neoliberal Turn (1976-2001) | Policy | **Shift to market-driven.** Military junta liberalized finance. Menem administration in the 1990s privatized nearly all SOEs (YPF, railways, telecom, utilities), dismantled trade barriers, and promoted a commodity- and service-based model, leading to significant deindustrialization. | Productive policy |
+| Post-2001 Heterodox Intervention (2002-2015) | Policy | **Return to state-led intervention.** Re-nationalization of YPF (2012) and Aerolíneas Argentinas. Use of export taxes on agricultural goods to fund industrial subsidies and control domestic prices. Import restrictions and non-automatic licensing to protect industry. | Productive policy |
+| Current Era (2015-Present) | Policy | **Policy volatility.** Macri administration removed capital controls and reduced export taxes (2015-2019). Fernández administration re-imposed controls and protectionism. Milei administration (2023-) advocates for radical deregulation, spending cuts, and privatization, representing a stark shift away from industrial policy. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -113,19 +119,6 @@ This profile details Argentina's mastery of specific technical cores and operati
 | CONICET & Public University Expansion | University | Year: 1950s-1960s; Area: Scientific; Description: Creation of CONICET and investment in public, tuition-free universities to develop a scientific base. Strong emphasis on basic sciences and medicine. |
 | Decentralization | Training Program | Year: 1990s; Area: All Levels; Description: The Federal Education Law transferred primary and secondary schools to provincial control, often with inadequate funding, leading to increased inequality. |
 | "Scientific Vacations" | Training Program | Year: 2000s-Present; Area: Scientific; Description: Despite producing high-quality graduates, chronic underfunding, brain drain ("fuga de cerebros"), and political volatility have undermined the system's stability and its link to productive sectors. |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 4 elements — Import-Substitution Industrialization (ISI) (c. 1930-1975), The "Process" and Neoliberal Turn (1976-2001), Post-2001 Heterodox Intervention (2002-2015), Current Era (2015-Present). The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Import-Substitution Industrialization (ISI) (c. 1930-1975) | Policy | **State-led.** High tariffs and import quotas to protect domestic manufacturers. State-owned enterprises (SOEs) in steel, energy, and defense (e.g., SOMISA, YPF). Promotion of automotive, textile, and chemical industries. |
-| The "Process" and Neoliberal Turn (1976-2001) | Policy | **Shift to market-driven.** Military junta liberalized finance. Menem administration in the 1990s privatized nearly all SOEs (YPF, railways, telecom, utilities), dismantled trade barriers, and promoted a commodity- and service-based model, leading to significant deindustrialization. |
-| Post-2001 Heterodox Intervention (2002-2015) | Policy | **Return to state-led intervention.** Re-nationalization of YPF (2012) and Aerolíneas Argentinas. Use of export taxes on agricultural goods to fund industrial subsidies and control domestic prices. Import restrictions and non-automatic licensing to protect industry. |
-| Current Era (2015-Present) | Policy | **Policy volatility.** Macri administration removed capital controls and reduced export taxes (2015-2019). Fernández administration re-imposed controls and protectionism. Milei administration (2023-) advocates for radical deregulation, spending cuts, and privatization, representing a stark shift away from industrial policy. |
 
 ## Political Facet
 

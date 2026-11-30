@@ -75,7 +75,7 @@ The population is large and poorly enumerated. Every national forest-research sy
 ## Relevance to the corpus
 
 - **The discipline's authority is institutional.** [Wood science](/view.html?p=notes/miscellanea/discipline/wood-science.md) claims that "a property value is only as portable as the institution that standardised the test". These nine notes are the evidence: the *Wood Handbook* is an FPL product, CLT design values are a Japanese, Austrian and Canadian institutional product, and the durability classes are an ITD and FCBA certification product.
-- **The good's grades are these institutions' outputs.** [Wood as a good](/view.html?p=notes/social/good/agriculture/wood.md) sells by species group, strength class, moisture content and grade. Each of those four is a research institution's construction before it is a trade convention.
+- **The good's grades are these institutions' outputs.** [Wood as a good](/view.html?p=notes/technica/production/good/agriculture/wood.md) sells by species group, strength class, moisture content and grade. Each of those four is a research institution's construction before it is a trade convention.
 - **The forest sector is the client.** [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) is where the institutes' results are applied, and the funding mix explains which parts of it get research attention.
 
 ## Reading the institute notes
@@ -86,7 +86,7 @@ All nine follow one schema, so the matrix above can be checked against the cases
 
 - [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline these institutions carry
 - [Wood](/view.html?p=notes/nature/matter/wood.md) — the material under study
-- [Wood as a good](/view.html?p=notes/social/good/agriculture/wood.md) — the traded output of the research
+- [Wood as a good](/view.html?p=notes/technica/production/good/agriculture/wood.md) — the traded output of the research
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the industry these bodies serve
 - [Research Actor](/view.html?p=notes/social/actor/research.md) — the actor form these notes instantiate
 - [Public Research Institutes](/view.html?p=notes/social/collective/governance/actor/type/pri.md) — the public form and its variants

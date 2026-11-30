@@ -125,6 +125,7 @@ The cluster is a **stack cluster**: model lab, chip designer, cloud provider, in
 
 - [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — the cluster concept and its synergies
 - [Cluster Instruments](/view.html?p=notes/social/collective/governance/domain/production/cluster-instruments.md) — the policy instruments that support cluster collaboration
+- [Development Consortium](/view.html?p=notes/social/collective/governance/domain/research/development-consortium.md) — the organizational form for pooled development
 - [Technology Licensing](/view.html?p=notes/social/collective/governance/domain/research/technology-licensing.md) — the rights-based form of firm-to-firm cooperation
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md) — the broader transfer relation
 - [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the entry-and-upgrading frame

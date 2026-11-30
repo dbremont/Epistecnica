@@ -46,6 +46,16 @@ tags: [note, social]
 | [Khazanah Nasional](/view.html?p=notes/social/collective/governance/actor/instance/finance/khazanah-nasional.md) | Public Agency | Role: Sovereign wealth fund, strategic investments in key industries | Established: 1993; Leader: Amirul Feisal Wan Zahir; Parent: Minister of Finance (Incorporated) |
 | Malaysia Competition Commission | Public Agency | Role: Enforcing competition law, preventing anti-competitive practices | Established: 2011; Leader: Dr. Ismail Alias |
 | Royal Malaysian Customs Department | Public Agency | Role: Trade facilitation, customs duties, tax collection | Established: Pre-independence; Leader: Datuk Seri Abdul Latif Abdul Kadir; Parent: Ministry of Finance |
+| Pre-independence (Pre-1957) | Policy | Colonial focus on extraction of raw materials (rubber, tin) with minimal processing industries | Productive policy |
+| Import Substitution Industrialization (1957-1970) | Policy | Pioneer Industries Ordinance (1958) providing tax incentives; establishment of first industrial estates; focus on consumer goods production to replace imports | Productive policy |
+| Export-Oriented Industrialization (1970-1980) | Policy | Free Trade Zones Act (1971); establishment of Free Trade Zones in Penang, Selangor; Investment Incentives Act (1968); focus on labor-intensive manufacturing (electronics, textiles) | Productive policy |
+| Heavy Industries Development (1980-1987) | Policy | Heavy Industries Corporation of Malaysia (HICOM) established (1980); National car projects (Proton, 1983); development of steel, cement, and petrochemical industries; state-led industrialization in strategic sectors | Productive policy |
+| Industrial Master Plan (1986-1995) | Plan | First Industrial Master Plan (IMP1) launched (1986); promotion of resource-based manufacturing; privatization of state-owned enterprises; development of supporting industries and vendor programs | Productive policy |
+| Technology-Driven Industrialization (1996-2005) | Policy | Second Industrial Master Plan (IMP2) launched (1996); Multimedia Super Corridor (MSC) launched (1996); focus on technology-intensive industries and knowledge economy; development of small and medium enterprises (SMEs) | Productive policy |
+| Knowledge-Based Economy (2006-2015) | Policy | Third Industrial Master Plan (IMP3) launched (2006); focus on high-value added and knowledge-intensive activities; development of services sector alongside manufacturing; emphasis on innovation and R&D | Productive policy |
+| Industry 4.0 and Digital Economy (2016-Present) | Policy | National Policy on Industry 4.0 (Industry4WRD) launched (2018); Malaysia Digital Economy Blueprint (MDEB) launched (2021); focus on digital transformation, automation, and advanced manufacturing; development of green technology and sustainable industries | Productive policy |
+
+
 
 ## Production Facet
 
@@ -109,23 +119,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 8 elements — Pre-independence (Pre-1957), Import Substitution Industrialization (1957-1970), Export-Oriented Industrialization (1970-1980), Heavy Industries Development (1980-1987), Industrial Master Plan (1986-1995), and 3 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Pre-independence (Pre-1957) | Policy | Colonial focus on extraction of raw materials (rubber, tin) with minimal processing industries |
-| Import Substitution Industrialization (1957-1970) | Policy | Pioneer Industries Ordinance (1958) providing tax incentives; establishment of first industrial estates; focus on consumer goods production to replace imports |
-| Export-Oriented Industrialization (1970-1980) | Policy | Free Trade Zones Act (1971); establishment of Free Trade Zones in Penang, Selangor; Investment Incentives Act (1968); focus on labor-intensive manufacturing (electronics, textiles) |
-| Heavy Industries Development (1980-1987) | Policy | Heavy Industries Corporation of Malaysia (HICOM) established (1980); National car projects (Proton, 1983); development of steel, cement, and petrochemical industries; state-led industrialization in strategic sectors |
-| Industrial Master Plan (1986-1995) | Plan | First Industrial Master Plan (IMP1) launched (1986); promotion of resource-based manufacturing; privatization of state-owned enterprises; development of supporting industries and vendor programs |
-| Technology-Driven Industrialization (1996-2005) | Policy | Second Industrial Master Plan (IMP2) launched (1996); Multimedia Super Corridor (MSC) launched (1996); focus on technology-intensive industries and knowledge economy; development of small and medium enterprises (SMEs) |
-| Knowledge-Based Economy (2006-2015) | Policy | Third Industrial Master Plan (IMP3) launched (2006); focus on high-value added and knowledge-intensive activities; development of services sector alongside manufacturing; emphasis on innovation and R&D |
-| Industry 4.0 and Digital Economy (2016-Present) | Policy | National Policy on Industry 4.0 (Industry4WRD) launched (2018); Malaysia Digital Economy Blueprint (MDEB) launched (2021); focus on digital transformation, automation, and advanced manufacturing; development of green technology and sustainable industries |
 
 ## Political Facet
 

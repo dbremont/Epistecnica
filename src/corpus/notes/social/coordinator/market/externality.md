@@ -44,3 +44,4 @@ The Pigouvian principle is one idea in two directions: set the instrument to the
 - [Subsidy](/view.html?p=notes/social/collective/governance/domain/finance/subsidy.md) — the instrument for the positive case
 - [Public Good](/view.html?p=notes/social/good/public-good.md) — the good whose benefit cannot be priced
 - [Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md) — why the correction is itself a collective-action problem
+- [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md) — the broader diagnosis an externality is one case of

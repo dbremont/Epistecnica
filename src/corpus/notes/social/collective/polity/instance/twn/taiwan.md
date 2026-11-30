@@ -38,6 +38,8 @@ tags: [note, social]
 | Taiwan Cooperative Bank | State-Owned Bank | Type: State-Owned Bank; Role: Provides comprehensive banking services, supports economic development | Founded: 1946; Parent: Ministry of Finance |
 | Taiwan Institute of Economic Research (TIER) | Research Institute | Type: Research Institute; Role: Conducts economic research, provides policy recommendations | Founded: 1976; Parent: Private, supported by government |
 | Council for Economic Planning and Development (CEPD) | Government Agency | Type: Government Agency; Role: Developed economic strategies, coordinated major projects | Founded: 1977 (Merged into NDC); Parent: Government of Taiwan |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -125,16 +127,6 @@ tags: [note, social]
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 

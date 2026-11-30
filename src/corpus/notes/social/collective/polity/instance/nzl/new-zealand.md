@@ -25,6 +25,8 @@ tags: [note, social, unfinished]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -120,16 +122,6 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding. - Álvarez, Jorge, et al. "Agricultural institutions, industrialization and growth: The case of New Zealand and Uruguay in 1870–1940." Explorations in Economic History 48.2 (2011): 151-168. - Greasley, David, and Les Oxley. "Knowledge, natural resource abundance and economic development: Lessons from New Zealand 1861–1939." Explorations in Economic History 47.4 (2010): 443-459.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -159,6 +151,9 @@ This table includes the notable R&D actors in New Zealand, ordered by their foun
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
+
+## QA
+
 
 ## References
 

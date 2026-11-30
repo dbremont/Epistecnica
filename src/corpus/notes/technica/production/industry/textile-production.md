@@ -31,6 +31,12 @@ tags: [note, textile]
 | `Production Technical System` → Textile Production → `Production Technical Object` → Dyeing Range | Color-finishing object. |
 | `Production Technical System` → Textile Production → `Production Technical Object` → Fabric Roll | Shippable output object. |
 
+## See also
+
+- [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the field aggregate this system belongs to.
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the firms and value chain that operate it.
+- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md) — the downstream garment system.
+
 ## References
 
 - Produceologia `docs/Production/Industry/Textile/README.md`

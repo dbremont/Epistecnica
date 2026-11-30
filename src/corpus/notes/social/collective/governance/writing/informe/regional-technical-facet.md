@@ -27,7 +27,7 @@ tags: [note, social, facet, technical, regional, method]
 
 ## Representation
 
-- What would a regional technical facet store contain? The same five blocks as the national technical facet — domain set, life-cycle coverage, financing, inter-actor interaction, actors — or different ones?
+- What would a regional technical facet store contain? The same five blocks as the national technical facet — technical domain, life-cycle coverage, financing, inter-actor interaction, actors — or different ones?
 - Which indicators actually measure technical knowledge at the regional level: R&D, patents, trade, mobility, co-publication, supply chains, the Regional Innovation Scoreboard?
 - How do we avoid the patent fallacy and the R&D-intensity fallacy?
 - Which regions: NUTS 2, NUTS 3, functional regions, cross-border regions?

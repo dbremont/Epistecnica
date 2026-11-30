@@ -17,3 +17,4 @@ Status: Not started
 - https://en.wikipedia.org/wiki/ONERA
 - https://www.onera.fr/fr
 - …
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the public establishment type this institute belongs to

@@ -11,10 +11,12 @@ tags: [note, social, governance, domain, infrastructure, instrument, catalog]
 | Note | What it carries | Atlas |
 | --- | --- | --- |
 | [Public-Private Partnership Program](/view.html?p=notes/social/collective/governance/domain/infrastructure/public-private-partnership-program.md) | A programme framing joint public-private delivery of infrastructure or services | 1 |
+| [Tax-Kicker Bond](/view.html?p=notes/social/collective/governance/domain/infrastructure/tax-kicker-bond.md) | A bond paying investors a back-end share of the future tax growth attributable to the project | — |
 
 ## Instrument families
 
-- **Public-private partnership** — the only family filed here: joint delivery that shares design, finance and operating risk between the state and a private partner.
+- **Public-private partnership** — joint delivery that shares design, finance and operating risk between the state and a private partner.
+- **Infrastructure finance instruments** — the [Tax-Kicker Bond](/view.html?p=notes/social/collective/governance/domain/infrastructure/tax-kicker-bond.md): a capital-structure instrument that pays investors from attributable future tax growth.
 - **Territorial and utility instruments** — industrial parks, corridors, dedicated power and dry ports are filed under [Zones and Infrastructure](/view.html?p=notes/social/collective/governance/domain/production/zones-and-infrastructure.md); they act on infrastructure from the production side.
 
 ## Not instruments

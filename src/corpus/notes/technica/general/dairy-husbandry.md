@@ -142,4 +142,4 @@ Lineage: hand-milked household milk → machine milking and the first herd econo
 - [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) (the heifer that renews the herd)
 - [Animal Health Technical Set](/view.html?p=notes/technica/general/animal-health-technical-set.md) (mastitis, lameness, and the metabolic crises)
 - [Dairy Production](/view.html?p=notes/technica/production/industry/dairy-production.md) (the processing half, which belongs to the value chain)
-- [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) (the crop-side counterpart in the same domain)
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) (the crop-side counterpart in the same domain)

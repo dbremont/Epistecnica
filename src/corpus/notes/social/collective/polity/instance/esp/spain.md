@@ -28,6 +28,19 @@ tags: [note, social]
 | Ministry of Industry (now “Industry and Tourism”) | Ministry | Role: Historically responsible for industrial policy, infrastructure, energy, manufacturing. Post-2000s, oversees industrial competitiveness, connected industry, PERTEs (Spain's Recovery Projects). ([Ministry of Industry and Tourism][11]) | Established: 20th century (industrial ministries evolved); Parent: Spanish Government |
 | Instituto Nacional de Industria (INI) | Public Agency | Role: Holding company to direct, finance, and coordinate state-owned enterprises in strategic industries: steel, energy, transport, automotive, shipbuilding. ([Wikipedia][7]) | Established: 25 September 1941; Defunct: 1995 (replaced); Leader: Juan Antonio Suanzes (first); Parent: Spanish State |
 | Sociedad Estatal de Participaciones Industriales (SEPI) | Public Agency | Role: Successor to INI; manages state-owned industrial assets; steers industrial policy, restructuring, privatization. ([SEPI][12]) | Established: After INI dissolution; Parent: Spanish State |
+| 1700–1760 (Bourbon Reforms, early industrial thought) | Policy | - Bourbon monarchs promoted economic modernization via **mercantilist policies**: tariffs, monopolies, and subsidies for key industries (textiles, shipbuilding, armaments). <br>- Creation of **royal manufactories** and support for industrial guilds. <br>- Theoretical influence from **mercantilist writers** advocating state-led economic promotion. | Productive policy |
+| 1760–1800 (Late mercantilism / proto-industrialization) | Policy | - Promotion of **textile, glass, and paper industries** in Catalonia, Valencia, and Seville. <br>- State funding of technical schools, apprenticeship programs. <br>- Proposals for **industrial colonies** and infrastructural improvements (roads, canals) to facilitate commerce. <br>- Increasing awareness of the need for industrial development to reduce dependence on imports. | Productive policy |
+| 1800–1850 (Post-Napoleonic recovery / liberal reforms) | Policy | - Limited industrial promotion due to political instability, wars, and loss of colonies. <br>- Early **protectionist tariffs** to shield emerging industries. <br>- Proposals from thinkers on modernizing manufacturing and promoting mechanization. | Productive policy |
+| 1850–1898 (Industrial lag / selective modernization) | Policy | - Some state support for **railways, mining, and basic metallurgy**. <br>- Public-private partnerships in infrastructure to support industrial clusters. <br>- Influence of **classical economic thought**: debates between laissez-faire and interventionism. <br>- Industrial policy mainly **ad hoc**, with localized development (Catalonia textile industry, Basque steel). | Productive policy |
+| 1898–1936 (Regeneration / interwar modernization) | Policy | - Post-1898 “Regenerationism” promoted industrial modernization as a response to national decline. <br>- Support for **hydroelectric power, chemical industries, and mechanical engineering**. <br>- State-financed institutes of technology, industrial exhibitions, and technical education. <br>- Theoretical proposals on industrial rationalization. | Productive policy |
+| 1936–1939 (Civil War) | Policy | - Industrial policy halted; focus on war production. <br>- Destruction of industrial capacity in key regions. | Productive policy |
+| 1941–1959 (Autarky) | Policy | - Using INI to build state-owned heavy industry. <br>- Import-substitution: limited imports, state control of industrial investment. <br>- Focus on “industrializing trilogy”: coal, steel, electricity. | Productive policy |
+| 1959–1974 (Development / Miracle) | Policy | - Plan de Estabilización opened the economy. <br>- Massive state investment via INI in big industrial firms (e.g., SEAT, Ensidesa, shipyards). <br>- Protectionist policies remained, but foreign capital began to play role; tourism was encouraged. <br>- Internal migrations supplied labor; urbanization. | Productive policy |
+| 1975–1985 | Policy | - Industrial restructuring in face of crisis. State started retrenchment. <br>- Political transition reduced interventionist policies; social pacts. <br>- Preparations for EEC integration. | Productive policy |
+| 1986–2000s | Policy | - EU structural funds used to modernize industry and infrastructure. <br>- Privatization of many former state-owned enterprises. <br>- Promotion of R&D, technology transfer, innovation. <br>- Emergence of industrial clusters and more globally competitive sectors. | Productive policy |
+| 2010–present | Policy | - Recovery plans (especially post-2008) with industrial policy tighter, more strategic. <br>- Emphasis on green transition, digitalization: connected industry, PERTEs (Strategic Projects for Recovery and Economic Transformation). <br>- Use of EU funds to support industrial modernization and innovation. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -111,26 +124,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records a 11-row time series; the table sets out the periods and their values.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1700–1760 (Bourbon Reforms, early industrial thought) | Policy | - Bourbon monarchs promoted economic modernization via **mercantilist policies**: tariffs, monopolies, and subsidies for key industries (textiles, shipbuilding, armaments). <br>- Creation of **royal manufactories** and support for industrial guilds. <br>- Theoretical influence from **mercantilist writers** advocating state-led economic promotion. |
-| 1760–1800 (Late mercantilism / proto-industrialization) | Policy | - Promotion of **textile, glass, and paper industries** in Catalonia, Valencia, and Seville. <br>- State funding of technical schools, apprenticeship programs. <br>- Proposals for **industrial colonies** and infrastructural improvements (roads, canals) to facilitate commerce. <br>- Increasing awareness of the need for industrial development to reduce dependence on imports. |
-| 1800–1850 (Post-Napoleonic recovery / liberal reforms) | Policy | - Limited industrial promotion due to political instability, wars, and loss of colonies. <br>- Early **protectionist tariffs** to shield emerging industries. <br>- Proposals from thinkers on modernizing manufacturing and promoting mechanization. |
-| 1850–1898 (Industrial lag / selective modernization) | Policy | - Some state support for **railways, mining, and basic metallurgy**. <br>- Public-private partnerships in infrastructure to support industrial clusters. <br>- Influence of **classical economic thought**: debates between laissez-faire and interventionism. <br>- Industrial policy mainly **ad hoc**, with localized development (Catalonia textile industry, Basque steel). |
-| 1898–1936 (Regeneration / interwar modernization) | Policy | - Post-1898 “Regenerationism” promoted industrial modernization as a response to national decline. <br>- Support for **hydroelectric power, chemical industries, and mechanical engineering**. <br>- State-financed institutes of technology, industrial exhibitions, and technical education. <br>- Theoretical proposals on industrial rationalization. |
-| 1936–1939 (Civil War) | Policy | - Industrial policy halted; focus on war production. <br>- Destruction of industrial capacity in key regions. |
-| 1941–1959 (Autarky) | Policy | - Using INI to build state-owned heavy industry. <br>- Import-substitution: limited imports, state control of industrial investment. <br>- Focus on “industrializing trilogy”: coal, steel, electricity. |
-| 1959–1974 (Development / Miracle) | Policy | - Plan de Estabilización opened the economy. <br>- Massive state investment via INI in big industrial firms (e.g., SEAT, Ensidesa, shipyards). <br>- Protectionist policies remained, but foreign capital began to play role; tourism was encouraged. <br>- Internal migrations supplied labor; urbanization. |
-| 1975–1985 | Policy | - Industrial restructuring in face of crisis. State started retrenchment. <br>- Political transition reduced interventionist policies; social pacts. <br>- Preparations for EEC integration. |
-| 1986–2000s | Policy | - EU structural funds used to modernize industry and infrastructure. <br>- Privatization of many former state-owned enterprises. <br>- Promotion of R&D, technology transfer, innovation. <br>- Emergence of industrial clusters and more globally competitive sectors. |
-| 2010–present | Policy | - Recovery plans (especially post-2008) with industrial policy tighter, more strategic. <br>- Emphasis on green transition, digitalization: connected industry, PERTEs (Strategic Projects for Recovery and Economic Transformation). <br>- Use of EU funds to support industrial modernization and innovation. |
 
 ## Political Facet
 

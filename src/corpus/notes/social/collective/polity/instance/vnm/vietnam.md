@@ -28,6 +28,10 @@ tags: [note, social]
 | Ministry of Planning and Investment | Ministry | Role: Economic planning, investment promotion | Established: 1955; Leader: Minister; Parent: Government of Vietnam |
 | Vietnam Chamber of Commerce and Industry (VCCI) | Public Agency | Role: Advocacy for private sector, policy dialogue | Established: 1963; Leader: President |
 | Vietnam Academy of Science and Technology (VAST) | Public Agency | Role: Scientific research, technological development | Established: 1995; Leader: President |
+| Pre-1986 | Policy | State-led industrialization, focus on heavy industries | Productive policy |
+| Đổi Mới Reforms (1986–Present) | Policy | Shift to market economy, promotion of export-oriented industries, attraction of foreign direct investment (FDI) ([Wikipedia][1]) | Productive policy |
+
+
 
 ## Production Facet
 
@@ -102,17 +106,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 2 elements — Pre-1986, Đổi Mới Reforms (1986–Present). The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Pre-1986 | Policy | State-led industrialization, focus on heavy industries |
-| Đổi Mới Reforms (1986–Present) | Policy | Shift to market economy, promotion of export-oriented industries, attraction of foreign direct investment (FDI) ([Wikipedia][1]) |
 
 ## Political Facet
 

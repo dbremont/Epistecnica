@@ -133,7 +133,7 @@ tags: [note, production]
 
 - [Good Nomenclature System](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md)
 - Technology Catalog
-- [Good Catalog](/view.html?p=notes/social/good/readme.md)
+- [Goods](/view.html?p=notes/technica/production/good/readme.md)
 - [Product](https://en.wikipedia.org/wiki/Product_(business))
 - [Economies of Scale](https://en.wikipedia.org/wiki/Economies_of_scale)
 - [Diseconomies of Scale](https://en.wikipedia.org/wiki/Diseconomies_of_scale)

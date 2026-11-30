@@ -46,8 +46,8 @@ The *Inquiry* was quickly overshadowed by Smith's *Wealth of Nations* (1776); Sm
 
 ## Read with
 
-- [Political Economy](/view.html?p=notes/miscellanea/discipline/political-economy.md) — the discipline the book names.
-- [History of Economic Thinking](/view.html?p=notes/miscellanea/discipline/history-of-economic-thinking.md) — the theory–praxis placement.
+- [Political Economy](/view.html?p=notes/miscellanea/discipline/economy/political-economy.md) — the discipline the book names.
+- [History of Economic Thinking](/view.html?p=notes/miscellanea/discipline/economy/economic-research.md) — the theory–praxis placement.
 - [Mercantilism](/view.html?p=notes/social/synontic/ideational/mercantilism.md) — the label later applied to the position.
 - [The Art of Economic Statecraft](/view.html?p=notes/social/collective/governance/writing/informe/the-art-of-economic-statecraft.md) — the state-economist tradition.
 

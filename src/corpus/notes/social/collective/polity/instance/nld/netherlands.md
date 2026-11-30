@@ -37,8 +37,17 @@ tags: [note, social, unfinished]
 | Council of State (Raad van State) | Council | Role: Advises on legislation and governance, functions as the highest administrative court. | Established: 1531; Leader: Thom de Graaf; Parent: Government of the Netherlands |
 | Central Planning Bureau (Centraal Planbureau, CPB) | Public Agency | Role: Provides independent economic analysis and policy recommendations. | Established: 1945; Leader: Pieter Hasekamp; Parent: Ministry of Economic Affairs and Climate Policy |
 | Chamber of Commerce (Kamer van Koophandel, KvK) | Public Agency | Role: Supports businesses, manages the business register, and promotes entrepreneurship. | Established: 1921; Leader: Claudia Zuiderwijk; Parent: Independent |
+| Mercantilist Policies | Policy | Period: **Golden Age (17th Century)**; Implementation Year: 1600s; Key Aspects: Promoted trade, shipping, and colonial expansion; protective tariffs; Impact and Notes: Established the Dutch Republic as a major trading power, expanded colonial reach, wealth accumulation | Productive policy |
+| Reconstruction and Modernization | Policy | Period: **Post-WWII (1945-1960s)**; Implementation Year: 1945-1960s; Key Aspects: Focused on rebuilding infrastructure, modernizing industries, and economic recovery; Impact and Notes: Rapid economic growth, increased industrial production, improved living standards | Productive policy |
+| Industrial Diversification and High-Tech Development | Policy | Period: **1960s-1970s**; Implementation Year: 1960s-1970s; Key Aspects: Encouraged diversification into high-tech industries, R&D investment; Impact and Notes: Growth in high-tech sectors, increased innovation, and international competitiveness | Productive policy |
+| Privatization and Deregulation | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduced state intervention, privatized state-owned enterprises; Impact and Notes: Enhanced efficiency and competitiveness, growth in private sector investment | Productive policy |
+| Innovation Policy and Knowledge Economy | Policy | Period: **1990s**; Implementation Year: 1990s; Key Aspects: Promoted innovation, investment in education and R&D, development of knowledge-intensive industries; Impact and Notes: Strengthened knowledge economy, increased technological advancements, boosted global innovation rankings | Productive policy |
+| Sustainable Development and Green Technology | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Focused on sustainability, renewable energy, and environmental technologies; Impact and Notes: Leadership in sustainability, growth in green technology sector, reduced carbon footprint | Productive policy |
+| Smart Industry and Digitalization | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Emphasis on digital transformation, Industry 4.0, smart manufacturing; Impact and Notes: Enhanced productivity, competitiveness in global markets, leadership in digital innovation | Productive policy |
 
 This table provides an overview of significant economic statecraft institutions in the Netherlands, highlighting their establishment dates, leadership, parent organizations, and key roles and functions. These institutions play crucial roles in shaping the Netherlands' economic policies, supporting innovation, and fostering economic growth.
+
+
 
 ## Production Facet
 
@@ -135,22 +144,6 @@ This table lists the significant R&D actors in the Netherlands in chronological 
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 7 elements — Mercantilist Policies, Reconstruction and Modernization, Industrial Diversification and High-Tech Development, Privatization and Deregulation, Innovation Policy and Knowledge Economy, and 2 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Mercantilist Policies | Policy | Period: **Golden Age (17th Century)**; Implementation Year: 1600s; Key Aspects: Promoted trade, shipping, and colonial expansion; protective tariffs; Impact and Notes: Established the Dutch Republic as a major trading power, expanded colonial reach, wealth accumulation |
-| Reconstruction and Modernization | Policy | Period: **Post-WWII (1945-1960s)**; Implementation Year: 1945-1960s; Key Aspects: Focused on rebuilding infrastructure, modernizing industries, and economic recovery; Impact and Notes: Rapid economic growth, increased industrial production, improved living standards |
-| Industrial Diversification and High-Tech Development | Policy | Period: **1960s-1970s**; Implementation Year: 1960s-1970s; Key Aspects: Encouraged diversification into high-tech industries, R&D investment; Impact and Notes: Growth in high-tech sectors, increased innovation, and international competitiveness |
-| Privatization and Deregulation | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduced state intervention, privatized state-owned enterprises; Impact and Notes: Enhanced efficiency and competitiveness, growth in private sector investment |
-| Innovation Policy and Knowledge Economy | Policy | Period: **1990s**; Implementation Year: 1990s; Key Aspects: Promoted innovation, investment in education and R&D, development of knowledge-intensive industries; Impact and Notes: Strengthened knowledge economy, increased technological advancements, boosted global innovation rankings |
-| Sustainable Development and Green Technology | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Focused on sustainability, renewable energy, and environmental technologies; Impact and Notes: Leadership in sustainability, growth in green technology sector, reduced carbon footprint |
-| Smart Industry and Digitalization | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Emphasis on digital transformation, Industry 4.0, smart manufacturing; Impact and Notes: Enhanced productivity, competitiveness in global markets, leadership in digital innovation |
 
 ## Political Facet
 

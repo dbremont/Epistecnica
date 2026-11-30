@@ -30,6 +30,12 @@ tags: [note, apparel, garments]
 | `Production Technical System` → Apparel Production → `Production Technical Object` → Sewing Line | Assembly object. |
 | `Production Technical System` → Apparel Production → `Production Technical Object` → Finished Garment | Shippable output object. |
 
+## See also
+
+- [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the fabric technology upstream.
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the fabric supplier and the buyer of garment capacity.
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the fibre-to-fabric system.
+
 ## References
 
 - Produceologia `docs/Production/Industry/Apparel/README.md`

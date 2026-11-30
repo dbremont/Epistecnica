@@ -25,6 +25,8 @@ tags: [note, social, unfinished]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -89,16 +91,6 @@ tags: [note, social, unfinished]
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -128,6 +120,9 @@ tags: [note, social, unfinished]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
+
+## QA
+
 
 ## References
 

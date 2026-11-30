@@ -22,11 +22,13 @@ tags: [note, social]
 
 > **What can the collective do, and through which guidance, organization, instruments and capacities?**
 
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
+> The profile records two guidance entries and the first delivery actor; the rest of the dimension remains a finding.
 
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
+| [Fondo de Cultura Económica (FCE)](/view.html?p=notes/social/collective/governance/actor/instance/culture/fondo-de-cultura-economica.md) | Agency | State publishing institution: edition, publication and commercialisation of academic and cultural works, with a bookstore chain and foreign branches. | OPD since 1994; SEP sector |
 
 ## Production Facet
 
@@ -71,16 +73,6 @@ tags: [note, social]
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 
@@ -194,6 +186,7 @@ Las Leyes de Reforma **no generaron eso**:
 ## References
 
 - [México](https://www.wikiwand.com/es/M%C3%A9xico)
+- [Fondo de Cultura Económica](https://www.fondodeculturaeconomica.gob.mx/) — the state publishing institution, its catalogue and its legal mandate.
 - [Consulado de Comerciantes de México](https://www.wikiwand.com/es/Consulado_de_Comerciantes_de_M%C3%A9xico)
 - [Virreinato de Nueva España](https://www.wikiwand.com/es/Nueva_Espa%C3%B1a)
 - [Cortes de Cádiz](https://www.wikiwand.com/es/Cortes_de_C%C3%A1diz)

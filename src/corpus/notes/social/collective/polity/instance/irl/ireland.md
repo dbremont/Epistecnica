@@ -25,6 +25,22 @@ tags: [note, social]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Institute for Industrial Research and Standards | Policy | Implementation Year: 1946 | Productive policy |
+| Irish Export Board | Policy | Implementation Year: 1952 | Productive policy |
+| Industrial Development Authority (IDA) Act | Policy | Implementation Year: 1950; Key Aspects: Established IDA Ireland to attract foreign direct investment (FDI); Impact and Notes: Played a critical role in making Ireland a global hub for FDI, particularly in high-tech sectors | Productive policy |
+| National Development Plan (NDP) | Plan | Implementation Year: 2000 (updated periodically); Key Aspects: Strategic framework for economic, social, and infrastructural development; Impact and Notes: Provided substantial investments in infrastructure, education, and innovation, promoting balanced regional development | Productive policy |
+| Science and Technology Act | Policy | Implementation Year: 1987; Key Aspects: Established Science Foundation Ireland (SFI) to promote scientific research; Impact and Notes: Enhanced Ireland's global reputation for scientific research and innovation | Productive policy |
+| Enterprise Policy 2025 | Policy | Implementation Year: 2015; Key Aspects: Long-term strategic framework for enterprise development; Impact and Notes: Focused on sustainable growth, competitiveness, and innovation | Productive policy |
+| National Digital Strategy | Policy | Implementation Year: 2013; Key Aspects: Promoted the development and adoption of digital technologies; Impact and Notes: Advanced Ireland's digital economy and ICT sector | Productive policy |
+| Innovation 2020 | Policy | Implementation Year: 2015; Key Aspects: Strategy to increase public and private investment in R&D to 2.5% of GNP; Impact and Notes: Aimed to position Ireland as a global leader in innovation by enhancing R&D capabilities | Productive policy |
+| Action Plan for Jobs | Plan | Implementation Year: 2012; Key Aspects: Multi-annual plans to create jobs and support enterprise development; Impact and Notes: Contributed to significant job creation and economic recovery post-2008 financial crisis | Productive policy |
+| Enterprise 2025 Renewed | Policy | Implementation Year: 2018; Key Aspects: Updated the Enterprise Policy 2025 with a focus on sustainable and inclusive growth; Impact and Notes: Emphasized digital transformation, climate action, and regional development | Productive policy |
+| National Broadband Plan | Plan | Implementation Year: 2012; Key Aspects: Ensured nationwide access to high-speed broadband; Impact and Notes: Bridged the digital divide, particularly in rural areas, supporting economic and social development | Productive policy |
+| Regional Enterprise Plans | Plan | Implementation Year: 2019; Key Aspects: Developed tailored strategies for economic development in different regions; Impact and Notes: Promoted balanced regional development and leveraged regional strengths | Productive policy |
+| Climate Action Plan | Plan | Implementation Year: 2019; Key Aspects: Framework to reduce carbon emissions and transition to a low-carbon economy; Impact and Notes: Integrated climate action into industrial policy, supporting sustainable industrial practices | Productive policy |
+| National Standards Authority of Ireland | Policy | Implementation Year: 1999 | Productive policy |
+
+
 
 ## Production Facet
 
@@ -104,29 +120,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 14 elements — Institute for Industrial Research and Standards, Irish Export Board, Industrial Development Authority (IDA) Act, National Development Plan (NDP), Science and Technology Act, and 9 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Institute for Industrial Research and Standards | Policy | Implementation Year: 1946 |
-| Irish Export Board | Policy | Implementation Year: 1952 |
-| Industrial Development Authority (IDA) Act | Policy | Implementation Year: 1950; Key Aspects: Established IDA Ireland to attract foreign direct investment (FDI); Impact and Notes: Played a critical role in making Ireland a global hub for FDI, particularly in high-tech sectors |
-| National Development Plan (NDP) | Plan | Implementation Year: 2000 (updated periodically); Key Aspects: Strategic framework for economic, social, and infrastructural development; Impact and Notes: Provided substantial investments in infrastructure, education, and innovation, promoting balanced regional development |
-| Science and Technology Act | Policy | Implementation Year: 1987; Key Aspects: Established Science Foundation Ireland (SFI) to promote scientific research; Impact and Notes: Enhanced Ireland's global reputation for scientific research and innovation |
-| Enterprise Policy 2025 | Policy | Implementation Year: 2015; Key Aspects: Long-term strategic framework for enterprise development; Impact and Notes: Focused on sustainable growth, competitiveness, and innovation |
-| National Digital Strategy | Policy | Implementation Year: 2013; Key Aspects: Promoted the development and adoption of digital technologies; Impact and Notes: Advanced Ireland's digital economy and ICT sector |
-| Innovation 2020 | Policy | Implementation Year: 2015; Key Aspects: Strategy to increase public and private investment in R&D to 2.5% of GNP; Impact and Notes: Aimed to position Ireland as a global leader in innovation by enhancing R&D capabilities |
-| Action Plan for Jobs | Plan | Implementation Year: 2012; Key Aspects: Multi-annual plans to create jobs and support enterprise development; Impact and Notes: Contributed to significant job creation and economic recovery post-2008 financial crisis |
-| Enterprise 2025 Renewed | Policy | Implementation Year: 2018; Key Aspects: Updated the Enterprise Policy 2025 with a focus on sustainable and inclusive growth; Impact and Notes: Emphasized digital transformation, climate action, and regional development |
-| National Broadband Plan | Plan | Implementation Year: 2012; Key Aspects: Ensured nationwide access to high-speed broadband; Impact and Notes: Bridged the digital divide, particularly in rural areas, supporting economic and social development |
-| Regional Enterprise Plans | Plan | Implementation Year: 2019; Key Aspects: Developed tailored strategies for economic development in different regions; Impact and Notes: Promoted balanced regional development and leveraged regional strengths |
-| Climate Action Plan | Plan | Implementation Year: 2019; Key Aspects: Framework to reduce carbon emissions and transition to a low-carbon economy; Impact and Notes: Integrated climate action into industrial policy, supporting sustainable industrial practices |
-| National Standards Authority of Ireland | Policy | Implementation Year: 1999 |
 
 ## Political Facet
 

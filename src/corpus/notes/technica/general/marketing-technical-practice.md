@@ -10,17 +10,17 @@ tags: [note]
 
 ### What technical element type does this technical instance belong to?
 
-**Marketing Technical Practice belongs to the `Technical Element Set` technical element type — containing a nested `Marketing Technical Domain Set` reading.**
+**Marketing Technical Practice belongs to the `Technical Element Set` technical element type — containing the nested `Marketing Technical Domain` aggregate.**
 
 More specifically:
 
 ```text
 Technical Element Set
 └── Marketing Technical Practice (demand-generation ensemble)
-    └── Marketing Technical Domain Set (bounded field: acquisition, conversion, retention)
+    └── Marketing Technical Domain (bounded field: acquisition, conversion, retention)
 ```
 
-It is an Element Set because it is a coherent, bounded collection of heterogeneous elements — production systems (CRM, CDP, ad delivery, content systems), techniques (segmentation, targeting, experimentation), knowledge (attribution models, deliverability rules), agents (operators, pipelines), and institutions (consent regimes, ad-platform policies) — organized around one realized capability: generating and capturing demand. It carries a domain reading because that ensemble operates on a bounded field of technical reality defined by problems (acquire, convert, retain under budget and consent constraints), purposes (pipeline and revenue), phenomena (traffic, funnels, deliverability, attribution), and intervention targets (audiences, channels, content systems) — realized as the nested `Marketing Technical Domain Set`, per the Composite Instance Naming rule. Persuasion itself is framed here as intervention on those targets, not as an epistemic practice; the modeling side is decomposed below as Marketing Science.
+It is an Element Set because it is a coherent, bounded collection of heterogeneous elements — production systems (CRM, CDP, ad delivery, content systems), techniques (segmentation, targeting, experimentation), knowledge (attribution models, deliverability rules), agents (operators, pipelines), and institutions (consent regimes, ad-platform policies) — organized around one realized capability: generating and capturing demand. It carries a nested `Marketing Technical Domain` because the ensemble is aggregated around one bounded technical field — acquisition, conversion and retention under budget and consent constraints — with its purposes (pipeline and revenue), phenomena (traffic, funnels, deliverability, attribution) and intervention targets (audiences, channels, content systems). The domain is that aggregate; its operative model would be a separate `Technical Domain Reality Model`. Persuasion itself is framed here as intervention on those targets, not as an epistemic practice; the modeling side is decomposed below as Marketing Science.
 
 ### What is this technical instance?
 
@@ -42,7 +42,8 @@ It is an Element Set because it is a coherent, bounded collection of heterogeneo
 | `Technical Element Set` → Marketing Technical Practice → Membership Criterion | Rule distinguishing members from non-members: all elements required to move a contact from capture to customer. |
 | `Technical Element Set` → Marketing Technical Practice → Organizing Principle | Shared demand-generation capability under a shared consent regime. |
 | `Technical Element Set` → Marketing Technical Practice → Email Direct Practice | Nested element set: the email-channel ensemble (systems, techniques, and rules) within the practice. |
-| `Technical Element Set` → Marketing Technical Practice → Marketing Technical Domain Set | Bounded field: acquisition, conversion, and retention pursued under budget, consent, and deliverability bounds. |
+| `Technical Element Set` → Marketing Technical Practice → `Technical Domain` | Grouping: the bounded technical field the practice aggregates around. |
+| `Technical Element Set` → Marketing Technical Practice → `Technical Domain` → Marketing Technical Domain | Bounded field: acquisition, conversion, and retention pursued under budget, consent, and deliverability bounds. |
 | `Technical Element Set` → Marketing Technical Practice → Acquisition Problem | Discrepancy between current and desired qualified-contact volume at acceptable cost (exemplar values per deployment). |
 | `Technical Element Set` → Marketing Technical Practice → Acquisition Problem → CAC Ceiling | Maximum acceptable acquisition cost per customer (exemplar value per deployment). |
 | `Technical Element Set` → Marketing Technical Practice → Acquisition Problem → Qualified-Contact Volume Target | Formalized contact-volume objective at acceptable cost (exemplar value per deployment). |

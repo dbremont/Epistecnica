@@ -34,6 +34,14 @@ tags: [note, social]
 | Export Finance Norway (Eksfin) | Public Agency | Role: Provides loans and guarantees to promote Norwegian exports. | Established: 2021; Leader: Tone Lunde Bakker; Parent: Ministry of Trade, Industry, and Fisheries |
 | Research Council of Norway (Forskningsrådet) | Council | Role: Funds and promotes research and innovation across various sectors. | Established: 1993; Leader: Mari Sundli Tveit; Parent: Ministry of Education and Research |
 | Norwegian Competition Authority (Konkurransetilsynet) | Public Agency | Role: Ensures fair competition and regulates monopolistic practices. | Established: 1994; Leader: Lars Sørgard; Parent: Ministry of Trade, Industry, and Fisheries |
+| Pre-1900s | Policy | - Early industrial activities focused on shipping, timber, and mining.<br>- Development of small-scale manufacturing and handicrafts. | Productive policy |
+| 1900-1945 | Policy | - Expansion of hydroelectric power plants, supporting industrial growth.<br>- Growth in shipbuilding, textiles, and chemical industries.<br>- Impact of World War I and II, leading to shifts in industrial priorities. | Productive policy |
+| Post-WWII Reconstruction (1945-1960s) | Policy | - Emphasis on rebuilding and modernizing the economy.<br>- Establishment of state-owned enterprises (SOEs) in key sectors.<br>- Development of the welfare state and infrastructure projects. | Productive policy |
+| Oil and Gas Boom (1970s-1980s) | Policy | - Discovery of oil in the North Sea transforms the economy.<br>- Creation of Statoil (now Equinor) as a state-owned oil company.<br>- Implementation of policies to manage oil revenues and promote sustainable development.<br>- Development of the Government Pension Fund Global (Oil Fund) to manage oil wealth. | Productive policy |
+| Economic Diversification (1990s-2000s) | Policy | - Focus on diversifying the economy beyond oil and gas.<br>- Promotion of high-tech industries, maritime sector, and renewable energy.<br>- Emphasis on research and innovation, supported by institutions like SINTEF and NTNU.<br>- Membership in the European Economic Area (EEA) to integrate with European markets. | Productive policy |
+| Sustainable Development and Innovation (2010s-Present) | Policy | - Strong focus on green technologies and renewable energy, including offshore wind and hydropower.<br>- Policies to reduce carbon emissions and achieve climate goals.<br>- Investment in digital transformation and Industry 4.0.<br>- Continued emphasis on R&D and innovation through funding and support programs.<br>- Strengthening of the welfare state and social safety nets. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -124,21 +132,6 @@ tags: [note, social]
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 6 elements — Pre-1900s, 1900-1945, Post-WWII Reconstruction (1945-1960s), Oil and Gas Boom (1970s-1980s), Economic Diversification (1990s-2000s), and 1 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Pre-1900s | Policy | - Early industrial activities focused on shipping, timber, and mining.<br>- Development of small-scale manufacturing and handicrafts. |
-| 1900-1945 | Policy | - Expansion of hydroelectric power plants, supporting industrial growth.<br>- Growth in shipbuilding, textiles, and chemical industries.<br>- Impact of World War I and II, leading to shifts in industrial priorities. |
-| Post-WWII Reconstruction (1945-1960s) | Policy | - Emphasis on rebuilding and modernizing the economy.<br>- Establishment of state-owned enterprises (SOEs) in key sectors.<br>- Development of the welfare state and infrastructure projects. |
-| Oil and Gas Boom (1970s-1980s) | Policy | - Discovery of oil in the North Sea transforms the economy.<br>- Creation of Statoil (now Equinor) as a state-owned oil company.<br>- Implementation of policies to manage oil revenues and promote sustainable development.<br>- Development of the Government Pension Fund Global (Oil Fund) to manage oil wealth. |
-| Economic Diversification (1990s-2000s) | Policy | - Focus on diversifying the economy beyond oil and gas.<br>- Promotion of high-tech industries, maritime sector, and renewable energy.<br>- Emphasis on research and innovation, supported by institutions like SINTEF and NTNU.<br>- Membership in the European Economic Area (EEA) to integrate with European markets. |
-| Sustainable Development and Innovation (2010s-Present) | Policy | - Strong focus on green technologies and renewable energy, including offshore wind and hydropower.<br>- Policies to reduce carbon emissions and achieve climate goals.<br>- Investment in digital transformation and Industry 4.0.<br>- Continued emphasis on R&D and innovation through funding and support programs.<br>- Strengthening of the welfare state and social safety nets. |
 
 ## Political Facet
 

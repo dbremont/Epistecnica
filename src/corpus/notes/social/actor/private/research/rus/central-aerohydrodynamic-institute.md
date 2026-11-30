@@ -25,3 +25,4 @@ TsAGI is a useful counter-case to the firm-centred reading of technical capabili
 - [Central Aerohydrodynamic Institute — Wikipedia](https://en.wikipedia.org/wiki/Central_Aerohydrodynamic_Institute)
 - [Nikolay Zhukovsky — Wikipedia](https://en.wikipedia.org/wiki/Nikolay_Zhukovsky)
 - [Tupolev — Wikipedia](https://en.wikipedia.org/wiki/Tupolev)
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the public establishment type for national capability in a strategic technical domain

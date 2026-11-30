@@ -41,7 +41,7 @@ filing rules that shaped it:
   former `human/` section was later folded into `nature/human/` (2026-11-06).
 - `technique/` became `technica/`: industrial, material, energy and
   production notes live under `technica/general/industry/`, technical
-  domain sets under `technica/general/es/multinode/`, and formation
+  domains under `technica/general/`, and formation
   institutions (schools, universities) under
   `technica/op/formation/` — refiled on 2026-11-17: schools and
   universities are education actors, so they now sit under

@@ -15,3 +15,4 @@ Status: Not started
 ## References
 
 - https://en.wikipedia.org/wiki/Royal_Netherlands_Aerospace_Centre
+- [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the public establishment type for national capability in a strategic technical domain

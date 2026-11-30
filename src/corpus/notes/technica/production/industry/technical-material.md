@@ -88,7 +88,7 @@ No-repetition exception); full expansion lives in the child notes, not here.
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (workflow, expansion rules, multi-root forest rule)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`) (means/end typing; default-root rule)
-- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain set)
+- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain)
 - [Materiotecnia](/view.html?p=notes/technica/production/industry/materiotecnia.md) (material investigation and design discipline)
 - [Natural Material](/view.html?p=notes/nature/natural-material.md) (counterpart: all untransformed matter)
 - [Natural Biogenic](/view.html?p=notes/nature/life/molecular/biogenic-material.md) (feedstock reading: all matter made by life)

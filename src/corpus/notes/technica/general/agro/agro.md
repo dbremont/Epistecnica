@@ -6,7 +6,7 @@ tags: [note, agro, agriculture, production, domain]
 
 > **Agro** is the technical domain that turns land, water, nutrients, organisms and labour into a harvested biological yield. It is the domain of the cultivated field and the managed herd — not the science that explains them, and not the industry that sells what they produce, but the organized work that makes a plant or an animal yield something on purpose.
 
-> This note is the entry point to the shelf, not a second decomposition. The plant-level practice is decomposed in [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md), the protection apparatus in [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md), the breeding programme in [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md), and the sector that organises them in [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md). What this note adds is the map and the reading order.
+> This note is the entry point to the shelf, not a second decomposition. The plant-level practice is decomposed in [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md), the protection apparatus in [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md), the breeding programme in [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md), and the sector that organises them in [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md). What this note adds is the map and the reading order.
 
 ## Formulation
 
@@ -28,7 +28,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 
 | Branch | Note | What it owns |
 | --- | --- | --- |
-| **Plant cultivation** | [Plant Cultivation Technical Domain Set](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
+| **Plant cultivation** | [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
 | **Plant health** | [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) | Diagnosis, surveillance, forecasting, control measures, clean stock, quarantine |
 | **Genetic improvement** | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) | Selection, crossing, phenotyping, genomic selection, variety release |
 | **Animal husbandry** | [Animal Husbandry Technical Set](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) | Feeding, housing, reproduction and daily management of the herd |
@@ -39,7 +39,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
 | **The yield** | [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) | The measured output per unit land, and the levers that move it |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) | Sub-sectors, industries, land terms and the market organisation |
-| **The goods** | [Agricultural Product Space](/view.html?p=notes/social/good/agriculture/readme.md) | The harvested and processed products as goods |
+| **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) | The harvested and processed products as goods |
 | **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
 
 ## Reading Order
@@ -55,7 +55,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Nitrogen, phosphorus, potassium** | The macronutrients that limit yield most often | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) |
 | **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
 | **Seed and propagules** | The genetic potential and the starting health of the crop | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) · [Graminor](/view.html?p=notes/social/actor/private/firm/graminor.md) |
-| **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain-set.md) |
+| **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
 | **Machinery and energy** | Power for tillage, sowing, spraying and harvest | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) |
 
 ## What is a critical conceptual evaluation of this technical element instance?
@@ -89,7 +89,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 | Organisation | Country | Type | Known for | Note |
 | --- | --- | --- | --- | --- |
 | **Embrapa** | Brazil | Public research corporation | Tropical agriculture, cerrado development, the research-to-adoption model that transformed Brazilian farming | [Embrapa](/view.html?p=notes/social/collective/governance/actor/instance/research/bra/brazilian-agricultural-research-corporation-embrapa.md) |
-| **Agriculture and Agri-Food Canada** | Canada | Federal department with research centres | Prairie and temperate crop research, agri-environmental science | [AAFC](/view.html?p=notes/social/collective/governance/actor/instance/research/can/agriculture-and-agri-food-canada.md) |
+| **Agriculture and Agri-Food Canada** | Canada | Federal department with research centres | Prairie and temperate crop research, agri-environmental science | [AAFC](/view.html?p=notes/social/collective/governance/actor/instance/administration/agriculture-and-agri-food-canada.md) |
 | **INRAE** | France | National research institute | Agroecology, food systems, biodiversity, water and bioeconomy | [INRAE](/view.html?p=notes/social/collective/governance/actor/instance/research/fra/inrae.md) |
 | **CSIRO** | Australia | National science agency | Crop and livestock science, digital agriculture, food innovation | [CSIRO](/view.html?p=notes/social/collective/governance/actor/instance/research/aus/csiro.md) |
 | **GRDC** | Australia | Levy-funded research investor | Grains R&D for growers: varieties, agronomy, pests and soils | [GRDC](/view.html?p=notes/social/collective/governance/actor/instance/research/aus/grains-research-and-development-corporation-grdc.md) |
@@ -135,7 +135,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [Agricultural science](https://en.wikipedia.org/wiki/Agricultural_science) · [Horticulture](https://en.wikipedia.org/wiki/Horticulture) · [Agronomy](https://en.wikipedia.org/wiki/Agronomy)
 - [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) — the sector master this domain sits inside
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that explains the domain
-- [Agricultural Product Space](/view.html?p=notes/social/good/agriculture/readme.md) — the goods the domain produces
+- [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the goods the domain produces
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md)
 - [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/unclassified/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms

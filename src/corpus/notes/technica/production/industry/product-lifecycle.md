@@ -28,6 +28,10 @@ tags: [note, product-lifecycle, lifecycle]
 | `Technical Lifecycle` → Product Lifecycle → `Technical Strategy` → Prototyping-First Strategy | MVP: smallest realizable offer testing supply-demand fit. |
 | `Technical Lifecycle` → Product Lifecycle → `Technical Evaluation` → Market Validation | Determination of supply-demand fit gating each stage transition. |
 
+## See also
+
+- [Technical Product Cycle](/view.html?p=notes/social/collective/governance/domain/production/technical-product-cycle.md) — the cross-generation reading: how successive products turn over and open leadership changes
+
 ## References
 
 - Produceologia `docs/Firm/Toolkit/Product/` (MVP, lifecycle, strategy)

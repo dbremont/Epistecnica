@@ -37,6 +37,17 @@ tags: [note, social]
 | Industrial Bank of Korea (IBK) | Bank | Role: Provides financial services to small and medium-sized enterprises (SMEs); Impact and Notes: Key financial institution supporting the growth and development of SMEs | Establishment Year: 1961 |
 | Korea Credit Guarantee Fund (KODIT) | Public Agency | Role: Provides credit guarantees to SMEs and entrepreneurs; Impact and Notes: Enhances access to finance for SMEs and startups, supporting economic diversity | Establishment Year: 1976 |
 | Korea Technology Finance Corporation (KOTEC) | Public Agency | Role: Supports technological innovation through financial services and guarantees; Impact and Notes: Promotes technological innovation and supports startups with financial services | Establishment Year: 1989 |
+| Colonial Industrialization | Policy | Period: **Japanese Occupation (1910-1945)**; Implementation Year: 1910-1945; Key Aspects: Development of infrastructure and industries primarily to serve Japanese interests; Impact and Notes: Laid the groundwork for industrial infrastructure, but primarily benefited the Japanese economy | Productive policy |
+| Reconstruction and Foreign Aid | Policy | Period: **Post-Korean War (1950s-1960s)**; Implementation Year: 1950s-1960s; Key Aspects: Focused on rebuilding infrastructure with significant foreign aid, especially from the U.S.; Impact and Notes: Rebuilt war-torn economy and infrastructure, laid the foundation for future industrial growth | Productive policy |
+| Five-Year Economic Plans | Plan | Period: **1960s-1970s**; Implementation Year: 1962-1979; Key Aspects: Series of plans aimed at rapid industrialization, export-oriented growth, and diversification; Impact and Notes: Rapid industrial growth, establishment of key industries such as steel, shipbuilding, and petrochemicals | Productive policy |
+| Heavy and Chemical Industry (HCI) Drive | Policy | Period: **1970s**; Implementation Year: 1973-1979; Key Aspects: Government initiative to develop heavy and chemical industries; Impact and Notes: Significant industrial growth, increased self-sufficiency, and global competitiveness in heavy industries | Productive policy |
+| Economic Liberalization | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduction of government intervention, promotion of market-oriented reforms; Impact and Notes: Enhanced economic efficiency, increased foreign investment, and diversification of the economy | Productive policy |
+| Technology Development Plans | Plan | Period: **1980s-1990s**; Implementation Year: 1982-1991; Key Aspects: Focus on developing high-tech industries and enhancing R&D capabilities; Impact and Notes: Growth in high-tech sectors, establishment of global companies like Samsung and LG | Productive policy |
+| Financial Crisis and Reforms | Policy | Period: **1997**; Implementation Year: 1997; Key Aspects: Response to Asian Financial Crisis, major economic and financial reforms; Impact and Notes: Restructuring of chaebols, financial sector reforms, and economic recovery | Productive policy |
+| Knowledge Economy and Innovation | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Emphasis on IT, innovation, and high-tech industries; Impact and Notes: Became a global leader in technology and innovation, significant growth in the ICT sector | Productive policy |
+| Sustainable Development and Green Growth | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Focus on sustainability, renewable energy, and green technologies; Impact and Notes: Leadership in green technologies, sustainable development practices, and reduced carbon footprint | Productive policy |
+
+
 
 ## Production Facet
 
@@ -132,24 +143,6 @@ tags: [note, social]
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 9 elements — Colonial Industrialization, Reconstruction and Foreign Aid, Five-Year Economic Plans, Heavy and Chemical Industry (HCI) Drive, Economic Liberalization, and 4 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Colonial Industrialization | Policy | Period: **Japanese Occupation (1910-1945)**; Implementation Year: 1910-1945; Key Aspects: Development of infrastructure and industries primarily to serve Japanese interests; Impact and Notes: Laid the groundwork for industrial infrastructure, but primarily benefited the Japanese economy |
-| Reconstruction and Foreign Aid | Policy | Period: **Post-Korean War (1950s-1960s)**; Implementation Year: 1950s-1960s; Key Aspects: Focused on rebuilding infrastructure with significant foreign aid, especially from the U.S.; Impact and Notes: Rebuilt war-torn economy and infrastructure, laid the foundation for future industrial growth |
-| Five-Year Economic Plans | Plan | Period: **1960s-1970s**; Implementation Year: 1962-1979; Key Aspects: Series of plans aimed at rapid industrialization, export-oriented growth, and diversification; Impact and Notes: Rapid industrial growth, establishment of key industries such as steel, shipbuilding, and petrochemicals |
-| Heavy and Chemical Industry (HCI) Drive | Policy | Period: **1970s**; Implementation Year: 1973-1979; Key Aspects: Government initiative to develop heavy and chemical industries; Impact and Notes: Significant industrial growth, increased self-sufficiency, and global competitiveness in heavy industries |
-| Economic Liberalization | Policy | Period: **1980s**; Implementation Year: 1980s; Key Aspects: Reduction of government intervention, promotion of market-oriented reforms; Impact and Notes: Enhanced economic efficiency, increased foreign investment, and diversification of the economy |
-| Technology Development Plans | Plan | Period: **1980s-1990s**; Implementation Year: 1982-1991; Key Aspects: Focus on developing high-tech industries and enhancing R&D capabilities; Impact and Notes: Growth in high-tech sectors, establishment of global companies like Samsung and LG |
-| Financial Crisis and Reforms | Policy | Period: **1997**; Implementation Year: 1997; Key Aspects: Response to Asian Financial Crisis, major economic and financial reforms; Impact and Notes: Restructuring of chaebols, financial sector reforms, and economic recovery |
-| Knowledge Economy and Innovation | Policy | Period: **2000s**; Implementation Year: 2000s; Key Aspects: Emphasis on IT, innovation, and high-tech industries; Impact and Notes: Became a global leader in technology and innovation, significant growth in the ICT sector |
-| Sustainable Development and Green Growth | Policy | Period: **2010s-Present**; Implementation Year: 2010s-Present; Key Aspects: Focus on sustainability, renewable energy, and green technologies; Impact and Notes: Leadership in green technologies, sustainable development practices, and reduced carbon footprint |
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -213,7 +206,7 @@ tags: [note, social]
 | **KDB** — Korea Development Bank | Development finance and industrial financing | Long-term finance, industrial investment, financing of large-scale projects |
 | **KOTRA** — Korea Trade-Investment Promotion Agency | Trade promotion and international business support | Export development, market intelligence, international industrial cooperation |
 
-> MOTIR is recorded here under that name, and the statecraft table below carries the ministry as MOTIE; the two designations are kept as found and should be reconciled to the current official name before the note is used as a source.
+MOTIR is recorded here under that name, and the statecraft table below carries the ministry as MOTIE; the two designations are kept as found and should be reconciled to the current official name before the note is used as a source.
 
 ### Economic Statesman
 

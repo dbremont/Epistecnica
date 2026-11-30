@@ -197,7 +197,7 @@ honesty of the stated scale and the closure of the stated balance.
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
 - [Chemical Sciences](/view.html?p=notes/miscellanea/discipline/chemical-sciences.md) — the family whose transformations this discipline realizes; a neighbour, not a parent
 - [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical-sciences.md) — the family the transport and thermodynamic formalism comes from
-- [Industrial](/view.html?p=notes/miscellanea/discipline/industrial.md) — the organizational reading of the same plants
+- [Industrial](/view.html?p=notes/miscellanea/discipline/economy/industrial.md) — the organizational reading of the same plants
 - [Transport Phenomena](/view.html?p=notes/nature/transport-phenomena.md) · [Chemical Processes](/view.html?p=notes/nature/chemical-processes.md) · [Reaction](/view.html?p=notes/nature/reaction.md) · [Thermodynamics](/view.html?p=notes/thermodynamics.md) — the segment, decomposed in the naturalis grammar
 - [Haber Process](/view.html?p=notes/nature/haber-process.md) · [Hall–Héroult Process](/view.html?p=notes/nature/hall-heroult-process.md) — two processes where the discipline's constraints decided the design
 - [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the material classes a chemical plant produces

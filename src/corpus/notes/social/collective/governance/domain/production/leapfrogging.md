@@ -73,7 +73,8 @@ A car plant or a fab cannot be leapfrogged because the learning is in the doing.
 
 - [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the entry-mode framework
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the climbing strategy it competes with
-- [Product Space](/view.html?p=notes/social/collective/governance/domain/production/product-space.md) — which jumps are adjacent
+- [Product Space](/view.html?p=notes/epistemica/representation/production/product-space.md) — which jumps are adjacent
+- [Technical Product Cycle](/view.html?p=notes/social/collective/governance/domain/production/technical-product-cycle.md) — the generation boundary that opens the jump, and the cycle length that decides whether it stays open
 - [Firm Research](/view.html?p=notes/social/collective/governance/domain/research/firm-research.md) — the capability that stays
 - [China](/view.html?p=notes/social/collective/polity/instance/chn/prc/china.md) — the EV and solar case
 - [Xing, Yang, Cai & Wang (2026)](/view.html?p=documents/articles/xing-2026-domestic-value-added-technological-independence-chinese-evs.md) — the value-added test

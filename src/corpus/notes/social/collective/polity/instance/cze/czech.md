@@ -36,8 +36,18 @@ tags: [note, social]
 | Technology Agency of the Czech Republic (Technologická agentura ČR, TA ČR) | Public Agency | Supports applied research, experimental development, and innovation. It funds research projects and fosters collaboration between businesses, research institutions, and universities to enhance technological advancement. | — |
 | Czech Statistical Office (Český statistický úřad, ČSÚ) | Public Agency | Collects, processes, and publishes statistical data on the economy, population, and society, providing essential information for economic planning and policy-making. | — |
 | Office for the Protection of Competition (Úřad pro ochranu hospodářské soutěže, ÚOHS) | Public Agency | Ensures fair competition in the market by preventing monopolistic practices, overseeing mergers and acquisitions, and enforcing competition law to protect consumer interests. | — |
+| Industrial Development Strategy | Policy | Description: Focuses on increasing competitiveness, innovation, and sustainable growth.; Law/Regulation: Czech National Reform Programme; Year: 2020 | Productive policy |
+| Investment Incentives | Policy | Description: Provides financial support, tax relief, and subsidies for investors.; Law/Regulation: Investment Incentives Act; Year: 1998 | Productive policy |
+| Innovation Support | Policy | Description: Promotes research, development, and innovation activities.; Law/Regulation: Innovation Strategy of the Czech Republic 2019-2030; Year: 2019 | Productive policy |
+| Export Support | Policy | Description: Assists Czech companies in entering foreign markets.; Law/Regulation: Export Strategy of the Czech Republic 2012-2020; Year: 2012 | Productive policy |
+| SME Support | Policy | Description: Provides financial assistance, advisory services, and access to funding for SMEs.; Law/Regulation: Small and Medium-Sized Enterprises Act; Year: 2004 | Productive policy |
+| Energy Policy | Policy | Description: It aims to ensure a sustainable, secure, and competitive energy sector.; Law/Regulation: State Energy Policy; Year: 2015 | Productive policy |
+| Sustainable Development | Policy | Description: Integrates sustainability principles into industrial policies.; Law/Regulation: Sustainable Development Strategy; Year: 2010 | Productive policy |
+| Digital Transformation | Policy | Description: It focuses on the adoption of digital technologies in various industries.; Law/Regulation: Digital Czech Republic; Year: 2018 | Productive policy |
 
 These institutions play vital roles in shaping and implementing economic policies, promoting trade and investment, supporting innovation, and ensuring the stability and competitiveness of the Czech economy.
+
+
 
 ## Production Facet
 
@@ -118,25 +128,6 @@ This table provides an overview of the main actors involved in R&D in the Czech 
 | Element | Type | Description |
 | --- | --- | --- |
 |  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 8 elements — Industrial Development Strategy, Investment Incentives, Innovation Support, Export Support, SME Support, and 3 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| Industrial Development Strategy | Policy | Description: Focuses on increasing competitiveness, innovation, and sustainable growth.; Law/Regulation: Czech National Reform Programme; Year: 2020 |
-| Investment Incentives | Policy | Description: Provides financial support, tax relief, and subsidies for investors.; Law/Regulation: Investment Incentives Act; Year: 1998 |
-| Innovation Support | Policy | Description: Promotes research, development, and innovation activities.; Law/Regulation: Innovation Strategy of the Czech Republic 2019-2030; Year: 2019 |
-| Export Support | Policy | Description: Assists Czech companies in entering foreign markets.; Law/Regulation: Export Strategy of the Czech Republic 2012-2020; Year: 2012 |
-| SME Support | Policy | Description: Provides financial assistance, advisory services, and access to funding for SMEs.; Law/Regulation: Small and Medium-Sized Enterprises Act; Year: 2004 |
-| Energy Policy | Policy | Description: It aims to ensure a sustainable, secure, and competitive energy sector.; Law/Regulation: State Energy Policy; Year: 2015 |
-| Sustainable Development | Policy | Description: Integrates sustainability principles into industrial policies.; Law/Regulation: Sustainable Development Strategy; Year: 2010 |
-| Digital Transformation | Policy | Description: It focuses on the adoption of digital technologies in various industries.; Law/Regulation: Digital Czech Republic; Year: 2018 |
-
-This table covers the key components and legislative framework governing the Czech Republic's industrial policy. Feel free to ask if you need more detailed information on any specific aspect!
 
 ## Political Facet
 

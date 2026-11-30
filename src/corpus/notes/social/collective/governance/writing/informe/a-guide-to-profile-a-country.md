@@ -16,6 +16,8 @@ How to use the template?
 4. **Leave blanks.** An empty table is a finding: it says the dimension has not been studied, not that it does not exist.
 5. **Each section** of the resulting document consists of an introductory questio, an explanatory paragraph; both in one paragraph each blockquote,  and a table.
 6. **Unclassified information.** Information that cannot be accommodated in any of the existing sections should be recorded as a question-and-answer entry in the Q&A section.
+7. In "Collective Agency Overview" special attention should be pay to production policy, technical policy, etc.
+8. They should not be blockquote after the tables.
 
 # <Country Name>
 
@@ -56,7 +58,8 @@ How to use the template?
 > **Dynamic**: How does each cluster reproduce and expand itself?
 
 | Cluster | Location |  Period | Description | Production Structure | Enabling Infrastructure | Self-Reinforcing Feedback Loop |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
 
 ## Infrastructure Facet
 
@@ -98,15 +101,6 @@ Typical types: `Technical System`, `Technique`, `Technical Object`, `Technical P
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> The policy and organization through which the collective raises productivity: industrial and productive policy, clusters, enterprise development, and technology and innovation support.
-
-> Typical types: `Productive Policy`, `Policy` (industrial policy), `Cluster`, `Enterprise Development Service`, `Instrument`. The distinction from the production facet is deliberate: production is the structure of output, the productive facet is the apparatus that changes it. Start from [Productive Policy](/view.html?p=notes/social/collective/governance/domain/production/productive-policy.md).
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
 
 ## Political Facet
 

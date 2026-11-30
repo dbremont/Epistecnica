@@ -30,6 +30,8 @@ qa:
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -92,16 +94,6 @@ qa:
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 
@@ -280,7 +272,7 @@ It is distinct from the `Holy Roman Empire` — the Habsburgs held its imperial 
 
 - [Habsburg monarchy — Wikipedia](https://en.wikipedia.org/wiki/Habsburg_monarchy) (names, territories, characteristics, 1526–1918)
 - [Polity](/view.html?p=notes/social/collective/polity/polity.md)
-- [Collective](/view.html?p=notes/social/collective/collective.md)
+- [Collective](/view.html?p=notes/social/collective/readme.md)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - Good, D. F. (1984). The economic rise of the Habsburg Empire, 1750–1914. University of California Press.
 - Komlos, J. (1983). The Habsburg Monarchy as a customs union: Economic development in Austria-Hungary in the nineteenth century. Princeton University Press.

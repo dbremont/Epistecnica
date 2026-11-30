@@ -29,6 +29,12 @@ tags: [note, social]
 | Abu Dhabi Department of Economic Development (ADDED) | Public Agency | Description: Drives industrial and investment policy in Abu Dhabi | Established: 2019; Parent: Government of Abu Dhabi |
 | Dubai Department of Economy and Tourism (DET) | Public Agency | Description: Manages Dubai’s economic strategy & tourism | Established: 2023 (restructured); Parent: Government of Dubai |
 | UAE National Competitiveness Council | Council | Description: Coordinates national competitiveness initiatives | Established: 2010; Parent: Office of the Prime Minister |
+| 1970s–1990s | Policy | Hydrocarbon-led development; minimal industrial policy beyond oil | Productive policy |
+| 2000s | Policy | Creation of free zones (JAFZA, KIZAD); logistics and light manufacturing hubs; FDI-friendly regulations | Productive policy |
+| 2010–2020 | Policy | “Operation 300bn” industrial strategy (launched 2021 but rooted in earlier planning); focus on advanced manufacturing, food security, and defense | Productive policy |
+| 2021–Present | Policy | UAE Industrial Strategy “Operation 300bn”; In-Country Value (ICV) program; National AI Strategy 2031; Net Zero by 2050; sovereign investment in semiconductors, renewables, and space | Productive policy |
+
+
 
 ## Production Facet
 
@@ -98,21 +104,6 @@ tags: [note, social]
 
 *Emphasis on "Emiratization" — policies to increase UAE nationals in private and technical sectors — shapes curriculum design and scholarship allocation.*
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 4 elements — 1970s–1990s, 2000s, 2010–2020, 2021–Present. The table sets out each with its type and description. - How did the country promote or protect its industries? - Was industrialization state-led or market-driven? - What incentives exist for investment and innovation? - What sectors were targeted for development?
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1970s–1990s | Policy | Hydrocarbon-led development; minimal industrial policy beyond oil |
-| 2000s | Policy | Creation of free zones (JAFZA, KIZAD); logistics and light manufacturing hubs; FDI-friendly regulations |
-| 2010–2020 | Policy | “Operation 300bn” industrial strategy (launched 2021 but rooted in earlier planning); focus on advanced manufacturing, food security, and defense |
-| 2021–Present | Policy | UAE Industrial Strategy “Operation 300bn”; In-Country Value (ICV) program; National AI Strategy 2031; Net Zero by 2050; sovereign investment in semiconductors, renewables, and space |
-
-*Industrial policy is state-led but executed through public-private partnerships and sovereign wealth vehicles.*
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -144,6 +135,12 @@ tags: [note, social]
 |  |  |  |
 
 ## QA
+
+### What did the country's productive policy consist of?
+
+*Industrial policy is state-led but executed through public-private partnerships and sovereign wealth vehicles.*
+
+
 
 > **What does not fit the facets above?**
 

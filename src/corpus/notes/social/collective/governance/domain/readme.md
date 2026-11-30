@@ -34,6 +34,12 @@ tags: [note, social, governance, domain, catalog]
 
 > The **state** is not a domain. It is the governance arrangement — the actor, mandate and administration — that acts on domains. Its notes live at the governance root.
 
+## Cross-domain interaction
+
+> The interaction family that acts on every domain below, and the top node for its notes.
+
+- [Government–Private Sector Interaction](/view.html?p=notes/social/collective/governance/domain/government-private-sector-interaction.md) — dialogue, consultative institutions, partnerships and the institutional models (deliberation councils, national and sectoral industry councils, strategic taskforces, economic and social councils, expert commissions, dialogue forums, cluster promotion arrangements).
+
 ## How to work a domain
 
 > A domain is not a label for a folder. It is a scope that has to be characterized before a course is prescribed.

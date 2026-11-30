@@ -39,6 +39,16 @@ tags: [note, social]
 | Swedish Export Credit Corporation (SEK) | Public Agency | Role: Provides financing for Swedish exports and international projects. | Established: 1962; Parent: Independent, owned by the Government of Sweden |
 | Swedish International Development Cooperation Agency (Sida) | Public Agency | Role: Manages international development aid and cooperation projects. | Established: 1995; Parent: Ministry for Foreign Affairs |
 | Swedish Innovation Agency (Vinnova) | Public Agency | Role: Promotes innovation through funding for research and development projects. | Established: 2001; Parent: Ministry of Enterprise and Innovation |
+| 1500s-1600s | Policy | - Early mercantilist policies aimed at protecting and developing domestic industries.<br>- Establishment of state monopolies in mining and metallurgy. | Productive policy |
+| 1700s | Policy | - Continued mercantilism with focus on self-sufficiency.<br>- Development of infrastructure, particularly roads and canals.<br>- Establishment of manufacturing industries like textiles. | Productive policy |
+| 1800-1850 | Policy | - Gradual shift towards free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and timber exports.<br>- Early stages of industrialization with development in mining and manufacturing. | Productive policy |
+| 1850-1900 | Policy | - Rapid industrialization, expansion of railways and infrastructure.<br>- Government support for key industries like steel, engineering, and shipbuilding.<br>- Promotion of technological education and research institutions. | Productive policy |
+| 1900-1945 | Policy | - Continued industrial growth, particularly in automotive and manufacturing sectors.<br>- Government intervention during World Wars to manage resources and production.<br>- Establishment of the welfare state principles during the interwar period. | Productive policy |
+| Post-WWII (1945-1970s) | Policy | - Economic boom and expansion of the welfare state.<br>- Active government role in industrial development and planning.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. | Productive policy |
+| 1980s-1990s | Policy | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring.<br>- Shift towards more market-oriented policies and privatization. | Productive policy |
+| 2000s-Present | Policy | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Focus on sustainable development, green technologies, and digital economy.<br>- Implementation of policies to promote innovation and R&D, including the establishment of Vinnova (Swedish Innovation Agency).<br>- Emphasis on international competitiveness and integration into the global economy.<br>- Managing economic challenges and opportunities related to globalization and technological change. | Productive policy |
+
+
 
 ## Production Facet
 
@@ -190,25 +200,6 @@ Would you like more information on any specific document or agency?
 | --- | --- | --- |
 |  |  |  |
 
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
-
-> The profile records 8 elements — 1500s-1600s, 1700s, 1800-1850, 1850-1900, 1900-1945, and 3 more. The table sets out each with its type and description.
-
-| Element | Type | Description |
-| --- | --- | --- |
-| 1500s-1600s | Policy | - Early mercantilist policies aimed at protecting and developing domestic industries.<br>- Establishment of state monopolies in mining and metallurgy. |
-| 1700s | Policy | - Continued mercantilism with focus on self-sufficiency.<br>- Development of infrastructure, particularly roads and canals.<br>- Establishment of manufacturing industries like textiles. |
-| 1800-1850 | Policy | - Gradual shift towards free trade policies in the mid-1800s.<br>- Growth of the sawmill industry and timber exports.<br>- Early stages of industrialization with development in mining and manufacturing. |
-| 1850-1900 | Policy | - Rapid industrialization, expansion of railways and infrastructure.<br>- Government support for key industries like steel, engineering, and shipbuilding.<br>- Promotion of technological education and research institutions. |
-| 1900-1945 | Policy | - Continued industrial growth, particularly in automotive and manufacturing sectors.<br>- Government intervention during World Wars to manage resources and production.<br>- Establishment of the welfare state principles during the interwar period. |
-| Post-WWII (1945-1970s) | Policy | - Economic boom and expansion of the welfare state.<br>- Active government role in industrial development and planning.<br>- Growth in key industries like automotive (Volvo, Saab), electronics, and pharmaceuticals. |
-| 1980s-1990s | Policy | - Economic challenges including high inflation and unemployment in the early 1980s.<br>- Financial deregulation and economic reforms in the late 1980s.<br>- Banking crisis in the early 1990s leading to major economic restructuring.<br>- Shift towards more market-oriented policies and privatization. |
-| 2000s-Present | Policy | - Strong economic growth driven by technology, innovation, and export-oriented industries.<br>- Focus on sustainable development, green technologies, and digital economy.<br>- Implementation of policies to promote innovation and R&D, including the establishment of Vinnova (Swedish Innovation Agency).<br>- Emphasis on international competitiveness and integration into the global economy.<br>- Managing economic challenges and opportunities related to globalization and technological change. |
-
-> The 18th-century case is the [Manufakturkontoret](/view.html?p=notes/social/collective/governance/actor/instance/development/manufakturkontoret.md) (1739–1766): the Estates' own manufacturing office, which administered the Manufakturfonden, granted privileges and subsidies, and used the hall courts to police quality. Its 1766 audit — waste, favouritism, more than nine million daler spent — is the first Swedish experiment in industrial-policy accountability. The textile industry it supported is worked in the [Case Study: Emergence of Sweden Textile Productive Ecosystem](/view.html?p=notes/social/collective/governance/writing/case/case-study-emergence-of-sweden-textile-productive.md).
-
 ## Political Facet
 
 > **How are power, authority and collective decision arranged?**
@@ -240,6 +231,12 @@ Would you like more information on any specific document or agency?
 |  |  |  |
 
 ## QA
+
+### What did the country's productive policy consist of?
+
+The 18th-century case is the [Manufakturkontoret](/view.html?p=notes/social/collective/governance/actor/instance/development/manufakturkontoret.md) (1739–1766): the Estates' own manufacturing office, which administered the Manufakturfonden, granted privileges and subsidies, and used the hall courts to police quality. Its 1766 audit — waste, favouritism, more than nine million daler spent — is the first Swedish experiment in industrial-policy accountability. The textile industry it supported is worked in the [Case Study: Emergence of Sweden Textile Productive Ecosystem](/view.html?p=notes/social/collective/governance/writing/case/case-study-emergence-of-sweden-textile-productive.md).
+
+
 
 > **What does not fit the facets above?**
 

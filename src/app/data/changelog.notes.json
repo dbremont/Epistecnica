@@ -14780,6 +14780,16 @@
     "kind": "refactor",
     "summary": "Move from epistemica/theory/keynesian.md to epistemica/epistemic/theory/keynesian.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Rewrite the Keynesian theory note: real intro, effective demand, the General Theory's core (consumption and multiplier, marginal efficiency of capital and animal spirits, liquidity preference, underemployment equilibrium, paradox of thrift), IS-LM labelled as Hicks-Hansen and corrected, the schools from the neoclassical synthesis to post-Keynesian, policy, assessment, cross-links, and corpus-document references replacing the Wikipedia, YouTube and Notion links."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Add the Biondo General Theory simulation paper to See also and References."
    }
   ]
  },
@@ -15740,6 +15750,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link the antibiotic class note and the Spanish article, replacing the empty placeholder."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the product links to the goods shelf under technica/production."
    }
   ]
  },
@@ -28404,6 +28419,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "The register reference now points at the research-organisations (or training-organisations) section of the agro entry note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -28491,6 +28511,11 @@
     "summary": "Materials-technology readme link repointed after the corpus reorganisation.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Repoint the Industrial Organization link to the economy discipline shelf."
    }
   ]
  },
@@ -30013,6 +30038,11 @@
     "date": "2026-11-19",
     "kind": "edit",
     "summary": "Fill the Active Ingredient note: API/excipient/product distinctions, classes, specification, regulation, psychoactive ingredients including THC, and references."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the product links to the goods shelf under technica/production."
    }
   ]
  },
@@ -49250,6 +49280,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the product links to the goods shelf under technica/production."
    }
   ]
  },
@@ -52864,6 +52899,11 @@
     "summary": "New note: resin as a natural substance — the terpenoid plant exudate, with the boundary that separates it from synthetic resins and from the polysaccharide gums, its composition and amorphous structure with the glass transition in place of a melting point, the oleoresin/hardened/fossil states, the ducts and wound surfaces, and the bounds (volatile loss, oxidation, thermal limit, biological origin).",
     "commit": "347da1f21d117937145e284b5365bd0513d7c76a",
     "before": "b72268784e2c80bef48fad0205d97bb001aba204"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -67532,6 +67572,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the `Technical Domain` technical-element type and the QA on what makes a technical element a technical domain (a field aggregate, never a `Domain Set`); update the composite-naming rule."
    }
   ]
  },
@@ -71548,6 +71593,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Name the Export Credit Agency kind and link it to the type note."
    }
   ]
  },
@@ -72568,6 +72618,11 @@
     "summary": "Retarget the moved note's link: Technology now lives in technica/meta/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership."
    }
   ]
  },
@@ -73040,6 +73095,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -74845,6 +74905,11 @@
     "kind": "feat",
     "summary": "New persona note: Edgeworth as the man who made welfare and uncertainty into quantities - the box and contract curve, the conjecture proved by Debreu and Scarf, the expansions in statistics, and the limits of the hedonic calculus.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Repoint the welfare-economics links to the economy discipline shelf."
    }
   ]
  },
@@ -76745,6 +76810,11 @@
     "kind": "feat",
     "summary": "Add the Publishing shelf master: the publishing-organization kind family and its founding journal.",
     "commit": "0712703c95ddb6d74be90bfbb94d06b7826c5f96"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Cross-link the Fondo de Cultura Económica as the publicly owned instance of the publishing kind."
    }
   ]
  },
@@ -86587,6 +86657,13 @@
     "summary": "Retarget the technological-transfer link after the research-domain move.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "docs",
+    "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references.",
+    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
+    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
    }
   ]
  },
@@ -86989,6 +87066,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
    }
   ]
  },
@@ -87684,6 +87766,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
    }
   ]
  },
@@ -88298,6 +88385,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
    }
   ]
  },
@@ -89613,6 +89705,56 @@
     "summary": "Add the scientific council to the public-actor type list.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the government policy advisory body and government action coordinating body type notes."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Shingikai type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the RBPO type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTRPO type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the ACA instance note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTAB type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Production Development Agency to the actor type list."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add education and culture to the instance domains listed on the public-actor shelf master."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add export credit agency to the type list and the See also block."
    }
   ]
  },
@@ -90546,6 +90688,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90595,6 +90747,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90656,6 +90818,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90717,6 +90889,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90766,6 +90948,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90815,6 +91007,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90864,6 +91066,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -90952,6 +91164,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91067,6 +91289,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91116,6 +91348,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91175,6 +91417,21 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add Sarti & Laplane (2016) on foreign direct investment and the inward internationalization of Brazilian manufacturing in the 1990s."
    }
   ]
  },
@@ -91224,6 +91481,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91273,6 +91540,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91322,6 +91599,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91394,6 +91681,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91443,6 +91740,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91492,6 +91799,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91541,6 +91858,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91606,6 +91933,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91736,6 +92073,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91785,6 +92132,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91834,6 +92191,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91883,6 +92250,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91932,6 +92309,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -91981,6 +92368,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92030,6 +92427,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92086,6 +92493,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92135,6 +92552,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92184,6 +92611,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92233,6 +92670,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92288,6 +92735,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92377,6 +92834,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -92485,6 +92952,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93139,6 +93616,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93188,6 +93675,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93259,6 +93756,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93308,6 +93815,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93380,6 +93897,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93434,6 +93961,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93495,6 +94032,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93557,6 +94104,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93635,6 +94192,21 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Advisory Committee for Aeronautics to the UK technical-facet actors table."
    }
   ]
  },
@@ -93684,6 +94256,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93733,6 +94315,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93782,6 +94374,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93946,6 +94548,21 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Fix the Collective link to the collective readme."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -93995,6 +94612,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94044,6 +94671,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94093,6 +94730,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94142,6 +94789,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94191,6 +94848,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94245,6 +94912,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94301,6 +94978,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94350,6 +95037,26 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Fill the Iran polity profile: agency, production and its modules, infrastructure, security, technical institutions, human training, productive policy, political order, culture and geography."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add a further-reading subsection on steel, technological catch-up and industrial diversification: the two Iranian steel catch-up papers (Soltanzadeh et al. 2024; Attarpour et al. 2023), the world-steel catch-up literature (Lee & Ki 2017; Lee & Malerba 2017; Kwak & Yoon 2020; Lema et al. 2020) and the Iran industrial-diversification paper (Mohammadi 2026)."
    }
   ]
  },
@@ -94406,6 +95113,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94462,6 +95179,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94638,6 +95365,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add the 1982 CIA Directorate of Intelligence report on Japan's industrial policy (EA 82-10103) to the references in APA format."
    }
   ]
  },
@@ -94704,6 +95436,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94753,6 +95495,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94802,6 +95554,21 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Record the Fondo de Cultura Económica as the first agency-table actor, replacing the empty placeholder row, and add its official site to the references."
    }
   ]
  },
@@ -94851,6 +95618,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94900,6 +95677,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -94949,6 +95736,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95012,6 +95809,16 @@
     "summary": "Fill the Malaysia Overview with a substantive country summary and key indicators (population, GDP, GDP per capita, growth, inflation, unemployment, currency, HDI, poverty, exports, current account), and add the sources to References.",
     "commit": "ab18c57fcd9bfb735a67c2923f1c2df94a016872",
     "before": "b52ef1f4569629e3e1b6bf322a21a21e8f7e0c7d"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95066,6 +95873,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95173,6 +95990,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95222,6 +96049,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95278,6 +96115,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95327,6 +96174,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95376,6 +96233,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95445,6 +96312,71 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Restructure the Poland profile to the country template: move the economic history, socialist productive structure, export structure, FDI linkage and growth-miracle analysis into the Production Facet; the public science system and R&D into the Technical Facet; technical education into Human Training; the economic statesmen and techno-economic playbook into the Political Facet; and rewrite the QA as Q/A pairs (transition instruments, growth miracle, science system, hybrid policy, GDP-PPP, FDI linkage, open questions). Clean the front-matter qa list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Make the Poland profile adhere strictly to the country template: each section is a question blockquote, an explanatory blockquote and one table (no prose after tables); the agency table uses the agency-layer types; a Production Module table was added; and all analysis that cannot be a section row - economic history, socialist productive structure, exports, FDI linkage, growth miracle, science system, R&D, technical education, statesmen, techno-economic playbook, neighbour comparison, GDP-PPP, small firms, open questions - moved to the QA as Q/A entries."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Normalise the references into one labelled format and add the authoritative sources (World Bank, IMF, OECD, GUS, NBP, European Commission) alongside the academic and institutional literature."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add academic references on local content requirements (Ing & Grossman; Vadila; Head, Mayer & Melitz; OECD; Kuntze & Moerenhout; Hufbauer et al.) and on FDI spillovers and supplier linkage (Gorg & Greenaway; Pavlinek) to the Poland profile."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Relate each added local-content and FDI reference explicitly to Poland in its annotation."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Local Content Requirement instrument."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the World Bank (2017) Lessons from Poland report to the references."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the World Bank trade-sale privatization case studies (Rutledge et al. 1995) and the CASE foreign-privatization study (Bellas et al. 1994) to the references."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Industrial Development Agency row to its new actor note and correct the ARP reference to the canonical site."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the KUKE, ARMA, CUPT, PARP and PAIH rows to the agency table with linked full names, correct the PARP supervisor and the PAIH founding year, and add the four official sites to the references."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the BGK row to its new note with the full name and the PFR Group context."
    }
   ]
  },
@@ -95494,6 +96426,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95543,6 +96485,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95592,6 +96544,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95641,6 +96603,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95690,6 +96662,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95781,6 +96763,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95830,6 +96822,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95879,6 +96881,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -95928,6 +96940,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96019,6 +97041,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96103,6 +97135,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96181,6 +97223,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96230,6 +97282,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96416,6 +97478,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96465,6 +97537,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96514,6 +97596,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96585,6 +97677,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96634,6 +97736,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96683,6 +97795,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96732,6 +97854,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96781,6 +97913,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96852,6 +97994,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96908,6 +98060,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -96957,6 +98119,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -97006,6 +98178,16 @@
     "summary": "Split each section's introductory question and explanatory paragraph into separate blockquote paragraphs, per rule 5.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -97060,6 +98242,16 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Production Facet: add the Production Module — the economy modularised into dated, self-reinforcing clusters (cluster, location, period, description, production structure, enabling infrastructure, feedback loop), following the new subsection in A Guide to Profile a Country."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Align with the updated country-profile template: move the Productive Facet rows into Collective Agency as productive policy, add the QA section, and remove blockquotes that followed tables."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Remove the invented Productive Policy subsection; preserve its substantive prose in QA; add Industrial Policy and Science and Technology Policy rows to Collective Agency where missing."
    }
   ]
  },
@@ -97677,6 +98869,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Reference the Fichtner et al. paper on the Big Three and the re-concentration of corporate ownership."
    }
   ]
  },
@@ -99028,6 +100225,16 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Repoint the History of Economic Thinking link to the economy discipline shelf."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Point the History of Economic Thinking link at the merged Economic Research note."
    }
   ]
  },
@@ -99964,6 +101171,11 @@
     "kind": "docs",
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the comparative advantage, competitive advantage and national competitiveness notes now filed beside it."
    }
   ]
  },
@@ -100096,6 +101308,11 @@
     "kind": "update",
     "summary": "Move out of the production signpost to social/dynamic/trade/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -101580,6 +102797,11 @@
     "kind": "refactor",
     "summary": "Move the goods branch out of coordinator/ to its own social/good/ home; retarget the folder reference.",
     "commit": "bd0439a72162c8e24bc92b7068eafb3d68e1aa1f"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Point the directory note at the goods shelf and the catalog after the goods moved under technica/production."
    }
   ]
  },
@@ -101719,6 +102941,11 @@
     "summary": "Add McKesson to the related list as the distributor of the pharmaceutical product.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -101774,6 +103001,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Reduce the catalog to the single directory link to the goods shelf; the classification stores, product spaces and concept notes are reached through it."
    }
   ]
  },
@@ -103884,6 +105116,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Re-point the activity-set element link to the new note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -104296,6 +105533,11 @@
     "kind": "feat",
     "summary": "Add the observation shelf entry point: observed states and conditions, with the flattened state notes under state/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Add Income to the observation shelf members beside Wealth, the period flow paired with the stock reading."
    }
   ]
  },
@@ -104361,6 +105603,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/state/economic/social/income.md. Move into social/observation/state/, the new observation shelf (the state/economic subtree was flattened).",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Expand the Income stub into a full note on income as a period flow and distributive relation: Haig–Simons and full income, factor income, legal, accounting and national-accounts readings, distribution and inequality, measurement, basic income, health and ethics; based on the Wikipedia Income article."
    }
   ]
  },
@@ -105534,6 +106781,11 @@
     "kind": "move",
     "summary": "Flatten the firm toolkit into the business root.",
     "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "delete",
+    "summary": "Remove the 11-line stub with placeholder content and a firm tag; the real Product Lifecycle note lives in technica/production/industry/."
    }
   ]
  },
@@ -147217,6 +148469,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -147242,6 +148499,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Crop Yield Modelling now names the process tradition's two canonical texts: Thornley (1976) at the plant level and Thornley & Johnson (1990) at the crop level, both linked to their new document entries and added to the references."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -147356,6 +148618,11 @@
     "date": "2026-11-19",
     "kind": "feat",
     "summary": "Add the Battery Technology Domain note: chemistries, components, cell manufacturing, packs, management, safety, recycling and a recursive decomposition."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
    }
   ]
  },
@@ -149809,6 +151076,11 @@
     "summary": "References now carry the three-layer exploration literature: Lindgren's genetic classification, Kuzvart & Bohmer's prospecting-and-exploration manual, and Solovov's geochemical prospecting.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
    }
   ]
  },
@@ -151659,6 +152931,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
    }
   ]
  },
@@ -151799,6 +153076,11 @@
     "summary": "Related notes now link Graminor: the social institution, and the company that runs the breeding apparatus for the Nordic market, which the note's technical scope deliberately leaves out.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a",
     "before": "73a5695a2f9f93066c551e1eb334be8e02b5b2f6"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -151811,6 +153093,11 @@
     "summary": "Remote-sensing link repointed to the production/industry note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -153089,6 +154376,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link Dhakal and Lange's response-function review, the paper that decides the optimal nutrient rate."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -153464,6 +154756,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "References: link the sector to the wood good, the wood natural-element note and the wood-science discipline note."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -153724,6 +155021,11 @@
     "summary": "Repoint the link to the flattened singular industry note or the observation dataset.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add a Light Industry table with the Textile Industry as its first row."
    }
   ]
  },
@@ -153773,6 +155075,11 @@
     "summary": "Retarget the Breviarium links after technica/breviarium/ moved under technica/general/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -153836,6 +155143,11 @@
     "summary": "Radar link repointed to the fisicatecnica radar note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the product-taxonomy link to the goods shelf."
    }
   ]
  },
@@ -153865,6 +155177,11 @@
     "summary": "Repoint the link to the flattened singular industry note or the observation dataset.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Point the production references at the goods shelf under production instead of the social good catalog, now that the goods live inside production."
    }
   ]
  },
@@ -154894,6 +156211,11 @@
     "summary": "Clarify rule 5: the introductory question and the explanatory paragraph are one paragraph each, both blockquoted.",
     "commit": "12bcb70c29b04b9da72e9862f1a0b40f3a6b3068",
     "before": "870acdda7690c9527576384effe0cf82bfda8f32"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Update the country-profile template: production and technical policy in Collective Agency, remove the Productive Facet, add QA, and forbid blockquotes after tables."
    }
   ]
  },
@@ -155451,6 +156773,11 @@
     "kind": "update",
     "summary": "Repoint the link to the flattened singular industry note or the observation dataset.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Repoint the innovation-economics link to the economy discipline shelf."
    }
   ]
  },
@@ -157591,6 +158918,11 @@
     "kind": "create",
     "summary": "Add IHI Corporation: the Ishikawajima and Harima lineages, the 1960 merger, the product lines, and the incumbent's position in the Japanese industrial-policy record.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the firm-to-firm collaboration essay."
    }
   ]
  },
@@ -157613,6 +158945,11 @@
     "kind": "create",
     "summary": "Add JAXA: the 2003 merger of NASDA, ISAS and NAL, the launch and science programmes, and the agency's place in the civilian space programme.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
    }
   ]
  },
@@ -157624,6 +158961,11 @@
     "kind": "create",
     "summary": "Add TsAGI: Zhukovsky's 1918 institute, the research-institute form separated from the design bureaus, and the counter-case to firm-centred capability.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the GIRE type note."
    }
   ]
  },
@@ -157716,6 +159058,11 @@
     "kind": "update",
     "summary": "Rewrite the policy-failure shelf note: the four failure levels, how to read failure, and links to the essay and the two atlases.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add Government Failure to the shelf's Cases."
    }
   ]
  },
@@ -157973,6 +159320,11 @@
     "kind": "refactor",
     "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Link the note to Market Failure as the broader diagnosis it is one case of."
    }
   ]
  },
@@ -158278,6 +159630,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Extend the Antonio Serra row: the first treatise to make the structure of production, not the money supply, the cause of wealth, and the first balance-of-payments analysis."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
    }
   ]
  },
@@ -158338,6 +159695,11 @@
     "kind": "create",
     "summary": "Create the Regional Technical Facet question bank: whether the region is a facet or a scope, the channels of technical-knowledge flow in Europe, representation and measurement, policy, the necessity of the idea, and the corpus/book/paper reading list.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
    }
   ]
  },
@@ -158407,6 +159769,11 @@
     "kind": "update",
     "summary": "Repoint the tax-increment-linked compensation link to the domain root.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Add the success-conditional loan to the finance instrument index."
    }
   ]
  },
@@ -158429,6 +159796,11 @@
     "kind": "create",
     "summary": "Create the infrastructure instrument index: the instrument notes filed in the domain, their atlas entries, the families they form, and the notes kept out of the index.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Tax-Kicker Bond to the infrastructure instrument index."
    }
   ]
  },
@@ -158506,6 +159878,11 @@
     "kind": "create",
     "summary": "Create the production instrument index: the instrument notes filed in the domain, their atlas entries, the families they form, and the notes kept out of the index.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Offset Agreement to the production instrument index."
    }
   ]
  },
@@ -158582,6 +159959,11 @@
     "summary": "Remove the Interaction row after the directory move into production.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the cross-domain interaction section and link the Government–Private Sector Interaction top note."
    }
   ]
  },
@@ -158608,6 +159990,11 @@
     "kind": "update",
     "summary": "Repoint the tax-increment-linked compensation link to the domain root.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the contingent-loan mechanism model to the success-conditional loan instrument."
    }
   ]
  },
@@ -158677,6 +160064,16 @@
     "kind": "create",
     "summary": "Add the Scientific Council public-actor type: the Council-kind formulation, the warrant/membership/activity/product/relation decomposition, the advisory versus funding and academy distinctions, the design variables and the science-politics boundary reading.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTRPO type note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTAB technical-advice type."
    }
   ]
  },
@@ -158717,6 +160114,16 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add the moved product-space representation to the production signpost and link the representation shelf."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Open the shelf with the new Production Resource note and name the resource side as what the shelf carries."
    }
   ]
  },
@@ -158843,6 +160250,11 @@
     "summary": "Retarget the technological-transfer link after the research-domain move.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the firm-to-firm collaboration essay."
    }
   ]
  },
@@ -159692,6 +161104,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Add the Product Space note: the capability reading, the RCA/proximity/density construction, the core-periphery shape, the policy use and the long-jump caveat, the neighbouring concepts, and the critique."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add the Technical Product Cycle to the neighbours table as the time axis of movement through the space."
    }
   ]
  },
@@ -159702,6 +161119,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Link the product-space models entry to the new Product Space note."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
    }
   ]
  },
@@ -159868,6 +161290,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "New standalone note on export promotion: the ecosystem and its actors; the mechanism-design problem and a fourteen-mechanism toolkit (screening, signaling, scoring auctions, contests, matching, incentive contracts, risk-sharing, club goods, public-good information, delegation, reputation, dynamic mechanisms, bundling, decentralisation) with each instrument's failure mode; the design sequence; eight organisational models of the ecosystem with country cases (three-pillar Germany, one-stop TPO Singapore/Chile/New Zealand/Australia, TPO plus ECA Japan/Korea/Canada, chamber network, federal/regional, consortium, FTA-utilisation, platform) and the mechanisms each relies on; the analytic models from gravity and Melitz to learning-by-exporting, self-discovery and the political economy of capture; and the evaluation evidence. References split into scholarship and institutional/web sources: added the mechanism-design foundations (Akerlof, Rothschild & Stiglitz, Spence, Holmström, Tullock, Buchanan, Ostrom, Gale & Shapley), Tullock's contest chapter, the Van Biesebroeck–Konings–Volpe Martincus crisis evaluation, the 2025 Bundesrechnungshof AHK audit, the ITC Export Potential Map and the agency sources for the eight ecosystem models. Added the delivery architecture: the three layers (mechanism property, instrument, contract) with the firm-side instrument table; the six roles (state, fund, intermediary, firm, tax authority, auditor) with decision rights, money flows, the six bilateral contracts and the two levels of tax-increment payment; a fund-scale example; the three-party instrument catalog with its entry schema; and the three-layer audit. Restructured the delivery architecture as a named model: the Fiscal-Return Export Fund (FREF) is now the ninth row of the ecosystem-models table and a section of its own, with the six roles, the contracts, the two payment levels, the fund-scale example, the instrument catalog and the audit as its subsections. Link the Singapore case to the new Enterprise Singapore instance note and correct it: the merger joined trade promotion with standards and enterprise development, not inward and outward promotion."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Link the ecosystem's export credit agency row and add the ECA type note to See also."
    }
   ]
  },
@@ -159898,6 +161325,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New natural-element note on wood as a substance: boundary against the tree, the cell wall's biomolecules, the good and the forest; composition (cellulose, hemicellulose, lignin, extractives); structure (cell wall and S2, tracheids, vessels, fibres, rays, growth rings, heartwood and sapwood, reaction wood); properties (density, orthotropy, hygroscopicity, fibre saturation point, shrinkage anisotropy, stiffness, permeability, microfibril angle); states, situation, substrate and bounds; with the recursive ontic table, levels, limitation checklist and secondary readings."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -159913,6 +161345,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "References: link the sampled wood research institutions that carry the discipline."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -159963,6 +161400,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New representation note for the wood-research sample: the population and sampling frame (unit, inclusion, exclusions), the nine strata by operation model, the comparison matrix (legal form, funding mix, core technology, industry interface, characteristic problem), what the sample can and cannot show, and the three arguments that make it relevant to the discipline, the good and the forest sector."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -160023,6 +161465,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on the Wood Technology Institute in Poznan: the 1951-1953 founding and 1958 building, the 2019 accession to the Lukasiewicz Research Network, the eight departments, the accredited nine-section laboratory and certification centre, the state-institute operation model, the certification interface, and the furniture, biocomposite, protection and bioenergy research problems."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -160043,6 +161490,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on the Research Institute of Wood Industry of the Chinese Academy of Forestry: the 1939 wood laboratory in Chongqing, its 1940 move to Leshan and 1952 move to Beijing, the 1953-1958 academy lineage, the 1970 abolition and 1978 restoration, the academy operation model and standards interface, and the specification-at-scale, bamboo-engineering and panel research problems."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
    }
   ]
  },
@@ -160428,6 +161880,11 @@
     "date": "2026-11-27",
     "kind": "refactor",
     "summary": "Receive the three credit instruments misfiled under education: the Credit Guarantee System, the SME Credit Information System and the Agricultural Credit and Insurance System."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Cross-link the loan family to the success-conditional loan."
    }
   ]
  },
@@ -160649,6 +162106,11 @@
     "kind": "refactor",
     "summary": "Move into the cluster shelf and rename the note Cluster Bootstrapping; content unchanged.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
    }
   ]
  },
@@ -160666,18 +162128,11 @@
     "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
-   }
-  ]
- },
- {
-  "file_path": "social/collective/governance/actor/instance/research/chn/cas/institute-of-metal-research.md",
-  "logs": [
+   },
    {
-    "date": "2026-11-27",
+    "date": "2026-11-29",
     "kind": "docs",
-    "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references.",
-    "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
-    "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
    }
   ]
  },
@@ -160704,6 +162159,11 @@
     "kind": "docs",
     "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the licensing ladder to technical design in co-development."
    }
   ]
  },
@@ -160746,6 +162206,11 @@
     "kind": "docs",
     "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link industry collaboration to the development consortium."
    }
   ]
  },
@@ -160768,6 +162233,21 @@
     "summary": "Add Cluster Bootstrapping to the cluster synergies list.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the cluster feedback loop to the cluster synergies list."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the lead-firm governance model to the anchor-firm strategy note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the cluster promotion and representation model."
    }
   ]
  },
@@ -160807,6 +162287,11 @@
     "kind": "feat",
     "summary": "New firm note on McKesson Corporation: the four segments and their revenue weights, the low-margin distribution model, the historical arc from botanical wholesaling through the 1938 and HBOC scandals to the 2022 opioid settlement and the planned Medical-Surgical separation, and the critique of channel power, concentration, cyber risk and portfolio narrowing.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the product links to the goods shelf under technica/production."
    }
   ]
  },
@@ -160818,6 +162303,11 @@
     "kind": "feat",
     "summary": "New hydraulic technical domain note: the Technical Element Set of open-channel and pressurised flow, hydraulic structures, machinery, sediment, modelling, coastal and groundwater hydraulics, with its evolution, purposes, reality models, requirements, standards, practices and lifecycle.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
    }
   ]
  },
@@ -160915,6 +162405,11 @@
     "summary": "Add the complex-project-management note to the see-also list.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Link the Technical Product Cycle from the Catching Up section and See also."
    }
   ]
  },
@@ -160941,6 +162436,16 @@
     "kind": "docs",
     "summary": "Add the complex-project-management note to the see-also list.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the joint project type to the development consortium and the JADC case."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the joint project type to technical design in co-development."
    }
   ]
  },
@@ -160979,6 +162484,1455 @@
     "kind": "feat",
     "summary": "New note on complex technical development project management: the sources of complexity, systems engineering and phased reviews, concurrency, configuration control, supplier governance, test, failure modes and metrics, with Apollo, Boeing 787, F-35, ITER and Japan F-2/GCAP as case studies.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/representation/production/product-space.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the abstract product-space note from the social production domain to the epistemic representation shelf, beside the input-output representation."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/behavioral.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/behavioral.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/developmental.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/developmental.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/econometrics.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/econometrics.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/economic-research.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/economic-research.md into the economy discipline shelf; the old path no longer exists."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "Merge in the History of Economic Thinking note: a historical blockquote on the object space, then What economic science has studied (seven periods, from Aquinas to Brynjolfsson), Theory and praxis (the praxis/theory warning and seven-row placement table) and Manufacturing as the source of wealth (the existing table, demoted to a subsection). The Historic heading is corrected to History."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/economics.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/economics.md into the economy discipline shelf; the old path no longer exists."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "chore",
+    "summary": "Remove the imported placeholder discipline note: it carried only a title and a provenance line. The shelf readme carries the entry point until the discipline rewrite exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/economy.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/economy.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/financial.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/financial.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/history-of-economic-thinking.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/history-of-economic-thinking.md into the economy discipline shelf; the old path no longer exists."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "chore",
+    "summary": "Remove after merging its three tables into Economic Research Epistemic Object Space; the merged note now carries the period scope, the praxis-theory placement and the terminological caution."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/industrial.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/industrial.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/innovation.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/innovation.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/institutional.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/institutional.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/international.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/international.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/macroeconomia.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/macroeconomia.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/microeconomia.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/microeconomia.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/political-economy.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/political-economy.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/public.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/public.md into the economy discipline shelf; the old path no longer exists."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Name the branch's two working diagnoses, market failure and government failure, with links to the concept notes."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "feat",
+    "summary": "New shelf master for the economy discipline folder: the discipline / object / facet distinction and the notes grouped as foundations, branches and methods."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Drop the removed placeholder from the foundations list and state that the discipline master note is pending, with the shelf as the entry point."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Fold the History of Economic Thinking and Economic Research bullets into one, since the history now lives inside the research note."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add a Concepts group to the shelf with market failure and government failure."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/welfare.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Moved from miscellanea/discipline/welfare.md into the economy discipline shelf; the old path no longer exists."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/life/organism/plant/olive-tree-olea-europaea.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/china-national-nuclear-corporation-cnnc.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Fill the CNNC stub: identity, the Ministry of Nuclear Industry lineage and 1988 corporatisation, the reactor line (CNP-300/600/1000, ACP-1000, Hualong One, Hualong Two), the fuel cycle, engineering, the Linglong One SMR, the group structure (CNNP, CNEC, CNPE, CNNC International, CNIUC, Nuctech), the duopoly with CGN, and the reading on the fuel-cycle moat, the forced Hualong merger, and the sanctions record."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/the-vanguard-group-inc.md",
+  "logs": [
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Reference the Fichtner et al. paper on the Big Three and passive ownership."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/john-maynard-keynes-1st-baron-keynes.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "Fill the Keynes persona note: profile, probability and uncertainty, the move from the Treatise on Money to the General Theory, effective demand and liquidity preference, the clearing union and Bretton Woods, the Keynesian revolution and its critics, and an assessment; the references now point at the corpus documents instead of the old Notion link."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/maximilian-carl-emil-weber.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "Fill the Max Weber persona note: profile, Verstehen and the ideal type, the four types of social action, value-freedom, rationalization and disenchantment with the stahlhartes Gehaeuse translation, the three dominations and bureaucracy, the state, class/status/party, the Protestant Ethic and the comparative religion studies, the two vocation lectures, and an assessment."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/research/jpn/japan-aircraft-development-corporation.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on the Japan Aircraft Development Corporation: its General Incorporated Foundation form, 1973 CTDC founding and 1982 renaming, consortium mandate, JAI/Boeing 777X workshare role, programmes, market forecast, and its place between the Japanese manufacturers and the foreign prime."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Record CTDC as a success-conditional-finance recipient and link the instrument."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the Boeing workshare to the technical-design note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Point the outline reference at the exact English outline page."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the firm-to-firm collaboration essay."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/administration/advisory-committee-for-aeronautics.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization instance note: the UK Advisory Committee for Aeronautics (ACA) - founded 1909 to superintend the NPL's aeronautical research and advise the Admiralty and War Office; mandate and explicit limit, the NPL relationship, the 1919 Aeronautical Research Committee and 1945 Aeronautical Research Council renaming, the 1980 abolition, the report series, and the reading as the PTRPO archetype."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/administration/agency-for-restructuring-and-modernisation-of-agriculture.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Agency for Restructuring and Modernisation of Agriculture (ARMA) - the 1993 executive agency, the only EU paying agency in Poland since 2017, its direct payments, rural development, national aid and three-level structure."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/administration/agriculture-and-agri-food-canada.md",
+  "logs": [
+   {
+    "date": "2026-11-18",
+    "kind": "feat",
+    "summary": "New actor note: Agriculture and Agri-Food Canada, the Canadian federal agriculture department and its research centres. Records the institution, its national role, its focus areas, and links the agricultural research register and the discipline."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "edit",
+    "summary": "The register reference now points at the research-organisations (or training-organisations) section of the agro entry note.",
+    "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Move into the koinomia domain shelf and retarget links.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "refactor",
+    "summary": "Move with the koinomia -> collective shelf rename.",
+    "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
+    "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Move Agriculture and Agri-Food Canada from the research shelf to the administration shelf and retype it as a Public Organization / Ministry: the federal department combines policy, programmes, research and trade analysis; its research centres are a branch, not the actor; the CFIA is the separate inspection agency."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/administration/centre-for-eu-transport-projects.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Centre for EU Transport Projects (CUPT) - the 2007 state budgetary unit implementing EU-cofinanced transport infrastructure programmes across every mode."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/culture/fondo-de-cultura-economica.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "feat",
+    "summary": "New actor instance note: the Fondo de Cultura Económica (FCE) - the 1934 trust, the 1994 decentralized public organism, its board and mandate, the catalogue, bookstores and foreign branches, the legal-form arc from trust to company to OPD, and the 1965 Orfila episode."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/industrial-development-agency-arp.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Polish Industrial Development Agency (ARP S.A.) - the 1991 wholly state-owned joint-stock company, its profile and 2024 financials, its instruments (loans, restructuring, equity, industrial land, two special economic zones, coal-market monitoring), its permanent ownership and its drift from rescuer to development agency."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the National Development Bank (BGK) from the see-also list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/polish-agency-for-enterprise-development-parp.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Polish Agency for Enterprise Development (PARP) - the 2000 executive agency running grants, vouchers, training and advisory programmes for SMEs, supervised by the regional-development ministry."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the National Development Bank (BGK) from the see-also list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/development/polish-investment-and-trade-agency-paih.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Polish Investment and Trade Agency (PAIH) - the 2003 company (PAIiIZ, renamed 2017) promoting foreign investment and exports through the Foreign Trade Offices, in the PFR Group."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the National Development Bank (BGK) from the see-also list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/finance/export-credit-insurance-corporation-kuke.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the Export Credit Insurance Corporation (KUKE) - the 1991 state-owned export credit agency, its two books (commercial and State-Treasury-guaranteed), the 2023 war-risk amendment, the 2024 guarantee limit and 2025 results, and its place in the PFR Group."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the National Development Bank (BGK) from the see-also list."
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Add the Export Credit Agency type note to See also."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/finance/national-development-bank-bgk.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor instance note: the National Development Bank (BGK) - the 1924 state bank, its statutory mandate under the 2003 act, its infrastructure, local-government, export, housing, guarantee and EU-fund instruments, the interwar history and the PRL marginalisation, and its place in the PFR Group."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/export-credit-agency.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "New type note: the export credit agency as a public agency that finances and insures cross-border trade, with the two books, the instrument set and who bears the risk, the OECD Arrangement and WTO SCM discipline, the bank and insurer forms, and the additionality and pricing questions."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/government-action-coordinating-body.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the government action coordinating body - the committee that aligns ministries, agencies and subnational units around one action and gives the outside counterpart a single government."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/government-industrial-research-establishment.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the Government Industrial Research Establishment (GIRE) - public ownership, national capability mandate in a strategic technical domain, research/engineering/testing capabilities, facilities and human capital, the aerospace archetype and its cases (RAE, NACA, TsAGI, ONERA, NAL Japan, NLR, DLR, NAL India, CIRA), the transformations (RAE to QinetiQ/Dstl, NACA to NASA, NAL to JAXA), and the reading on the facility as institution, the industrial interface and the strategic-domain risk."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the RBPO contrast type."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTRPO contrast type."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the NACA annual reports archive."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/government-policy-advisory-body.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the government policy advisory body - government-constituted, mainly public in membership and optionally seating private representatives; its warrant, membership, activity, products, relations, forms and reading."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Shingikai form and note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTAB technical-advice type."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/production-development-agency.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New actor type note: the Production Development Agency (PDA) - the light-horizontal agency that finances, guarantees, takes equity, restructures, develops industrial land and administers incentives without operating the firms; the forms table (light-horizontal, sectoral, investment promotion, development bank, SME, sectoral holding), instruments and risk, design questions, and the drift toward a holding."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Point the BGK reference at the new instance note instead of Wikipedia."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/public-technical-advisory-body.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the Public Technical Advisory Body (PTAB) - technical advice in a domain without executive power; the forms, the 1969 Hansard Ministry of Technology network of ~50 advisory committees with ~700 members, the 1863 Permanent Commission of the Navy Department, the design dimensions, the risks and the distinctions from policy advisory, scientific council, PTRPO and GIRE/RBPO."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/public-technical-research-promotion-organization.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the Public Technical Research Promotion Organization (PTRPO) - a research-promotion council with a field mandate and the instruments programme, commission, assessment, coordination and publication, without owning the laboratories; the ACA archetype (1909-1980, NPL superintendence, R&Ms), the distinctions from GIRE/RBPO/scientific council, NACA as the boundary case, and the reading."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the ACA instance note and add the NACA annual reports archive."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTAB technical-advice type."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/research-bearing-public-organization.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the Research-Bearing Public Organization (RBPO), alias mission-oriented government research organization - a mission organization that carries research as a first-class function; the principle, the US cases (USDA 1862, NAS 1863, USGS 1879, NBS 1901, Bureau of Mines 1910, NACA 1915), the NAS contrast, why research is first-class, the risks, the relation to the GIRE and the reading."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the PTRPO contrast type."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/type/shingikai.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New public-organization type note: the Japanese shingikai - the Article 8 statutory advisory council, its warrant, membership, activity, products and relations, the forms (shingikai, chosakai, iinkai, kaigi, bukai, kondankai), the history from prewar deliberative councils through the 1995-1998 composition reform, the functions and the overproduction critique, the cases (Industrial Structure Council, Labour Policy Council, Tax Commission, CSTI and the Science Council of Japan as non-shingikai), and the reading."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Japanese public-private interaction note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/competition/comparative-advantage.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/competition/competitive-advantage.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/competition/national-competitiveness.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Moved from the evaluation shelf to the competition domain; the note is competitiveness theory, not evaluation practice."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/export-finance.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Point the Export Credit Agency section at the new type note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/instrument/success-conditional-loan.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New instrument note on the success-conditional loan: its loan and repayable-subsidy forms, design variables, boundary against grant/soft loan/prize/equity/guarantee, the MITI VLSI and CTDC cases, the incentive and verification problems, and the GAO 1982 source."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/government-private-sector-interaction.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New top note for the state–business interaction family: the concept ladder (interaction, public–private dialogue, PPD mechanism, consultative institution, public–private partnership), the institutional models (deliberation councils, national and sectoral industry councils, strategic taskforces, executive committees, economic and social councils, expert commissions, dialogue forums, development partnerships, tripartite councils, skills councils, negotiated rulemaking, joint committees, cluster promotion arrangements), design dimensions, failure modes, cases, the cluster instance, the decomposition and the conceptual evaluation."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the multi-stakeholder cluster association model and the two public-body type notes."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Shingikai in the Japan case."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Japanese instance in the Japan case and references."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/infrastructure/public-private-partnership-program.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Government–Private Sector Interaction top note."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Tax-Kicker Bond financing instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/infrastructure/tax-kicker-bond.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New infrastructure instrument note: the Tax-Kicker Bond (ADBI Policy Brief 2017-3) - a bond paying investors a back-end share of the future tax growth attributable to the project, held in a trust fund; the mechanism (wealth creation, attribution, control zone, lockbox, dual tranching, independent certifier, guarantees), the conditions, the risks, the relation to project bonds and PPPs, and the reading on pricing a spillover."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/market/investment-promotion.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link Anchor Firm Attraction to the anchor-firm strategy note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/anchor-firm-strategy.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Local Content Requirement instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster-representative-association.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the cluster promotion and representation model."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/anchor-firm-strategy.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on anchor firm strategy: what the anchor supplies, the foreign-prime, national-champion, state-procurement, university and platform variants, the incentive-for-linkage bargain, success conditions, failure modes, metrics and the Ireland, Vietnam, Brazil, Finland, Netherlands, Sweden and Detroit cases."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Local Content Requirement instrument."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/cluster-feedback-loop.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on the cluster feedback loop: the expansive loop of co-location, specialisation, suppliers, spillovers, demand and reinvestment; the destructive loop of congestion, lock-in, anchor exit and capability drain; the positive/negative feedback vocabulary; mechanisms, indicators, cases and policy."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the anchor-management policy line to the anchor-firm strategy note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/cluster-promotion-representation-model.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New social note: the cluster promotion and representation model - the association arrangement (cluster association, patronato, government-industry advisory body, private sector associations, professionals technical association, VC sector association, research and policy centres, Japanese advisory form, chamber of commerce), their relations, the sponsorship/representation/knowledge/finance/state layers, design rules, cases, the promotion-versus-governance terminology, and the conceptual evaluation."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/cluster-representation.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Complete the multi-stakeholder row in the organization-model table and extract the model section into its own note, leaving a summary and link."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Shingikai in the Industry Advisory Model row."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Japanese public-private interaction note in the Japan case."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/cluster/multi-stakeholder-cluster-association-model.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New social note: the multi-stakeholder cluster association model - the patronato (government policy advisory body, government action coordinating body, private industry associations, professionals technical association, VC sector association, research and policy centres), the departments (events, projects, observatory, policy research, market research), the expansion rule, decision structure, failure modes and indicators."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/defence-offset-program.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Local Content Requirement instrument."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Offset agreement reference."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Offset Agreement note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/industry-association.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the cluster promotion and representation model."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Government–Private Sector Interaction top note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/local-content-requirement.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Fill the Local Content Requirement instrument note: mechanism, the family of measures (content share, value added, joint venture, technology transfer, offsets, labour, SEZ conditionality), the case for and against, the evidence on cost and weak spillovers, design rules, cases (Poland SEZ, East-Central European automotive, renewable energy, mining), and the local-content literature references (Ing & Grossman, Vadila, Head-Mayer-Melitz, OECD, Kuntze & Moerenhout, Hufbauer et al., Gorg & Greenaway, Pavlinek)."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Add the Offset agreement reference."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Offset Agreement note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/offset-agreement.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New production instrument note: the Offset Agreement - definition and structure (core and side contracts, obligation, credit value, supervision, penalties), direct and indirect offsets, the multiplier example, the actors (prime contractor, offset fulfiller, certificates, pre-offset activities), country policies (Poland, Austria, Belgium, Brazil, Australia), the criticism (protectionism, the buyer pays, corruption, opacity), the EU Code of Conduct and the reading."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/structural-transformation.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Link the Industry Entry Program to the anchor-firm strategy note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/technical-design-in-co-development.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New note on technical design in co-development: why design authority is the scarce good, design work versus design-build responsibility versus authority, the two protections that make co-development possible, the ladder, and the Boeing-Japan 767/777/787/777X case."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/production/technical-product-cycle.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Add Keun Lee to See also, linking the cycle-length argument to the new persona note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/research/development-consortium.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New type note on the development consortium: legal forms, boundary against the joint venture, association, grant, licence and cluster; the governance questions (membership, workshare, IP, design authority, exit); lifecycle; why consortia form; failure modes; and the JADC, CFM, IAE, SEMATECH and GCAP cases."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Add see-also links for technical design in co-development and JADC."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/failure/government-failure.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "New concept note: government failure as nonmarket failure against the counterfactual, the failure modes (information, incentive, rent-seeking, capture, principal-agent chains, time inconsistency, coordination, measurement), their placement on the shelf's four levels, and the comparative-institutions reading (Demsetz, Winston, institutional design)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/system/policy-dialogue.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Government–Private Sector Interaction top note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/system/public-private-policy-council.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the Government–Private Sector Interaction top note."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/case-study-japanese-public-private-interaction.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New social note: Japanese public-private interaction - the ministry-led arrangement of shingikai, industry associations, peak federations, administrative guidance, personnel exchange, policy finance and joint research; the architecture, mechanisms, historical layers, strengths and costs, cases (MITI, VLSI, JADC, battery and semiconductor programmes, the council reform) and the reading. Filed in the writing case shelf and linked from the production domain."
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Link the firm-to-firm collaboration essay."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/china-financing-policy.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Fill the China financing policy case: the apparatus (policy banks, government guidance funds, LGFVs, special bonds, the Big Fund, state capital companies, subsidies, STAR Market), the guidance-fund mechanics, the Big Fund phases I-III, the LGFV channel and its debt bill, the allocation logic (local tournament, matching funds, parks, exit), outcomes and the reading on financing policy as the operating system of industrial policy."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/informe/an-essay-on-japanese-firm-to-firm-collaboration-strategy.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New informe: Japanese firm-to-firm collaboration strategy - the general logic, the forms (supplier network, joint venture, consortium, risk-and-revenue sharing, joint research, association, council, policy finance), the governance and the costs, with the jet-engine case study (JAEC IHI/KHI/MHI, the domestic vehicle, the dual channel, the licence-to-RSP ladder, the firm niches, the military anchor) and the lessons."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/market/market-failure.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "New concept note: market failure as a failure against a welfare criterion, the standard taxonomy (public goods, externalities, market power, information asymmetry, incomplete markets, coordination failure, merit goods), the first-theorem assumptions it names, and what the diagnosis does not establish (Coase, the nirvana fallacy, the comparative question)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/market/market-system.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Link the Market Failure component and the market-failure limit in the Function section to the new concept notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/production/production-resource.md",
+  "logs": [
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "New note on the production resource: what a resource is, its types (human, machinery, land, materials, energy, knowledge, organization), utilization and underutilization, distribution and the wage share, human employment, nominal and real wages, resource prices, and the economic cycle and recession read as a utilization cycle."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/animal-husbandry-technical-set.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/dairy-husbandry.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/food-production-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/marketing-technical-practice.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Rename the nested `Marketing Technical Domain Set` to `Marketing Technical Domain` and type it as a `Technical Domain`; the demand-generation field is a domain aggregate, its operative model a separate `Technical Domain Reality Model`."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/pharmaceutical-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/plant-cultivation-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/propulsion-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "Rename the empty propulsion-system stub to Propulsion Technical Domain and build it as a `Technical Domain`: the field that converts stored energy into directed momentum, its families (chemical rocket, air-breathing, electric, nuclear, marine propulsor, ground traction and launch), the systems that realise them, the shared constraints, evolution and evaluation, plus the application domains that carry propulsion."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/robotics-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "refactor",
+    "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/textile-technical-domain.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/cheese.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/chicken.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/ham.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/lemon.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/olive-oil.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/resin.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/soybean.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/tobacco.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/wine.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/agriculture/wood.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/antibiotic.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/drug.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/fine-chemical.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/healthcare-product.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/lock.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/pharmaceutical-product.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "The goods shelf now also carries the agricultural, semiconductor, software and telecom product spaces moved off the social good shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/semiconductor/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/software/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/string-trimmer.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "content",
+    "summary": "New good note: the hand-held line trimmer (motoguadaña) — product formulation, good classification, petrol and electric classes, cutting head and parts, the market, the technical-object reading as a Machine, and the access/consumable/power-source reading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/telecom/optical-transceiver.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/telecom/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/good/telecom/transceiver.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "refactor",
+    "summary": "Move the good note from the social good shelf to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/apparel-production.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the upstream Textile Production."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/meat.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the goods link to the technica production goods shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/machining-system.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "feat",
+    "summary": "New technical-element note: the machining system as a Production Technical System - the removal stations (turning, milling, drilling, boring, grinding, broaching, gear cutting, sawing), the non-conventional stations (EDM, ECM, laser, waterjet, ultrasonic), tooling, workholding, drive axes, the NC interface, in-process metrology, the material/part constraints, the conceptual evaluation, and the QA on why different materials and alloys select different machining systems."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/product-lifecycle.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Cross-link the Technical Product Cycle as the cross-generation reading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/technical-abiogenic-material.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/technical-biogenic-material.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/technical-material.md",
+  "logs": [
+   {
+    "date": "2026-11-28",
+    "kind": "docs",
+    "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/textile-industry.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Retarget the Product Space link to the epistemic representation shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/textile-production.md",
+  "logs": [
+   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the downstream Apparel Production."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/roberto-torretti.md",
+  "logs": [
+   {
+    "date": "2026-11-30",
+    "kind": "content",
+    "summary": "Fill the Roberto Torretti persona note: the Chilean and Puerto Rican career, the Kant book and the limits-of-knowledge position, the geometry and relativity reference works, the structuralist account of theories and pragmatic realism, The Philosophy of Physics and El Paraíso de Cantor, the editorial and translation work, and an assessment; references use the SEP curriculum vitae and the Cassini obituary."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/keun-lee.md",
+  "logs": [
+   {
+    "date": "2026-11-30",
+    "kind": "feat",
+    "summary": "Add the Keun Lee persona note: the Seoul National University and Chung-Ang economist of catch-up, the Lee–Malerba catch-up cycle, short-cycle and long-cycle strategies, leapfrogging, detours and the middle-income trap, with the AfricaLics 7th PhD Academy keynote in the references."
    }
   ]
  }

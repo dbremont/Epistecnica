@@ -25,6 +25,8 @@ tags: [note, social, unfinished]
 | Element | Type | Description | Context |
 | --- | --- | --- | --- |
 |  |  |  |  |
+| Industrial Policy | Guidance | The instruments through which the state supports the production structure; see the Production Facet. | production policy |
+| Science and Technology Policy | Guidance | The instruments through which the state supports research and innovation; see the Technical Facet. | technical policy |
 
 ## Production Facet
 
@@ -85,16 +87,6 @@ tags: [note, social, unfinished]
 ## Human Training Facet
 
 > **How does the collective form the capacities of its members?**
-
-> The profile records no elements for this dimension yet; the table is left empty as a finding.
-
-| Element | Type | Description |
-| --- | --- | --- |
-|  |  |  |
-
-## Productive Facet
-
-> **Through which policies and organizations does the collective raise productivity?**
 
 > The profile records no elements for this dimension yet; the table is left empty as a finding.
 
@@ -187,7 +179,7 @@ tags: [note, social, unfinished]
 | Strategic technologies require coordinated national effort | **Mission-oriented S&T programs / megaprojects** | **Qian Xuesen, Nie Rongzhen**; later **Xu Guanhua, Liu Yanhua** |
 | Need to move from technology acquisition to technological sovereignty | **Indigenous innovation + strategic technological capability** | **Xu Guanhua, Wang Daheng, Liu Yanhua**, 2000s S&T-policy community |
 
-> Dictatorships are bad. https://en.wikipedia.org/wiki/Disappearance_of_Peng_Shuai.
+Dictatorships are bad. https://en.wikipedia.org/wiki/Disappearance_of_Peng_Shuai.
 
 China has become the leading producer for many foreign delicacies like Caviar, Black truffles, matcha, foie gras, eel & Wagyu beef.
 Due to its vast geography & varying climates + China's industrial+tech, many products found ideal growing environment in different parts of China.

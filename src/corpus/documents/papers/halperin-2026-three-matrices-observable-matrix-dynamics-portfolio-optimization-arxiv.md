@@ -46,4 +46,4 @@ That state replaces the two objects Markowitz mean-variance optimisation is buil
 - [Finance Toolkit](/view.html?p=notes/technica/business/toolkit/finance/readme.md) — the firm-side practice
 - [Quantitative Trading](/view.html?p=notes/technica/business/toolkit/trading/quantitative-trading-qt.md) — the practice the backtest belongs to
 - [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md) — the instrument the portfolio holds
-- [Financial](/view.html?p=notes/miscellanea/discipline/financial.md) — the discipline
+- [Financial](/view.html?p=notes/miscellanea/discipline/economy/financial.md) — the discipline

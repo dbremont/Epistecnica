@@ -71,6 +71,7 @@ Technical Element (parent)
 | --- | --- | --- |
 | `<<Technical Element>> (-> <Relationship Type>)  <<Technical Element>>` |Abstract form - that represents any link between two  technical element nodes. | |
 | `Technical Element (→ Kind) Technical Element Set` | A collection of technical elements. | Classification; Composite |
+| `Technical Element (→ Kind) Technical Domain` | A technical domain: the locus or module of technique — a bounded aggregate of technical elements (objects, techniques, practices, standards, constraints, institutions) organized around one technical field, such as battery technology, food production technology, hydraulics or nuclear technology. It is the field a practice works in; its operative model is a separate `Technical Domain Reality Model`. | Classification; Composite |
 | `Technical Element (→ Kind) Production Technical System` | Organized set of production technical objects whose interaction realizes a technical capability. It is composite: a system may contain further systems and whole `Technical Element Set`s (practices, tooling sets) besides its objects. | Classification; Composite |
 | `Technical Element (→ Kind) Technical Problem` | Discrepancy between a current or projected state and a desired technical state that calls for intervention. | Classification; Context |
 | `Technical Element (→ Kind) Technical Purpose` | Intended ultimate effect or value of the technical endeavor. | Classification; Context |
@@ -175,7 +176,7 @@ Technical Element (parent)
 - **Well-Form Instance Tree Path Rule:** - **Well-Formed Instance Tree:** Include sufficient intermediate type and instance nodes to expose relevant structural relationships. Each row must extend an existing path by one licensed, labelled link, preserve branch order, and resolve to an instance at every leaf. Any row may serve as a recursive root.
 - **Naming Guidelines**:
   * **Instance Naming:** Name every instance node in Title Case (capitalize the first letter of each word).
-  * **Composite Instance Naming:** Name an ensemble — a set, a practice, or a sub-domain collection — with the suffix `Set` (`Technical Element Set`, `Drug Discovery Set`); a named system keeps its own name (`CRM System`, `WildFly`).
+  * **Composite Instance Naming:** Name an ensemble — a set, a practice, or a sub-domain collection — with the suffix `Set` (`Technical Element Set`, `Drug Discovery Set`); a named system keeps its own name (`CRM System`, `WildFly`). A domain is the exception: an aggregate organized around one technical field is named `… Technical Domain`, never `… Domain Set`.
 - **Description:** Provide a description or definition of the technical element represented by the leaf node of the path.
 
 | Instance Tree Path | Description |
@@ -272,6 +273,20 @@ Technical Element (parent)
 > A **Technical Domain Reality Model** fills the ontological gap between **reality itself** and the **technical practice that operates upon it**. It represents the **bounded, operative model of the relevant domain reality**—its entities, structures, processes, states, resources, interfaces, paths, and constraints—needed to make technical operations intelligible and executable.
 
 > A `Technical Domain Reality Model` is needed because technical activity requires a bounded model of the part of reality it acts upon. It provides the domain-specific reality structure against which technical elements are defined, coordinated, executed, constrained, and evaluated.
+
+### What makes a technical element a technical domain?
+
+> A **technical domain** is a **locus or module of technique**: the bounded aggregate of technical elements — objects, techniques, practices, standards, constraints, institutions — organised around one technical field, such as battery technology, food production technology, hydraulics or nuclear technology. It is where a family of techniques is situated and aggregated, not an arbitrary collection and not the model of the field.
+
+> A technical element is a technical domain only when all the following conditions hold:
+>
+> 1. **Locus of technique.** It is the place a family of techniques is situated and organised — the field a practice enters — not a single technique, object or practice.
+> 2. **Aggregate.** It collects technical elements of mixed types around that field; it is composite by construction, and it may contain whole `Technical Element Set`s, systems and practices.
+> 3. **One technical field.** Membership is decided by the field — battery technology, food production, hydraulics, nuclear — with a stated test of what belongs and what does not.
+> 4. **Not a set.** A `Technical Element Set` is any coherent ensemble; a technical domain is an aggregate *indexed by a technical field*, and it is named `… Technical Domain`, never `… Domain Set`.
+> 5. **Not a discipline.** The science of the field (battery science, hydraulics, food science) is epistemic; the domain is the technical aggregate.
+> 6. **Not an industry.** The firms, markets and regulators are social; the domain is the technical field they operate in.
+> 7. **Not the model.** The bounded tuple of entities, structures, processes, states, interfaces and constraints is the `Technical Domain Reality Model`; the domain is the field that model describes.
 
 ### Is the genesis of a technical element its whole story?
 
