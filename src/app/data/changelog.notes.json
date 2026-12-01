@@ -100348,7 +100348,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link permanent and expected income to Economic Expectation and add it to the consumption corpus list."
+    "summary": "Link permanent and expected income to Economic Expectation and add it to the consumption corpus list.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -100381,7 +100383,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add Economic Expectation to the demand references for the expectations term."
+    "summary": "Add Economic Expectation to the demand references for the expectations term.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -100693,7 +100697,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link expected returns and animal spirits to Economic Expectation and add it to the investment corpus list."
+    "summary": "Link expected returns and animal spirits to Economic Expectation and add it to the investment corpus list.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -100724,7 +100730,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add Economic Expectation to the saving corpus list for expected future income and precautionary saving."
+    "summary": "Add Economic Expectation to the saving corpus list for expected future income and precautionary saving.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -101267,7 +101275,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link Expectation Anchoring to Economic Expectation and add the reference."
+    "summary": "Link Expectation Anchoring to Economic Expectation and add the reference.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -101327,7 +101337,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link the expectations-augmented Phillips curve and rational expectations to Economic Expectation; add the reference."
+    "summary": "Link the expectations-augmented Phillips curve and rational expectations to Economic Expectation; add the reference.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -102859,7 +102871,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Drop the dangling Trade Tags reference; the target note no longer exists."
+    "summary": "Drop the dangling Trade Tags reference; the target note no longer exists.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -105815,7 +105829,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add an Output section with GDP, list National Output as the concept the measure belongs to, and drop the dangling Trade Tags pointer."
+    "summary": "Add an Output section with GDP, list National Output as the concept the measure belongs to, and drop the dangling Trade Tags pointer.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -105831,7 +105847,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link the GDP denominator to the new measure note."
+    "summary": "Link the GDP denominator to the new measure note.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -105876,7 +105894,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Retarget income to the finance shelf and remove the flows (demand, investment, income) from the state-shelf description."
+    "summary": "Retarget income to the finance shelf and remove the flows (demand, investment, income) from the state-shelf description.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -163101,7 +163121,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Split the National Output entry into the concept and the GDP measure, linking the new indicator note."
+    "summary": "Split the National Output entry into the concept and the GDP measure, linking the new indicator note.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -164043,7 +164065,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Link the Phillips curve and animal spirits to Economic Expectation; add it to See also."
+    "summary": "Link the Phillips curve and animal spirits to Economic Expectation; add it to See also.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  },
@@ -164554,7 +164578,8 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Trim the measure detail (the gross/net/domestic/national table, the boundary and the SNA measurement list) into the new GDP indicator note; keep the flow concept, the identity, potential output and the output gap, and replace the uses section with a concept-level why-it-matters."
+    "summary": "Trim the measure detail (the gross/net/domestic/national table, the boundary and the SNA measurement list) into the new GDP indicator note; keep the flow concept, the identity, potential output and the output gap, and replace the uses section with a concept-level why-it-matters.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164569,7 +164594,8 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Retarget the measure-decision link to GDP and list GDP beside national output."
+    "summary": "Retarget the measure-decision link to GDP and list GDP beside national output.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164589,7 +164615,8 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add Economic Expectation as the forward-looking determinant beside the loop and reference it."
+    "summary": "Add Economic Expectation as the forward-looking determinant beside the loop and reference it.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164609,7 +164636,8 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add Economic Expectation to the income corpus list for expected future income and the permanent-income reading."
+    "summary": "Add Economic Expectation to the income corpus list for expected future income and the permanent-income reading.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164619,7 +164647,8 @@
    {
     "date": "2026-12-01",
     "kind": "create",
-    "summary": "New indicator-shelf note on GDP as a measure of national output: the three equivalent constructions, the GDP/GNI/NDP/NNI family, nominal versus real and the deflator, the production boundary and imputations, SNA construction and revisions, and the uses and welfare critique."
+    "summary": "New indicator-shelf note on GDP as a measure of national output: the three equivalent constructions, the GDP/GNI/NDP/NNI family, nominal versus real and the deflator, the production boundary and imputations, SNA construction and revisions, and the uses and welfare critique.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164629,7 +164658,8 @@
    {
     "date": "2026-12-01",
     "kind": "create",
-    "summary": "New synontic note on economic expectation: the economic intentional object; the distinction from social expectation; types; adaptive, rational, bounded, behavioural, heterogeneous and higher-order formation; survey and market measurement; transmission through consumption, saving, investment, pricing, asset prices and policy; reflexivity and limits."
+    "summary": "New synontic note on economic expectation: the economic intentional object; the distinction from social expectation; types; adaptive, rational, bounded, behavioural, heterogeneous and higher-order formation; survey and market measurement; transmission through consumption, saving, investment, pricing, asset prices and policy; reflexivity and limits.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  },
@@ -164639,7 +164669,9 @@
    {
     "date": "2026-12-01",
     "kind": "update",
-    "summary": "Add the economic reading pointer to the new Economic Expectation note, which carries formation, measurement and transmission rather than repeating the general ontology."
+    "summary": "Add the economic reading pointer to the new Economic Expectation note, which carries formation, measurement and transmission rather than repeating the general ontology.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
+    "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
  }

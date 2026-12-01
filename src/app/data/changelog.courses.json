@@ -774,7 +774,8 @@
    {
     "date": "2026-12-01",
     "kind": "feat",
-    "summary": "Course added from the public 10-411.com syllabus (CMU Spring 2027, George Hotz): a build-your-own ML compiler from UOps and rewrites through loads, loops, movement ops, autodiff, GPU kernels, sharding, formal verification and LLM-based optimization; the grading, policies and weekly schedule are summarised, with links to the technical syllabus and the week-1 assignment."
+    "summary": "Course added from the public 10-411.com syllabus (CMU Spring 2027, George Hotz): a build-your-own ML compiler from UOps and rewrites through loads, loops, movement ops, autodiff, GPU kernels, sharding, formal verification and LLM-based optimization; the grading, policies and weekly schedule are summarised, with links to the technical syllabus and the week-1 assignment.",
+    "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
    }
   ]
  }
