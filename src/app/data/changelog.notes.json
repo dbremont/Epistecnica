@@ -100339,6 +100339,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/consumption/consumption.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Expand the consumption stub into the macro note: the circular flow and multiplier, the consumption-function theories, determinants, composition, the cycle and welfare, and measurement."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link permanent and expected income to Economic Expectation and add it to the consumption corpus list."
    }
   ]
  },
@@ -100367,6 +100377,11 @@
     "summary": "Link the supply-and-demand attribution to the *Inquiry*.",
     "commit": "535dff105a9e0133cf560373be8b57f133aefe8e",
     "before": "36cd06680cc13b751057805caadaa3ceb90b5ea7"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add Economic Expectation to the demand references for the expectations term."
    }
   ]
  },
@@ -100669,6 +100684,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/activity/economic/interaction/investment.md. Move into economic/activity/ as part of flattening the activity/ layer and consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Expand the stub into the macro investment note: the real versus financial reading, capital formation types, investment and saving, determinants (accelerator, q, finance), the cycle, growth, evaluation and measurement; the state-investment reading stays in the finance domain."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link expected returns and animal spirits to Economic Expectation and add it to the investment corpus list."
    }
   ]
  },
@@ -100690,6 +100715,16 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/saving.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Expand the saving note from the saving-rate quote into the full flow: the flow/stock identities, who saves, motives and determinants, composition, the saving-investment identity and its causal readings, development finance, and measurement."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add Economic Expectation to the saving corpus list for expected future income and precautionary saving."
    }
   ]
  },
@@ -101228,6 +101263,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/phenomena/economic-phenomena.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link Expectation Anchoring to Economic Expectation and add the reference."
    }
   ]
  },
@@ -101283,6 +101323,11 @@
     "summary": "Retarget the Labor link to the labor-domain factor note.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link the expectations-augmented Phillips curve and rational expectations to Economic Expectation; add the reference."
    }
   ]
  },
@@ -102810,6 +102855,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Link the Prebisch–Singer thesis to the Raúl Prebisch and Hans Singer notes."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Drop the dangling Trade Tags reference; the target note no longer exists."
    }
   ]
  },
@@ -105761,6 +105811,11 @@
     "kind": "feat",
     "summary": "Add the indicator shelf entry point, grouping the price/confidence, labour and trade indicators.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add an Output section with GDP, list National Output as the concept the measure belongs to, and drop the dangling Trade Tags pointer."
    }
   ]
  },
@@ -105772,6 +105827,11 @@
     "kind": "feat",
     "summary": "Add the trade-openness indicator note: exports plus imports over GDP, and why the ratio is not a welfare measure.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link the GDP denominator to the new measure note."
    }
   ]
  },
@@ -105812,6 +105872,11 @@
     "summary": "Add Income to the observation shelf members beside Wealth, the period flow paired with the stock reading.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Retarget income to the finance shelf and remove the flows (demand, investment, income) from the state-shelf description."
    }
   ]
  },
@@ -163027,6 +163092,16 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/macroeconomia.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link the corpus macro concept notes (national output, growth, consumption, saving, investment, the cycle, inflation, productivity) from the discipline note."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Split the National Output entry into the concept and the GDP measure, linking the new indicator note."
    }
   ]
  },
@@ -163959,6 +164034,16 @@
     "kind": "content",
     "summary": "New note on the production resource: what a resource is, its types (human, machinery, land, materials, energy, knowledge, organization), utilization and underutilization, distribution and the wage share, human employment, nominal and real wages, resource prices, and the economic cycle and recession read as a utilization cycle.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Retarget the income link to the finance shelf after the note moved."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Link the Phillips curve and animal spirits to Economic Expectation; add it to See also."
    }
   ]
  },
@@ -164455,6 +164540,106 @@
     "kind": "feat",
     "summary": "Add the Keun Lee persona note: the Seoul National University and Chung-Ang economist of catch-up, the Lee–Malerba catch-up cycle, short-cycle and long-cycle strategies, leapfrogging, detours and the middle-income trap, with the AfricaLics 7th PhD Academy keynote in the references.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/finance/national-output.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "create",
+    "summary": "New note on national output: the production, income and expenditure faces of GDP, the gross/net and domestic/national distinctions, the production boundary and imputations, measurement (SNA, deflator, PPP), potential output and the output gap, and the uses and abuses of GDP."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Trim the measure detail (the gross/net/domestic/national table, the boundary and the SNA measurement list) into the new GDP indicator note; keep the flow concept, the identity, potential output and the output gap, and replace the uses section with a concept-level why-it-matters."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/phenomena/economic-growth.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "create",
+    "summary": "New note on economic growth: the growth rate and compounding, growth accounting and TFP, the theory space from classical to ecological, Kaldor's stylized facts, convergence and the traps, distribution and environment, and the policy menu."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Retarget the measure-decision link to GDP and list GDP beside national output."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "create",
+    "summary": "Add the finance shelf entry point: the circular-flow loop, the six flow notes, the boundaries against the coordinator, public-finance and observation shelves, and the shelf's question."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Name GDP as the measure of the output row, narrow the row question to the concept, and add GDP to the references."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add Economic Expectation as the forward-looking determinant beside the loop and reference it."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/finance/income.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "move",
+    "summary": "Move from social/observation/state/income.md to the dynamic finance shelf, where the flow-property reading sits beside saving and investment; the observation pointers are retargeted."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Retarget the closing shelf paragraph and add national output, saving, consumption and investment to the corpus list."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add Economic Expectation to the income corpus list for expected future income and the permanent-income reading."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/gross-domestic-product.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "create",
+    "summary": "New indicator-shelf note on GDP as a measure of national output: the three equivalent constructions, the GDP/GNI/NDP/NNI family, nominal versus real and the deflator, the production boundary and imputations, SNA construction and revisions, and the uses and welfare critique."
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/economic-expectation.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "create",
+    "summary": "New synontic note on economic expectation: the economic intentional object; the distinction from social expectation; types; adaptive, rational, bounded, behavioural, heterogeneous and higher-order formation; survey and market measurement; transmission through consumption, saving, investment, pricing, asset prices and policy; reflexivity and limits."
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/expectation.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "update",
+    "summary": "Add the economic reading pointer to the new Economic Expectation note, which carries formation, measurement and transmission rather than repeating the general ontology."
    }
   ]
  }

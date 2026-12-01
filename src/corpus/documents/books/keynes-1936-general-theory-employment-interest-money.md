@@ -110,7 +110,40 @@ In a given state of technique, resources and cost - the employment of a given vo
 
 ### The Choice of Units
 
+Some perplextities that affected the author:
+
+1. The choice of units of quantity appropiate to the problems of econoimc system as a whole.
+2. The part played in expectations in economic analysis.
+3. The definition of income.
+
+Units of Measurments:
+
+- National Divident.
+- Heteoreogenous.
+- ...
+
 ### Expectation as Determining Output and Employment
+
+> All production is for the purpose of ultimately satisfying a consumer.
+
+> The enterprenur needs to form expectations - about consumers.
+
+> How to verify this?
+
+> What really determines used of the resources? Can this even be known? Is this dynamic? Can we even find the factors?
+
+Types of expectations of a producer or investor:
+
+1. Price expectations.
+2. Income (revenue) expectations; bases on for its capital equipment.
+
+> The employment of resources including labor, will depend on this expectations.
+
+> When the change on expectations get's reflected on the resources employee in production? Manifestation Latency, Manifestation Lag.
+
+> The level of resuorces employee will depend on the integral of past expectations.
+
+> How expectations gets form and changed?
 
 ### The Definition of Income, Saving and Investment
 
@@ -332,5 +365,6 @@ In a given state of technique, resources and cost - the employment of a given vo
 - | Arthur Cecil Pigou | *The Theory of Unemployment* (1933) | Labour-market equilibrium, wages, and unemployment. |
 - Marshall Pure Thoery of Domestic Value
 - https://www.postkeynesian.net/pages/lectures/
-- 
+- Quantification
+- notes/social/synontic/expectation.md
 

@@ -175,7 +175,12 @@ Income is conventionally denoted by $Y$ in economics. John Hicks used $I$ for in
 
 ## Income in the corpus
 
+- [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md) — the aggregate flow income is a share of, and the production/expenditure faces of the same identity.
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the stock counterpart; income is the flow that feeds it.
+- [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — income not consumed, and the flow that accumulates wealth.
+- [Consumption](/view.html?p=notes/social/dynamic/consumption/consumption.md) — the use of income that saving is defined against.
+- [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — expected future income and the permanent-income reading of the flow.
+- [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the capital formation that saving finances.
 - [Poverty](/view.html?p=notes/social/observation/state/poverty.md) — income-based poverty lines and the headcount, gap, and severity measures.
 - [Economic Rent](/view.html?p=notes/social/observation/state/rent.md) — a factor income and a surplus beyond the supply price of a factor.
 - [Labor](/view.html?p=notes/social/collective/governance/domain/labor/labor.md) — wages as the factor income of labor.
@@ -184,7 +189,7 @@ Income is conventionally denoted by $Y$ in economics. John Hicks used $I$ for in
 - [Market](/view.html?p=notes/social/coordinator/market/market.md), [Price](/view.html?p=notes/social/coordinator/price/price.md), and [Value](/view.html?p=notes/social/synontic/value.md) — the coordination and valuation context in which money income is formed.
 - [Production Resource](/view.html?p=notes/social/dynamic/production/production-resource.md) — the distributional stocks and flows through which income is generated and claimed.
 
-The observation shelf files income because income is observed as a condition of actors and economies. Its conceptual centre, however, is the flow-property reading: income is a magnitude per period, not a thing, and its distribution is a relation among actors and factors.
+The [finance shelf](/view.html?p=notes/social/dynamic/finance/readme.md) files income because its subject is the flow, not the condition the flow produces. Its conceptual centre is the flow-property reading: income is a magnitude per period, not a thing, and its distribution is a relation among actors and factors. The stock reading lives beside it in [Wealth](/view.html?p=notes/social/observation/state/wealth.md); the aggregate reading in [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md).
 
 ## References
 

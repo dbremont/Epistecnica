@@ -4,9 +4,13 @@ tags: [note, social, observation, indicator]
 
 # Indicators
 
-> This is the entry point to the indicator shelf: the measured series through which the state of an economy is observed — prices, confidence, labour and trade.
+> This is the entry point to the indicator shelf: the measured series through which the state of an economy is observed — prices, confidence, labour, trade and output.
 
 > An indicator is not the phenomenon itself. It is a constructed measure: a survey, a basket, a ratio, a balance. Read each entry for what it counts, how it is built, and where it stops being informative.
+
+## Output
+
+- [Gross Domestic Product (GDP)](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md) — the market-value measure of final output produced within a country's borders, and what it leaves out.
 
 ## Prices and confidence
 
@@ -29,7 +33,7 @@ tags: [note, social, observation, indicator]
 ## Neighbours
 
 - [Observation](/view.html?p=notes/social/observation/readme.md) — the shelf of observed states and conditions.
-- [Trade Tags](/view.html?p=notes/social/observation/state/trade-tags.md) — the trade indicator list these entries were drawn from.
+- [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md) — the flow GDP measures, filed on the finance shelf as a concept.
 - [Demand](/view.html?p=notes/social/dynamic/consumption/demand.md) — the behaviour consumer confidence is read as a signal of.
 
 ## References

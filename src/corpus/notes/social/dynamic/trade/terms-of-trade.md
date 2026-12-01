@@ -36,5 +36,4 @@ tags: [note, social, trade, terms-of-trade, economic]
 - Deardorff, Alan V. “What Do We (And Others) Mean by ‘The Terms of Trade’?” Research Seminar in International Economics, University of Michigan at Ann Arbor, Discussion Paper No. 651, 2016.
 - [Terms of trade](https://en.wikipedia.org/wiki/Terms_of_trade)
 - [WTO — Trade statistics](https://www.wto.org/english/res_e/statis_e/statis_e.htm)
-- [Trade Tags](/view.html?p=notes/social/observation/state/trade-tags.md) — the indicator list this note was drawn from
 - [Trade as % of GDP](/view.html?p=notes/social/observation/indicator/trade-as-percent-of-gdp.md) · [Trade Balance](/view.html?p=notes/social/observation/indicator/trade-balance.md)

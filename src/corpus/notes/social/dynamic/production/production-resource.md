@@ -116,7 +116,7 @@ The **nominal wage** $W$ is what the contract pays; the **real wage** $w = W/P$ 
 - **Wage setting** happens through bargaining, administered pay scales, minimum wages and the threat of exit. **Efficiency wages** explain why firms may pay above the market rate: turnover, morale and productivity respond to the wage.
 - **Productivity and the wage share.** Real wages can rise with productivity and the wage share still fall, if prices or the markup rise faster. The comparison that matters for distribution is compensation per hour against output per hour, not the nominal wage against inflation alone.
 - **Real-wage resistance.** Workers defend the real wage, so a price shock produces a wage demand, which produces a price response — the **wage-price spiral**. It is a distributional conflict conducted through the price level, not a single causal chain.
-- **The Phillips curve.** Inflation and unemployment appeared to trade off in the 1960s; the expectations-augmented version (Friedman, Phelps) made the trade-off temporary, and the stagflation of the 1970s broke the simple version. The curve survives as a relation between inflation, expectations and slack, not as a stable menu.
+- **The Phillips curve.** Inflation and unemployment appeared to trade off in the 1960s; the expectations-augmented version (Friedman, Phelps) made the trade-off temporary, and the stagflation of the 1970s broke the simple version. The curve survives as a relation between inflation, [expectations](/view.html?p=notes/social/synontic/economic-expectation.md) and slack, not as a stable menu.
 
 ## Prices
 
@@ -137,7 +137,7 @@ Read from the resource side, the cycle is a **utilization cycle**:
 - **Contraction.** Demand falls, capacity is idled, hours are cut before headcount, and unemployment rises with a lag. The fall is amplified by credit contraction, inventory liquidation and postponed investment.
 - **Trough and recovery.** Idle resources are cheap, investment gradually resumes, and hiring follows output.
 
-The drivers are multiple and not reducible to one: the **investment accelerator** (investment responds to the change in output, and amplifies it), the **financial cycle** (credit and asset prices reinforce the real cycle), **inventory cycles**, **expectations and animal spirits**, and **exogenous shocks** (energy, war, pandemic, policy). The **resource cycle** — commodity prices and the investment waves they trigger — is a cycle within the cycle for resource-exporting economies.
+The drivers are multiple and not reducible to one: the **investment accelerator** (investment responds to the change in output, and amplifies it), the **financial cycle** (credit and asset prices reinforce the real cycle), **inventory cycles**, **[expectations and animal spirits](/view.html?p=notes/social/synontic/economic-expectation.md)**, and **exogenous shocks** (energy, war, pandemic, policy). The **resource cycle** — commodity prices and the investment waves they trigger — is a cycle within the cycle for resource-exporting economies.
 
 The policy response is demand management: fiscal spending and transfers, monetary easing, and automatic stabilisers that expand in the downturn without a decision. Its limits are the liquidity trap, the zero bound, the lag, and the fact that demand policy can shorten a recession without repairing the structural mismatch underneath it.
 
@@ -157,6 +157,7 @@ The policy response is demand management: fiscal spending and transfers, monetar
 - [Labor](/view.html?p=notes/social/collective/governance/domain/labor/labor.md) — the labour resource
 - [Labor Market](/view.html?p=notes/social/collective/governance/domain/labor/labor-market.md) — where labour is priced and allocated
 - [Economic Cycle](/view.html?p=notes/social/dynamic/phenomena/cycle.md) — the cycle as a phenomenon
+- [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — the forward-looking beliefs behind the Phillips curve and animal spirits
 - [Recession](/view.html?p=notes/social/dynamic/crisis/recession.md) — the contraction phase
 - [Price](/view.html?p=notes/social/coordinator/price/price.md) — the price form
 - [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level in motion
@@ -165,7 +166,7 @@ The policy response is demand management: fiscal spending and transfers, monetar
 - [Productivity](/view.html?p=notes/social/observation/state/productivity.md) — output per unit of resource
 - [Scarcity](/view.html?p=notes/social/observation/state/scarcity.md) — the condition that makes resources economic
 - [Rent](/view.html?p=notes/social/observation/state/rent.md) — the return to scarce resources
-- [Income](/view.html?p=notes/social/observation/state/income.md) · [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the distributional stocks and flows
+- [Income](/view.html?p=notes/social/dynamic/finance/income.md) · [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the distributional stocks and flows
 - [Keynesian Theory](/view.html?p=notes/epistemica/meta/theory/keynesian.md) — effective demand and underemployment equilibrium
 - [Great Depression](/view.html?p=notes/social/dynamic/crisis/great-depression.md) — the case where underutilization became systemic
 

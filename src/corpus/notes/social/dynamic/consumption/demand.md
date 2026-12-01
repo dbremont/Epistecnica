@@ -245,6 +245,7 @@ Several consumer demand models are used in economics and marketing to analyze an
 ## References
 
 - [Aggregate demand](https://en.wikipedia.org/wiki/Aggregate_demand)
+- [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — the expectations term in demand.
 - [Elasticity](../../../../property/elasticity.md)
 - [Demand](https://en.wikipedia.org/wiki/Demand)
 - [Demand Curve](https://en.wikipedia.org/wiki/Demand_curve)

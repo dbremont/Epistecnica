@@ -46,6 +46,27 @@ where:
 * “satisfies $e$” means the behavior conforms to the normative and anticipatory conditions encoded in $e$;
 * $m$ defines the degree and structure of **mutual recognition** (e.g. first-order vs. recursive expectations).
 
+## Which is the type of Social Expectation?
+
+| Type | Description | Social Facet |
+|---|---|---|
+| Consumer Expectations | Expectations about consumers' future preferences, needs, and purchasing behavior. | Consumption |
+| Producer Expectations | Expectations about future production conditions, costs, and output. | Production |
+| Entrepreneurial Expectations | Expectations about future revenues, profitability, market conditions, and business opportunities. | Entrepreneurship |
+| Employment Expectations | Expectations about future labor demand, job availability, and employment conditions. | Labor |
+| Investment Expectations | Expectations about future returns, asset values, and investment opportunities. | Capital Formation |
+| Price Expectations | Expectations about future prices of goods, services, wages, and productive resources. | Market Exchange |
+| Income Expectations | Expectations about future earnings, wages, profits, and household income. | Distribution |
+| Financial Expectations | Expectations about interest rates, credit availability, liquidity, and financial conditions. | Finance |
+| Technological Expectations | Expectations about technological developments and their effects on productive capabilities. | Technology |
+| Institutional Expectations | Expectations about future regulations, policies, institutional arrangements, and their stability. | Governance |
+| Demographic Expectations | Expectations about population growth, migration, household formation, and demographic composition. | Population |
+| Political Expectations | Expectations about future political decisions, government actions, and political stability. | Politics |
+| Social Behavior Expectations | Expectations about how individuals and groups will behave in particular social circumstances. | Social Interaction |
+| Collective Expectations | Shared anticipations about future social, economic, or political conditions. | Collective Behavior |
+
+The economic reading of these types — how economic expectations are formed, measured, and transmitted through consumption, investment, pricing, and policy — is worked in [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md). This note keeps the general ontology; that note carries the economic object.
+
 ## Limits
 
 * **Opacity of cognition:** Agents never have full access to others’ mental models; expectations are inferred, not observed.

@@ -49,7 +49,7 @@ tags: [note, social]
 |                               | Crowding Out                 | Public borrowing displaces private investment                                   | Affects interest rates and capital allocation                  |
 |                               | Wagner’s Law                 | Public spending rises faster than income as societies grow                      | Explains long-term growth in government size                   |
 |                               | Fiscal Fatigue               | Political or social exhaustion from prolonged austerity                         | Limits sustainability of adjustment programs                   |
-|                               | Expectation Anchoring        | Central banks’ credibility stabilizes inflation expectations                    | Key to inflation control                                       |
+|                               | [Expectation Anchoring](/view.html?p=notes/social/synontic/economic-expectation.md) | Central banks’ credibility stabilizes inflation expectations                    | Key to inflation control                                       |
 | **Development Dynamics**      | Baumol Effect (Cost Disease) | Service sector wages rise without productivity gains                            | Explains rising costs in public services                       |
 |                               | Structural Transformation    | Labor and capital shift from low- to high-productivity sectors                  | Core of development process                                    |
 |                               | Lewis Turning Point          | Surplus labor in agriculture is absorbed into industry, raising wages           | Signals structural shift and wage pressure                     |
@@ -92,3 +92,4 @@ tags: [note, social]
 ## References
 
 - [Economics](https://en.wikipedia.org/wiki/Economics)
+- [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — the formation and measurement of the expectations that anchoring stabilises.

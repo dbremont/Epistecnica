@@ -163,6 +163,18 @@ Several fundamental principles and policy tools characterize the Keynesian frame
 * **Income distribution:** Focuses on how income distribution affects aggregate demand and economic stability.
 * **Rejection of equilibrium:** Markets may not clear automatically; economies can be in persistent disequilibrium.
 
+## Concept notes in the corpus
+
+- [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md) — the aggregate flow this discipline studies.
+- [Gross Domestic Product (GDP)](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md) — the standard measure of that flow, and what it leaves out.
+- [Economic Growth](/view.html?p=notes/social/dynamic/phenomena/economic-growth.md) — the long-run path, growth accounting and the theory space.
+- [Consumption](/view.html?p=notes/social/dynamic/consumption/consumption.md) — the largest component of demand and the consumption-function theories.
+- [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — the flow that finances investment, and the saving–investment identity.
+- [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — capital formation, the accelerator and the cost of capital.
+- [Economic Cycle](/view.html?p=notes/social/dynamic/phenomena/cycle.md) — the fluctuation around the growth path.
+- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level and the competing inflation models.
+- [Productivity](/view.html?p=notes/social/observation/state/productivity.md) — output per unit of input, the source of sustained growth.
+
 ## References
 
 - [Macroeconomics](https://en.wikipedia.org/wiki/Macroeconomics)

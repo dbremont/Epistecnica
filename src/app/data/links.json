@@ -497,6 +497,48 @@
    "to": "epistemica/representation/production/",
    "label": "Production Representations",
    "kind": "related"
+  },
+  {
+   "from": "social/dynamic/finance/",
+   "to": "social/observation/state/wealth.md",
+   "label": "Wealth",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/finance/",
+   "to": "social/dynamic/phenomena/economic-growth.md",
+   "label": "Economic Growth",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/finance/",
+   "to": "social/coordinator/money.md",
+   "label": "Money",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/finance/",
+   "to": "social/collective/governance/domain/finance/",
+   "label": "Public Finance",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/consumption/",
+   "to": "social/dynamic/finance/",
+   "label": "Finance",
+   "kind": "related"
+  },
+  {
+   "from": "social/dynamic/finance/",
+   "to": "social/observation/indicator/gross-domestic-product.md",
+   "label": "GDP (Measure)",
+   "kind": "related"
+  },
+  {
+   "from": "social/observation/indicator/",
+   "to": "social/dynamic/finance/national-output.md",
+   "label": "National Output",
+   "kind": "related"
   }
  ]
 }

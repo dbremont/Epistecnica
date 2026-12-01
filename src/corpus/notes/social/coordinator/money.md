@@ -12,9 +12,13 @@ tags: [note, social, social-element, money, synontic, coordinator]
 
 > Money is a **relational dynamic system** of tagged value units mediated by interacting agents, operating under regulatory constraints, maintained through stateful accounting, and embedded in a broader environment of norms, platforms, and institutions.
 
-> Money is a socially instituted, transferable, and universally, non ligaly binding accepted abstract claim—non-specific - on the output state of an economy (product and services) or on the futures ones.
+> **Money** is a socially instituted, transferable, and universally, non ligaly binding accepted abstract claim—non-specific - on the output state of an economy (product and services) or on the futures ones.
 
-> Money is fundamentally an **intertemporal coordinating medium** that links production, exchange, and claims across time, enabling the **continuous reproduction of an economy (products)**.
+> **Money** is fundamentally an **intertemporal coordinating medium** that links production, exchange, and claims across time, enabling the **continuous reproduction of an economy (products)**.
+
+> **Money** is a `abstract techne` for representing, quantifying, storing, and transferring socially recognized claims over resources, goods, services, productive capacities, and the future economic activity of others.
+
+> The instantiation of a money scheme is the concrete grounding and realization of its abstract monetary principles through a particular system of units, representations, instruments, material substrates, institutions, social conventions, and operational rules that make monetary claims recognizable, enforceable, and exchangeable within a given economic order.
 
 QA:
 
@@ -98,12 +102,22 @@ A Principle account:
 
 > This puts a limit - on the claims that can be made on the other economy.
 
-## See also
+### Which are the different types of money schemes?
 
-- [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — issuance, banking and the monetary order.
-- [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) — the price of money over time.
-- [International](/view.html?p=notes/social/coordinator/money/international.md) — money across monetary areas.
-- [ICC](/view.html?p=notes/social/coordinator/money/icc.md) — the international currency certificate.
+> How are the elements that constitute and enable claims over economic value instantiated, grounded, and operationalized in reality?
+
+| Money Scheme | Representation of Claims | Grounding (Creation Principle) | Issuance Mechanism | Validation | Settlement Mechanism |
+|---|---|---|---|---|---|
+| Commodity Money | Claims represented by valuable commodities | Commodity utility, scarcity, and social acceptance | Extraction, production, or circulation of commodities | Material properties, quality, and scarcity | Physical transfer |
+| Metallic Money | Claims represented by standardized metal units | Precious-metal content, scarcity, and standardized units of account | Mining, refining, and minting | Weight, purity, and standardization | Physical transfer |
+| Representative Money | Claims represented by redeemable certificates | A fiduciary relationship between the issuer and holders, backed by redeemable assets | Issuance against deposited assets | Issuer's obligations and redemption guarantees | Redemption or transfer |
+| Fiat Money | Claims denominated in a monetary unit | State monetary authority, legal institutions, and monetary conventions | Central-bank issuance | Monetary institutions and legal framework | Payment and clearing systems |
+| Bank Deposit Money | Claims represented by account balances | Banking relationships, debt obligations, and institutional trust | Bank lending and deposit creation | Banking institutions, accounting records, and regulation | Book-entry transfer |
+| Central Bank Reserves | Claims represented by reserve balances | Central-bank monetary authority and institutional liabilities | Central-bank operations | Central-bank accounting and authorization | Interbank settlement |
+| Cryptocurrency | Units represented through cryptographic protocols | Cryptographic rules, distributed consensus, and network participation | Protocol-defined issuance, mining, or staking rewards | Distributed consensus and cryptographic verification | On-chain transactions |
+| Stablecoin | Claims represented by tokens targeting a stable reference value | Pegging arrangement, collateral, reserves, or algorithmic stabilization | Issuance against reserves, collateral, or protocol rules | Reserve attestations, collateral verification, or protocol rules | Blockchain transfer and redemption |
+| Mutual Credit | Claims represented by reciprocal account balances | Reciprocal credit relationships and shared accounting conventions | Credit creation through exchange | Network rules and accounting records | Reciprocal balance adjustment |
+| Complementary Currency | Claims denominated in a locally or functionally defined monetary unit | Community agreement and ins
 
 ## References
 
@@ -121,3 +135,8 @@ A Principle account:
 - Naked Money.
 - [Digital Currency](https://en.wikipedia.org/wiki/Digital_currency)
 - [Keynes, J. M. (1930). A Treatise on Money. Macmillan.](https://www.notion.so/Keynes-J-M-1930-A-Treatise-on-Money-Macmillan-317598edb790802fa46dd287bea3619a?source=copy_link)
+- [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — issuance, banking and the monetary order.
+- [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) — the price of money over time.
+- [International](/view.html?p=notes/social/coordinator/money/international.md) — money across monetary areas.
+- [ICC](/view.html?p=notes/social/coordinator/money/icc.md) — the international currency certificate.
+

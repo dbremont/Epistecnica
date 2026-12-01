@@ -4,7 +4,7 @@ tags: [note, social, observation, indicator, economic, trade-openness]
 
 # Trade as % of GDP
 
-> **Trade as % of GDP** — trade openness — is the sum of exports and imports of goods and services divided by gross domestic product, expressed as a percentage.
+> **Trade as % of GDP** — trade openness — is the sum of exports and imports of goods and services divided by [gross domestic product](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md), expressed as a percentage.
 
 ## What it measures
 
@@ -13,7 +13,7 @@ tags: [note, social, observation, indicator, economic, trade-openness]
 ## Measurement
 
 - Numerator: exports plus imports of goods and services (gross flows), from the national accounts or the balance of payments.
-- Denominator: GDP at current prices.
+- Denominator: [GDP](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md) at current prices.
 - The ratio is sensitive to the price of tradables, the exchange rate and the size of the economy.
 
 ## Interpretation

@@ -20,5 +20,13 @@ src/qa/app/data/qa-index.json
 src/app/data/index-status.json
 src/app/data/index-build.lock
 
+# Stale generated output from the retired per-corpus subprojects and the
+# retired universal graph — never commit, never part of the current layout.
+src/note/
+src/course/
+src/document/
+src/app/graph/
+todo.md
+
 # OS / editor noise
 .DS_Store
