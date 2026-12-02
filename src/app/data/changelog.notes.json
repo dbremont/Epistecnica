@@ -1362,6 +1362,406 @@
   ]
  },
  {
+  "file_path": "epistemica/formal-system/axiom.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/backus-naur-form-bnf.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/catamorphism.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/category-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/church-turing-thesis-computationalism.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/classical-logic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/coinduction.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/computation.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/denotational-semantics.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/description.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/event-structure.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/f-coalgebra.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/fallacy.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/floyd-hoare-logic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/formal-language.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/functor.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/godels-incompleteness-theorems.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/herbrandization.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/hypercomputation.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/induction.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/kripke-semantics.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/logic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/metalogic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/modal-logic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/model-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/operational-semantics.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/possible-world.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/proof.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/russells-paradox.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/semantics.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/set-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/ski-combinator.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/substructural-logic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/term-rewriting-system.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/topic.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/topoi.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/turing-machine.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/type-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/formal-system/zermelo-fraenkel-set-theory-zf.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "Import the Formal System conceptual model from Notion."
+   }
+  ]
+ },
+ {
   "file_path": "epistemica/guidance/principles/conservation-law.md",
   "logs": [
    {
