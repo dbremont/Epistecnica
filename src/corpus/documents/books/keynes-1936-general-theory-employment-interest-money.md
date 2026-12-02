@@ -145,6 +145,16 @@ Types of expectations of a producer or investor:
 
 > How expectations gets form and changed?
 
+> How expectations works for durable durable goods?
+
+> How expectations works for durable perisible goods?
+
+- Short  Term Expectations
+- Medium Term Expectations
+- Long   Term Expectations
+- Expectation Dynamics
+- ...
+
 ### The Definition of Income, Saving and Investment
 
 ### The Meaning of Saving and Investment
