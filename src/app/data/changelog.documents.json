@@ -23549,6 +23549,11 @@
     "summary": "Add expectation questions for durable and perishable goods, plus the short-, medium- and long-term expectation horizons, to the General Theory reading notes.",
     "commit": "af3111d5566e10951a3d1c795558fcb938f4b41f",
     "before": "e00f69f2f514a4bd7f4294ad73cf5f651cae4d81"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "docs",
+    "summary": "Add the income, saving and user-cost definitions with their measurement questions, and the national-accounting sources."
    }
   ]
  },

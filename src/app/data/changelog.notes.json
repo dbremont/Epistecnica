@@ -149790,6 +149790,16 @@
   ]
  },
  {
+  "file_path": "technica/general/change-request.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "feat",
+    "summary": "New practice note: the change request as the declarative record of a desired adjustment, and the controlled-change practice that receives, classifies, assesses, authorises, executes, verifies and closes it — the request loop, its routes and gates, the record's fields, and the metrics that judge it."
+   }
+  ]
+ },
+ {
   "file_path": "technica/general/chmod.md",
   "logs": [
    {
@@ -151902,6 +151912,11 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: git, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "remove",
+    "summary": "Removed: the duplicate tool note; the Git corpus lives in the git-global-information-tracker shelf."
    }
   ]
  },
@@ -163478,6 +163493,11 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/economy.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "remove",
+    "summary": "Removed: the stale placeholder the shelf readme already declared retired; the discipline is filed by the shelf's branch notes."
    }
   ]
  },
@@ -163635,6 +163655,11 @@
     "kind": "docs",
     "summary": "Add a Concepts group to the shelf with market failure and government failure.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "docs",
+    "summary": "Drop the link to the retired economy.md placeholder the shelf readme already declares pending."
    }
   ]
  },
@@ -165200,6 +165225,16 @@
     "summary": "Link the BB–NN model from the references.",
     "commit": "ba1f3cde0fd824c7799f10cbb591109ff49f4f88",
     "before": "a1d38640d585beef2f68630f3d12419aa66f59ab"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/evaluation/sna.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "docs",
+    "summary": "Extend the references with the national-accounts literature: Kuznets, Stone, Meade, Vanoli and the SNA 2008/2025 manuals."
    }
   ]
  }

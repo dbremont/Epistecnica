@@ -57,6 +57,7 @@ Notions:
 - Preference
 - Uncertainty
 - Radical Uncertainty
+- Elasticity
 
 ## The General Theory
 
@@ -156,6 +157,23 @@ Types of expectations of a producer or investor:
 - ...
 
 ### The Definition of Income, Saving and Investment
+
+> How can we measure the fraction of outputs that can be converted into revenue?
+
+> Income excess value over the prime cost over a period of time.
+
+- [[ Sales - Cost ]]
+
+- A   = Sales 
+- A_1 = Inputs
+- G   = Capital Equipment By The End + Unsold Goods (Finished Or Not)
+- Income is (A + G - A_1) - De Deducion (To Account for the Time Value of Money) - Initial Conditions of Capital Equiment.
+- B'   = Maintenence and Improvement
+- G'   = Oportunity Cost If B' Did Not Happen
+- U    = User cost ?
+- C    = Aggregate consumption
+- Marginal dU / dA.
+- ...
 
 ### The Meaning of Saving and Investment
 
@@ -377,4 +395,15 @@ Types of expectations of a producer or investor:
 - https://www.postkeynesian.net/pages/lectures/
 - Quantification
 - notes/social/synontic/expectation.md
-
+- Kuznets (1934) — Origins of National Income Measurement - National Income, 1929–1932
+- Kuznets (1941) — The Structure of National Income - National Income and Its Composition, 1919–1938
+- Stone (1947) — Theoretical Foundations of National Accounting - Measurement of National Income and the Construction of Social Accounts
+- Ruggles & Ruggles (1973) — Extended National Accounts - A Proposal for a System of Economic and Social Accounts
+- Measure Up: A Better Way to Calculate GDP Thomas Alexander, Claudia Dziobek, Marco Marini, Eric Metreau, and Michael Stanger.
+- Chang & Li (2015) - Measurement Error in Macroeconomic Data and Economics Research: Data Revisions, Gross Domestic Product, and Gross Domestic Income
+- Aruoba et al. (2016)  Improving GDP Measurement: A Measurement
+- Oulton (2024/2025) - To Chain or Not to Chain? Measuring Real GDP in the US and the Choice of Index Number
+- de Soyres, Gaillard & Young (2023) - What Is Measured in National Accounts?
+- Mügge & Linsi (2021) - The National Accounting Paradox: How Statistical Norms Corrode International Economic Data
+- Aghion, P., Bergeaud, A., Boppart, T., Klenow, P. J., & Li, H. (2019). Missing growth from creative destruction. American Economic Review, 109(8), 2795–2822.
+- ...

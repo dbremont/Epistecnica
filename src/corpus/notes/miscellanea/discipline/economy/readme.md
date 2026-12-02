@@ -14,7 +14,6 @@ tags: [note, discipline, economy, catalog]
 
 **Foundations** — what the discipline is and what it has studied.
 
-- [Economy](/view.html?p=notes/miscellanea/discipline/economy/economy.md) — the object and the competing schools in shorthand.
 - [Economic Research](/view.html?p=notes/miscellanea/discipline/economy/economic-research.md) — the object space inquiry operates on, the modelling practice, and the history of what the discipline has studied, period by period, with the praxis–theory distinction.
 - [Political Economy](/view.html?p=notes/miscellanea/discipline/economy/political-economy.md) — the interaction of political power, institutions and economic structure.
 
