@@ -165089,5 +165089,15 @@
     "summary": "Consolidate the computation shelf into a single Computation master and retire the redundant computacion, computational-learning-system, dna-as-local-computation, computational-tools-used-by-the-brain and information-theory-computation notes."
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/unclassified/on-the-origins-of-social-entities.md",
+  "logs": [
+   {
+    "date": "2026-12-01",
+    "kind": "feat",
+    "summary": "Add the origins aggregator note: a co-origin map of state, tax, money, interest, debt and the wider social-entity complex."
+   }
+  ]
  }
 ]
