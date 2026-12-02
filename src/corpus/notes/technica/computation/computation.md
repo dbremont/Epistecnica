@@ -2,7 +2,7 @@
 tags: [note]
 ---
 
-# Computacion
+# Computation
 
 > Problems → Technologies.
 > 

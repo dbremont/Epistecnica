@@ -165074,5 +165074,15 @@
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
    }
   ]
+ },
+ {
+  "file_path": "technica/computation/computation.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "refactor",
+    "summary": "Consolidate the computation shelf into a single Computation master and retire the redundant computacion, computational-learning-system, dna-as-local-computation, computational-tools-used-by-the-brain and information-theory-computation notes."
+   }
+  ]
  }
 ]
