@@ -34,3 +34,4 @@ tags: [note, social, observation, indicator, economic, trade-balance]
 - [U.S. Bureau of Economic Analysis — International Trade](https://www.bea.gov/data/intl-trade-investment/international-trade-goods-and-services)
 - [Trade as % of GDP](/view.html?p=notes/social/observation/indicator/trade-as-percent-of-gdp.md)
 - [Terms of Trade](/view.html?p=notes/social/dynamic/trade/terms-of-trade.md)
+- [BB–NN Model](/view.html?p=notes/social/dynamic/trade/bb-nn-model.md) — places the balance against internal balance: a deficit is one coordinate of the economy's position, not a verdict on it.

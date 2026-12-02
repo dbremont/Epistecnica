@@ -165143,5 +165143,55 @@
     "commit": "313179843ad6e049aef8e1a229619e18a3d51d18"
    }
   ]
+ },
+ {
+  "file_path": "social/dynamic/trade/bb-nn-model.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "create",
+    "summary": "New note: the BB–NN model of internal and external balance — the equilibrium real exchange rate at the crossing of the labour-market (NN) and balance-of-payments (BB) loci, the four-region diagnosis and the policy assignment, automatic adjustment, the shocks that move the curves, the social-peace and environmental lines, the Salter–Swan ancestry, the country applications and the model's limits."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/trade/trade.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "update",
+    "summary": "Add the BB–NN model to the Models list."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/macroeconomia.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "update",
+    "summary": "Add the BB–NN model to the Model list."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/trade-balance.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "update",
+    "summary": "Link the BB–NN model from the references: the balance is one coordinate of the economy's internal/external position."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/international.md",
+  "logs": [
+   {
+    "date": "2026-12-02",
+    "kind": "update",
+    "summary": "Link the BB–NN model from the references."
+   }
+  ]
  }
 ]

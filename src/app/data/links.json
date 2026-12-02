@@ -539,6 +539,12 @@
    "to": "social/dynamic/finance/national-output.md",
    "label": "National Output",
    "kind": "related"
+  },
+  {
+   "from": "miscellanea/discipline/economy/",
+   "to": "social/dynamic/trade/bb-nn-model.md",
+   "label": "BB–NN Model",
+   "kind": "related"
   }
  ]
 }

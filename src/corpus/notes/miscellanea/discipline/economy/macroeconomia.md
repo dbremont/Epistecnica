@@ -63,6 +63,7 @@ It focuses on aggregate indicators and phenomena such as:
 - Debt Dynamics Model
 - IS-LM Model
 - Mundell-Fleming Model
+- [BB–NN Model](/view.html?p=notes/social/dynamic/trade/bb-nn-model.md) (internal and external balance)
 - Ricardian Equivalence Hypothesis
 - **Empirical Models (VAR, DSGE)**
     - **VAR Models:** Estimate how deficits interact with GDP, inflation, rates (e.g., Blanchard & Perotti, 2002).

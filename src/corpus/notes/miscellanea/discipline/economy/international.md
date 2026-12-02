@@ -80,6 +80,7 @@ tags: [note, discipline]
 - Edwards, Sebastian. "Is the US current account deficit sustainable? And if not, how costly is adjustment likely to be?." (2005).
 - Helmer, Olaf. "GEM: An interactive simulation model of the global economy." World Futures: Journal of General Evolution 17.1-2 (1981): 63-90.
 - [Mundell–Fleming Model](https://en.wikipedia.org/wiki/Mundell%E2%80%93Fleming_model)
+- [BB–NN Model](/view.html?p=notes/social/dynamic/trade/bb-nn-model.md) — the real exchange rate as the point where internal and external balance hold together.
 - Gravity Model of Trade
 - [Ricardo–Viner model](https://www.notion.so/65d7e13888564db0b4fb9234a7694e64?pvs=21)
 - [International Trade Theory](https://en.wikipedia.org/wiki/International_trade_theory)

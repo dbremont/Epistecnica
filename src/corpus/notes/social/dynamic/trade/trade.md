@@ -83,6 +83,7 @@ tags: [note, social]
 - Customs Union Theory (Viner, 1950)
 - Two-Gap Model (Chenery, 1960s)
 - Dutch Disease Model (Corden-Neary, 1982)
+- [BB–NN Model](/view.html?p=notes/social/dynamic/trade/bb-nn-model.md) (internal and external balance; Salter–Swan tradition)
 
 ## Factor Price Equalization
 
