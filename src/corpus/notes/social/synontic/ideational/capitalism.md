@@ -41,6 +41,33 @@ GQ:
 
 > Note: This table contains significant inaccuracies and overgeneralizations in its characterization of market and reinvestment phenomena, fabricating discrete historical “stages” (e.g., mercantilism) and failing to disaggregate heterogeneous cases such as medieval merchant cities.
 
+## Capitalism vs Markets
+
+> The idea of defining capitalism as a distinct economic system is largely a Marxian conceptual construction, but it has little independent analytical power. The more fundamental and minimal concept is that of independent market agents who produce, sell, and purchase goods and services. This concept captures the essential organizational attributes commonly associated with capitalism without requiring an additional, overarching category.
+
+> What exactly is capitalism supposed to explain that cannot already be explained through the independent analysis of markets, ownership, production, labor, finance, and accumulation? (All of this is a tribial consequence of markets).
+
+> Capitalism has limited independent analytical value because its conventional defining characteristics largely describe properties, mechanisms and organizational consequences of market-based production. Rather than identifying a distinctive economic mechanism, the concept bundles together features associated with the development of increasingly specialized, interdependent and market-integrated productive systems. The actual differences between economies are better explained through their productive structures, market configurations, institutional arrangements and technological capabilities.
+
+They exist a body of owrk aguerin gth econtrary let see:
+
+| Author | Paper | What makes capitalism more than markets? |
+|---|---|---|
+| **Ellen Meiksins Wood (2002)** | *The Question of Market Dependence* | Capitalism is a system of social-property relations in which economic survival depends on market participation. This creates systematic pressures for competition and productivity improvement. |
+| **Martin Hellwig (2021)** | *‘Capitalism: what has gone wrong?’: Who went wrong? Capitalism? The market economy? Governments? ‘Neoliberal’ economics?* | Capitalism involves the interaction of wealth and political power, including monopolization and the suppression of competition. |
+| **Neal Harris & Gerard Delanty (2023)** | *What is capitalism? Toward a working definition* | Capitalism combines seven elements: markets, profit appropriation, wage labor, commodity production, property rights, financial infrastructure, and productive reinvestment. |
+| **Malte Faber & Thomas Petersen (2018)** | *Kapitalismus versus Marktwirtschaft: Karl Marx und Fernand Braudel* | Explicitly distinguishes capitalism from a market economy through the approaches of Marx and Braudel. |
+| **Ellen Meiksins Wood (1998)** | *The Agrarian Origins of Capitalism* | Challenges the assumption that commercial development, urbanization, and expanding markets naturally produce capitalism. |
+
+> The technical definition of capitalism means not merely the existence of markets, but also dependence on markets for one's livelihood. It additionally relies on the concept of society, raising the question of how the boundaries of that society are defined. Even in a non-capitailsm (non universal market dependence) - you can have units - regions - that are - Ex. Free German Cities.
+
+Note:
+
+- Seems this definitions - depends on the level of market mostly, because the other elements like property,  wage labor, etc  are - trivial properites of markets.
+- The level part if more tricky than it seems - because even in units that are non capitalism ; some sub units; can be complete market based.
+- The level her is mostly undefined - no society has ben completly market based; we have children, adults, womans, and the producing population is never 100%.
+- 
+
 ## References
 
 * [Value](../value.md)

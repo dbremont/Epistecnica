@@ -161699,6 +161699,11 @@
     "summary": "Retarget the Capital link to the coordinator root.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "docs",
+    "summary": "Add the Capitalism vs Markets section, arguing that the minimal analytical concept is independent market agents rather than a distinct capitalist system."
    }
   ]
  },
