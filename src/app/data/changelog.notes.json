@@ -149795,7 +149795,8 @@
    {
     "date": "2026-12-02",
     "kind": "feat",
-    "summary": "New practice note: the change request as the declarative record of a desired adjustment, and the controlled-change practice that receives, classifies, assesses, authorises, executes, verifies and closes it — the request loop, its routes and gates, the record's fields, and the metrics that judge it."
+    "summary": "New practice note: the change request as the declarative record of a desired adjustment, and the controlled-change practice that receives, classifies, assesses, authorises, executes, verifies and closes it — the request loop, its routes and gates, the record's fields, and the metrics that judge it.",
+    "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d"
    }
   ]
  },
@@ -151916,7 +151917,9 @@
    {
     "date": "2026-12-02",
     "kind": "remove",
-    "summary": "Removed: the duplicate tool note; the Git corpus lives in the git-global-information-tracker shelf."
+    "summary": "Removed: the duplicate tool note; the Git corpus lives in the git-global-information-tracker shelf.",
+    "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
+    "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    }
   ]
  },
@@ -163497,7 +163500,9 @@
    {
     "date": "2026-12-02",
     "kind": "remove",
-    "summary": "Removed: the stale placeholder the shelf readme already declared retired; the discipline is filed by the shelf's branch notes."
+    "summary": "Removed: the stale placeholder the shelf readme already declared retired; the discipline is filed by the shelf's branch notes.",
+    "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
+    "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    }
   ]
  },
@@ -163659,7 +163664,9 @@
    {
     "date": "2026-12-02",
     "kind": "docs",
-    "summary": "Drop the link to the retired economy.md placeholder the shelf readme already declares pending."
+    "summary": "Drop the link to the retired economy.md placeholder the shelf readme already declares pending.",
+    "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
+    "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    }
   ]
  },
@@ -165234,7 +165241,9 @@
    {
     "date": "2026-12-02",
     "kind": "docs",
-    "summary": "Extend the references with the national-accounts literature: Kuznets, Stone, Meade, Vanoli and the SNA 2008/2025 manuals."
+    "summary": "Extend the references with the national-accounts literature: Kuznets, Stone, Meade, Vanoli and the SNA 2008/2025 manuals.",
+    "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
+    "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    }
   ]
  }
