@@ -28,7 +28,7 @@ tags: [note, production]
 ## References
 
 * [Livestock](https://en.wikipedia.org/wiki/Livestock)
-* [Cow Production](/view.html?p=notes/technica/production/industry/agriculture/animal/cow-production.md) — the cattle enterprise: herd, reproduction, feeding and systems
-* [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agriculture/animal/beef-cattle-production.md) — the beef production stages
+* [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the cattle enterprise: herd, reproduction, feeding and systems
+* [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agrifood/animal/beef-cattle-production.md) — the beef production stages
 * [Brangus](/view.html?p=notes/nature/life/organism/animal/brangus.md) — the subtropical composite breed
 * [Animal husbandry](https://en.wikipedia.org/wiki/Animal_husbandry)

@@ -23,7 +23,7 @@ qa:
 
 ## See also
 
-- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md)
+- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md)
 - [Industrial Machinery](/view.html?p=notes/technica/production/industry/imachinary/industrial-machinery.md)
 - [Digitalisation Regime](/view.html?p=notes/technica/production/industry/software/digitalization-regime.md)
 - [Nova Indústria Brasil](/view.html?p=notes/social/collective/governance/writing/case/case-study-nova-industria-brasil.md)

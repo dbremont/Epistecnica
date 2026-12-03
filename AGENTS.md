@@ -562,7 +562,10 @@ repeated design iterations. Follow them before inventing a new surface.
   and its constraints — linked to the industry readme, the technical-domain
   notes and the discipline notes. The industry root keeps only `readme.md`
   and the tecnoscience note; the technical elements live inside the
-  directory, and the goods under its `good/`.
+  directory, and the goods under its `good/`. Agriculture and food are one
+  family, `technica/production/industry/agrifood/`, with a single merged
+  note, `foodtecnica.md`, that joins primary production (the `agrotecnica`
+  shelf) to post-harvest processing and the cold chain.
 
 Multinode notes (`src/corpus/notes/technica/general/es/multinode/`, e.g. `openapi.md`,
 `wildfly.md`, `jobrunr.md`) document one technical

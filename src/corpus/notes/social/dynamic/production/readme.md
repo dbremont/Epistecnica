@@ -20,7 +20,7 @@ tags: [note, social, dynamic, production, catalog]
 
 - [Good](/view.html?p=notes/social/good/readme.md) — the goods catalog.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
-- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the agricultural goods shelf.
+- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the agricultural goods shelf.
 - [Good-Producing Good](/corpus/notes/technica/production/good-producing-good.html) — the goods whose product is another good.
 - [Public Good](/view.html?p=notes/social/good/public-good.md) — the non-excludable, non-rival case.
 
@@ -37,7 +37,7 @@ tags: [note, social, dynamic, production, catalog]
 | `servitization.md` | [Servitization](/view.html?p=notes/technica/production/servitization.md) |
 | `anagenesis.md` | [Creative Destruction](/view.html?p=notes/social/dynamic/phenomena/creative-destruction.md) |
 | `competitiveness.md` | [Competitiveness](/view.html?p=notes/social/collective/governance/domain/competition/competitiveness.md) |
-| `subsistence.md` | [Subsistence Agriculture](/view.html?p=notes/technica/production/industry/agriculture/subsistence-agriculture.md) |
+| `subsistence.md` | [Subsistence Agriculture](/view.html?p=notes/technica/production/industry/agrifood/subsistence-agriculture.md) |
 | `gvc.md` | [Global Value Chain](/view.html?p=notes/social/dynamic/trade/global-value-chain.md) |
 | `perishable-agricultural-products-economic-activity.md` | [Perishable Agricultural Products Industry](/view.html?p=notes/social/dynamic/trade/perishable-agricultural-products-economic-activity.md) |
 | `spillover.md` | [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md) |

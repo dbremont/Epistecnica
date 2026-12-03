@@ -14,5 +14,5 @@ tags: [note, technica, production, catalog, forest]
 ## References
 
 - [Forest](/view.html?p=notes/technica/production/industry/forest/readme.md) — the production scope these goods come out of.
-- [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the crop goods, whose industry table treats forestry as biologically contiguous with farming.
+- [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the crop goods, whose industry table treats forestry as biologically contiguous with farming.
 - [Good](/view.html?p=notes/social/good/good.md) — the shelf master: what a good is, and why these are instances of it.

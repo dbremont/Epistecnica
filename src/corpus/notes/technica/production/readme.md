@@ -97,8 +97,8 @@ tags: [note, production]
 
 **The goods, by industry**
 
-- [Food](/view.html?p=notes/technica/production/industry/food/good/readme.md) — cheese, chicken, ham, olive oil, wine.
-- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — lemon, soybean, tobacco.
+- [Food](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — cheese, chicken, ham, olive oil, wine.
+- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — lemon, soybean, tobacco.
 - [Forest](/view.html?p=notes/technica/production/industry/forest/good/readme.md) — resin, wood.
 - [Pharmaceutical](/view.html?p=notes/technica/production/industry/pharmaceutical/good/readme.md) — fine chemical, drug, antibiotic, pharmaceutical product.
 - [Health](/view.html?p=notes/technica/production/industry/health/good/readme.md) — healthcare product.

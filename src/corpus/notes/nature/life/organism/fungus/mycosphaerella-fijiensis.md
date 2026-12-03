@@ -59,5 +59,5 @@ The host range is narrow: *Musa* species and cultivars, with differences in susc
 - Ploetz, R. C. (2000). Black Sigatoka. *Pesticide Outlook*, 11(1), 19–23. — the fungicide dependence and the resistance problem, stated plainly.
 - [Mycosphaerella fijiensis — Wikipedia](https://en.wikipedia.org/wiki/Mycosphaerella_fijiensis)
 - [Black Sigatoka — Wikipedia](https://en.wikipedia.org/wiki/Black_Sigatoka)
-- [Banana](/view.html?p=notes/technica/production/industry/agriculture/banana/readme.md) — the production system the disease constrains
+- [Banana](/view.html?p=notes/technica/production/industry/agrifood/banana/readme.md) — the production system the disease constrains
 - [Fungus](/view.html?p=notes/nature/life/organism/fungus/fungus.md) · [Spore](/view.html?p=notes/nature/life/organism/spore.md) · [Pathogen](/view.html?p=notes/nature/life/organism/pathogen.md)

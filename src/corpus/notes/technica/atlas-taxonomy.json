@@ -975,7 +975,7 @@
   "guide": "Production Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "8419.89",
-  "note": "technica/general/industry/food/dairy-production.md",
+  "note": "technica/general/industry/agrifood/dairy-production.md",
   "atlas": "Technical Element → Production Technical System → Dairy Production → Production Technical Object → Pasteurization Line",
   "desc": "Heat exchanger, holding tube, cooler and valves that take raw milk through a time–temperature kill step."
  },

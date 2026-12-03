@@ -34,5 +34,5 @@ tags: [note, dairy, food]
 ## References
 
 - Produceologia `docs/Production/Industry/Food/Diary.md`
-- [Cow Production](/view.html?p=notes/technica/production/industry/agriculture/animal/cow-production.md) — the cow and herd biology this system runs on
+- [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the cow and herd biology this system runs on
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md)

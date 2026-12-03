@@ -69547,7 +69547,7 @@
   ]
  },
  {
-  "file_path": "production/industry/agriculture/animal/beef-cattle-production.md",
+  "file_path": "production/industry/agrifood/animal/beef-cattle-production.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69558,7 +69558,7 @@
   ]
  },
  {
-  "file_path": "production/industry/agriculture/animal/readme.md",
+  "file_path": "production/industry/agrifood/animal/readme.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69569,7 +69569,7 @@
   ]
  },
  {
-  "file_path": "production/industry/agriculture/banana/readme.md",
+  "file_path": "production/industry/agrifood/banana/readme.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69580,7 +69580,7 @@
   ]
  },
  {
-  "file_path": "production/industry/agriculture/readme.md",
+  "file_path": "production/industry/agrifood/readme.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69811,7 +69811,7 @@
   ]
  },
  {
-  "file_path": "production/industry/food/diary.md",
+  "file_path": "production/industry/agrifood/diary.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69822,7 +69822,7 @@
   ]
  },
  {
-  "file_path": "production/industry/food/food.md",
+  "file_path": "production/industry/agrifood/food.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69833,7 +69833,7 @@
   ]
  },
  {
-  "file_path": "production/industry/food/meat.md",
+  "file_path": "production/industry/agrifood/meat.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -69858,7 +69858,7 @@
   ]
  },
  {
-  "file_path": "production/industry/food/seafood.md",
+  "file_path": "production/industry/agrifood/seafood.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -102343,7 +102343,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/subsistence-agriculture.md",
+  "file_path": "technica/production/industry/agrifood/subsistence-agriculture.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -102364,8 +102364,13 @@
    {
     "date": "2026-11-25",
     "kind": "update",
-    "summary": "Move out of the production signpost to technica/production/industry/agriculture/; repoint internal links.",
+    "summary": "Move out of the production signpost to technica/production/industry/agrifood/; repoint internal links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -152319,7 +152324,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/food/cooking-practice.md",
+  "file_path": "technica/general/industry/agrifood/cooking-practice.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152331,7 +152336,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/food/dairy-production.md",
+  "file_path": "technica/general/industry/agrifood/dairy-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152609,7 +152614,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/food/meat-production.md",
+  "file_path": "technica/general/industry/agrifood/meat-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152860,7 +152865,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/food/seafood-production.md",
+  "file_path": "technica/general/industry/agrifood/seafood-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -155221,7 +155226,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/agricultural-research-organizations.md",
+  "file_path": "technica/production/industry/agrifood/agricultural-research-organizations.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -155236,17 +155241,22 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/animal/beef-cattle-production.md",
+  "file_path": "technica/production/industry/agrifood/animal/beef-cattle-production.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Adds a Related section linking cow production, the Brangus breed and the breeding set."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/animal/cow-production.md",
+  "file_path": "technica/production/industry/agrifood/animal/cow-production.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -155254,21 +155264,31 @@
     "summary": "New production note: cow production as the cattle enterprise that yields milk, meat, hides, calves and manure. Covers the herd structure and replacement rate, the reproduction calendar (first calving, gestation, calving interval, culling), the rumen-based feeding system (pasture, conserved forage, concentrates, by-products), the outputs and value chains, and the six production systems from extensive ranching to dual-purpose, with links to the beef and dairy production notes and the animal husbandry, health and breeding sets.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/animal/readme.md",
+  "file_path": "technica/production/industry/agrifood/animal/readme.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link cow production, the beef stages and the Brangus breed."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/readme.md",
+  "file_path": "technica/production/industry/agrifood/readme.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -155296,6 +155316,11 @@
     "summary": "The register reference now points at the research-organisations (or training-organisations) section of the agro entry note.",
     "commit": "7220a2da57a92b06d952fec105516ec77986ef17",
     "before": "fd2e6708bec7b652733815147f8e6642974678be"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Rewrite the sector profile as the merged Agrifood master: primary production and the post-harvest chain in one sector."
    }
   ]
  },
@@ -155468,7 +155493,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/dairy-production.md",
+  "file_path": "technica/production/industry/agrifood/dairy-production.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -155480,6 +155505,11 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -163183,7 +163213,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/precision-agriculture.md",
+  "file_path": "technica/production/industry/agrifood/precision-agriculture.md",
   "logs": [
    {
     "date": "2026-11-27",
@@ -163195,6 +163225,11 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (agriculture/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -164959,7 +164994,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/cheese.md",
+  "file_path": "technica/production/industry/agrifood/good/cheese.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -164972,11 +165007,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/chicken.md",
+  "file_path": "technica/production/industry/agrifood/good/chicken.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -164989,11 +165029,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/ham.md",
+  "file_path": "technica/production/industry/agrifood/good/ham.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165006,11 +165051,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/good/lemon.md",
+  "file_path": "technica/production/industry/agrifood/good/lemon.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165023,11 +165073,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/olive-oil.md",
+  "file_path": "technica/production/industry/agrifood/good/olive-oil.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165040,11 +165095,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/good/readme.md",
+  "file_path": "technica/production/industry/agrifood/good/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165057,6 +165117,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Merge the agriculture and food good spaces into one Agrifood product index."
    }
   ]
  },
@@ -165078,7 +165143,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/good/soybean.md",
+  "file_path": "technica/production/industry/agrifood/good/soybean.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165091,11 +165156,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/agriculture/good/tobacco.md",
+  "file_path": "technica/production/industry/agrifood/good/tobacco.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165108,11 +165178,16 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/wine.md",
+  "file_path": "technica/production/industry/agrifood/good/wine.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165125,6 +165200,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -165379,7 +165459,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/meat.md",
+  "file_path": "technica/production/industry/agrifood/meat.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165387,6 +165467,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -166017,7 +166102,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/good/readme.md",
+  "file_path": "technica/production/industry/agrifood/good/readme.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -166083,13 +166168,23 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/food-tecnoscience.md",
+  "file_path": "technica/production/industry/agrifood/foodtecnica.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the Food tecnoscience note: primary production joined to the post-harvest chain, the preservation techniques, and the sciences behind them.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Rewrite as Foodtecnica: the single technical field joining primary production (agrotecnica) to post-harvest processing and the cold chain."
    }
   ]
  },
@@ -166171,35 +166266,50 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/food/meat-production.md",
+  "file_path": "technica/production/industry/agrifood/meat-production.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/seafood-production.md",
+  "file_path": "technica/production/industry/agrifood/seafood-production.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/food/cooking-practice.md",
+  "file_path": "technica/production/industry/agrifood/cooking-practice.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  },
@@ -166937,6 +167047,46 @@
     "kind": "docs",
     "summary": "Add the functional-vegetation note: the service-crop and service-plant definitions, the function typology, the design decisions, and the Kilwinger et al. (2025) definitional critique.",
     "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/agrifood/banana/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/agrifood/food.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/agrifood/seafood.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/agrifood/diary.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
    }
   ]
  }

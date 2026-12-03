@@ -28,7 +28,7 @@ qa:
 ## See also
 
 - [Bioenergy](/view.html?p=notes/nature/bioenergy.md) — the natural reading
-- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md)
+- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md)
 - [Biofertiliser](/view.html?p=notes/technica/production/industry/chemical/biofertiliser.md)
 - [Nova Indústria Brasil](/view.html?p=notes/social/collective/governance/writing/case/case-study-nova-industria-brasil.md)
 
