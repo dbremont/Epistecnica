@@ -149408,7 +149408,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
+    "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
    }
   ]
  },
@@ -149445,7 +149446,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
+    "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
    }
   ]
  },
@@ -149465,7 +149467,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
+    "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
    }
   ]
  },
@@ -149481,7 +149484,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
+    "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
    }
   ]
  },
@@ -155289,7 +155293,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "The register reference now points at the research-organisations (or training-organisations) section of the agro entry note."
+    "summary": "The register reference now points at the research-organisations (or training-organisations) section of the agro entry note.",
+    "commit": "7220a2da57a92b06d952fec105516ec77986ef17",
+    "before": "fd2e6708bec7b652733815147f8e6642974678be"
    }
   ]
  },
