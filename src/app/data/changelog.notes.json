@@ -165466,7 +165466,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the essay comparing conventional meat agriculture with cellular biomanufacturing: the two production functions, cost structure, scale economics, techno-economic and life-cycle evidence, the classification problem, and what would have to be true for cultivated meat to reach commodity cost."
+    "summary": "Add the essay comparing conventional meat agriculture with cellular biomanufacturing: the two production functions, cost structure, scale economics, techno-economic and life-cycle evidence, the classification problem, and what would have to be true for cultivated meat to reach commodity cost.",
+    "commit": "5f949d427b26b54faec9f74b1754f4bf4556ac94",
+    "before": "104458ba31088aa9e4870b629236124888fd1226"
    }
   ]
  }
