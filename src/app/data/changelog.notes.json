@@ -165628,5 +165628,15 @@
     "commit": "7623e1c08a358c1b1d8f1dbfd93a0a05c55514a6"
    }
   ]
+ },
+ {
+  "file_path": "technica/general/agroecosystem.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the agroecosystem note as a `Technical Domain Reality Model`: the field tuple it carries, the simplification and subsidy thesis, the plot/farm/watershed scales, the uses, and what the model deliberately leaves out."
+   }
+  ]
  }
 ]
