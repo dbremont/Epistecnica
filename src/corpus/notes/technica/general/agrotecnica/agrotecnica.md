@@ -41,6 +41,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Soil health** | [Soil Health](/view.html?p=notes/technica/general/agrotecnica/soil-health.md) | The capacity of the soil to function: indicators, assessment and management |
 | **Crop rotation** | [Crop Rotation](/view.html?p=notes/technica/general/agrotecnica/crop-rotation.md) | The temporal sequence of crops as a technique: diversity, break crops and their effects |
 | **Functional vegetation** | [Functional Vegetation](/view.html?p=notes/technica/general/agrotecnica/functional-vegetation.md) | Vegetation managed for function rather than yield: service crops, covers, buffers |
+| **Pasture** | [Pasture](/view.html?p=notes/technica/general/agrotecnica/pasture.md) | The grazed grassland as a production system: sward, stocking rate, grazing method |
 | **The field model** | [Agroecosystem](/view.html?p=notes/technica/general/agrotecnica/agroecosystem.md) | The operative model of the field, and its management cycle |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) | Sub-sectors, industries, land terms and the market organisation |
 | **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) | The harvested and processed products as goods |

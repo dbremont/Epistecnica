@@ -167116,5 +167116,15 @@
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/pasture.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the pasture note: the grazed grassland as a production system, sown versus native pasture, the sward, stocking rate and grazing methods, the yield trade-offs and the degradation mechanism."
+   }
+  ]
  }
 ]
