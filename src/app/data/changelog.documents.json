@@ -41302,6 +41302,11 @@
     "kind": "docs",
     "summary": "Add the Embrapa-SNLCS soil-analysis manual (Oliveira, 1979): the routine suite it standardised, why the convention matters more than the chemistry, and its line through the 1997 and 2011 editions.",
     "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Link the Embrapa Infoteca record and open-access scan, and name Luiz Bezerra de Oliveira and the collaborators from the record."
    }
   ]
  }
