@@ -57,5 +57,5 @@ Here's a table that summarizes the different types of goods based on various cla
 ## References
 
 - [Service](https://www.notion.so/Service-17ac0f5171ec81d4af7fc9c0103606a3?pvs=21)
-- [Goods](/view.html?p=notes/technica/production/good/readme.md) — the goods shelf: the articles themselves, their parts, markets and technical-object reading.
+- [Goods](/view.html?p=notes/technica/production/readme.md) — the goods shelf: the articles themselves, their parts, markets and technical-object reading.
 - [Good Catalog](/view.html?p=notes/social/good/readme.md) — this shelf: the good as a social element, the classification stores and the safety catalogue.

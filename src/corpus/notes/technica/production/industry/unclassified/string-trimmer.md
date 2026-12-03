@@ -98,4 +98,4 @@ The trimmer is a good that sells **access**, not cutting power. Four things foll
 - World Customs Organization — HS 2022, heading **8467**: tools for working in the hand, with self-contained electric or non-electric motor.
 - [Good](/view.html?p=notes/social/good/good.md) — the good taxonomy this note is classified under.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
-- [Goods](/view.html?p=notes/technica/production/good/readme.md) — the shelf this note is filed on.
+- [Goods](/view.html?p=notes/technica/production/readme.md) — the shelf this note is filed on.

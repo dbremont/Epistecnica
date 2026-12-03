@@ -36,6 +36,6 @@ The module carries no proprietary lock of its own: interoperability is the produ
 ## References
 
 - https://en.wikipedia.org/wiki/Optical_transceiver
-- [Transceiver](/view.html?p=notes/technica/production/good/telecom/transceiver.md) — the family the module is the fibre instance of
+- [Transceiver](/view.html?p=notes/technica/production/industry/telecommunication/good/transceiver.md) — the family the module is the fibre instance of
 - [Ethernet](/view.html?p=notes/technica/computation/telecom/ethernet.md) — the standard the link answers to
 - [Interconnect](/view.html?p=notes/technica/computation/platform/hardware-physical-substrate/interconnect.md) — the technical-object reading of the link the module terminates

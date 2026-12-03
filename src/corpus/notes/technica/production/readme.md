@@ -84,6 +84,31 @@ tags: [note, production]
 | **CPA (EU Classification of Products by Activity)**         | EU system for economic statistics, linked to NACE (EU version of ISIC)            | Very detailed               |
 | **BEC (Broad Economic Categories)**                         | Classifies products by their use (e.g., capital, consumption, intermediate goods) | Broad                       |
 
+## Goods
+
+> A good is the article a production system delivers, read at the point where it leaves the producer and enters use. The good notes sit **inside the industry that makes them**, under each industry's `good/` directory; the classification stores sit here, at the section root.
+
+**The catalogs**
+
+- [Product Taxonomy](/corpus/notes/technica/production/product-taxonomy.html) — the custom category → subcategory → class → product ranking.
+- [HS Explorer](/corpus/notes/technica/production/hs-explorer.html) — the Harmonized System headings.
+- [NAICS Explorer](/corpus/notes/technica/production/naics-explorer.html) — the industry classification.
+- [Good-Producing Goods](/corpus/notes/technica/production/good-producing-good.html) — the goods whose product is another good.
+
+**The goods, by industry**
+
+- [Food](/view.html?p=notes/technica/production/industry/food/good/readme.md) — cheese, chicken, ham, olive oil, wine.
+- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — lemon, soybean, tobacco.
+- [Forest](/view.html?p=notes/technica/production/industry/forest/good/readme.md) — resin, wood.
+- [Pharmaceutical](/view.html?p=notes/technica/production/industry/pharmaceutical/good/readme.md) — fine chemical, drug, antibiotic, pharmaceutical product.
+- [Health](/view.html?p=notes/technica/production/industry/health/good/readme.md) — healthcare product.
+- [Telecommunication](/view.html?p=notes/technica/production/industry/telecommunication/good/readme.md) — transceiver, optical transceiver.
+- [Software](/view.html?p=notes/technica/production/industry/software/good/readme.md) — the computational product space.
+- [Semiconductor](/view.html?p=notes/technica/production/industry/electronics/semiconductor/good/readme.md) — the silicon product space.
+- [Unclassified](/view.html?p=notes/technica/production/industry/unclassified/readme.md) — lock, string trimmer; general goods with no industry family yet.
+
+The economic reading of the same articles — the good as a social element, the product taxonomy's economic use, and the safety and HS stores — stays on the [Good Catalog](/view.html?p=notes/social/good/readme.md).
+
 ## Market
 
 > Which are the divisions of a Market?
@@ -133,7 +158,7 @@ tags: [note, production]
 
 - [Good Nomenclature System](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md)
 - Technology Catalog
-- [Goods](/view.html?p=notes/technica/production/good/readme.md)
+- [Goods](/view.html?p=notes/technica/production/readme.md)
 - [Product](https://en.wikipedia.org/wiki/Product_(business))
 - [Economies of Scale](https://en.wikipedia.org/wiki/Economies_of_scale)
 - [Diseconomies of Scale](https://en.wikipedia.org/wiki/Diseconomies_of_scale)

@@ -113,9 +113,9 @@ The concept under evaluation is **Pharmaceutical Product**, defined above as *th
 
 ## Related
 
-- [Healthcare Product](/view.html?p=notes/technica/production/good/healthcare-product.md) — the umbrella class this product is a kind of.
-- [Drug](/view.html?p=notes/technica/production/good/drug.md) — the active substance the product delivers.
-- [Fine Chemical](/view.html?p=notes/technica/production/good/fine-chemical.md) — the specification-sold substance the active ingredient starts as.
+- [Healthcare Product](/view.html?p=notes/technica/production/industry/health/good/healthcare-product.md) — the umbrella class this product is a kind of.
+- [Drug](/view.html?p=notes/technica/production/industry/pharmaceutical/good/drug.md) — the active substance the product delivers.
+- [Fine Chemical](/view.html?p=notes/technica/production/industry/pharmaceutical/good/fine-chemical.md) — the specification-sold substance the active ingredient starts as.
 - [Pharmaceutical Pipeline](/view.html?p=notes/technica/production/industry/pharma-pipeline.md) — the production system that makes and authorises the article.
 - [McKesson Corporation](/view.html?p=notes/social/actor/private/firm/mckesson-corporation.md) — the distributor that moves the article from manufacturer to provider.
 - [Pharmaceutical Technical Domain](/view.html?p=notes/technica/general/pharmaceutical-technical-domain.md) — the whole medicine-making ensemble.

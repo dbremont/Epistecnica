@@ -71,8 +71,8 @@ The residue stream is not waste; it is a second product line. Bark, chips, sawdu
 - [Wood](/view.html?p=notes/nature/matter/wood.md) — the material this good is made of: composition, anatomy, moisture and anisotropy
 - [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline that grades, tests and specifies it
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the production scope, from silviculture to panels
-- [Resin](/view.html?p=notes/technica/production/good/agriculture/resin.md) — the other product of the same forest, and the naval-stores trade
-- [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the shelf this good belongs to
+- [Resin](/view.html?p=notes/technica/production/industry/forest/good/resin.md) — the other product of the same forest, and the naval-stores trade
+- [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the shelf this good belongs to
 - [Good](/view.html?p=notes/social/good/good.md) — what a good is, and why wood is an instance of it
 - [Wood](https://en.wikipedia.org/wiki/Wood) · [Lumber](https://en.wikipedia.org/wiki/Lumber) · [Engineered wood](https://en.wikipedia.org/wiki/Engineered_wood)
 - [Wood Handbook: Wood as an Engineering Material](https://research.fs.usda.gov/fpl/wood-handbook) (FPL-GTR-282). USDA Forest Products Laboratory.

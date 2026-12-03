@@ -121,9 +121,9 @@ It is distinct from a **fine chemical** (the same molecule read by its specifica
 - [Antibiotic](https://en.wikipedia.org/wiki/Antibiotic)
 - [Antimicrobial resistance](https://en.wikipedia.org/wiki/Antimicrobial_resistance)
 - [Beta-lactam antibiotic](https://en.wikipedia.org/wiki/Beta-lactam_antibiotic) · [Aminoglycoside](https://en.wikipedia.org/wiki/Aminoglycoside) · [Quinolone antibiotic](https://en.wikipedia.org/wiki/Quinolone_antibiotic)
-- [Drug](/view.html?p=notes/technica/production/good/drug.md) — the class this note specializes
-- [Pharmaceutical Product](/view.html?p=notes/technica/production/good/pharmaceutical-product.md) — the formulated article the antibiotic is delivered in
+- [Drug](/view.html?p=notes/technica/production/industry/pharmaceutical/good/drug.md) — the class this note specializes
+- [Pharmaceutical Product](/view.html?p=notes/technica/production/industry/pharmaceutical/good/pharmaceutical-product.md) — the formulated article the antibiotic is delivered in
 - [Pathogen](/view.html?p=notes/nature/life/organism/pathogen.md) — the target population, and why it evolves
 - [Discovery of Penicillin](/view.html?p=notes/epistemica/observation/experiment/discovery-of-penicillin.md) — the experiment that opened the class
-- [Fine Chemical](/view.html?p=notes/technica/production/good/fine-chemical.md) — the substance read by its specification instead of its action
+- [Fine Chemical](/view.html?p=notes/technica/production/industry/pharmaceutical/good/fine-chemical.md) — the substance read by its specification instead of its action
 - [Health Industry](/view.html?p=notes/technica/production/industry/health/health-industry.md) — the production system behind the class

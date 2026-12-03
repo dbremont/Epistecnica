@@ -71,4 +71,4 @@ The modular cut is the other thing to understand. A rigid truck and a tractor-tr
 - [Transportation Vehicles](/view.html?p=notes/technica/production/industry/transportation-vehicles.md) — the system this object belongs to
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md) — the practice it serves
 - [Automobile System](/view.html?p=notes/technica/production/industry/automobile-system.md) — the passenger-vehicle sibling, and the source of much of the shared technology
-- [Product Taxonomy — Trucks](/view.html?p=notes/technica/production/good/product-taxonomy.html) — the goods-side classification this object now appears in
+- [Product Taxonomy — Trucks](/view.html?p=notes/technica/production/product-taxonomy.html) — the goods-side classification this object now appears in

@@ -39,7 +39,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
 | **The yield** | [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) | The measured output per unit land, and the levers that move it |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) | Sub-sectors, industries, land terms and the market organisation |
-| **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) | The harvested and processed products as goods |
+| **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) | The harvested and processed products as goods |
 | **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
 
 ## Reading Order
@@ -135,7 +135,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [Agricultural science](https://en.wikipedia.org/wiki/Agricultural_science) · [Horticulture](https://en.wikipedia.org/wiki/Horticulture) · [Agronomy](https://en.wikipedia.org/wiki/Agronomy)
 - [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) — the sector master this domain sits inside
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that explains the domain
-- [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the goods the domain produces
+- [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the goods the domain produces
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md)
 - [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms

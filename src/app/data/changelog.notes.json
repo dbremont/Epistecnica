@@ -156150,6 +156150,11 @@
     "summary": "Point the production references at the goods shelf under production instead of the social good catalog, now that the goods live inside production.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Add the Goods section: the catalog pages at the section root and the per-industry good directories, with the economic reading cross-linked."
    }
   ]
  },
@@ -164780,194 +164785,279 @@
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/cheese.md",
+  "file_path": "technica/production/industry/food/good/cheese.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/chicken.md",
+  "file_path": "technica/production/industry/food/good/chicken.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/ham.md",
+  "file_path": "technica/production/industry/food/good/ham.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/lemon.md",
+  "file_path": "technica/production/industry/agriculture/good/lemon.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/olive-oil.md",
+  "file_path": "technica/production/industry/food/good/olive-oil.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/readme.md",
+  "file_path": "technica/production/industry/agriculture/good/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/resin.md",
+  "file_path": "technica/production/industry/forest/good/resin.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (forest/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/soybean.md",
+  "file_path": "technica/production/industry/agriculture/good/soybean.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/tobacco.md",
+  "file_path": "technica/production/industry/agriculture/good/tobacco.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (agriculture/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/wine.md",
+  "file_path": "technica/production/industry/food/good/wine.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (food/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/agriculture/wood.md",
+  "file_path": "technica/production/industry/forest/good/wood.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (forest/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/antibiotic.md",
+  "file_path": "technica/production/industry/pharmaceutical/good/antibiotic.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/drug.md",
+  "file_path": "technica/production/industry/pharmaceutical/good/drug.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/fine-chemical.md",
+  "file_path": "technica/production/industry/pharmaceutical/good/fine-chemical.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/healthcare-product.md",
+  "file_path": "technica/production/industry/health/good/healthcare-product.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (health/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/lock.md",
+  "file_path": "technica/production/industry/unclassified/lock.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/pharmaceutical-product.md",
+  "file_path": "technica/production/industry/pharmaceutical/good/pharmaceutical-product.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf, where the article, its parts and its market belong.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/readme.md",
+  "file_path": "technica/production/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -164978,68 +165068,98 @@
   ]
  },
  {
-  "file_path": "technica/production/good/semiconductor/readme.md",
+  "file_path": "technica/production/industry/electronics/semiconductor/good/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (electronics/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/software/readme.md",
+  "file_path": "technica/production/industry/software/good/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (software/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/string-trimmer.md",
+  "file_path": "technica/production/industry/unclassified/string-trimmer.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "content",
     "summary": "New good note: the hand-held line trimmer (motoguadaña) — product formulation, good classification, petrol and electric classes, cutting head and parts, the market, the technical-object reading as a Machine, and the access/consumable/power-source reading.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/telecom/optical-transceiver.md",
+  "file_path": "technica/production/industry/telecommunication/good/optical-transceiver.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (telecommunication/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/telecom/readme.md",
+  "file_path": "technica/production/industry/telecommunication/good/readme.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (telecommunication/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/production/good/telecom/transceiver.md",
+  "file_path": "technica/production/industry/telecommunication/good/transceiver.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "refactor",
     "summary": "Move the good note from the social good shelf to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the good note into the industry that makes it (telecommunication/good/). The catalog stays at the production root; the inbound links are retargeted."
    }
   ]
  },
@@ -165637,6 +165757,56 @@
     "kind": "docs",
     "summary": "Add the agroecosystem note as a `Technical Domain Reality Model`: the field tuple it carries, the simplification and subsidy thesis, the plot/farm/watershed scales, the uses, and what the model deliberately leaves out.",
     "commit": "3aea309c1b88016dbca5ee22ec1e52e0f2b2c95b"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/good/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the food product space readme: cheese, chicken, ham, olive oil and wine, filed under the food industry."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/forest/good/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the forest product space readme: resin and wood, filed under the forest industry."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/pharmaceutical/good/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the pharmaceutical product space readme: the fine chemical, drug, antibiotic and pharmaceutical product chain."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/health/good/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the health product space readme: the healthcare product umbrella."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the unclassified goods directory and readme: lock and string trimmer, held until their industry families are worked."
    }
   ]
  }

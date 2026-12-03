@@ -99,7 +99,7 @@ The lock is a good that sells **security**, not metal. Four things follow:
 - World Customs Organization — HS 2022, heading **8301**: padlocks and locks of base metal; clasps; parts; keys presented separately.
 - [Good](/view.html?p=notes/social/good/good.md) — the good taxonomy this note is classified under.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
-- [Products](/view.html?p=notes/technica/production/good/readme.md) — the product shelf this note is filed on.
+- [Products](/view.html?p=notes/technica/production/readme.md) — the product shelf this note is filed on.
 - [House System](/view.html?p=notes/technica/production/industry/house-system.md) · [Mechanical System](/view.html?p=notes/technica/production/industry/mechanical-system.md) — the technical-object context.
 - [Technical Object Taxonomy](/corpus/notes/technica/technical-object-taxonomy.html) — the classification of the technical object.
 - [Certification](/view.html?p=notes/social/collective/governance/domain/regulation/certification.md) — the standards and conformity reading.

@@ -20,8 +20,8 @@ tags: [note, social, dynamic, production, catalog]
 
 - [Good](/view.html?p=notes/social/good/readme.md) — the goods catalog.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
-- [Agriculture](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the agricultural goods shelf.
-- [Good-Producing Good](/corpus/notes/technica/production/good/good-producing-good.html) — the goods whose product is another good.
+- [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the agricultural goods shelf.
+- [Good-Producing Good](/corpus/notes/technica/production/good-producing-good.html) — the goods whose product is another good.
 - [Public Good](/view.html?p=notes/social/good/public-good.md) — the non-excludable, non-rival case.
 
 ## Where the former production notes went
