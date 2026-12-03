@@ -166726,5 +166726,135 @@
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/quantitative-finance.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the quantitative-finance shelf index: the main working note and the conceptual-model set."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/price.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Price."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-price.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Stock Price."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/bond.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Bond."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/bond-market.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Bond Market."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-market.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Stock Market."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/fixed-income-modelling.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Fixed Income Modelling."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/computational-financial-agent.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: Computational Financial Agent (CFA)."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-design.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Design."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-evolution.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Evolution."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-validation.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Validation."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-implementation.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Implementation."
+   }
+  ]
  }
 ]
