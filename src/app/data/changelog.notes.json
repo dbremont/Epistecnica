@@ -29349,7 +29349,9 @@
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from technica/discipline/geotechnical-engineering.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory."
+    "summary": "Moved from technica/discipline/geotechnical-engineering.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -52275,7 +52277,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "References now link the Mindat and Webmineral corundum entries for the natural alpha phase, its varieties and its localities."
+    "summary": "References now link the Mindat and Webmineral corundum entries for the natural alpha phase, its varieties and its localities.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -52933,7 +52937,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "References now link the Hall-Heroult process that turns the refined alumina into metal."
+    "summary": "References now link the Hall-Heroult process that turns the refined alumina into metal.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -149611,7 +149617,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+    "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -153717,7 +153725,9 @@
    {
     "date": "2026-11-18",
     "kind": "edit",
-    "summary": "References repaired after the corpus sweep (steel and materiotecnia paths) and extended with the heat-treatment and welding notes."
+    "summary": "References repaired after the corpus sweep (steel and materiotecnia paths) and extended with the heat-treatment and welding notes.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -153739,7 +153749,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New practice note: the controlled heating and cooling of metal to fix its structure and properties. Decomposes the purposes (harden, soften, toughen, refine the surface), the problems (distortion, quench cracking, hardenability, decarburisation, retained austenite), the tasks, the cycles (annealing, normalising, hardening, tempering, case hardening, precipitation hardening, induction), the constitutive techniques (TTT/CCT, quenchant, atmosphere), the equipment, instruments, parameters, AMS/ASTM/ISO standards, evaluations and constraints; adds the cycle, transformation and quenching tables and the conceptuum evaluation."
+    "summary": "New practice note: the controlled heating and cooling of metal to fix its structure and properties. Decomposes the purposes (harden, soften, toughen, refine the surface), the problems (distortion, quench cracking, hardenability, decarburisation, retained austenite), the tasks, the cycles (annealing, normalising, hardening, tempering, case hardening, precipitation hardening, induction), the constitutive techniques (TTT/CCT, quenchant, atmosphere), the equipment, instruments, parameters, AMS/ASTM/ISO standards, evaluations and constraints; adds the cycle, transformation and quenching tables and the conceptuum evaluation.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -153771,7 +153783,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New note: the re-meltable polymer class, typed as a Constitutive Technical Object. Decomposes the families (PE, PP, PVC, PS/ABS, PET, PA, PC, PEEK/PPS, PTFE), the parameters (Tg, Tm, crystallinity, melt flow, molecular weight, service temperature), the attributes (re-meltability, weldability, recyclability, anisotropy), the processes (extrude, inject, blow mould, thermoform, additive) and the constraints; adds the amorphous/semi-crystalline, family, processing and thermoplastic-versus-thermoset tables and the conceptuum evaluation."
+    "summary": "New note: the re-meltable polymer class, typed as a Constitutive Technical Object. Decomposes the families (PE, PP, PVC, PS/ABS, PET, PA, PC, PEEK/PPS, PTFE), the parameters (Tg, Tm, crystallinity, melt flow, molecular weight, service temperature), the attributes (re-meltability, weldability, recyclability, anisotropy), the processes (extrude, inject, blow mould, thermoform, additive) and the constraints; adds the amorphous/semi-crystalline, family, processing and thermoplastic-versus-thermoset tables and the conceptuum evaluation.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -154841,7 +154855,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New practice note: joining metal by fusion or pressure into a continuous joint. Decomposes the purposes, the problems (distortion, residual stress, hydrogen cracking, porosity, lack of fusion, HAZ degradation), the tasks including procedure qualification, the processes (SMAW, GMAW, GTAW, SAW, FCAW, resistance, laser/EB, friction stir, oxyfuel), the constitutive techniques (heat input, preheat and PWHT, shielding), the equipment, inspection instruments, parameters including heat input and carbon equivalent, AWS/ISO/ASME standards, evaluations and constraints; adds the process, joint, HAZ and defect tables and the conceptuum evaluation."
+    "summary": "New practice note: joining metal by fusion or pressure into a continuous joint. Decomposes the purposes, the problems (distortion, residual stress, hydrogen cracking, porosity, lack of fusion, HAZ degradation), the tasks including procedure qualification, the processes (SMAW, GMAW, GTAW, SAW, FCAW, resistance, laser/EB, friction stir, oxyfuel), the constitutive techniques (heat input, preheat and PWHT, shielding), the equipment, inspection instruments, parameters including heat input and carbon equivalent, AWS/ISO/ASME standards, evaluations and constraints; adds the process, joint, HAZ and defect tables and the conceptuum evaluation.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -155175,7 +155191,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155210,7 +155227,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New production note: cow production as the cattle enterprise that yields milk, meat, hides, calves and manure. Covers the herd structure and replacement rate, the reproduction calendar (first calving, gestation, calving interval, culling), the rumen-based feeding system (pasture, conserved forage, concentrates, by-products), the outputs and value chains, and the six production systems from extensive ranching to dual-purpose, with links to the beef and dairy production notes and the animal husbandry, health and breeding sets."
+    "summary": "New production note: cow production as the cattle enterprise that yields milk, meat, hides, calves and manure. Covers the herd structure and replacement rate, the reproduction calendar (first calving, gestation, calving interval, culling), the rumen-based feeding system (pasture, conserved forage, concentrates, by-products), the outputs and value chains, and the six production systems from extensive ranching to dual-purpose, with links to the beef and dairy production notes and the animal husbandry, health and breeding sets.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -155291,7 +155310,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155311,7 +155331,9 @@
    {
     "date": "2026-11-19",
     "kind": "feat",
-    "summary": "Add the Battery Industry index: product space, industry segments and links to the supply-chain, cluster and technology notes."
+    "summary": "Add the Battery Industry index: product space, industry segments and links to the supply-chain, cluster and technology notes.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -155321,7 +155343,9 @@
    {
     "date": "2026-11-19",
     "kind": "feat",
-    "summary": "Add the Battery Industry Supply Chain note: materials, refining, components, cell and pack manufacturing, geography, policy and recycling."
+    "summary": "Add the Battery Industry Supply Chain note: materials, refining, components, cell and pack manufacturing, geography, policy and recycling.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -155365,7 +155389,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155427,7 +155452,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155444,7 +155470,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (defense/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (defense/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155760,7 +155787,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155789,7 +155817,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155921,7 +155950,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -155996,7 +156026,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (plastic/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (plastic/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -156064,7 +156095,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (rubber/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (rubber/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -156115,7 +156147,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (energy/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (energy/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -156130,7 +156163,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -156159,7 +156193,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -156183,7 +156218,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -162176,7 +162212,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Point the Finnish thread in the open questions at the new Finland textile case note."
+    "summary": "Point the Finnish thread in the open questions at the new Finland textile case note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -162186,7 +162224,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Finland textile case study: the Finlayson mill and the imperial market, the customs frontier, the 1917 break, the Soviet substitute market, the design and technical-textile exit, and the comparison with Sweden."
+    "summary": "Add the Finland textile case study: the Finlayson mill and the imperial market, the customs frontier, the 1917 break, the Soviet substitute market, the design and technical-textile exit, and the comparison with Sweden.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -162271,7 +162311,9 @@
    {
     "date": "2026-11-26",
     "kind": "docs",
-    "summary": "Add the Real Fabrica de Ferro Sao Joao de Ipanema case: the 1810 charter and mixed company, the Swedish and German technicians, the 1818 blast furnaces, slave labour, Mursa's reforms, the end and the site, and the transplant-model reading."
+    "summary": "Add the Real Fabrica de Ferro Sao Joao de Ipanema case: the 1810 charter and mixed company, the Swedish and German technicians, the 1818 blast furnaces, slave labour, Mursa's reforms, the end and the site, and the transplant-model reading.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -163010,7 +163052,9 @@
    {
     "date": "2026-11-27",
     "kind": "docs",
-    "summary": "Retarget the mission-oriented link to the guidance branch and drop 'innovation' from the label."
+    "summary": "Retarget the mission-oriented link to the guidance branch and drop 'innovation' from the label.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -163075,7 +163119,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -163090,7 +163135,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -163105,7 +163151,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -163120,7 +163167,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (agriculture/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (agriculture/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -163135,7 +163183,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -163190,7 +163239,9 @@
    {
     "date": "2026-11-27",
     "kind": "docs",
-    "summary": "Add how the group built the capacity: six mechanisms (licensed platform, Cat Hai plant, VinES, ecosystem demand, SPAC, overseas plant) with what each bought and cost, and the conclusion that they build installed capacity but not generation capability."
+    "summary": "Add how the group built the capacity: six mechanisms (licensed platform, Cat Hai plant, VinES, ecosystem demand, SPAC, overseas plant) with what each bought and cost, and the conclusion that they build installed capacity but not generation capability.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
+    "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
    }
   ]
  },
@@ -165296,7 +165347,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (apparel/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (apparel/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165324,7 +165376,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165341,7 +165394,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165358,7 +165412,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165375,7 +165430,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165392,7 +165448,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165408,7 +165465,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165425,7 +165483,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165981,7 +166040,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Mining tecnoscience note: the geological-resource field, the exploration-to-refining chain, the technical space and the disciplines that warrant it."
+    "summary": "Add the Mining tecnoscience note: the geological-resource field, the exploration-to-refining chain, the technical space and the disciplines that warrant it.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -165991,7 +166051,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Food tecnoscience note: primary production joined to the post-harvest chain, the preservation techniques, and the sciences behind them."
+    "summary": "Add the Food tecnoscience note: primary production joined to the post-harvest chain, the preservation techniques, and the sciences behind them.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166001,7 +166062,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Electronics tecnoscience note: the layered field from solid-state physics to system design, the fabrication chain and its constraints."
+    "summary": "Add the Electronics tecnoscience note: the layered field from solid-state physics to system design, the fabrication chain and its constraints.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166011,7 +166073,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Chemical tecnoscience note: reaction and separation as one field, the chain from feedstock to formulation, and the thermodynamic bounds."
+    "summary": "Add the Chemical tecnoscience note: reaction and separation as one field, the chain from feedstock to formulation, and the thermodynamic bounds.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166021,7 +166084,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Textile tecnoscience note: the fibre-to-fabric chain, the mechanical and chemical techniques, and the cut against apparel."
+    "summary": "Add the Textile tecnoscience note: the fibre-to-fabric chain, the mechanical and chemical techniques, and the cut against apparel.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166031,7 +166095,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Energy tecnoscience note: conversion, transmission and storage as one field, with the thermodynamic, material and grid bounds."
+    "summary": "Add the Energy tecnoscience note: conversion, transmission and storage as one field, with the thermodynamic, material and grid bounds.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166041,7 +166106,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166051,7 +166117,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166061,7 +166128,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166071,7 +166139,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166081,7 +166150,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166091,7 +166161,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166101,7 +166172,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166111,7 +166183,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166121,7 +166194,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166131,7 +166205,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166141,7 +166216,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166151,7 +166227,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166161,7 +166238,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166171,7 +166249,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166181,7 +166260,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166191,7 +166271,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166201,7 +166282,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166211,7 +166293,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166221,7 +166304,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166231,7 +166315,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166241,7 +166326,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166251,7 +166337,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166261,7 +166348,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166271,7 +166359,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166281,7 +166370,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166291,7 +166381,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166301,7 +166392,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166311,7 +166403,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166321,7 +166414,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166331,7 +166425,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166341,7 +166436,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166351,7 +166447,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166361,7 +166458,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166371,7 +166469,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166381,7 +166480,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166391,7 +166491,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166401,7 +166502,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166411,7 +166513,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (footwear/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (footwear/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166421,7 +166524,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (nonmetallic/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (nonmetallic/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166431,7 +166535,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (nuclear/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (nuclear/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166441,7 +166546,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166451,7 +166557,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166461,7 +166568,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166471,7 +166579,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166481,7 +166590,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166491,7 +166601,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166501,7 +166612,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (logistic/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (logistic/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166511,7 +166623,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (retail/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (retail/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166521,7 +166634,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (tourism/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (tourism/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166531,7 +166645,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (appliances/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (appliances/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166541,7 +166656,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (creative/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (creative/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166551,7 +166667,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166561,7 +166678,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166571,7 +166689,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166581,7 +166700,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166591,7 +166711,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  },
@@ -166601,7 +166722,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
    }
   ]
  }
