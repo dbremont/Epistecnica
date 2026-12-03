@@ -165246,5 +165246,15 @@
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/unclassified/history-of-national-accounts.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Add a history of national accounts essay tracing the shift from political arithmetic and national income estimates to the integrated System of National Accounts."
+   }
+  ]
  }
 ]
