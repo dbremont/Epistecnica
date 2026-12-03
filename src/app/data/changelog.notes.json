@@ -165588,5 +165588,15 @@
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
+ },
+ {
+  "file_path": "nature/matter/geological/weathering.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the weathering note: the in-situ breakdown of rock and soil as a natural process, its three modes and mechanisms, the rate regimes, the long carbon cycle, and the profiles and products it leaves."
+   }
+  ]
  }
 ]
