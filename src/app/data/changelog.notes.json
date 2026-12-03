@@ -165617,5 +165617,15 @@
     "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1"
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/an-essay-on-the-transformation-of-the-brazilian-cerrado.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Cerrado essay: the weathered Oxisols and their constraints, Embrapa and CPAC, liming, the phosphorus reserve, biological nitrogen fixation, tropical breeding, no-till, integrated systems, the Polocentro/PRODECER economics, and the environmental cost."
+   }
+  ]
  }
 ]
