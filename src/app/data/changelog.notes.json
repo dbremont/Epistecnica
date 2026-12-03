@@ -53208,6 +53208,11 @@
     "summary": "New Soil Organic Matter section: the four functions (aggregate structure, water retention, cation exchange, carbon storage), the input-loss balance that decides whether it accumulates, and the reading that soil health and carbon farming are claims about organic matter. Wikipedia reference added.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Reference the Oliveira soil-analysis manual as the laboratory standard behind the routine determinations."
    }
   ]
  },
@@ -165597,6 +165602,16 @@
     "kind": "docs",
     "summary": "Add the weathering note: the in-situ breakdown of rock and soil as a natural process, its three modes and mechanisms, the rate regimes, the long carbon cycle, and the profiles and products it leaves.",
     "commit": "858d90defcc10f5d48486c150a98e3d09ef7b80a"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/business/toolkit/investment/dollar-cost-averaging.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the dollar-cost averaging technique note: the harmonic-mean arithmetic, what the cost-average effect does and does not imply, the windfall confusion with systematic implementation, the frequency/transaction-cost trade-off, the variants and the behavioural reading."
    }
   ]
  }

@@ -41293,5 +41293,15 @@
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
    }
   ]
+ },
+ {
+  "file_path": "books/oliveira-1979-manual-metodos-analise-solo.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Embrapa-SNLCS soil-analysis manual (Oliveira, 1979): the routine suite it standardised, why the convention matters more than the chemistry, and its line through the 1997 and 2011 editions."
+   }
+  ]
  }
 ]
