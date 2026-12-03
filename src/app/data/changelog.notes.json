@@ -165253,7 +165253,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Add a history of national accounts essay tracing the shift from political arithmetic and national income estimates to the integrated System of National Accounts."
+    "summary": "Add a history of national accounts essay tracing the shift from political arithmetic and national income estimates to the integrated System of National Accounts.",
+    "commit": "c4bc5ef144bd094727f015fb10e1815b08da555b"
    }
   ]
  }
