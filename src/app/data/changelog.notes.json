@@ -166011,7 +166011,8 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Add the Agroecosystem Management section: the plan, monitor, control, adapt cycle, its instruments, and the boundary and simplification tensions."
+    "summary": "Add the Agroecosystem Management section: the plan, monitor, control, adapt cycle, its instruments, and the boundary and simplification tensions.",
+    "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
    }
   ]
  },
@@ -166912,7 +166913,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the soil-health note: the physical, chemical and biological indicators, the assessment problem, the management practices, and the critique of the metaphor."
+    "summary": "Add the soil-health note: the physical, chemical and biological indicators, the assessment problem, the management practices, and the critique of the metaphor.",
+    "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
    }
   ]
  },
@@ -166922,7 +166924,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the crop-rotation note: the sequence as a general technique, the effects it is chosen for, the design rules and the economics of the break crop."
+    "summary": "Add the crop-rotation note: the sequence as a general technique, the effects it is chosen for, the design rules and the economics of the break crop.",
+    "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
    }
   ]
  },
@@ -166932,7 +166935,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the functional-vegetation note: the service-crop and service-plant definitions, the function typology, the design decisions, and the Kilwinger et al. (2025) definitional critique."
+    "summary": "Add the functional-vegetation note: the service-crop and service-plant definitions, the function typology, the design decisions, and the Kilwinger et al. (2025) definitional critique.",
+    "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
    }
   ]
  }
