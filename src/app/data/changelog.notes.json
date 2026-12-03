@@ -165624,7 +165624,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Cerrado essay: the weathered Oxisols and their constraints, Embrapa and CPAC, liming, the phosphorus reserve, biological nitrogen fixation, tropical breeding, no-till, integrated systems, the Polocentro/PRODECER economics, and the environmental cost."
+    "summary": "Add the Cerrado essay: the weathered Oxisols and their constraints, Embrapa and CPAC, liming, the phosphorus reserve, biological nitrogen fixation, tropical breeding, no-till, integrated systems, the Polocentro/PRODECER economics, and the environmental cost.",
+    "commit": "7623e1c08a358c1b1d8f1dbfd93a0a05c55514a6"
    }
   ]
  }
