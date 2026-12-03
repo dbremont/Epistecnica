@@ -167123,7 +167123,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the pasture note: the grazed grassland as a production system, sown versus native pasture, the sward, stocking rate and grazing methods, the yield trade-offs and the degradation mechanism."
+    "summary": "Add the pasture note: the grazed grassland as a production system, sown versus native pasture, the sward, stocking rate and grazing methods, the yield trade-offs and the degradation mechanism.",
+    "commit": "701d0fc15e3e8ade59f2e5fcaa83f5e84097ccde"
    }
   ]
  }
