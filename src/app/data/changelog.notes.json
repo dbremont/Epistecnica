@@ -161641,7 +161641,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Link the Ars Lulliana notebook: the concentric circles run over the corpus, so the Art can be read as a working combination generator."
+    "summary": "Link the Ars Lulliana notebook: the concentric circles run over the corpus, so the Art can be read as a working combination generator.",
+    "commit": "4a1e3c7d444f4aa0f05b5191884399be16aed22a",
+    "before": "f055fb242b13e441cf66f08cfa9ec4c42b2608d6"
    }
   ]
  },
