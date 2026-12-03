@@ -166733,7 +166733,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions."
+    "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166743,7 +166744,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the quantitative-finance shelf index: the main working note and the conceptual-model set."
+    "summary": "Add the quantitative-finance shelf index: the main working note and the conceptual-model set.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166753,7 +166755,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Price."
+    "summary": "Imported from the Notion conceptual model: Price.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166763,7 +166766,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Stock Price."
+    "summary": "Imported from the Notion conceptual model: Stock Price.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166773,7 +166777,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Bond."
+    "summary": "Imported from the Notion conceptual model: Bond.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166783,7 +166788,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Bond Market."
+    "summary": "Imported from the Notion conceptual model: Bond Market.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166793,7 +166799,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Stock Market."
+    "summary": "Imported from the Notion conceptual model: Stock Market.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166803,7 +166810,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Fixed Income Modelling."
+    "summary": "Imported from the Notion conceptual model: Fixed Income Modelling.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166813,7 +166821,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: Computational Financial Agent (CFA)."
+    "summary": "Imported from the Notion conceptual model: Computational Financial Agent (CFA).",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166823,7 +166832,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: CFA Design."
+    "summary": "Imported from the Notion conceptual model: CFA Design.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166833,7 +166843,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: CFA Evolution."
+    "summary": "Imported from the Notion conceptual model: CFA Evolution.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166843,7 +166854,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: CFA Validation."
+    "summary": "Imported from the Notion conceptual model: CFA Validation.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  },
@@ -166853,7 +166865,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Imported from the Notion conceptual model: CFA Implementation."
+    "summary": "Imported from the Notion conceptual model: CFA Implementation.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    }
   ]
  }
