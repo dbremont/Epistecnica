@@ -165995,13 +165995,23 @@
   ]
  },
  {
-  "file_path": "technica/general/agroecosystem.md",
+  "file_path": "technica/general/agrotecnica/agroecosystem.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the agroecosystem note as a `Technical Domain Reality Model`: the field tuple it carries, the simplification and subsidy thesis, the plot/farm/watershed scales, the uses, and what the model deliberately leaves out.",
     "commit": "3aea309c1b88016dbca5ee22ec1e52e0f2b2c95b"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the field model into the agrotecnica shelf, beside the techniques it grounds."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Add the Agroecosystem Management section: the plan, monitor, control, adapt cycle, its instruments, and the boundary and simplification tensions."
    }
   ]
  },
@@ -166893,6 +166903,36 @@
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Implementation.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/soil-health.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the soil-health note: the physical, chemical and biological indicators, the assessment problem, the management practices, and the critique of the metaphor."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/crop-rotation.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the crop-rotation note: the sequence as a general technique, the effects it is chosen for, the design rules and the economics of the break crop."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/functional-vegetation.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the functional-vegetation note: the service-crop and service-plant definitions, the function typology, the design decisions, and the Kilwinger et al. (2025) definitional critique."
    }
   ]
  }

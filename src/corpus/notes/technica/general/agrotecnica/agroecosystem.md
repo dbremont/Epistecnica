@@ -74,6 +74,21 @@ The model is built to be operated on, and it earns its place through four uses:
 
 The [Cerrado essay](/view.html?p=notes/miscellanea/an-essay-on-the-transformation-of-the-brazilian-cerrado.md) is a worked case of a model being rebuilt: correcting aluminium toxicity changes the root-zone interface, building a phosphorus reserve changes the nutrient path, tropical cultivars change the phenological state, no-till changes the erosion path, and the new tuple is what made the old field productive. The technology did not change the geology; it changed the model the practice works against — and then the field.
 
+## Agroecosystem Management
+
+> Management is the `Technical Practice` that operates the model: the repeatable pattern of work that decides what to do, watches what happens, and corrects. It is not a fifth element of the tuple; it is the work the tuple exists for.
+
+The practice runs a four-step cycle:
+
+1. **Plan** — choose the rotation, the cultivar, the tillage, the inputs and the drainage for the coming season. Each choice acts on a different element of the model, and the couplings are the reason they cannot be chosen independently.
+2. **Monitor** — measure the states the plan depends on: soil moisture, nutrient status, pest counts, canopy cover. What is measured is what can be corrected; what is not measured is discovered at harvest.
+3. **Control** — intervene when the state deviates: irrigate, spray, cultivate, top-dress. The intervention is a technique, and its timing is usually more consequential than its dose.
+4. **Adapt** — revise the plan against the outcome. The revision is where the practice learns, and where a farm differs from a recipe.
+
+The instruments of the practice are the notes this shelf carries: [Crop Rotation](/view.html?p=notes/technica/general/agrotecnica/crop-rotation.md) sets the temporal sequence, [Functional Vegetation](/view.html?p=notes/technica/general/agrotecnica/functional-vegetation.md) fills the gaps between cash crops, [Soil Health](/view.html?p=notes/technica/general/agrotecnica/soil-health.md) is the state the management is trying to hold, and the fertility and protection programmes act on the nutrient and pest elements of the tuple.
+
+Two tensions define the practice. The first is **boundary**: a decision that is optimal at the plot can be pathological at the watershed — a field drained to shed water quickly sends its nutrients downstream — so the manager has to decide which boundary the decision is being made for, and live with the fact that the two can disagree. The second is **simplification**: intensification buys control by reducing diversity and subsidising the flows, and every simplification removes some of the system's own regulation. Management is the ongoing negotiation between the control the market rewards and the resilience the system needs, and the model is the instrument that makes the trade visible.
+
 ## What the Model Leaves Out
 
 The tuple is deliberately partial. It leaves out **prices, tenure, credit, labour and policy** — the social grammar; it leaves out the **ecosystem as a natural instance** — the biome, the soil, the organisms in themselves, which belong to [Philosophia Naturalis](/view.html?p=notes/philosophia-naturalis-et-operis.md); and it leaves out the **instruments** — the tractor, the sensor, the sprayer — which are technical objects in their own right.

@@ -38,6 +38,10 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Fertilizer** | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) | The nitrogen, phosphorus and potassium supply, and the grades it delivers |
 | **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
 | **The yield** | [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) | The measured output per unit land, and the levers that move it |
+| **Soil health** | [Soil Health](/view.html?p=notes/technica/general/agrotecnica/soil-health.md) | The capacity of the soil to function: indicators, assessment and management |
+| **Crop rotation** | [Crop Rotation](/view.html?p=notes/technica/general/agrotecnica/crop-rotation.md) | The temporal sequence of crops as a technique: diversity, break crops and their effects |
+| **Functional vegetation** | [Functional Vegetation](/view.html?p=notes/technica/general/agrotecnica/functional-vegetation.md) | Vegetation managed for function rather than yield: service crops, covers, buffers |
+| **The field model** | [Agroecosystem](/view.html?p=notes/technica/general/agrotecnica/agroecosystem.md) | The operative model of the field, and its management cycle |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) | Sub-sectors, industries, land terms and the market organisation |
 | **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) | The harvested and processed products as goods |
 | **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
