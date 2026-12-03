@@ -162,6 +162,10 @@ Types of expectations of a producer or investor:
 
 > Income excess value over the prime cost over a period of time.
 
+> Which are Hayek opositions to some of this concepts? Savings, Investments, Net Saving, Net Investments.
+
+> Which are the isues on the defintions of savings and consumption? How does the monetary system accomodates savings?
+
 - [[ Sales - Cost ]]
 
 - A   = Sales 
@@ -406,4 +410,6 @@ Types of expectations of a producer or investor:
 - de Soyres, Gaillard & Young (2023) - What Is Measured in National Accounts?
 - Mügge & Linsi (2021) - The National Accounting Paradox: How Statistical Norms Corrode International Economic Data
 - Aghion, P., Bergeaud, A., Boppart, T., Klenow, P. J., & Li, H. (2019). Missing growth from creative destruction. American Economic Review, 109(8), 2795–2822.
+- https://www.jstor.org/stable/2548607  (The Maintenance of Capital)
 - ...
+
