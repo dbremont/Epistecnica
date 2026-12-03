@@ -31,7 +31,7 @@ tags: [note, agro, irrigation, technique, water]
 ## References
 
 - [Irrigation — Wikipedia](https://en.wikipedia.org/wiki/Irrigation)
-- [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) — the yield lever irrigation supplies
-- [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note
+- [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) — the yield lever irrigation supplies
+- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note
 - [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the medium the water enters, and where the salt accumulates
 - [Energy Storage](/view.html?p=notes/technica/general/fisicatecnica/miscellanea/energy-storage.md) — pumped storage, the irrigation-reservoir cousin

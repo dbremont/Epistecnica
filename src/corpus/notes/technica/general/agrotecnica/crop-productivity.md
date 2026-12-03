@@ -68,7 +68,7 @@ It is a parameter because it is measured, not made: the grower acts on the lever
 | **Genetics** | A variety with higher potential, resistance or quality | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) |
 | **Nutrients** | Relieving the nutrient that limits the crop | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) |
 | **Water** | Relieving drought stress and matching supply to demand | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
-| **Protection** | Reducing the loss to weeds, pests and pathogens | [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) · [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) |
+| **Protection** | Reducing the loss to weeds, pests and pathogens | [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) · [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) |
 | **Management** | Timing, density, rotation and tillage | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
 | **Climate** | The ceiling and the variability — not a lever | [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) |
 
@@ -119,6 +119,6 @@ The concept under evaluation is **Crop Productivity**, defined above as *the har
 - [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) — the protection lever
 - [Thornley (1976). Mathematical Models in Plant Physiology](/view.html?p=documents/books/thornley-1976-mathematical-models-plant-physiology.md) — the plant-level founding text of the process tradition
 - [Thornley & Johnson (1990). Plant and Crop Modelling](/view.html?p=documents/books/thornley-johnson-1990-plant-and-crop-modelling.md) — the crop-level reference every mechanistic model descends from
-- [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note
+- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

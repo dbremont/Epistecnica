@@ -100,5 +100,5 @@ tags: [note, production]
 * PESTEL Analysis guides from industry research portals (e.g., IBISWorld, Statista).
 * Harvard Business Review articles on industry analysis and value chains.
 * [Technology](https://www.bremontix.xyz/lab/ar/Locus-Social-Realitatis/Facet/Knowledge/Technology/)
-* [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note: cultivation, plant health, inputs and the yield reading
-* [Agricultural Research Organisations](/view.html?p=notes/technica/general/agro/agro.md#sec-research-organisations) — the institutes, funders, universities and databases that produce the sector's knowledge
+* [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note: cultivation, plant health, inputs and the yield reading
+* [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the institutes, funders, universities and databases that produce the sector's knowledge

@@ -21,5 +21,5 @@ The APSIM overview describes the modular farming-systems model: soil water and n
 
 ## References
 
-- [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md)
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agro/agro.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md)
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

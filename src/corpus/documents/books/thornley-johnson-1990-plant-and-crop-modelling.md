@@ -27,4 +27,4 @@ The 1990 volume is the crop-level extension of Thornley's 1976 treatise, and the
 
 - [Archive.org — Plant and Crop Modelling (1990)](https://archive.org/details/plantcropmodelli0000thor/page/n17/mode/2up)
 - [Thornley, J. H. M. (1976). Mathematical Models in Plant Physiology](/view.html?p=documents/books/thornley-1976-mathematical-models-plant-physiology.md) — the plant-level predecessor
-- [Crop Productivity — Crop Yield Modelling](/view.html?p=notes/technica/general/agro/crop-productivity.md#sec-crop-yield-modelling) — the process-model tradition this book codified
+- [Crop Productivity — Crop Yield Modelling](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md#sec-crop-yield-modelling) — the process-model tradition this book codified

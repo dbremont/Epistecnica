@@ -16,5 +16,5 @@ tags: [note, social, actor, research-institute, agriculture, united-kingdom]
 ## References
 
 - [Rothamsted Research](https://www.rothamsted.ac.uk/)
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agro/agro.md#sec-research-organisations) — the register this institute belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register this institute belongs to
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline it practises

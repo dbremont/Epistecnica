@@ -149340,12 +149340,12 @@
   ]
  },
  {
-  "file_path": "technica/general/agro/agro.md",
+  "file_path": "technica/general/agrotecnica/agrotecnica.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "move",
-    "summary": "Moved from technica/general/agro/readme.md into the named entry note, and extended with the link to A Guide to Scientific Journals: the agro domain now points at the venues where its sciences publish, and the guide points back."
+    "summary": "Moved from technica/general/agrotecnica/readme.md into the named entry note, and extended with the link to A Guide to Scientific Journals: the agro domain now points at the venues where its sciences publish, and the guide points back."
    },
    {
     "date": "2026-11-18",
@@ -149404,11 +149404,16 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/general/agro/crop-productivity.md",
+  "file_path": "technica/general/agrotecnica/crop-productivity.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -149436,11 +149441,16 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/general/agro/glyphosate.md",
+  "file_path": "technica/general/agrotecnica/glyphosate.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -149451,22 +149461,32 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Repaired the Agro link to the renamed agro.md entry note."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/general/agro/irrigation.md",
+  "file_path": "technica/general/agrotecnica/irrigation.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "feat",
     "summary": "New technique note: irrigation - the application methods (surface, sprinkler and pivot, drip and subsurface drip, sub-irrigation) with what each buys and costs, scheduling by evapotranspiration and soil moisture with deficit irrigation, the two structural long-run costs (waterlogging and salinisation, with the leaching-and-drainage requirement), and irrigation read as a system whose institution - water rights, allocation and pricing - is part of the technique.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted."
    }
   ]
  },
  {
-  "file_path": "technica/general/agro/readme.md",
+  "file_path": "technica/general/agrotecnica/readme.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -149476,7 +149496,7 @@
    {
     "date": "2026-11-18",
     "kind": "remove",
-    "summary": "Moved to technica/general/agro/agro.md; the readme path no longer exists."
+    "summary": "Moved to technica/general/agrotecnica/agrotecnica.md; the readme path no longer exists."
    }
   ]
  },
@@ -155207,7 +155227,7 @@
    {
     "date": "2026-11-18",
     "kind": "remove",
-    "summary": "Folded into technica/general/agro/agro.md as three sections; the standalone register no longer exists."
+    "summary": "Folded into technica/general/agrotecnica/agrotecnica.md as three sections; the standalone register no longer exists."
    }
   ]
  },

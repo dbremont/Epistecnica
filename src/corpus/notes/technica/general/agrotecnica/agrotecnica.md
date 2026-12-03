@@ -1,10 +1,10 @@
 ---
-tags: [note, agro, agriculture, production, domain]
+tags: [note, agrotecnica, agriculture, production, domain]
 ---
 
-# Agro
+# Agrotecnica
 
-> **Agro** is the technical domain that turns land, water, nutrients, organisms and labour into a harvested biological yield. It is the domain of the cultivated field and the managed herd — not the science that explains them, and not the industry that sells what they produce, but the organized work that makes a plant or an animal yield something on purpose.
+> **Agrotecnica** is the technical domain that turns land, water, nutrients, organisms and labour into a harvested biological yield. It is the domain of the cultivated field and the managed herd — not the science that explains them, and not the industry that sells what they produce, but the organized work that makes a plant or an animal yield something on purpose.
 
 > This note is the entry point to the shelf, not a second decomposition. The plant-level practice is decomposed in [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md), the protection apparatus in [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md), the breeding programme in [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md), and the sector that organises them in [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md). What this note adds is the map and the reading order.
 
@@ -12,11 +12,11 @@ tags: [note, agro, agriculture, production, domain]
 
 ### What technical element type does this technical instance belong to?
 
-**Agro belongs to the `Technical Element Set` technical element type — a coherent ensemble of technical elements held together by one bounded field: the cultivated production of biological yield.**
+**Agrotecnica belongs to the `Technical Element Set` technical element type — a coherent ensemble of technical elements held together by one bounded field: the cultivated production of biological yield.**
 
 It is a set and not a single practice because cultivation, protection, breeding, irrigation, fertilization, harvesting and the input industries are different technical element types that co-operate inside one domain. It is not a `Production Technical System` in the narrow sense — that type belongs to a particular organized system (a farm, a plant, a line), and agro is the family of systems and practices, not one of them.
 
-The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agro is the technical work in between — the practices a grower or a herd manager actually runs.
+The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agrotecnica is the technical work in between — the practices a grower or a herd manager actually runs.
 
 ### What is this technical instance?
 
@@ -36,8 +36,8 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **Cattle production** | [Cow Production](/view.html?p=notes/technica/production/industry/agriculture/animal/cow-production.md) | The cow herd: reproduction, feeding, outputs and production systems |
 | **Livestock breeding** | [Livestock Breeding and Genetics](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) | Breeding objectives, selection indices, genetic evaluation |
 | **Fertilizer** | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) | The nitrogen, phosphorus and potassium supply, and the grades it delivers |
-| **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
-| **The yield** | [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) | The measured output per unit land, and the levers that move it |
+| **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
+| **The yield** | [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) | The measured output per unit land, and the levers that move it |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) | Sub-sectors, industries, land terms and the market organisation |
 | **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) | The harvested and processed products as goods |
 | **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
@@ -53,7 +53,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | Input | What it supplies | Note |
 | --- | --- | --- |
 | **Nitrogen, phosphorus, potassium** | The macronutrients that limit yield most often | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) |
-| **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
+| **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
 | **Seed and propagules** | The genetic potential and the starting health of the crop | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) · [Graminor](/view.html?p=notes/social/actor/private/firm/graminor.md) |
 | **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
 | **Machinery and energy** | Power for tillage, sowing, spraying and harvest | [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) |
@@ -136,7 +136,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md) — the sector master this domain sits inside
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that explains the domain
 - [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agriculture/good/readme.md) — the goods the domain produces
-- [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md)
+- [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md)
 - [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 
@@ -220,4 +220,4 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 | **V. 2000–2026** | Intensification with limits, food systems, organic and sustainable redesign, planetary boundaries, models and assessments | The environmental and systems frame replaces the yield-only frame |
 
 > The line that runs through the selection: each period's central artefact is a **method as much as a result** — the trial, the hybrid, the selection index, the epidemic model, the response function, the systems model, the assessment. The agricultural literature is unusually explicit about this, which is why it is a good case for reading science as technique.
-- [Irrigation](/view.html?p=notes/technica/general/agro/irrigation.md) — the water lever: methods, scheduling, and the salinisation cost
+- [Irrigation](/view.html?p=notes/technica/general/agrotecnica/irrigation.md) — the water lever: methods, scheduling, and the salinisation cost
