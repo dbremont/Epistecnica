@@ -161637,6 +161637,11 @@
     "kind": "docs",
     "summary": "Add the Ramon Llull persona note: life, the Art's quaternary and ternary phases, works, and his place as a systematizer of knowledge.",
     "commit": "fb226522e71d852a1c784f268a2cf49153d23817"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link the Ars Lulliana notebook: the concentric circles run over the corpus, so the Art can be read as a working combination generator."
    }
   ]
  },

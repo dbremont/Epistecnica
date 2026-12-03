@@ -58,6 +58,7 @@ The mechanics are the point. The Art uses an alphabet of letters (B–K) for div
 - **The combinatorial tradition.** Lullism runs through [Johann Heinrich Alsted](/view.html?p=notes/social/actor/private/persona/johann-heinrich-alsted.md), [Athanasius Kircher](/view.html?p=documents/books/kircher-1650-musurgia-universalis.md),
   Giordano Bruno and Leibniz's *ars combinatoria*; it is the ancestor of the dream of a universal calculus.
 - **A vernacular philosophy.** Llull wrote philosophy in Catalan at a time when Latin was the default; the choice is part of the method's public, missionary character.
+- **The Art, run.** [Ars Lulliana](/corpus/notes/epistemica/playground/ars-lulliana.html) turns the concentric circles over this corpus: draw a subject from the notes or documents, read it against a dignity and a question, and keep the combination as a link.
 
 ## References
 
