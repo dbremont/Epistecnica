@@ -25259,6 +25259,11 @@
     "summary": "References now link the 15.879 course - the model-building answer to the note's open TODO.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the MIT 15.988 Road Maps self-study course to the references, beside the 15.879 build-first course."
    }
   ]
  },
