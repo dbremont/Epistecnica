@@ -52925,6 +52925,11 @@
     "kind": "move",
     "summary": "Move from nature/alluvial-soil.md: a soil or a mineral is a `Substance / Matter` of the geological shelf, which already holds soil, sediment, rock, mineral, ore and loess.",
     "commit": "98f53ecc9bcbe6bdc962de4bcfb20b343d8acf7e"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -52969,6 +52974,11 @@
     "kind": "move",
     "summary": "Move from nature/colluvial-soil.md: a soil or a mineral is a `Substance / Matter` of the geological shelf, which already holds soil, sediment, rock, mineral, ore and loess.",
     "commit": "98f53ecc9bcbe6bdc962de4bcfb20b343d8acf7e"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -52980,6 +52990,11 @@
     "kind": "move",
     "summary": "Move from nature/desert-aeolian-soils.md: a soil or a mineral is a `Substance / Matter` of the geological shelf, which already holds soil, sediment, rock, mineral, ore and loess.",
     "commit": "98f53ecc9bcbe6bdc962de4bcfb20b343d8acf7e"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -53100,6 +53115,11 @@
     "kind": "move",
     "summary": "Move from nature/peat-organic-soils.md: a soil or a mineral is a `Substance / Matter` of the geological shelf, which already holds soil, sediment, rock, mineral, ore and loess.",
     "commit": "98f53ecc9bcbe6bdc962de4bcfb20b343d8acf7e"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -53198,6 +53218,11 @@
     "kind": "move",
     "summary": "Move from nature/soil-profiles-pedons.md: a soil or a mineral is a `Substance / Matter` of the geological shelf, which already holds soil, sediment, rock, mineral, ore and loess.",
     "commit": "98f53ecc9bcbe6bdc962de4bcfb20b343d8acf7e"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -61128,6 +61153,11 @@
     "kind": "move",
     "summary": "Move from nature/construction/soil-classification-systems.md: the shelf is renamed `nature/result/` — it holds the results of inquiry about nature (equations, laws, models, principles), and `construction` read as if it belonged to the natural elements themselves.",
     "commit": "49d73a6c5008e9f749463e3c35da7ee5a20ff950"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -62180,6 +62210,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -62204,6 +62239,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
@@ -62216,6 +62256,11 @@
     "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
     "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
     "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "refactor",
+    "summary": "Remove the note; it has no inbound links and its content is retired."
    }
   ]
  },
