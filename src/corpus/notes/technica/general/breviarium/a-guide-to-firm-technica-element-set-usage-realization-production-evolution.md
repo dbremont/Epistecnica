@@ -98,7 +98,7 @@ Finally, the capability ladder the trajectory implies:
 
 - [A Guide to Profile a Firm](/view.html?p=notes/technica/general/breviarium/a-guide-to-profile-a-firm.md) — the companion template
 - [Technical Element](/view.html?p=notes/technica/meta/technical-element.md) · [Technical Element Realization](/view.html?p=notes/technica/meta/technical-element-realization.md) · [Technique](/view.html?p=notes/technica/meta/technique.md) — the vocabulary
-- [Production Models](/view.html?p=notes/technica/production/production-models.md) — the production forms the capacity belongs to
+- [Socioproductive Paradigm](/view.html?p=notes/technica/production/socioproductive-paradigm.md) — the production forms the capacity belongs to
 - [Firm Research](/view.html?p=notes/social/collective/governance/domain/research/firm-research.md) — the policy question the realization reading answers
 - [VinFast](/view.html?p=notes/social/actor/private/firm/vinfast.md) · [Vingroup](/view.html?p=notes/social/actor/private/firm/vingroup-joint-stock-company.md) — the worked case
 

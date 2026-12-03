@@ -2,7 +2,7 @@
 tags: [note, social]
 ---
 
-# Production Models
+# Socioproductive Paradigm
 
 > **Vanguard**:  **Productive** Model + **Research** Model + **Business** Model + **Foreign Trade** Models.
 
@@ -11,6 +11,8 @@ tags: [note, social]
 > **Industrial Policy** is a government-led strategic intervention aimed at fostering the growth, competitiveness, and sustainability of specific industries through targeted measures such as incentives, regulations, and infrastructure development.
 
 > A **"Production Model"** is a structured and systematic framework that outlines the processes, methods, and strategies employed in the manufacturing of goods or delivery of services.
+
+> **Socioproductive Paradigm**: A historically situated configuration of productive forces, labor organization, technology, knowledge, ownership, and social coordination that determines how a society organizes the production and distribution of goods and services.
 
 ## Stages
 
@@ -23,6 +25,19 @@ tags: [note, social]
 7. **Knowledge Economy**: This model focuses on producing and managing information and knowledge. Industries in this model heavily rely on intellectual capabilities, innovation, and technology. Examples include software development, research, and high-tech manufacturing.
 8. **Open-Sourced / Collaboratory Production Model**: The open-sourced/collaboratory production model involves decentralized collaboration among individuals or organizations, sharing resources, knowledge, and efforts openly to create and improve products or solutions collectively.
 9. **Digital Society**: Ubiquitous sensors, AI, and Web3 protocols embed computation into agriculture, industry, and daily life. Value migrates to trusted data, decentralized identity, and algorithmic governance. Political questions pivot around privacy, algorithmic bias, and the ownership of collective intelligence.
+
+## Paradigm Characterization
+
+| Dimension |  How to investigated? |
+|---|---|
+| Labor | Who performs the work? |
+| Technology | What tools and productive technologies are used? |
+| Knowledge | How is productive knowledge generated and transmitted? |
+| Coordination | How are productive activities organized? |
+| Ownership | Who controls productive resources? |
+| Surplus | How is surplus generated and distributed? |
+| Exchange | How does production connect to markets? |
+| Social organization | How does production shape social structures? |
 
 ## Development Continuum
 

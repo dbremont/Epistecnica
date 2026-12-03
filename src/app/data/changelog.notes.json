@@ -160859,6 +160859,11 @@
     "summary": "Retarget the Product Space link to the epistemic representation shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
    }
   ]
  },
@@ -161364,6 +161369,11 @@
     "summary": "Open the shelf with the new Production Resource note and name the resource side as what the shelf carries.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
    }
   ]
  },
@@ -162342,6 +162352,11 @@
     "summary": "Point the Finnish thread in the open questions at the new Finland textile case note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
    }
   ]
  },
@@ -162354,6 +162369,11 @@
     "summary": "Add the Finland textile case study: the Finlayson mill and the imperial market, the customs frontier, the 1917 break, the Soviet substitute market, the design and technical-textile exit, and the comparison with Sweden.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
    }
   ]
  },
@@ -163358,6 +163378,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New guide: the four questions for reading a firm technically — the technical element set (inventory and typing of the arsenal, with provenance), usage (act, duty, utilisation, idle assets), realization (the capacity to generate new technical elements, measured by depth, share and rate, with the first-of-kind test), and production evolution (design, installed, actual and effective capacity, the announced-versus-built gap, and the assembly-to-generation ladder); with VinFast as the worked example."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
    }
   ]
  },
@@ -167188,6 +167213,16 @@
     "kind": "docs",
     "summary": "Add the pasture note: the grazed grassland as a production system, sown versus native pasture, the sward, stocking rate and grazing methods, the yield trade-offs and the degradation mechanism.",
     "commit": "701d0fc15e3e8ade59f2e5fcaa83f5e84097ccde"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/socioproductive-paradigm.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Rename from technica/production/production-models.md: retitled Socioproductive Paradigm, adds its own definition and the paradigm-characterization dimensions; the inbound links are retargeted."
    }
   ]
  }

@@ -31,7 +31,7 @@ tags: [note, social, dynamic, production, catalog]
 | `production.md` | This readme — the signpost. |
 | `production-function.md` | [Production Function](/view.html?p=notes/epistemica/singular/production-function.md) — merged into the canonical blueprint. |
 | `production-matrix-change.md` | [Production Matrix](/view.html?p=notes/social/observation/state/matrix.md) — merged as the change section. |
-| `production-models.md` | [Production Models](/view.html?p=notes/technica/production/production-models.md) |
+| `production-models.md` | [Socioproductive Paradigm](/view.html?p=notes/technica/production/socioproductive-paradigm.md) |
 | `production-representation.md` | [Production Representation](/view.html?p=notes/technica/production/production-representation.md) |
 | `fordism.md` | [Fordism](/view.html?p=notes/technica/production/fordism.md) |
 | `servitization.md` | [Servitization](/view.html?p=notes/technica/production/servitization.md) |
