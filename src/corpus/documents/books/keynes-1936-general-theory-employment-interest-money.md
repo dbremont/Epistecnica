@@ -183,6 +183,10 @@ Types of expectations of a producer or investor:
 
 > What underlies the definition?
 
+> Keynes: Investment, includes, therefore,  the increment of capital equipment, whether it consitst of fixed capital, working capital or liquid capital; and the significant differences of definition (apart from the distintction between investment and net investment) are due to the exclusion from investment of one or more of these categories.
+
+> ...
+
 ## The Propensity to Consume
 
 ### The Propensity to Consume I: The Objective Factors
