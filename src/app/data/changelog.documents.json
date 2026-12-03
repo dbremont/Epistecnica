@@ -41306,7 +41306,9 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Link the Embrapa Infoteca record and open-access scan, and name Luiz Bezerra de Oliveira and the collaborators from the record."
+    "summary": "Link the Embrapa Infoteca record and open-access scan, and name Luiz Bezerra de Oliveira and the collaborators from the record.",
+    "commit": "ef7246c1eff1227076958a0be638e16819612255",
+    "before": "3c5ad790ff75f4bbf5bf513e7308c4e57045e4da"
    }
   ]
  }
