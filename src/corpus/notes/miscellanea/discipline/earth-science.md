@@ -10,6 +10,8 @@ tags: [note, earth, geology, geoscience, research, discipline]
 
 > The instrument is technical, the formation natural: a seismometer is decomposed technically, and the Earth it observes is not decomposed here at all (Ambiguity Resolution (`guideline/ambiguity_resolution.md`)). The Earth as a piece of observer-independent reality is a natural instance and belongs under [Philosophia Naturalis et Operis](/view.html?p=notes/philosophia-naturalis-et-operis.md).
 
+The solid-Earth branch has its own shelf and its first discipline profile: [Geoscience](/view.html?p=notes/miscellanea/discipline/geoscience/readme.md) and [Geology](/view.html?p=notes/miscellanea/discipline/geoscience/geology.md).
+
 ## Formulation
 
 ### What epistemic element type does this epistemic instance belong to?

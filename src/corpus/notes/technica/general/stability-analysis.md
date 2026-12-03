@@ -77,7 +77,7 @@ The concept under evaluation is **Stability Analysis**, defined above as *the co
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
 - [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) — the practice this technique is embodied in
 - [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) — where the same technique analyses slopes and retaining systems
-- [Euler–Bernoulli Beam Theory](/view.html?p=notes/miscellanea/discipline/euler-bernoulli-beam-theory.md) — the member model whose stiffness the eigenvalue problem uses
+- [Euler–Bernoulli Beam Theory](/view.html?p=notes/technica/general/euler-bernoulli-beam-theory.md) — the member model whose stiffness the eigenvalue problem uses
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds
 - Timoshenko, S. P., and Gere, J. M. *Theory of Elastic Stability* (1961).
 - EN 1993-1-1. *Eurocode 3: Design of steel structures — General rules* (2005), §6.3 buckling resistance.

@@ -530,17 +530,28 @@ repeated design iterations. Follow them before inventing a new surface.
 
 ## On Technical Notes
 
-- **Discipline notes** live in `miscellanea/discipline/` — one note per technical
-  practice or technique, each with the technica shell and its own
-  decomposition table. The engineering family: `geotechnical-engineering.md`
-  (the ground as support and container), `structural-mechanics.md` (the load
-  path above the foundation), and the two techniques the latter carries —
-  `stability-analysis.md` (`Constitutive Technique`: eigenvalue, limit
-  equilibrium, energy) and `euler-bernoulli-beam-theory.md`
-  (`Technical Principle`: `EI w⁗ = q`, its assumptions and bounds). The
-  structure such a practice designs is read naturally as a `Natural Object` —
-  `nature/body/structure.md`, the discrete body whose parts are
-  held by a load path — never as a second technica root.
+- **Discipline notes** live in `miscellanea/discipline/` — one note per
+  *inquiry domain*, profiling its object of study, methods, claims and
+  sub-fields. They are epistemic profiles, not technique notes: a tool
+  inventory, a single theory or a single practice is a technica note and
+  lives under `technica/`. The engineering family keeps
+  `geotechnical-engineering.md` (the ground as support and container) and
+  `structural-mechanics.md` (the load path above the foundation); the two
+  techniques the latter carries are technica notes —
+  `technica/general/stability-analysis.md` (`Constitutive Technique`:
+  eigenvalue, limit equilibrium, energy) and
+  `technica/general/euler-bernoulli-beam-theory.md` (`Technical Principle`:
+  `EI w⁗ = q`, its assumptions and bounds). The structure such a practice
+  designs is read naturally as a `Natural Object` — `nature/body/structure.md`,
+  the discrete body whose parts are held by a load path — never as a second
+  technica root.
+- **The geoscience shelf** is `miscellanea/discipline/geoscience/` — the
+  discipline home of the solid-Earth sciences, with `readme.md` as its master
+  and `geology.md` as the first discipline profile. It files the inquiry, not
+  the object: the rocks, minerals, sediments and soils it reads stay under
+  `nature/matter/geological/`, and the broader all-sphere domain is
+  `miscellanea/discipline/earth-science.md`. Lab tools, omics method sets and
+  phylogenetics are techniques and live under `technica/general/`.
 
 Multinode notes (`src/corpus/notes/technica/general/es/multinode/`, e.g. `openapi.md`,
 `wildfly.md`, `jobrunr.md`) document one technical

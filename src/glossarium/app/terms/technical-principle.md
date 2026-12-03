@@ -9,6 +9,6 @@ The Euler–Bernoulli beam equation is the worked case: it is a rule the member 
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Euler–Bernoulli Beam Theory](/view.html?p=notes/miscellanea/discipline/euler-bernoulli-beam-theory.md)
+- [Euler–Bernoulli Beam Theory](/view.html?p=notes/technica/general/euler-bernoulli-beam-theory.md)
 - [Principle](/glossarium/?t=principle)
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md)

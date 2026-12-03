@@ -28926,7 +28926,7 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/biology-lab-tools.md",
+  "file_path": "technica/general/biology-lab-tools.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -28938,6 +28938,11 @@
     "kind": "edit",
     "summary": "Give the note its missing h1 and a one-line scope statement; the file had front matter and a table but no title.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a priced equipment inventory is a technical object set, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -29136,6 +29141,11 @@
     "summary": "Remote-sensing link repointed to the production/industry note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Link the new geoscience shelf and its Geology discipline profile."
    }
   ]
  },
@@ -29258,12 +29268,17 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/euler-bernoulli-beam-theory.md",
+  "file_path": "technica/general/euler-bernoulli-beam-theory.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from technica/discipline/euler-bernoulli-beam-theory.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a single technical principle is a technica note, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -29280,13 +29295,18 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/genome-wide-phylogenetics.md",
+  "file_path": "technica/general/genome-wide-phylogenetics.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "move",
     "summary": "Move from the nature corpus; Genome Wide Phylogenetics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: an inference method is a technique, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -29302,13 +29322,18 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/geoscience.md",
+  "file_path": "miscellanea/discipline/geoscience/readme.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "move",
     "summary": "Move from social/structural/technical/guide/: the Geoscience material is a discipline note, not a structural element of the social corpus.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Retire the imported Geoscience stub into the shelf master: keep its field table, state the cut against earth-science.md, and open the shelf with Geology as its first profile."
    }
   ]
  },
@@ -29545,13 +29570,18 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/metabolomics.md",
+  "file_path": "technica/general/metabolomics.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "move",
     "summary": "Move from the nature corpus; Metabolomics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -29874,12 +29904,17 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/stability-analysis.md",
+  "file_path": "technica/general/stability-analysis.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from technica/discipline/stability-analysis.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a single constitutive technique is a technica note, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -29937,13 +29972,18 @@
   ]
  },
  {
-  "file_path": "miscellanea/discipline/transcriptomics-proteomics.md",
+  "file_path": "technica/general/transcriptomics-proteomics.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "move",
     "summary": "Move from the nature corpus; Transcriptomics Proteomics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/."
    }
   ]
  },
@@ -165469,6 +165509,16 @@
     "summary": "Add the essay comparing conventional meat agriculture with cellular biomanufacturing: the two production functions, cost structure, scale economics, techno-economic and life-cycle evidence, the classification problem, and what would have to be true for cultivated meat to reach commodity cost.",
     "commit": "5f949d427b26b54faec9f74b1754f4bf4556ac94",
     "before": "104458ba31088aa9e4870b629236124888fd1226"
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/geoscience/geology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Geology discipline profile: the five formulation questions, the sub-field, method, artifact, standard and constraint decomposition, and the conceptuum evaluation."
    }
   ]
  }
