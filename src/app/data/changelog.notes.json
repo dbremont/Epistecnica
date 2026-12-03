@@ -52929,7 +52929,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -52978,7 +52980,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -52994,7 +52998,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -53119,7 +53125,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -53222,7 +53230,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -61157,7 +61167,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -62214,7 +62226,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -62243,7 +62257,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
@@ -62260,7 +62276,9 @@
    {
     "date": "2026-12-03",
     "kind": "refactor",
-    "summary": "Remove the note; it has no inbound links and its content is retired."
+    "summary": "Remove the note; it has no inbound links and its content is retired.",
+    "commit": "3d2fb2b25f74710911cc1e74d05491da21b87f2b",
+    "before": "bd3fe12810f5892a29595094a249f5b7093dda69"
    }
   ]
  },
