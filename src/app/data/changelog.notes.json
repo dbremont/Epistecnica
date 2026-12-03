@@ -47367,7 +47367,9 @@
    {
     "date": "2026-11-18",
     "kind": "feat",
-    "summary": "New natural note: Brangus as a composite beef breed, 3/8 Brahman and 5/8 Angus. Types it as an organism population held to a breeding standard rather than a natural kind; decomposes the ancestry contributions, colour, heat and parasite tolerance, carcass and maternal performance, frame and production uses, with the subtropical environment as the bound. Adds the ancestry-fraction, composite-family and cow-production sections and the conceptuum evaluation of a breed that is a standard, not a species."
+    "summary": "New natural note: Brangus as a composite beef breed, 3/8 Brahman and 5/8 Angus. Types it as an organism population held to a breeding standard rather than a natural kind; decomposes the ancestry contributions, colour, heat and parasite tolerance, carcass and maternal performance, frame and production uses, with the subtropical environment as the bound. Adds the ancestry-fraction, composite-family and cow-production sections and the conceptuum evaluation of a breed that is a standard, not a species.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2",
+    "before": "429dc47716f7cec96ae6650866c9d680f99d6a8b"
    }
   ]
  },
@@ -102370,7 +102372,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -155251,7 +155254,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -155268,7 +155272,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -155283,7 +155288,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -155320,7 +155326,8 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Rewrite the sector profile as the merged Agrifood master: primary production and the post-harvest chain in one sector."
+    "summary": "Rewrite the sector profile as the merged Agrifood master: primary production and the post-harvest chain in one sector.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -155509,7 +155516,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -163229,7 +163237,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165011,7 +165020,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165033,7 +165043,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165055,7 +165066,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165077,7 +165089,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165099,7 +165112,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165121,7 +165135,8 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Merge the agriculture and food good spaces into one Agrifood product index."
+    "summary": "Merge the agriculture and food good spaces into one Agrifood product index.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165160,7 +165175,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165182,7 +165198,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165204,7 +165221,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -165471,7 +165489,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -166184,7 +166203,8 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Rewrite as Foodtecnica: the single technical field joining primary production (agrotecnica) to post-harvest processing and the cold chain."
+    "summary": "Rewrite as Foodtecnica: the single technical field joining primary production (agrotecnica) to post-harvest processing and the cold chain.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -166277,7 +166297,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -166293,7 +166314,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -166309,7 +166331,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -167056,7 +167079,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -167066,7 +167090,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -167076,7 +167101,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  },
@@ -167086,7 +167112,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted."
+    "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
+    "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
    }
   ]
  }
