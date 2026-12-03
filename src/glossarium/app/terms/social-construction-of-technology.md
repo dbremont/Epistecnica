@@ -10,5 +10,5 @@ SCOT is the empirical companion of technical code and the rival of technological
 
 - Pinch, T. J., & Bijker, W. E. (1984). The Social Construction of Facts and Artefacts: Or How the Sociology of Science and the Sociology of Technology Might Benefit Each Other. *Social Studies of Science*, 14(3), 399–441.
 - Bijker, W. E. (1995). *Of Bicycles, Bakelites, and Bulbs: Toward a Theory of Sociotechnical Change*. MIT Press.
-- [A Guide to the Study of the History of Technology](/view.html?p=notes/miscellanea/unclassified/a-guide-to-the-study-of-the-history-of-technology.md)
+- [A Guide to the Study of the History of Technology](/view.html?p=notes/miscellanea/a-guide-to-the-study-of-the-history-of-technology.md)
 - [Technical Code](/glossarium/?t=technical-code)

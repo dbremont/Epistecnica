@@ -90,7 +90,7 @@ The *dépôts littéraires* and the portfolios of drawings gave the Conservatoir
 - [Société d'encouragement pour l'industrie nationale](/view.html?p=notes/social/collective/governance/actor/instance/development/societe-encouragement-industrie-nationale.md) — the 1801 society that worked alongside the Conservatoire
 - [France](/view.html?p=notes/social/collective/polity/instance/fra/france.md) — the polity
 - [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) — the element type
-- [A Guide to Historical Technical Literature](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-technical-literature.md) — the corpus reading on technical texts
+- [A Guide to Historical Technical Literature](/view.html?p=notes/miscellanea/a-guide-to-historical-technical-literature.md) — the corpus reading on technical texts
 
 ## References
 

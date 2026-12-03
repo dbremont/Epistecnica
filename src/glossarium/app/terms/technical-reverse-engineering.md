@@ -14,4 +14,4 @@ Reverse engineering is one of the principal channels of technical diffusion, and
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
 - [Technique](/view.html?p=notes/technica/meta/technique.md)
-- [Technology Diffusion in Early 19th-Century Europe](/view.html?p=notes/miscellanea/unclassified/on-the-diffusion-of-technology-in-early-19th-century-europe.md)
+- [Technology Diffusion in Early 19th-Century Europe](/view.html?p=notes/miscellanea/on-the-diffusion-of-technology-in-early-19th-century-europe.md)

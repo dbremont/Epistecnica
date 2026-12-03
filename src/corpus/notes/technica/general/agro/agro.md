@@ -137,7 +137,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that explains the domain
 - [Agricultural Product Space](/view.html?p=notes/technica/production/good/agriculture/readme.md) — the goods the domain produces
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agro/glyphosate.md)
-- [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/unclassified/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
+- [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 
 ### Top 50 Agricultural and Related Scientific Publications (1600–2026)

@@ -24,7 +24,7 @@ Governance is the umbrella of the public side of the [Collective](/view.html?p=n
 
 ## Governance essays on the writing shelf
 
-> The essays on the policy process, the state and public services, development and industrial policy, industry and location, innovation, and political and economic thought now sit in the [informe shelf](/view.html?p=notes/social/collective/governance/writing/informe/readme.md), grouped by topic. The remaining miscellanea essays stay at [unclassified](/explorer.html?dir=notes/miscellanea/unclassified).
+> The essays on the policy process, the state and public services, development and industrial policy, industry and location, innovation, and political and economic thought now sit in the [informe shelf](/view.html?p=notes/social/collective/governance/writing/informe/readme.md), grouped by topic. The remaining miscellanea essays stay at [unclassified](/explorer.html?dir=notes/miscellanea).
 
 ## Historical regimes
 
