@@ -28942,7 +28942,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: a priced equipment inventory is a technical object set, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: a priced equipment inventory is a technical object set, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29145,7 +29146,9 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Link the new geoscience shelf and its Geology discipline profile."
+    "summary": "Link the new geoscience shelf and its Geology discipline profile.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -29278,7 +29281,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: a single technical principle is a technica note, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: a single technical principle is a technica note, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29306,7 +29310,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: an inference method is a technique, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: an inference method is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29333,7 +29338,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Retire the imported Geoscience stub into the shelf master: keep its field table, state the cut against earth-science.md, and open the shelf with Geology as its first profile."
+    "summary": "Retire the imported Geoscience stub into the shelf master: keep its field table, state the cut against earth-science.md, and open the shelf with Geology as its first profile.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29581,7 +29587,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29878,6 +29885,13 @@
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from technica/discipline/reliability-engineering.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -29914,7 +29928,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: a single constitutive technique is a technica note, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: a single constitutive technique is a technica note, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -29942,6 +29957,13 @@
     "date": "2026-11-18",
     "kind": "move",
     "summary": "Moved from technica/discipline/structural-mechanics.md into the single discipline shelf at miscellanea/discipline/. The note carries the `discipline` tag so the discipline reading is inferred from the annotation, not from the old directory. It also carries the `technica` tag, so the technica atlas finds it by annotation rather than by directory."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -29983,7 +30005,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/."
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  },
@@ -35934,6 +35957,13 @@
     "kind": "create",
     "summary": "New note: the arch, filed on the body shelf as an instance of Structure, not as a new root and not in technica. The curve is a path rather than a profile: the arch stands when a line of thrust can be found inside its own material for every load it must carry, and falls when none exists. It is distinguished from the beam by material requirement rather than by shape — a beam needs a material that can pull, an arch only one that can push, which is why masonry builds arches. Forms (semicircular, segmental, pointed, flat), parts (voussoir, abutment), quantities (thrust, rise, thickness) and two bounds: no tension, and the four-hinge mechanism.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -35945,6 +35975,13 @@
     "kind": "create",
     "summary": "New note: the beam, the member in bending. Three quantities decide it — span, second moment of area and elastic modulus — and deflection scales with the fourth power of the span, which is why a small increase in span is a large increase in depth. Kinds by support condition (simply supported, cantilever, continuous), attributes (second moment of area, deflection) and two distinct bounds: bending stress for strength, serviceability for use. It is also the corpus case of a theory with a stated bound, since Euler-Bernoulli assumes small deflections.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -35967,6 +36004,13 @@
     "kind": "create",
     "summary": "New note: the column, the member in axial compression whose characteristic failure is buckling rather than crushing. The Euler load pi^2 EI/L^2 makes the point in its exponents: capacity falls with the square of the length, so slenderness governs rather than area, and effective length rather than physical length is what enters. Three regimes — short crushes, long buckles elastically, intermediate does both and is empirical — and the stability bound is the shelf case where imperfections matter most, because the ideal formula is an upper bound.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -36048,6 +36092,13 @@
     "summary": "The instance prose names the arch, and the reference list now links the six member, support and connection notes the table had asserted without notes, plus the load-path property.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc",
     "before": "5ee6f2c43005f049ab0d873d1394ed3172356c67"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -58147,6 +58198,13 @@
     "kind": "create",
     "summary": "New note: the load path, the attribute that makes a structure one body rather than a heap of members, and the one the corpus leans on without a note. Interaction-derived quantity, with three attributes and a failure mode each: continuity (an unbroken route in media that can carry the action — the failure behind most collapses), directness (what the optimal trusses of Michell minimise) and redundancy (the number of independent routes, which is what makes failure graceful). Kinds: primary, secondary and funicular paths.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -60024,6 +60082,13 @@
     "kind": "move",
     "summary": "Move from nature/construction/continuous-body/eulers-critical-load.md: the shelf is renamed `nature/result/` — it holds the results of inquiry about nature (equations, laws, models, principles), and `construction` read as if it belonged to the natural elements themselves.",
     "commit": "49d73a6c5008e9f749463e3c35da7ee5a20ff950"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Retarget the moved technique note's link to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
+    "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
    }
   ]
  },
@@ -165499,7 +165564,8 @@
     "summary": "Imported from the Notion `Finantecnica` export block: **Decentralised Application (dApp)**, the stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
    }
-  ] },
+  ]
+ },
  {
   "file_path": "miscellanea/an-essay-on-meat-production-systems.md",
   "logs": [
@@ -165518,7 +165584,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the Geology discipline profile: the five formulation questions, the sub-field, method, artifact, standard and constraint decomposition, and the conceptuum evaluation."
+    "summary": "Add the Geology discipline profile: the five formulation questions, the sub-field, method, artifact, standard and constraint decomposition, and the conceptuum evaluation.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
    }
   ]
  }
