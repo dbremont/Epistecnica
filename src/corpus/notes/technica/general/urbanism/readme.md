@@ -26,5 +26,5 @@ This shelf is the technical reading of urbanism. The social and policy reading l
 - [Construction](/view.html?p=notes/technica/general/construction.md) — the building practice beneath the objects.
 - [House](/view.html?p=notes/technica/general/house.md) — the dwelling and its systems.
 - [Real Estate](/view.html?p=notes/technica/production/industry/realstate/readme.md) — the sector that produces the built stock.
-- [Waste Management](/view.html?p=notes/technica/production/industry/waste-management.md) — the wider waste domain.
-- [Wastewater Treatment](/view.html?p=notes/technica/production/industry/wastewater-treatment.md) — the treatment side of drainage.
+- [Waste Management](/view.html?p=notes/technica/production/industry/unclassified/waste-management.md) — the wider waste domain.
+- [Wastewater Treatment](/view.html?p=notes/technica/production/industry/unclassified/wastewater-treatment.md) — the treatment side of drainage.

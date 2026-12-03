@@ -33,8 +33,8 @@ tags: [note, apparel, garments]
 ## See also
 
 - [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the fabric technology upstream.
-- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the fabric supplier and the buyer of garment capacity.
-- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the fibre-to-fabric system.
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile/textile-industry.md) — the fabric supplier and the buyer of garment capacity.
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the fibre-to-fabric system.
 
 ## References
 

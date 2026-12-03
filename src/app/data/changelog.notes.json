@@ -152116,7 +152116,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/advertising-services.md",
+  "file_path": "technica/general/industry/creative/advertising-services.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152128,7 +152128,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/apparel-production.md",
+  "file_path": "technica/general/industry/apparel/apparel-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152140,7 +152140,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/appliance-production.md",
+  "file_path": "technica/general/industry/appliances/appliance-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152152,7 +152152,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/aromatization-practice.md",
+  "file_path": "technica/general/industry/personalcare/aromatization-practice.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152164,7 +152164,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/automation-regime.md",
+  "file_path": "technica/general/industry/imachinary/automation-regime.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152176,7 +152176,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/automobile-system.md",
+  "file_path": "technica/general/industry/transportation/automobile-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152188,7 +152188,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/biotech-production-ecosystem.md",
+  "file_path": "technica/general/industry/pharmaceutical/biotech-production-ecosystem.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152200,7 +152200,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/carbon-fiber.md",
+  "file_path": "technica/general/industry/material/carbon-fiber.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -152210,7 +152210,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/chemical-basics.md",
+  "file_path": "technica/general/industry/chemical/chemical-basics.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152239,7 +152239,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/cleaning-practice.md",
+  "file_path": "technica/general/industry/personalcare/cleaning-practice.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152251,7 +152251,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/cnc-machining.md",
+  "file_path": "technica/general/industry/machinetool/cnc-machining.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152263,7 +152263,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/construction-project-system.md",
+  "file_path": "technica/general/industry/construction/construction-project-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152275,7 +152275,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/construction-technology.md",
+  "file_path": "technica/general/industry/construction/construction-technology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152287,7 +152287,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/cooking-practice.md",
+  "file_path": "technica/general/industry/food/cooking-practice.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152299,7 +152299,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/dairy-production.md",
+  "file_path": "technica/general/industry/food/dairy-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152311,7 +152311,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/dam-system.md",
+  "file_path": "technica/general/industry/construction/dam-system.md",
   "logs": [
    {
     "date": "2026-11-13",
@@ -152323,7 +152323,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/defense-systems.md",
+  "file_path": "technica/general/industry/defense/defense-systems.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152335,7 +152335,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/digital-twin.md",
+  "file_path": "technica/general/industry/software/digital-twin.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152347,7 +152347,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/digitalization-regime.md",
+  "file_path": "technica/general/industry/software/digitalization-regime.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152370,7 +152370,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/electronic-circuit.md",
+  "file_path": "technica/general/industry/electronics/electronic-circuit.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152382,7 +152382,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/electronic-design-automation.md",
+  "file_path": "technica/general/industry/electronics/electronic-design-automation.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152394,7 +152394,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/electronics-technology.md",
+  "file_path": "technica/general/industry/electronics/electronics-technology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152417,7 +152417,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/footwear-production.md",
+  "file_path": "technica/general/industry/footwear/footwear-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152429,7 +152429,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/gallium-nitride.md",
+  "file_path": "technica/general/industry/electronics/gallium-nitride.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152446,7 +152446,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/hand-power-tool-production.md",
+  "file_path": "technica/general/industry/tool/hand-power-tool-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152458,7 +152458,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/home-maintenance-practice.md",
+  "file_path": "technica/general/industry/unclassified/home-maintenance-practice.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152470,7 +152470,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/house-system.md",
+  "file_path": "technica/general/industry/construction/house-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152482,7 +152482,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/industrial-machinery.md",
+  "file_path": "technica/general/industry/imachinary/industrial-machinery.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152494,7 +152494,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/interior-environment.md",
+  "file_path": "technica/general/industry/construction/interior-environment.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152506,7 +152506,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/laboratory-tooling.md",
+  "file_path": "technica/general/industry/tool/laboratory-tooling.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152518,7 +152518,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/laser-doppler-vibrometer.md",
+  "file_path": "technica/general/industry/tool/laser-doppler-vibrometer.md",
   "logs": [
    {
     "date": "2026-11-17",
@@ -152529,7 +152529,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/logistics-system.md",
+  "file_path": "technica/general/industry/logistic/logistics-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152541,7 +152541,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/machine-tool-production.md",
+  "file_path": "technica/general/industry/machinetool/machine-tool-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152553,7 +152553,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/material-technology.md",
+  "file_path": "technica/general/industry/material/material-technology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152565,7 +152565,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/materiotecnia.md",
+  "file_path": "technica/general/industry/material/materiotecnia.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152577,7 +152577,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/meat-production.md",
+  "file_path": "technica/general/industry/food/meat-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152589,7 +152589,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/mechanical-system.md",
+  "file_path": "technica/general/industry/imachinary/mechanical-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152608,7 +152608,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/metals-production.md",
+  "file_path": "technica/general/industry/metal/metals-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152620,7 +152620,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/metrology-services.md",
+  "file_path": "technica/general/industry/tool/metrology-services.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152632,7 +152632,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/mining-system.md",
+  "file_path": "technica/general/industry/mining/mining-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152644,7 +152644,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/naval-shipbuilding.md",
+  "file_path": "technica/general/industry/transportation/naval-shipbuilding.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152656,7 +152656,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/nonmetallic-production.md",
+  "file_path": "technica/general/industry/nonmetallic/nonmetallic-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152668,7 +152668,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/nuclear-system.md",
+  "file_path": "technica/general/industry/nuclear/nuclear-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152680,7 +152680,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/paper-production.md",
+  "file_path": "technica/general/industry/unclassified/paper-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152692,7 +152692,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/personal-care-production.md",
+  "file_path": "technica/general/industry/personalcare/personal-care-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152704,7 +152704,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/pharma-pipeline.md",
+  "file_path": "technica/general/industry/pharmaceutical/pharma-pipeline.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152727,7 +152727,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/plastics-production.md",
+  "file_path": "technica/general/industry/plastic/plastics-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152739,7 +152739,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/product-lifecycle.md",
+  "file_path": "technica/general/industry/unclassified/product-lifecycle.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152751,7 +152751,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/radar.md",
+  "file_path": "technica/general/industry/electronics/radar.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152763,7 +152763,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/rare-earth-elements.md",
+  "file_path": "technica/general/industry/mining/rare-earth-elements.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152780,7 +152780,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/remote-sensing.md",
+  "file_path": "technica/general/industry/unclassified/remote-sensing.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152792,7 +152792,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/retail-supply-demand-matching.md",
+  "file_path": "technica/general/industry/retail/retail-supply-demand-matching.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152804,7 +152804,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/robotics-systems.md",
+  "file_path": "technica/general/industry/imachinary/robotics-systems.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152816,7 +152816,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/rubber-production.md",
+  "file_path": "technica/general/industry/rubber/rubber-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152828,7 +152828,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/seafood-production.md",
+  "file_path": "technica/general/industry/food/seafood-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152840,7 +152840,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/semiconductor-fabrication.md",
+  "file_path": "technica/general/industry/electronics/semiconductor-fabrication.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152852,7 +152852,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/semiconductor-technology.md",
+  "file_path": "technica/general/industry/electronics/semiconductor-technology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152864,7 +152864,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/software-production.md",
+  "file_path": "technica/general/industry/software/software-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152876,7 +152876,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/software-technology.md",
+  "file_path": "technica/general/industry/software/software-technology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152888,7 +152888,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/stationary-energy-storage.md",
+  "file_path": "technica/general/industry/energy/stationary-energy-storage.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152900,7 +152900,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/steel.md",
+  "file_path": "technica/general/industry/metal/steel.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152917,7 +152917,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/technical-abiogenic-material.md",
+  "file_path": "technica/general/industry/material/technical-abiogenic-material.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152929,7 +152929,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/technical-biogenic-material.md",
+  "file_path": "technica/general/industry/material/technical-biogenic-material.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152960,7 +152960,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/technical-material.md",
+  "file_path": "technica/general/industry/material/technical-material.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152984,7 +152984,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/textile-production.md",
+  "file_path": "technica/general/industry/textile/textile-production.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -152996,7 +152996,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/tourism-system.md",
+  "file_path": "technica/general/industry/tourism/tourism-system.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -153008,7 +153008,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/transistor.md",
+  "file_path": "technica/general/industry/electronics/transistor.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -153020,7 +153020,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/transportation-vehicles.md",
+  "file_path": "technica/general/industry/transportation/transportation-vehicles.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -153032,7 +153032,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/truck.md",
+  "file_path": "technica/general/industry/transportation/truck.md",
   "logs": [
    {
     "date": "2026-11-17",
@@ -153043,7 +153043,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/unmanned-aerial-vehicle.md",
+  "file_path": "technica/general/industry/transportation/unmanned-aerial-vehicle.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -153055,7 +153055,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/visiotechnology.md",
+  "file_path": "technica/general/industry/electronics/visiotechnology.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -153067,7 +153067,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/waste-management.md",
+  "file_path": "technica/general/industry/unclassified/waste-management.md",
   "logs": [
    {
     "date": "2026-11-13",
@@ -153079,7 +153079,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/wastewater-treatment.md",
+  "file_path": "technica/general/industry/unclassified/wastewater-treatment.md",
   "logs": [
    {
     "date": "2026-11-13",
@@ -153091,7 +153091,7 @@
   ]
  },
  {
-  "file_path": "technica/general/industry/well-logging.md",
+  "file_path": "technica/general/industry/mining/well-logging.md",
   "logs": [
    {
     "date": "2026-11-08",
@@ -155164,13 +155164,18 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/3d-printing.md",
+  "file_path": "technica/production/industry/machinetool/3d-printing.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "feat",
     "summary": "New technique note: 3D printing / additive manufacturing - the process family (material extrusion, vat photopolymerisation, powder bed fusion, binder jetting, directed energy deposition) with materials and tolerances, what the technique buys (no tooling, geometry that could not exist otherwise, consolidation), what it costs (surface finish, anisotropy, flat per-part cost, the qualification burden), and the process chain with post-processing as the hidden cost centre.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155274,7 +155279,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/automation-regime.md",
+  "file_path": "technica/production/industry/imachinary/automation-regime.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -155282,6 +155287,11 @@
     "summary": "References now link the Control System note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155343,7 +155353,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/cnc-machining.md",
+  "file_path": "technica/production/industry/machinetool/cnc-machining.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -155351,6 +155361,11 @@
     "summary": "References now link the 3D printing note as the additive counterpart.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155402,17 +155417,22 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/dairy-production.md",
+  "file_path": "technica/production/industry/food/dairy-production.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link cow production as the biology the dairy system runs on."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/defense-systems.md",
+  "file_path": "technica/production/industry/defense/defense-systems.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -155420,6 +155440,11 @@
     "summary": "References now link Green's Arming Japan.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (defense/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155725,12 +155750,17 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/hall-heroult-process.md",
+  "file_path": "technica/production/industry/metal/hall-heroult-process.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New practice note: the electrolytic reduction of alumina dissolved in molten cryolite. Decomposes the purposes, problems (starvation, anode consumption, energy loss, PFC emission, contamination), tasks (electrolyte, feed, temperature, tapping, anode change), the general and constitutive techniques, the cell, anode, lining, bath and metal pad, the instruments, the parameters (cell voltage, line current, bath temperature, alumina window, current efficiency, specific energy), the constraints and the verification/validation pair; adds the cell, energy and history sections and the conceptuum evaluation. Links to bauxite, alumina, aluminium and metals production."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155747,7 +155777,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/laser-doppler-vibrometer.md",
+  "file_path": "technica/production/industry/tool/laser-doppler-vibrometer.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -155755,6 +155785,11 @@
     "summary": "Radar links repointed to the fisicatecnica radar note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155876,12 +155911,17 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/metals-production.md",
+  "file_path": "technica/production/industry/metal/metals-production.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link the Hall-Heroult process the smelter line runs and the welding operation the system names."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -155946,12 +155986,17 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/plastics-production.md",
+  "file_path": "technica/production/industry/plastic/plastics-production.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link the thermoplastic note the extruders and moulders process."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (plastic/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -156009,12 +156054,17 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/rubber-production.md",
+  "file_path": "technica/production/industry/rubber/rubber-production.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "New Synthetic Rubber section: natural polyisoprene against the cracker-based families (SBR, BR, EPDM, butyl) with a property table, the wartime Buna and GR-S origin as the case where a supply interruption converts a commodity into a national programme, and the blend-not-substitution reading that keeps natural and synthetic production coexisting."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (rubber/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -156048,7 +156098,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/stationary-energy-storage.md",
+  "file_path": "technica/production/industry/energy/stationary-energy-storage.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156061,16 +156111,26 @@
     "summary": "New Battery Energy Storage Systems section: lithium-ion as the dominant grid chemistry, the services a BESS sells (frequency response, arbitrage, capacity and firming, congestion), and the three engineering realities that set asset life (degradation and augmentation, thermal runaway and the safety codes, round-trip efficiency and duration). Wikipedia reference added.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (energy/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/steel.md",
+  "file_path": "technica/production/industry/metal/steel.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link the heat-treatment and welding notes that act on the grades the table classifies."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -156087,7 +156147,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/transportation-vehicles.md",
+  "file_path": "technica/production/industry/transportation/transportation-vehicles.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156095,11 +156155,16 @@
     "summary": "References now carry the vehicle as the carrier of a payload in transit, against the production-system reading of the note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/truck.md",
+  "file_path": "technica/production/industry/transportation/truck.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156114,6 +156179,11 @@
     "summary": "Retarget the product-taxonomy link to the goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -162995,52 +163065,77 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/bioeconomy.md",
+  "file_path": "technica/production/industry/unclassified/bioeconomy.md",
   "logs": [
    {
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: feedstock, processes, outputs and the policy claim; Brazil as the strongest case."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/transport-industry.md",
+  "file_path": "technica/production/industry/transportation/transport-industry.md",
   "logs": [
    {
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: road, rail, maritime, aerospace and the systems layer, and why the sector is the hardest to reposition."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/biofertiliser.md",
+  "file_path": "technica/production/industry/chemical/biofertiliser.md",
   "logs": [
    {
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: inoculants, mechanism, advantage and the specificity limit; the strategic substitute for imported fertiliser."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/precision-agriculture.md",
+  "file_path": "technica/production/industry/agriculture/precision-agriculture.md",
   "logs": [
    {
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: positioning, sensing, decision and actuation, and the uneven economics of adoption."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (agriculture/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/cosmetics-industry.md",
+  "file_path": "technica/production/industry/personalcare/cosmetics-industry.md",
   "logs": [
    {
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New sector note: formulation, regulation, supply chain and the biodiversity input; the low-capital entry sector."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -165189,7 +165284,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/apparel-production.md",
+  "file_path": "technica/production/industry/apparel/apparel-production.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165197,6 +165292,11 @@
     "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the upstream Textile Production.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (apparel/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -165213,18 +165313,23 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/machining-system.md",
+  "file_path": "technica/production/industry/machinetool/machining-system.md",
   "logs": [
    {
     "date": "2026-11-28",
     "kind": "feat",
     "summary": "New technical-element note: the machining system as a Production Technical System - the removal stations (turning, milling, drilling, boring, grinding, broaching, gear cutting, sawing), the non-conventional stations (EDM, ECM, laser, waterjet, ultrasonic), tooling, workholding, drive axes, the NC interface, in-process metrology, the material/part constraints, the conceptual evaluation, and the QA on why different materials and alloys select different machining systems.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/product-lifecycle.md",
+  "file_path": "technica/production/industry/unclassified/product-lifecycle.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165232,11 +165337,16 @@
     "summary": "Cross-link the Technical Product Cycle as the cross-generation reading.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/technical-abiogenic-material.md",
+  "file_path": "technica/production/industry/material/technical-abiogenic-material.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -165244,11 +165354,16 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/technical-biogenic-material.md",
+  "file_path": "technica/production/industry/material/technical-biogenic-material.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -165256,11 +165371,16 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/technical-material.md",
+  "file_path": "technica/production/industry/material/technical-material.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -165268,22 +165388,32 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/textile-industry.md",
+  "file_path": "technica/production/industry/textile/textile-industry.md",
   "logs": [
    {
     "date": "2026-11-29",
     "kind": "docs",
     "summary": "Retarget the Product Space link to the epistemic representation shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/textile-production.md",
+  "file_path": "technica/production/industry/textile/textile-production.md",
   "logs": [
    {
     "date": "2026-11-29",
@@ -165291,6 +165421,11 @@
     "summary": "Cross-link the new Textile Technical Domain, Textile Industry and the downstream Apparel Production.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (textile/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  },
@@ -165837,6 +165972,636 @@
     "kind": "docs",
     "summary": "Add the unclassified goods directory and readme: lock and string trimmer, held until their industry families are worked.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/mining/mining-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Mining tecnoscience note: the geological-resource field, the exploration-to-refining chain, the technical space and the disciplines that warrant it."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/food-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Food tecnoscience note: primary production joined to the post-harvest chain, the preservation techniques, and the sciences behind them."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/electronics-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Electronics tecnoscience note: the layered field from solid-state physics to system design, the fabrication chain and its constraints."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/chemical/chemical-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Chemical tecnoscience note: reaction and separation as one field, the chain from feedstock to formulation, and the thermodynamic bounds."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/textile/textile-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Textile tecnoscience note: the fibre-to-fabric chain, the mechanical and chemical techniques, and the cut against apparel."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/energy/energy-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Energy tecnoscience note: conversion, transmission and storage as one field, with the thermodynamic, material and grid bounds."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/mining/mining-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/mining/well-logging.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/mining/rare-earth-elements.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (mining/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/meat-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/seafood-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/food/cooking-practice.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (food/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/semiconductor-fabrication.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/semiconductor-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/transistor.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/gallium-nitride.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/electronic-circuit.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/electronic-design-automation.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/electronics-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/radar.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/electronics/visiotechnology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (electronics/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/machinetool/machine-tool-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (machinetool/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/material/carbon-fiber.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/material/material-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/material/materiotecnia.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (material/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/construction-project-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/construction-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/dam-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/house-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/interior-environment.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/transportation/automobile-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/transportation/naval-shipbuilding.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/transportation/unmanned-aerial-vehicle.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/chemical/chemical-basics.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/pharmaceutical/pharma-pipeline.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/pharmaceutical/biotech-production-ecosystem.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (pharmaceutical/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/personalcare/personal-care-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/personalcare/aromatization-practice.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/personalcare/cleaning-practice.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (personalcare/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/software/software-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/software/software-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/software/digitalization-regime.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/software/digital-twin.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (software/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/footwear/footwear-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (footwear/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/nonmetallic/nonmetallic-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (nonmetallic/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/nuclear/nuclear-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (nuclear/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/tool/hand-power-tool-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/tool/laboratory-tooling.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/tool/metrology-services.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (tool/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/imachinary/industrial-machinery.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/imachinary/mechanical-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/imachinary/robotics-systems.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (imachinary/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/logistic/logistics-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (logistic/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/retail/retail-supply-demand-matching.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (retail/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/tourism/tourism-system.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (tourism/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/appliances/appliance-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (appliances/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/creative/advertising-services.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (creative/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/paper-production.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/waste-management.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/wastewater-treatment.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/remote-sensing.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/home-maintenance-practice.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/unclassified/unit.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note."
    }
   ]
  }

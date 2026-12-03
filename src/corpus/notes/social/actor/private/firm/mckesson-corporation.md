@@ -82,7 +82,7 @@ McKesson is one of the "big three" pharmaceutical distributors, with Cardinal He
 - [Pharmaceutical Product](/view.html?p=notes/technica/production/industry/pharmaceutical/good/pharmaceutical-product.md) — the product McKesson distributes
 - [Healthcare Product](/view.html?p=notes/technica/production/industry/health/good/healthcare-product.md) — the umbrella class
 - [Logistics](/view.html?p=notes/technica/production/industry/logistic/logistics.md) — the technical practice the firm runs at scale
-- [Pharmaceutical Pipeline](/view.html?p=notes/technica/production/industry/pharma-pipeline.md) — the production system upstream of distribution
+- [Pharmaceutical Pipeline](/view.html?p=notes/technica/production/industry/pharmaceutical/pharma-pipeline.md) — the production system upstream of distribution
 - [Pharma Firm Space](/view.html?p=notes/social/actor/private/firm/pharma/pharma-firm-space.md) — the firm-space frame for pharmaceutical firms
 - [Supply Chain Security](/view.html?p=notes/social/collective/governance/domain/production/supply-chain-security.md) — the resilience problem the distribution layer carries
 

@@ -16,7 +16,7 @@ tags: [note, production, fertilizer, agrochemical, chemical-industry]
 
 It is a system because it is a set of plants and resources whose interaction delivers a product: the ammonia plant, the acid plants, the potash refinery, the granulation line and the blending operation do not each make fertilizer — together they do. It is readable as a `Production Technical Object` when a single product is considered, and as a `Technical Element Set` when the industry's standards and institutions are included.
 
-The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
+The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
 
 ### What is this technical instance?
 

@@ -7,7 +7,7 @@ tags: [note, materials]
 > **Technical Biogenic Material** is worked matter from living feedstocks: lumber, paper,
 > leather, charcoal, natural rubber, and bioplastics — substances whose origin is
 > presently or recently living and whose biogenic character survives transformation. Child of
-> [Technical Material](/view.html?p=notes/technica/production/industry/technical-material.md); feedstock reading in
+> [Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md); feedstock reading in
 > [Natural Biogenic](/view.html?p=notes/nature/life/molecular/biogenic-material.md). Petroleum-derived polymers are
 > deliberately excluded here — their origin is ambiguous, so they classify at the parent
 > (see the parent QA). Worked per
@@ -64,7 +64,7 @@ exception): inputs consumed by technical activity, individuated by living feedst
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (workflow, expansion rules, multi-root forest rule)
-- [Technical Material](/view.html?p=notes/technica/production/industry/technical-material.md) (parent: all intentionally transformed matter; ambiguous cases live there)
-- [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/technical-abiogenic-material.md) (sibling: mineral-feedstock family)
+- [Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md) (parent: all intentionally transformed matter; ambiguous cases live there)
+- [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md) (sibling: mineral-feedstock family)
 - [Natural Biogenic](/view.html?p=notes/nature/life/molecular/biogenic-material.md) (feedstock reading: all matter made by life)
-- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain)
+- [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) (the matter-manipulation domain)

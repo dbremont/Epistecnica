@@ -127,7 +127,7 @@ The concept under evaluation is **Bauxite**, defined above as *the residual rock
 - [Red mud](https://en.wikipedia.org/wiki/Red_mud)
 - [Ore](/view.html?p=notes/nature/matter/geological/ore.md) — the economic reading of the same body
 - [Aluminium Oxide](/view.html?p=notes/nature/matter/aluminium-oxide.md) — the product the rock is refined into
-- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/hall-heroult-process.md) — the electrolysis that turns the alumina into metal
+- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/metal/hall-heroult-process.md) — the electrolysis that turns the alumina into metal
 - [Rock](/view.html?p=notes/nature/matter/geological/rock.md) · [Mineral](/view.html?p=notes/nature/matter/geological/mineral.md) · [Sedimentary Cover](/view.html?p=notes/nature/matter/geological/sedimentary-cover.md)
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

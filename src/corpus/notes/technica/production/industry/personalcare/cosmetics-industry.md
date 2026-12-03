@@ -27,7 +27,7 @@ qa:
 
 ## See also
 
-- [Bioeconomy](/view.html?p=notes/technica/production/industry/bioeconomy.md)
+- [Bioeconomy](/view.html?p=notes/technica/production/industry/unclassified/bioeconomy.md)
 - [Chemical](/explorer.html?dir=notes/technica/production/industry/chemical)
 - [Nova Indústria Brasil](/view.html?p=notes/social/collective/governance/writing/case/case-study-nova-industria-brasil.md)
 - [Brazil](/view.html?p=notes/social/collective/polity/instance/bra/brazil.md)

@@ -31,6 +31,6 @@ tags: [note, production, manufacturing, additive-manufacturing]
 ## References
 
 - [3D printing — Wikipedia](https://en.wikipedia.org/wiki/3D_printing)
-- [CNC Machining](/view.html?p=notes/technica/production/industry/cnc-machining.md) — the subtractive counterpart
+- [CNC Machining](/view.html?p=notes/technica/production/industry/machinetool/cnc-machining.md) — the subtractive counterpart
 - [Additive Manufacturing — Wikipedia](https://en.wikipedia.org/wiki/Additive_manufacturing)
 - [Metrology](/view.html?p=notes/technica/general/metrology.md) — how the printed part is checked

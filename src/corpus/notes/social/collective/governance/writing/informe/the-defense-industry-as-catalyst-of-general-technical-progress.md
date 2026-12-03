@@ -154,7 +154,7 @@ A defense industry passes when it forces competence (P1), anchors a cluster (P2)
 ## References
 
 - [Defense Industry](/view.html?p=notes/technica/production/industry/defense/readme.md) — the industry's technologies, products, and actors
-- [Defense Systems](/view.html?p=notes/technica/production/industry/defense-systems.md) — the technical ensemble read as a `Production Technical System`
+- [Defense Systems](/view.html?p=notes/technica/production/industry/defense/defense-systems.md) — the technical ensemble read as a `Production Technical System`
 - [Joint Industry Research Development Project](/view.html?p=notes/social/collective/governance/domain/research/joint-industry-research-development-project.md) — the learning reading of the same procurement
 - [Japan's Defense Buildups as a Learning Ladder](/view.html?p=notes/social/collective/governance/writing/case/case-study-japanese-defense-buildup.md) — the worked case
 - [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — the industrial cluster, from Marshall's district to Porter's competitive advantage

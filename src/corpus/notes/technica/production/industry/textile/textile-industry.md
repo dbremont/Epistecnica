@@ -6,7 +6,7 @@ tags: [note, production, textile]
 
 > The **textile industry** converts fibre into yarn, yarn into fabric and fabric into finished textiles — home textiles, carpets, technical textiles and made-ups — and supplies the apparel industry downstream. It is among the oldest manufacturing industries and the most globally relocated: the mill economy that began the industrial revolution in Lancashire now runs through China, India, Vietnam, Bangladesh, Turkey and Italy.
 
-> The industry is not the technology. The technical field is the [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md); the industry is the fibre producers, spinners, weavers, knitters, dyehouses, finishers, machinery makers and testing bodies that own and operate it. Apparel assembly is a separate industry, downstream: [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md).
+> The industry is not the technology. The technical field is the [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md); the industry is the fibre producers, spinners, weavers, knitters, dyehouses, finishers, machinery makers and testing bodies that own and operate it. Apparel assembly is a separate industry, downstream: [Apparel Production](/view.html?p=notes/technica/production/industry/apparel/apparel-production.md).
 
 ## Product space
 
@@ -75,8 +75,8 @@ The upgrading ladder is the standard one for buyer-driven chains: cut-make (CM) 
 ## See also
 
 - [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the technical field the industry operates
-- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the fibre-to-fabric production system
-- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md) — the downstream garment system
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the fibre-to-fabric production system
+- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel/apparel-production.md) — the downstream garment system
 - [Product Space](/view.html?p=notes/epistemica/representation/production/product-space.md) — textiles as a bundle of adjacent capabilities
 - [Technical Product Cycle](/view.html?p=notes/social/collective/governance/domain/production/technical-product-cycle.md) — the mature-product and relocation reading
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the within-chain move the ladder describes

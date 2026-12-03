@@ -555,6 +555,15 @@ repeated design iterations. Follow them before inventing a new surface.
   `miscellanea/discipline/earth-science.md`. Lab tools, omics method sets and
   phylogenetics are techniques and live under `technica/general/`.
 
+- **Industry tecnoscience notes** — every industry directory under
+  `technica/production/industry/<industry>/` carries
+  `<industry>-tecnoscience.md`: the technical-domain reading of the industry
+  — the field, its technical space, the sciences that warrant it, the chain
+  and its constraints — linked to the industry readme, the technical-domain
+  notes and the discipline notes. The industry root keeps only `readme.md`
+  and the tecnoscience note; the technical elements live inside the
+  directory, and the goods under its `good/`.
+
 Multinode notes (`src/corpus/notes/technica/general/es/multinode/`, e.g. `openapi.md`,
 `wildfly.md`, `jobrunr.md`) document one technical
 instance with the shell from the canonical technica guide

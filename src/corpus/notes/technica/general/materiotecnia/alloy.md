@@ -14,7 +14,7 @@ tags: [note, production, materials-science, metallurgy]
 
 **Alloy belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
 
-It is a constitutive object because it does not act: it is the material a component is made of, and its properties are the constraints the designer works inside. It is read beside [Steel](/view.html?p=notes/technica/production/industry/steel.md), which is the dominant alloy family and carries the composition, microstructure and grade tables; this note owns the concept that Steel is one case of.
+It is a constitutive object because it does not act: it is the material a component is made of, and its properties are the constraints the designer works inside. It is read beside [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md), which is the dominant alloy family and carries the composition, microstructure and grade tables; this note owns the concept that Steel is one case of.
 
 ### What is this technical instance?
 
@@ -93,7 +93,7 @@ The concept under evaluation is **Alloy**, defined above as *a metal-based mater
 - https://en.wikipedia.org/wiki/Precipitation_hardening
 - https://en.wikipedia.org/wiki/Shape-memory_alloy
 - https://en.wikipedia.org/wiki/High-entropy_alloy
-- [Steel](/view.html?p=notes/technica/production/industry/steel.md) — the dominant alloy family, with the grade tables
+- [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md) — the dominant alloy family, with the grade tables
 - [Heat Treatment](/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md) — the cycles that turn a composition into a property
 - [Welding](/view.html?p=notes/technica/general/welding.md) — joining the families, and the weldability that limits it
 - [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the materials shelf this note belongs to

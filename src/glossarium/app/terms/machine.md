@@ -18,6 +18,6 @@ Read as a **technical machine**, the term names a drive, motion or power package
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Machine-Tool Production](/view.html?p=notes/technica/production/industry/machine-tool-production.md)
+- [Machine-Tool Production](/view.html?p=notes/technica/production/industry/machinetool/machine-tool-production.md)
 - [Tool](/glossarium/?t=tool)
 - [Technical System](/glossarium/?t=technical-system)

@@ -70,6 +70,6 @@ The concept under evaluation is **Waste Management System**, defined above as *t
 - https://en.wikipedia.org/wiki/Materials_recovery_facility
 - https://en.wikipedia.org/wiki/Sanitary_landfill
 - https://en.wikipedia.org/wiki/Anaerobic_digestion
-- [Wastewater Treatment System](/view.html?p=notes/technica/production/industry/wastewater-treatment.md) — the liquid effluents, a distinct works
+- [Wastewater Treatment System](/view.html?p=notes/technica/production/industry/unclassified/wastewater-treatment.md) — the liquid effluents, a distinct works
 - [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) — the ground practice behind liners and covers
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

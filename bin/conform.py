@@ -42,7 +42,7 @@ DEFAULT_FILES = [
     NOTE / "technica/general/energy-technology.md",
     NOTE / "technica/general/physical-material-technology.md",
     NOTE / "technica/computation/representation.md",
-    NOTE / "technica/production/industry/machining-system.md",
+    NOTE / "technica/production/industry/machinetool/machining-system.md",
 ]
 
 HEADER = "| Instance Tree Path | Description |"

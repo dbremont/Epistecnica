@@ -9,9 +9,9 @@ tags: [note, materials]
 > objects, and products. The counterpart of
 > [Natural Material](/view.html?p=notes/nature/natural-material.md) (matter as found); the two meet
 > at feedstocks, where the formation is natural and the object technical. Children:
-> [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/technical-biogenic-material.md) (from
+> [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md) (from
 > living feedstocks) and
-> [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/technical-abiogenic-material.md) (from
+> [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md) (from
 > mineral feedstocks). Worked per
 > [How to decompose any technical instance?](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md).
 
@@ -88,10 +88,10 @@ No-repetition exception); full expansion lives in the child notes, not here.
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (workflow, expansion rules, multi-root forest rule)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`) (means/end typing; default-root rule)
-- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain)
-- [Materiotecnia](/view.html?p=notes/technica/production/industry/materiotecnia.md) (material investigation and design discipline)
+- [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) (the matter-manipulation domain)
+- [Materiotecnia](/view.html?p=notes/technica/production/industry/material/materiotecnia.md) (material investigation and design discipline)
 - [Natural Material](/view.html?p=notes/nature/natural-material.md) (counterpart: all untransformed matter)
 - [Natural Biogenic](/view.html?p=notes/nature/life/molecular/biogenic-material.md) (feedstock reading: all matter made by life)
 - [Natural Abiogenic](/view.html?p=notes/nature/earth-material.md) (feedstock reading: all physical matter not made by life)
-- [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/technical-biogenic-material.md) (child: living-feedstock family)
-- [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/technical-abiogenic-material.md) (child: mineral-feedstock family)
+- [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md) (child: living-feedstock family)
+- [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md) (child: mineral-feedstock family)

@@ -16,7 +16,7 @@ tags: [note, machining, manufacturing, production, machine-tools]
 
 The typing turns on the boundary with its own parts. A single machine tool is a `Production Support` — a `Machine` (the drive and motion package) carrying a `Production Tool` (the edge, wheel or electrode that bears on the workpiece) — and on its own it transforms nothing; the transformation is realised only when stations, tooling, workholding, motion and checking are organised together and the part passes through them. The system, not the machine, is the element that delivers the part. Read the same way, a machining *practice* — the routines a shop follows to select, set up, run and inspect a cut — is a `Technical Practice`, and the collection of stations and their tooling is a `Technical Element Set`. Both are secondary readings, recorded here as prose rather than as second roots.
 
-The boundary that matters is subtractive versus additive. A [3D Printing](/view.html?p=notes/technica/production/industry/3d-printing.md) system builds a part by adding material; a machining system reaches the same geometry by removing it, and that difference decides the process economics — machining needs a blank and tool access, additive needs neither, and the two meet in the hybrid cell that prints near-net and machines the critical surfaces.
+The boundary that matters is subtractive versus additive. A [3D Printing](/view.html?p=notes/technica/production/industry/machinetool/3d-printing.md) system builds a part by adding material; a machining system reaches the same geometry by removing it, and that difference decides the process economics — machining needs a blank and tool access, additive needs neither, and the two meet in the hybrid cell that prints near-net and machines the critical surfaces.
 
 ### What is this technical instance?
 
@@ -142,7 +142,7 @@ The concept under evaluation is **Machining System**, defined above as *the orga
 - Groover, Mikell P. *Fundamentals of Modern Manufacturing: Materials, Processes, and Systems*. Wiley.
 - Kalpakjian, Serope, and Steven R. Schmid. *Manufacturing Engineering and Technology*. Pearson.
 - *ASM Handbook, Volume 16: Machining*. ASM International.
-- [CNC Machining](/view.html?p=notes/technica/production/industry/cnc-machining.md) — the programmed control layer of these stations
-- [3D Printing](/view.html?p=notes/technica/production/industry/3d-printing.md) — the additive counterpart
+- [CNC Machining](/view.html?p=notes/technica/production/industry/machinetool/cnc-machining.md) — the programmed control layer of these stations
+- [3D Printing](/view.html?p=notes/technica/production/industry/machinetool/3d-printing.md) — the additive counterpart
 - [Machine Tool Industry](/view.html?p=notes/technica/production/industry/machinetool/readme.md) — the industry that builds the stations
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

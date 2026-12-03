@@ -174,8 +174,8 @@ The concept under evaluation is **Reliability Engineering**, defined above as *t
 - Nelson, W. (2004). *Accelerated testing: Statistical models, test plans, and data analyses*. Wiley. — the life–stress models behind the extrapolation
 - Weibull, W. (1951). A statistical distribution function of wide applicability. *Journal of Applied Mechanics*, 18(3), 293–297. — the life distribution the hazard-shape reading comes from
 - [Dependability](/view.html?p=notes/technica/computation/dependability.md) — reliability as a property of computational systems
-- [Home Maintenance Practice](/view.html?p=notes/technica/production/industry/home-maintenance-practice.md) — the maintenance practice that realizes inherent reliability
-- [Metrology Services](/view.html?p=notes/technica/production/industry/metrology-services.md) — the measurement that makes the evidence credible
+- [Home Maintenance Practice](/view.html?p=notes/technica/production/industry/unclassified/home-maintenance-practice.md) — the maintenance practice that realizes inherent reliability
+- [Metrology Services](/view.html?p=notes/technica/production/industry/tool/metrology-services.md) — the measurement that makes the evidence credible
 - [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) · [Stability Analysis](/view.html?p=notes/technica/general/stability-analysis.md) — the limit-state practice whose failure modes reliability engineering quantifies
 - [Product Safety](/corpus/notes/social/good/safety.html) — the hazard catalogue a reliability programme feeds
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms

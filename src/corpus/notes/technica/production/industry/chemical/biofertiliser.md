@@ -24,7 +24,7 @@ qa:
 ## See also
 
 - [Agriculture](/view.html?p=notes/technica/production/industry/agriculture/readme.md)
-- [Bioeconomy](/view.html?p=notes/technica/production/industry/bioeconomy.md)
+- [Bioeconomy](/view.html?p=notes/technica/production/industry/unclassified/bioeconomy.md)
 - [Embrapa](/view.html?p=notes/social/collective/governance/actor/instance/research/bra/brazilian-agricultural-research-corporation-embrapa.md)
 - [Nova Indústria Brasil](/view.html?p=notes/social/collective/governance/writing/case/case-study-nova-industria-brasil.md)
 

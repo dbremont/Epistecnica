@@ -141,6 +141,6 @@ The concept under evaluation is **Hall–Héroult Process**, defined above as *t
 - [Cryolite](https://en.wikipedia.org/wiki/Cryolite) · [Anode effect](https://en.wikipedia.org/wiki/Anode_effect)
 - [Aluminium Oxide](/view.html?p=notes/nature/matter/aluminium-oxide.md) — the feed the process reduces
 - [Bauxite](/view.html?p=notes/nature/matter/geological/bauxite.md) — the rock the alumina comes from
-- [Metals Production](/view.html?p=notes/technica/production/industry/metals-production.md) — the system the potline belongs to
+- [Metals Production](/view.html?p=notes/technica/production/industry/metal/metals-production.md) — the system the potline belongs to
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

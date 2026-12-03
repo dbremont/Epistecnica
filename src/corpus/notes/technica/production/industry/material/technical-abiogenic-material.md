@@ -7,7 +7,7 @@ tags: [note, materials]
 > **Technical Abiogenic Material** is worked matter from mineral feedstocks: steel, glass,
 > cement, concrete, silicon, and ceramics — substances whose origin is non-living and whose
 > transformation is furnace-, kiln-, and reactor-intensive. Child of
-> [Technical Material](/view.html?p=notes/technica/production/industry/technical-material.md); feedstock reading in
+> [Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md); feedstock reading in
 > [Natural Abiogenic](/view.html?p=notes/nature/earth-material.md). Worked per
 > [How to decompose any technical instance?](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md).
 
@@ -60,8 +60,8 @@ exception): inputs consumed by technical activity, individuated by mineral feeds
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (workflow, expansion rules, multi-root forest rule)
-- [Technical Material](/view.html?p=notes/technica/production/industry/technical-material.md) (parent: all intentionally transformed matter)
-- [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/technical-biogenic-material.md) (sibling: living-feedstock family)
+- [Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md) (parent: all intentionally transformed matter)
+- [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md) (sibling: living-feedstock family)
 - [Natural Abiogenic](/view.html?p=notes/nature/earth-material.md) (feedstock reading: all physical matter not made by life)
-- [Material Technology](/view.html?p=notes/technica/production/industry/material-technology.md) (the matter-manipulation domain)
-- [Materiotecnia](/view.html?p=notes/technica/production/industry/materiotecnia.md) (material investigation and design discipline)
+- [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) (the matter-manipulation domain)
+- [Materiotecnia](/view.html?p=notes/technica/production/industry/material/materiotecnia.md) (material investigation and design discipline)

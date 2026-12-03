@@ -67,4 +67,4 @@ The applications follow from the measurement being non-contact and direct in vel
 - [Doppler Effect](/view.html?p=notes/nature/phenomena/doppler-effect.md) — the phenomenon, and the factor of two
 - [Interference](/view.html?p=notes/nature/phenomena/interference.md) · [Polarisation](/view.html?p=notes/nature/phenomena/polarisation.md) — the physics inside the head
 - [Radar](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/radar.md) — the sibling instrument, typed the same way
-- [Metrology Services](/view.html?p=notes/technica/production/industry/metrology-services.md) — the practice this instrument serves
+- [Metrology Services](/view.html?p=notes/technica/production/industry/tool/metrology-services.md) — the practice this instrument serves

@@ -93,7 +93,7 @@ It is a domain aggregate rather than a `Production Technical System` because it 
 - [Battery Industry](/view.html?p=notes/technica/production/industry/battery/readme.md) — the industry that owns and operates these technical elements.
 - [Battery Industry Supply Chain](/view.html?p=notes/technica/production/industry/battery/supply-chain.md) — materials, components and manufacturing stages.
 - [Battery Industry Cluster](/view.html?p=notes/technica/production/industry/battery/cluster.md) — the geographic and industrial organisation of battery production.
-- [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/stationary-energy-storage.md) — the grid-system application.
+- [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/energy/stationary-energy-storage.md) — the grid-system application.
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the cross-carrier energy domain.
 - [Lithium](/view.html?p=notes/nature/matter/chemical/lithium.md) — the material element.
 

@@ -10,9 +10,9 @@ tags: [note, truck, vehicles, transport, freight]
 
 ### What technical element type does this technical instance belong to?
 
-**The truck belongs to the `Production Technical Object` technical element type** — a produced machine, typed as the [radar](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/radar.md) and the [laser Doppler vibrometer](/view.html?p=notes/technica/production/industry/laser-doppler-vibrometer.md) on this shelf are typed.
+**The truck belongs to the `Production Technical Object` technical element type** — a produced machine, typed as the [radar](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/radar.md) and the [laser Doppler vibrometer](/view.html?p=notes/technica/production/industry/tool/laser-doppler-vibrometer.md) on this shelf are typed.
 
-Its parent is a system: [transportation vehicles](/view.html?p=notes/technica/production/industry/transportation-vehicles.md) is the `Production Technical System` covering autos, trucks, buses and motorcycles, and the truck is one object inside it. Readable secondarily as a `Machine` where its function is the actuation of transport rather than the artefact itself.
+Its parent is a system: [transportation vehicles](/view.html?p=notes/technica/production/industry/transportation/transportation-vehicles.md) is the `Production Technical System` covering autos, trucks, buses and motorcycles, and the truck is one object inside it. Readable secondarily as a `Machine` where its function is the actuation of transport rather than the artefact itself.
 
 ### What is this technical instance?
 
@@ -30,7 +30,7 @@ The modular cut is the other thing to understand. A rigid truck and a tractor-tr
 
 ### What is the recursive instance decomposition of this technical instance?
 
-> Boundary: one vehicle, decomposed to its constituents, its kinds, the configuration that decides its legality and its performance, and the evaluations that accept it. The freight system it serves belongs to [logistics](/view.html?p=notes/technica/production/industry/logistics-system.md); the road it damages belongs to the civil notes.
+> Boundary: one vehicle, decomposed to its constituents, its kinds, the configuration that decides its legality and its performance, and the evaluations that accept it. The freight system it serves belongs to [logistics](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md); the road it damages belongs to the civil notes.
 >
 > Identity: Instance Tree Path is the stable identifier of each row; every path is unique and complete from the root; backticked segments name a type, plain segments an instance.
 
@@ -68,7 +68,7 @@ The modular cut is the other thing to understand. A rigid truck and a tractor-tr
 - Highway Research Board. (1962). *The AASHO road test: Report 5, pavement research* (Special Report 61E). National Academy of Sciences. — the fourth-power law of axle load against pavement damage, which is the origin of axle limits
 - Heisler, H. (2002). *Advanced vehicle technology* (2nd ed.). Butterworth-Heinemann. — chassis, driveline, braking and the load-distribution calculations in one place
 - [Truck](https://en.wikipedia.org/wiki/Truck)
-- [Transportation Vehicles](/view.html?p=notes/technica/production/industry/transportation-vehicles.md) — the system this object belongs to
-- [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md) — the practice it serves
-- [Automobile System](/view.html?p=notes/technica/production/industry/automobile-system.md) — the passenger-vehicle sibling, and the source of much of the shared technology
+- [Transportation Vehicles](/view.html?p=notes/technica/production/industry/transportation/transportation-vehicles.md) — the system this object belongs to
+- [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md) — the practice it serves
+- [Automobile System](/view.html?p=notes/technica/production/industry/transportation/automobile-system.md) — the passenger-vehicle sibling, and the source of much of the shared technology
 - [Product Taxonomy — Trucks](/view.html?p=notes/technica/production/product-taxonomy.html) — the goods-side classification this object now appears in

@@ -35,6 +35,6 @@ tags: [note, metals, metallurgy]
 
 - Produceologia `docs/Production/Industry/Metallurgical/README.md`
 - Produceologia `docs/Production/Industry/Metal/README.md`
-- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/hall-heroult-process.md) — the electrolytic reduction the smelter line runs
+- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/metal/hall-heroult-process.md) — the electrolytic reduction the smelter line runs
 - [Welding](/view.html?p=notes/technica/general/welding.md) — the downstream joining operation the system names
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md)

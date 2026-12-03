@@ -25,7 +25,7 @@ tags: [note, production, energy, wind]
 | Industry | Description |
 | --- | --- |
 | [Energy](/view.html?p=notes/technica/general/energy.md) · [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) | The sector the industry sells into, and the conversion technologies it belongs to |
-| [Automation Regime](/view.html?p=notes/technica/production/industry/automation-regime.md) | The control stack the turbine controller instantiates: sensing, actuation, feedback, orchestration |
+| [Automation Regime](/view.html?p=notes/technica/production/industry/imachinary/automation-regime.md) | The control stack the turbine controller instantiates: sensing, actuation, feedback, orchestration |
 | Composite materials | Blade manufacture — glass and carbon fibre, resin infusion, the mould as the constraint on throughput |
 | Power electronics | The converter, the grid interface, and the reason a variable-speed turbine can connect to a fixed-frequency grid |
 | [Shipbuilding](/view.html?p=notes/technica/production/industry/transportation/shipbuilding.md) | Offshore installation vessels and service operation vessels |

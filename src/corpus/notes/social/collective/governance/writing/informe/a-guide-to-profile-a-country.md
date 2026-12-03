@@ -75,7 +75,7 @@ How to use the template?
 
 > The collective's coercive and defensive capacity: the forces it keeps, the alliances it joins, the security policy it adopts, and the industrial base that equips it.
 
-> Typical types: `Military Collective`, `Policy` (security policy), `Defense System`, `Instrument`. Elements live in [Defense Systems](/view.html?p=notes/technica/production/industry/defense-systems.md) and the [Defence Offset Program](/view.html?p=notes/social/collective/governance/domain/production/defence-offset-program.md).
+> Typical types: `Military Collective`, `Policy` (security policy), `Defense System`, `Instrument`. Elements live in [Defense Systems](/view.html?p=notes/technica/production/industry/defense/defense-systems.md) and the [Defence Offset Program](/view.html?p=notes/social/collective/governance/domain/production/defence-offset-program.md).
 
 | Element | Type | Description |
 | --- | --- | --- |

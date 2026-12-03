@@ -34,8 +34,8 @@ tags: [note, textile]
 ## See also
 
 - [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the field aggregate this system belongs to.
-- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the firms and value chain that operate it.
-- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md) — the downstream garment system.
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile/textile-industry.md) — the firms and value chain that operate it.
+- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel/apparel-production.md) — the downstream garment system.
 
 ## References
 

@@ -157,4 +157,4 @@ tags: [note, retail, supply-chain, demand-forecasting, inventory, multi-root]
 - [Philosophia Artium Epistemicarum et Operis](/view.html?p=notes/philosophia-artium-epistemicarum-et-operis.md)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`)
-- [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md)
+- [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md)

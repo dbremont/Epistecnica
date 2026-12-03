@@ -74,8 +74,8 @@ The aftermarket is the line, the fuel and oil, the spool, the blade, the spark p
 
 > Read as a technical object, the string trimmer is a **`Machine`**: a powered implement whose operative structure is a rotating cutting head on a shaft, held and guided by an operator. Its components are a power unit, a transmission, a cutting head and a guard, and its performance is set by the line speed at the tip, the line diameter and the feed mechanism.
 
-- [Mechanical System](/view.html?p=notes/technica/production/industry/mechanical-system.md) — the mechanism family the trimmer belongs to.
-- [House System](/view.html?p=notes/technica/production/industry/house-system.md) — the garden and grounds the machine serves.
+- [Mechanical System](/view.html?p=notes/technica/production/industry/imachinary/mechanical-system.md) — the mechanism family the trimmer belongs to.
+- [House System](/view.html?p=notes/technica/production/industry/construction/house-system.md) — the garden and grounds the machine serves.
 - [Technical Object Taxonomy](/corpus/notes/technica/technical-object-taxonomy.html) — the classification of the technical object and its good reading.
 
 The line is what makes the machine safe enough to sell to a household: a flexible cutting edge that yields on contact with a fence, a tree trunk or a leg, rather than a steel blade that does not. The same property is the machine's limit: the line cannot cut what a blade can, and the brushcutter is the variant that trades the safety margin for reach.

@@ -6,7 +6,7 @@ tags: [note, production, cattle, cow, beef, dairy, livestock]
 
 > **Cow production** is the branch of animal production that raises cattle for what they yield: milk from the dairy herd, meat from the beef herd, and — where the same animals are kept for both — a dual-purpose system that trades some of each. It is the largest animal-production enterprise by value and land, and the one whose biology sets the longest clock: a cow is a year in gestation, two years to first calving, and a decade in the herd.
 
-> The two specialised notes are the outputs — [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agriculture/animal/beef-cattle-production.md) and [Dairy Production](/view.html?p=notes/technica/production/industry/dairy-production.md). This note is the animal they share: the herd, its reproduction, its feeding and the systems it is kept in.
+> The two specialised notes are the outputs — [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agriculture/animal/beef-cattle-production.md) and [Dairy Production](/view.html?p=notes/technica/production/industry/food/dairy-production.md). This note is the animal they share: the herd, its reproduction, its feeding and the systems it is kept in.
 
 **Guiding Questions:**
 
@@ -83,7 +83,7 @@ tags: [note, production, cattle, cow, beef, dairy, livestock]
 - [Cattle](https://en.wikipedia.org/wiki/Cattle) · [Beef cattle](https://en.wikipedia.org/wiki/Beef_cattle) · [Dairy cattle](https://en.wikipedia.org/wiki/Dairy_cattle)
 - [Ruminant](https://en.wikipedia.org/wiki/Ruminant) · [Calf](https://en.wikipedia.org/wiki/Calf)
 - [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agriculture/animal/beef-cattle-production.md) — the beef production stages
-- [Dairy Production](/view.html?p=notes/technica/production/industry/dairy-production.md) — the milk system
+- [Dairy Production](/view.html?p=notes/technica/production/industry/food/dairy-production.md) — the milk system
 - [Dairy Husbandry](/view.html?p=notes/technica/general/dairy-husbandry.md) — the daily management of the milking herd
 - [Animal Husbandry Technical Set](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) · [Animal Health Technical Set](/view.html?p=notes/technica/general/animal-health-technical-set.md) · [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) — the three sets this production depends on
 - [Animal Production](/view.html?p=notes/technica/production/industry/agriculture/animal/readme.md) — the animal shelf
