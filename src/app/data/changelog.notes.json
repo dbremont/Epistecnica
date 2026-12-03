@@ -25263,7 +25263,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the MIT 15.988 Road Maps self-study course to the references, beside the 15.879 build-first course."
+    "summary": "Add the MIT 15.988 Road Maps self-study course to the references, beside the 15.879 build-first course.",
+    "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8",
+    "before": "ce7012d1264b3c2badcdd632e3652e92d1bda06e"
    }
   ]
  },

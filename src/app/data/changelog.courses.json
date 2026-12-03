@@ -736,7 +736,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Cross-link the reading-first 15.988 as the counterpart of this build-first course."
+    "summary": "Cross-link the reading-first 15.988 as the counterpart of this build-first course.",
+    "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8",
+    "before": "ce7012d1264b3c2badcdd632e3652e92d1bda06e"
    }
   ]
  },
@@ -790,7 +792,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "New course entry: MIT 15.988 System Dynamics Self Study (Forrester, 1998) — the Road Maps reading path, the thirty solved assignments, the UROP provenance and the canon reading list, cross-linked to the build-first 15.879."
+    "summary": "New course entry: MIT 15.988 System Dynamics Self Study (Forrester, 1998) — the Road Maps reading path, the thirty solved assignments, the UROP provenance and the canon reading list, cross-linked to the build-first 15.879.",
+    "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8"
    }
   ]
  }
