@@ -53212,7 +53212,9 @@
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Reference the Oliveira soil-analysis manual as the laboratory standard behind the routine determinations."
+    "summary": "Reference the Oliveira soil-analysis manual as the laboratory standard behind the routine determinations.",
+    "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1",
+    "before": "c474cc0245c3ea32f577a5600d4568c63607a31b"
    }
   ]
  },
@@ -165611,7 +165613,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the dollar-cost averaging technique note: the harmonic-mean arithmetic, what the cost-average effect does and does not imply, the windfall confusion with systematic implementation, the frequency/transaction-cost trade-off, the variants and the behavioural reading."
+    "summary": "Add the dollar-cost averaging technique note: the harmonic-mean arithmetic, what the cost-average effect does and does not imply, the windfall confusion with systematic implementation, the frequency/transaction-cost trade-off, the variants and the behavioural reading.",
+    "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1"
    }
   ]
  }
