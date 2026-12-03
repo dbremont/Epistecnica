@@ -23556,12 +23556,13 @@
     "summary": "Add the income, saving and user-cost definitions with their measurement questions, and the national-accounting sources.",
     "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
-   } 
-,
+   },
    {
     "date": "2026-12-03",
     "kind": "edit",
-    "summary": "Add the open questions on investment under the saving-and-investment heading: what an investment is, which piece of reality the term does not capture, what differentiates it from any outflow of money, and what underlies the definition."
+    "summary": "Add the open questions on investment under the saving-and-investment heading: what an investment is, which piece of reality the term does not capture, what differentiates it from any outflow of money, and what underlies the definition.",
+    "commit": "aabdfedef655ca5730fcbc12d55ab5b299f4ee35",
+    "before": "186efcdc498072758347043d05004a413909d42c"
    }
   ]
  },
