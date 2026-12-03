@@ -160863,7 +160863,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231",
+    "before": "9044a6915838f60b229a1b705b269497cde5a17c"
    }
   ]
  },
@@ -161373,7 +161375,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231",
+    "before": "9044a6915838f60b229a1b705b269497cde5a17c"
    }
   ]
  },
@@ -162356,7 +162360,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231",
+    "before": "9044a6915838f60b229a1b705b269497cde5a17c"
    }
   ]
  },
@@ -162373,7 +162379,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231",
+    "before": "9044a6915838f60b229a1b705b269497cde5a17c"
    }
   ]
  },
@@ -163382,7 +163390,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note."
+    "summary": "Retarget the Production Models link to the renamed Socioproductive Paradigm note.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231",
+    "before": "9044a6915838f60b229a1b705b269497cde5a17c"
    }
   ]
  },
@@ -167222,7 +167232,8 @@
    {
     "date": "2026-12-03",
     "kind": "move",
-    "summary": "Rename from technica/production/production-models.md: retitled Socioproductive Paradigm, adds its own definition and the paradigm-characterization dimensions; the inbound links are retargeted."
+    "summary": "Rename from technica/production/production-models.md: retitled Socioproductive Paradigm, adds its own definition and the paradigm-characterization dimensions; the inbound links are retargeted.",
+    "commit": "52422fbdbc1d4188fa676cc8d9d16cb262305231"
    }
   ]
  }
