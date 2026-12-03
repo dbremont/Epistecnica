@@ -170,3 +170,4 @@ Analysis & Policy Design
 - https://www.youtube.com/watch?v=G1mVnqdlpvo
 - https://www.youtube.com/watch?v=ddmygPTRjc0
 - [15.879 Building Serious System Dynamics Models from Scratch](/view.html?p=courses/15-879-building-serious-system-dynamics-models-from-scratch/readme.md) — twelve archetypes built from scratch, one per week
+- [15.988 System Dynamics Self Study](/view.html?p=courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/readme.md) — Forrester's Road Maps path: papers and exercises, thirty weeks, with solutions

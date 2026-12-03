@@ -100,7 +100,7 @@ tags: [note, social]
 
 - https://plato.stanford.edu/entrieS/social-ontology/
 - [An Essay on Dominican Economic & Development Thinking](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-dominican-of-a-development-thinking.md)
-- [An Essay on the Design of a Computational Engine for Analyzing and Modeling Dominican Society](/view.html?p=notes/miscellanea/unclassified/an-essay-on-the-design-of-a-computational-engine-for-analyzing-and-modeling-dominican-society.md)
+- [An Essay on the Design of a Computational Engine for Analyzing and Modeling Dominican Society](/view.html?p=notes/miscellanea/an-essay-on-the-design-of-a-computational-engine-for-analyzing-and-modeling-dominican-society.md)
 - ‣
 - Searle, J. R. (2006). Social ontology: Some basic principles. Anthropological theory, 6(1), 12-29.
 - Hogan, A., Blomqvist, E., Cochez, M., d’Amato, C., Melo, G. D., Gutierrez, C., ... & Zimmermann, A. (2021). Knowledge graphs. ACM Computing Surveys (Csur), 54(4), 1-37.

@@ -119,7 +119,7 @@ The concept under evaluation is **Aluminium Oxide**, defined above as *the compo
 - [Corundum](https://en.wikipedia.org/wiki/Corundum) · [Ruby](https://en.wikipedia.org/wiki/Ruby) · [Sapphire](https://en.wikipedia.org/wiki/Sapphire)
 - [Bayer process](https://en.wikipedia.org/wiki/Bayer_process)
 - [Hall–Héroult process](https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process)
-- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/hall-heroult-process.md) — the electrolysis that consumes the smelter-grade alumina
+- [Hall–Héroult Process](/view.html?p=notes/technica/production/industry/metal/hall-heroult-process.md) — the electrolysis that consumes the smelter-grade alumina
 - [Mindat — corundum](https://www.mindat.org/) — the species entry for the natural form, its varieties and its localities
 - [Webmineral — corundum](https://www.webmineral.com/) — formula, crystallography and physical data for the α phase
 - [Bauxite](/view.html?p=notes/nature/matter/geological/bauxite.md) — the rock the compound is refined from

@@ -30,6 +30,6 @@ For the corpus the collection is a **primary source**, not a secondary account: 
 
 - [Internet Archive — the scan](https://archive.org/details/pt2recueildedocu02espi) — volume 2, part 2 (Bruxelles: P. Imbreghts, 1920), from the Robarts Library copy.
 - [Textile Productive Ecosystem](/view.html?p=notes/technica/production/industry/textile/readme.md) — the corpus's textile industry note.
-- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the technical account of the production system.
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the technical account of the production system.
 - [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — the modern reading of the urban industrial district.
 - [Sweden textile case](/view.html?p=notes/social/collective/governance/writing/case/case-study-emergence-of-sweden-textile-productive.md) · [Finland textile case](/view.html?p=notes/social/collective/governance/writing/case/case-study-emergence-of-finland-textile-productive.md) — the later national cases the medieval drapery anticipates.

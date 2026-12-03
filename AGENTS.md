@@ -305,19 +305,21 @@ frontend-facing surface in the deployment; there is no database behind it
   and reveals as the user plays/steps.
 
 - **Goods and products** — a good is an article produced and exchanged, so
-  the product notes are filed on the **`technica/production/good/`** shelf:
-  the article, its parts, its market and its technical-object reading, each
-  classified against the good taxonomy, together with the product spaces
-  (`agriculture/`, `semiconductor/`, `software/`, `telecom/`). The
-  **`social/good/`** shelf keeps the
-  *economic reading* — `good.md`, `product.md`, `object.md`, `public-good.md`,
-  the product-safety store and its `readme.md` catalog — and carries a
-  `links.json` directory link (`social/good/` → `technica/production/good/`,
-  label `Goods`) so the catalog still reaches the articles. The classification
-  stores live with the goods, not with the economic reading:
-  `product-taxonomy.{json,html}`, `hs-explorer.html` (+ `hs-2022.json`,
-  `harmonized-system.csv`, `sections.csv`), `naics-explorer.html` (+
-  `naics-2022.json`) and `good-producing-good.{html,json}`.
+  the product notes are filed **inside the industry that makes them**, one
+  `good/` directory per industry: `technica/production/industry/<industry>/good/`.
+  The article, its parts, its market and its technical-object reading stay
+  together there, each classified against the good taxonomy. Goods with no
+  industry family yet go in `technica/production/industry/unclassified/`.
+  The **good catalog** — `product-taxonomy.{json,html}`, `hs-explorer.html`
+  (+ `hs-2022.json`, `harmonized-system.csv`, `sections.csv`),
+  `naics-explorer.html` (+ `naics-2022.json`) and
+  `good-producing-good.{html,json}` — sits at the **`technica/production/`
+  root**, and `production/readme.md` is the shelf master that indexes it.
+  The **`social/good/`** shelf keeps the *economic reading* —
+  `good.md`, `product.md`, `object.md`, `public-good.md`, the product-safety
+  store and its `readme.md` catalog — and carries a `links.json` directory
+  link (`social/good/` → `technica/production/`, label `Goods`) so the
+  catalog still reaches the articles.
 
 - **Product-safety store** — `social/good/safety.{json,html}` renders the
   product-safety hazard catalogue over the goods shelf: seven hazard classes
@@ -329,12 +331,12 @@ frontend-facing surface in the deployment; there is no database behind it
   external references (`referenceGroups` + `references`). `make safety-check`
   validates the store and its companion page (part of `make check`). The page
   is a live note reached through the catalog's `social/good/` folder; the
-  goods shelf beside it (`technica/production/good/`) carries
+  goods shelf beside it (`technica/production/`) carries
   `product-taxonomy.html` and `hs-explorer.html`; `?hazard=` and `?class=`
   deep-link, and standards are indicative anchors rather than a conformity
   assessment.
 
-- **Good-producing goods** — `technica/production/good/good-producing-good.{html,json}` is the
+- **Good-producing goods** — `technica/production/good-producing-good.{html,json}` is the
   catalogue of goods whose product is another good (the capital and
   intermediate side of the shelf), filed by the kind of good delivered —
   material, energy, information, service, **virtual** — and by implement role.
@@ -530,17 +532,40 @@ repeated design iterations. Follow them before inventing a new surface.
 
 ## On Technical Notes
 
-- **Discipline notes** live in `miscellanea/discipline/` — one note per technical
-  practice or technique, each with the technica shell and its own
-  decomposition table. The engineering family: `geotechnical-engineering.md`
-  (the ground as support and container), `structural-mechanics.md` (the load
-  path above the foundation), and the two techniques the latter carries —
-  `stability-analysis.md` (`Constitutive Technique`: eigenvalue, limit
-  equilibrium, energy) and `euler-bernoulli-beam-theory.md`
-  (`Technical Principle`: `EI w⁗ = q`, its assumptions and bounds). The
-  structure such a practice designs is read naturally as a `Natural Object` —
-  `nature/body/structure.md`, the discrete body whose parts are
-  held by a load path — never as a second technica root.
+- **Discipline notes** live in `miscellanea/discipline/` — one note per
+  *inquiry domain*, profiling its object of study, methods, claims and
+  sub-fields. They are epistemic profiles, not technique notes: a tool
+  inventory, a single theory or a single practice is a technica note and
+  lives under `technica/`. The engineering family keeps
+  `geotechnical-engineering.md` (the ground as support and container) and
+  `structural-mechanics.md` (the load path above the foundation); the two
+  techniques the latter carries are technica notes —
+  `technica/general/stability-analysis.md` (`Constitutive Technique`:
+  eigenvalue, limit equilibrium, energy) and
+  `technica/general/euler-bernoulli-beam-theory.md` (`Technical Principle`:
+  `EI w⁗ = q`, its assumptions and bounds). The structure such a practice
+  designs is read naturally as a `Natural Object` — `nature/body/structure.md`,
+  the discrete body whose parts are held by a load path — never as a second
+  technica root.
+- **The geoscience shelf** is `miscellanea/discipline/geoscience/` — the
+  discipline home of the solid-Earth sciences, with `readme.md` as its master
+  and `geology.md` as the first discipline profile. It files the inquiry, not
+  the object: the rocks, minerals, sediments and soils it reads stay under
+  `nature/matter/geological/`, and the broader all-sphere domain is
+  `miscellanea/discipline/earth-science.md`. Lab tools, omics method sets and
+  phylogenetics are techniques and live under `technica/general/`.
+
+- **Industry tecnoscience notes** — every industry directory under
+  `technica/production/industry/<industry>/` carries
+  `<industry>-tecnoscience.md`: the technical-domain reading of the industry
+  — the field, its technical space, the sciences that warrant it, the chain
+  and its constraints — linked to the industry readme, the technical-domain
+  notes and the discipline notes. The industry root keeps only `readme.md`
+  and the tecnoscience note; the technical elements live inside the
+  directory, and the goods under its `good/`. Agriculture and food are one
+  family, `technica/production/industry/agrifood/`, with a single merged
+  note, `foodtecnica.md`, that joins primary production (the `agrotecnica`
+  shelf) to post-harvest processing and the cold chain.
 
 Multinode notes (`src/corpus/notes/technica/general/es/multinode/`, e.g. `openapi.md`,
 `wildfly.md`, `jobrunr.md`) document one technical

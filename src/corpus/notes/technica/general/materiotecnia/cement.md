@@ -136,7 +136,7 @@ Cement exists to be mixed, and the mix is where its properties become the struct
 - **Admixtures** — plasticisers and superplasticisers for workability at low water, retarders for hot weather, accelerators for cold, air entrainment for freeze–thaw.
 - **Supplementary cementitious materials** — slag, fly ash, silica fume and calcined clay, added at the mixer or already blended into the cement.
 
-See [Concrete Strength](/view.html?p=notes/miscellanea/unclassified/concrete-strength.md) for the strength side, and the `Cement Kiln` row of [Nonmetallic Production](/view.html?p=notes/technica/production/industry/nonmetallic-production.md) for the kiln as a production object.
+See [Concrete Strength](/view.html?p=notes/miscellanea/concrete-strength.md) for the strength side, and the `Cement Kiln` row of [Nonmetallic Production](/view.html?p=notes/technica/production/industry/nonmetallic/nonmetallic-production.md) for the kiln as a production object.
 
 ## Energy, CO₂ and the decarbonisation problem
 
@@ -170,6 +170,6 @@ The obstacle to all of them is not only cost. [Path dependence](/glossarium/?t=p
 - EN 197-1:2011. *Cement — Part 1: Composition, specifications and conformity criteria for common cements*. CEN.
 - [Ceramic](/view.html?p=notes/technica/general/materiotecnia/ceramic.md) — the adjacent inorganic class, consolidated by firing
 - [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the materials shelf this note belongs to
-- [Concrete Strength](/view.html?p=notes/miscellanea/unclassified/concrete-strength.md) — what the paste does inside the composite
-- [Nonmetallic Production](/view.html?p=notes/technica/production/industry/nonmetallic-production.md) — the cement kiln as a production object
+- [Concrete Strength](/view.html?p=notes/miscellanea/concrete-strength.md) — what the paste does inside the composite
+- [Nonmetallic Production](/view.html?p=notes/technica/production/industry/nonmetallic/nonmetallic-production.md) — the cement kiln as a production object
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms

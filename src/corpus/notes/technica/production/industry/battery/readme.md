@@ -39,7 +39,7 @@ tags: [note, production, battery, energy-storage]
 - [Battery Industry Supply Chain](/view.html?p=notes/technica/production/industry/battery/supply-chain.md)
 - [Battery Industry Cluster](/view.html?p=notes/technica/production/industry/battery/cluster.md)
 - [Battery Technology Domain](/view.html?p=notes/technica/general/battery-technical-domain.md)
-- [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/stationary-energy-storage.md)
+- [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/energy/stationary-energy-storage.md)
 - [BYD Company Limited](/view.html?p=notes/social/actor/private/firm/byd-company-limited.md)
 - [LG Corporation](/view.html?p=notes/social/actor/private/firm/lg-corp-lg-corporation.md)
 - [Samsung Group](/view.html?p=notes/social/actor/private/firm/samsung-group.md)

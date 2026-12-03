@@ -186,7 +186,7 @@ The point of the table is not chronology for its own sake. Each row is an **epis
 - [Wood Handbook: Wood as an Engineering Material](https://research.fs.usda.gov/fpl/wood-handbook) (FPL-GTR-282). USDA Forest Products Laboratory.
 - [Holzforschung](https://www.degruyterbrill.com/journal/key/hfsg/html) — the journal, founded 1947.
 - [Wood](/view.html?p=notes/nature/matter/wood.md) — the natural element the discipline studies
-- [Wood as a good](/view.html?p=notes/technica/production/good/agriculture/wood.md) — the traded material
+- [Wood as a good](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the traded material
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sampled laboratories and institutes that carry the discipline
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the production scope
 - [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical-sciences.md) — the discipline family wood science sits in, beside mechanics and the material sciences

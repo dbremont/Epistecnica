@@ -146,7 +146,7 @@ The concept under evaluation is **Heat Treatment**, defined above as *the contro
 - [Annealing](https://en.wikipedia.org/wiki/Annealing_(metallurgy)) · [Quenching](https://en.wikipedia.org/wiki/Quenching) · [Tempering](https://en.wikipedia.org/wiki/Tempering_(metallurgy))
 - [Case hardening](https://en.wikipedia.org/wiki/Case_hardening) · [Carburizing](https://en.wikipedia.org/wiki/Carburizing) · [Nitriding](https://en.wikipedia.org/wiki/Nitriding)
 - [Precipitation hardening](https://en.wikipedia.org/wiki/Precipitation_hardening)
-- [Steel](/view.html?p=notes/technica/production/industry/steel.md) — the alloy whose transformation the practice exploits
+- [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md) — the alloy whose transformation the practice exploits
 - [Alloy](/view.html?p=notes/technica/general/materiotecnia/alloy.md) — the families and the property trade
 - [Tooling](/view.html?p=notes/technica/general/materiotecnia/tooling.md) — the tool steels the cycles are written for
 - [Welding](/view.html?p=notes/technica/general/welding.md) — the joining practice that creates its own heat-affected zone

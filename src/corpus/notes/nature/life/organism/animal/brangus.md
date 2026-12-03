@@ -70,15 +70,15 @@ The boundary against a **species** is that Brangus interbreeds freely with Angus
 
 ## Use in Cow Production
 
-> Brangus is a beef breed, so it sits in the cow–calf and finishing system described in [Cow Production](/view.html?p=notes/technica/production/industry/agriculture/animal/cow-production.md): the cow herd on pasture, the calves grown and finished, the breed chosen for the environment the herd must live in. Its maternal traits keep cows in the herd longer, and its heat tolerance keeps them producing where a British breed would lose condition.
+> Brangus is a beef breed, so it sits in the cow–calf and finishing system described in [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md): the cow herd on pasture, the calves grown and finished, the breed chosen for the environment the herd must live in. Its maternal traits keep cows in the herd longer, and its heat tolerance keeps them producing where a British breed would lose condition.
 
 ## References
 
 - [Brangus](https://es.wikipedia.org/wiki/Brangus)
 - [Brangus](https://en.wikipedia.org/wiki/Brangus) · [Brahman cattle](https://en.wikipedia.org/wiki/Brahman_cattle) · [Angus cattle](https://en.wikipedia.org/wiki/Angus_cattle)
 - [Composite breed](https://en.wikipedia.org/wiki/Composite_breed) · [Zebu](https://en.wikipedia.org/wiki/Zebu)
-- [Cow Production](/view.html?p=notes/technica/production/industry/agriculture/animal/cow-production.md) — the production system the breed serves
-- [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agriculture/animal/beef-cattle-production.md) — the beef stages
+- [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the production system the breed serves
+- [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agrifood/animal/beef-cattle-production.md) — the beef stages
 - [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) — the breeding practice behind a composite
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

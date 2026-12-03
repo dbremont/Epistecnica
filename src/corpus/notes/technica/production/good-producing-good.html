@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good-Producing Goods</title>
+    <link rel="icon" href="/img/favicon.ico">
+    <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+    <link rel="stylesheet" href="/shared/usearch.css">
+    <link rel="stylesheet" href="/shared/chrome.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-void: #0b0e14;
+            --bg-surface: #11151e;
+            --bg-card: #161b26;
+            --bg-elevated: #1d2330;
+            --text-primary: #f4f3f1;
+            --text-secondary: #a8a5b0;
+            --text-muted: #9290aa;
+            --text-ghost: #82809a;
+            --accent-copper: #c9956c;
+            --accent-sage: #7ba388;
+            --accent-plum: #9b7eb0;
+            --accent-rose: #c47d8a;
+            --accent-amber: #d4a857;
+            --accent-gold: #c9956c;
+            --accent-cyan: #4dd4c4;
+            --border-subtle: rgba(255, 255, 255, 0.05);
+            --border-medium: rgba(255, 255, 255, 0.08);
+            --border-strong: rgba(255, 255, 255, 0.12);
+            --radius-sm: 5px;
+            --radius-md: 8px;
+            --card-bg: rgba(22, 27, 38, 0.72);
+            --nav-bg: rgba(11, 14, 20, 0.85);
+            --font-display: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+        html[data-theme="light"] {
+            --bg-void: #f5f2ea;
+            --bg-surface: #efe9dc;
+            --bg-card: #fffdf8;
+            --bg-elevated: #ffffff;
+            --text-primary: #1a1d24;
+            --text-secondary: #4a4f5e;
+            --text-muted: #7a7f8e;
+            --text-ghost: #9aa0ae;
+            --accent-copper: #9a7b3f;
+            --accent-sage: #4e7a5e;
+            --accent-plum: #7a5f8c;
+            --accent-rose: #a55a68;
+            --accent-amber: #9a742f;
+            --accent-gold: #9a7b3f;
+            --accent-cyan: #0e7c72;
+            --border-subtle: rgba(20, 22, 30, 0.10);
+            --border-medium: rgba(20, 22, 30, 0.14);
+            --border-strong: rgba(20, 22, 30, 0.22);
+            --card-bg: rgba(255, 253, 248, 0.72);
+            --nav-bg: rgba(245, 242, 234, 0.85);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; background: var(--bg-void); }
+        body {
+            background: var(--bg-void);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            min-height: 100vh;
+            transition: opacity 180ms ease;
+        }
+        html.theme-fading body { opacity: 0; }
+        a { color: inherit; text-decoration: none; }
+        a:focus-visible, button:focus-visible, input:focus-visible { outline: 1px solid var(--accent-cyan); outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { body { transition: none; } }
+
+        .wrap { max-width: 1280px; margin: 0 auto; padding: 1.6rem 2rem 3rem; }
+        @media (max-width: 900px) { .wrap { padding-left: 1.2rem; padding-right: 1.2rem; } }
+
+        .rule {
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--accent-copper);
+            border-radius: var(--radius-sm);
+            background: var(--card-bg);
+            padding: 0.9rem 1.1rem;
+            margin: 1.3rem 0 0;
+            color: var(--text-secondary);
+            font-size: 0.86rem;
+            line-height: 1.55;
+            max-width: 90ch;
+        }
+        .rule strong { color: var(--text-primary); }
+        .rule code { font-family: var(--font-mono); font-size: 0.82em; color: var(--accent-gold); }
+
+        .toolbar {
+            position: sticky; top: 4.1rem; z-index: 20;
+            background: var(--nav-bg);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 0.9rem 1rem;
+            margin-bottom: 1.4rem;
+            display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center;
+        }
+        .search {
+            flex: 1 1 220px; min-width: 180px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-medium);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            padding: 0.5rem 0.7rem;
+        }
+        .search::placeholder { color: var(--text-ghost); }
+        .facet { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+        .facet-label {
+            font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em;
+            text-transform: uppercase; color: var(--text-ghost); margin-right: 0.2rem;
+        }
+        .chip {
+            font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.04em;
+            border: 1px solid var(--border-medium);
+            background: transparent; color: var(--text-secondary);
+            border-radius: 999px; padding: 0.25rem 0.7rem; cursor: pointer;
+            transition: all 120ms ease;
+        }
+        .chip:hover { border-color: var(--border-strong); color: var(--text-primary); }
+        .chip.active { color: var(--bg-void); background: var(--accent-gold); border-color: var(--accent-gold); }
+        select.sort {
+            background: var(--bg-elevated); color: var(--text-secondary);
+            border: 1px solid var(--border-medium); border-radius: var(--radius-sm);
+            font-family: var(--font-mono); font-size: 0.68rem; padding: 0.3rem 0.5rem;
+        }
+
+        .stats { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-bottom: 1.2rem; }
+        .stat .n { font-family: var(--font-display); font-size: 1.6rem; color: var(--accent-gold); }
+        .stat .l { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-ghost); }
+
+        .result-count { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); margin-bottom: 1rem; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.9rem; }
+
+        .card {
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            background: var(--card-bg);
+            overflow: hidden;
+            display: flex; flex-direction: column;
+            transition: border-color 140ms ease, transform 140ms ease;
+        }
+        .card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+        .card.flash { border-color: var(--accent-gold); box-shadow: 0 0 0 2px var(--accent-gold); }
+        .card .thumb {
+            height: 132px; display: flex; align-items: center; justify-content: center;
+            background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle);
+            overflow: hidden;
+        }
+        .card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+        .glyph {
+            width: 54px; height: 54px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-family: var(--font-display); font-size: 1.6rem; color: var(--bg-void);
+            border: 1px solid var(--border-strong);
+        }
+        .card .body { padding: 0.75rem 0.85rem 0.9rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+        .card .name { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.15; }
+        .card .tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+        .tag {
+            font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.06em;
+            text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 999px;
+            border: 1px solid var(--border-medium); color: var(--text-secondary);
+        }
+        .card .desc { color: var(--text-secondary); font-size: 0.8rem; line-height: 1.5; flex: 1; }
+        .card .xf {
+            font-family: var(--font-mono); font-size: 0.62rem; line-height: 1.5;
+            color: var(--text-ghost); border-top: 1px dotted var(--border-medium);
+            padding-top: 0.4rem;
+        }
+        .card .xf b { color: var(--accent-copper); font-weight: 400; }
+        .card .links { display: flex; gap: 0.6rem; align-items: center; }
+        .card .links a { color: var(--accent-cyan); text-decoration: none; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.06em; }
+        .card .links a:hover { text-decoration: underline; }
+
+        .pager { display: flex; gap: 0.8rem; align-items: center; justify-content: center; margin-top: 1.8rem; }
+        .pager button {
+            background: var(--bg-elevated); color: var(--text-secondary);
+            border: 1px solid var(--border-medium); border-radius: var(--radius-sm);
+            font-family: var(--font-mono); font-size: 0.68rem; padding: 0.4rem 0.9rem; cursor: pointer;
+        }
+        .pager button:disabled { opacity: 0.35; cursor: default; }
+        .pager .page { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); }
+
+        .empty { color: var(--text-muted); padding: 3rem 0; text-align: center; font-family: var(--font-mono); font-size: 0.8rem; }
+        .err { color: var(--accent-rose); }
+    </style>
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-inner">
+        <a class="nav-brand" href="../../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+        <div class="nav-right">
+            <div class="usearch-wrap">
+                <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="usearch" placeholder="search the corpus…  ( / · Esc )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+                <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+                <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+            </div>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+        </div>
+    </div>
+</nav>
+
+<div class="masthead">
+    <nav class="crumbs">
+        <a href="/explorer.html">corpus</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes/technica">technica</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes/technica/production">production</a><span class="sep">/</span>
+        <span class="here">Good-Producing Goods</span>
+    </nav>
+    <h1 class="note-title">Good-Producing Goods</h1>
+    <p class="subtitle">
+        The goods whose product is another good — the capital and intermediate side of the shelf, filed by the
+        kind of good each one delivers and by its implement role. Each card is a <em>type</em>: the
+        <code>Good-Producing Technical Element</code> branch of the
+        <a href="/view.html?p=notes/philosophia-artium-technicarum-et-operis.md">Philosophia Artium Technicarum et Operis</a>,
+        with the virtual producers added from the technica corpus. The goods themselves are classified in
+        <a href="/view.html?p=notes/social/good/good.md">Good</a> and
+        <a href="/view.html?p=notes/social/good/product.md">Product</a>.
+    </p>
+
+    <div class="rule">
+        <strong>The test.</strong> An element is a producer when the transformation <em>is</em> the delivered Good.
+        A conveyor that relocates goods it delivers is a producer (material/service good); the same belt moving another
+        producer's output to the next station is a support implement, not a producer.
+        <strong>Kinds:</strong> material, energy, information, service, virtual — the virtual good is the design,
+        model or document a <code>Production Virtual Technical Object</code> carries.
+        <strong>Roles:</strong> machine, equipment, tool, facility, instrument, system.
+    </div>
+</div>
+
+<main class="wrap">
+    <div class="toolbar">
+        <input id="search" class="search" type="text" placeholder="Search types, descriptions, domains…" autocomplete="off">
+        <div class="facet" id="kindFacet"><span class="facet-label">Kind</span></div>
+        <div class="facet" id="roleFacet"><span class="facet-label">Role</span></div>
+        <div class="facet" id="domainFacet"><span class="facet-label">Domain</span></div>
+        <select id="sort" class="sort">
+            <option value="name">sort: name</option>
+            <option value="kind">sort: kind</option>
+            <option value="role">sort: role</option>
+            <option value="domain">sort: domain</option>
+        </select>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="result-count" id="resultCount"></div>
+    <div class="grid" id="grid"></div>
+    <div class="pager" id="pager"></div>
+</main>
+
+<footer class="page-foot">
+    <p>Data: <code>good-producing-good-entries.json</code> — <span id="footCount">1,574</span> types.
+    Enumeration base Wikidata (CC0); the virtual producers are added by hand from the technica notes, each card
+    linking the note that decomposes it. A catalogue of types, not a stock list, a price list, or a customs
+    classification. <span id="footCredits">No images vendored yet — cards render a role glyph.</span></p>
+</footer>
+
+<script src="/shared/usearch.js" data-root="../../../../../"></script>
+<script src="/shared/chrome.js"></script>
+<script>
+(function () {
+    "use strict";
+    var DATA_URL = "good-producing-good-entries.json";
+    var PAGE_SIZE = 60;
+
+    var KIND_COLORS = {
+        material: "var(--accent-copper)",
+        energy: "var(--accent-amber)",
+        information: "var(--accent-cyan)",
+        service: "var(--accent-sage)",
+        virtual: "var(--accent-plum)"
+    };
+    var KINDS = ["material", "energy", "information", "service", "virtual"];
+    var ROLES = ["machine", "equipment", "tool", "facility", "instrument", "system"];
+    var state = { entries: [], kind: "all", role: "all", domain: "all", q: "", sort: "name", page: 1 };
+
+    function el(id) { return document.getElementById(id); }
+    function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+    function slug(s) { return String(s == null ? "" : s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+    function roleGlyph(role, kind) {
+        var color = KIND_COLORS[kind] || "var(--accent-gold)";
+        return '<div class="glyph" style="background:' + color + '">' + esc((role || "?").charAt(0).toUpperCase()) + "</div>";
+    }
+    function wikiLink(e) {
+        if (e.wikidata) return "https://www.wikidata.org/wiki/" + encodeURIComponent(e.wikidata);
+        return (e.sources && e.sources[0]) || "";
+    }
+    function noteLink(e) {
+        if (!e.repo || !e.repo.note) return "";
+        var path = "notes/" + e.repo.note.split("/").map(encodeURIComponent).join("/");
+        return '<a href="/view.html?p=' + path + '">note</a>';
+    }
+
+    function filtered() {
+        var q = state.q.trim().toLowerCase();
+        return state.entries.filter(function (e) {
+            if (state.kind !== "all" && e.kind !== state.kind) return false;
+            if (state.role !== "all" && e.role !== state.role) return false;
+            if (state.domain !== "all" && e.domain !== state.domain) return false;
+            if (!q) return true;
+            return (e.name + " " + e.description + " " + (e.transforms || "") + " " + e.domain + " " + e.kind + " " + e.role).toLowerCase().indexOf(q) !== -1;
+        });
+    }
+    function sorted(rows) {
+        var key = state.sort;
+        return rows.slice().sort(function (a, b) {
+            if (key === "name") return a.name.localeCompare(b.name);
+            return (a[key] + " " + a.name).localeCompare(b[key] + " " + b.name);
+        });
+    }
+
+    function renderFacet(container, values, current, onPick, counts) {
+        container.querySelectorAll(".chip").forEach(function (n) { n.remove(); });
+        var all = document.createElement("button");
+        all.className = "chip" + (current === "all" ? " active" : "");
+        all.textContent = "all";
+        all.onclick = function () { onPick("all"); };
+        container.appendChild(all);
+        values.forEach(function (v) {
+            var b = document.createElement("button");
+            b.className = "chip" + (current === v ? " active" : "");
+            b.textContent = v + (counts && counts[v] ? " (" + counts[v] + ")" : "");
+            b.onclick = function () { onPick(v); };
+            container.appendChild(b);
+        });
+    }
+
+    function countsBy(field) {
+        var c = {};
+        state.entries.forEach(function (e) { c[e[field]] = (c[e[field]] || 0) + 1; });
+        return c;
+    }
+
+    function render() {
+        var rows = sorted(filtered());
+        var pages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+        if (state.page > pages) state.page = pages;
+        var start = (state.page - 1) * PAGE_SIZE;
+        var slice = rows.slice(start, start + PAGE_SIZE);
+
+        el("resultCount").textContent = rows.length + " of " + state.entries.length + " types" +
+            (state.kind !== "all" ? " · kind: " + state.kind : "") +
+            (state.role !== "all" ? " · role: " + state.role : "") +
+            (state.domain !== "all" ? " · domain: " + state.domain : "");
+
+        var grid = el("grid");
+        if (!slice.length) {
+            grid.innerHTML = '<div class="empty">no entries match — clear a filter or search</div>';
+        } else {
+            grid.innerHTML = slice.map(function (e) {
+                var img = (e.image && e.image.file)
+                    ? '<div class="thumb"><img loading="lazy" src="images/' + encodeURIComponent(e.image.file) + '" alt="' + esc(e.name) + '"></div>'
+                    : '<div class="thumb">' + roleGlyph(e.role, e.kind) + "</div>";
+                var xf = e.transforms ? '<div class="xf"><b>→</b> ' + esc(e.transforms) + "</div>" : "";
+                var wd = wikiLink(e);
+                var links = '<div class="links">' +
+                    (wd ? '<a href="' + esc(wd) + '" target="_blank" rel="noopener">source</a>' : "") +
+                    noteLink(e) + "</div>";
+                return '<article class="card" id="card-' + esc(e.id || slug(e.name)) + '">' + img +
+                    '<div class="body">' +
+                    '<div class="name">' + esc(e.name) + "</div>" +
+                    '<div class="tags">' +
+                    '<span class="tag" style="color:' + (KIND_COLORS[e.kind] || "inherit") + '">' + esc(e.kind) + "</span>" +
+                    '<span class="tag">' + esc(e.role) + "</span>" +
+                    '<span class="tag">' + esc(e.domain) + "</span>" +
+                    "</div>" +
+                    '<div class="desc">' + esc(e.description) + "</div>" +
+                    xf + links +
+                    "</div></article>";
+            }).join("");
+        }
+
+        var pager = el("pager");
+        pager.innerHTML = "";
+        if (pages > 1) {
+            var prev = document.createElement("button");
+            prev.textContent = "← prev";
+            prev.disabled = state.page <= 1;
+            prev.onclick = function () { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+            var next = document.createElement("button");
+            next.textContent = "next →";
+            next.disabled = state.page >= pages;
+            next.onclick = function () { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+            var label = document.createElement("span");
+            label.className = "page";
+            label.textContent = "page " + state.page + " / " + pages;
+            pager.appendChild(prev); pager.appendChild(label); pager.appendChild(next);
+        }
+    }
+
+    function renderStats() {
+        var byKind = countsBy("kind");
+        var s = [["total", state.entries.length]];
+        KINDS.forEach(function (k) { s.push([k, byKind[k] || 0]); });
+        el("stats").innerHTML = s.map(function (p) {
+            var color = p[0] === "total" ? "var(--accent-gold)" : (KIND_COLORS[p[0]] || "var(--accent-gold)");
+            return '<div class="stat"><div class="n" style="color:' + color + '">' + p[1] + '</div><div class="l">' + esc(p[0]) + "</div></div>";
+        }).join("");
+    }
+
+    function rebuildFacets() {
+        renderFacet(el("kindFacet"), KINDS, state.kind, function (v) { state.kind = v; state.page = 1; rebuildFacets(); render(); }, countsBy("kind"));
+        renderFacet(el("roleFacet"), ROLES, state.role, function (v) { state.role = v; state.page = 1; rebuildFacets(); render(); }, countsBy("role"));
+        var domains = Array.from(new Set(state.entries.map(function (e) { return e.domain; }))).sort();
+        renderFacet(el("domainFacet"), domains, state.domain, function (v) { state.domain = v; state.page = 1; rebuildFacets(); render(); }, countsBy("domain"));
+    }
+
+    function bind() {
+        el("search").addEventListener("input", function (ev) { state.q = ev.target.value; state.page = 1; render(); });
+        el("sort").addEventListener("change", function (ev) { state.sort = ev.target.value; render(); });
+    }
+
+    function deepLink() {
+        var id = null;
+        try { id = new URLSearchParams(window.location.search).get("id"); } catch (e) { id = null; }
+        if (!id) return;
+        var target = null;
+        for (var i = 0; i < state.entries.length; i++) {
+            if (state.entries[i].id === id) { target = state.entries[i]; break; }
+        }
+        if (!target) return;
+        state.kind = "all"; state.role = "all"; state.domain = "all"; state.q = ""; state.sort = "name";
+        rebuildFacets();
+        var rows = sorted(filtered());
+        var pos = rows.indexOf(target);
+        if (pos >= 0) state.page = Math.floor(pos / PAGE_SIZE) + 1;
+        render();
+        var card = document.getElementById("card-" + target.id);
+        if (card) {
+            card.classList.add("flash");
+            card.scrollIntoView({ block: "center" });
+            setTimeout(function () { card.classList.remove("flash"); }, 2400);
+        }
+    }
+
+    function boot() {
+        bind();
+        fetch(DATA_URL, { cache: "no-cache" })
+            .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+            .then(function (data) {
+                state.entries = data.entries || [];
+                el("footCount").textContent = state.entries.length.toLocaleString("en-US");
+                renderStats();
+                rebuildFacets();
+                render();
+                deepLink();
+            })
+            .catch(function (err) {
+                el("grid").innerHTML = '<div class="empty err">could not load ' + DATA_URL + " (" + esc(err.message) + ")" + "</div>";
+            });
+    }
+    boot();
+})();
+</script>
+</body>
+</html>

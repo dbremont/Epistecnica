@@ -16,7 +16,7 @@ tags: [note, production, fertilizer, agrochemical, chemical-industry]
 
 It is a system because it is a set of plants and resources whose interaction delivers a product: the ammonia plant, the acid plants, the potash refinery, the granulation line and the blending operation do not each make fertilizer — together they do. It is readable as a `Production Technical Object` when a single product is considered, and as a `Technical Element Set` when the industry's standards and institutions are included.
 
-The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
+The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
 
 ### What is this technical instance?
 
@@ -111,9 +111,9 @@ The concept under evaluation is **Fertilizer Industry**, defined above as *the p
 - [Nutrient management](https://en.wikipedia.org/wiki/Nutrient_management)
 - [Ammonia](/view.html?p=notes/nature/matter/ammonia.md) — the compound the nitrogen chain is built on
 - [Phosphorite](/view.html?p=notes/nature/matter/geological/phosphorite.md) — the rock the phosphorus chain dissolves
-- [Crop Productivity](/view.html?p=notes/technica/general/agro/crop-productivity.md) — the yield the product is applied to raise
+- [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) — the yield the product is applied to raise
 - [Dhakal & Lange (2021)](/view.html?p=documents/papers/dhakal-2021-crop-yield-response-functions-nutrient-application-agronomy-journal.md) — the response-function review that decides the optimal nutrient rate
 - [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the nutrient regime the product feeds
-- [Agro](/view.html?p=notes/technica/general/agro/agro.md) — the domain entry note
+- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

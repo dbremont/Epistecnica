@@ -16,5 +16,5 @@ tags: [note, social, actor, research-institute, agriculture, finland]
 ## References
 
 - [Natural Resources Institute Finland (Luke)](https://www.luke.fi/en)
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agro/agro.md#sec-research-organisations) — the register this institute belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register this institute belongs to
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline it practises

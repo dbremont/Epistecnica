@@ -75,8 +75,8 @@ Pharmaceutical APIs are made under **good manufacturing practice (GMP)**, releas
 - [Active pharmaceutical ingredient — Wikipedia](https://en.wikipedia.org/wiki/Active_pharmaceutical_ingredient)
 - [Psychoactive drug — Wikipedia](https://en.wikipedia.org/wiki/Psychoactive_drug)
 - [Tetrahydrocannabinol — Wikipedia](https://en.wikipedia.org/wiki/Tetrahydrocannabinol)
-- [Drug](/view.html?p=notes/technica/production/good/drug.md)
-- [Pharmaceutical Product](/view.html?p=notes/technica/production/good/pharmaceutical-product.md)
+- [Drug](/view.html?p=notes/technica/production/industry/pharmaceutical/good/drug.md)
+- [Pharmaceutical Product](/view.html?p=notes/technica/production/industry/pharmaceutical/good/pharmaceutical-product.md)
 - [Chemical Compound](/view.html?p=notes/nature/matter/compound.md)
 
 ## Provenance

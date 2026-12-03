@@ -56,12 +56,12 @@ Chemically it is a mixture rather than a compound: monoterpenes and sesquiterpen
 
 **Limitation checklist** — **Complexity** (a mixture whose proportions vary with species, season and tissue, so no single composition describes it); **Scale** (a duct, a lump and an amber deposit are the same substance at different extents); **Partial Observability** (the composition of a fresh exudate is never fully measured before it changes); **Non-Repeatability** (no two trees yield the same mixture, and a fossil is a sample of one moment).
 
-**Secondary readings** (kept as prose, never merged into the tree): readable as **technique** — tapping, distillation into [rosin and turpentine](/view.html?p=notes/technica/production/good/agriculture/resin.md), varnish making; readable as **production** — the naval-stores trade and its three supply routes; readable as **social** — the supply chain of a forest product collected by hand; readable as **epistemic** — the colour and acid-value grading as a measurement construction laid over a mixture.
+**Secondary readings** (kept as prose, never merged into the tree): readable as **technique** — tapping, distillation into [rosin and turpentine](/view.html?p=notes/technica/production/industry/forest/good/resin.md), varnish making; readable as **production** — the naval-stores trade and its three supply routes; readable as **social** — the supply chain of a forest product collected by hand; readable as **epistemic** — the colour and acid-value grading as a measurement construction laid over a mixture.
 
 ## References
 
 - https://en.wikipedia.org/wiki/Resin
 - Langenheim, J. H. (2003). *Plant resins: Chemistry, evolution, ecology, and ethnobotany*. Timber Press.
 - Poinar, G. O. (1992). *Life in amber*. Stanford University Press.
-- [Resin (good)](/view.html?p=notes/technica/production/good/agriculture/resin.md) — the traded material distilled from this substance · [Wood](/view.html?p=notes/technica/production/good/agriculture/wood.md) — the product of the same tree
+- [Resin (good)](/view.html?p=notes/technica/production/industry/forest/good/resin.md) — the traded material distilled from this substance · [Wood](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the product of the same tree
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md)

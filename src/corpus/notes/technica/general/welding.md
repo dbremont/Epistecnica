@@ -169,10 +169,10 @@ The concept under evaluation is **Welding**, defined above as *the practice that
 - [Submerged arc welding](https://en.wikipedia.org/wiki/Submerged_arc_welding) · [Resistance welding](https://en.wikipedia.org/wiki/Resistance_welding)
 - [Friction stir welding](https://en.wikipedia.org/wiki/Friction_stir_welding) · [Laser beam welding](https://en.wikipedia.org/wiki/Laser_beam_welding)
 - [Heat-affected zone](https://en.wikipedia.org/wiki/Heat-affected_zone) · [Hydrogen embrittlement](https://en.wikipedia.org/wiki/Hydrogen_embrittlement)
-- [Steel](/view.html?p=notes/technica/production/industry/steel.md) — the alloy most often welded, and the one whose carbon equivalent governs the procedure
+- [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md) — the alloy most often welded, and the one whose carbon equivalent governs the procedure
 - [Alloy](/view.html?p=notes/technica/general/materiotecnia/alloy.md) — the families and their weldability
 - [Heat Treatment](/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md) — the deliberate thermal cycle the HAZ reproduces unintentionally
-- [Metals Production](/view.html?p=notes/technica/production/industry/metals-production.md) — the system welding serves
+- [Metals Production](/view.html?p=notes/technica/production/industry/metal/metals-production.md) — the system welding serves
 - [Physical Material Technology](/view.html?p=notes/technica/general/physical-material-technology.md) — the joining practice in the wider materials system
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

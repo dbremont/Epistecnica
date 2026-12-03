@@ -62,4 +62,4 @@ The historical importance is that the arch is the first structural form whose *s
 - Benvenuto, E. (1991). *An introduction to the history of structural mechanics*. Springer. — how the arch's stability was reasoned about before its strength
 - [Structure](/view.html?p=notes/nature/body/structure.md) · [Member](/view.html?p=notes/nature/body/member.md) · [Cable](/view.html?p=notes/nature/body/cable.md) — the same equilibrium in tension
 - [Load Path](/view.html?p=notes/nature/property/load-path.md) — the funicular the arch is
-- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) · [Stability Analysis](/view.html?p=notes/miscellanea/discipline/stability-analysis.md)
+- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) · [Stability Analysis](/view.html?p=notes/technica/general/stability-analysis.md)

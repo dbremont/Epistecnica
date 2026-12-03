@@ -23559,6 +23559,13 @@
    },
    {
     "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Add the open questions on investment under the saving-and-investment heading: what an investment is, which piece of reality the term does not capture, what differentiates it from any outflow of money, and what underlies the definition.",
+    "commit": "aabdfedef655ca5730fcbc12d55ab5b299f4ee35",
+    "before": "186efcdc498072758347043d05004a413909d42c"
+   },
+   {
+    "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add Hayek-objection and savings/consumption questions, plus the JSTOR reference for The Maintenance of Capital.",
     "commit": "0d0739a27d8535f47fddab0871652dd5c6fe5115",
@@ -29712,6 +29719,12 @@
   "file_path": "books/rosenberg-1986-positive-sum-strategy-harnessing-technology.md",
   "logs": [
    {
+    "date": "2026-09-24",
+    "kind": "feat",
+    "summary": "courses, documents, personas surfaces with tags plus universal search",
+    "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
     "date": "2026-11-19",
     "kind": "docs",
     "summary": "Retarget the Technology link to Meta Tecnica after technology.md was merged into its On Technology section."
@@ -29720,12 +29733,6 @@
     "date": "2026-11-19",
     "kind": "docs",
     "summary": "Retarget the moved note's link: Technology now lives in technica/meta/."
-   },
-   {
-    "date": "2026-09-24",
-    "kind": "feat",
-    "summary": "courses, documents, personas surfaces with tags plus universal search",
-    "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
    },
    {
     "date": "2026-11-19",
@@ -36899,6 +36906,13 @@
   "file_path": "papers/halperin-2026-three-matrices-observable-matrix-dynamics-portfolio-optimization-arxiv.md",
   "logs": [
    {
+    "date": "2026-11-18",
+    "kind": "feat",
+    "summary": "Entry created for Halperin (2026), arXiv:2607.27461v1 [q-fin.PM], doi 10.48550/arXiv.2607.27461. Written from the abstract. The Notes reconstruct the method as three fixed-size matrices from daily prices, volumes and market caps - the correlation-distance matrix and the transition matrices of two Markov chains ranking S&P 500 names monthly by trailing return and by trailing volatility - replacing the Markowitz expected-return vector and covariance; no matrix inversion, rank-based and dynamic. Record the paper's own asymmetry (the volatility rank is forecastable one step ahead, the return rank is not), the market-neutral momentum long-short blended with a long-only sleeve, the residual-distance diversification and the convex information-leader overlay, and the reported out-of-sample Sharpes (1.06 vs 0.78 and 1.32 vs 1.14 over 2022-24 and 2025-26, net of 5 bp; 1.08 and 1.44 with residual diversification, annualised 20% and 56%). Closes with the caveats - two short windows, one universe, single-author backtest, cost assumptions - and the transferable claim.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0",
+    "before": "eb58074e266c62111d3d061ac6cc0698cffebb53"
+   },
+   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm toolkit moved to technica/business/toolkit."
@@ -36907,13 +36921,6 @@
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf moved to technica/business/firm."
-   },
-   {
-    "date": "2026-11-18",
-    "kind": "feat",
-    "summary": "Entry created for Halperin (2026), arXiv:2607.27461v1 [q-fin.PM], doi 10.48550/arXiv.2607.27461. Written from the abstract. The Notes reconstruct the method as three fixed-size matrices from daily prices, volumes and market caps - the correlation-distance matrix and the transition matrices of two Markov chains ranking S&P 500 names monthly by trailing return and by trailing volatility - replacing the Markowitz expected-return vector and covariance; no matrix inversion, rank-based and dynamic. Record the paper's own asymmetry (the volatility rank is forecastable one step ahead, the return rank is not), the market-neutral momentum long-short blended with a long-only sleeve, the residual-distance diversification and the convex information-leader overlay, and the reported out-of-sample Sharpes (1.06 vs 0.78 and 1.32 vs 1.14 over 2022-24 and 2025-26, net of 5 bp; 1.08 and 1.44 with residual diversification, annualised 20% and 56%). Closes with the caveats - two short windows, one universe, single-author backtest, cost assumptions - and the transferable claim.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0",
-    "before": "eb58074e266c62111d3d061ac6cc0698cffebb53"
    },
    {
     "date": "2026-11-29",
@@ -41298,6 +41305,24 @@
     "kind": "chore",
     "summary": "prune duplicate -2 docs, add math/physics references, refresh indexes",
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
+   }
+  ]
+ },
+ {
+  "file_path": "books/oliveira-1979-manual-metodos-analise-solo.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Embrapa-SNLCS soil-analysis manual (Oliveira, 1979): the routine suite it standardised, why the convention matters more than the chemistry, and its line through the 1997 and 2011 editions.",
+    "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Link the Embrapa Infoteca record and open-access scan, and name Luiz Bezerra de Oliveira and the collaborators from the record.",
+    "commit": "ef7246c1eff1227076958a0be638e16819612255",
+    "before": "3c5ad790ff75f4bbf5bf513e7308c4e57045e4da"
    }
   ]
  }

@@ -8,7 +8,7 @@ qa:
 
 # The Study of Technique
 
-> A guide to the **field** rather than to its works: what the study of technique covers, what evidence it can use, which interpretive traditions it argues within, and how a technical study is written in this corpus. Its companions catalogue the sources — the [Historical Technical Library](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-technical-literature.md) for the pre-1900 works, the [Historical Scientific Literature Review](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-scientific-literature.md) for what was known — and this note is about how to use them.
+> A guide to the **field** rather than to its works: what the study of technique covers, what evidence it can use, which interpretive traditions it argues within, and how a technical study is written in this corpus. Its companions catalogue the sources — the [Historical Technical Library](/view.html?p=notes/miscellanea/a-guide-to-historical-technical-literature.md) for the pre-1900 works, the [Historical Scientific Literature Review](/view.html?p=notes/miscellanea/a-guide-to-historical-scientific-literature.md) for what was known — and this note is about how to use them.
 
 > The distinction that organises everything: the history of **science** studies what was known, and its evidence is mostly text, because knowledge was written down. The study of **technique** studies what was made and how, and its evidence is mostly *not* text — objects survive without commentary, and the people who made them usually did not write. That asymmetry, not a difference of subject matter, is what makes the field methodologically distinct.
 

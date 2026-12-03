@@ -37,7 +37,7 @@
        "kind": "Constitutive Technical Object",
        "desc": "The iron-carbon alloy family, classified by composition, microstructure, treatment and use.",
        "atlas": "Technical Element → Constitutive Technical Object → Steel",
-       "note": "technica/production/industry/steel.md"
+       "note": "technica/production/industry/metal/steel.md"
       },
       {
        "label": "Alloy",
@@ -50,25 +50,25 @@
        "label": "Ceramics",
        "kind": "Constitutive Technical Object",
        "desc": "Inorganic non-metallic materials shaped and fired for hardness, insulation or corrosion resistance.",
-       "note": "technica/production/industry/material-technology.md"
+       "note": "technica/production/industry/material/material-technology.md"
       },
       {
        "label": "Polymers",
        "kind": "Constitutive Technical Object",
        "desc": "Long-chain organic materials shaped by moulding, extrusion or casting.",
-       "note": "technica/production/industry/plastics-production.md"
+       "note": "technica/production/industry/plastic/plastics-production.md"
       },
       {
        "label": "Semiconductor materials",
        "kind": "Constitutive Technical Object",
        "desc": "Crystalline materials whose controlled conductivity is the substrate of electronic devices.",
-       "note": "technica/production/industry/semiconductor-technology.md"
+       "note": "technica/production/industry/electronics/semiconductor-technology.md"
       },
       {
        "label": "Composites",
        "kind": "Constitutive Technical Object",
        "desc": "A matrix reinforced by fibres or particles to combine properties no single material supplies.",
-       "note": "technica/production/industry/material-technology.md"
+       "note": "technica/production/industry/material/material-technology.md"
       }
      ]
     },
@@ -118,7 +118,7 @@
         "label": "Steel",
         "kind": "Constitutive Technical Object",
         "atlas": "Technical Element → Constitutive Technical Object → Steel",
-        "note": "technica/production/industry/steel.md"
+        "note": "technica/production/industry/metal/steel.md"
        },
        "note": "Iron and carbon are alloyed, rolled and heat-treated into steel."
       },
@@ -175,7 +175,7 @@
         "label": "Silicon wafer",
         "kind": "Constitutive Technical Object",
         "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Constitutive Technical Object → Silicon Wafer",
-        "note": "technica/production/industry/semiconductor-technology.md"
+        "note": "technica/production/industry/electronics/semiconductor-technology.md"
        },
        "note": "Silicon is purified and grown into a wafer."
       },
@@ -235,7 +235,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/production/industry/technical-abiogenic-material.md"
+         "url": "/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md"
         }
        ]
       },
@@ -246,7 +246,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/production/industry/material-technology.md"
+         "url": "/view.html?p=notes/technica/production/industry/material/material-technology.md"
         }
        ]
       }
@@ -408,7 +408,7 @@
        "kind": "Constitutive Technical Object",
        "desc": "The iron-carbon alloy family, classified by composition, microstructure, treatment and use.",
        "atlas": "Technical Element → Constitutive Technical Object → Steel",
-       "note": "technica/production/industry/steel.md"
+       "note": "technica/production/industry/metal/steel.md"
       },
       {
        "label": "Alloy",
@@ -429,7 +429,7 @@
        "kind": "Production Technical System",
        "desc": "The production system that turns ore and scrap into metal stock.",
        "atlas": "Technical Element → Production Technical System → Metals Production",
-       "note": "technica/production/industry/metals-production.md"
+       "note": "technica/production/industry/metal/metals-production.md"
       },
       {
        "label": "Welding",
@@ -443,7 +443,7 @@
        "kind": "Technical Mechanism",
        "desc": "Reducing and melting ore to separate metal from gangue.",
        "atlas": "Technical Element → Technical Resource → Technical Abiogenic Material Set → Technical Mechanism → Smelting",
-       "note": "technica/production/industry/technical-abiogenic-material.md"
+       "note": "technica/production/industry/material/technical-abiogenic-material.md"
       },
       {
        "label": "Melting-casting Practice",
@@ -511,7 +511,7 @@
         "label": "Steel",
         "kind": "Constitutive Technical Object",
         "atlas": "Technical Element → Constitutive Technical Object → Steel",
-        "note": "technica/production/industry/steel.md"
+        "note": "technica/production/industry/metal/steel.md"
        },
        "note": "Iron and carbon are alloyed, rolled and heat-treated."
       },
@@ -619,7 +619,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/production/industry/steel.md"
+         "url": "/view.html?p=notes/technica/production/industry/metal/steel.md"
         }
        ]
       },
@@ -630,7 +630,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/production/industry/metals-production.md"
+         "url": "/view.html?p=notes/technica/production/industry/metal/metals-production.md"
         }
        ]
       },

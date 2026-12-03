@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ars Lulliana — Epistecnica</title>
+  <meta name="description" content="Llull's combinatorial Art run over the library: a subject drawn from the notes or documents, a dignity, and a question.">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================
+       EPISTEMICA — shared tokens + live-note chrome
+       (canonical blocks: docs/live-note-chrome.md)
+       ============================================ */
+
+    :root {
+      --bg-void: #04050A;
+      --bg-surface: #0B0D14;
+      --bg-card: #11141D;
+      --text-primary: #E2E4EB;
+      --text-secondary: #8A8FA6;
+      --text-muted: #737891;
+      --accent-gold: #C5A467;
+      --accent-gold-dim: rgba(197, 164, 103, 0.15);
+      --accent-cyan: #5BF0E7;
+      --accent-cyan-dim: rgba(91, 240, 231, 0.1);
+      --border-subtle: rgba(255, 255, 255, 0.07);
+      --card-bg: rgba(11, 13, 20, 0.72);
+      --nav-bg: rgba(4, 5, 10, 0.82);
+      --footer-bg: rgba(4, 5, 10, 0.7);
+      --danger: #ff6b6b;
+      --danger-dim: rgba(255, 107, 107, 0.15);
+      --font-display: 'Cormorant Garamond', serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0;
+      --bg-surface: #F1EEE7;
+      --bg-card: #FFFFFF;
+      --text-primary: #1A1D24;
+      --text-secondary: #4A4F5E;
+      --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F;
+      --accent-gold-dim: rgba(154, 123, 63, 0.12);
+      --accent-cyan: #0E7C72;
+      --accent-cyan-dim: rgba(14, 124, 114, 0.08);
+      --border-subtle: rgba(20, 22, 30, 0.10);
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --nav-bg: rgba(247, 245, 240, 0.85);
+      --footer-bg: rgba(247, 245, 240, 0.75);
+      --danger: #b3261e;
+      --danger-dim: rgba(179, 38, 30, 0.10);
+    }
+
+    body { transition: opacity 180ms ease; }
+    html.theme-fading body { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { body { transition: none; } }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-void);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    #ambientCanvas {
+      position: fixed;
+      top: 0; left: 0;
+      z-index: 0;
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .layout {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem 3.5rem;
+    }
+
+    .cols { display: flex; gap: 2.5rem; }
+    .note-main { flex: 9 1 0; min-width: 0; }
+
+    .crumbs {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      overflow-wrap: anywhere;
+    }
+    .crumbs a { color: var(--text-muted); text-decoration: none; transition: color 0.3s ease; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.5em; opacity: 0.5; }
+    .crumbs .here { color: var(--accent-gold); }
+
+    h1.note-title {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      padding-bottom: 1.2rem;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 2rem;
+    }
+
+    .note-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: -1.2rem 0 2rem;
+      position: relative;
+      top: 0.8rem;
+    }
+
+    .chip {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 0.35rem 0.7rem;
+      text-decoration: none;
+    }
+
+    .note-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 2.5rem;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .sidebar {
+      flex: 1 1 0;
+      min-width: 180px;
+      position: sticky;
+      top: 3.5rem;
+      height: fit-content;
+      max-height: calc(100vh - 5rem);
+      overflow-y: auto;
+      padding: 0 1.25rem 0 0;
+    }
+
+    .sidebar-title {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+      text-align: right;
+    }
+
+    .toc-item {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 300;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-align: right;
+      padding: 0.3rem 0.75rem 0.3rem 0;
+      border-right: 1px solid transparent;
+      margin-right: -1.25rem;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .toc-item:hover { color: var(--text-primary); }
+    .toc-item.active { color: var(--accent-cyan); border-right-color: var(--accent-cyan); }
+
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      .note-card { padding: 1.5rem; }
+    }
+
+    /* ---- markdown-body typography (mirrors notes.css) ---- */
+    .markdown-body {
+      font-weight: 300;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text-secondary);
+      word-wrap: break-word;
+    }
+    .markdown-body h2 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 1.55rem;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin: 2.2em 0 0.8em;
+      padding-bottom: 0.35em;
+      border-bottom: 1px solid var(--border-subtle);
+      scroll-margin-top: 6rem;
+    }
+    .markdown-body h2:first-child { margin-top: 0; }
+    .markdown-body h3 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin: 1.6em 0 0.5em;
+    }
+    .markdown-body p { margin: 0 0 1.1em; }
+    .markdown-body a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border-subtle);
+      transition: border-color 0.3s ease;
+    }
+    .markdown-body a:hover { border-bottom-color: var(--accent-cyan); }
+    .markdown-body strong { font-weight: 500; color: var(--text-primary); }
+    .markdown-body em { font-style: italic; }
+    .markdown-body ul, .markdown-body ol { margin: 0 0 1.1em; padding-left: 1.6em; }
+    .markdown-body li { margin-bottom: 0.35em; }
+    .markdown-body li::marker { color: var(--accent-gold); }
+    .markdown-body code, .font-mono { font-family: var(--font-mono); font-size: 0.85em; }
+    .markdown-body blockquote {
+      margin: 0 0 1.1em;
+      padding: 0.2em 0 0.2em 1.25em;
+      border-left: 1px solid var(--accent-gold);
+      font-style: italic;
+      color: var(--text-secondary);
+    }
+
+    .site-nav {
+      position: sticky; top: 0; z-index: 60;
+      background: var(--nav-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .site-nav .nav-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0.95rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .site-nav .nav-brand {
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      font-family: var(--font-display); font-size: 1.2rem; font-weight: 400;
+      letter-spacing: 0.03em; color: var(--text-primary); text-decoration: none;
+    }
+    .site-nav .nav-mark { height: 26px; width: auto; }
+    .site-nav .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .site-nav .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+
+    .theme-toggle {
+      font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--text-secondary);
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      padding: 0.45rem 0.75rem; cursor: pointer;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: var(--footer-bg);
+      position: relative; z-index: 1;
+    }
+    .site-footer .foot-inner {
+      max-width: 1280px; margin: 0 auto; padding: 1.5rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem 2rem;
+      font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--text-muted);
+    }
+    .site-footer a { color: var(--text-muted); text-decoration: none; transition: color 0.3s ease; }
+    .site-footer a:hover { color: var(--accent-cyan); }
+
+    /* ============================================
+       ARS LULLIANA — wheel, controls, proposition
+       ============================================ */
+
+    .wheel-wrap { display: flex; justify-content: center; margin: 0.2rem 0 1.4rem; }
+    #wheel {
+      width: 100%; max-width: 500px; height: auto; display: block;
+      touch-action: manipulation;
+      filter: drop-shadow(0 0 42px var(--accent-gold-dim));
+    }
+
+    .stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.9fr);
+      gap: 2rem;
+      align-items: start;
+    }
+    .stage-side { min-width: 0; }
+    .stage-side h2:first-child { margin-top: 0; }
+    @media (max-width: 1080px) {
+      .stage { grid-template-columns: 1fr; gap: 1.2rem; }
+    }
+
+    .ring { transform-box: view-box; transform-origin: 250px 250px; }
+
+    .sector {
+      fill: var(--bg-surface);
+      stroke: var(--border-subtle);
+      stroke-width: 0.9;
+      cursor: pointer;
+      transition: fill 0.18s ease, stroke 0.18s ease;
+    }
+    .sector.odd { fill: var(--bg-card); }
+    .sector:hover { fill: var(--accent-gold-dim); }
+    .sector.active { fill: var(--accent-gold-dim); stroke: var(--accent-gold); stroke-width: 1.4; }
+
+    .label {
+      fill: var(--text-secondary);
+      text-anchor: middle;
+      dominant-baseline: middle;
+      pointer-events: none;
+      font-family: var(--font-mono);
+      letter-spacing: 0.04em;
+      transition: fill 0.18s ease;
+    }
+    .label.active { fill: var(--accent-gold); }
+
+    .center-label {
+      fill: var(--accent-gold);
+      font-family: var(--font-display);
+      text-anchor: middle;
+      dominant-baseline: middle;
+      letter-spacing: 0.3em;
+    }
+    .hub { fill: var(--bg-card); stroke: var(--accent-gold-dim); stroke-width: 1.4; transition: stroke 0.3s ease; }
+    #wheel.pulse .hub { stroke: var(--accent-gold); }
+    .pointer { fill: var(--accent-gold); }
+    .hub-hit { cursor: pointer; }
+
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+      justify-content: center; align-items: center;
+      margin-bottom: 0.9rem;
+    }
+    .ctrl {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: 8px; padding: 0 0.55rem; height: 40px;
+    }
+    .ctrl .k {
+      font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--text-muted);
+    }
+    .ctrl button {
+      width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center;
+      background: var(--bg-surface); border: 1px solid var(--border-subtle);
+      color: var(--accent-gold); border-radius: 5px; font-size: 0.95rem; line-height: 1;
+      cursor: pointer; transition: 0.15s ease; font-family: var(--font-body);
+    }
+    .ctrl button:hover:not(:disabled) { border-color: var(--accent-gold); color: var(--text-primary); }
+    .ctrl button:disabled { opacity: 0.32; cursor: not-allowed; }
+    #ringCountVal { min-width: 1rem; text-align: center; color: var(--text-primary); font-family: var(--font-mono); font-size: 0.8rem; }
+    #tempoBtn { width: auto; padding: 0 0.5rem; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-secondary); }
+
+    .ctrl select {
+      background: var(--bg-surface); color: var(--text-primary);
+      border: 1px solid var(--border-subtle); border-radius: 5px;
+      font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.04em;
+      height: 26px; padding: 0 0.3rem; max-width: 11rem; cursor: pointer;
+    }
+    .ctrl select:focus-visible, .btn:focus-visible, .ctrl button:focus-visible {
+      outline: 2px solid var(--accent-cyan); outline-offset: 2px;
+    }
+
+    .btn {
+      font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--text-secondary);
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: 8px; padding: 0 0.9rem; height: 40px; cursor: pointer;
+      transition: 0.18s ease; white-space: nowrap;
+    }
+    .btn:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .btn.primary {
+      color: var(--accent-gold); border-color: var(--accent-gold);
+      background: var(--accent-gold-dim);
+    }
+    .btn.primary:hover { color: var(--text-primary); }
+    .btn:active { transform: translateY(1px); }
+
+    .keys {
+      text-align: center; font-family: var(--font-mono); font-size: 0.55rem;
+      letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 1.4rem;
+      line-height: 1.9;
+    }
+    .keys b { color: var(--text-secondary); font-weight: 400; }
+    kbd {
+      font-family: var(--font-mono); font-size: 0.55rem; color: var(--text-secondary);
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-bottom-width: 2px; border-radius: 4px; padding: 0.08rem 0.3rem; margin: 0 0.08rem;
+    }
+
+    .prop {
+      margin: 1.6rem 0 1rem; padding: 1.25rem 1.4rem;
+      background: var(--bg-surface); border: 1px solid var(--border-subtle);
+      border-left: 2px solid var(--accent-gold); border-radius: 8px;
+      min-height: 148px;
+    }
+    .prop-line {
+      font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.7rem;
+    }
+    .prop-main {
+      font-family: var(--font-display); font-size: clamp(1.25rem, 2.6vw, 1.8rem);
+      line-height: 1.3; color: var(--text-primary);
+    }
+    .prop-main .q { color: var(--accent-gold); }
+    .prop-main .d { font-style: italic; }
+    .prop-main .dot { color: var(--text-muted); padding: 0 0.25rem; }
+    .prop-main .s { color: var(--text-primary); }
+    .prop-main a.s { text-decoration: none; border-bottom: 1px solid var(--border-subtle); }
+    .prop-main a.s:hover { border-bottom-color: var(--accent-cyan); }
+    .prop-ask { margin-top: 0.75rem; font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); }
+    .prop-ask b { font-weight: 500; color: var(--text-primary); }
+    .prop-meta {
+      margin-top: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.4rem;
+      font-family: var(--font-mono); font-size: 0.53rem; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--text-muted);
+    }
+    .prop-meta .t { border: 1px solid var(--border-subtle); border-radius: 4px; padding: 0.18rem 0.42rem; }
+    .prop-meta .t.gold { color: var(--accent-gold); border-color: var(--accent-gold-dim); }
+
+    .prop-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; justify-content: flex-end; }
+    .stage-side .prop-main { font-size: clamp(1.1rem, 1.7vw, 1.5rem); }
+    .stage-side .prop { min-height: 0; }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+
+    .term-table {
+      width: 100%; border-collapse: collapse; margin: 0.4rem 0 1.4rem;
+      font-size: 0.82rem;
+    }
+    .term-table th {
+      text-align: left; font-family: var(--font-mono); font-size: 0.55rem;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted);
+      font-weight: 400; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border-subtle);
+    }
+    .term-table td { padding: 0.35rem 0.6rem; border-bottom: 1px solid var(--border-subtle); color: var(--text-secondary); }
+    .term-table tr:last-child td { border-bottom: 0; }
+    .term-table td.l { font-family: var(--font-mono); color: var(--accent-gold); width: 3rem; }
+    .term-table td.lat { font-family: var(--font-display); font-style: italic; font-size: 0.95rem; color: var(--text-primary); }
+
+    @media (max-width: 700px) {
+      .prop { padding: 1rem; }
+      .prop-actions { justify-content: flex-start; }
+      .term-table td, .term-table th { padding: 0.3rem 0.35rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+</head>
+<body>
+
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+      <div class="nav-right">
+        <div class="usearch-wrap">
+          <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+          <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+          <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <div class="note-header">
+      <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">ars lulliana</span></div>
+      <h1 class="note-title">Ars Lulliana</h1>
+      <div class="note-meta"><span class="chip">live note</span><span class="chip">combination generator</span><span class="chip">corpus-fed</span><span class="chip">#playground</span></div>
+    </div>
+
+    <div class="cols">
+      <main class="note-main">
+        <article class="note-card">
+          <div class="markdown-body">
+
+            <blockquote>
+              <p>Ramon Llull's <strong>Art</strong> is a combinatorial machine for producing questions. Its
+              alphabet of letters, its lists of divine attributes, and its concentric circles rotate so that
+              combinations can be read off — and the combination, not the authority, is meant to compel the
+              argument.</p>
+              <p>This notebook keeps the machine and replaces its invented subjects with the library's own:
+              every subject on the outer circle is a real note or document. Draw a combination, or snap a
+              sector, and the page composes a question you can copy or link to.</p>
+            </blockquote>
+
+            <div class="stage">
+              <section id="wheel-sec" class="stage-wheel">
+                <div class="wheel-wrap">
+                  <svg id="wheel" viewBox="0 0 500 500" role="img" aria-label="Three concentric wheels: subject, dignity, question"></svg>
+                </div>
+
+                <div class="controls" role="group" aria-label="Wheel controls">
+                  <div class="ctrl">
+                    <span class="k">Circles</span>
+                    <button type="button" id="ringMinus" aria-label="One fewer circle">−</button>
+                    <output id="ringCountVal">3</output>
+                    <button type="button" id="ringPlus" aria-label="One more circle">+</button>
+                  </div>
+                  <div class="ctrl">
+                    <span class="k">Tempo</span>
+                    <button type="button" id="tempoBtn" aria-label="Change spin tempo">Normal</button>
+                  </div>
+                  <label class="ctrl">
+                    <span class="k">Corpus</span>
+                    <select id="surfaceSel" aria-label="Corpus to draw subjects from">
+                      <option value="all">notes &amp; documents</option>
+                      <option value="notes">notes</option>
+                      <option value="documents">documents</option>
+                    </select>
+                  </label>
+                  <label class="ctrl">
+                    <span class="k">Tag</span>
+                    <select id="tagSel" aria-label="Tag filter for subjects">
+                      <option value="any">any tag</option>
+                    </select>
+                  </label>
+                  <button type="button" id="reseedBtn" class="btn">Reseed subjects</button>
+                  <button type="button" id="generateBtn" class="btn primary">✦ Generate combination</button>
+                </div>
+
+                <p class="keys">
+                  <kbd>←</kbd><kbd>→</kbd> rotate <b id="activeRingName">Subjects</b> ·
+                  <kbd>↑</kbd><kbd>↓</kbd> change circle ·
+                  <kbd>Enter</kbd> generate ·
+                  <span id="poolCount">loading the corpus…</span>
+                </p>
+              </section>
+
+              <section id="proposition" class="stage-side">
+                <h2>The proposition</h2>
+                <div class="prop" id="prop" aria-live="polite">
+                  <div class="prop-line">Ars Lulliana</div>
+                  <div class="prop-main">…</div>
+                </div>
+                <div class="prop-actions">
+                  <button type="button" class="btn" id="copyBtn">Copy proposition</button>
+                  <button type="button" class="btn" id="linkBtn">Copy link</button>
+                </div>
+                <p class="sr-only" id="announcer" aria-live="polite"></p>
+              </section>
+            </div>
+
+            <section id="art">
+              <h2>The Art</h2>
+              <p>Llull's Art went through two great phases: the <strong>Quaternary</strong> (1274–89), named for
+              its four elements, and the <strong>Ternary</strong> (1290–1308), which simplified the figures and
+              reduced the terms. The final <em>Ars generalis ultima</em> (1305–08) and its abbreviation the
+              <em>Ars brevis</em> (1308) are the versions that made the method portable. The mechanics are the
+              point: an alphabet of letters for the divine attributes, a set of relational questions, and
+              circles that rotate so combinations can be read off.</p>
+
+              <p>The notebook uses the nine dignities of the alphabet B–K and the ten questions, and leaves the
+              remaining Lullian circles — contraries, planets, elements, figures — available through the circle
+              count.</p>
+
+              <table class="term-table">
+                <thead>
+                  <tr><th>Letter</th><th>Dignity</th><th>English</th></tr>
+                </thead>
+                <tbody id="dignityTable"></tbody>
+              </table>
+
+              <table class="term-table">
+                <thead>
+                  <tr><th>Question</th><th>English</th><th>Form</th></tr>
+                </thead>
+                <tbody id="questionTable"></tbody>
+              </table>
+
+              <p>The optional circles are the <strong>contraries</strong> (Malitia, Parvitas, Corruptio,
+              Debilitas, Ignorantia, Repugnantia, Vitium, Falsitas, Miseria), the seven <strong>planets</strong>,
+              the four <strong>elements</strong> and the six <strong>figures</strong>. They are Llull's, not the
+              corpus's; the subjects are the only circle drawn from the library.</p>
+            </section>
+
+            <section id="draw">
+              <h2>How it draws</h2>
+              <p>The subject circle is a <strong>draw of ten</strong> entries from
+              <code>data/library-index.json</code> — the merged notes-and-documents index the explorer and the
+              nav search run on (about twelve thousand entries). <em>Reseed</em> redraws from the filtered pool;
+              the <em>Corpus</em> and <em>Tag</em> controls narrow that pool before the draw.</p>
+              <p>A combination is written into the page URL as <code>?r=…&amp;sel=…&amp;s=…</code>: the circle
+              count, the selected index on each circle, and the subject's path. Reloading the link restores
+              the same wheel, and the <em>Copy link</em> button gives you that URL.</p>
+              <p>The wheel is keyboard-operable — <kbd>←</kbd>/<kbd>→</kbd> rotate the active circle,
+              <kbd>↑</kbd>/<kbd>↓</kbd> change it, <kbd>Enter</kbd> generates — and under
+              <code>prefers-reduced-motion</code> the rings jump straight to the result instead of spinning.</p>
+            </section>
+
+            <section id="references">
+              <h2>References</h2>
+              <ul>
+                <li><a href="/view.html?p=notes/social/actor/private/persona/ramon-llull.md">Ramon Llull</a> — the persona note: the Art, its phases and its mechanics.</li>
+                <li><a href="https://plato.stanford.edu/entries/llull/">Stanford Encyclopedia of Philosophy — Ramon Llull</a>.</li>
+                <li><a href="/view.html?p=documents/books/yates-1966-the-art-of-memory.md">Yates, <em>The Art of Memory</em></a> — Lullism read as a memory art.</li>
+                <li><a href="/view.html?p=notes/epistemica/mathematical/discrete/combinatorics.md">Combinatorics</a> — the modern reading of the combinatorial method.</li>
+                <li><a href="index.html">Playground</a> — the notebook index this page belongs to.</li>
+              </ul>
+            </section>
+
+          </div>
+        </article>
+      </main>
+
+      <aside class="sidebar">
+        <div class="sidebar-title">Contents</div>
+        <nav id="toc">
+          <a class="toc-item" href="#wheel-sec">The wheel</a>
+          <a class="toc-item" href="#proposition">The proposition</a>
+          <a class="toc-item" href="#art">The Art</a>
+          <a class="toc-item" href="#draw">How it draws</a>
+          <a class="toc-item" href="#references">References</a>
+        </nav>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; notes</div>
+      <a href="index.html">&larr; PLAYGROUND</a>
+    </div>
+  </footer>
+
+<script id="ambient">
+  (function () {
+    var cv = document.getElementById('ambientCanvas');
+    var ctx = cv.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var stars = [], W = 0, H = 0;
+    function colors() {
+      var s = getComputedStyle(document.documentElement);
+      return { gold: s.getPropertyValue('--accent-gold').trim(), cyan: s.getPropertyValue('--accent-cyan').trim() };
+    }
+    function resize() {
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(150, Math.round((W * H) / 16000));
+      stars = [];
+      for (var i = 0; i < n; i++) stars.push({ x: Math.random() * W, y: Math.random() * H, r: 0.4 + Math.random() * 1.1, p: Math.random() * Math.PI * 2, s: 0.4 + Math.random() * 0.8 });
+    }
+    function frame() {
+      var c = colors();
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < stars.length; i++) {
+        var st = stars[i];
+        st.p += 0.01 * st.s;
+        var a = 0.18 + 0.22 * (0.5 + 0.5 * Math.sin(st.p));
+        ctx.globalAlpha = a;
+        ctx.fillStyle = (i % 7 === 0) ? c.gold : c.cyan;
+        ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(frame);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+    if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) frame();
+  })();
+</script>
+
+<script id="theme">
+  (function () {
+    var toggle = document.getElementById('themeToggle');
+    var label = document.getElementById('themeLabel');
+    var fading = false;
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      if (fading) return;
+      fading = true;
+      var root = document.documentElement;
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var swap = function () {
+        root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+        try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {}
+        apply();
+        root.classList.remove('theme-fading');
+        fading = false;
+        window.dispatchEvent(new CustomEvent('epistecnica-theme'));
+      };
+      if (reduced) { swap(); return; }
+      root.classList.add('theme-fading');
+      setTimeout(swap, 190);
+    });
+    apply();
+  })();
+</script>
+
+<script id="ars">
+(function () {
+  'use strict';
+
+  /* ---------------- data ---------------- */
+  const DIGNITIES = [
+    { letter: 'B', latin: 'Bonitas',   en: 'Goodness'  },
+    { letter: 'C', latin: 'Magnitudo', en: 'Greatness' },
+    { letter: 'D', latin: 'Duratio',   en: 'Duration'  },
+    { letter: 'E', latin: 'Potestas',  en: 'Power'     },
+    { letter: 'F', latin: 'Sapientia', en: 'Wisdom'    },
+    { letter: 'G', latin: 'Voluntas',  en: 'Will'      },
+    { letter: 'H', latin: 'Virtus',    en: 'Virtue'    },
+    { letter: 'I', latin: 'Veritas',   en: 'Truth'     },
+    { letter: 'K', latin: 'Gloria',    en: 'Glory'     }
+  ];
+
+  const QUESTIONS = [
+    { latin: 'Utrum',   en: 'Whether',     form: 'Whether %s exhibits %d.' },
+    { latin: 'Quid',    en: 'What',        form: 'What is %s in its %d?' },
+    { latin: 'De quo',  en: 'Of what',     form: 'Of what is %s the %d?' },
+    { latin: 'Quare',   en: 'Why',         form: 'Why does %s exhibit %d?' },
+    { latin: 'Quantum', en: 'How much',    form: 'How much %d does %s carry?' },
+    { latin: 'Quale',   en: 'Of what kind',form: 'Of what kind is the %d of %s?' },
+    { latin: 'Quando',  en: 'When',        form: 'When is %s %d?' },
+    { latin: 'Ubi',     en: 'Where',       form: 'Where is the %d of %s?' },
+    { latin: 'Quomodo', en: 'How',         form: 'How does %s exhibit %d?' },
+    { latin: 'Cum quo', en: 'With what',   form: 'With what does %s share its %d?' }
+  ];
+
+  const CONTRARIES = ['Malitia', 'Parvitas', 'Corruptio', 'Debilitas', 'Ignorantia', 'Repugnantia', 'Vitium', 'Falsitas', 'Miseria'];
+  const PLANETS = ['Luna', 'Mercurius', 'Venus', 'Sol', 'Mars', 'Iuppiter', 'Saturnus'];
+  const ELEMENTS = ['Ignis', 'Aer', 'Aqua', 'Terra'];
+  const FIGURES = ['Punctum', 'Linea', 'Triangulus', 'Circulus', 'Quadratus', 'Sphaera'];
+  const FALLBACK_SUBJECTS = ['the Well', 'the Mirror', 'the Gate', 'the Garden', 'the Ladder', 'the Loom',
+    'the Candle', 'the Key', 'the River', 'the Seal', 'the Tower', 'the Witness'];
+
+  const TEMPOS = [{ label: 'Slow', dur: 1150 }, { label: 'Normal', dur: 780 }, { label: 'Fast', dur: 500 }];
+
+  const ALL = [
+    { id: 'subject',  name: 'Subjects'   },
+    { id: 'dignity',  name: 'Dignities',  items: DIGNITIES.map(d => d.letter + ' ' + d.latin) },
+    { id: 'question', name: 'Questions',  items: QUESTIONS.map(q => q.latin) },
+    { id: 'contrary', name: 'Contraries', items: CONTRARIES },
+    { id: 'planet',   name: 'Planets',    items: PLANETS },
+    { id: 'element',  name: 'Elements',   items: ELEMENTS },
+    { id: 'figure',   name: 'Figures',    items: FIGURES }
+  ];
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const CX = 250, CY = 250, HUB_R = 52, OUTER_R = 232, MIN_RINGS = 2, SAMPLE = 10;
+
+  const reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  const CORPUS = { ok: false, failed: false, entries: [], pool: [], sample: [], surface: 'all', tag: 'any' };
+
+  const state = {
+    ringCount: 3,
+    activeRing: 0,
+    idx: new Array(ALL.length).fill(0),
+    rings: ALL.map(() => ({ angle: 0, mode: 'idle', target: 0, fromAngle: 0, t0: 0, dur: 0 })),
+    tempo: 1,
+    userActed: false
+  };
+
+  let gEls = [];
+  let lastT = performance.now();
+
+  const $ = id => document.getElementById(id);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  /* ---------------- corpus ---------------- */
+
+  function cleanTitle(t) {
+    const s = String(t || '').trim();
+    const m = /\(\d{4}[a-z]?\)\.?\s+(.*)$/.exec(s);
+    let out = (m ? m[1] : s).replace(/\s+/g, ' ').replace(/\.$/, '').trim();
+    const cut = out.indexOf('. ');
+    if (cut > 12) out = out.slice(0, cut).trim();
+    if (out.length > 90) out = out.slice(0, 87).trim() + '…';
+    return out || s;
+  }
+
+  function toItem(e) {
+    const t = cleanTitle(e.title);
+    return {
+      label: t,
+      title: t,
+      path: e.path || null,
+      meta: {
+        kind: e.kind || e.corpus || '',
+        section: e.section || '',
+        tags: (e.tags || []).filter(x => x !== 'note' && x !== 'document' && x !== 'course').slice(0, 6)
+      }
+    };
+  }
+
+  function norm(it) {
+    return typeof it === 'string' ? { label: it, title: it, path: null, meta: null } : it;
+  }
+
+  function subjectItems() {
+    return CORPUS.sample.length ? CORPUS.sample : FALLBACK_SUBJECTS.map(norm);
+  }
+
+  function itemsOf(j) {
+    return j === 0 ? subjectItems() : ALL[j].items.map(norm);
+  }
+
+  function itemCount(j) { return Math.max(1, itemsOf(j).length); }
+
+  function setPool() {
+    const s = CORPUS.surface, t = CORPUS.tag;
+    CORPUS.pool = CORPUS.entries.filter(e => {
+      if (s === 'notes' && e.corpus !== 'note') return false;
+      if (s === 'documents' && e.corpus !== 'document') return false;
+      if (t !== 'any' && !(e.tags || []).includes(t)) return false;
+      return true;
+    });
+  }
+
+  function drawSample() {
+    if (!CORPUS.ok) { CORPUS.sample = []; return; }
+    setPool();
+    const pool = CORPUS.pool;
+    const n = Math.min(SAMPLE, pool.length);
+    const seen = new Set();
+    const out = [];
+    while (out.length < n && seen.size < pool.length) {
+      const i = Math.floor(Math.random() * pool.length);
+      if (seen.has(i)) continue;
+      seen.add(i);
+      out.push(toItem(pool[i]));
+    }
+    CORPUS.sample = out;
+    if (state.idx[0] >= out.length) state.idx[0] = 0;
+  }
+
+  function placeSubject(item, pos) {
+    const list = CORPUS.sample.slice();
+    const at = list.findIndex(x => x.path === item.path);
+    if (at >= 0) list.splice(at, 1);
+    pos = clamp(pos, 0, Math.max(0, Math.min(list.length, SAMPLE - 1)));
+    list.splice(pos, 0, item);
+    CORPUS.sample = list.slice(0, SAMPLE);
+  }
+
+  function buildTags() {
+    const counts = new Map();
+    CORPUS.entries.forEach(e => (e.tags || []).forEach(t => {
+      if (t === 'note' || t === 'document' || t === 'course') return;
+      counts.set(t, (counts.get(t) || 0) + 1);
+    }));
+    const top = [...counts.entries()].filter(([, n]) => n >= 15).sort((a, b) => a[0].localeCompare(b[0]));
+    const sel = $('tagSel');
+    sel.innerHTML = '<option value="any">any tag</option>' +
+      top.map(([t, n]) => '<option value="' + esc(t) + '">' + esc(t) + ' (' + n + ')</option>').join('');
+  }
+
+  function updatePoolLabel() {
+    if (!CORPUS.ok) {
+      $('poolCount').textContent = CORPUS.failed
+        ? 'corpus index unavailable — using the emblematic subjects'
+        : 'loading the corpus…';
+      return;
+    }
+    if (!CORPUS.sample.length) {
+      $('poolCount').textContent = 'no entries for this filter — showing the emblematic subjects';
+      return;
+    }
+    $('poolCount').textContent = CORPUS.pool.length.toLocaleString() + ' entries in the pool · ' + CORPUS.sample.length + ' on the wheel';
+  }
+
+  /* ---------------- geometry ---------------- */
+
+  function sectorPath(r1, r2, a1, a2) {
+    const P = (r, a) => {
+      const rad = (a - 90) * Math.PI / 180;
+      return [CX + r * Math.cos(rad), CY + r * Math.sin(rad)];
+    };
+    const [x1, y1] = P(r2, a1), [x2, y2] = P(r2, a2);
+    const [x3, y3] = P(r1, a2), [x4, y4] = P(r1, a1);
+    const large = (a2 - a1) > 180 ? 1 : 0;
+    return 'M' + x1 + ' ' + y1 + 'A' + r2 + ' ' + r2 + ' 0 ' + large + ' 1 ' + x2 + ' ' + y2 +
+           'L' + x3 + ' ' + y3 + 'A' + r1 + ' ' + r1 + ' 0 ' + large + ' 0 ' + x4 + ' ' + y4 + 'Z';
+  }
+
+  function labelText(s, limit) {
+    return s.length > limit ? s.slice(0, Math.max(1, limit - 1)) + '…' : s;
+  }
+
+  function svgEl(tag, attrs) {
+    const el = document.createElementNS(NS, tag);
+    for (const k in attrs) el.setAttribute(k, attrs[k]);
+    return el;
+  }
+
+  function buildWheels() {
+    const svg = $('wheel');
+    svg.innerHTML = '';
+    gEls = [];
+
+    const k = state.ringCount;
+    const band = (OUTER_R - HUB_R) / k;
+    const gap = clamp(band * 0.13, 2, 6);
+
+    svg.appendChild(svgEl('circle', { cx: CX, cy: CY, r: OUTER_R + 8, fill: 'none', stroke: 'var(--border-subtle)', 'stroke-width': '0.8' }));
+
+    for (let j = 0; j < k; j++) {
+      const r2 = OUTER_R - j * band;
+      const r1 = r2 - band + gap;
+      const mid = (r1 + r2) / 2;
+      const items = itemsOf(j);
+      const n = Math.max(1, items.length);
+      const step = 360 / n;
+      const arcLen = 2 * Math.PI * mid / n;
+      const limit = clamp(Math.round(arcLen / 7), 8, 20);
+      const maxLen = Math.max(...items.map(s => Math.min(s.label.length, limit)), 4);
+      const fs = clamp(Math.min(band * 0.46, arcLen / (maxLen * 0.60)), 6.2, 13.5);
+
+      const g = svgEl('g', { class: 'ring' });
+
+      items.forEach((item, i) => {
+        const a1 = i * step - step / 2, a2 = i * step + step / 2;
+        const p = svgEl('path', { d: sectorPath(r1, r2, a1, a2), class: 'sector ' + (i % 2 ? 'odd' : 'even') });
+        p.addEventListener('click', () => { state.activeRing = j; updateControls(); snapTo(j, i); });
+        g.appendChild(p);
+
+        const a = i * step;
+        const rad = (a - 90) * Math.PI / 180;
+        const x = CX + mid * Math.cos(rad);
+        const y = CY + mid * Math.sin(rad);
+        const t = svgEl('text', {
+          class: 'label',
+          x: x.toFixed(1), y: y.toFixed(1),
+          'font-size': fs.toFixed(2),
+          transform: 'rotate(' + a + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')'
+        });
+        t.textContent = labelText(item.label, limit);
+        g.appendChild(t);
+      });
+
+      svg.appendChild(g);
+      gEls.push(g);
+    }
+
+    svg.appendChild(svgEl('circle', { class: 'hub', cx: CX, cy: CY, r: HUB_R }));
+    svg.appendChild(svgEl('circle', { class: 'hub hub-hit', cx: CX, cy: CY, r: HUB_R, fill: 'transparent', stroke: 'none' }));
+
+    const h1t = svgEl('text', { class: 'center-label', x: CX, y: CY - 8, 'font-size': '19' });
+    h1t.textContent = 'ARS';
+    svg.appendChild(h1t);
+    const h2t = svgEl('text', { class: 'center-label', x: CX, y: CY + 13, 'font-size': '6.4' });
+    h2t.textContent = 'LVLLIANA';
+    svg.appendChild(h2t);
+
+    svg.appendChild(svgEl('path', { class: 'pointer', d: 'M' + CX + ' 2 L' + (CX - 10) + ' 20 L' + (CX + 10) + ' 20 Z' }));
+    svg.appendChild(svgEl('circle', { cx: CX, cy: 2, r: 2.4, fill: 'var(--accent-gold)' }));
+
+    for (let j = 0; j < k; j++) {
+      const n = itemCount(j), step = 360 / n;
+      state.idx[j] = ((state.idx[j] % n) + n) % n;
+      const r = state.rings[j];
+      r.mode = 'idle';
+      r.angle = state.idx[j] * step;
+      gEls[j].style.transform = 'rotate(' + (-r.angle) + 'deg)';
+    }
+
+    paintActive();
+  }
+
+  function paintActive() {
+    for (let j = 0; j < state.ringCount; j++) {
+      const g = gEls[j];
+      if (!g) continue;
+      const idx = state.idx[j];
+      g.querySelectorAll('.sector').forEach((s, i) => s.classList.toggle('active', i === idx));
+      g.querySelectorAll('.label').forEach((s, i) => s.classList.toggle('active', i === idx));
+    }
+  }
+
+  /* ---------------- animation ---------------- */
+
+  function snapTo(j, targetIdx) {
+    const r = state.rings[j];
+    const n = itemCount(j);
+    const step = 360 / n;
+    const cur = r.angle / step;
+    const p = Math.round((cur - targetIdx) / n) * n + targetIdx;
+
+    state.idx[j] = ((targetIdx % n) + n) % n;
+    state.activeRing = j;
+    state.userActed = true;
+
+    if (reduced) {
+      r.angle = p * step; r.mode = 'idle';
+      if (gEls[j]) gEls[j].style.transform = 'rotate(' + (-r.angle) + 'deg)';
+      paintActive(); updateProp(); writeUrl(); updateControls();
+      return;
+    }
+
+    r.fromAngle = r.angle;
+    r.target = p * step;
+    r.t0 = performance.now();
+    r.dur = 340;
+    r.mode = 'seek';
+    updateControls();
+  }
+
+  function pulse() {
+    const w = $('wheel');
+    w.classList.add('pulse');
+    clearTimeout(pulse._t);
+    pulse._t = setTimeout(() => w.classList.remove('pulse'), 900);
+  }
+
+  function generate() {
+    state.userActed = true;
+
+    if (reduced) {
+      for (let j = 0; j < state.ringCount; j++) {
+        const n = itemCount(j), step = 360 / n, r = state.rings[j];
+        state.idx[j] = Math.floor(Math.random() * n);
+        r.angle = state.idx[j] * step; r.mode = 'idle';
+        if (gEls[j]) gEls[j].style.transform = 'rotate(' + (-r.angle) + 'deg)';
+      }
+      paintActive(); updateProp(); writeUrl(); pulse();
+      return;
+    }
+
+    const base = TEMPOS[state.tempo].dur;
+    for (let j = 0; j < state.ringCount; j++) {
+      const r = state.rings[j];
+      const n = itemCount(j), step = 360 / n;
+      const targetIdx = Math.floor(Math.random() * n);
+      const cur = r.angle / step;
+      let p = Math.ceil(cur);
+      p += (((targetIdx - p) % n) + n) % n;
+      p += n * (2 + Math.floor(Math.random() * 2));
+      r.fromAngle = r.angle;
+      r.target = p * step;
+      r.t0 = performance.now();
+      r.dur = base + j * base * 0.11;
+      r.mode = 'seek';
+    }
+    pulse();
+  }
+
+  function animating() {
+    for (let j = 0; j < state.ringCount; j++) if (state.rings[j].mode === 'seek') return true;
+    return false;
+  }
+
+  function frame(now) {
+    const dt = Math.min(64, now - lastT) / 1000;
+    lastT = now;
+    let dirty = false;
+
+    for (let j = 0; j < state.ringCount; j++) {
+      const r = state.rings[j];
+      const n = itemCount(j), step = 360 / n;
+
+      if (r.mode === 'seek') {
+        const p = Math.min(1, (now - r.t0) / r.dur);
+        const e = 1 - Math.pow(1 - p, 3);
+        r.angle = r.fromAngle + (r.target - r.fromAngle) * e;
+        if (p >= 1) { r.angle = r.target; r.mode = 'idle'; }
+      }
+
+      let idx = Math.round(r.angle / step) % n;
+      if (idx < 0) idx += n;
+      if (idx !== state.idx[j]) { state.idx[j] = idx; dirty = true; }
+
+      if (gEls[j]) gEls[j].style.transform = 'rotate(' + (-r.angle) + 'deg)';
+    }
+
+    if (dirty) {
+      paintActive();
+      if (!animating()) { updateProp(); if (state.userActed) writeUrl(); }
+    }
+
+    requestAnimationFrame(frame);
+  }
+
+  /* ---------------- proposition ---------------- */
+
+  function current() {
+    const subj = itemsOf(0)[state.idx[0] % itemsOf(0).length];
+    const dig = DIGNITIES[state.idx[1] % DIGNITIES.length];
+    const hasQ = state.ringCount > 2;
+    const q = hasQ ? QUESTIONS[state.idx[2] % QUESTIONS.length] : null;
+    const extras = [];
+    for (let j = 3; j < state.ringCount; j++) {
+      const items = itemsOf(j);
+      extras.push(norm(items[state.idx[j] % items.length]));
+    }
+    return { subj, dig, q, hasQ, extras };
+  }
+
+  function noteUrl(subj) {
+    if (!subj || !subj.path) return null;
+    return '/view.html?p=' + subj.path;
+  }
+
+  function plainSentence(c) {
+    const title = '«' + c.subj.title + '»';
+    const dig = c.dig.en.toLowerCase();
+    const form = c.hasQ ? c.q.form : 'What is %s in its %d?';
+    return form.replace('%s', title).replace('%d', dig);
+  }
+
+  function updateProp() {
+    const c = current();
+    const el = $('prop');
+    const url = noteUrl(c.subj);
+
+    const subjectHtml = url
+      ? '<a class="s" href="' + esc(url) + '">«' + esc(c.subj.title) + '»</a>'
+      : '<span class="s">«' + esc(c.subj.title) + '»</span>';
+
+    const main = [];
+    if (c.hasQ) main.push('<span class="q">' + esc(c.q.latin) + '</span>');
+    main.push('<span class="d">' + esc(c.dig.letter + ' ' + c.dig.latin) + '</span>');
+    main.push(subjectHtml);
+    c.extras.forEach(x => main.push('<span class="s">' + esc(x.label) + '</span>'));
+
+    const meta = [];
+    const seen = new Set();
+    const addMeta = (v, gold) => {
+      const key = String(v).toLowerCase();
+      if (!key || seen.has(key)) return;
+      seen.add(key);
+      meta.push('<span class="t' + (gold ? ' gold' : '') + '">' + esc(v) + '</span>');
+    };
+    if (c.subj.meta) {
+      if (c.subj.meta.kind) addMeta(c.subj.meta.kind);
+      if (c.subj.meta.section) addMeta(c.subj.meta.section);
+      c.subj.meta.tags.slice(0, 5).forEach(t => addMeta(t));
+    }
+    if (c.hasQ) addMeta(c.q.latin + ' · ' + c.q.en.toLowerCase(), true);
+    addMeta(c.dig.letter + ' · ' + c.dig.en.toLowerCase(), true);
+
+    el.innerHTML =
+      '<div class="prop-line">Ars Lulliana</div>' +
+      '<div class="prop-main">' + main.join('<span class="dot">·</span>') + '</div>' +
+      '<p class="prop-ask">' + esc(plainSentence(c)).replace(esc('«' + c.subj.title + '»'), subjectHtml) + '</p>' +
+      '<div class="prop-meta">' + meta.join('') + '</div>';
+
+    const summary = [];
+    for (let j = 0; j < state.ringCount; j++) {
+      const it = itemsOf(j)[state.idx[j] % itemsOf(j).length];
+      summary.push(ALL[j].name + ': ' + it.label);
+    }
+    $('wheel').setAttribute('aria-label', 'Wheel — ' + summary.join('; '));
+    $('announcer').textContent = summary.join('; ') + '.';
+  }
+
+  /* ---------------- url ---------------- */
+
+  function writeUrl() {
+    const sel = [];
+    for (let j = 0; j < state.ringCount; j++) sel.push(j + ':' + state.idx[j]);
+    const p = new URLSearchParams();
+    p.set('r', state.ringCount);
+    p.set('sel', sel.join(','));
+    const subj = itemsOf(0)[state.idx[0] % itemsOf(0).length];
+    if (subj && subj.path) p.set('s', subj.path);
+    try { history.replaceState(null, '', location.pathname + '?' + p.toString() + location.hash); } catch (e) {}
+  }
+
+  function applyUrlState() {
+    let p;
+    try { p = new URLSearchParams(location.search); } catch (e) { return; }
+
+    const r = parseInt(p.get('r'), 10);
+    if (r >= MIN_RINGS && r <= ALL.length) state.ringCount = r;
+
+    const sel = (p.get('sel') || '').split(',').map(x => x.split(':').map(Number)).filter(a => a.length === 2 && a.every(Number.isFinite));
+    let subjectPos = 0;
+    sel.forEach(a => { if (a[0] === 0 && a[1] >= 0) subjectPos = a[1]; });
+
+    const s = p.get('s');
+    if (s && CORPUS.ok) {
+      const e = CORPUS.entries.find(x => x.path === s);
+      if (e) placeSubject(toItem(e), subjectPos);
+    }
+
+    sel.forEach(a => {
+      const j = a[0], i = a[1];
+      if (j >= 0 && j < state.ringCount && i >= 0 && i < itemsOf(j).length) state.idx[j] = i;
+    });
+
+    if (sel.length || s) state.userActed = true;
+  }
+
+  /* ---------------- controls ---------------- */
+
+  function updateControls() {
+    $('ringCountVal').textContent = state.ringCount;
+    $('ringMinus').disabled = state.ringCount <= MIN_RINGS;
+    $('ringPlus').disabled = state.ringCount >= ALL.length;
+    $('tempoBtn').textContent = TEMPOS[state.tempo].label + (reduced ? ' · off' : '');
+    $('tempoBtn').disabled = reduced;
+    $('activeRingName').textContent = ALL[state.activeRing].name;
+  }
+
+  function refreshSubjects() {
+    drawSample();
+    state.idx[0] = 0;
+    buildWheels();
+    updatePoolLabel();
+    updateProp();
+    writeUrl();
+  }
+
+  function boot() {
+    // tables
+    $('dignityTable').innerHTML = DIGNITIES.map(d =>
+      '<tr><td class="l">' + d.letter + '</td><td class="lat">' + d.latin + '</td><td>' + d.en + '</td></tr>').join('');
+    $('questionTable').innerHTML = QUESTIONS.map(q =>
+      '<tr><td class="lat">' + q.latin + '</td><td>' + q.en + '</td><td>' + esc(q.form.replace('%s', '…').replace('%d', '…')) + '</td></tr>').join('');
+
+    buildWheels();
+    applyUrlState();
+    buildWheels();
+    paintActive();
+    updateProp();
+    updateControls();
+    updatePoolLabel();
+  }
+
+  /* ---------------- events ---------------- */
+
+  $('ringMinus').addEventListener('click', () => {
+    if (state.ringCount <= MIN_RINGS) return;
+    state.ringCount--;
+    state.activeRing = Math.min(state.activeRing, state.ringCount - 1);
+    buildWheels(); updateProp(); writeUrl(); updateControls(); updatePoolLabel();
+  });
+
+  $('ringPlus').addEventListener('click', () => {
+    if (state.ringCount >= ALL.length) return;
+    state.ringCount++;
+    buildWheels(); updateProp(); writeUrl(); updateControls(); updatePoolLabel();
+  });
+
+  $('tempoBtn').addEventListener('click', () => {
+    state.tempo = (state.tempo + 1) % TEMPOS.length;
+    updateControls();
+  });
+
+  $('surfaceSel').addEventListener('change', e => { CORPUS.surface = e.target.value; refreshSubjects(); });
+  $('tagSel').addEventListener('change', e => { CORPUS.tag = e.target.value; refreshSubjects(); });
+  $('reseedBtn').addEventListener('click', refreshSubjects);
+  $('generateBtn').addEventListener('click', generate);
+
+  $('copyBtn').addEventListener('click', () => {
+    const c = current();
+    const url = noteUrl(c.subj);
+    const text = (c.hasQ ? c.q.latin + ' · ' : '') + c.dig.latin + ' · «' + c.subj.title + '»\n' +
+      plainSentence(c) + (url ? '\n' + location.origin + url : '');
+    copy(text, $('copyBtn'), 'Copy proposition');
+  });
+
+  $('linkBtn').addEventListener('click', () => {
+    copy(location.href, $('linkBtn'), 'Copy link');
+  });
+
+  function copy(text, btn, label) {
+    const done = () => { btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = label; }, 1400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, () => fallback());
+    } else fallback();
+    function fallback() {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = 'Copy failed'; }
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.addEventListener('keydown', e => {
+    const t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    if (t && t.closest && t.closest('a,button')) return;
+
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      const j = state.activeRing;
+      const n = itemCount(j);
+      const d = e.key === 'ArrowRight' ? 1 : -1;
+      snapTo(j, (state.idx[j] + d + n) % n);
+    } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      const d = e.key === 'ArrowDown' ? 1 : -1;
+      state.activeRing = (state.activeRing + d + state.ringCount) % state.ringCount;
+      updateControls();
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      generate();
+    }
+  });
+
+  /* ---------------- corpus load ---------------- */
+
+  boot();
+  requestAnimationFrame(frame);
+
+  fetch('../../../../data/library-index.json', { headers: { Accept: 'application/json' } })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(d => {
+      CORPUS.entries = (d.entries || []).filter(e => e.corpus === 'note' || e.corpus === 'document');
+      CORPUS.ok = CORPUS.entries.length > 0;
+      buildTags();
+      drawSample();
+      buildWheels();
+      applyUrlState();
+      buildWheels();
+      paintActive();
+      updateProp();
+      updateControls();
+      updatePoolLabel();
+    })
+    .catch(() => {
+      CORPUS.ok = false;
+      CORPUS.failed = true;
+      updatePoolLabel();
+    });
+
+  // the hub is a button: click it to generate
+  $('wheel').addEventListener('click', e => {
+    const t = e.target;
+    if (t && (t.classList.contains('hub') || t.classList.contains('center-label'))) generate();
+  });
+})();
+</script>
+
+<script src="/glossarium/js/glossarium-lookup.js" data-glossarium="/glossarium/data/index.json" defer></script>
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+</body>
+</html>

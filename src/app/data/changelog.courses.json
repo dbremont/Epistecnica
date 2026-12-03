@@ -732,6 +732,13 @@
     "summary": "Retarget the feedback link after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Cross-link the reading-first 15.988 as the counterpart of this build-first course.",
+    "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8",
+    "before": "ce7012d1264b3c2badcdd632e3652e92d1bda06e"
    }
   ]
  },
@@ -776,6 +783,17 @@
     "kind": "feat",
     "summary": "Course added from the public 10-411.com syllabus (CMU Spring 2027, George Hotz): a build-your-own ML compiler from UOps and rewrites through loads, loops, movement ops, autodiff, GPU kernels, sharding, formal verification and LLM-based optimization; the grading, policies and weekly schedule are summarised, with links to the technical syllabus and the week-1 assignment.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
+   }
+  ]
+ },
+ {
+  "file_path": "15-988-system-dynamics-self-study-fall-1998-spring-1999/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "New course entry: MIT 15.988 System Dynamics Self Study (Forrester, 1998) — the Road Maps reading path, the thirty solved assignments, the UROP provenance and the canon reading list, cross-linked to the build-first 15.879.",
+    "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8"
    }
   ]
  }

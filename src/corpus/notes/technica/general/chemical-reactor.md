@@ -127,7 +127,7 @@ The concept under evaluation is **Chemical Reactor**, defined above as *the encl
 - https://en.wikipedia.org/wiki/Continuous_stirred-tank_reactor
 - https://en.wikipedia.org/wiki/Plug_flow_reactor_model
 - https://en.wikipedia.org/wiki/Fluidized_bed_reactor
-- [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical-basics.md) — the system a reactor train serves
-- [Bioreactor reading](/view.html?p=notes/technica/production/industry/biotech-production-ecosystem.md) — the same vessel holding cells
+- [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) — the system a reactor train serves
+- [Bioreactor reading](/view.html?p=notes/technica/production/industry/pharmaceutical/biotech-production-ecosystem.md) — the same vessel holding cells
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

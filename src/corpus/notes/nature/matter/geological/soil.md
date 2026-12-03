@@ -188,6 +188,7 @@ QA:
 - https://en.wikipedia.org/wiki/Soil_horizon
 - https://en.wikipedia.org/wiki/Soil_classification
 - https://www.youtube.com/watch?v=wZnXudLqpWw
+- [Oliveira, L. B. de (Ed.). (1979). Manual de Métodos de Análise de Solo](/view.html?p=documents/books/oliveira-1979-manual-metodos-analise-solo.md) — the Brazilian laboratory standard for the routine analysis suite.
 
 ## Related
 
