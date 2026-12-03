@@ -177,6 +177,12 @@ Types of expectations of a producer or investor:
 
 ### The Meaning of Saving and Investment
 
+> What is an investment? Which  piece of reality does not capture?
+
+> What differentia investment from any outflow of 'money'?
+
+> What underlies the definition?
+
 ## The Propensity to Consume
 
 ### The Propensity to Consume I: The Objective Factors
