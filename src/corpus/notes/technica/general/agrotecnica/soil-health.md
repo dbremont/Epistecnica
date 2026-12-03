@@ -4,6 +4,7 @@ qa:
  - Is soil health a property of the soil, a quality of the soil for a stated use, or a metaphor that hides a value judgement?
  - Which indicators actually predict function, and which are only easy to measure?
  - Can soil health be improved without adding organic matter, and can it be maintained without removing land from production?
+ - If crop rotation builds soil health, how should pasture be read — a system with almost no rotation by definition that nonetheless maintains soil?
 ---
 
 # Soil Health
