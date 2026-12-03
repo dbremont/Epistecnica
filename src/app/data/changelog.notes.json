@@ -165253,7 +165253,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "New social note: debt as the state of imbalance between creditor and debtor — the claim, its direction and its restoration status — read from the gift and honor to the financial instrument, with its public, household, corporate and financial-sector instances."
+    "summary": "New social note: debt as the state of imbalance between creditor and debtor — the claim, its direction and its restoration status — read from the gift and honor to the financial instrument, with its public, household, corporate and financial-sector instances.",
+    "commit": "c50318b5386ffd7e309ef6014fcee0719bd35975"
    }
   ]
  },
@@ -165263,7 +165264,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "List the Debt note on the relation shelf."
+    "summary": "List the Debt note on the relation shelf.",
+    "commit": "c50318b5386ffd7e309ef6014fcee0719bd35975",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -165273,7 +165276,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Read Public Debt as the sovereign instance of the general Debt state and link it; drop the import artifacts."
+    "summary": "Read Public Debt as the sovereign instance of the general Debt state and link it; drop the import artifacts.",
+    "commit": "c50318b5386ffd7e309ef6014fcee0719bd35975",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  }
