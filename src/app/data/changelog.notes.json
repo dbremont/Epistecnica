@@ -170094,7 +170094,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Add the abstraction section (locus, feedback, carrying capacity, surplus) and restore the Related heading above the reference list."
+    "summary": "Add the abstraction section (locus, feedback, carrying capacity, surplus) and restore the Related heading above the reference list.",
+    "commit": "00a8f574ed49558653a9453c481e1846abad57a7",
+    "before": "81a75b8ba389a80b1284db466449c8a3621c77df"
    }
   ]
  },

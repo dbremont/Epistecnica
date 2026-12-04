@@ -23560,7 +23560,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Add the depresentation/amortization notions, the propensity-to-consume objective-factors material and the Colin Clark reference; drop the empty reference bullet."
+    "summary": "Add the depresentation/amortization notions, the propensity-to-consume objective-factors material and the Colin Clark reference; drop the empty reference bullet.",
+    "commit": "00a8f574ed49558653a9453c481e1846abad57a7",
+    "before": "81a75b8ba389a80b1284db466449c8a3621c77df"
    }
   ]
  },
