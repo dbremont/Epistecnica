@@ -215,9 +215,9 @@ Three frames act on the same object at different scales, and the corpus files ea
 - [Waste Management & Valorisation](/view.html?p=notes/technica/general/urbanism/waste-management-valorisation.md) — the waste system of the settlement
 - [Architecture](/view.html?p=notes/technica/general/urbanism/architecture.md) — the building scale the city aggregates
 - [Residential Building](/view.html?p=notes/technica/general/urbanism/residential-building.md) — the dwelling stock's building type
-- [Construction Technology](/view.html?p=notes/technica/production/industry/construction-technology.md) — how the fabric is built
-- [Construction Project System](/view.html?p=notes/technica/production/industry/construction-project-system.md) — the project form that delivers it
-- [Logistics System](/view.html?p=notes/technica/production/industry/logistics-system.md) — the goods flow the city depends on
+- [Construction Technology](/view.html?p=notes/technica/production/industry/construction/construction-technology.md) — how the fabric is built
+- [Construction Project System](/view.html?p=notes/technica/production/industry/construction/construction-project-system.md) — the project form that delivers it
+- [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md) — the goods flow the city depends on
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the energy systems the city hosts
 - [Region](/view.html?p=notes/social/collective/space/region.md) — the interaction field the city sits in
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the actor form that governs the compound

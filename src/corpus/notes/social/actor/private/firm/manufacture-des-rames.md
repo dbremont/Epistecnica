@@ -67,7 +67,7 @@ It worked as policy: the works reached a scale and an export reach no French clo
 - [Lettres, instructions et mémoires de Colbert](/view.html?p=documents/books/colbert-1861-lettres-instructions-memoires.md) — the documentary edition, including the volume on industry and commerce
 - [Espinas (1921), review of Courtecuisse](/view.html?p=documents/articles/espinas-1921-courtecuisse-manufacture-vanrobais.md) — the scholarly account of the privilege
 - [Société d'émulation](/view.html?p=notes/social/actor/societe-d-emulation.md) — the Abbeville society that published the monograph on the manufacture
-- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the technique the manufacture organised
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the technique the manufacture organised
 - [France](/view.html?p=notes/social/collective/polity/instance/fra/france.md) — the polity
 - [The Art of Economic Statecraft](/view.html?p=notes/social/collective/governance/writing/informe/the-art-of-economic-statecraft.md) — the corpus reading on Colbertism
 

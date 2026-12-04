@@ -108,6 +108,6 @@ The concept under evaluation is **Conveyor System**, defined above as *the conti
 - https://en.wikipedia.org/wiki/Roller_conveyor
 - https://en.wikipedia.org/wiki/Pneumatic_conveyor
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema, and the QA ruling on conveyor belts
-- [Industrial Machinery](/view.html?p=notes/technica/production/industry/industrial-machinery.md) — the machinery system a conveyor line serves
+- [Industrial Machinery](/view.html?p=notes/technica/production/industry/imachinary/industrial-machinery.md) — the machinery system a conveyor line serves
 - [Logistics](/view.html?p=notes/technica/production/industry/logistic/logistics.md) — the wider handling system
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

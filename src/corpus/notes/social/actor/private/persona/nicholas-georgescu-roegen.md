@@ -72,7 +72,7 @@ He also distinguished **strong** from **weak** sustainability: weak sustainabili
 - [Joseph Schumpeter](/view.html?p=notes/social/actor/private/persona/joseph-alois-schumpeter.md) — his mentor at Harvard.
 - [Entropy](/view.html?p=notes/nature/property/entropy.md) — the physical quantity the economic process dissipates.
 - [Steady State](/view.html?p=notes/epistemica/meta/guidance/steady-state.md) — the stationarity he criticised in Daly's form.
-- [Bioeconomy](/view.html?p=notes/technica/production/industry/bioeconomy.md) — the biotechnological sector reading of biological resources.
+- [Bioeconomy](/view.html?p=notes/technica/production/industry/unclassified/bioeconomy.md) — the biotechnological sector reading of biological resources.
 - [Ecological economics](https://en.wikipedia.org/wiki/Ecological_economics) — the field his work helped found.
 - [Degrowth](https://en.wikipedia.org/wiki/Degrowth) — the movement that claims him.
 

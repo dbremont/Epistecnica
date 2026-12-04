@@ -25,7 +25,7 @@ It is a domain aggregate rather than a `Production Technical System` because it 
 
 **What is in.** Fibre preparation for spinning, yarn formation, fabric formation by weaving, knitting and nonwoven routes, coloration and finishing, the technical-textile product family, and textile testing and quality.
 
-**What is out.** Fibre chemistry and polymer production, which belong to the chemical industry; garment cutting and assembly, which is [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md); the machines as a machine-building industry, which belongs to mechanical engineering; and the firms, markets and trade policy of the textile industry, which belong to the social and production spaces.
+**What is out.** Fibre chemistry and polymer production, which belong to the chemical industry; garment cutting and assembly, which is [Apparel Production](/view.html?p=notes/technica/production/industry/apparel/apparel-production.md); the machines as a machine-building industry, which belongs to mechanical engineering; and the firms, markets and trade policy of the textile industry, which belong to the social and production spaces.
 
 ### What is this technical instance?
 
@@ -97,9 +97,9 @@ It is a domain aggregate rather than a `Production Technical System` because it 
 
 ## See also
 
-- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the industry that owns and operates these technical elements.
-- [Textile Production](/view.html?p=notes/technica/production/industry/textile-production.md) — the fibre-to-fabric production system inside the domain.
-- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel-production.md) — the downstream garment system the fabric feeds.
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile/textile-industry.md) — the industry that owns and operates these technical elements.
+- [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the fibre-to-fabric production system inside the domain.
+- [Apparel Production](/view.html?p=notes/technica/production/industry/apparel/apparel-production.md) — the downstream garment system the fabric feeds.
 - [Battery Technology Domain](/view.html?p=notes/technica/general/battery-technical-domain.md) — the same domain form worked for another field.
 - [Product Space](/view.html?p=notes/epistemica/representation/production/product-space.md) — textiles as a capability bundle rather than a product.
 

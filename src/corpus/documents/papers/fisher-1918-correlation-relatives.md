@@ -22,4 +22,4 @@ Fisher reconciled Mendelian inheritance with the continuous variation the biomet
 ## References
 
 - https://en.wikipedia.org/wiki/Quantitative_genetics
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agro/agro.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

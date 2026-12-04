@@ -33,4 +33,4 @@ This is the collected volume that established the **institutional** reading of F
 - [Paul, H. W. (1985). *From Knowledge to Power*.](/view.html?p=documents/books/paul-1985-knowledge-power-rise-science-empire-france-1860-1939-cambridge.md) — the companion volume carrying the argument to 1939
 - [French Academy of Sciences](/view.html?p=notes/social/collective/governance/actor/instance/research/fra/french-academy-of-sciences.md) · [Institut de France](/view.html?p=notes/social/collective/governance/actor/instance/research/fra/institut-de-france.md) — two of the institutions the essays treat
 - [France](/view.html?p=notes/social/collective/polity/instance/fra/france.md) — the polity whose organisation of science the volume describes
-- [A Guide to Historical Scientific Literature](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-scientific-literature.md) — the corpus's guide to the literature
+- [A Guide to Historical Scientific Literature](/view.html?p=notes/miscellanea/a-guide-to-historical-scientific-literature.md) — the corpus's guide to the literature

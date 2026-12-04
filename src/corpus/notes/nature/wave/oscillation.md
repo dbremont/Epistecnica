@@ -99,7 +99,7 @@ The choice matters, and the other readings fail for reasons worth stating. An os
 
 ### Is the pendulum an oscillation, or the system that oscillates?
 
-> The pendulum is the `Natural Object`; its swinging is the oscillation. The distinction matters for decomposition: the pendulum decomposes as a body with a suspension, a bob and a restoring torque, while the oscillation decomposes as the pattern above. A worked dissipative case of the pair is [A case study of a dissipative system: damped pendulum](/view.html?p=notes/miscellanea/unclassified/a-case-study-of-a-dissipative-system-damped-pendul.md).
+> The pendulum is the `Natural Object`; its swinging is the oscillation. The distinction matters for decomposition: the pendulum decomposes as a body with a suspension, a bob and a restoring torque, while the oscillation decomposes as the pattern above. A worked dissipative case of the pair is [A case study of a dissipative system: damped pendulum](/view.html?p=notes/miscellanea/a-case-study-of-a-dissipative-system-damped-pendul.md).
 
 ### Why does the self-sustained case matter more than the harmonic one?
 

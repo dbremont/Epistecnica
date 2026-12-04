@@ -22,4 +22,4 @@ Shull described the loss of vigour on inbreeding and its recovery in the cross �
 ## References
 
 - https://en.wikipedia.org/wiki/George_Harrison_Shull
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agro/agro.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

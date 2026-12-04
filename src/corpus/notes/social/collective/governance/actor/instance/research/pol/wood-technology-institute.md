@@ -61,4 +61,4 @@ qa:
 - [Łukasiewicz Research Network](https://www.lukasiewicz.gov.pl/) — the parent network.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
 - [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
-- [Wood as a good](/view.html?p=notes/technica/production/good/agriculture/wood.md) — the trade the certification serves
+- [Wood as a good](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the trade the certification serves

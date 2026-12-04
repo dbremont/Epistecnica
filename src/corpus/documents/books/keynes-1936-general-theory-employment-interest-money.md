@@ -164,6 +164,10 @@ Types of expectations of a producer or investor:
 
 > Income excess value over the prime cost over a period of time.
 
+> Which are Hayek opositions to some of this concepts? Savings, Investments, Net Saving, Net Investments.
+
+> Which are the isues on the defintions of savings and consumption? How does the monetary system accomodates savings?
+
 - [[ Sales - Cost ]]
 
 - A   = Sales 
@@ -178,6 +182,16 @@ Types of expectations of a producer or investor:
 - ...
 
 ### The Meaning of Saving and Investment
+
+> What is an investment? Which  piece of reality does not capture?
+
+> What differentia investment from any outflow of 'money'?
+
+> What underlies the definition?
+
+> Keynes: Investment, includes, therefore,  the increment of capital equipment, whether it consitst of fixed capital, working capital or liquid capital; and the significant differences of definition (apart from the distintction between investment and net investment) are due to the exclusion from investment of one or more of these categories.
+
+> ...
 
 ## The Propensity to Consume
 
@@ -436,3 +450,4 @@ Factors that change the propensitity:
 - Mügge & Linsi (2021) - The National Accounting Paradox: How Statistical Norms Corrode International Economic Data
 - Aghion, P., Bergeaud, A., Boppart, T., Klenow, P. J., & Li, H. (2019). Missing growth from creative destruction. American Economic Review, 109(8), 2795–2822.
 - ( The National Income - by Colin Clark )  https://archive.org/details/bwb_KT-596-417
+- https://www.jstor.org/stable/2548607  (The Maintenance of Capital)

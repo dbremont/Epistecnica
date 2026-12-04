@@ -10,6 +10,8 @@ tags: [note, earth, geology, geoscience, research, discipline]
 
 > The instrument is technical, the formation natural: a seismometer is decomposed technically, and the Earth it observes is not decomposed here at all (Ambiguity Resolution (`guideline/ambiguity_resolution.md`)). The Earth as a piece of observer-independent reality is a natural instance and belongs under [Philosophia Naturalis et Operis](/view.html?p=notes/philosophia-naturalis-et-operis.md).
 
+The solid-Earth branch has its own shelf and its first discipline profile: [Geoscience](/view.html?p=notes/miscellanea/discipline/geoscience/readme.md) and [Geology](/view.html?p=notes/miscellanea/discipline/geoscience/geology.md).
+
 ## Formulation
 
 ### What epistemic element type does this epistemic instance belong to?
@@ -469,9 +471,9 @@ The claims the domain supports, each carrying its scope conditions: a subsurface
 - [Philosophia Naturalis et Operis](/view.html?p=notes/philosophia-naturalis-et-operis.md) (the Earth as a natural instance belongs there, not here)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`) (the instrument technically, the formation naturally)
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) (consumer: crop models, soil, and climate are Earth Science outputs)
-- [Well Logging](/view.html?p=notes/technica/production/industry/well-logging.md) (the borehole as Earth Science's narrowest technical instrument)
-- [Remote Sensing](/view.html?p=notes/technica/production/industry/remote-sensing.md) (the observation layer, decomposed technically)
-- [Mining System](/view.html?p=notes/technica/production/industry/mining-system.md) (the extraction interior as technique)
+- [Well Logging](/view.html?p=notes/technica/production/industry/mining/well-logging.md) (the borehole as Earth Science's narrowest technical instrument)
+- [Remote Sensing](/view.html?p=notes/technica/production/industry/unclassified/remote-sensing.md) (the observation layer, decomposed technically)
+- [Mining System](/view.html?p=notes/technica/production/industry/mining/mining-system.md) (the extraction interior as technique)
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) (geothermal and hydrocarbon as energy sources)
 - [Physical and Material Technology](/view.html?p=notes/technica/general/physical-material-technology.md) (the minerals, rocks, and earth materials consumed downstream)
 - [Quarry](/view.html?p=notes/nature/quarry.md) (a worked natural instance, and its cross-cutting to the technical reading)

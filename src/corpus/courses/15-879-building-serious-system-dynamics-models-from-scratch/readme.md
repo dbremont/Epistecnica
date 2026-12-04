@@ -35,4 +35,5 @@ tags: [course, system-dynamics, management, modelling, simulation]
 
 - [MIT OCW — 15.879 Building Serious System Dynamics Models from Scratch](https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/)
 - [System Dynamics](/view.html?p=notes/epistemica/singular/system-dynamics.md) — the epistemic framework the course practises
+- [15.988 System Dynamics Self Study](/view.html?p=courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/readme.md) — the reading-first counterpart: Forrester's Road Maps and thirty solved assignments
 - [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md) — the signal the models are built from

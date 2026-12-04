@@ -45,7 +45,7 @@ ASSETS = REPO / "src" / "app" / "assets" / "note"
 
 UUID_SUFFIX = re.compile(r"\s+[0-9a-f]{32}$")
 PROPERTY_COUNT = re.compile(r"^\s*:\s*\d+\s*$")
-NOTION_TAGS = re.compile(r"^tags:\s*(.+?)\s*$")
+NOTION_TAGS = re.compile(r"^tags:\s*(.+?)\s*$", re.IGNORECASE)
 RELATION = re.compile(r"^\s*:\s*(\S.*)$")
 RELATION_LINK = re.compile(r"\(([^()]*(?:\([^()]*\)[^()]*)*\.md)\)")
 MD_LINK = re.compile(r"\]\((.+?\.md)((?:#[^)\s]*)?)\)")
@@ -58,8 +58,8 @@ INDEX_HEADING = re.compile(r"^##+\s+Index\s*$")
 
 # Spelling corrections applied to slugs and titles on the way in. Both are
 # slips in the source export, not a preference of ours.
-SLUG_FIXES = {"permision-model": "permission-model", "thread-model": "threat-model", "x-509": "x509"}
-TITLE_FIXES = {"Thread Model": "Threat Model", "Permision Model": "Permission Model"}
+SLUG_FIXES = {"permision-model": "permission-model", "thread-model": "threat-model", "x-509": "x509", "scalabity": "scalability"}
+TITLE_FIXES = {"Thread Model": "Threat Model", "Permision Model": "Permission Model", "Scalabity": "Scalability"}
 TAG_FIXES = {"thread": "threat", "permision": "permission"}
 SKIP_STEMS = {"topic"}
 EXTRA_TAGS = []
@@ -149,9 +149,12 @@ def render(p, rel, corpus_rel, title, path_map, into_parts, dry_run):
             continue
         body.append(line)
 
-    if not direction:
+    # The slug fallback tags the export's root page with the section name. A
+    # page lifted out of a dissolved wrapper keeps the section tag instead of
+    # a one-off tag named after itself.
+    if not direction and rel.parent == Path("."):
         direction = corpus_rel.stem
-    if direction != into_parts[-1] and direction not in tags:
+    if direction and direction != into_parts[-1] and direction not in tags:
         tags.append(direction)
     if notion_tag and notion_tag not in tags:
         tags.append(TAG_FIXES.get(notion_tag, notion_tag))

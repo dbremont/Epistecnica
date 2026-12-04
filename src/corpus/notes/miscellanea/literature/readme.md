@@ -120,8 +120,8 @@ tags: [note, miscellanea, literature]
 - [A Guide To Writing](/view.html?p=notes/technica/autoregia/personal/a-guide-to-writing.md) — the personal writing guide.
 - [Rhetoric](/view.html?p=notes/technica/argumentation/rhetoric.md) — the rhetorical system the figures belong to.
 - [Writing](/view.html?p=notes/social/collective/governance/writing/readme.md) — the written forms of governance.
-- [A Guide to Journals](/view.html?p=notes/miscellanea/unclassified/a-guide-to-journals.md) — the journal landscape.
-- [A Guide to Historical Scientific Literature](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-scientific-literature.md) — the scientific-literature reading.
+- [A Guide to Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the journal landscape.
+- [A Guide to Historical Scientific Literature](/view.html?p=notes/miscellanea/a-guide-to-historical-scientific-literature.md) — the scientific-literature reading.
 - [Documents](/corpus/documents) — the document corpus (papers, articles, books).
 
 ## References

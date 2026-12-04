@@ -31,4 +31,4 @@ tags: [document, book, engineering, hydraulics, historical-technique, water]
 
 - [Internet Archive — Google Books copy](https://archive.org/details/bub_gb_C-xIz0eNaOAC)
 - [Aubuisson de Voisins (1827), *Traité de métallurgie*](/view.html?p=documents/books/aubuisson-1827-traite-de-metallurgie.md) — the author's earlier metallurgical treatise
-- [Historical Technical Library](/view.html?p=notes/miscellanea/unclassified/a-guide-to-historical-technical-literature.md) — the catalogue this entry serves
+- [Historical Technical Library](/view.html?p=notes/miscellanea/a-guide-to-historical-technical-literature.md) — the catalogue this entry serves

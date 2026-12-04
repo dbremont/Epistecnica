@@ -90,8 +90,8 @@ The advice has a limit that belongs in the note. A short cycle cuts both ways: i
 - [Absorptive Capacity](/view.html?p=notes/social/collective/governance/domain/production/absorptive-capacity.md) — the condition the window does not supply
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the within-generation alternative to entry at the boundary
 - [Licensed Production](/view.html?p=notes/social/collective/governance/domain/production/licensed-production.md) — the within-generation route into a mature product
-- [Product Lifecycle](/view.html?p=notes/technica/production/industry/product-lifecycle.md) — the single-product reading the cycle extends across generations
-- [Textile Industry](/view.html?p=notes/technica/production/industry/textile-industry.md) — the mature, relocating industry the cycle describes
+- [Product Lifecycle](/view.html?p=notes/technica/production/industry/unclassified/product-lifecycle.md) — the single-product reading the cycle extends across generations
+- [Textile Industry](/view.html?p=notes/technica/production/industry/textile/textile-industry.md) — the mature, relocating industry the cycle describes
 - [Keun Lee](/view.html?p=notes/social/actor/private/persona/keun-lee.md) — the economist whose cycle-length argument this note develops
 - [Lee & Malerba (2017)](/view.html?p=documents/articles/lee-2017-catch-cycles-changes-leadership-windows.md) — catch-up cycles and windows of opportunity
 - [Lee (2019)](/view.html?p=documents/books/lee-2019-art-economic-catch-barriers-detours.md) — short-cycle and long-cycle advice, detours and leapfrogging

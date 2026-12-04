@@ -124,7 +124,7 @@ The construction has three virtues that keep it in use. It is **measurable** fro
 - [Productive Policy](/view.html?p=notes/social/collective/governance/domain/production/productive-policy.md) — the policy frame the test belongs to
 - [A Defense of Industrial Policy](/view.html?p=notes/social/collective/governance/writing/informe/a-defense-of-industrial-policy.md) — the case for intervention the overlap test has to serve
 - [The Defense Industry as Catalyst of General Technical Progress](/view.html?p=notes/social/collective/governance/writing/informe/the-defense-industry-as-catalyst-of-general-technical-progress.md) — the companion essay on capability transfer through procurement
-- [Semiconductor Fabrication](/view.html?p=notes/technica/production/industry/semiconductor-fabrication.md) — the process route whose equipment is half of the overlap
+- [Semiconductor Fabrication](/view.html?p=notes/technica/production/industry/electronics/semiconductor-fabrication.md) — the process route whose equipment is half of the overlap
 - [Semiconductor](/view.html?p=notes/nature/semiconductor.md) — the material and device reading
 - [Solar Energy](/view.html?p=notes/nature/solar-energy.md) — the conversion the photovoltaic line performs
 - Hidalgo, C. A., & Hausmann, R. (2009). The building blocks of economic complexity. *PNAS*, 106(26), 10570–10575.

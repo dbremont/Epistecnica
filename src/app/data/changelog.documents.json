@@ -23563,6 +23563,20 @@
     "summary": "Add the depresentation/amortization notions, the propensity-to-consume objective-factors material and the Colin Clark reference; drop the empty reference bullet.",
     "commit": "00a8f574ed49558653a9453c481e1846abad57a7",
     "before": "81a75b8ba389a80b1284db466449c8a3621c77df"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Add the open questions on investment under the saving-and-investment heading: what an investment is, which piece of reality the term does not capture, what differentiates it from any outflow of money, and what underlies the definition.",
+    "commit": "aabdfedef655ca5730fcbc12d55ab5b299f4ee35",
+    "before": "186efcdc498072758347043d05004a413909d42c"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add Hayek-objection and savings/consumption questions, plus the JSTOR reference for The Maintenance of Capital.",
+    "commit": "0d0739a27d8535f47fddab0871652dd5c6fe5115",
+    "before": "89a3d4e5044b34e0894c23bc7472b9a74386f027"
    }
   ]
  },
@@ -41365,6 +41379,24 @@
     "kind": "create",
     "summary": "Add the Hirschman 1958 book document: unbalanced growth, linkages, the development problem, the reform reading and the reception.",
     "commit": "169f58658e1a29af4855182e2c11141022740983"
+   }
+  ]
+ },
+ {
+  "file_path": "books/oliveira-1979-manual-metodos-analise-solo.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the Embrapa-SNLCS soil-analysis manual (Oliveira, 1979): the routine suite it standardised, why the convention matters more than the chemistry, and its line through the 1997 and 2011 editions.",
+    "commit": "340c45d9f1e24da9ffeb8589a9326fa648fc39b1"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "edit",
+    "summary": "Link the Embrapa Infoteca record and open-access scan, and name Luiz Bezerra de Oliveira and the collaborators from the record.",
+    "commit": "ef7246c1eff1227076958a0be638e16819612255",
+    "before": "3c5ad790ff75f4bbf5bf513e7308c4e57045e4da"
    }
   ]
  }

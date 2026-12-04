@@ -123,7 +123,7 @@ The concept under evaluation is **Thermoplastic**, defined above as *a polymer t
 - [Polyethylene](https://en.wikipedia.org/wiki/Polyethylene) · [Polypropylene](https://en.wikipedia.org/wiki/Polypropylene) · [Polyethylene terephthalate](https://en.wikipedia.org/wiki/Polyethylene_terephthalate)
 - [Polyamide](https://en.wikipedia.org/wiki/Polyamide) · [Polycarbonate](https://en.wikipedia.org/wiki/Polycarbonate) · [PEEK](https://en.wikipedia.org/wiki/Polyether_ether_ketone)
 - [Polymer](/view.html?p=notes/technica/general/materiotecnia/polymer.md) — the polymer concept this class specializes
-- [Plastics Production](/view.html?p=notes/technica/production/industry/plastics-production.md) — the production system that shapes it
+- [Plastics Production](/view.html?p=notes/technica/production/industry/plastic/plastics-production.md) — the production system that shapes it
 - [Physical Material Technology](/view.html?p=notes/technica/general/physical-material-technology.md) — the materials system, with the polymer and processing rows
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

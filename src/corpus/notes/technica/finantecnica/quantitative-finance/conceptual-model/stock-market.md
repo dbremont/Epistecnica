@@ -1,0 +1,515 @@
+---
+tags: [note, finance, quantitative-finance]
+---
+
+# Stock Market
+
+> In this note, we analyze one of the most fascinating and enigmatic domains of reality: **the stock market**.
+> 
+
+> NOTE:  Evaluate in a critical way every concept - used by the Finance World. - See Concept.
+> 
+
+> **Note:** The concepts in both the **Primitive** and **Derived** ontologies—especially the **Derived Ontology**—were initially generated using LLMs. As a result, they almost certainly contain errors, omissions, inconsistencies, and misclassifications. These concepts are highly complex and cannot be reliably derived through language alone. Constructing a sound ontology requires transcending linguistic patterns and grounding each concept in the underlying structure of reality through careful conceptual and empirical analysis.
+> 
+
+> **Note:** The terms and concepts used here must be strictly principled. Each concept must provide genuine explanatory value by contributing to the rendering of reality as intelligible. The application of terms such as *process*, *mechanism*, *phenomenon*, and related categories to this segment of reality must be subject to rigorous scrutiny, with the aim of establishing the minimal conceptual foundation required to accurately render the segment of reality `intelligible`.
+> 
+
+> Which are the concept that helps to designte a sequence of even?
+> 
+- Even Stream     → Regime
+- Sequence of Event Stream  (Regime)
+- Event Stream Dynamical Unit
+- Event Stream Dynamical  Mixture
+- Is there is even a sensible concept of dynamics in the stock market?
+    - …  - Or is just temporal - ephimeral threads ?
+
+An explanation is a structured mapping that connects a phenomenon or entity (explanandum) to an intelligible conceptual, formal, or mechanistic structure (explanans), which renders the phenomenon understandable, predictable, or actionable. It serves the function answering why questions - and grounding the answers that we give about a given explanandum.
+
+Market Dynamical Configuration (Market Regime):
+
+- A market regime is a temporally persistent mode of organization of a market event stream, characterized by relatively stable dynamical, statistical, and interactional properties.
+- A temporally persistent configuration of the market's organizational structure that governs the generation and evolution of market event streams.
+
+Organizational State ==  Market Dynamical Configuration (Market Regime):
+Event Stream
+Statistical Regularities
+
+- [ ]  Use the  the term ‘Evolution Operator’ - to reference - the elements that generates the dynamics - or change.
+    - [ ]  By Evolution We Mean `Change` .
+    - [ ]  Piece of Reality N → Evolution Operator → Piece of Reality N+1.
+    - [ ]  But in the market this the set o evoution of oepartor an dth emixture operating - are stochastic.
+
+## Index
+
+## Working On
+
+- [ ]  In the Market Interaction Field, if the fundamental element of dynamics is the interaction, does this fundamental concept give rise to new derived dynamic elements (rather than merely properties or regularities)?
+- [ ]  Which are the primitive elements bearer of dynamics in a Stock Market Representation Ontology?
+    - [ ]  Stock Market → Evolution Operator  (Element Bearer of Dynamics) → Stock Market
+- [ ]  https://finance-broski.github.io/graveyard.html#cls-infra-invalid
+
+```jsx
+Evolution Operator
+│
+├── Endogenous Evolution Operator
+│   │
+│   ├── Interaction Operator
+│   │   ├── Order Interaction Operator
+│   │   ├── Trade Execution Operator
+│   │   ├── Settlement Operator
+│   │   └── Position Transfer Operator
+│   │
+│   ├── Information Operator
+│   │   ├── Information Generation Operator
+│   │   ├── Information Propagation Operator
+│   │   ├── Information Assimilation Operator
+│   │   └── Information Decay Operator
+│   │
+│   ├── Decision Operator
+│   │   ├── Belief Update Operator
+│   │   ├── Strategy Update Operator
+│   │   ├── Risk Evaluation Operator
+│   │   └── Order Generation Operator
+│   │
+│   └── Temporal Operator
+│       ├── Contract Expiration Operator
+│       ├── Order Expiration Operator
+│       └── Session Transition Operator
+│
+└── Exogenous Evolution Operator
+    │
+    ├── Corporate Action Operator
+    │   ├── Dividend Operator
+    │   ├── Stock Split Operator
+    │   ├── Merger Operator
+    │   └── Spin-off Operator
+    │
+    ├── Regulatory Operator
+    │   ├── Rule Change Operator
+    │   ├── Trading Halt Operator
+    │   └── Margin Rule Operator
+    │
+    ├── Macroeconomic Operator
+    │   ├── Interest Rate Operator
+    │   ├── Inflation Release Operator
+    │   └── GDP Release Operator
+    │
+    └── Environmental Operator
+        ├── Natural Disaster Operator
+        ├── Geopolitical Operator
+        └── Infrastructure Failure Operator
+```
+
+```jsx
+Market Evolution Operator
+│
+├── Interaction Operator
+│
+├── Information Propagation Operator
+│
+├── Internal Decision Operator
+│
+├── Institutional Rule Operator
+│
+└── External Shock Operator
+```
+
+```jsx
+Interaction Field
+---
+
+Stock Market
+
+Event  Stream:
+
+- Agent
+- Interaction         -> System Evolution
+- Interaction Pattern -> Thread Of Evolution
+- Multiple Interactoin Pattern (Some Times Interacting Themselves) -> Whole System Evolution
+- Interaction structure  ; Interaction Pattern
+
+Which are the pattern (rularities) types on the event stream?
+   - Which  are the types of patterns of interaction?
+   - Which are the useful concepts to model the  market interaction field? Interaction Topology,  Interaction Type, Local State, Intensitiy, Propagation,  Feedback, Persistance, Coupling, Adaptation, Memory. 
+
+How does the interaction field -   (whcih is composed of observer) - it's desision state?
+
+How to reason about the substrate - or the interaction field - in which the agents interact?
+
+- Price is an observable projection (or manifestation) of the interaction field.
+
+[ Institutional Substrate & Rules ] 
+   │  (Matching Engine, Tick Grid, Clearing Invariants, Order Book Memory)
+
+is interaction between interaction apttern sensible?
+
+An interaction is already an event or act—it is something that happens. It is inherently dynamic.   So the primitive of dynamics in the framework is the interaction itself.
+
+...
+
+https://www.youtube.com/results?search_query=Wolfram%27s%20Theory%20Of%20Physics%20Explained
+https://www.youtube.com/watch?v=QK2SCwNHzaA
+https://www.youtube.com/watch?v=T7hfTRjOmzQ
+https://www.youtube.com/watch?v=-Npots8DKkk
+https://www.youtube.com/watch?v=TMMF5z9vtDo
+
+Can we conceive phenomena as a proerpty - on teh interaction pattern itself?
+
+Property: ...
+State — current interaction field.
+Interaction kernel — how one local interaction influences others.
+Topology — the structure of influence.
+Propagation — how influence travels.
+Coupling — strength of relationships.
+Feedback — positive or negative amplification.
+Emergence — macroscopic behavior arising from local interactions.
+Regime — persistent configuration of the interaction field.
+Transition — qualitative change in the field.
+Relaxation — return toward another configuration after disturbance.
+
+Which are the 'systems' in phsycs model are interaction field? How does they get model?
+
+[ ] ...
+
+Interaction Pattern:
+
+| Concept               | Meaning                                    |
+| --------------------- | ------------------------------------------ |
+| Interaction           | Elementary influence between agents        |
+| Interaction pattern   | Coherent organization of many interactions |
+| Pattern coupling      | One interaction pattern modifies another   |
+| Pattern composition   | Multiple patterns coexist                  |
+| Pattern competition   | Patterns suppress each other               |
+| Pattern reinforcement | Patterns amplify each other                |
+
+The event stream is the observable projection of an evolving network of interactions among heterogeneous adaptive agents.
+
+Worlgram Abstarctions:
+
+| Wolfram concept    | Possible market analogue                     |
+| ------------------ | -------------------------------------------- |
+| Hypergraph         | Interaction network among agents             |
+| Graph rewriting    | Evolution of the interaction structure       |
+| Local update rules | Trading and decision rules                   |
+| Emergence          | Market phenomena (bubbles, crashes, herding) |
+| Causal graph       | Causal dependencies between market events    |
+| Multiway evolution | Alternative market trajectories              |
+
+| Emergent Phenomenon       | Primary Interaction Patterns                   |
+| ------------------------- | ---------------------------------------------- |
+| **Momentum**              | Positive feedback + propagation                |
+| **Mean Reversion**        | Negative feedback + liquidity exchange         |
+| **Bubble**                | Positive feedback + coordination + adaptation  |
+| **Crash**                 | Cascade + synchronization + contagion          |
+| **Volatility Clustering** | Persistent propagation + feedback              |
+| **Price Discovery**       | Competition + information propagation          |
+| **Liquidity Crisis**      | Cascade + fragmentation + decoupling           |
+| **Herding**               | Coordination + propagation + positive feedback |
+
+| Interaction Pattern       | Definition                                        | Local Interaction                                                | Typical Market Manifestation                  | Physical / Complex Systems Analogy |
+| ------------------------- | ------------------------------------------------- | ---------------------------------------------------------------- | --------------------------------------------- | ---------------------------------- |
+| **Propagation**           | Influence spreads through the interaction network | Information, orders, or sentiment flow from one agent to another | Information diffusion, order-flow persistence | Wave propagation, diffusion        |
+| **Positive Feedback**     | An interaction reinforces itself                  | Buying induces more buying; selling induces more selling         | Momentum, bubbles, gamma squeezes             | Positive feedback loop             |
+| **Negative Feedback**     | An interaction counteracts itself                 | Price changes attract stabilizing trades                         | Mean reversion, market making, arbitrage      | Homeostasis, damping               |
+| **Competition**           | Opposing interactions compete                     | Buyers vs. sellers; liquidity demand vs. supply                  | Price discovery, bid-ask dynamics             | Predator-prey, competing forces    |
+| **Coordination**          | Agents become aligned                             | Similar responses to common information                          | ETF rebalancing, macro-event trading          | Collective motion                  |
+| **Synchronization**       | Actions become temporally synchronized            | Many agents act simultaneously                                   | Panic selling, opening auction, market close  | Oscillator synchronization         |
+| **Cascade**               | One interaction triggers a chain of others        | Stop-losses, margin calls, copy trading                          | Flash crashes, liquidation spirals            | Avalanche, branching process       |
+| **Contagion**             | Effects spread across connected components        | Distress transfers between assets or institutions                | Cross-asset selloffs, systemic crises         | Epidemic spreading                 |
+| **Liquidity Exchange**    | Agents absorb and provide inventory               | Buyer–market maker–seller interactions                           | Spread formation, inventory transfer          | Particle collisions                |
+| **Information Asymmetry** | Agents possess unequal information                | Informed traders interact with uninformed traders                | Adverse selection, informed trading           | Gradient-driven transport          |
+| **Adaptation**            | Interaction rules evolve                          | Agents learn and modify strategies                               | Strategy evolution, regime change             | Evolutionary dynamics              |
+| **Coupling**              | Independent components become linked              | Assets or agents become correlated                               | Sector rotation, market-wide moves            | Coupled oscillators                |
+| **Decoupling**            | Interactions weaken                               | Assets or groups behave independently                            | Market fragmentation                          | Phase separation                   |
+| **Clustering**            | Dense local interaction regions emerge            | Similar agents interact more strongly                            | Sector behavior, crowding                     | Cluster formation                  |
+| **Fragmentation**         | Interaction network splits                        | Liquidity or information becomes localized                       | Thin markets, disconnected liquidity          | Network fragmentation              |
+
+| Term                  | Appropriate? | Reason                                                         |
+| --------------------- | ------------ | -------------------------------------------------------------- |
+| Process               | △            | Too procedural and bounded.                                    |
+| Mechanism             | △            | Suggests fixed causal machinery.                               |
+| Dynamic               | ✓            | Captures temporal evolution, but not the underlying "thing."   |
+| Interaction           | ✓            | Describes what actually occurs.                                |
+| Interaction pattern   | ✓            | Describes recurring organization of interactions.              |
+| Interaction structure | ✓            | Good if you care about relationships at an instant.            |
+| Organization          | ✓            | Used in complex systems for persistent relational patterns.    |
+| Activity              | △            | Too vague.                                                     |
+| Field                 | ✓            | If you think influences are distributed rather than localized. |
+
+The idea of mechanism is not entirely useful but - it can be use for very concrent cases:
+
+Most of the time things like hearding - should be called phenomean (property of an interactoin pattern) - emergent interaction organizations.
+
+| Mechanism                 | Produces                 |
+| ------------------------- | ------------------------ |
+| Continuous double auction | Trading interactions     |
+| Margin calls              | Liquidation cascades     |
+| Option delta hedging      | Feedback into order flow |
+| Tick-size rules           | Microstructure effects   |
+| Circuit breakers          | Interaction interruption |
+
+How to develop a signal segneration engine on top of this?
+
+| Stage                            | Input                            | Output                        | Purpose                                                                                                  |
+| -------------------------------- | -------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Event Representation             | Trades, quotes, news, order book | Structured event objects      | Convert raw events into a common representation                                                          |
+| Interaction Primitive Detection  | Events                           | Primitive interactions        | Infer elementary influences (buy pressure, liquidity removal, information arrival, inventory adjustment) |
+| Interaction Pattern Inference    | Primitive interactions           | Coherent interaction patterns | Detect propagation, feedback, synchronization, competition, etc.                                         |
+| Interaction Field Representation | Interaction patterns             | Latent field                  | Estimate the global organization of market interactions                                                  |
+| Pattern Evolution                | Field over time                  | Dynamic field                 | Track how patterns strengthen, weaken, merge, or split                                                   |
+| Phenomenon Recognition           | Dynamic field                    | Market regimes                | Detect herding, momentum, volatility expansion, crashes, liquidity crises                                |
+| Signal Generation                | Phenomena                        | Trading signals               | Decide whether conditions imply a trading opportunity                                                    |
+
+```
+                Event Stream
+                      │
+                      ▼
+            Event Representation
+                      │
+                      ▼
+          Interaction Primitive Detection
+                      │
+                      ▼
+          Interaction Pattern Inference
+                      │
+                      ▼
+      Interaction Field Representation
+                      │
+                      ▼
+      Pattern Interaction / Evolution
+                      │
+                      ▼
+          Phenomenon Recognition
+                      │
+                      ▼
+           Signal Generation Layer
+                      │
+                      ▼
+        Portfolio / Execution Engine
+```
+
+Interaction Field
+Economic
+
+```
+
+Interaction Field Set
+
+- Intra Interaction
+- Inter Interaction
+
+```jsx
+                   World Interaction System
+─────────────────────────────────────────────────────
+
+Political Field ───────┐
+                        │
+Economic Field ─────────┤
+                        │
+Social Field ───────────┼────► Market Interaction Field
+                        │              │
+Technological Field ────┤              ▼
+                        │      Interaction Patterns
+Environmental Field ────┘              │
+                                       ▼
+                            Event Generation Dynamics
+                                       │
+                                       ▼
+                               Observable Events
+```
+
+### Alpha Generation
+
+```jsx
+...
+```
+
+## Formulation
+
+> The **stock market** is best understood as a **quasi-open interaction field** in which **heterogeneous economic agents** continuously interact through the exchange of financial claims, information, capital, and expectations under a common institutional framework.
+> 
+
+> The **stock market interaction field** is a derivative interaction field that emerges from the underlying production network and the real economy, where firms, consumers, and suppliers interact through the production, exchange, and consumption of goods and services.   (Underlying Production-Consumption Economic Field) → Stock Market → Meta Stock Market  (Option, Future, Volatility Market, Prediction Market).
+> 
+
+> **Note:** Our objective is to develop a principled analysis of the stock market. We therefore avoid imposing *a priori* assumptions or theoretical commitments—such as the rationality of market participants, market efficiency, or the proposition that market prices necessarily reflect discounted expected future cash flows. Instead, these should be treated as hypotheses to be critically examined and empirically evaluated rather than assumed from the outset.
+> 
+
+### Ontological Decomposition
+
+> How to decomposed the ‘stock market’ into it’s ontic element set?
+> 
+
+> **Let build a great Stock Market Ontology (SMO) Decomposition.**
+> 
+
+### Primitive
+
+| **Ontological Category** | **Element** | **Description** |
+| --- | --- | --- |
+| **Agent** | Economic Agent | Any autonomous decision-making participant capable of holding assets, forming expectations, and executing actions. Examples: investors, firms, market makers, brokers, regulators, algorithms. |
+| **Entity** | Financial Instrument | Tradable claims such as stocks, bonds, ETFs, options, futures, and other securities. |
+|  | Firm | Productive organization that issues financial claims and participates in the underlying economy. |
+|  | Exchange | Institution providing the infrastructure for trading. |
+|  | Order | A request to buy or sell a financial instrument under specified conditions. |
+|  | Portfolio | Collection of financial positions owned by an agent. |
+|  | Market | The interaction field itself. |
+| **Property +  (State)** | Price | Current exchange value assigned to a financial instrument. |
+|  | Ownership | Mapping between financial claims and agents. |
+|  | Liquidity | Ease with which an asset can be exchanged. |
+|  | Volatility | Degree of price variability. |
+|  | Market Capitalization | Aggregate valuation implied by market price. |
+|  | Fundamental Cash Flow | Economic cash generated by productive activity. |
+|  | Order Book State | Current configuration of bids and asks. |
+|  | Portfolio State | Current asset holdings of an agent. |
+|  | Firm State | Financial and operational condition of a firm. |
+|  | Market State | Aggregate configuration of prices, orders, positions, and information. |
+|  | Transaction Volume | … |
+|  | **Structural Configuration State** | … |
+| **Process** | Trading | Exchange of financial claims between agents. |
+|  | Price Formation | Continuous evolution of transaction prices. |
+|  | Capital Allocation | Redistribution of financial capital among firms. |
+|  | Information Diffusion | Propagation of information through participants. |
+|  | Valuation | Estimation of asset value by agents. |
+|  | Arbitrage | Exploitation of pricing inconsistencies. |
+|  | Learning | Updating beliefs from observations. |
+| **Event** | Trade Execution | Matching of a buy and sell order. |
+|  | Order Submission | Placement of an order. |
+|  | Order Cancellation | Withdrawal of an order. |
+|  | Earnings Release | Publication of firm information. |
+|  | Dividend Payment | Distribution of profits. |
+|  | Bankruptcy | Termination of a firm's financial viability. |
+|  | IPO | Introduction of a security into public markets. |
+|  | Market Halt | Temporary suspension of trading. |
+| **Mechanism** | Continuous Double Auction | Price formation through matching buy and sell orders. |
+|  | Market Making | Liquidity provision mechanism. |
+|  | Clearing and Settlement | Transfer of ownership after execution. |
+|  | Corporate Governance | Mechanism linking ownership to control. |
+|  | Price Discovery | Mechanism through which dispersed information becomes reflected in transaction prices. |
+| **Interaction** | Buying | Acquisition of financial claims. |
+|  | Selling | Disposal of financial claims. |
+|  | Information Exchange | Communication influencing expectations. |
+|  | Competition | Rivalry among buyers and sellers. |
+|  | Coordination | Collective adjustment through prices and institutions. |
+| **Relation** | Ownership Relation | Investor owns security. |
+|  | Contractual Relation | Security represents contractual rights. |
+|  | Information Dependency | Agent decisions depend on available information. |
+|  | Production Dependency | Firm value depends on productive activity. |
+|  | Regulatory Relation | Participants operate under institutional rules. |
+| **Institution** | Exchange Rules | Rules governing trading. |
+|  | Securities Law | Legal framework defining rights and obligations. |
+|  | Accounting Standards | Rules governing financial reporting. |
+|  | Listing Requirements | Conditions for market participation. |
+| **Phenomenon** | Bull Market | Sustained upward price trajectory. |
+|  | Bear Market | Sustained downward price trajectory. |
+|  | Momentum | Persistence in price movements. |
+|  | Mean Reversion | Tendency toward historical valuation levels. |
+|  | Bubble | Persistent divergence between prices and underlying fundamentals (if such fundamentals are defined). |
+|  | Panic Selling | Collective rapid liquidation behavior. |
+|  | Liquidity Crisis | Breakdown of normal market functioning. |
+| **Epiphenomena** | … | … |
+| **Event Stream** | Trade Tape | Sequence of executed trades. |
+|  | Quote Stream | Sequence of bids and asks. |
+|  | News Stream | External information arriving over time. |
+|  | Corporate Disclosure Stream | Financial reports, filings, announcements. |
+|  | Macroeconomic Data Stream | Inflation, GDP, employment, interest rates, etc. |
+| **Environment** | Real Economy | Underlying production, consumption, labor, and capital formation. |
+|  | Monetary System | Central bank, banking system, and money supply. |
+|  | Political System | Government actions affecting markets. |
+|  | Global Economy | External economies interacting with domestic markets. |
+| **Constraint** | Trading Hours | Temporal limits on interaction. |
+|  | Capital Requirements | Regulatory financial constraints. |
+|  | Margin Rules | Constraints on leverage. |
+|  | Position Limits | Limits on exposures. |
+| **Information** | Financial Statements | Observable descriptions of firms. |
+|  | Prices | Observable summaries of executed transactions. |
+|  | Analyst Reports | External interpretations of firms. |
+|  | Expectations | Internal informational states of agents. |
+
+### Derived
+
+> Ontological constructs that are not primitive existents but are computed, composed, or inferred from more fundamental ontic elements and relations.
+> 
+
+> See the complete list in  [**table.md](https://github.com/dbremont/market-research/blob/main/research/src/ontographia/table.md).**
+> 
+
+| **Category** | **Derived Element** | **Description** | **Primitive Decomposition** |
+| --- | --- | --- | --- |
+| Participant | Retail Investor | Individual investing personal capital. | Agent + Portfolio + Ownership + Institution |
+| Participant | Institutional Investor | Organization investing on behalf of others or itself. | Organization + Portfolio + Institution |
+| ... | ... | ... | … |
+
+## Affirmation Space
+
+> Which are the set of **`affirmation`** that can be  said about the **`stock market`**?
+> 
+
+## Representation
+
+> How to model and represent the stock market?
+> 
+
+> Which are the limits of such representations?
+> 
+
+- Which are the differential equations used to model stock prices?
+
+## QA
+
+### Are Market Regimes - like new `Levels of Organization (Reality)`?
+
+### Is the concept of process in the market even valid?
+
+> Process = a temporally extended, causally connected sequence of events generating a state-trajectory
+> 
+
+> Instead, the stock market is better characterized as a **distributed processual system** or **weak process system**.
+> 
+
+> So market processes are better called **pseudo-processes** or, more precisely, **weak processes**.
+> 
+
+> Market processes are not processes in the classical mechanistic sense, where discrete events form a linear causal chain. They are **emergent process structures**: persistent patterns of distributed interaction in which many locally independent events collectively generate probabilistic transitions in the global state of the market.
+> 
+
+The causal structure is therefore not:
+
+> Event A causes Event B
+> 
+
+but rather:
+
+> A field of interacting agents, constraints, and information flows continuously generates a space of possible state transitions.
+> 
+
+A market process is not a sequence of causes; it is a **trajectory produced by the statistical regularities of many interacting events**.
+
+### What underlies the patterns observed in certain event streams within the stock market?  Are they generated by underlying mechanisms, or by something else?
+
+We need a term - to connect the regularities `(explanandum)` the with an underlying account - or an approximate explanation `(explanans)`  — a useful candicate for this complex segment of  reality - maybe  quaasi-mechanism - that denotes  … 
+
+Even Stream: …
+
+- Even Stream Identity
+
+Event Stream Dynamical  Mixture: …
+
+…
+
+## References
+
+- https://en.wikipedia.org/wiki/Market_trend
+- https://en.wikipedia.org/wiki/Stock_market
+- https://en.wikipedia.org/wiki/Financial_market
+- https://en.wikipedia.org/wiki/Market_(economics)
+- https://www.bremontix.xyz/lab/ar/Locus-Social-Realitatis/
+- https://www.bremontix.xyz/lab/ar/Locus-Social-Realitatis/Intersection/Market/Finantial/Stock/
+- **Quasi-Open Interaction Field**
+- Segment
+- Ontology
+- **Computational Irreducibility**
+- Concept
+- Explanation

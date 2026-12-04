@@ -21,4 +21,4 @@ The IAASTD is the multi-author international assessment of agricultural knowledg
 ## References
 
 - https://en.wikipedia.org/wiki/International_Assessment_of_Agricultural_Knowledge,_Science_and_Technology_for_Development
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agro/agro.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

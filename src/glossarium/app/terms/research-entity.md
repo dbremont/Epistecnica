@@ -13,5 +13,5 @@ The entity is not the research: it is the durable arrangement through which rese
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [An Essay on the Organizational Model of Technical Research](/view.html?p=notes/miscellanea/unclassified/research/an-essay-on-the-organizational-model-of-technical-research.md)
+- [An Essay on the Organizational Model of Technical Research](/view.html?p=notes/miscellanea/research/an-essay-on-the-organizational-model-of-technical-research.md)
 - [Meta Technical & Technical Facet](/view.html?p=notes/social/dynamic/knowledge/knowledge-system.md)

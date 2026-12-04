@@ -482,12 +482,12 @@
   },
   {
    "from": "social/good/",
-   "to": "technica/production/good/",
+   "to": "technica/production/",
    "label": "Goods",
    "kind": "related"
   },
   {
-   "from": "technica/production/good/",
+   "from": "technica/production/",
    "to": "social/good/",
    "label": "Economic Reading",
    "kind": "related"

@@ -87,7 +87,7 @@ Its location is part of its identity. Shenyang is the old industrial base of the
 - [Alloy](/view.html?p=notes/technica/general/materiotecnia/alloy.md) — the material class at the centre of the mission
 - [Material Technology](/view.html?p=notes/technica/general/material.md) — the technical domain
 - [Metallurgical Industry](/view.html?p=notes/technica/production/industry/metallurgical/readme.md) — the industrial base it grew from
-- [Metals Production](/view.html?p=notes/technica/production/industry/metals-production.md) — the production process
+- [Metals Production](/view.html?p=notes/technica/production/industry/metal/metals-production.md) — the production process
 - [SIAT](/view.html?p=notes/social/collective/governance/actor/instance/research/chn/cas/shenzhen-institutes-of-advanced-technology.md) — the other CAS institute type
 
 ## References

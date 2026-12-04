@@ -140,7 +140,7 @@ The claims the domain supports, each carrying its scope conditions: a genotype r
 
 ## References
 
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agro/agro.md#sec-research-organisations) — the institutes, universities and databases that practise this discipline
+- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the institutes, universities and databases that practise this discipline
 
 - [Philosophia Artium Epistemicarum et Operis](/view.html?p=notes/philosophia-artium-epistemicarum-et-operis.md) (decomposition workflow; element-type table; well-formedness rule)
 - [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) (counterpart note: the crop intervention this domain warrants)

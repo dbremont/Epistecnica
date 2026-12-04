@@ -9,6 +9,6 @@ The boundary between foundational and technical research is a matter of goal, no
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [An Essay on Technical Research](/view.html?p=notes/miscellanea/unclassified/research/an-essay-on-technical-research.md)
+- [An Essay on Technical Research](/view.html?p=notes/miscellanea/research/an-essay-on-technical-research.md)
 - [Material Technology](/view.html?p=notes/technica/general/material.md)
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md)

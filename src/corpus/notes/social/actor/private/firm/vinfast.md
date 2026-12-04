@@ -77,7 +77,7 @@ The logic is the developmental-state play executed by a private group: import th
 - [A Guide to a Firm's Technica Element Set, Usage, Realization and Production Evolution](/view.html?p=notes/technica/general/breviarium/a-guide-to-firm-technica-element-set-usage-realization-production-evolution.md) — the method applied here
 - [Firm Research](/view.html?p=notes/social/collective/governance/domain/research/firm-research.md) — what should stay in the firm
 - [Vietnam](/view.html?p=notes/social/collective/polity/instance/vnm/vietnam.md) — the polity
-- [Automobile System](/view.html?p=notes/technica/production/industry/automobile-system.md) — the production system
+- [Automobile System](/view.html?p=notes/technica/production/industry/transportation/automobile-system.md) — the production system
 
 ## References
 
