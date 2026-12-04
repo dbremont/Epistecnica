@@ -170020,7 +170020,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Add the Nicholas Georgescu-Roegen persona: the entropy economics, the flow-fund model, bioeconomics, strong sustainability and the degrowth influence."
+    "summary": "Add the Nicholas Georgescu-Roegen persona: the entropy economics, the flow-fund model, bioeconomics, strong sustainability and the degrowth influence.",
+    "commit": "674b3354412b952cdf4cf39fd0c95d64c810b12b"
    }
   ]
  },
@@ -170030,7 +170031,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Add the Georg Friedrich Knapp persona: the state theory of money, chartalism, the historical school and the reception of the legal theory of money."
+    "summary": "Add the Georg Friedrich Knapp persona: the state theory of money, chartalism, the historical school and the reception of the legal theory of money.",
+    "commit": "674b3354412b952cdf4cf39fd0c95d64c810b12b"
    }
   ]
  },
@@ -170040,7 +170042,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Add the Hyman Minsky persona: the financial instability hypothesis, hedge/speculative/Ponzi finance, the Minsky moment, big government and the lender of last resort."
+    "summary": "Add the Hyman Minsky persona: the financial instability hypothesis, hedge/speculative/Ponzi finance, the Minsky moment, big government and the lender of last resort.",
+    "commit": "674b3354412b952cdf4cf39fd0c95d64c810b12b"
    }
   ]
  }
