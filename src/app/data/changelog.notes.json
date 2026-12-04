@@ -92280,7 +92280,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link the Hirschman bibliography entry to the new book document."
+    "summary": "Link the Hirschman bibliography entry to the new book document.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  },
@@ -161588,7 +161590,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link the 1958 Hirschman citation to the new book document."
+    "summary": "Link the 1958 Hirschman citation to the new book document.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  },
@@ -164706,7 +164710,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link the Hirschman row to the 1958 book document and the exit-voice-loyalty note."
+    "summary": "Link the Hirschman row to the 1958 book document and the exit-voice-loyalty note.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  },
@@ -170093,7 +170099,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Rewrite the Hirschman persona in the house style: the profile, the work registers and the works table, with the 1958 book and the exit-voice-loyalty note linked."
+    "summary": "Rewrite the Hirschman persona in the house style: the profile, the work registers and the works table, with the 1958 book and the exit-voice-loyalty note linked.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  }

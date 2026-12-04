@@ -35485,7 +35485,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link the Hirschman reference to the new book document and fix the author spelling."
+    "summary": "Link the Hirschman reference to the new book document and fix the author spelling.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  },
@@ -41354,7 +41356,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Add the Hirschman 1958 book document: unbalanced growth, linkages, the development problem, the reform reading and the reception."
+    "summary": "Add the Hirschman 1958 book document: unbalanced growth, linkages, the development problem, the reform reading and the reception.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983"
    }
   ]
  }
