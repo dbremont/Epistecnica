@@ -169283,7 +169283,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the Communication shelf master: the organizational-communication questions, the tool index, the mail strategies and the references."
+    "summary": "Create the Communication shelf master: the organizational-communication questions, the tool index, the mail strategies and the references.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  },
@@ -169293,7 +169294,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the communication-models note: transmission, SMCR, transactional, media-richness and network-topology models, and how to choose one."
+    "summary": "Create the communication-models note: transmission, SMCR, transactional, media-richness and network-topology models, and how to choose one.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  },
@@ -169303,7 +169305,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the documentation-models note: the genres, the single-source, docs-as-code, Diátaxis, knowledge-base and records-management models, and the document lifecycle."
+    "summary": "Create the documentation-models note: the genres, the single-source, docs-as-code, Diátaxis, knowledge-base and records-management models, and the document lifecycle.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  },
@@ -169313,7 +169316,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the meetings-models note: the meeting formats, the memorandum/minuta pair, the protocol and the decision record."
+    "summary": "Create the meetings-models note: the meeting formats, the memorandum/minuta pair, the protocol and the decision record.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  },
@@ -169323,7 +169327,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the feedback-life-cycle note: the loop stages, PDCA, OODA, single/double-loop learning, after-action review and the loop measurements."
+    "summary": "Create the feedback-life-cycle note: the loop stages, PDCA, OODA, single/double-loop learning, after-action review and the loop measurements.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  },
@@ -169333,7 +169338,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the mail-strategies note: the working strategies, the email norms and the channel limits."
+    "summary": "Create the mail-strategies note: the working strategies, the email norms and the channel limits.",
+    "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
  }
