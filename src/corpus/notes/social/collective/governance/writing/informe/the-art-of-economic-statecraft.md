@@ -289,7 +289,7 @@ TODO
 |                          | 1930s | [Eugeniusz Kwiatkowski](/view.html?p=notes/social/actor/private/persona/eugeniusz-kwiatkowski.md) | Central Industrial Region planner. |
 | 🇺🇸 USA                    | 1791 | [Alexander Hamilton](/view.html?p=notes/social/actor/private/persona/alexander-hamilton.md) | *Report on Manufactures* (1791); infant industry protection. |
 |                          | 19th c. | [Henry Carey](/view.html?p=notes/social/actor/private/persona/henry-carey.md) | Protectionist; national development theorist. |
-|                          | 1958 | [Albert O. Hirschman](/view.html?p=notes/social/actor/private/persona/albert-otto-hirschman.md) | *The Strategy of Economic Development* (1958); linkages and unbalanced growth. |
+|                          | 1958 | [Albert O. Hirschman](/view.html?p=notes/social/actor/private/persona/albert-otto-hirschman.md) | [*The Strategy of Economic Development*](/view.html?p=documents/books/hirschman-1958-strategy-economic-development-yale.md) (1958); linkages and unbalanced growth. |
 |                          | 1962 | [Alexander Gerschenkron](/view.html?p=notes/social/actor/private/persona/alexander-gerschenkron.md) | *Economic Backwardness in Historical Perspective* (1962); late development and substitution for the prerequisites. |
 |                          | 1982 | [Nathan Rosenberg](/view.html?p=notes/social/actor/private/persona/nathan-rosenberg.md) | *Inside the Black Box* (1982); innovation systems and industrial dynamics. |
 |                          | 1989 | [Alice H. Amsden](/view.html?p=notes/social/actor/private/persona/alice-h-amsden.md) | *Asia's Next Giant* (1989); late industrialization and state-led learning. |

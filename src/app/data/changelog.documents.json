@@ -35481,6 +35481,11 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the Hirschman reference to the new book document and fix the author spelling."
    }
   ]
  },
@@ -41340,6 +41345,16 @@
     "kind": "chore",
     "summary": "prune duplicate -2 docs, add math/physics references, refresh indexes",
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
+   }
+  ]
+ },
+ {
+  "file_path": "books/hirschman-1958-strategy-economic-development-yale.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the Hirschman 1958 book document: unbalanced growth, linkages, the development problem, the reform reading and the reception."
    }
   ]
  }

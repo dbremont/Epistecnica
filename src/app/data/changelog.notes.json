@@ -92276,6 +92276,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the Hirschman bibliography entry to the new book document."
    }
   ]
  },
@@ -161579,6 +161584,11 @@
     "summary": "Retarget the Product Space link to the epistemic representation shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the 1958 Hirschman citation to the new book document."
    }
   ]
  },
@@ -164692,6 +164702,11 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/political-economy.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the Hirschman row to the 1958 book document and the exit-voice-loyalty note."
    }
   ]
  },
@@ -170069,6 +170084,16 @@
     "kind": "create",
     "summary": "Add the economy self-sustainability note: the economy as the interaction layer, the conditions of self-sustenance, technique as a deflationary force, the lineage, the naming survey, the autarkic and excess-viability cases, and the failure condition.",
     "commit": "906fa5d658104674cfc602d1a61ebd570cf97021"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/albert-otto-hirschman.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Rewrite the Hirschman persona in the house style: the profile, the work registers and the works table, with the 1958 book and the exit-voice-loyalty note linked."
    }
   ]
  }
