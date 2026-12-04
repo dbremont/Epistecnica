@@ -210,6 +210,24 @@ notes, preserving the export's subcollection tree
   technical schema owned by the canonical philosophia guide.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Argumentation corpus
+
+`/corpus/notes/technica/argumentation/` holds the argumentation shelf: the
+Argumentation master (`readme.md`), the formal, rhetorical and dialogue models,
+and the normalized conceptual-model CSV
+(`conceptual-model-argumentation.csv`).
+
+- Imported from a Notion *Argumentation* export block (2026-12-04): filenames
+  normalized to kebab-case, the CSV's `Model`/`Rhetoric` tags lifted into front
+  matter, the Notion property artifacts removed, the broken math repaired, and
+  the dialogue and conversation notes kept with the models. Content preserved;
+  the shelf master, the model relations and the standard citations were
+  authored.
+- The epistemic reading of argument stays in
+  `epistemica/meta/theory/argumentation.md`; the shelf carries the technical
+  models and cross-links it.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated

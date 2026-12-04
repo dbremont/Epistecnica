@@ -538,6 +538,15 @@ repeated design iterations. Follow them before inventing a new surface.
   `personal/`. `miscellanea/personal/` keeps a moved-shelf stub; `links.json`
   links the shelf from `technica/` and `miscellanea/`.
 
+- **Argumentation is the argumentation/rhetoric/dialogue shelf**
+  (`technica/argumentation/`): the Argumentation master (`readme.md`), the
+  formal model notes (argumentation model and Dung framework, Toulmin,
+  Perelman–Olbrechts-Tyteca, Walton, dialogue game, pragma-dialectical), the
+  rhetoric note, the dialog and conversation notes, and the normalized
+  `conceptual-model-argumentation.csv`. It is the technical-model reading; the
+  epistemic reading of argument stays in
+  `epistemica/meta/theory/argumentation.md`.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`

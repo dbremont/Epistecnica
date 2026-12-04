@@ -162,7 +162,7 @@ ignorance entrenches resistance.
 - [Reason](https://app.notion.com/p/Reason-1ccc0f5171ec80d2a7f0f5653e9ba297?pvs=21)
 - [Metacognition](https://app.notion.com/p/Metacognition-546970e2b9374d7a8b91644d81535f4d?pvs=21)
 - [Cognitive Bias](https://app.notion.com/p/Cognitive-Bias-d73ded9c25094efd90bac7529abf6f2a?pvs=21)
-- [Argumentation](https://app.notion.com/p/Argumentation-1cbc0f5171ec804c8561e6df30bf87cf?pvs=21)
+- [Argumentation](/view.html?p=notes/technica/argumentation/readme.md)
 - https://plato.stanford.edu/entries/logic-dialogical/
 - https://en.wikipedia.org/wiki/Dialogue
 - [A Guide to Questioning](/view.html?p=notes/technica/autoregia/personal/a-guide-to-questioning.md)

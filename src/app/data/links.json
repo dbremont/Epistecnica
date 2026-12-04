@@ -559,6 +559,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/",
+   "to": "technica/argumentation/",
+   "label": "Argumentation",
+   "kind": "related"
+  },
+  {
    "from": "technica/autoregia/",
    "to": "technica/autoregia/personal/",
    "label": "Personal",

@@ -14570,6 +14570,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Cross-link the technical models shelf: add the Technical Models section pointing at technica/argumentation/."
    }
   ]
  },
@@ -166984,6 +166989,11 @@
     "kind": "move",
     "summary": "Move from miscellanea/personal/a-guide-on-intellectuals-dialogs.md: consolidate the personal corpus under the Autoregia shelf.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Argumentation reference from the Notion page to the local technica/argumentation/ shelf."
    }
   ]
  },
@@ -168840,6 +168850,116 @@
     "summary": "Keep a moved-shelf stub at miscellanea/personal/ pointing at technica/autoregia/personal/.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb",
     "before": "5dabdc5aa3adf2af460903677b1092f08a811a28"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Argumentation master from the Notion export and turn it into the shelf master, with the conceptual-model table and the model set."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/argumentation-model.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Argumentation Model note from the Argumentation Notion export; repair the deductive example and add the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/argumentation-framework.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Argumentation Framework note (Dung tuple and semantics) from the Argumentation Notion export; add the semantics table and the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/rhetoric.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Rhetoric note from the Argumentation Notion export: formal definition, symbolic-cognitive system and subfields."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/toulmin-model-of-argumentation.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Toulmin model note from the Argumentation Notion export; render the six elements as a table and add the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/perelman-olbrechts-tyteca-model.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Perelman and Olbrechts-Tyteca model note from the Argumentation Notion export; add the audience section and the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/walton-model.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Walton model note from the Argumentation Notion export; add the argumentation-schemes section and the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/dialogue-game-model.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Dialogue Game model note from the Argumentation Notion export; render the four moves as a table and add the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/pragma-dialectical-argumentation-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the pragma-dialectical argumentation theory note from the Argumentation Notion export; add the critical-discussion section and the model relations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/dialog.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Dialog note from the Argumentation Notion export; restore the twelve parts of a dialogue under one heading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/argumentation/conversation.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Conversation note from the Argumentation Notion export; keep the mindset, tactics and killers sections."
    }
   ]
  }
