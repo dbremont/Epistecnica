@@ -662,11 +662,6 @@
   "file_path": "15-401-finance-theory-i/readme.md",
   "logs": [
    {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica."
-   },
-   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm toolkit moved to technica/business/toolkit."
@@ -689,6 +684,13 @@
     "summary": "Repoint the Financial Economics link to the economy discipline shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica.",
+    "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
+    "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
    }
   ]
  },
