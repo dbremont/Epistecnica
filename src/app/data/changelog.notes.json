@@ -167280,7 +167280,8 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Link ITAGRA.CT and its GO BIOCHAR4SOIL project as a current biochar field-validation case."
+    "summary": "Link ITAGRA.CT and its GO BIOCHAR4SOIL project as a current biochar field-validation case.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd"
    }
   ]
  },
@@ -167295,7 +167296,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model."
+    "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
    }
   ]
  },
@@ -167305,7 +167308,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Link the organic input row to the organomineral fertilization practice note."
+    "summary": "Link the organic input row to the organomineral fertilization practice note.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
    }
   ]
  },
@@ -167315,7 +167320,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note."
+    "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
    }
   ]
  },
@@ -167325,7 +167332,9 @@
    {
     "date": "2026-12-03",
     "kind": "docs",
-    "summary": "Add the organomineral fertilization note to See also, distinguishing the combined product from a living inoculant."
+    "summary": "Add the organomineral fertilization note to See also, distinguishing the combined product from a living inoculant.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
    }
   ]
  },
@@ -167335,7 +167344,8 @@
    {
     "date": "2026-12-03",
     "kind": "feat",
-    "summary": "Add the ITAGRA.CT research-actor note: the Palencia private non-profit agricultural technology centre, its mandate, membership, research lines, services, projects, timeline and critical reading."
+    "summary": "Add the ITAGRA.CT research-actor note: the Palencia private non-profit agricultural technology centre, its mandate, membership, research lines, services, projects, timeline and critical reading.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd"
    }
   ]
  }
