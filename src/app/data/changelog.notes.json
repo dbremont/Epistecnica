@@ -14574,7 +14574,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Cross-link the technical models shelf: add the Technical Models section pointing at technica/argumentation/."
+    "summary": "Cross-link the technical models shelf: add the Technical Models section pointing at technica/argumentation/.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69",
+    "before": "7aa8b7df8f7c4dbacd3774e06f3861f65eac4e06"
    }
   ]
  },
@@ -166993,7 +166995,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Argumentation reference from the Notion page to the local technica/argumentation/ shelf."
+    "summary": "Retarget the Argumentation reference from the Notion page to the local technica/argumentation/ shelf.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69",
+    "before": "7aa8b7df8f7c4dbacd3774e06f3861f65eac4e06"
    }
   ]
  },
@@ -168859,7 +168863,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Argumentation master from the Notion export and turn it into the shelf master, with the conceptual-model table and the model set."
+    "summary": "Import the Argumentation master from the Notion export and turn it into the shelf master, with the conceptual-model table and the model set.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168869,7 +168874,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Argumentation Model note from the Argumentation Notion export; repair the deductive example and add the model relations."
+    "summary": "Import the Argumentation Model note from the Argumentation Notion export; repair the deductive example and add the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168879,7 +168885,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Argumentation Framework note (Dung tuple and semantics) from the Argumentation Notion export; add the semantics table and the model relations."
+    "summary": "Import the Argumentation Framework note (Dung tuple and semantics) from the Argumentation Notion export; add the semantics table and the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168889,7 +168896,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Rhetoric note from the Argumentation Notion export: formal definition, symbolic-cognitive system and subfields."
+    "summary": "Import the Rhetoric note from the Argumentation Notion export: formal definition, symbolic-cognitive system and subfields.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168899,7 +168907,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Toulmin model note from the Argumentation Notion export; render the six elements as a table and add the model relations."
+    "summary": "Import the Toulmin model note from the Argumentation Notion export; render the six elements as a table and add the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168909,7 +168918,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Perelman and Olbrechts-Tyteca model note from the Argumentation Notion export; add the audience section and the model relations."
+    "summary": "Import the Perelman and Olbrechts-Tyteca model note from the Argumentation Notion export; add the audience section and the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168919,7 +168929,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Walton model note from the Argumentation Notion export; add the argumentation-schemes section and the model relations."
+    "summary": "Import the Walton model note from the Argumentation Notion export; add the argumentation-schemes section and the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168929,7 +168940,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Dialogue Game model note from the Argumentation Notion export; render the four moves as a table and add the model relations."
+    "summary": "Import the Dialogue Game model note from the Argumentation Notion export; render the four moves as a table and add the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168939,7 +168951,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the pragma-dialectical argumentation theory note from the Argumentation Notion export; add the critical-discussion section and the model relations."
+    "summary": "Import the pragma-dialectical argumentation theory note from the Argumentation Notion export; add the critical-discussion section and the model relations.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168949,7 +168962,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Dialog note from the Argumentation Notion export; restore the twelve parts of a dialogue under one heading."
+    "summary": "Import the Dialog note from the Argumentation Notion export; restore the twelve parts of a dialogue under one heading.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  },
@@ -168959,7 +168973,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Conversation note from the Argumentation Notion export; keep the mindset, tactics and killers sections."
+    "summary": "Import the Conversation note from the Argumentation Notion export; keep the mindset, tactics and killers sections.",
+    "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
    }
   ]
  }
