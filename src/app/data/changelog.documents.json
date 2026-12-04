@@ -23556,6 +23556,11 @@
     "summary": "Add the income, saving and user-cost definitions with their measurement questions, and the national-accounting sources.",
     "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the depresentation/amortization notions, the propensity-to-consume objective-factors material and the Colin Clark reference; drop the empty reference bullet."
    }
   ]
  },

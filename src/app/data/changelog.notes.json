@@ -170090,6 +170090,11 @@
     "kind": "create",
     "summary": "Add the economy self-sustainability note: the economy as the interaction layer, the conditions of self-sustenance, technique as a deflationary force, the lineage, the naming survey, the autarkic and excess-viability cases, and the failure condition.",
     "commit": "906fa5d658104674cfc602d1a61ebd570cf97021"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the abstraction section (locus, feedback, carrying capacity, surplus) and restore the Related heading above the reference list."
    }
   ]
  },

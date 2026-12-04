@@ -36,6 +36,17 @@ The [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md) owns the 
 | **Dynamics** | Expansion, reproduction, inflation, crisis: the transformation of the state over time. |
 | **Environment** | Natural endowment, technology, ecology and the external economy: the conditions the system does not produce itself. |
 
+## Which are the abstractions that make this ontic property analysable?
+
+> Self-sustainability is not a substance but a property of a **configuration**, and four abstractions make it analysable: the locus that carries it, the feedbacks that reproduce or erode it, the carrying capacity that bounds it, and the surplus that closes the loop.
+
+| Abstraction | What it fixes | Where it is worked |
+| --- | --- | --- |
+| **Locus of self-sustainability** | The configuration whose reproduction is at stake — the economy as a bounded set of interacting units, not a sector or a firm. A property needs a bearer. | The [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md); this note. |
+| **Feedback** | The loop that reproduces or erodes the configuration: investment → capacity → income → demand → investment, and the price and credit signals that amplify or damp it. | [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md) and [Feedback Loop](/view.html?p=notes/technica/cybernetic/feedback-loop.md). |
+| **Carrying capacity** | The outer bound: the endowment and the ecological services the configuration can draw on without degrading them. | The [Steady State](/view.html?p=notes/epistemica/meta/guidance/steady-state.md) reading; [Entropy](/view.html?p=notes/nature/property/entropy.md). |
+| **Surplus** | The output above replacement that funds investment, the coordination layer and the reproduction of the other conditions. | The conditions table above; [Capital](/view.html?p=notes/social/coordinator/capital.md). |
+
 ## The conditions of self-sustenance
 
 | Condition | What it supplies | What its failure looks like |
