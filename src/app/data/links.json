@@ -589,6 +589,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/",
+   "to": "technica/negotiation/",
+   "label": "Negotiation",
+   "kind": "related"
+  },
+  {
    "from": "technica/autoregia/",
    "to": "technica/autoregia/personal/",
    "label": "Personal",

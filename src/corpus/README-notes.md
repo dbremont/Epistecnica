@@ -267,6 +267,21 @@ notes.
   earlier reading and does not move or edit them.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Negotiation corpus
+
+`/corpus/notes/technica/negotiation/` holds the negotiation-practice shelf: the
+Negotiation master (`readme.md`) with the formulation, dynamics, meta-techniques,
+technique catalogue, checklist, pitfalls and results.
+
+- The note was imported from the Notion *Negotiation* working note (2026-12-04):
+  the empty index and placeholder blocks were dropped, the dead Notion reference
+  links removed, the "candles" working-note artifact cleaned, and the results
+  citations expanded into a reference list.
+- The practice is linked to game theory, decision-making, the social interaction
+  unit, the communication shelf and the Autoregia personal negotiation guide; it
+  does not duplicate the epistemica or social notes.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated

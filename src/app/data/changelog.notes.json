@@ -169342,5 +169342,15 @@
     "commit": "376b2ee9e5f7cc1e6e47c7b8c4c32809fc2d998d"
    }
   ]
+ },
+ {
+  "file_path": "technica/negotiation/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the Negotiation shelf master: formulation, dynamics, meta-techniques, the technique catalogue, checklist, pitfalls and results with the expanded citations."
+   }
+  ]
  }
 ]

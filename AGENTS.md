@@ -564,6 +564,14 @@ repeated design iterations. Follow them before inventing a new surface.
   strategies. It links the older Negotenica governance shells
   (`technica/negotenica/toolkit/governance/`) without moving or editing them.
 
+- **Negotiation is the negotiation-practice shelf** (`technica/negotiation/`):
+  the Negotiation master (`readme.md`) carries the formulation (parties,
+  interests, communication, bargaining, outcome), the negotiation dynamics, the
+  meta-techniques, the six-stance technique catalogue, the checklist, the
+  pitfalls and the results with their sources. It links game theory,
+  decision-making, the social interaction unit, the communication shelf and the
+  Autoregia personal negotiation guide.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`
