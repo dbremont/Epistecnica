@@ -23558,6 +23558,13 @@
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
    },
    {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the depresentation/amortization notions, the propensity-to-consume objective-factors material and the Colin Clark reference; drop the empty reference bullet.",
+    "commit": "00a8f574ed49558653a9453c481e1846abad57a7",
+    "before": "81a75b8ba389a80b1284db466449c8a3621c77df"
+   },
+   {
     "date": "2026-12-03",
     "kind": "edit",
     "summary": "Add the open questions on investment under the saving-and-investment heading: what an investment is, which piece of reality the term does not capture, what differentiates it from any outflow of money, and what underlies the definition.",
@@ -29719,12 +29726,6 @@
   "file_path": "books/rosenberg-1986-positive-sum-strategy-harnessing-technology.md",
   "logs": [
    {
-    "date": "2026-09-24",
-    "kind": "feat",
-    "summary": "courses, documents, personas surfaces with tags plus universal search",
-    "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
-   },
-   {
     "date": "2026-11-19",
     "kind": "docs",
     "summary": "Retarget the Technology link to Meta Tecnica after technology.md was merged into its On Technology section."
@@ -29733,6 +29734,12 @@
     "date": "2026-11-19",
     "kind": "docs",
     "summary": "Retarget the moved note's link: Technology now lives in technica/meta/."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "feat",
+    "summary": "courses, documents, personas surfaces with tags plus universal search",
+    "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
    },
    {
     "date": "2026-11-19",
@@ -32645,6 +32652,13 @@
     "kind": "create",
     "summary": "Add Engineering Cybernetics: the controller and controlled-object formulation behind the task-specific reading of the catch-up system.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -35334,6 +35348,13 @@
     "kind": "feat",
     "summary": "Entry created for Cache-to-Cache (ICLR 2026): the interface as the bottleneck in multi-LLM systems, the oracle evidence that KV-cache semantics can be enriched without enlarging the cache, the projection-and-gate design, the accuracy and latency results against text communication, and the structural caveat that the projection is learned per model pair rather than being a protocol.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -35481,6 +35502,13 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the Hirschman reference to the new book document and fix the author spelling.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983",
+    "before": "77cca124b2ef7d30b720e1627f3045e0bc5a5747"
    }
   ]
  },
@@ -36230,6 +36258,13 @@
     "kind": "feat",
     "summary": "Entry created for the 2026 Emergent Models paper, with the arXiv identifier: the substrate architecture (simple local rule, adaptive iteration, interface to the task), evolutionary training rather than gradient descent, the hypothesis stated as a hypothesis, and the reading of the CA-as-learner as the computational claim turned into a learning paradigm.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -36906,13 +36941,6 @@
   "file_path": "papers/halperin-2026-three-matrices-observable-matrix-dynamics-portfolio-optimization-arxiv.md",
   "logs": [
    {
-    "date": "2026-11-18",
-    "kind": "feat",
-    "summary": "Entry created for Halperin (2026), arXiv:2607.27461v1 [q-fin.PM], doi 10.48550/arXiv.2607.27461. Written from the abstract. The Notes reconstruct the method as three fixed-size matrices from daily prices, volumes and market caps - the correlation-distance matrix and the transition matrices of two Markov chains ranking S&P 500 names monthly by trailing return and by trailing volatility - replacing the Markowitz expected-return vector and covariance; no matrix inversion, rank-based and dynamic. Record the paper's own asymmetry (the volatility rank is forecastable one step ahead, the return rank is not), the market-neutral momentum long-short blended with a long-only sleeve, the residual-distance diversification and the convex information-leader overlay, and the reported out-of-sample Sharpes (1.06 vs 0.78 and 1.32 vs 1.14 over 2022-24 and 2025-26, net of 5 bp; 1.08 and 1.44 with residual diversification, annualised 20% and 56%). Closes with the caveats - two short windows, one universe, single-author backtest, cost assumptions - and the transferable claim.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0",
-    "before": "eb58074e266c62111d3d061ac6cc0698cffebb53"
-   },
-   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm toolkit moved to technica/business/toolkit."
@@ -36923,11 +36951,25 @@
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf moved to technica/business/firm."
    },
    {
+    "date": "2026-11-18",
+    "kind": "feat",
+    "summary": "Entry created for Halperin (2026), arXiv:2607.27461v1 [q-fin.PM], doi 10.48550/arXiv.2607.27461. Written from the abstract. The Notes reconstruct the method as three fixed-size matrices from daily prices, volumes and market caps - the correlation-distance matrix and the transition matrices of two Markov chains ranking S&P 500 names monthly by trailing return and by trailing volatility - replacing the Markowitz expected-return vector and covariance; no matrix inversion, rank-based and dynamic. Record the paper's own asymmetry (the volatility rank is forecastable one step ahead, the return rank is not), the market-neutral momentum long-short blended with a long-only sleeve, the residual-distance diversification and the convex information-leader overlay, and the reported out-of-sample Sharpes (1.06 vs 0.78 and 1.32 vs 1.14 over 2022-24 and 2025-26, net of 5 bp; 1.08 and 1.44 with residual diversification, annualised 20% and 56%). Closes with the caveats - two short windows, one universe, single-author backtest, cost assumptions - and the transferable claim.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0",
+    "before": "eb58074e266c62111d3d061ac6cc0698cffebb53"
+   },
+   {
     "date": "2026-11-29",
     "kind": "docs",
     "summary": "Repoint the Financial Economics link to the economy discipline shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica.",
+    "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
+    "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
    }
   ]
  },
@@ -38828,6 +38870,13 @@
     "kind": "feat",
     "summary": "Entry created for MOPD: the four failed routes to capability integration (off-policy finetune, Mix-RL, cascade RL, parameter merging) tabulated with their specific failure, the multi-teacher on-policy distillation route as the DAgger fix applied per domain, and the structural consequence that capability development becomes parallel and modular.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -40406,6 +40455,13 @@
     "kind": "feat",
     "summary": "Entry created for the 2026 ternary-LLM compression paper: the log2(3) entropy floor, the five-trit packing and the 1.625-bit rounding of deployed formats, the paper's claim to go below the floor by dropping the independence/uniformity assumption, and the note that the abstract states the direction rather than the full method.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -40614,6 +40670,13 @@
     "summary": "retarget the generative-model link after the computational model move",
     "commit": "d80e97695a85d4e0a37863c5a58a6382498721cb",
     "before": "14ffe2e962f328e67dfebe5933334249c774cf3f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },
@@ -41305,6 +41368,17 @@
     "kind": "chore",
     "summary": "prune duplicate -2 docs, add math/physics references, refresh indexes",
     "commit": "a592847dc34bd9118b591609e28193986c0b8998"
+   }
+  ]
+ },
+ {
+  "file_path": "books/hirschman-1958-strategy-economic-development-yale.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the Hirschman 1958 book document: unbalanced growth, linkages, the development problem, the reform reading and the reception.",
+    "commit": "169f58658e1a29af4855182e2c11141022740983"
    }
   ]
  },

@@ -4,7 +4,7 @@ tags: [note, probability, stochastic-process, markov]
 
 # Markov Model
 
-Related: [Markov Process](markov-process.md), [Stochastic Process](stochastic-process.md), [CTMC](ctmc-continuous-time-markov-chain.md), [HMM](../computational/hmm-hidden-markov-model.md), [MDP](../../adaptative/markov-decision-processes-mdp.md), [State Estimation](../../singular/state-estimation.md).
+Related: [Markov Process](markov-process.md), [Stochastic Process](stochastic-process.md), [CTMC](ctmc-continuous-time-markov-chain.md), [HMM](../computational/hmm-hidden-markov-model.md), [MDP](../../../technica/cybernetic/markov-decision-processes-mdp.md), [State Estimation](../../singular/state-estimation.md).
 
 > A **Markov model** is a model of a stochastic process that assumes the [Markov property](markov-process.md#sec-the-property): the state carries everything about the past that bears on the future, so the transition law together with the initial law is the whole model.
 

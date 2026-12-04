@@ -684,6 +684,13 @@
     "summary": "Repoint the Financial Economics link to the economy discipline shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica.",
+    "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
+    "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
    }
   ]
  },
@@ -772,6 +779,13 @@
     "kind": "feat",
     "summary": "Course added from MIT OCW (Spring 2004, Pucci de Farias): twenty-four lectures on large-scale dynamic programming - MDPs, value and policy iteration, average-cost problems, queueing networks, Q-learning and stochastic approximations, value function approximation, approximate linear programming, factored MDPs, policy search, POMDPs and PEGASUS - with the Bertsekas and Bertsekas-Tsitsiklis texts and the per-lecture papers.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
+    "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
+    "before": "ef58195421eeb033d615670dff042417c13d2bad"
    }
   ]
  },

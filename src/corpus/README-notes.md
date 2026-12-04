@@ -210,6 +210,113 @@ notes, preserving the export's subcollection tree
   technical schema owned by the canonical philosophia guide.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Argumentation corpus
+
+`/corpus/notes/technica/argumentation/` holds the argumentation shelf: the
+Argumentation master (`readme.md`), the formal, rhetorical and dialogue models,
+and the normalized conceptual-model CSV
+(`conceptual-model-argumentation.csv`).
+
+- Imported from a Notion *Argumentation* export block (2026-12-04): filenames
+  normalized to kebab-case, the CSV's `Model`/`Rhetoric` tags lifted into front
+  matter, the Notion property artifacts removed, the broken math repaired, and
+  the dialogue and conversation notes kept with the models. Content preserved;
+  the shelf master, the model relations and the standard citations were
+  authored.
+- The epistemic reading of argument stays in
+  `epistemica/meta/theory/argumentation.md`; the shelf carries the technical
+  models and cross-links it.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Electrotenica corpus
+
+`/corpus/notes/technica/electrotenica/` holds the electronic-system shelf: the
+Electrotenica master (`readme.md`), the `electronic-system.md` design-workflow
+note, the component, circuit, design and sensing notes, and the normalized
+`conceptual-model-electromagnetic-system.csv`.
+
+- The shelf consolidates the former
+  `technica/general/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
+  the *Electronic System* Notion export block imported over it.
+- The import normalized the filenames to kebab-case, lifted the CSV's `EE` /
+  `Electronic Circuit` / `Semiconductor` / `Sensing` tags into front matter,
+  stripped the Notion property artifacts (`tags:` body lines, `: NN` lines,
+  `‣` links, `…` placeholders), repaired the `тАУ` mojibake and normalised the
+  conceptual model to `name,order,tags`. Content is otherwise preserved.
+- `ammeter.md` predates the export and is kept in the shelf; the export's junk
+  `topic` file and duplicate `_all` CSV were dropped.
+- The historical `Technica` atlas and the production notes reach the shelf
+  through the retargeted links; the atlas forest is unchanged.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Communication corpus
+
+`/corpus/notes/technica/communication/` holds the organizational-communication
+shelf: the Communication master (`readme.md`), the communication-model,
+documentation-model, meetings-model, feedback-life-cycle and mail-strategy
+notes.
+
+- The master carries the firm-side questions — data-flow topology, problem
+  solving, information pathways, feedback-loop structure, documentation
+  models, knowledge preservation and propagation, information recall and
+  information sources — and the reference list of the source working note.
+- The practical notes are authored for the shelf. The older Negotenica
+  governance shells (`enterprise-information-flow-models`, `business-mail`,
+  `meetings-models`, `mail-strategies`) stay in
+  `technica/negotenica/toolkit/governance/`; the shelf links them as the
+  earlier reading and does not move or edit them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Negotiation corpus
+
+`/corpus/notes/technica/negotiation/` holds the negotiation-practice shelf: the
+Negotiation master (`readme.md`) with the formulation, dynamics, meta-techniques,
+technique catalogue, checklist, pitfalls and results.
+
+- The note was imported from the Notion *Negotiation* working note (2026-12-04):
+  the empty index and placeholder blocks were dropped, the dead Notion reference
+  links removed, the "candles" working-note artifact cleaned, and the results
+  citations expanded into a reference list.
+- The practice is linked to game theory, decision-making, the social interaction
+  unit, the communication shelf and the Autoregia personal negotiation guide; it
+  does not duplicate the epistemica or social notes.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Color corpus
+
+`/corpus/notes/technica/color/` holds the color-technology shelf: the Color
+Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
+`color-theory.md`.
+
+- The note was imported from the Notion *Color Science* working note
+  (2026-12-04) as the **technical** reading only: the discipline survey, the
+  study-template meta block and the dead Notion links were dropped, the math
+  repaired, and the colorimetry, reproduction and design material kept.
+- The epistemic reading stays in `miscellanea/discipline/color-science.md`; the
+  stimulus and observer elements stay in `nature/` (`light`,
+  `optical-phenomena`, `human-vision-system`, `perception`). The shelf
+  cross-links them and does not duplicate them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Literature corpus
+
+`/corpus/notes/miscellanea/literature/` holds the literary-studies shelf: the
+Literatura master (`readme.md`), the genres, the rhetorical figures, the writing
+concepts, the collapsed technical-document catalogue and the conceptual model.
+
+- Imported from the Notion *Literatura* export (2026-12-04): filenames
+  normalized to ASCII kebab-case, the CSV's `Genero`/`Tool`/`Technical` tags
+  lifted into front matter (`genre`, `figure`, `technical-document`), the Notion
+  property artifacts and dead links removed, the duplicate `Novela` merged and
+  the empty technical-document stubs collapsed into `technical-documents.md`.
+- The `Untitled.png` of the academic-literature note is the *Anatomy of a
+  Scientific Article* diagram, moved to
+  `src/app/assets/note/miscellanea/literature/literatura-academica/`.
+- The scientific-literature and journal guides stay in
+  `miscellanea/unclassified/`; the writing guide is in Autoregia. The shelf
+  cross-links them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated
@@ -261,6 +368,16 @@ Change note.
   stripped, images moved to the shared `/assets/` store; content preserved.
 - `theory/modelling.md` frames modelling as an identification
   diagram — map, connectors, observational equivalence, identifiability.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Personal and Autoregia corpus
+
+`/corpus/notes/technica/autoregia/` is the personal well-being shelf: the
+Autoregia master (`readme.md`), the Life, Medicine, Anthropology, Mental
+Health, Personal Accounting and PAIS notes, and the former
+`miscellanea/personal/` working-knowledge forest under `personal/`.
+`miscellanea/personal/` keeps a moved-shelf stub.
+
 - Run `make notes-index` afterwards, as for any corpus edit.
 
 ## Catalog

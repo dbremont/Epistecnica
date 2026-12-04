@@ -1,0 +1,79 @@
+name,order,tags
+Suma,4,genre
+Glosa,5,genre
+Poesia,6,genre
+Sátira,6,genre
+Novela,6,genre
+Ensayo,6,genre
+Soneto,6,genre
+Ironía,6,figure
+Refrán,6,genre
+Writing,7,concept
+History,7,concept
+Paremia,7,figure
+Encomio,7,figure
+Escolio,7,genre
+Litotes,7,figure
+Aforismo,8,genre
+Epístola,8,genre
+Libellus,8,genre
+Opúsculo,8,genre
+Sinopsis,8,figure
+Tragedia,8,figure
+Parábola,8,figure
+Alegoría,8,figure
+Paradoja,8,figure
+Oxímoron,8,figure
+Metáfora,8,figure
+Analogia,8,figure
+Fragmento,9,figure
+Vademécum,9,technical-document
+Vituperio,9,figure
+Antología,9,genre
+Cacofonía,9,figure
+Hipérbole,9,figure
+Antítesis,9,figure
+Eufemismo,9,figure
+Metonimia,9,figure
+Memorandum,10,technical-document
+Guia Mayor,10,genre
+Disfemismo,10,figure
+Catacresis,10,figure
+Magnum Opus,11,genre
+Libro Mayor,11,genre
+Onomatopeya,11,figure
+Paralelismo,11,figure
+Prosopopeya,11,figure
+Anadiplosis,11,figure
+Project Plan,12,technical-document
+Enciclopedia,12,genre
+Diario Mayor,12,genre
+Interjección,12,figure
+Release Notes,13,technical-document
+Technical Book,14,concept
+Position paper,14,technical-document
+Meeting Minutes,15,technical-document
+Progress Report,15,technical-document
+Technical Brief,15,technical-document
+Personificación,15,figure
+Kritische Briefe,16,genre
+Technical Report,16,technical-document
+API Documentation,17,technical-document
+Code Documentation,18,technical-document
+Installation Guide,18,technical-document
+User Documentation,18,technical-document
+Technical Proposal,18,technical-document
+Strategic Document,18,technical-document
+Sentence (Oración),18,concept
+Change Request (CR),19,technical-document
+Risk Management Plan,20,technical-document
+Antítesis Progresiva,20,figure
+Literatura Académica,20,genre
+Design Document (SDD),21,technical-document
+Panegírico (Laudatio),21,genre
+Technical Specification,23,technical-document
+Correction of Error (COE),25,technical-document
+Request for Comments (RFC),26,technical-document
+Standard Operating Procedure,28,technical-document
+Requirements Specification (SRS),32,technical-document
+Narrative Documents (Amazon “6-pagers”),39,technical-document

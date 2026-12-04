@@ -25,7 +25,13 @@
    "kind": "hierarchy"
   },
   {
-   "from": "epistemica/adaptative/",
+   "from": "epistemica/",
+   "to": "technica/cybernetic/",
+   "label": "Adaptative",
+   "kind": "related"
+  },
+  {
+   "from": "technica/cybernetic/",
    "to": "epistemica/observational/",
    "label": "Observational",
    "kind": "related"
@@ -140,13 +146,13 @@
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "epistemica/adaptative/architecture/transformer/transformer.md",
+   "to": "technica/cybernetic/architecture/transformer/transformer.md",
    "label": "Transformer",
    "kind": "related"
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "epistemica/adaptative/",
+   "to": "technica/cybernetic/",
    "label": "Active Inference System",
    "kind": "related"
   },
@@ -392,7 +398,7 @@
   },
   {
    "from": "social/cybernetic/",
-   "to": "epistemica/adaptative/",
+   "to": "technica/cybernetic/",
    "label": "Cybernetics (technique)",
    "kind": "related"
   },
@@ -544,6 +550,72 @@
    "from": "miscellanea/discipline/economy/",
    "to": "social/dynamic/trade/bb-nn-model.md",
    "label": "BB–NN Model",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/autoregia/",
+   "label": "Autoregia",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/argumentation/",
+   "label": "Argumentation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/electrotenica/",
+   "label": "Electrotenica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/general/fisicatecnica/",
+   "to": "technica/electrotenica/",
+   "label": "Electrotenica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/communication/",
+   "label": "Communication",
+   "kind": "related"
+  },
+  {
+   "from": "technica/communication/",
+   "to": "technica/negotenica/toolkit/governance/",
+   "label": "Governance Shell",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/negotiation/",
+   "label": "Negotiation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/color/",
+   "label": "Color",
+   "kind": "related"
+  },
+  {
+   "from": "technica/autoregia/",
+   "to": "technica/autoregia/personal/",
+   "label": "Personal",
+   "kind": "related"
+  },
+  {
+   "from": "miscellanea/",
+   "to": "miscellanea/literature/",
+   "label": "Literature",
+   "kind": "related"
+  },
+  {
+   "from": "miscellanea/",
+   "to": "technica/autoregia/personal/",
+   "label": "Personal",
    "kind": "related"
   }
  ]

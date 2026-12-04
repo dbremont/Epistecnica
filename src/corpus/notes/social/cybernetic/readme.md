@@ -24,7 +24,7 @@ The cybernetic world is not a place in the corpus; it is a reading that cuts acr
 | **The relation** | [Trust](/view.html?p=notes/social/synontic/trust.md) | The human–machine coupling that makes delegation work |
 | **The norm** | [Normative shelf](/explorer.html?dir=notes/social/normative) | Liability, accountability and the rules of the delegated act |
 | **The policy** | [Computation Policy](/view.html?p=notes/social/collective/governance/domain/computation/computation-policy.md) | The public stake in the substrate the systems run on |
-| **The technique** | [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) · [Active Inference System](/view.html?p=notes/epistemica/adaptative/ais.md) | The loop as engineering |
+| **The technique** | [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) · [Active Inference System](/view.html?p=notes/technica/cybernetic/ais.md) | The loop as engineering |
 
 ## How to read it
 

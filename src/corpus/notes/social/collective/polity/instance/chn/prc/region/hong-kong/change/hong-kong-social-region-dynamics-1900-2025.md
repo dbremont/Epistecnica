@@ -109,7 +109,7 @@ tags: [note, social]
 ## References
 
 - Scott, J. Seeing Like a State
-- Hirschman, A. O. The Strategy of Economic Development
+- Hirschman, A. O. [The Strategy of Economic Development](/view.html?p=documents/books/hirschman-1958-strategy-economic-development-yale.md)
 - Dahmén, E. Development Blocks and Industrial Transformation
 - Arthur, W. B. Increasing Returns and Path Dependence in the Economy
 - North, D. Institutions, Institutional Change and Economic Performance

@@ -25,5 +25,5 @@ tags: [note, finance, quantitative-finance, catalog]
 ## References
 
 - [Finantecnica](/view.html?p=notes/technica/finantecnica/finantecnica.md) — the section this shelf belongs to.
-- [Investment Toolkit](/view.html?p=notes/technica/business/toolkit/investment/readme.md) — the instruments and mechanisms the note assumes.
+- [Investment Toolkit](/view.html?p=notes/technica/negotenica/toolkit/investment/readme.md) — the instruments and mechanisms the note assumes.
 - [Financial Economics](/view.html?p=notes/miscellanea/discipline/economy/financial.md) — the discipline behind the modelling.

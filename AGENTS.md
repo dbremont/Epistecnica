@@ -50,9 +50,10 @@ src/app/                hub (index.html, /) + explorer.html (directory explorer)
 src/corpus/             content only: notes/ (sections + live notes), documents/
                             (papers, articles, books), courses/ (course dirs with
                             readme.md + lectures); the three READMEs sit here.
-                            Notes sections: epistemica, nature, personal,
-                            production (the Produciologia lab corpus), social,
-                            technica, unclassified
+                            Notes sections: epistemica, miscellanea, nature,
+                            social, technica (technica/autoregia/ is the
+                            personal well-being shelf and carries the personal
+                            corpus at personal/)
 src/glossarium/…        lexical corpus + catalog/term view + lookup popup — see src/glossarium/README.md
 src/qa/…                Q/A log + catalog/entry viewer — see src/qa/README.md
 spec/                   general spec + shared design system + epistemic-content extraction method
@@ -531,6 +532,63 @@ repeated design iterations. Follow them before inventing a new surface.
   scientific facet pages where it applies.
 
 ## On Technical Notes
+
+- **Autoregia is the personal well-being shelf** (`technica/autoregia/`): the
+  imported Autoregia master (`readme.md`), `life.md`, `medicine.md`,
+  `anthropology.md`, `mental-health.md`, `personal-accounting.md` and `pais.md`,
+  plus the former `miscellanea/personal/` working-knowledge forest now at
+  `personal/`. `miscellanea/personal/` keeps a moved-shelf stub; `links.json`
+  links the shelf from `technica/` and `miscellanea/`.
+
+- **Argumentation is the argumentation/rhetoric/dialogue shelf**
+  (`technica/argumentation/`): the Argumentation master (`readme.md`), the
+  formal model notes (argumentation model and Dung framework, Toulmin,
+  Perelman–Olbrechts-Tyteca, Walton, dialogue game, pragma-dialectical), the
+  rhetoric note, the dialog and conversation notes, and the normalized
+  `conceptual-model-argumentation.csv`. It is the technical-model reading; the
+  epistemic reading of argument stays in
+  `epistemica/meta/theory/argumentation.md`.
+
+- **Electrotenica is the electronic-system shelf** (`technica/electrotenica/`):
+  the former `technica/general/fisicatecnica/electromagnetic/` tree, moved and
+  merged with the *Electronic System* export. The master (`readme.md`) indexes
+  the component set and the conceptual model
+  (`conceptual-model-electromagnetic-system.csv`); `electronic-system.md`
+  carries the design workflow and abstraction levels; `circuit/` and `design/`
+  keep the circuit and design notes. It is the electronic reading; the physical
+  foundation stays in `fisicatecnica/`.
+
+- **Communication is the organizational-communication shelf**
+  (`technica/communication/`): the Communication master (`readme.md`) with the
+  data-flow, information-pathway, feedback, documentation, knowledge and
+  information-source questions, and the practical notes on communication
+  models, documentation models, meetings models, feedback life cycles and mail
+  strategies. It links the older Negotenica governance shells
+  (`technica/negotenica/toolkit/governance/`) without moving or editing them.
+
+- **Negotiation is the negotiation-practice shelf** (`technica/negotiation/`):
+  the Negotiation master (`readme.md`) carries the formulation (parties,
+  interests, communication, bargaining, outcome), the negotiation dynamics, the
+  meta-techniques, the six-stance technique catalogue, the checklist, the
+  pitfalls and the results with their sources. It links game theory,
+  decision-making, the social interaction unit, the communication shelf and the
+  Autoregia personal negotiation guide.
+
+- **Color is the color-technology shelf** (`technica/color/`): the Color
+  Technology master (`readme.md`) routes the technical domains; `colorimetry.md`
+  carries the stimulus, observer, tristimulus, color spaces, difference metrics
+  and appearance models; `color-reproduction.md` carries the color models,
+  specification systems, gamut, profiles and the reproduction pipeline;
+  `color-theory.md` carries the wheel, harmony, palette evaluation, psychology
+  and accessibility. The science reading stays in
+  `miscellanea/discipline/color-science.md` and the elements in `nature/`.
+
+- **Literature is the literary-studies shelf** (`miscellanea/literature/`): the
+  Literatura master (`readme.md`), the genre notes, the rhetorical-figure notes,
+  the writing concepts (`writing`, `sentence`, `history`, `technical-book`), the
+  collapsed `technical-documents.md` catalogue and the normalized
+  `conceptual-model-literature.csv`. The scientific-literature and journal
+  guides stay in `miscellanea/unclassified/` and are linked.
 
 - **Discipline notes** live in `miscellanea/discipline/` — one note per
   *inquiry domain*, profiling its object of study, methods, claims and

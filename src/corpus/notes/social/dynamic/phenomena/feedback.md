@@ -4,7 +4,7 @@ tags: [note, social, economics, feedback, cybernetics]
 
 # Feedback
 
-> **Feedback** is the signal that carries the effect of an action back to the actor — the information that an action had a consequence. It can be positive (amplifying) or negative (correcting). Feedback is the signal; the [feedback loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) is the circuit that carries it.
+> **Feedback** is the signal that carries the effect of an action back to the actor — the information that an action had a consequence. It can be positive (amplifying) or negative (correcting). Feedback is the signal; the [feedback loop](/view.html?p=notes/technica/cybernetic/feedback-loop.md) is the circuit that carries it.
 
 > In **economics**, feedback is the signal that regulates the behaviour of economic actors. A firm that raises its price meets reduced demand and lowers it again; a government that changes policy reads the movement in inflation or employment and refines the policy. In complex systems, feedback is what makes an action and its consequence a single object rather than two events.
 
@@ -53,11 +53,11 @@ All complex systems carry both signs at once: A causes B, B influences A, and hi
 
 Three idioms model the loop:
 
-- **Control theory** — sensor, controller, actuator, plant; gain, phase, stability. See [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) and [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md).
+- **Control theory** — sensor, controller, actuator, plant; gain, phase, stability. See [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) and [Servomechanism](/view.html?p=notes/technica/cybernetic/servomechanism.md).
 - **System dynamics** — stocks and flows with delays; the idiom for policy resistance and overshoot.
 - **Agent-based modelling** — agents responding to local signals; the idiom for heterogeneity and emergence.
 
-The structural companion to this note is [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md): the circuit, its gain and delay, and the way an incentive system runs the loop through a measure that the agent can game.
+The structural companion to this note is [Feedback Loop](/view.html?p=notes/technica/cybernetic/feedback-loop.md): the circuit, its gain and delay, and the way an incentive system runs the loop through a measure that the agent can game.
 
 ## References
 
@@ -65,5 +65,5 @@ The structural companion to this note is [Feedback Loop](/view.html?p=notes/epis
 - Cinquin, O., & Demongeot, J. (2002). Positive and negative feedback: Striking a balance between necessary antagonists. *Journal of Theoretical Biology*, 216(2), 229–241.
 - Mitrophanov, A. Y., & Groisman, E. A. (2008). Positive feedback in cellular control systems. *BioEssays*, 30(6), 542–555.
 - Sterman, J. D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. Irwin/McGraw-Hill.
-- [Feedback Loop](/view.html?p=notes/epistemica/adaptative/feedback-loop.md) — the structure this note gives a vocabulary to
+- [Feedback Loop](/view.html?p=notes/technica/cybernetic/feedback-loop.md) — the structure this note gives a vocabulary to
 - [Incentive](/view.html?p=notes/epistemica/mechanism/incentive.md) — the action → feedback pair in an organisation

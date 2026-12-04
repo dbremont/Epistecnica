@@ -63,7 +63,7 @@ tags: [course, computation, systems, decision-making, reinforcement-learning]
 
 - **The algorithmic side of the delegation loop.** [The Cybernetic World](/view.html?p=notes/social/cybernetic/readme.md) frames control as a loop that is set, measured, acted on and answered for; this course is how a large loop is actually solved — value iteration, policy iteration, approximation and policy search.
 - **The cybernetic unit.** [Cybernetic Interaction Unit](/view.html?p=notes/social/actor/cybernetic-interaction-unit.md) is the actor reading; the MDP is its decision kernel.
-- **Systems and viability.** [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) and the [Viable System Model](/view.html?p=notes/epistemica/adaptative/viable-system-model-vsm.md) supply the cybernetic vocabulary; this course supplies the computational methods for systems too large to solve exactly.
+- **Systems and viability.** [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) and the [Viable System Model](/view.html?p=notes/technica/cybernetic/viable-system-model-vsm.md) supply the cybernetic vocabulary; this course supplies the computational methods for systems too large to solve exactly.
 - **Reinforcement learning in the corpus.** The stochastic-approximation, TD and policy-search blocks are the theoretical base for the corpus's reinforcement-learning and adaptive-systems notes.
 
 ## References

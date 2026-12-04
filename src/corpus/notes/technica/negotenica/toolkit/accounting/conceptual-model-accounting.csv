@@ -1,0 +1,47 @@
+name,order,tags
+Integration,11,Tool
+Libro Mayor,11,Tool
+Amortization,12,Tool
+Audit Trails,12,Tool
+Consolidation,13,Principle
+Data Security,13,Tool
+Mobile Access,13,Tool
+Entity Concept,14,Principle
+General Ledger,14,Tool
+Tax Accounting,14,"Compliance-based Accounting, Formalism"
+Tax Compliance,14,Tool
+Cost Accounting,15,"Formalism, Managerial Accounting"
+Fund Accounting,15,"Formalism, Non-profit Accounting"
+Income Tracking,15,Tool
+Accounts Payable,16,Tool
+Expense Tracking,16,Tool
+Chart of Accounts,17,Tool
+Accrual Accounting,18,"Formalism, Time-based Accounting"
+Expense Management,18,Tool
+Matching Principle,18,Principle
+Payroll Processing,18,Tool
+Accounts Receivable,19,Tool
+Bank Reconciliation,19,Tool
+Financial Reporting,19,Tool
+Forensic Accounting,19,"Formalism, Investigative Accounting"
+Substance Over Form,19,Principle
+Inflation Accounting,20,"Adjustment-based Accounting, Formalism"
+Neutrality Principle,20,Principle
+Consistency Principle,21,Principle
+Going Concern Concept,21,Principle
+History of Accounting,21,
+Materiality Principle,21,Principle
+Objectivity Principle,21,Principle
+Conservatism Principle,22,Principle
+Multi-Currency Support,22,Tool
+Comparative Information,23,Principle
+Double Entry Accounting,23,"Formalism, Transaction-based Accounting"
+Multiperiod Accounting,23,Tool
+Single Entry Accounting,23,"Cash-based Accounting, Formalism"
+Full Disclosure Principle,25,Principle
+Responsibility Accounting,25,"Formalism, Managerial Accounting"
+Understandability Principle,27,Principle
+Activity-Based Costing (ABC),28,"Formalism, Managerial Accounting"
+Revenue Recognition Principle,29,Principle
+Cost Principle (Historical Cost),32,Principle
+Principio de devengo / Accrual principle,40,Principle

@@ -58,6 +58,8 @@ Notions:
 - Uncertainty
 - Radical Uncertainty
 - Elasticity
+- Depresentation (or Time-Value of Things) - Amortization
+- An asset provides economic benefits over multiple periods, and its acquisition cost should be allocated across those periods.
 
 ## The General Theory
 
@@ -194,6 +196,33 @@ Types of expectations of a producer or investor:
 ## The Propensity to Consume
 
 ### The Propensity to Consume I: The Objective Factors
+
+> (Remembering the Original Goal): What determines the volumne of employment of resources?
+
+> Aggregated Demand Function - related the level of employment with the "proceeds" which that level of employment is going to generate.
+
+> Consumption <-> Employment
+
+> Consumption <-> Wage  Units 
+
+> x Propensity to Consume.
+
+Factors that change the propensitity:
+
+1. A change on the wage unit.
+2. A change in the difference between income and net income.
+3. Windfall changes in the capital-values not allowed for in calculating net income.
+4. Changes in the rate of time-discouting in the ratio of exchange between present goods and future goods.
+5. Changes iin fiscal policy.
+6. Changes in expectations of the relation betwen the present and the future level of income.
+
+> dC / dY ; where C designates Consumption and Y signifies Income.
+
+> Employment is a function of expected consumption and exptectted invesment.
+
+> Consumption is actually the end of all economic activity.
+
+> How to reason about public investment?
 
 ### The Propensity to Consume II: The Subjective Factors
 
@@ -420,6 +449,5 @@ Types of expectations of a producer or investor:
 - de Soyres, Gaillard & Young (2023) - What Is Measured in National Accounts?
 - Mügge & Linsi (2021) - The National Accounting Paradox: How Statistical Norms Corrode International Economic Data
 - Aghion, P., Bergeaud, A., Boppart, T., Klenow, P. J., & Li, H. (2019). Missing growth from creative destruction. American Economic Review, 109(8), 2795–2822.
+- ( The National Income - by Colin Clark )  https://archive.org/details/bwb_KT-596-417
 - https://www.jstor.org/stable/2548607  (The Maintenance of Capital)
-- ...
-

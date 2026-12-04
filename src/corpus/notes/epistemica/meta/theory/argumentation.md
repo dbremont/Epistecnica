@@ -108,6 +108,10 @@ Argumentation Techniques:
 > [**Dialectic**](https://en.wikipedia.org/wiki/Dialectic) is a method of dialogue or reasoning that seeks to uncover truth through the exchange of logical arguments, often involving the opposition of different viewpoints to arrive at a synthesis.
 > 
 
+## Technical Models
+
+> The technical-side reading — the formal frameworks, the argumentation schemes and the dialogue structures — is on the [Argumentation](/view.html?p=notes/technica/argumentation/readme.md) shelf.
+
 ## References
 
 - Thinking

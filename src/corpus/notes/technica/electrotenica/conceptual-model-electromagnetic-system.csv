@@ -1,0 +1,40 @@
+name,order,tags
+ESP32,5,ee
+LiDAR,5,"ee, remote-sensing, sensing"
+Radar,5,"remote-sensing, sensing"
+Laser,5,
+Camera,6,
+Verilog,7,ee
+Inductor,8,
+Verilator,9,ee
+Schematic,9,
+Capacitor,9,
+Telescope,9,
+Clock rate,10,
+Transistor,10,"ee, semiconductor"
+Microprocessor,14,ee
+Digital Design,14,
+Remote Sensing,14,"remote-sensing, sensing"
+MEMS Oscillator,15,"ee, electronic-circuit"
+Logic Synthesis,15,ee
+Microcontroller,15,ee
+Digital Circuit,15,"ee, electronic-circuit"
+Photolithography,16,ee
+Electronic Circuit,18,"ee, electronic-circuit"
+Electronic Components,21,"ee, electronic-circuit"
+System on a Chip (SoC),22,
+Integrated Circuit (IC),23,ee
+Electronic Visual Display,25,"ee, electronic-circuit"
+Printed Circuit Board (PCB),27,"ee, electronic-circuit"
+Inter-Integrated Circuit (I2C),30,"ee, electronic-circuit"
+Electronic Design Automation (EDA),34,"ee, electronic-circuit"
+General-purpose input/output (GPIO),35,
+Hardware Description Language (HDL),35,"ee, electronic-circuit"
+Field-programmable Gate Array (FPGA),36,ee
+Micro-Electro-Mechanical Systems (MEMS),39,"ee, electronic-circuit"
+Complementary Metal–oxide–semiconductor (CMOS),41,"ee, semiconductor"
+Analog-to-digital Converter (A-to-D) (A/D),42,
+VHSIC Hardware Description Language (VHDL),42,ee
+Application-specific Integrated Circuit (ASIC),46,"ee, electronic-circuit"
+Metal–oxide–semiconductor Field-effect Transistor (MOSFET),58,"ee, semiconductor"
+Ammeter,,"instrument, electrical-measurement"

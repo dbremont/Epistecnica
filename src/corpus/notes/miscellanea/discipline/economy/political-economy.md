@@ -114,7 +114,7 @@ QA:
 | **Elinor Ostrom**         | Polycentric governance and commons management                                | *Governing the Commons* (1990)                                                    |
 | **Amartya Sen**           | Capability approach; ethics and freedom in development                       | *Development as Freedom* (1999)                                                   |
 | **Antonio Gramsci**       | Cultural hegemony and ideological control in capitalist societies            | *Prison Notebooks* (1929–1935)                                                    |
-| **Albert O. Hirschman**   | Development strategy, unbalanced growth, voice/exit/loyalty                  | *Exit, Voice, and Loyalty* (1970)                                                 |
+| **Albert O. Hirschman**   | Development strategy, unbalanced growth, voice/exit/loyalty                  | [*The Strategy of Economic Development*](/view.html?p=documents/books/hirschman-1958-strategy-economic-development-yale.md) (1958); [*Exit, Voice, and Loyalty*](/view.html?p=notes/social/dynamic/behavior/exit-voice-loyalty.md) (1970) |
 | **Samuel Bowles**         | Inequality, endogenous preferences, institutional evolution                  | *The Moral Economy* (2016)                                                        |
 | **Thomas Piketty**        | Empirical analysis of inequality and capital accumulation                    | *Capital in the Twenty-First Century* (2013)                                      |
 

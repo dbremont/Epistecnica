@@ -26,13 +26,13 @@ tags: [document, paper, machine-learning, llm, systems]
 | Against text communication | +3.1 to +5.4% |
 | Latency | ~2.5x faster on average |
 
-> The conceptual content is that **text is a low-bandwidth, high-latency serialisation of a richer state**, and that the serialisation is where the multi-agent system loses what it was supposed to combine. The corpus's [LLM system modelling](/view.html?p=notes/epistemica/adaptative/theory/llm-system-modelling.md) note treats the model as a component in a pipeline; this paper says the *link* between components, not the components, is where the capability is being thrown away. Read against the [Model Context Protocol](/view.html?p=notes/epistemica/adaptative/application/model-context-protocol-mcp.md), it is the strongest counter-position to the protocol view: MCP standardises a text-shaped interface, C2C argues the interface should be latent.
+> The conceptual content is that **text is a low-bandwidth, high-latency serialisation of a richer state**, and that the serialisation is where the multi-agent system loses what it was supposed to combine. The corpus's [LLM system modelling](/view.html?p=notes/technica/cybernetic/theory/llm-system-modelling.md) note treats the model as a component in a pipeline; this paper says the *link* between components, not the components, is where the capability is being thrown away. Read against the [Model Context Protocol](/view.html?p=notes/technica/cybernetic/application/model-context-protocol-mcp.md), it is the strongest counter-position to the protocol view: MCP standardises a text-shaped interface, C2C argues the interface should be latent.
 
 > The caveat matters and is structural: the projection is **learned per model pair**, so this is a point-to-point channel, not a protocol. Every new pair of models needs its own projection trained, and the transfer presumes access to the source model's cache — which rules it out for closed-weight APIs. It is a demonstration that the latent channel carries more, not yet a standard that anyone can implement between arbitrary models.
 
 ## References
 
 - [Cache-to-Cache — arXiv](https://arxiv.org/abs/2510.03215)
-- [LLM System Modelling](/view.html?p=notes/epistemica/adaptative/theory/llm-system-modelling.md) — the pipeline the interface belongs to
-- [Model Context Protocol](/view.html?p=notes/epistemica/adaptative/application/model-context-protocol-mcp.md) — the text-shaped interface this argues against
-- [Knowledge Distillation](/view.html?p=notes/epistemica/adaptative/synthesis/knowledge-distillation.md) — the other way to move capability between models
+- [LLM System Modelling](/view.html?p=notes/technica/cybernetic/theory/llm-system-modelling.md) — the pipeline the interface belongs to
+- [Model Context Protocol](/view.html?p=notes/technica/cybernetic/application/model-context-protocol-mcp.md) — the text-shaped interface this argues against
+- [Knowledge Distillation](/view.html?p=notes/technica/cybernetic/synthesis/knowledge-distillation.md) — the other way to move capability between models

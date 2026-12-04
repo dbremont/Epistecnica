@@ -40,7 +40,7 @@ Conceptual Model: Enterprise System
 
 ## References
 
-- [Accounting](https://app.notion.com/p/Accounting-179c0f5171ec8143b0d1eacbcd07683b?pvs=21)
+- [Accounting](/view.html?p=notes/technica/negotenica/toolkit/accounting/readme.md)
 - [AB Testing](/view.html?p=notes/technica/computation/system/interface/ui/ab-testing.md)
 - [Data Migration](/view.html?p=notes/technica/computation/data-system/data-migration.md)
 - [Communication](https://app.notion.com/p/Communication-17ac0f5171ec814c8e88c315604782b7?pvs=21)

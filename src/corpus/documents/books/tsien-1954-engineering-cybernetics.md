@@ -22,4 +22,4 @@ tags: [document, book, cybernetics, control-theory, engineering]
 
 - Full view (public domain): https://babel.hathitrust.org/cgi/pt?id=uc1.b3734950
 - Author: [Qian Xuesen](/view.html?p=notes/social/actor/private/persona/qian-xuesen.md)
-- Related: [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md)
+- Related: [Control System](/view.html?p=notes/technica/cybernetic/control-system.md)

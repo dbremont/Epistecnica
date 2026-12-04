@@ -251,7 +251,7 @@ There are several kinds of mental representations beyond concepts, including:
 - Tenenbaum, J. “Rules and Similarity in Concept Learning.” In Advances in Neural Information Processing Systems 12. Edited by S. Solla, T. Leen, and K. Muller. Cambridge, MA: MIT Press, 2000, pp. 59-65. ISBN: 0262194503.
 - Sloman, S., and Ahn, W. K. (1998). “Feature Centrality and Conceptual Coherence.” Cognitive Science 22, 189-228.
 - Mahon BZ, Hickok G. Arguments about the nature of concepts: Symbols, embodiment, and beyond. Psychon Bull Rev. 2016 Aug;23(4):941-58. doi: 10.3758/s13423-016-1045-2. PMID: 27282991; PMCID: PMC4975657.
-- [Survey](https://app.notion.com/p/Survey-1e8c0f5171ec80eeb951f0ce7b53fd81?pvs=21)
+- [Survey](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/survey.md)
 - [‣](https://app.notion.com/p/16d598edb79080f59f34fd41ca927a56?pvs=21)
 - https://en.wikipedia.org/wiki/Vagueness
 - https://en.wikipedia.org/wiki/Ambiguity

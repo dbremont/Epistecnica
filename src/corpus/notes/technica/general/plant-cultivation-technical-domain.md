@@ -125,7 +125,7 @@ Lineage: seed gathering and shifting cultivation → vegetative propagation and 
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Field Operations And Mechanization Set → `Technical Mechanism` → Controlled Traffic Farming | Fixed wheel lanes and passes preserving soil structure across seasons. |
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Field Operations And Mechanization Set → `Technical Feedback` | Grouping: the measurements the next season's plan reads. |
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Field Operations And Mechanization Set → `Technical Feedback` → Yield Map | Georeferenced harvest mass registered per pass. |
-| `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Field Operations And Mechanization Set → `Technical Feedback` → Canopy Imagery Pass | Aerial or satellite reading of cover and vigour ([Remote Sensing](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/remote-sensing.md)). |
+| `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Field Operations And Mechanization Set → `Technical Feedback` → Canopy Imagery Pass | Aerial or satellite reading of cover and vigour ([Remote Sensing](/view.html?p=notes/technica/electrotenica/remote-sensing.md)). |
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Cultivation Standards And Governance Set | The admissible rules a lot must satisfy to be traded, planted, or certified. |
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Cultivation Standards And Governance Set → `Technical Standard` | Grouping: the normative specifications the crop and the practice must meet. |
 | `Technical Domain` → Plant Cultivation Technical Domain → `Technical Element Set` → Cultivation Standards And Governance Set → `Technical Standard` → Seed Certification Standard | Generation, isolation, and purity rules a seed lot is graded against. |
@@ -144,6 +144,6 @@ Lineage: seed gathering and shifting cultivation → vegetative propagation and 
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) (counterpart note: the inquiry this ensemble acts on)
 - Agriculture Production (the sector-of-industries container this set is a member of; note removed, sector view lives in the social and production spaces)
 - Food Value Chain (what the harvest becomes after cultivation ends; note removed, post-harvest side)
-- [Remote Sensing](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/remote-sensing.md) (the canopy and stand readings the field set consumes)
+- [Remote Sensing](/view.html?p=notes/technica/electrotenica/remote-sensing.md) (the canopy and stand readings the field set consumes)
 - [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) (sibling domain ensemble: engineering living substrates)
 - [Boote et al. (2013)](/view.html?p=documents/papers/boote-2013-putting-mechanisms-crop-production-models-plant-cell-environment.md) (the process crop model that integrates the management variables this set runs)

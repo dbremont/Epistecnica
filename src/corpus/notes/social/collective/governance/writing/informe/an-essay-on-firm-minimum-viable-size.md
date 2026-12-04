@@ -12,7 +12,7 @@ The standard measure of firm scale is a number: employees, revenue, assets, outp
 
 That point is a threshold. Below it, the firm's returns to effort and support are flat or negative: additional working capital buys another quarter, not a trajectory; additional training raises capability without changing the market position; additional credit lowers the probability of collapse without raising the probability of viability. Above it, the firm becomes self-sustaining: it finances its own reproduction, absorbs shocks, and can grow without a subsidy. The behaviour is the familiar critical-mass curve — a region where the intervention does not accumulate into a self-sustaining state, and a region where it does.
 
-The concept nearest to this in the corpus is the [Threshold](/view.html?p=notes/epistemica/meta/guidance/threshold.md) note's account of critical mass: the minimum adoption or participation required for a phenomenon to become self-sustaining. The firm is one such phenomenon. The nearest economic concept is **minimum efficient scale** (MES) — the lowest output at which average cost is minimised, catalogued in the [Firm](/view.html?p=notes/technica/business/firm.md) note's operational metrics. MES is one axis of the threshold, the cost axis. It is not the whole of it, and the gap between MES and minimum viable size is where most SME policy goes wrong.
+The concept nearest to this in the corpus is the [Threshold](/view.html?p=notes/epistemica/meta/guidance/threshold.md) note's account of critical mass: the minimum adoption or participation required for a phenomenon to become self-sustaining. The firm is one such phenomenon. The nearest economic concept is **minimum efficient scale** (MES) — the lowest output at which average cost is minimised, catalogued in the [Firm](/view.html?p=notes/technica/negotenica/firm.md) note's operational metrics. MES is one axis of the threshold, the cost axis. It is not the whole of it, and the gap between MES and minimum viable size is where most SME policy goes wrong.
 
 ## What the minimum consists of
 
@@ -123,7 +123,7 @@ The firm-size failure is a diagnostic cluster in the [Atlas of Collective Action
 
 - [Threshold](/view.html?p=notes/epistemica/meta/guidance/threshold.md) — critical mass and the threshold reading
 - [Collective Action](/view.html?p=notes/social/collective/governance/collective-action.md) — the action kind and its coordination problem
-- [Firm](/view.html?p=notes/technica/business/firm.md) — the firm metrics, including minimum efficient scale
+- [Firm](/view.html?p=notes/technica/negotenica/firm.md) — the firm metrics, including minimum efficient scale
 - [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — critical mass at the cluster level
 - [The Collective Action Problem](/view.html?p=notes/social/collective/governance/collective-action-problem.md) — the coordination failure
 - [A Defense of Industrial Policy](/view.html?p=notes/social/collective/governance/writing/informe/a-defense-of-industrial-policy.md) — the industrial-policy frame

@@ -89,4 +89,4 @@ tags: [note, production]
 ## References
 
 - https://en.wikipedia.org/wiki/Manufacturing
-- [**Quantitative Management**](https://www.notion.so/Quantitative-Management-1b9c0f5171ec8030a5f7cae2111dc5cf?pvs=21)
+- [**Quantitative Management**](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/readme.md)

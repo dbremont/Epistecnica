@@ -1,0 +1,16 @@
+name,order,tags
+Survey,6,
+Pricing,7,
+Logistics,9,
+Scheduling,10,Problem Domain
+Game Theory,11,
+Six Sigma (6σ),14,QA
+Sales Modelling,15,
+Demand Modelling,16,
+Inventory Management,20,
+Lean Six Sigma (L6σ),20,QA
+Quality Control (QA),20,QA
+Root Cause Analysis (RCA),25,
+Total Quality Control (TQC),27,QA
+Total Quality Management (TQM),30,QA
+Statistical Process Control (SPC),33,QA

@@ -217,7 +217,7 @@ tags: [document]
 - The Small Giant:  Sweden Enters the Indutrial Era - Gustavson
 - Studies in the economic policy of frederick the great - henderson
 - Britain and Industrial Europe - 1750/1870 - Henderson
-- The Strategy of Economic Development  - Hirchman
+- [The Strategy of Economic Development](/view.html?p=documents/books/hirschman-1958-strategy-economic-development-yale.md) — Hirschman
 - Public Management and Administration - Hughes
 - MITI and the Japanese Miracle  - Jhonson
 - Henry Charles Carey - A Study in American Economic Thought - Kaplan
