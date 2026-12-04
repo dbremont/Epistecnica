@@ -167268,5 +167268,75 @@
     "commit": "c4bc5ef144bd094727f015fb10e1815b08da555b"
    }
   ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/organomineral-fertilization.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Add the organomineral fertilization practice note: the combined organic-mineral input, its composition, production, agronomic rationale, limits and conceptual evaluation."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link ITAGRA.CT and its GO BIOCHAR4SOIL project as a current biochar field-validation case."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/agrotecnica.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the organomineral fertilization input to the agrotecnica input table."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/chemical/fertilizer.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link the organic input row to the organomineral fertilization practice note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/agrotecnica/soil-health.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/chemical/biofertiliser.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the organomineral fertilization note to See also, distinguishing the combined product from a living inoculant."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/research/esp/itagra-ct.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Add the ITAGRA.CT research-actor note: the Palencia private non-profit agricultural technology centre, its mandate, membership, research lines, services, projects, timeline and critical reading."
+   }
+  ]
  }
 ]

@@ -50,7 +50,7 @@ Field tests — slake and dispersion tests, infiltration rings, penetrometers, s
 
 The practices that move soil health are the ones that add organic matter and reduce disturbance:
 
-- **Organic amendments** — manure, compost, crop residues — feed the biological community and build aggregate stability.
+- **Organic amendments** — manure, compost, crop residues — feed the biological community and build aggregate stability; see [Organomineral Fertilization](/view.html?p=notes/technica/general/agrotecnica/organomineral-fertilization.md) for the combined organic-mineral input.
 - **Cover crops and living mulch** — keep the soil covered between cash crops, capture residual nutrients and add root-derived carbon; see [Functional Vegetation](/view.html?p=notes/technica/general/agrotecnica/functional-vegetation.md).
 - **Reduced or no tillage** — preserves structure and fungal networks, at the cost of more reliance on herbicides or mechanical weed control.
 - **Rotation** — breaks pest and disease cycles and diversifies the residue and root inputs; see [Crop Rotation](/view.html?p=notes/technica/general/agrotecnica/crop-rotation.md).

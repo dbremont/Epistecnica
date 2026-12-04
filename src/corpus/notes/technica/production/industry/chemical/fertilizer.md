@@ -64,6 +64,8 @@ The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/pr
 | **Micronutrients** | Iron, manganese, zinc, copper, boron, molybdenum | Enzyme cofactors and trace functions | Chelates and salts |
 | **Organic** | Manure, compost, digestate, bone meal | Slow nutrient release and soil organic matter | Agricultural and municipal by-products |
 
+> The **Organic** row is also the input side of [Organomineral Fertilization](/view.html?p=notes/technica/general/agrotecnica/organomineral-fertilization.md): the organic matrix is co-formulated with mineral nutrients rather than sold only as a separate amendment.
+
 ## Production Routes
 
 | Product | Route | Key input | Note |

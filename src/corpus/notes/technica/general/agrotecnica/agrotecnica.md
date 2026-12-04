@@ -58,6 +58,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | Input | What it supplies | Note |
 | --- | --- | --- |
 | **Nitrogen, phosphorus, potassium** | The macronutrients that limit yield most often | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) |
+| **Organomineral fertilizer** | Organic matter and mineral nutrients in one formulated input | [Organomineral Fertilization](/view.html?p=notes/technica/general/agrotecnica/organomineral-fertilization.md) |
 | **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
 | **Seed and propagules** | The genetic potential and the starting health of the crop | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) · [Graminor](/view.html?p=notes/social/actor/private/firm/graminor.md) |
 | **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
@@ -109,8 +110,9 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 | **CREA** | Italy | Public research council | Crops, livestock, food and agricultural economics | [CREA](/view.html?p=notes/social/collective/governance/actor/instance/research/ita/consiglio-per-la-ricerca-in-agricoltura-e-l-analisi-dell-economia-agraria-crea.md) |
 | **Teagasc** | Ireland | Development authority | Research, advisory and education for the agri-food sector | [Teagasc](/view.html?p=notes/social/collective/governance/actor/instance/research/irl/teagasc.md) |
 | **NIBIO** | Norway | National research institute | Agricultural and environmental research, soil and land resources | [NIBIO](/view.html?p=notes/social/collective/governance/actor/instance/research/nor/nibio.md) |
+| **ITAGRA.CT** | Spain (Castilla y León) | Private non-profit technology centre | Applied agri-food R&D, biochar and soil health, SME innovation services | [ITAGRA.CT](/view.html?p=notes/social/actor/private/research/esp/itagra-ct.md) |
 
-> The list is a map of how different countries solved the same problem. The **corporation** model (Embrapa) builds a national capability with a strong transfer arm; the **department** model (AAFC) keeps research inside the ministry; the **agency** model (CSIRO) puts agriculture inside a broader science agency; the **levy** model (GRDC) makes growers pay for the research they use; and the **umbrella** model (Bioeconomy Science Institute) joins institutes that keep their own identities.
+> The list is a map of how different countries solved the same problem. The **corporation** model (Embrapa) builds a national capability with a strong transfer arm; the **department** model (AAFC) keeps research inside the ministry; the **agency** model (CSIRO) puts agriculture inside a broader science agency; the **levy** model (GRDC) makes growers pay for the research they use; the **umbrella** model (Bioeconomy Science Institute) joins institutes that keep their own identities; and the **technology-centre** model (ITAGRA.CT) is a private non-profit association that sells applied research and technical services to its members and the wider sector.
 
 ## Training Organisations
 
