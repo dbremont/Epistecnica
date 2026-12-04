@@ -29046,7 +29046,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Remote Sensing link to technica/electrotenica/."
+    "summary": "Retarget the Remote Sensing link to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -56864,7 +56866,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Radar link to technica/electrotenica/."
+    "summary": "Retarget the Radar link to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -66015,7 +66019,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the MEMS Oscillator link to technica/electrotenica/."
+    "summary": "Retarget the MEMS Oscillator link to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -152798,7 +152804,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from technica/general/fisicatecnica/electromagnetic/ammeter.md: consolidate the electronic shelf under Electrotenica."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/ammeter.md: consolidate the electronic shelf under Electrotenica.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    },
    {
     "date": "2026-12-04",
@@ -152808,7 +152815,8 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Electronic Circuit link to the moved shelf path."
+    "summary": "Retarget the Electronic Circuit link to the moved shelf path.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -152839,12 +152847,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from technica/general/fisicatecnica/electromagnetic/telescope.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/telescope.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -156615,7 +156619,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Radar links to technica/electrotenica/."
+    "summary": "Retarget the Radar links to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -156986,7 +156992,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Radar link to technica/electrotenica/."
+    "summary": "Retarget the Radar link to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -165673,7 +165681,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the Remote Sensing links to technica/electrotenica/."
+    "summary": "Retarget the Remote Sensing links to technica/electrotenica/.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
+    "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
    }
   ]
  },
@@ -168616,7 +168626,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the Electrotenica shelf master: scope, component set, conceptual model and related shelves."
+    "summary": "Create the Electrotenica shelf master: scope, component set, conceptual model and related shelves.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168632,12 +168643,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/analog-to-digital-converter.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/analog-to-digital-converter.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168653,12 +168660,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/asic.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/asic.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168674,12 +168677,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/camera.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/camera.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168695,12 +168694,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/capacitor.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/capacitor.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168716,12 +168711,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/electronic-circuit.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/circuit/electronic-circuit.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168737,12 +168728,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/i2c.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/circuit/i2c.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168758,12 +168745,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/ic.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/circuit/ic.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168779,12 +168762,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/readme.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/circuit/readme.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168800,12 +168779,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/clock-rate.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/clock-rate.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168821,12 +168796,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/cmos.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/cmos.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168842,12 +168813,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/components.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/components.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168863,12 +168830,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/digital.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/design/digital.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168884,12 +168847,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/electronic-design-automation.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/design/electronic-design-automation.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168905,12 +168864,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/pcb.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/design/pcb.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168926,12 +168881,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/soc.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/design/soc.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168947,12 +168898,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/electronic-visual-display.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/electronic-visual-display.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168968,12 +168915,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/esp32.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/esp32.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -168989,12 +168932,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/fpga.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/fpga.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169010,12 +168949,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/gpio.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/gpio.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169031,12 +168966,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/hdl.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/hdl.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169052,12 +168983,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/inductor.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/inductor.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169073,12 +169000,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/laser.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/laser.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169094,12 +169017,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/lidar.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/lidar.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169115,12 +169034,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/logic-synthesis.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/logic-synthesis.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169136,12 +169051,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mems-oscillator.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/mems-oscillator.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169157,12 +169068,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mems.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/mems.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169178,12 +169085,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/microcontroller.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/microcontroller.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169199,12 +169102,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/microprocessor.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/microprocessor.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169220,12 +169119,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mosfet.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/mosfet.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169241,12 +169136,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/photolithography.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/photolithography.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169262,12 +169153,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/radar.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/radar.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169283,12 +169170,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/readme.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/readme.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169304,12 +169187,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/remote-sensing.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/remote-sensing.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169325,12 +169204,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/schematic.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/schematic.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169346,12 +169221,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/transistor.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/transistor.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169367,12 +169238,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/verilator.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/verilator.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169388,12 +169255,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/verilog.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/verilog.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  },
@@ -169409,12 +169272,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from production/technique/fisicatecnica/electromagnetic/vhdl.md: consolidate the electronic shelf under Electrotenica."
-   },
-   {
-    "date": "2026-12-04",
-    "kind": "edit",
-    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/vhdl.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
+    "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
  }
