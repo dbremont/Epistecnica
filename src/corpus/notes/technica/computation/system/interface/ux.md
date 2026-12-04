@@ -787,7 +787,7 @@ How can a system’s design align with human capabilities, needs, motivations, a
 - https://www.userinterviews.com/ux-research-field-guide
 - https://www.userinterviews.com/ux-research-field-guide-chapter/surveys
 - https://www.nngroup.com/articles/surveys-design-cycle/
-- [Survey](https://app.notion.com/p/Survey-1e8c0f5171ec80eeb951f0ce7b53fd81?pvs=21)
+- [Survey](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/survey.md)
 - https://github.com/openreplay/openreplay/
 - https://uxmastery.com/
 - https://www.interaction-design.org/

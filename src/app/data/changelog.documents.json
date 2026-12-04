@@ -36913,6 +36913,11 @@
   "file_path": "papers/halperin-2026-three-matrices-observable-matrix-dynamics-portfolio-optimization-arxiv.md",
   "logs": [
    {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica."
+   },
+   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm toolkit moved to technica/business/toolkit."

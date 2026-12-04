@@ -41,6 +41,10 @@ tags: [note, production]
 - What would it mean for logistics to be a high-technical-density sector rather than a low-margin service layer?
 - Meta Questions: Are these questions complete? Are they well-formulated? What additional questions should be asked?
 
+## Quantitative Methods
+
+> The analytical methods the logistics practice uses are on the [Quantitative Management](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/readme.md) shelf: [Demand Modelling](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/demand-modelling.md) for the demand the chain serves, [Scheduling](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/scheduling.md) for the allocation of resources over time, and [Inventory](/view.html?p=notes/technica/negotenica/toolkit/inventory/readme.md) for the stock models.
+
 ## Shelf Notes
 
 - [Logistics Hub](/view.html?p=notes/technica/production/industry/logistic/logistics-hub.md) — the node where freight is consolidated, stored and transshipped.

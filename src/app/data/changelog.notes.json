@@ -18394,6 +18394,11 @@
   "file_path": "epistemica/observational/decision/risk.md",
   "logs": [
    {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Insurance link to negotenica."
+   },
+   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Insurance link after the firm toolkit moved to technica/business/toolkit."
@@ -23745,6 +23750,11 @@
  {
   "file_path": "epistemica/singular/game.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Merge the imported Game Theory material into the note: formulation, von Neumann's formal-language reading, related links and references."
+   },
    {
     "date": "2026-11-06",
     "kind": "refactor",
@@ -107255,8 +107265,13 @@
   ]
  },
  {
-  "file_path": "technica/business/consumption/readme.md",
+  "file_path": "technica/negotenica/consumption/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107266,8 +107281,13 @@
   ]
  },
  {
-  "file_path": "technica/business/firm-ecosystem.md",
+  "file_path": "technica/negotenica/firm-ecosystem.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107282,8 +107302,18 @@
   ]
  },
  {
-  "file_path": "technica/business/firm-template.md",
+  "file_path": "technica/negotenica/firm-template.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link the operation structure to the new Firm Operation note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107309,8 +107339,18 @@
   ]
  },
  {
-  "file_path": "technica/business/firm.md",
+  "file_path": "technica/negotenica/firm.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link the VSM section to the new Firm Operation note and retarget the stale Notion references to the local Cybernetics note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107320,8 +107360,18 @@
   ]
  },
  {
-  "file_path": "technica/business/readme.md",
+  "file_path": "technica/negotenica/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retitle the shelf master as Negotenica and list the firm-operation, marketing, accounting and quantitative-management shelves."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "edit",
@@ -107336,8 +107386,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/branding/readme.md",
+  "file_path": "technica/negotenica/toolkit/branding/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107347,8 +107407,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/comercialization/commercialization.md",
+  "file_path": "technica/negotenica/toolkit/comercialization/commercialization.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107358,8 +107423,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/comercialization/e-commerce.md",
+  "file_path": "technica/negotenica/toolkit/comercialization/e-commerce.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107369,8 +107444,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/comercialization/invoicing.md",
+  "file_path": "technica/negotenica/toolkit/comercialization/invoicing.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107380,8 +107465,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/comercialization/readme.md",
+  "file_path": "technica/negotenica/toolkit/comercialization/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107391,8 +107481,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/customer/readme.md",
+  "file_path": "technica/negotenica/toolkit/customer/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107402,8 +107497,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/design/readme.md",
+  "file_path": "technica/negotenica/toolkit/design/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107413,8 +107513,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/finance/readme.md",
+  "file_path": "technica/negotenica/toolkit/finance/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107429,8 +107534,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/governance/business-mail.md",
+  "file_path": "technica/negotenica/toolkit/governance/business-mail.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107440,8 +107550,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/governance/enterprise-information-flow-models.md",
+  "file_path": "technica/negotenica/toolkit/governance/enterprise-information-flow-models.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the governance links to negotenica and strip the Notion metadata line."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107451,8 +107571,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/governance/leadership.md",
+  "file_path": "technica/negotenica/toolkit/governance/leadership.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107462,8 +107587,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/governance/mail-strategies.md",
+  "file_path": "technica/negotenica/toolkit/governance/mail-strategies.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107473,8 +107603,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/governance/meetings-models.md",
+  "file_path": "technica/negotenica/toolkit/governance/meetings-models.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107484,8 +107619,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/internationalization/export-finance.md",
+  "file_path": "technica/negotenica/toolkit/internationalization/export-finance.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107495,8 +107635,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/internationalization/export-insurance.md",
+  "file_path": "technica/negotenica/toolkit/internationalization/export-insurance.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107506,8 +107651,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/internationalization/exporting.md",
+  "file_path": "technica/negotenica/toolkit/internationalization/exporting.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107517,8 +107672,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/internationalization/readme.md",
+  "file_path": "technica/negotenica/toolkit/internationalization/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107528,8 +107688,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/internationalization/trade-insurance.md",
+  "file_path": "technica/negotenica/toolkit/internationalization/trade-insurance.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107539,8 +107704,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/inventory/readme.md",
+  "file_path": "technica/negotenica/toolkit/inventory/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link inventory to the demand-modelling and scheduling notes."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107550,8 +107725,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/investment/readme.md",
+  "file_path": "technica/negotenica/toolkit/investment/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the finance link to negotenica and drop the stale Notion metadata."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107567,213 +107752,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/mangement/accounting.md",
+  "file_path": "technica/negotenica/toolkit/mangement/accounting.md",
   "logs": [
    {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/mangement/corporate-governance.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/mangement/corporate-strategy.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/mangement/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/mangement/vsm.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/marketing/advertising.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/marketing/market-development.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/marketing/market-reseach.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/marketing/market.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/marketing/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/modelling/evaluation.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/modelling/margin.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/modelling/roi.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/operation/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/pricing/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/product/minimum-viable-product.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/product/product-differentiation.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/product/product-lifecycle.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "move",
-    "summary": "Flatten the firm toolkit into the business root.",
-    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link the management-accounting note to the new Accounting shelf and distinguish it from financial accounting."
    },
    {
-    "date": "2026-11-29",
-    "kind": "delete",
-    "summary": "Remove the 11-line stub with placeholder content and a firm tag; the real Product Lifecycle note lives in technica/production/industry/.",
-    "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
-    "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
-   }
-  ]
- },
- {
-  "file_path": "technica/business/toolkit/product/product-strategy.md",
-  "logs": [
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107783,8 +107773,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/product/readme.md",
+  "file_path": "technica/negotenica/toolkit/mangement/corporate-governance.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107794,8 +107794,350 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/readme.md",
+  "file_path": "technica/negotenica/toolkit/mangement/corporate-strategy.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/mangement/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Drop the stale Notion System link from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/mangement/vsm.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/advertising.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Expand advertising into a note on forms, measurement and its place in the marketing practice."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/market-development.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Expand market development into the Ansoff cell with strategies and requirements."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/market-reseach.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Add the research-method inventory and the market-research models table."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/market.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Replace the duplicated market-situation tables with a concise section that links the practice note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Rewrite the branch index: keep the definition, link the practice and technique-space notes, and move the research methods to the market-research note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/modelling/evaluation.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/modelling/margin.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/modelling/roi.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Replace the empty Notion stub with a definition of ROI."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/operation/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link the operation practice to the new Firm Operation note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/pricing/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link pricing to the demand-modelling note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/product/minimum-viable-product.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/product/product-differentiation.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/product/product-strategy.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/product/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Add the Firm Operation, Accounting and Quantitative Management shelves to the toolkit index."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107811,8 +108153,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/risk/insurance.md",
+  "file_path": "technica/negotenica/toolkit/risk/insurance.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107822,8 +108174,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/risk/readme.md",
+  "file_path": "technica/negotenica/toolkit/risk/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107833,8 +108190,18 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/strategy/strategy.md",
+  "file_path": "technica/negotenica/toolkit/strategy/strategy.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Strip the commented Notion metadata from the moved note."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107844,8 +108211,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/team/hr.md",
+  "file_path": "technica/negotenica/toolkit/team/hr.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107855,8 +108227,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/team/readme.md",
+  "file_path": "technica/negotenica/toolkit/team/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107866,8 +108243,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/trading/quantitative-trading-qt.md",
+  "file_path": "technica/negotenica/toolkit/trading/quantitative-trading-qt.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107877,8 +108259,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/trading/readme.md",
+  "file_path": "technica/negotenica/toolkit/trading/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107888,8 +108275,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/trading/technical-analysis-ta.md",
+  "file_path": "technica/negotenica/toolkit/trading/technical-analysis-ta.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107899,8 +108291,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/trading/technique/short.md",
+  "file_path": "technica/negotenica/toolkit/trading/technique/short.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -107910,8 +108307,13 @@
   ]
  },
  {
-  "file_path": "technica/business/toolkit/valuation/readme.md",
+  "file_path": "technica/negotenica/toolkit/valuation/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "move",
@@ -111181,6 +111583,11 @@
  {
   "file_path": "technica/computation/enterprise-information-system-eis.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Accounting link to the new Accounting shelf note."
+   },
    {
     "date": "2026-10-20",
     "kind": "feat",
@@ -137834,6 +138241,11 @@
   "file_path": "technica/computation/system/interface/ux.md",
   "logs": [
    {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Survey link to the new quantitative-management Survey note."
+   },
+   {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import UX from the Computacion Notion export.",
@@ -156521,6 +156933,11 @@
   "file_path": "technica/production/industry/finance/fixed-income-modelling.md",
   "logs": [
    {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Firm Finance link to negotenica."
+   },
+   {
     "date": "2026-11-20",
     "kind": "edit",
     "summary": "Retarget the Firm Finance link after the firm toolkit moved to technica/business/toolkit."
@@ -156704,6 +157121,11 @@
  {
   "file_path": "technica/production/industry/logistic/logistics.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Link the logistics practice to the quantitative-management shelf, demand modelling and scheduling notes."
+   },
    {
     "date": "2026-11-20",
     "kind": "edit",
@@ -157005,6 +157427,11 @@
  {
   "file_path": "technica/production/readme.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Rename the firm and consumption shelf link from business to negotenica."
+   },
    {
     "date": "2026-11-20",
     "kind": "edit",
@@ -160958,6 +161385,11 @@
  {
   "file_path": "social/collective/governance/writing/informe/an-essay-on-firm-minimum-viable-size.md",
   "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Firm link to negotenica."
+   },
    {
     "date": "2026-11-23",
     "kind": "refactor",
@@ -166329,6 +166761,126 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/operation/firm-operation.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the firm-operation practice — management as recursive control, the VSM tool layers, the technical-practice set and the operation terminology. Imported from the Firm Operation Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/marketing-practice.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the marketing practice account — formulation, activity space, principles, strategies, frameworks, prohibitions, evaluation and cases. Imported from the Marketing Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/marketing/technique-space.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the 566-row marketing technique inventory, organized by category path and technical activity."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/accounting/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the accounting shelf — financial accounting, its conceptual model, principles, formalisms, system functions and history. Imported from the Accounting Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the quantitative-management shelf master — operations research, problem space, toolbox, fields and conceptual model. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/demand-modelling.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: demand modelling as a latent, censored stochastic process, with model design, evaluation and tool space. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/scheduling.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: scheduling as the allocation and sequencing of resources over time under constraints. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/survey.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: the survey questionnaire as a measurement instrument. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/root-cause-analysis.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: layered causal diagnosis of socio-technical systems. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/quantitative-management/quality-control.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "New note: quality control and the quality-management family — frameworks, Six Sigma, SPC, TQM, TQC and Lean Six Sigma. Imported from the Quantitative Management Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/life/organism/human/cognitive/concept.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Survey link to the new quantitative-management Survey note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/productionsystemc.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Retarget the Quantitative Management link to the new quantitative-management shelf note."
    }
   ]
  }
