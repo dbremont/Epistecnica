@@ -170013,5 +170013,35 @@
     "commit": "76b72ded027ef466da93cf3ae2c739a5accdaa2f"
    }
   ]
+ },
+ {
+  "file_path": "social/actor/private/persona/nicholas-georgescu-roegen.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the Nicholas Georgescu-Roegen persona: the entropy economics, the flow-fund model, bioeconomics, strong sustainability and the degrowth influence."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/georg-friedrich-knapp.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the Georg Friedrich Knapp persona: the state theory of money, chartalism, the historical school and the reception of the legal theory of money."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/hyman-minsky.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the Hyman Minsky persona: the financial instability hypothesis, hedge/speculative/Ponzi finance, the Minsky moment, big government and the lender of last resort."
+   }
+  ]
  }
 ]
