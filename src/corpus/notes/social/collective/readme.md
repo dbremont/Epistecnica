@@ -8,7 +8,7 @@ tags: [note, social, collective, social-element, actor, social-compound]
 
 > The public/collective order is worked in [Governance](/view.html?p=notes/social/collective/governance/readme.md) — the public actors, action and administrative machinery through which a collective governs itself.
 
-> Ethnic and cultural peoples are filed under `people/`; the first entry is the [Lele People](/view.html?p=notes/social/collective/people/lele-people.md) of the Kasai.
+> Ethnic and cultural peoples are filed under [`people/`](/view.html?p=notes/social/collective/people/readme.md); the shelf opens with the [Lele People](/view.html?p=notes/social/collective/people/lele-people.md) of the Kasai.
 
 ## Formulation
 

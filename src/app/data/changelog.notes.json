@@ -98953,6 +98953,11 @@
     "summary": "Link the new people branch and the Lele People note from the collective master.",
     "commit": "d5089e8f77792045b03638c6e8881854366e3e9b",
     "before": "6990f15d9d7954665d5000b39d8980afe2bdd1f7"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the peoples link to the new Peoples branch master."
    }
   ]
  },
@@ -106673,6 +106678,11 @@
     "summary": "Add peoples to the collective shelf description.",
     "commit": "d5089e8f77792045b03638c6e8881854366e3e9b",
     "before": "6990f15d9d7954665d5000b39d8980afe2bdd1f7"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the peoples shelf from the social master."
    }
   ]
  },
@@ -180511,6 +180521,266 @@
     "kind": "feat",
     "summary": "Add the Lele People note: the DRC/Bashilele Lele of the Kasai, their matrilineal clans, autonomous villages, economy, marriage, ritual, colonial transformation and conceptual evaluation.",
     "commit": "d5089e8f77792045b03638c6e8881854366e3e9b"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Peoples branch master: the comparative ethnographic shelf with the 26-row table, regional groupings and links to the group notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/nuer-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Nuer People note: segmentary lineage organisation, cattle, kinship and authority without a centralised state."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/tallensi-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Tallensi People note: patrilineal clans, lineage segmentation, ancestor shrines and stateless political order."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/azande-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Azande People note: kingdoms, aristocracy, witchcraft, oracles and customary justice."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/ndembu-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Ndembu People note: matrilineal descent, village fission, ritual and social drama."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/swazi-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Swazi People note: dual monarchy, rank, chiefdoms and royal ritual."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/yoruba-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Yoruba People note: city-states, sacred kingship, compounds, guilds and orisha religion."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/ashanti-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Ashanti People note: matrilineal clans, stools, chiefship, customary law and the Asante Union."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/maasai-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Maasai People note: age-sets, generation-sets, gerontocracy and pastoral production."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/samburu-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Samburu People note: age-sets, moranhood, elders’ authority and pastoralism."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/trobriand-islanders.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Trobriand Islanders note: matrilineal clans, ranked villages, kula exchange and the avunculate."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/tikopia-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Tikopia People note: ranked clans, sacred chiefs, household economy and property."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/dobu-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Dobu People note: matrilineal kin groups, competitive reciprocity and sorcery as a social idiom."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/iban-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Iban People note: longhouses, autonomous bilik estates, shifting cultivation and adat."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/balinese-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Balinese People note: customary villages, subaks, water temples and irrigation coordination."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/ifugao-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Ifugao People note: bilateral kindreds, terrace households, labour cooperation and customary law."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/andaman-islanders.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Andaman Islanders note: the Great Andamanese core, local-group kinship, ritual and the wider cover term."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/ju-hoansi-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Ju/’hoansi People note: band organisation, sharing, hxaro, mobility and the Kalahari debate."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/mbuti-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Mbuti People note: forest bands, net hunting, molimo and elima ritual, and farmer-forager relations."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/hadza-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Hadza People note: mobile camps, immediate-return foraging, flexible membership and informal influence."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/batek-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Batek People note: egalitarian forest bands, sharing, autonomy and cosmology."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/iroquois-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Iroquois People note: Haudenosaunee clans, clan mothers, member nations and the confederacy."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/kwakwaka-wakw-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Kwakwaka’wakw People note: ranked numayms, hereditary privilege, potlatch and ceremonial societies."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/minangkabau-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Minangkabau People note: matrilineal suku, maternal property, nagari and the matriarchy debate."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/bedouin-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Negev Bedouin People note: segmentary tribes, pastoral production, water and grazing rights, hospitality and customary law."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/amish-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Amish People note: autonomous church districts, the Ordnung, adult baptism, Meidung and separation from the world."
    }
   ]
  }
