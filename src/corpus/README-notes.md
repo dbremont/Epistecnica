@@ -298,6 +298,25 @@ Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
   cross-links them and does not duplicate them.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Literature corpus
+
+`/corpus/notes/miscellanea/literature/` holds the literary-studies shelf: the
+Literatura master (`readme.md`), the genres, the rhetorical figures, the writing
+concepts, the collapsed technical-document catalogue and the conceptual model.
+
+- Imported from the Notion *Literatura* export (2026-12-04): filenames
+  normalized to ASCII kebab-case, the CSV's `Genero`/`Tool`/`Technical` tags
+  lifted into front matter (`genre`, `figure`, `technical-document`), the Notion
+  property artifacts and dead links removed, the duplicate `Novela` merged and
+  the empty technical-document stubs collapsed into `technical-documents.md`.
+- The `Untitled.png` of the academic-literature note is the *Anatomy of a
+  Scientific Article* diagram, moved to
+  `src/app/assets/note/miscellanea/literature/literatura-academica/`.
+- The scientific-literature and journal guides stay in
+  `miscellanea/unclassified/`; the writing guide is in Autoregia. The shelf
+  cross-links them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated

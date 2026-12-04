@@ -169397,5 +169397,565 @@
     "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/literature/aforismo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Aforismo genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/alegoria.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Alegoría figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/anadiplosis.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Anadiplosis figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/analogia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Analogia figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/antitesis-progresiva.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Antítesis Progresiva figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/antitesis.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Antítesis figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/antologia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Antología genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/cacofonia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Cacofonía figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/catacresis.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Catacresis figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/diario-mayor.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Diario Mayor genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/disfemismo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Disfemismo figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/enciclopedia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Enciclopedia genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/encomio.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Encomio figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/ensayo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Ensayo genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/epistola.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Epístola genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/escolio.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Escolio genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/eufemismo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Eufemismo figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/fragmento.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Fragmento figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/glosa.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Glosa genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/guia-mayor.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Guia Mayor genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/hiperbole.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Hipérbole figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/history.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the History concept entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/interjeccion.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Interjección figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/ironia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Ironía figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/kritische-briefe.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Kritische Briefe genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/libellus.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Libellus genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/libro-mayor.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Libro Mayor genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/literatura-academica.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Literatura Académica genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/litotes.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Litotes figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/magnum-opus.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Magnum Opus genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/metafora.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Metáfora figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/metonimia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Metonimia figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/novela.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Novela genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/onomatopeya.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Onomatopeya figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/opusculo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Opúsculo genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/oximoron.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Oxímoron figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/panegirico.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Panegírico (Laudatio) genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/parabola.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Parábola figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/paradoja.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Paradoja figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/paralelismo.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Paralelismo figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/paremia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Paremia figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/personificacion.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Personificación figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/poesia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Poesia genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/prosopopeya.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Prosopopeya figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the Literatura shelf master: definitions, questions, literature space, conceptual-model table, shelf index and references."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/refran.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Refrán genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/satira.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Sátira genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/sentence.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Sentence (Oración) concept entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/sinopsis.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Sinopsis figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/soneto.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Soneto genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/suma.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Suma genre entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/technical-book.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Technical Book concept entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/technical-documents.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the technical-documents catalogue: the document types of technical and organizational writing, collapsed from the empty export stubs."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/tragedia.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Tragedia figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/vituperio.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Vituperio figure entry from the Literatura Notion export."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/literature/writing.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Import the Writing concept entry from the Literatura Notion export."
+   }
+  ]
  }
 ]

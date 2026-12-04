@@ -581,6 +581,13 @@ repeated design iterations. Follow them before inventing a new surface.
   and accessibility. The science reading stays in
   `miscellanea/discipline/color-science.md` and the elements in `nature/`.
 
+- **Literature is the literary-studies shelf** (`miscellanea/literature/`): the
+  Literatura master (`readme.md`), the genre notes, the rhetorical-figure notes,
+  the writing concepts (`writing`, `sentence`, `history`, `technical-book`), the
+  collapsed `technical-documents.md` catalogue and the normalized
+  `conceptual-model-literature.csv`. The scientific-literature and journal
+  guides stay in `miscellanea/unclassified/` and are linked.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`

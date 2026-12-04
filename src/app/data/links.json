@@ -608,6 +608,12 @@
   },
   {
    "from": "miscellanea/",
+   "to": "miscellanea/literature/",
+   "label": "Literature",
+   "kind": "related"
+  },
+  {
+   "from": "miscellanea/",
    "to": "technica/autoregia/personal/",
    "label": "Personal",
    "kind": "related"
