@@ -228,6 +228,27 @@ and the normalized conceptual-model CSV
   models and cross-links it.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Electrotenica corpus
+
+`/corpus/notes/technica/electrotenica/` holds the electronic-system shelf: the
+Electrotenica master (`readme.md`), the `electronic-system.md` design-workflow
+note, the component, circuit, design and sensing notes, and the normalized
+`conceptual-model-electromagnetic-system.csv`.
+
+- The shelf consolidates the former
+  `technica/general/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
+  the *Electronic System* Notion export block imported over it.
+- The import normalized the filenames to kebab-case, lifted the CSV's `EE` /
+  `Electronic Circuit` / `Semiconductor` / `Sensing` tags into front matter,
+  stripped the Notion property artifacts (`tags:` body lines, `: NN` lines,
+  `‣` links, `…` placeholders), repaired the `тАУ` mojibake and normalised the
+  conceptual model to `name,order,tags`. Content is otherwise preserved.
+- `ammeter.md` predates the export and is kept in the shelf; the export's junk
+  `topic` file and duplicate `_all` CSV were dropped.
+- The historical `Technica` atlas and the production notes reach the shelf
+  through the retargeted links; the atlas forest is unchanged.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated

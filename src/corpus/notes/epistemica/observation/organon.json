@@ -653,7 +653,7 @@
       "limit": "Aperture and detector; the atmosphere",
       "year": 1609,
       "description": "Galileo's instrument, and the technique that made the sky an object of measurement rather than of description.",
-      "note": "notes/technica/general/fisicatecnica/electromagnetic/telescope.md"
+      "note": "notes/technica/electrotenica/telescope.md"
     },
     {
       "id": "hemispherical-analyser",
@@ -828,7 +828,7 @@
       "limit": "The meter must be inserted in the circuit, so it loads it; burden voltage and range switching set the accuracy",
       "year": 1820,
       "description": "Oersted's deflection of a compass needle by a current is the origin: the measuring instrument is a magnetic effect read as a number. The technique divides into direct insertion (ammeter, shunt) and non-invasive sensing (clamp meter, Hall sensor).",
-      "note": "notes/technica/general/fisicatecnica/electromagnetic/ammeter.md"
+      "note": "notes/technica/electrotenica/ammeter.md"
     },
     {
       "id": "ammeter",
@@ -836,7 +836,7 @@
       "type": "instrument",
       "part_of": "current-measurement",
       "description": "The instrument that measures current by being placed in series with the circuit: a moving-coil movement with a shunt across it, or a digital converter reading the drop across an internal resistor.",
-      "note": "notes/technica/general/fisicatecnica/electromagnetic/ammeter.md"
+      "note": "notes/technica/electrotenica/ammeter.md"
     },
     {
       "id": "clamp-meter",

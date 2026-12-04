@@ -547,6 +547,15 @@ repeated design iterations. Follow them before inventing a new surface.
   epistemic reading of argument stays in
   `epistemica/meta/theory/argumentation.md`.
 
+- **Electrotenica is the electronic-system shelf** (`technica/electrotenica/`):
+  the former `technica/general/fisicatecnica/electromagnetic/` tree, moved and
+  merged with the *Electronic System* export. The master (`readme.md`) indexes
+  the component set and the conceptual model
+  (`conceptual-model-electromagnetic-system.csv`); `electronic-system.md`
+  carries the design workflow and abstraction levels; `circuit/` and `design/`
+  keep the circuit and design notes. It is the electronic reading; the physical
+  foundation stays in `fisicatecnica/`.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`

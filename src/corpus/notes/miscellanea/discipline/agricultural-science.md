@@ -146,7 +146,7 @@ The claims the domain supports, each carrying its scope conditions: a genotype r
 - [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) (counterpart note: the crop intervention this domain warrants)
 - [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) (the primary-production ensemble whose member sets act on crop and animal)
 - Agriculture Production (the sector in which agricultural-science results are applied; note removed, sector view lives in the social and production spaces)
-- [Remote Sensing](/view.html?p=notes/technica/general/fisicatecnica/electromagnetic/remote-sensing.md) (the canopy readings, used technically, entering the domain here as access)
+- [Remote Sensing](/view.html?p=notes/technica/electrotenica/remote-sensing.md) (the canopy readings, used technically, entering the domain here as access)
 
 ### Top journals of the domain
 

@@ -29042,6 +29042,11 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Remote Sensing link to technica/electrotenica/."
    }
   ]
  },
@@ -56855,6 +56860,11 @@
     "summary": "Radar link repointed to the fisicatecnica radar note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Radar link to technica/electrotenica/."
    }
   ]
  },
@@ -66001,6 +66011,11 @@
     "summary": "Link the note from the quantities it uses and from the wave and sound notes that share its segment.",
     "commit": "cf270cae66506d0fac2400eda17196c6bbff40c9",
     "before": "cf270cae66506d0fac2400eda17196c6bbff40c9"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the MEMS Oscillator link to technica/electrotenica/."
    }
   ]
  },
@@ -70950,435 +70965,6 @@
  },
  {
   "file_path": "production/technique/design/interior.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/analog-to-digital-converter.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/asic.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/camera.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/capacitor.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/circuit/electronic-circuit.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/circuit/i2c.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/circuit/ic.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/circuit/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/clock-rate.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/cmos.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/components.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/design/digital.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/design/electronic-design-automation.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/design/pcb.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/design/soc.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/electronic-visual-display.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/esp32.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/fpga.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/gpio.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/hdl.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/inductor.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/laser.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/lidar.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/logic-synthesis.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/mems-oscillator.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/mems.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/microcontroller.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/microprocessor.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/mosfet.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/photolithography.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/radar.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/readme.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/remote-sensing.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/schematic.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/telescope.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/transistor.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/verilator.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/verilog.md",
-  "logs": [
-   {
-    "date": "2026-11-15",
-    "kind": "feat",
-    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
-    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
-   }
-  ]
- },
- {
-  "file_path": "production/technique/fisicatecnica/electromagnetic/vhdl.md",
   "logs": [
    {
     "date": "2026-11-15",
@@ -153202,18 +152788,39 @@
   ]
  },
  {
-  "file_path": "technica/general/fisicatecnica/electromagnetic/ammeter.md",
+  "file_path": "technica/electrotenica/ammeter.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New instrument note: the ammeter as the electrical case of measurement disturbance - the moving-coil movement and the shunt, series insertion against the voltmeter's parallel connection, burden voltage and loading error as the electrical form of the disturbance problem, the clamp meter as the non-invasive escape (field instead of insertion), and the multimeter as the same movement with switched series resistance. Linked from the Organon entry."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/ammeter.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Electronic Circuit link to the moved shelf path."
    }
   ]
  },
  {
-  "file_path": "technica/general/fisicatecnica/electromagnetic/telescope.md",
+  "file_path": "technica/electrotenica/telescope.md",
   "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
    {
     "date": "2026-11-18",
     "kind": "edit",
@@ -153228,6 +152835,16 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from technica/general/fisicatecnica/electromagnetic/telescope.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
    }
   ]
  },
@@ -156994,6 +156611,11 @@
     "summary": "Radar links repointed to the fisicatecnica radar note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Radar links to technica/electrotenica/."
    }
   ]
  },
@@ -157360,6 +156982,11 @@
     "summary": "Retarget the product-taxonomy link to the goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Radar link to technica/electrotenica/."
    }
   ]
  },
@@ -166042,6 +165669,11 @@
     "kind": "refactor",
     "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Remote Sensing links to technica/electrotenica/."
    }
   ]
  },
@@ -168975,6 +168607,814 @@
     "kind": "create",
     "summary": "Import the Conversation note from the Argumentation Notion export; keep the mindset, tactics and killers sections.",
     "commit": "8e8ddaac1d7d340d2e8908150f2a72ee071fba69"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the Electrotenica shelf master: scope, component set, conceptual model and related shelves."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/analog-to-digital-converter.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/analog-to-digital-converter.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/asic.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/asic.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/camera.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/camera.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/capacitor.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/capacitor.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/circuit/electronic-circuit.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/electronic-circuit.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/circuit/i2c.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/i2c.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/circuit/ic.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/ic.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/circuit/digital-circuit.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/circuit/readme.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/clock-rate.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/clock-rate.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/cmos.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/cmos.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/components.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/components.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/design/digital.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/digital.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/design/electronic-design-automation.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/electronic-design-automation.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/design/pcb.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/pcb.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/design/soc.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/design/soc.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/electronic-visual-display.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/electronic-visual-display.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/esp32.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/esp32.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/fpga.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/fpga.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/gpio.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/gpio.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/hdl.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/hdl.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/inductor.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/inductor.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/laser.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/laser.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/lidar.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/lidar.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/logic-synthesis.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/logic-synthesis.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/mems-oscillator.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mems-oscillator.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/mems.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mems.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/microcontroller.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/microcontroller.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/microprocessor.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/microprocessor.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/mosfet.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/mosfet.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/photolithography.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/photolithography.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/radar.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/radar.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/electronic-system.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/readme.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/remote-sensing.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/remote-sensing.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/schematic.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/schematic.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/transistor.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/transistor.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/verilator.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/verilator.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/verilog.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/verilog.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/electrotenica/vhdl.md",
+  "logs": [
+   {
+    "date": "2026-11-15",
+    "kind": "feat",
+    "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
+    "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move from production/technique/fisicatecnica/electromagnetic/vhdl.md: consolidate the electronic shelf under Electrotenica."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "edit",
+    "summary": "Import the Electronic System export: retag for Electrotenica, repair the Notion artifacts and keep the curated additions."
    }
   ]
  }

@@ -565,6 +565,18 @@
    "kind": "related"
   },
   {
+   "from": "technica/",
+   "to": "technica/electrotenica/",
+   "label": "Electrotenica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/general/fisicatecnica/",
+   "to": "technica/electrotenica/",
+   "label": "Electrotenica",
+   "kind": "related"
+  },
+  {
    "from": "technica/autoregia/",
    "to": "technica/autoregia/personal/",
    "label": "Personal",
