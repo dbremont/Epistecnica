@@ -169360,7 +169360,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the Color Technology shelf master: the technical scope, the note index, the technical-domain routing and the references."
+    "summary": "Create the Color Technology shelf master: the technical scope, the note index, the technical-domain routing and the references.",
+    "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
    }
   ]
  },
@@ -169370,7 +169371,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the colorimetry note: stimulus and observer, the color mapping, the representation types, color properties, difference and appearance measures, and the device-dependence QA."
+    "summary": "Create the colorimetry note: stimulus and observer, the color mapping, the representation types, color properties, difference and appearance measures, and the device-dependence QA.",
+    "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
    }
   ]
  },
@@ -169380,7 +169382,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the color-reproduction note: color models, specification systems, the reproduction pipeline, calibration, profiling, gamut mapping and LUTs."
+    "summary": "Create the color-reproduction note: color models, specification systems, the reproduction pipeline, calibration, profiling, gamut mapping and LUTs.",
+    "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
    }
   ]
  },
@@ -169390,7 +169393,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Create the color-theory note: the color wheel, subjective properties, psychology, palettes and palette evaluation, the technique catalogue and color accessibility."
+    "summary": "Create the color-theory note: the color wheel, subjective properties, psychology, palettes and palette evaluation, the technique catalogue and color accessibility.",
+    "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
    }
   ]
  }
