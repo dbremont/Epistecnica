@@ -282,6 +282,22 @@ technique catalogue, checklist, pitfalls and results.
   does not duplicate the epistemica or social notes.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Color corpus
+
+`/corpus/notes/technica/color/` holds the color-technology shelf: the Color
+Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
+`color-theory.md`.
+
+- The note was imported from the Notion *Color Science* working note
+  (2026-12-04) as the **technical** reading only: the discipline survey, the
+  study-template meta block and the dead Notion links were dropped, the math
+  repaired, and the colorimetry, reproduction and design material kept.
+- The epistemic reading stays in `miscellanea/discipline/color-science.md`; the
+  stimulus and observer elements stay in `nature/` (`light`,
+  `optical-phenomena`, `human-vision-system`, `perception`). The shelf
+  cross-links them and does not duplicate them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated

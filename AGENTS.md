@@ -572,6 +572,15 @@ repeated design iterations. Follow them before inventing a new surface.
   decision-making, the social interaction unit, the communication shelf and the
   Autoregia personal negotiation guide.
 
+- **Color is the color-technology shelf** (`technica/color/`): the Color
+  Technology master (`readme.md`) routes the technical domains; `colorimetry.md`
+  carries the stimulus, observer, tristimulus, color spaces, difference metrics
+  and appearance models; `color-reproduction.md` carries the color models,
+  specification systems, gamut, profiles and the reproduction pipeline;
+  `color-theory.md` carries the wheel, harmony, palette evaluation, psychology
+  and accessibility. The science reading stays in
+  `miscellanea/discipline/color-science.md` and the elements in `nature/`.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`

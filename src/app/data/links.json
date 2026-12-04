@@ -595,6 +595,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/",
+   "to": "technica/color/",
+   "label": "Color",
+   "kind": "related"
+  },
+  {
    "from": "technica/autoregia/",
    "to": "technica/autoregia/personal/",
    "label": "Personal",
