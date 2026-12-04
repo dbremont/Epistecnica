@@ -100686,6 +100686,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/crisis/economic-crisis.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Complete the unfinished stub: the reproduction-failure definition, the sources and forms of crisis, and the link to economy self-sustainability."
    }
   ]
  },
@@ -102275,6 +102280,11 @@
     "summary": "Update the dynamic shelf list after the interaction and learning moves.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the system-level notes index and link economy self-sustainability from the shelf master."
    }
   ]
  },
@@ -170044,6 +170054,16 @@
     "kind": "create",
     "summary": "Add the Hyman Minsky persona: the financial instability hypothesis, hedge/speculative/Ponzi finance, the Minsky moment, big government and the lender of last resort.",
     "commit": "674b3354412b952cdf4cf39fd0c95d64c810b12b"
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/economy-self-sustainability.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Add the economy self-sustainability note: the economy as the interaction layer, the conditions of self-sustenance, technique as a deflationary force, the lineage, the naming survey, the autarkic and excess-viability cases, and the failure condition."
    }
   ]
  }

@@ -10,6 +10,12 @@ tags: [note, social, dynamic]
 
 > Dynamical is the element note of the [Dynamic shelf](/view.html?p=notes/social/dynamic/readme.md), filed beside [Social Action](/view.html?p=notes/social/dynamic/action/action.md): action is the process at the interaction level, dynamics the transformation at the system level. The table below inventories the kinds of change; the shelf's notes on them live at its root — including [Social Interaction](/view.html?p=notes/social/dynamic/interaction.md) — and under `action/`, `behavior/`, `conflict/`, `consumption/`, `crisis/`, `cultural/`, `finance/`, `globalization/`, `knowledge/`, `logistics/`, `movement/`, `phenomena/`, `production/` (a signpost to the technica production shelf and the goods shelf), `research/` and `trade/`; the state notes moved to the [observation shelf](/view.html?p=notes/social/observation/readme.md).
 
+## System-level notes
+
+- [Social Interaction](/view.html?p=notes/social/dynamic/interaction.md) — the process at the interaction level.
+- [Economy Self-Sustainability](/view.html?p=notes/social/dynamic/economy-self-sustainability.md) — the economy's system-level transformation: the reproduction of its own conditions.
+- [Economic Activity](/view.html?p=notes/social/dynamic/economic-activity.md) — the recurrent provisioning activity the economy coordinates.
+
 ## Taxonomy
 
 > What are the types of changes(phenomena)(transformations) that occur in the social or cultural sphere?
