@@ -98946,6 +98946,11 @@
     "summary": "Social corpus clean-up.",
     "commit": "4332ddfa2bfba4e94cb1a58d8cd5d49a8fbbe84a",
     "before": "6535b45c6ced1a133b0d446d5243226159eee2cf"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the new people branch and the Lele People note from the collective master."
    }
   ]
  },
@@ -106659,6 +106664,11 @@
     "summary": "Fill the social section master: the shelves, the guide, and how to read the corpus.",
     "commit": "108f020818bc6e032a9e8dd9eb277d844809bd0d",
     "before": "3457259d9d666b9bac0a1bcb19d2c7f41ea53237"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add peoples to the collective shelf description."
    }
   ]
  },
@@ -180486,6 +180496,16 @@
     "kind": "feat",
     "summary": "Add the ITAGRA.CT research-actor note: the Palencia private non-profit agricultural technology centre, its mandate, membership, research lines, services, projects, timeline and critical reading.",
     "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/people/lele-people.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Lele People note: the DRC/Bashilele Lele of the Kasai, their matrilineal clans, autonomous villages, economy, marriage, ritual, colonial transformation and conceptual evaluation."
    }
   ]
  }

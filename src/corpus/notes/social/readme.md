@@ -19,7 +19,7 @@ Three parts:
 | Shelf | What it holds |
 | --- | --- |
 | [`actor/`](/view.html?p=notes/social/actor/readme.md) | Interaction Units — who acts: persons, firms, organizations, and the generic kind hubs. |
-| [`collective/`](/view.html?p=notes/social/collective/readme.md) | The Social Compound branch and the public/commons domain: [governance](/view.html?p=notes/social/collective/governance/readme.md), polity, space, class, society. |
+| [`collective/`](/view.html?p=notes/social/collective/readme.md) | The Social Compound branch and the public/commons domain: [governance](/view.html?p=notes/social/collective/governance/readme.md), polity, space, class, society, peoples. |
 | [`coordinator/`](/view.html?p=notes/social/coordinator/readme.md) | Joint action coordination: markets, money, capital–labor, price–asset. |
 | [`cybernetic/`](/view.html?p=notes/social/cybernetic/readme.md) | Designed control: units that sense, decide and act, and the delegation to them. |
 | [`dynamic/`](/view.html?p=notes/social/dynamic/readme.md) | The dynamical dimension: change, action and interaction. |
