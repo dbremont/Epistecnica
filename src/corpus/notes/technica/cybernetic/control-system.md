@@ -60,8 +60,8 @@ tags: [note, control, cybernetics, automation, technique]
 
 - [Control system — Wikipedia](https://en.wikipedia.org/wiki/Control_system)
 - [SCADA — Wikipedia](https://en.wikipedia.org/wiki/SCADA)
-- [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md) — the closed loop given a body to move
+- [Servomechanism](/view.html?p=notes/technica/cybernetic/servomechanism.md) — the closed loop given a body to move
 - [Automation Regime](/view.html?p=notes/technica/production/industry/automation-regime.md) — the regime the control system instantiates
-- [System](/view.html?p=notes/epistemica/adaptative/system/system.md) — the cybernetic reading of the plant
+- [System](/view.html?p=notes/technica/cybernetic/system/system.md) — the cybernetic reading of the plant
 - [Robotic System](/view.html?p=notes/technica/robotics/robotic-system.md) — the control loop with a body
 - [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the sensor side of the loop

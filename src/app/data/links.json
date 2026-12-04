@@ -25,7 +25,13 @@
    "kind": "hierarchy"
   },
   {
-   "from": "epistemica/adaptative/",
+   "from": "epistemica/",
+   "to": "technica/cybernetic/",
+   "label": "Adaptative",
+   "kind": "related"
+  },
+  {
+   "from": "technica/cybernetic/",
    "to": "epistemica/observational/",
    "label": "Observational",
    "kind": "related"
@@ -140,13 +146,13 @@
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "epistemica/adaptative/architecture/transformer/transformer.md",
+   "to": "technica/cybernetic/architecture/transformer/transformer.md",
    "label": "Transformer",
    "kind": "related"
   },
   {
    "from": "epistemica/observational/computational/",
-   "to": "epistemica/adaptative/",
+   "to": "technica/cybernetic/",
    "label": "Active Inference System",
    "kind": "related"
   },
@@ -392,7 +398,7 @@
   },
   {
    "from": "social/cybernetic/",
-   "to": "epistemica/adaptative/",
+   "to": "technica/cybernetic/",
    "label": "Cybernetics (technique)",
    "kind": "related"
   },

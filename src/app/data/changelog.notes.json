@@ -41,29 +41,39 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/active-inference.md",
+  "file_path": "technica/cybernetic/active-inference.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/active-inference.md to technica/cybernetic/active-inference.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/adaptative.md",
+  "file_path": "technica/cybernetic/adaptative.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "tuck the scope note into its own folder",
     "commit": "aa9dc98747defe04f40cf2c2bfa6e8377a8c032d"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/adaptative.md to technica/cybernetic/adaptative.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/control-theory.md",
+  "file_path": "technica/cybernetic/control-theory.md",
   "logs": [
    {
     "date": "2026-10-31",
@@ -77,11 +87,16 @@
     "summary": "Link the feedback-loop note from the control-theory references.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/control-theory.md to technica/cybernetic/control-theory.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/cybernetics.md",
+  "file_path": "technica/cybernetic/cybernetics.md",
   "logs": [
    {
     "date": "2026-11-07",
@@ -102,50 +117,75 @@
     "summary": "retarget the complexity link after the scope rename",
     "commit": "5727077e658bdc9f9d542c993fe7421ca06171cc",
     "before": "d968bde8d0a088175a5b33f4e23a7d49b98ff06e"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/cybernetics.md to technica/cybernetic/cybernetics.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/free-energy-principle.md",
+  "file_path": "technica/cybernetic/free-energy-principle.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/free-energy-principle.md to technica/cybernetic/free-energy-principle.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/markov-decision-processes-mdp.md",
+  "file_path": "technica/cybernetic/markov-decision-processes-mdp.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/markov-decision-processes-mdp.md to technica/cybernetic/markov-decision-processes-mdp.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/model-predictive-control-mpc.md",
+  "file_path": "technica/cybernetic/model-predictive-control-mpc.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/model-predictive-control-mpc.md to technica/cybernetic/model-predictive-control-mpc.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/optimal-control-theory.md",
+  "file_path": "technica/cybernetic/optimal-control-theory.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/optimal-control-theory.md to technica/cybernetic/optimal-control-theory.md."
    }
   ]
  },
@@ -162,7 +202,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/reinforcement-learning-rl.md",
+  "file_path": "technica/cybernetic/reinforcement-learning-rl.md",
   "logs": [
    {
     "date": "2026-10-31",
@@ -176,6 +216,11 @@
     "summary": "Adds the reasoning frame the note lacked: How to reason about RL (the loop, the discounted-return objective, and the two organising questions - what is the policy, how is it updated); Policy and Parameters (the fixed-architecture/learned-parameters table and the consequence that RL fits a representation rather than inventing one); and The Gradient Update (the policy-gradient theorem, the log-derivative trick, the variance problem). The loose Learning inventory is replaced by the consolidated family table - REINFORCE, A2C/A3C, TRPO, PPO, DQN, Double DQN, DDPG, TD3, SAC, Evolution Strategies - on objective, trainable component, signal and update mechanism. References now link the policy-gradient, MDP, optimal-control, MPC, active-inference and RLHF notes.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/reinforcement-learning-rl.md to technica/cybernetic/reinforcement-learning-rl.md."
    }
   ]
  },
@@ -191,13 +236,18 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/viable-system-model-vsm.md",
+  "file_path": "technica/cybernetic/viable-system-model-vsm.md",
   "logs": [
    {
     "date": "2026-10-31",
     "kind": "refactor",
     "summary": "rename dynamical intelligence to adaptative",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/viable-system-model-vsm.md to technica/cybernetic/viable-system-model-vsm.md."
    }
   ]
  },
@@ -1336,6 +1386,11 @@
     "summary": "Follow the scope rename: the measurement/ link points at quantification/.",
     "commit": "33736ab249e582af06bc36e77fb61e9e253c44bb",
     "before": "dffa56953a81a6d55ae0fe6b6a84fc01fe211bdc"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -9830,6 +9885,11 @@
     "kind": "refactor",
     "summary": "Move into the structure scope and repoint links.",
     "commit": "12c217ca42a7cc460bacbfd21e123496bd5311af"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -15530,6 +15590,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -16988,6 +17053,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -17953,6 +18023,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -18233,6 +18308,11 @@
     "summary": "retarget the adaptative scope links",
     "commit": "39ed185055e1a6e54082662bd88eea296c80e863",
     "before": "3ae6b63d00af63b20cb419cc2ceacc241f14e2d6"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -18450,6 +18530,11 @@
     "summary": "Add the Opportunity Cost concept to the Decision Theory decomposition under Epistemic Construction as a Concept row, and an entry-map row pointing at the new note as the cost side of the evaluation model.",
     "commit": "7bee663a60e3ecec2d014e3d6a1b6a487e53ae5a",
     "before": "efbfbe18f844cfb0a078d78cd705973ceed9cc29"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -20744,6 +20829,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/computational/markov-model.md: a Markov model is a representation of a process, not a computational method, and the process shelf already holds its object. Rewritten in the same pass: the definition now reads the model side rather than calling it a stochastic process, the boundary against the Markov process is stated, the twelve types are given their axis (time x state x observability x control), and the references are integrated into one APA list.",
     "commit": "dcf43d518f9540b16e39801e4954ba2455b08a96"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -21812,6 +21902,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "New Method Families section above the flat Methods index: the ten families - gradient-descent, second-derivative, evolutionary, reinforcement-learning, Bayesian, constraint-based, search-based, swarm intelligence, information-theoretic and hybrid - each with the operation it performs, its representatives and, where a note exists, the link. States the classification rule (family = the operation, inspiration = the tag), the overlaps (annealing is search, memetic is evolutionary plus search, PSO is swarm), and marks the families with no note as labels rather than false links."
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -22621,6 +22716,11 @@
     "kind": "move",
     "summary": "Move from epistemica/mathematical/quantization.md: the note is about *digitisation* — bits, signal-to-quantization noise, dithering — not about quantum quantisation, so it belongs with the signal corpus.",
     "commit": "386ec252be2a326929b65fdff1637015e3e5bfd0"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -23744,6 +23844,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/graph-processing.md to epistemica/singular/graph-processing.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -25061,6 +25166,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/state-estimation.md to epistemica/singular/state-estimation.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -25172,6 +25282,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/statistical-mechanics.md to epistemica/singular/statistical-mechanics.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -59731,6 +59846,11 @@
     "summary": "Place the note in its hierarchy: link the exact Liouville equation it truncates, the Vlasov equation that keeps only its streaming term, the Jeans equations taken from its collisionless case, and the new shelf master on why the form travels and the closure does not.",
     "commit": "7a92420c75eb24ecf388e924f68ad54621f0c88c",
     "before": "7a92420c75eb24ecf388e924f68ad54621f0c88c"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -71984,6 +72104,11 @@
     "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
     "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
     "before": "5285610687d79b35606dbaf2c97f981376febad4"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -99763,6 +99888,11 @@
     "summary": "Add the Cai Fang AGI/economic-singularity reading and link it from the accountability-gap QA.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -105658,6 +105788,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -111343,6 +111478,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/enterprise-information-system-eis/conceptual-model-enterprise-system/ into technica/computation/enterprise-information-system-eis/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -123720,6 +123860,11 @@
     "summary": "The WebAssembly execution row now names WebVM as the extreme case: a full Linux user-land compiled to Wasm and running in the browser, with the sandbox boundary drawn by the browser.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -143107,7 +143252,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/ais.md",
+  "file_path": "technica/cybernetic/ais.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -143140,11 +143285,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/ais.md to technica/cybernetic/ais.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/abstract-reasoning.md",
+  "file_path": "technica/cybernetic/application/abstract-reasoning.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143169,11 +143319,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/abstract-reasoning.md to technica/cybernetic/application/abstract-reasoning.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/agentic-system.md",
+  "file_path": "technica/cybernetic/application/agentic-system.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -143212,11 +143367,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/agentic-system.md to technica/cybernetic/application/agentic-system.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/application.md",
+  "file_path": "technica/cybernetic/application/application.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143241,11 +143401,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/application.md to technica/cybernetic/application/application.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/chain-of-thought-cot.md",
+  "file_path": "technica/cybernetic/application/chain-of-thought-cot.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143282,11 +143447,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/chain-of-thought-cot.md to technica/cybernetic/application/chain-of-thought-cot.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/dbt.md",
+  "file_path": "technica/cybernetic/application/dbt.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143311,11 +143481,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/dbt.md to technica/cybernetic/application/dbt.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/interaction-layer.md",
+  "file_path": "technica/cybernetic/application/interaction-layer.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143340,11 +143515,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/interaction-layer.md to technica/cybernetic/application/interaction-layer.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/interoperability.md",
+  "file_path": "technica/cybernetic/application/interoperability.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143369,11 +143549,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/interoperability.md to technica/cybernetic/application/interoperability.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/mixed-system.md",
+  "file_path": "technica/cybernetic/application/mixed-system.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143398,11 +143583,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/mixed-system.md to technica/cybernetic/application/mixed-system.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/model-context-protocol-mcp.md",
+  "file_path": "technica/cybernetic/application/model-context-protocol-mcp.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143434,11 +143624,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/model-context-protocol-mcp.md to technica/cybernetic/application/model-context-protocol-mcp.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/optical-flow.md",
+  "file_path": "technica/cybernetic/application/optical-flow.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143463,11 +143658,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/optical-flow.md to technica/cybernetic/application/optical-flow.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/recommender-system.md",
+  "file_path": "technica/cybernetic/application/recommender-system.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143492,11 +143692,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/recommender-system.md to technica/cybernetic/application/recommender-system.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/system-prompt.md",
+  "file_path": "technica/cybernetic/application/system-prompt.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143521,11 +143726,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/system-prompt.md to technica/cybernetic/application/system-prompt.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/virtual-assistant.md",
+  "file_path": "technica/cybernetic/application/virtual-assistant.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143550,11 +143760,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/virtual-assistant.md to technica/cybernetic/application/virtual-assistant.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/visual-encoding.md",
+  "file_path": "technica/cybernetic/application/visual-encoding.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143579,11 +143794,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/visual-encoding.md to technica/cybernetic/application/visual-encoding.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/world-model.md",
+  "file_path": "technica/cybernetic/application/world-model.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143615,11 +143835,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/world-model.md to technica/cybernetic/application/world-model.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/application/yolo-real-time-object-detection.md",
+  "file_path": "technica/cybernetic/application/yolo-real-time-object-detection.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143651,11 +143876,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/application/yolo-real-time-object-detection.md to technica/cybernetic/application/yolo-real-time-object-detection.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/architecture.md",
+  "file_path": "technica/cybernetic/architecture/architecture.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -143680,11 +143910,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/architecture.md to technica/cybernetic/architecture/architecture.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/autoencoder.md",
+  "file_path": "technica/cybernetic/architecture/autoencoder.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143728,11 +143963,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/autoencoder.md to technica/cybernetic/architecture/autoencoder.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/boltzmann-machine.md",
+  "file_path": "technica/cybernetic/architecture/boltzmann-machine.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143769,11 +144009,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/boltzmann-machine.md to technica/cybernetic/architecture/boltzmann-machine.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/convolutional-neural-network-cnn.md",
+  "file_path": "technica/cybernetic/architecture/convolutional-neural-network-cnn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143810,11 +144055,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/convolutional-neural-network-cnn.md to technica/cybernetic/architecture/convolutional-neural-network-cnn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/deep-belief-networks-dbn.md",
+  "file_path": "technica/cybernetic/architecture/deep-belief-networks-dbn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143851,11 +144101,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/deep-belief-networks-dbn.md to technica/cybernetic/architecture/deep-belief-networks-dbn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/diffusion-model.md",
+  "file_path": "technica/cybernetic/architecture/diffusion-model.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143892,11 +144147,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/diffusion-model.md to technica/cybernetic/architecture/diffusion-model.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/energy-based-model-ebm.md",
+  "file_path": "technica/cybernetic/architecture/energy-based-model-ebm.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143933,11 +144193,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/energy-based-model-ebm.md to technica/cybernetic/architecture/energy-based-model-ebm.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/feedforward-neural-network-fnn.md",
+  "file_path": "technica/cybernetic/architecture/feedforward-neural-network-fnn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -143974,11 +144239,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/feedforward-neural-network-fnn.md to technica/cybernetic/architecture/feedforward-neural-network-fnn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/gaussian-bernoulli-restricted-boltzmann-machines-grbm.md",
+  "file_path": "technica/cybernetic/architecture/gaussian-bernoulli-restricted-boltzmann-machines-grbm.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144015,11 +144285,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/gaussian-bernoulli-restricted-boltzmann-machines-grbm.md to technica/cybernetic/architecture/gaussian-bernoulli-restricted-boltzmann-machines-grbm.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/generative-adversarial-network-gan.md",
+  "file_path": "technica/cybernetic/architecture/generative-adversarial-network-gan.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144056,11 +144331,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/generative-adversarial-network-gan.md to technica/cybernetic/architecture/generative-adversarial-network-gan.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/graph-neural-networks-gnn.md",
+  "file_path": "technica/cybernetic/architecture/graph-neural-networks-gnn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144097,11 +144377,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/graph-neural-networks-gnn.md to technica/cybernetic/architecture/graph-neural-networks-gnn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/helmholtz-machine.md",
+  "file_path": "technica/cybernetic/architecture/helmholtz-machine.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144138,11 +144423,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/helmholtz-machine.md to technica/cybernetic/architecture/helmholtz-machine.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/hierarchical-temporal-memory-htm.md",
+  "file_path": "technica/cybernetic/architecture/hierarchical-temporal-memory-htm.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144179,11 +144469,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/hierarchical-temporal-memory-htm.md to technica/cybernetic/architecture/hierarchical-temporal-memory-htm.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/hopfield-network.md",
+  "file_path": "technica/cybernetic/architecture/hopfield-network.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144220,11 +144515,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/hopfield-network.md to technica/cybernetic/architecture/hopfield-network.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/kanerva-machine.md",
+  "file_path": "technica/cybernetic/architecture/kanerva-machine.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144261,11 +144561,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/kanerva-machine.md to technica/cybernetic/architecture/kanerva-machine.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/lstm-networks.md",
+  "file_path": "technica/cybernetic/architecture/lstm-networks.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144302,11 +144607,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/lstm-networks.md to technica/cybernetic/architecture/lstm-networks.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/multilayer-perceptron-mlp.md",
+  "file_path": "technica/cybernetic/architecture/multilayer-perceptron-mlp.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144350,11 +144660,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/multilayer-perceptron-mlp.md to technica/cybernetic/architecture/multilayer-perceptron-mlp.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/neural-network-nn.md",
+  "file_path": "technica/cybernetic/architecture/neural-network-nn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144405,11 +144720,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/neural-network-nn.md to technica/cybernetic/architecture/neural-network-nn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/perceptron-mccullochpitts-neuron.md",
+  "file_path": "technica/cybernetic/architecture/perceptron-mccullochpitts-neuron.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144500,11 +144820,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/perceptron-mccullochpitts-neuron.md to technica/cybernetic/architecture/perceptron-mccullochpitts-neuron.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/recurrent-neural-network-rnn.md",
+  "file_path": "technica/cybernetic/architecture/recurrent-neural-network-rnn.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144541,11 +144866,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/recurrent-neural-network-rnn.md to technica/cybernetic/architecture/recurrent-neural-network-rnn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/self-organizing-map.md",
+  "file_path": "technica/cybernetic/architecture/self-organizing-map.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144582,11 +144912,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/self-organizing-map.md to technica/cybernetic/architecture/self-organizing-map.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/sequence-to-sequence-seq2seq.md",
+  "file_path": "technica/cybernetic/architecture/sequence-to-sequence-seq2seq.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144623,11 +144958,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/sequence-to-sequence-seq2seq.md to technica/cybernetic/architecture/sequence-to-sequence-seq2seq.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/transformer/attention.md",
+  "file_path": "technica/cybernetic/architecture/transformer/attention.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -144686,11 +145026,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/transformer/attention.md to technica/cybernetic/architecture/transformer/attention.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/transformer/transformer-system-training.md",
+  "file_path": "technica/cybernetic/architecture/transformer/transformer-system-training.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -144721,11 +145066,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/transformer/transformer-system-training.md to technica/cybernetic/architecture/transformer/transformer-system-training.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/transformer/transformer.md",
+  "file_path": "technica/cybernetic/architecture/transformer/transformer.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -144782,11 +145132,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/transformer/transformer.md to technica/cybernetic/architecture/transformer/transformer.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/variational-autoencoder-vae.md",
+  "file_path": "technica/cybernetic/architecture/variational-autoencoder-vae.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144823,11 +145178,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/variational-autoencoder-vae.md to technica/cybernetic/architecture/variational-autoencoder-vae.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/architecture/word2vec.md",
+  "file_path": "technica/cybernetic/architecture/word2vec.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -144864,11 +145224,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/architecture/word2vec.md to technica/cybernetic/architecture/word2vec.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/control-system.md",
+  "file_path": "technica/cybernetic/control-system.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -144886,11 +145251,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/control-system.md to technica/cybernetic/control-system.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/domain.md",
+  "file_path": "technica/cybernetic/domain/domain.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -144909,11 +145279,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/domain.md to technica/cybernetic/domain/domain.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/constituency-parsing.md",
+  "file_path": "technica/cybernetic/domain/language/constituency-parsing.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -144944,11 +145319,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/constituency-parsing.md to technica/cybernetic/domain/language/constituency-parsing.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/dependency-parsing.md",
+  "file_path": "technica/cybernetic/domain/language/dependency-parsing.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -144979,11 +145359,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/dependency-parsing.md to technica/cybernetic/domain/language/dependency-parsing.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/document-classification.md",
+  "file_path": "technica/cybernetic/domain/language/document-classification.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145014,11 +145399,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/document-classification.md to technica/cybernetic/domain/language/document-classification.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/language.md",
+  "file_path": "technica/cybernetic/domain/language/language.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145049,11 +145439,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/language.md to technica/cybernetic/domain/language/language.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/n-gram.md",
+  "file_path": "technica/cybernetic/domain/language/n-gram.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -145090,11 +145485,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/n-gram.md to technica/cybernetic/domain/language/n-gram.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/named-entity-recognition-ner.md",
+  "file_path": "technica/cybernetic/domain/language/named-entity-recognition-ner.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145125,11 +145525,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/named-entity-recognition-ner.md to technica/cybernetic/domain/language/named-entity-recognition-ner.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/natural-language-processing-nlp.md",
+  "file_path": "technica/cybernetic/domain/language/natural-language-processing-nlp.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145160,11 +145565,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/natural-language-processing-nlp.md to technica/cybernetic/domain/language/natural-language-processing-nlp.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/natural-language-toolkit-nltk.md",
+  "file_path": "technica/cybernetic/domain/language/natural-language-toolkit-nltk.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145195,11 +145605,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/natural-language-toolkit-nltk.md to technica/cybernetic/domain/language/natural-language-toolkit-nltk.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/paraphrase-detection.md",
+  "file_path": "technica/cybernetic/domain/language/paraphrase-detection.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145230,11 +145645,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/paraphrase-detection.md to technica/cybernetic/domain/language/paraphrase-detection.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/parts-of-speech-pos-tags.md",
+  "file_path": "technica/cybernetic/domain/language/parts-of-speech-pos-tags.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145265,11 +145685,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/parts-of-speech-pos-tags.md to technica/cybernetic/domain/language/parts-of-speech-pos-tags.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/spacy.md",
+  "file_path": "technica/cybernetic/domain/language/spacy.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145300,11 +145725,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/spacy.md to technica/cybernetic/domain/language/spacy.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/term-frequency-inverse-document-frequency-tf-idf.md",
+  "file_path": "technica/cybernetic/domain/language/term-frequency-inverse-document-frequency-tf-idf.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145335,11 +145765,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/term-frequency-inverse-document-frequency-tf-idf.md to technica/cybernetic/domain/language/term-frequency-inverse-document-frequency-tf-idf.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/language/topic-modelling.md",
+  "file_path": "technica/cybernetic/domain/language/topic-modelling.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145370,11 +145805,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/language/topic-modelling.md to technica/cybernetic/domain/language/topic-modelling.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/code-search.md",
+  "file_path": "technica/cybernetic/domain/retrieval/code-search.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145405,11 +145845,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/code-search.md to technica/cybernetic/domain/retrieval/code-search.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/full-text-search.md",
+  "file_path": "technica/cybernetic/domain/retrieval/full-text-search.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145440,11 +145885,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/full-text-search.md to technica/cybernetic/domain/retrieval/full-text-search.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/haystack.md",
+  "file_path": "technica/cybernetic/domain/retrieval/haystack.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145475,11 +145925,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/haystack.md to technica/cybernetic/domain/retrieval/haystack.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/knowledge-graph.md",
+  "file_path": "technica/cybernetic/domain/retrieval/knowledge-graph.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145510,11 +145965,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/knowledge-graph.md to technica/cybernetic/domain/retrieval/knowledge-graph.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/langchain.md",
+  "file_path": "technica/cybernetic/domain/retrieval/langchain.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145545,11 +146005,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/langchain.md to technica/cybernetic/domain/retrieval/langchain.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/lgm.md",
+  "file_path": "technica/cybernetic/domain/retrieval/lgm.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -145586,11 +146051,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/lgm.md to technica/cybernetic/domain/retrieval/lgm.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/retrieval-augmented-generation-rag.md",
+  "file_path": "technica/cybernetic/domain/retrieval/retrieval-augmented-generation-rag.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145621,11 +146091,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/retrieval-augmented-generation-rag.md to technica/cybernetic/domain/retrieval/retrieval-augmented-generation-rag.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/retrieval.md",
+  "file_path": "technica/cybernetic/domain/retrieval/retrieval.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145656,11 +146131,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/retrieval.md to technica/cybernetic/domain/retrieval/retrieval.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/semantic-search.md",
+  "file_path": "technica/cybernetic/domain/retrieval/semantic-search.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145691,11 +146171,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/semantic-search.md to technica/cybernetic/domain/retrieval/semantic-search.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/domain/retrieval/similarity-search.md",
+  "file_path": "technica/cybernetic/domain/retrieval/similarity-search.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145726,6 +146211,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/domain/retrieval/similarity-search.md to technica/cybernetic/domain/retrieval/similarity-search.md."
    }
   ]
  },
@@ -145747,7 +146237,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/cifar-10-100.md",
+  "file_path": "technica/cybernetic/evaluation/cifar-10-100.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145766,6 +146256,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/cifar-10-100.md to technica/cybernetic/evaluation/cifar-10-100.md."
    }
   ]
  },
@@ -145787,7 +146282,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/coco-common-objects-in-context.md",
+  "file_path": "technica/cybernetic/evaluation/coco-common-objects-in-context.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145806,11 +146301,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/coco-common-objects-in-context.md to technica/cybernetic/evaluation/coco-common-objects-in-context.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/evaluation.md",
+  "file_path": "technica/cybernetic/evaluation/evaluation.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -145829,11 +146329,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/evaluation.md to technica/cybernetic/evaluation/evaluation.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/fashion-mnist.md",
+  "file_path": "technica/cybernetic/evaluation/fashion-mnist.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145852,11 +146357,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/fashion-mnist.md to technica/cybernetic/evaluation/fashion-mnist.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/glue-general-language-understanding-evaluation.md",
+  "file_path": "technica/cybernetic/evaluation/glue-general-language-understanding-evaluation.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145875,11 +146385,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/glue-general-language-understanding-evaluation.md to technica/cybernetic/evaluation/glue-general-language-understanding-evaluation.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/imagenet.md",
+  "file_path": "technica/cybernetic/evaluation/imagenet.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -145898,11 +146413,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/imagenet.md to technica/cybernetic/evaluation/imagenet.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/kitti.md",
+  "file_path": "technica/cybernetic/evaluation/kitti.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145921,11 +146441,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/kitti.md to technica/cybernetic/evaluation/kitti.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/librispeech.md",
+  "file_path": "technica/cybernetic/evaluation/librispeech.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145944,11 +146469,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/librispeech.md to technica/cybernetic/evaluation/librispeech.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/mnist.md",
+  "file_path": "technica/cybernetic/evaluation/mnist.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145967,11 +146497,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/mnist.md to technica/cybernetic/evaluation/mnist.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/pascal-voc.md",
+  "file_path": "technica/cybernetic/evaluation/pascal-voc.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -145990,11 +146525,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/pascal-voc.md to technica/cybernetic/evaluation/pascal-voc.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/squad-stanford-question-answering-dataset.md",
+  "file_path": "technica/cybernetic/evaluation/squad-stanford-question-answering-dataset.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -146013,11 +146553,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/squad-stanford-question-answering-dataset.md to technica/cybernetic/evaluation/squad-stanford-question-answering-dataset.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/timit.md",
+  "file_path": "technica/cybernetic/evaluation/timit.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -146036,11 +146581,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/timit.md to technica/cybernetic/evaluation/timit.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/evaluation/topic.md",
+  "file_path": "technica/cybernetic/evaluation/topic.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -146059,11 +146609,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/evaluation/topic.md to technica/cybernetic/evaluation/topic.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/dual-chunk-attention-dca.md",
+  "file_path": "technica/cybernetic/inference/dual-chunk-attention-dca.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146088,11 +146643,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/dual-chunk-attention-dca.md to technica/cybernetic/inference/dual-chunk-attention-dca.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/inference.md",
+  "file_path": "technica/cybernetic/inference/inference.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146117,11 +146677,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/inference.md to technica/cybernetic/inference/inference.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/moe.md",
+  "file_path": "technica/cybernetic/inference/moe.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -146152,11 +146717,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/moe.md to technica/cybernetic/inference/moe.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/multi-level-attention-mla.md",
+  "file_path": "technica/cybernetic/inference/multi-level-attention-mla.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146181,11 +146751,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/multi-level-attention-mla.md to technica/cybernetic/inference/multi-level-attention-mla.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/multi-tensor-processing-mtp.md",
+  "file_path": "technica/cybernetic/inference/multi-tensor-processing-mtp.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146210,11 +146785,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/multi-tensor-processing-mtp.md to technica/cybernetic/inference/multi-tensor-processing-mtp.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/performace.md",
+  "file_path": "technica/cybernetic/inference/performace.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146239,11 +146819,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/performace.md to technica/cybernetic/inference/performace.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/quantization.md",
+  "file_path": "technica/cybernetic/inference/quantization.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146280,11 +146865,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/quantization.md to technica/cybernetic/inference/quantization.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/temperature.md",
+  "file_path": "technica/cybernetic/inference/temperature.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146309,11 +146899,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/temperature.md to technica/cybernetic/inference/temperature.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/inference/test-time-compute-ttc.md",
+  "file_path": "technica/cybernetic/inference/test-time-compute-ttc.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146338,11 +146933,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/inference/test-time-compute-ttc.md to technica/cybernetic/inference/test-time-compute-ttc.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/operation.md",
+  "file_path": "technica/cybernetic/operation.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -146361,6 +146961,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/operation.md to technica/cybernetic/operation.md."
    }
   ]
  },
@@ -146416,7 +147021,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/active-learning.md",
+  "file_path": "technica/cybernetic/synthesis/active-learning.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146441,11 +147046,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/active-learning.md to technica/cybernetic/synthesis/active-learning.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/curriculum-learning.md",
+  "file_path": "technica/cybernetic/synthesis/curriculum-learning.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146470,11 +147080,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/curriculum-learning.md to technica/cybernetic/synthesis/curriculum-learning.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/data-augmentation.md",
+  "file_path": "technica/cybernetic/synthesis/data-augmentation.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146499,11 +147114,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/data-augmentation.md to technica/cybernetic/synthesis/data-augmentation.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/differentiable-computing.md",
+  "file_path": "technica/cybernetic/synthesis/differentiable-computing.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146528,11 +147148,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/differentiable-computing.md to technica/cybernetic/synthesis/differentiable-computing.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/distributed-training.md",
+  "file_path": "technica/cybernetic/synthesis/distributed-training.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146557,11 +147182,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/distributed-training.md to technica/cybernetic/synthesis/distributed-training.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/knowledge-distillation.md",
+  "file_path": "technica/cybernetic/synthesis/knowledge-distillation.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146593,11 +147223,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/knowledge-distillation.md to technica/cybernetic/synthesis/knowledge-distillation.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/classification.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/classification.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146640,11 +147275,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/classification.md to technica/cybernetic/synthesis/learning-method/classification.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/clustering-model.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/clustering-model.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146687,11 +147327,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/clustering-model.md to technica/cybernetic/synthesis/learning-method/clustering-model.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/conditional-random-fields-crfs.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/conditional-random-fields-crfs.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146734,11 +147379,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/conditional-random-fields-crfs.md to technica/cybernetic/synthesis/learning-method/conditional-random-fields-crfs.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/decision-tree.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/decision-tree.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146781,11 +147431,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/decision-tree.md to technica/cybernetic/synthesis/learning-method/decision-tree.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/ensemble-learning.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/ensemble-learning.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146823,11 +147478,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/ensemble-learning.md to technica/cybernetic/synthesis/learning-method/ensemble-learning.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/latent-dirichlet-allocation-lda.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/latent-dirichlet-allocation-lda.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146870,11 +147530,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/latent-dirichlet-allocation-lda.md to technica/cybernetic/synthesis/learning-method/latent-dirichlet-allocation-lda.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/learning-method.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/learning-method.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -146905,11 +147570,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/learning-method.md to technica/cybernetic/synthesis/learning-method/learning-method.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/naive-bayes-classifier.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/naive-bayes-classifier.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146952,11 +147622,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/naive-bayes-classifier.md to technica/cybernetic/synthesis/learning-method/naive-bayes-classifier.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/random-forest.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/random-forest.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -146999,11 +147674,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/random-forest.md to technica/cybernetic/synthesis/learning-method/random-forest.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/learning-method/support-vector-machine.md",
+  "file_path": "technica/cybernetic/synthesis/learning-method/support-vector-machine.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -147046,11 +147726,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/learning-method/support-vector-machine.md to technica/cybernetic/synthesis/learning-method/support-vector-machine.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/reinforcement-learning-with-human-feedback-rlhf.md",
+  "file_path": "technica/cybernetic/synthesis/reinforcement-learning-with-human-feedback-rlhf.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -147080,11 +147765,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/reinforcement-learning-with-human-feedback-rlhf.md to technica/cybernetic/synthesis/reinforcement-learning-with-human-feedback-rlhf.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/synthesis.md",
+  "file_path": "technica/cybernetic/synthesis/synthesis.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -147116,11 +147806,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/synthesis.md to technica/cybernetic/synthesis/synthesis.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/training.md",
+  "file_path": "technica/cybernetic/synthesis/training.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -147152,11 +147847,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/training.md to technica/cybernetic/synthesis/training.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/synthesis/transfer-learning.md",
+  "file_path": "technica/cybernetic/synthesis/transfer-learning.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -147181,6 +147881,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/synthesis/transfer-learning.md to technica/cybernetic/synthesis/transfer-learning.md."
    }
   ]
  },
@@ -147202,7 +147907,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/bert.md",
+  "file_path": "technica/cybernetic/system/bert.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -147227,11 +147932,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/bert.md to technica/cybernetic/system/bert.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/computational-learning-system.md",
+  "file_path": "technica/cybernetic/system/computational-learning-system.md",
   "logs": [
    {
     "date": "2026-11-07",
@@ -147270,6 +147980,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/computational-learning-system.md to technica/cybernetic/system/computational-learning-system.md."
    }
   ]
  },
@@ -148515,7 +149230,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/deepseek-r1.md",
+  "file_path": "technica/cybernetic/system/deepseek-r1.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148540,11 +149255,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/deepseek-r1.md to technica/cybernetic/system/deepseek-r1.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/deepseek-v3.md",
+  "file_path": "technica/cybernetic/system/deepseek-v3.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148569,11 +149289,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/deepseek-v3.md to technica/cybernetic/system/deepseek-v3.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/gpt2.md",
+  "file_path": "technica/cybernetic/system/gpt2.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148598,11 +149323,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/gpt2.md to technica/cybernetic/system/gpt2.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/gpt3.md",
+  "file_path": "technica/cybernetic/system/gpt3.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148627,11 +149357,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/gpt3.md to technica/cybernetic/system/gpt3.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/system.md",
+  "file_path": "technica/cybernetic/system/system.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -148657,6 +149392,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/system.md to technica/cybernetic/system/system.md."
    }
   ]
  },
@@ -148685,7 +149425,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/theory/coding-model-continuation-study.md",
+  "file_path": "technica/cybernetic/theory/coding-model-continuation-study.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -148704,11 +149444,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/theory/coding-model-continuation-study.md to technica/cybernetic/theory/coding-model-continuation-study.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/theory/llm-system-modelling.md",
+  "file_path": "technica/cybernetic/theory/llm-system-modelling.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -148734,11 +149479,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/theory/llm-system-modelling.md to technica/cybernetic/theory/llm-system-modelling.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/theory/study-framework.md",
+  "file_path": "technica/cybernetic/theory/study-framework.md",
   "logs": [
    {
     "date": "2026-10-22",
@@ -148757,11 +149507,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/theory/study-framework.md to technica/cybernetic/theory/study-framework.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/jax.md",
+  "file_path": "technica/cybernetic/tooling/jax.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148786,11 +149541,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/jax.md to technica/cybernetic/tooling/jax.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/keras.md",
+  "file_path": "technica/cybernetic/tooling/keras.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148815,11 +149575,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/keras.md to technica/cybernetic/tooling/keras.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/numpy.md",
+  "file_path": "technica/cybernetic/tooling/numpy.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148844,11 +149609,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/numpy.md to technica/cybernetic/tooling/numpy.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/ollama.md",
+  "file_path": "technica/cybernetic/tooling/ollama.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148873,11 +149643,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/ollama.md to technica/cybernetic/tooling/ollama.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/opencv.md",
+  "file_path": "technica/cybernetic/tooling/opencv.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148902,11 +149677,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/opencv.md to technica/cybernetic/tooling/opencv.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/openxla.md",
+  "file_path": "technica/cybernetic/tooling/openxla.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148931,11 +149711,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/openxla.md to technica/cybernetic/tooling/openxla.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/pandas.md",
+  "file_path": "technica/cybernetic/tooling/pandas.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148960,11 +149745,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/pandas.md to technica/cybernetic/tooling/pandas.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/scikit-learn.md",
+  "file_path": "technica/cybernetic/tooling/scikit-learn.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -148989,11 +149779,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/scikit-learn.md to technica/cybernetic/tooling/scikit-learn.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/scipy.md",
+  "file_path": "technica/cybernetic/tooling/scipy.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -149018,11 +149813,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/scipy.md to technica/cybernetic/tooling/scipy.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/statsmodels.md",
+  "file_path": "technica/cybernetic/tooling/statsmodels.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -149047,11 +149847,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/statsmodels.md to technica/cybernetic/tooling/statsmodels.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/tensorflow.md",
+  "file_path": "technica/cybernetic/tooling/tensorflow.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -149076,11 +149881,16 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/tensorflow.md to technica/cybernetic/tooling/tensorflow.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/tooling/tooling.md",
+  "file_path": "technica/cybernetic/tooling/tooling.md",
   "logs": [
    {
     "date": "2026-10-24",
@@ -149105,6 +149915,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/tooling/tooling.md to technica/cybernetic/tooling/tooling.md."
    }
   ]
  },
@@ -155163,6 +155978,11 @@
     "summary": "References now link the Control System note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -156125,6 +156945,11 @@
     "summary": "References now link the Control System note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -159748,7 +160573,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/servomechanism.md",
+  "file_path": "technica/cybernetic/servomechanism.md",
   "logs": [
    {
     "date": "2026-11-23",
@@ -159760,6 +160585,11 @@
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/servomechanism.md to technica/cybernetic/servomechanism.md."
    }
   ]
  },
@@ -160077,6 +160907,11 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -160210,7 +161045,7 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/feedback-loop.md",
+  "file_path": "technica/cybernetic/feedback-loop.md",
   "logs": [
    {
     "date": "2026-11-24",
@@ -160239,6 +161074,11 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/feedback-loop.md to technica/cybernetic/feedback-loop.md."
    }
   ]
  },
@@ -160257,6 +161097,11 @@
     "kind": "refactor",
     "summary": "Move out of the economic-relation catch-all into the shelf that owns the concept.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -160271,29 +161116,39 @@
   ]
  },
  {
-  "file_path": "epistemica/adaptative/system/topic.md",
+  "file_path": "technica/cybernetic/system/topic.md",
   "logs": [
    {
     "date": "2026-11-24",
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/system/topic.md to technica/cybernetic/system/topic.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/theory/theory.md",
+  "file_path": "technica/cybernetic/theory/theory.md",
   "logs": [
    {
     "date": "2026-11-24",
     "kind": "refactor",
     "summary": "Move the note from the technica cybernetics tree to the epistemica adaptative scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/theory/theory.md to technica/cybernetic/theory/theory.md."
    }
   ]
  },
  {
-  "file_path": "epistemica/adaptative/readme.md",
+  "file_path": "technica/cybernetic/readme.md",
   "logs": [
    {
     "date": "2026-11-24",
@@ -160307,6 +161162,11 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/readme.md to technica/cybernetic/readme.md."
    }
   ]
  },
@@ -161664,6 +162524,11 @@
     "kind": "docs",
     "summary": "Add The Architecture of Knowledge note: the finite/generative answer, the seven system types, the thinker and modern-continuation tables, the ten comparative dimensions, and the verdict.",
     "commit": "3e4f785569d3435a3515fce8efebf7842cfa6302"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -165244,6 +166109,26 @@
     "summary": "Extend the references with the national-accounts literature: Kuznets, Stone, Meade, Vanoli and the SNA 2008/2025 manuals.",
     "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/cybernetic/policy-gradient-method.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Move from epistemica/adaptative/policy-gradient-method.md to technica/cybernetic/policy-gradient-method.md."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/network/network-science.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  }

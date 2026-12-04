@@ -10,7 +10,7 @@ qa:
 
 > **RLHF** trains a language model against a reward signal learned from human preferences: the model generates responses, people (or a model standing in for them) rank the responses, a reward model is fitted to those rankings, and the language model is optimised — usually with a policy-gradient method — to produce responses the reward model scores highly.
 
-> The technical core is borrowed directly from [Reinforcement Learning](/view.html?p=notes/epistemica/adaptative/reinforcement-learning-rl.md): the policy is the language model, the action is a token, the trajectory is a response, and the reward is a scalar that arrives at the end. What is new is the reward — not a game score or a control objective, but a learned model of what people prefer.
+> The technical core is borrowed directly from [Reinforcement Learning](/view.html?p=notes/technica/cybernetic/reinforcement-learning-rl.md): the policy is the language model, the action is a token, the trajectory is a response, and the reward is a scalar that arrives at the end. What is new is the reward — not a game score or a control objective, but a learned model of what people prefer.
 
 ## The pipeline
 
@@ -34,7 +34,7 @@ qa:
 | **RLAIF** | The same pipeline with a model as the labeller | AI preferences | Scales the labelling; inherits the labeller's biases |
 | **RLVR** | Reward from a verifier that can check the answer — tests, proofs, exact match | Rollouts against a checker | The reasoning-model route, where the reward is objective but only for checkable tasks |
 
-> The RL method is a policy-gradient method: PPO is the clipped surrogate described in [Policy Gradient Methods](/view.html?p=notes/epistemica/adaptative/policy-gradient-methods.md), with the language model as the stochastic policy. DPO removes the RL loop entirely by differentiating through the preference likelihood, which is why it is attractive when rollouts are the cost.
+> The RL method is a policy-gradient method: PPO is the clipped surrogate described in [Policy Gradient Methods](/view.html?p=notes/technica/cybernetic/policy-gradient-method.md), with the language model as the stochastic policy. DPO removes the RL loop entirely by differentiating through the preference likelihood, which is why it is attractive when rollouts are the cost.
 
 ## The policy and its fixed structure
 
@@ -67,9 +67,9 @@ qa:
 
 ## References
 
-- [Reinforcement Learning](/view.html?p=notes/epistemica/adaptative/reinforcement-learning-rl.md) — the master note and the algorithm families
-- [Policy Gradient Methods](/view.html?p=notes/epistemica/adaptative/policy-gradient-methods.md) — PPO, the algorithm inside the classical pipeline
-- [LLM System Modelling](/view.html?p=notes/epistemica/adaptative/theory/llm-system-modelling.md) — the model the post-training stage modifies
+- [Reinforcement Learning](/view.html?p=notes/technica/cybernetic/reinforcement-learning-rl.md) — the master note and the algorithm families
+- [Policy Gradient Methods](/view.html?p=notes/technica/cybernetic/policy-gradient-method.md) — PPO, the algorithm inside the classical pipeline
+- [LLM System Modelling](/view.html?p=notes/technica/cybernetic/theory/llm-system-modelling.md) — the model the post-training stage modifies
 - Ouyang, L., et al. (2022). Training language models to follow instructions with human feedback. *NeurIPS 35*. — InstructGPT, the canonical RLHF pipeline
 - Christiano, P., et al. (2017). Deep reinforcement learning from human preferences. *NeurIPS 30*. — the preference-reward method
 - Rafailov, R., et al. (2023). Direct preference optimization: Your language model is secretly a reward model. *NeurIPS 36*. — DPO

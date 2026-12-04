@@ -4,7 +4,7 @@ tags: [note, control, cybernetics, automation, technique]
 
 # Servomechanism
 
-> A **servomechanism** is a control system that drives a mechanical output — position, velocity, acceleration — to follow a reference by measuring the output and correcting the error. The name comes from the Latin *servus*: the mechanism serves the reference. It is the closed loop of the [control system](/view.html?p=notes/epistemica/adaptative/control-system.md) given a body to move, and the technical unit behind every positioning axis in numerical control, robotics and flight control.
+> A **servomechanism** is a control system that drives a mechanical output — position, velocity, acceleration — to follow a reference by measuring the output and correcting the error. The name comes from the Latin *servus*: the mechanism serves the reference. It is the closed loop of the [control system](/view.html?p=notes/technica/cybernetic/control-system.md) given a body to move, and the technical unit behind every positioning axis in numerical control, robotics and flight control.
 
 ## The loop
 
@@ -40,12 +40,12 @@ The distinction is in the reference. A **regulator** holds a value against distu
 
 The windmill's **fantail** kept the sails into the wind from the eighteenth century; Watt's **centrifugal governor** (1788) held engine speed by feeding back shaft speed; the **torpedo** needed heading control in the 1860s; Sperry's gyrocompass and gyrostabiliser took the servo to sea; fire-control and radar tracking in the Second World War produced the first large electrical and hydraulic servo systems. Numerical control, from 1952, put a servo on every machine axis, and the industrial robot, from 1961, put several on one arm.
 
-The concept was already general when it reached engineering: the same feedback loop appears in the [control system](/view.html?p=notes/epistemica/adaptative/control-system.md) of a plant, the governor of an engine and the stabiliser of a ship, which is why cybernetics treated the servo as its elementary case rather than its whole subject.
+The concept was already general when it reached engineering: the same feedback loop appears in the [control system](/view.html?p=notes/technica/cybernetic/control-system.md) of a plant, the governor of an engine and the stabiliser of a ship, which is why cybernetics treated the servo as its elementary case rather than its whole subject.
 
 ## References
 
 - [Servomechanism — Wikipedia](https://en.wikipedia.org/wiki/Servomechanism)
 - [Control system — Wikipedia](https://en.wikipedia.org/wiki/Control_system)
 - Tsien, H. S. (1954). *Engineering Cybernetics*. McGraw-Hill. [Corpus note](/view.html?p=documents/books/tsien-1954-engineering-cybernetics.md)
-- [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) — the general loop this mechanism instantiates
+- [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) — the general loop this mechanism instantiates
 - [Computer Numerical Control (CNC)](/view.html?p=notes/technica/robotics/computer-numerical-control-cnc.md) — the positioning servo as a production system

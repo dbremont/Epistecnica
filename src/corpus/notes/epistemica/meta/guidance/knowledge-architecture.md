@@ -130,5 +130,5 @@ The history of the architecture is the history of different answers to those thr
 - Yates, F. A. (1966). *The Art of Memory*. Routledge and Kegan Paul. [The Art of Memory](/view.html?p=documents/books/yates-1966-the-art-of-memory.md).
 - [Memory](/view.html?p=notes/epistemica/meta/guidance/memory.md) — the mnemonic tradition.
 - [Knowledge System](/view.html?p=notes/social/dynamic/knowledge/knowledge-system.md) — the knowledge system as a social arrangement.
-- [Knowledge Graph](/view.html?p=notes/epistemica/adaptative/domain/retrieval/knowledge-graph.md) — the modern graph form.
+- [Knowledge Graph](/view.html?p=notes/technica/cybernetic/domain/retrieval/knowledge-graph.md) — the modern graph form.
 - [Vannevar Bush](/view.html?p=notes/social/actor/private/persona/vannevar-bush.md) — the memex.

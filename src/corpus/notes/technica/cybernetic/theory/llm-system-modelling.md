@@ -402,9 +402,9 @@ Resources:
 - [https://arxiv.org/html/2511.04355v1](https://arxiv.org/html/2511.04355v1)
 - ….
 
-[Study Framework](llm-system-modelling/study-framework.md)
+[Study Framework](study-framework.md)
 
-[Coding Model Continuation Study](llm-system-modelling/coding-model-continuation-study.md)
+[Coding Model Continuation Study](coding-model-continuation-study.md)
 
 ## Log
 

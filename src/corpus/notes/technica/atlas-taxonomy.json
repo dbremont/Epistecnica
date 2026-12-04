@@ -923,7 +923,7 @@
   "parent": "cls-model-artifacts",
   "guide": "Production Virtual Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
-  "note": "epistemica/adaptative/architecture/transformer/transformer.md",
+  "note": "technica/cybernetic/architecture/transformer/transformer.md",
   "desc": "A stack of attention and feed-forward sublayers with learned weights — a virtual object whose identity is a checkpoint and a tokenizer."
  },
  {

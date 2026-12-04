@@ -291,7 +291,7 @@ Training
 - [Evaluation](evaluation/evaluation.md)
 - [Operation](operation.md)
 - [Robotic System](../robotics/robotic-system.md)
-- [LLM System Modelling](llm-system-modelling.md)
+- [LLM System Modelling](theory/llm-system-modelling.md)
 - [ ]  https://github.com/Tencent/AngelSpec
 - [ ]  https://kvcache-ai.github.io/AgentENV/  (Virtulization - Hardware Sharing) - Firecracker vs Docker.
 - [ ]  https://github.com/MoonshotAI/MoonEP

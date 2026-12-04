@@ -28,5 +28,5 @@ tags: [note, machine-learning, distillation, training]
 ## References
 
 - [MOPD (2026) — Multi-Teacher On-Policy Distillation](/view.html?p=documents/papers/mopd-2026.md) — the integration use
-- [Training](/view.html?p=notes/epistemica/adaptative/synthesis/training.md) — the training shelf
-- [Reinforcement Learning](/view.html?p=notes/epistemica/adaptative/reinforcement-learning-rl.md) — how the specialist teachers are made
+- [Training](/view.html?p=notes/technica/cybernetic/synthesis/training.md) — the training shelf
+- [Reinforcement Learning](/view.html?p=notes/technica/cybernetic/reinforcement-learning-rl.md) — how the specialist teachers are made

@@ -191,7 +191,7 @@ Key Questions:
 > **Reinforcement Learning (RL)** is a type of machine learning where an *agent* learns to make decisions by interacting with an *environment*, receiving *rewards* for good actions and adjusting its strategy over time to maximize long-term success.
 > 
 
-> See more in [Adaptative](/view.html?p=notes/epistemica/adaptative/adaptative.md).
+> See more in [Adaptative](/view.html?p=notes/technica/cybernetic/adaptative.md).
 > 
 
 ## Problem Encoding
@@ -403,7 +403,7 @@ Properties:
 > An **inference strategy** is a method used to guide, structure, or augment a model’s behavior *at inference time* (when it is generating outputs, not being trained).
 > 
 
-> See more in [Chain-of-thought (CoT)](/view.html?p=notes/epistemica/adaptative/application/chain-of-thought-cot.md).
+> See more in [Chain-of-thought (CoT)](/view.html?p=notes/technica/cybernetic/application/chain-of-thought-cot.md).
 > 
 
 | **Strategy** | **Description** |

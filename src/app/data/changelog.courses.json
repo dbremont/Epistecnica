@@ -765,6 +765,11 @@
     "kind": "feat",
     "summary": "Course added from MIT OCW (Spring 2004, Pucci de Farias): twenty-four lectures on large-scale dynamic programming - MDPs, value and policy iteration, average-cost problems, queueing networks, Q-learning and stochastic approximations, value function approximation, approximate linear programming, factored MDPs, policy search, POMDPs and PEGASUS - with the Bertsekas and Bertsekas-Tsitsiklis texts and the per-lecture papers.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },

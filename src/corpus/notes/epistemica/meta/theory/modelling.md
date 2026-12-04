@@ -435,7 +435,7 @@ Aphorisms:
 [Signal Processing](/view.html?p=notes/epistemica/signal/signal-processing.md)
 [Complexity Science](/view.html?p=notes/epistemica/complexity/complexity-science.md)
 [**Statistical Mechanics**](/view.html?p=notes/epistemica/singular/statistical-mechanics.md)
-[Adaptative](/view.html?p=notes/epistemica/adaptative/adaptative.md)
+[Adaptative](/view.html?p=notes/technica/cybernetic/adaptative.md)
 [Computational Science](/view.html?p=notes/epistemica/singular/science.md)
 [Formal Concept Analysis (FCA)](/view.html?p=notes/epistemica/singular/formal-concept-analysis-fca.md)
 [**System of Units of Measurement**](/view.html?p=notes/epistemica/quantification/isu.md)

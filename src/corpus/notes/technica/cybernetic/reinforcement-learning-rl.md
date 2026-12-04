@@ -106,11 +106,11 @@ state s_t ──▶ policy π(a | s) ──▶ action a_t ──▶ environment 
 
 ## References
 
-- [Policy Gradient Methods](/view.html?p=notes/epistemica/adaptative/policy-gradient-methods.md) — the gradient machinery behind the policy-based families
-- [Markov Decision Processes (MDP)](/view.html?p=notes/epistemica/adaptative/markov-decision-processes-mdp.md) — the formal object the loop samples
-- [Optimal Control](/view.html?p=notes/epistemica/adaptative/optimal-control-theory.md) · [Model Predictive Control](/view.html?p=notes/epistemica/adaptative/model-predictive-control-mpc.md) — the control-theory reading of the same problem
-- [Active Inference](/view.html?p=notes/epistemica/adaptative/active-inference.md) — the Bayesian statement of the objective
-- [RLHF](/view.html?p=notes/epistemica/adaptative/synthesis/reinforcement-learning-with-human-feedback-rlhf.md) — the LLM post-training application
+- [Policy Gradient Methods](/view.html?p=notes/technica/cybernetic/policy-gradient-method.md) — the gradient machinery behind the policy-based families
+- [Markov Decision Processes (MDP)](/view.html?p=notes/technica/cybernetic/markov-decision-processes-mdp.md) — the formal object the loop samples
+- [Optimal Control](/view.html?p=notes/technica/cybernetic/optimal-control-theory.md) · [Model Predictive Control](/view.html?p=notes/technica/cybernetic/model-predictive-control-mpc.md) — the control-theory reading of the same problem
+- [Active Inference](/view.html?p=notes/technica/cybernetic/active-inference.md) — the Bayesian statement of the objective
+- [RLHF](/view.html?p=notes/technica/cybernetic/synthesis/reinforcement-learning-with-human-feedback-rlhf.md) — the LLM post-training application
 - https://en.wikipedia.org/wiki/Reinforcement_learning
 - [General Reinforcement Learning in the Browser](https://github.com/aslanides/aixijs)
 - [Introduction to Reinforcement Learning](https://www.youtube.com/watch?v=xMZE-9WECQE)

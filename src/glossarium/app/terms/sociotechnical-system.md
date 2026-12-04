@@ -11,5 +11,5 @@ In the corpus, the technical facet reads such a system through its transformatio
 - Trist, E. L., & Bamforth, K. W. (1951). Some Social and Psychological Consequences of the Longwall Method of Coal-Getting. *Human Relations*, 4(1), 3–38.
 - Emery, F. E., & Trist, E. L. (1960). Socio-technical Systems. In *Management Sciences, Models and Techniques*. Pergamon.
 - Bijker, W. E., Hughes, T. P., & Pinch, T. (eds.) (1987). *The Social Construction of Technological Systems*. MIT Press.
-- [System](/view.html?p=notes/epistemica/adaptative/system/system.md)
+- [System](/view.html?p=notes/technica/cybernetic/system/system.md)
 - [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md)

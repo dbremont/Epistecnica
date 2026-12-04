@@ -35,7 +35,7 @@ The facets are adjacent, not identical. A thermostat is a technical object and a
 - **The ensemble** — humans and machines acting as one configuration: human-in-the-loop, algorithmic management, mixed agency.
 - **Accountability** — liability and answerability along the delegation chain.
 - **Governance** — the policy that bounds the delegation: [Computation Policy](/view.html?p=notes/social/collective/governance/domain/computation/computation-policy.md).
-- **The technique** — the [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) and the [Active Inference System](/view.html?p=notes/epistemica/adaptative/ais.md) that realize the loop.
+- **The technique** — the [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) and the [Active Inference System](/view.html?p=notes/technica/cybernetic/ais.md) that realize the loop.
 
 ## What it explains, and what it does not
 
@@ -54,7 +54,7 @@ It explains nothing about the machine's aesthetics, its physics or its training 
 | Trust and coupling | `social/synontic/trust.md` |
 | Accountability and liability | `social/normative/` |
 | Governance | `social/collective/governance/domain/computation/` |
-| The technique | `epistemica/adaptative/` |
+| The technique | `technica/cybernetic/` |
 
 Each element keeps its own type; the facet scopes the inquiry and adds no row to the decompositions.
 

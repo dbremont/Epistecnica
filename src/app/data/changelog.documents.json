@@ -32631,6 +32631,11 @@
     "kind": "create",
     "summary": "Add Engineering Cybernetics: the controller and controlled-object formulation behind the task-specific reading of the catch-up system.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -35320,6 +35325,11 @@
     "kind": "feat",
     "summary": "Entry created for Cache-to-Cache (ICLR 2026): the interface as the bottleneck in multi-LLM systems, the oracle evidence that KV-cache semantics can be enriched without enlarging the cache, the projection-and-gate design, the accuracy and latency results against text communication, and the structural caveat that the projection is learned per model pair rather than being a protocol.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -36216,6 +36226,11 @@
     "kind": "feat",
     "summary": "Entry created for the 2026 Emergent Models paper, with the arXiv identifier: the substrate architecture (simple local rule, adaptive iteration, interface to the task), evolutionary training rather than gradient descent, the hypothesis stated as a hypothesis, and the reading of the CA-as-learner as the computational claim turned into a learning paradigm.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -38814,6 +38829,11 @@
     "kind": "feat",
     "summary": "Entry created for MOPD: the four failed routes to capability integration (off-policy finetune, Mix-RL, cascade RL, parameter merging) tabulated with their specific failure, the multi-teacher on-policy distillation route as the DAgger fix applied per domain, and the structural consequence that capability development becomes parallel and modular.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -40392,6 +40412,11 @@
     "kind": "feat",
     "summary": "Entry created for the 2026 ternary-LLM compression paper: the log2(3) entropy floor, the five-trit packing and the 1.625-bit rounding of deployed formats, the paper's claim to go below the floor by dropping the independence/uniformity assumption, and the note that the abstract states the direction rather than the full method.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },
@@ -40600,6 +40625,11 @@
     "summary": "retarget the generative-model link after the computational model move",
     "commit": "d80e97695a85d4e0a37863c5a58a6382498721cb",
     "before": "14ffe2e962f328e67dfebe5933334249c774cf3f"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "refactor",
+    "summary": "Retarget the adaptative links to the technica cybernetic shelf."
    }
   ]
  },

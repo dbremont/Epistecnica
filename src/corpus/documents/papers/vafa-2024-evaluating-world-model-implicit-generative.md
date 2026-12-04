@@ -52,4 +52,4 @@ There are two separate tests:
 - Shalizi, C. R., & Crutchfield, J. P. (2001). *Computational Mechanics: Pattern and Prediction, Structure and Simplicity*. Journal of Statistical Physics, 104, 817–879.
 - [Generative Model](/view.html?p=notes/epistemica/observational/computational/generative-model.md)
 - [Computational Learning](/view.html?p=notes/epistemica/observational/computational/computational-learning.md)
-- [Active Inference](/view.html?p=notes/epistemica/adaptative/active-inference.md)
+- [Active Inference](/view.html?p=notes/technica/cybernetic/active-inference.md)

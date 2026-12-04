@@ -25,5 +25,5 @@ tags: [document, paper, machine-learning, cellular-automata, emergence, computat
 
 - [Emergent Models — arXiv](https://arxiv.org/abs/2608.14019)
 - [Cellular Automata](/view.html?p=notes/epistemica/mathematical/change/cellular-automata.md) — the substrate, and the Turing-completeness argument
-- [Adaptive Systems](/view.html?p=notes/epistemica/adaptative/adaptative.md) — the learning frame
+- [Adaptive Systems](/view.html?p=notes/technica/cybernetic/adaptative.md) — the learning frame
 - [Evolutionary Computation](/view.html?p=notes/epistemica/optimization/evolutionary-computation.md) — the training method

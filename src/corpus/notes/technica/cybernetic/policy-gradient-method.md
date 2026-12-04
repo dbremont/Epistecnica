@@ -63,7 +63,7 @@ qa:
 
 ## Where it sits
 
-> Policy gradient is the optimisation machinery of the policy-based and actor-critic families in [Reinforcement Learning](/view.html?p=notes/epistemica/adaptative/reinforcement-learning-rl.md); its objective is the return defined on the [Markov Decision Process](/view.html?p=notes/epistemica/adaptative/markov-decision-processes-mdp.md); and it is the algorithm inside [RLHF](/view.html?p=notes/epistemica/adaptative/synthesis/reinforcement-learning-with-human-feedback-rlhf.md), where the policy is a language model and the reward comes from a learned model of human preference.
+> Policy gradient is the optimisation machinery of the policy-based and actor-critic families in [Reinforcement Learning](/view.html?p=notes/technica/cybernetic/reinforcement-learning-rl.md); its objective is the return defined on the [Markov Decision Process](/view.html?p=notes/technica/cybernetic/markov-decision-processes-mdp.md); and it is the algorithm inside [RLHF](/view.html?p=notes/technica/cybernetic/synthesis/reinforcement-learning-with-human-feedback-rlhf.md), where the policy is a language model and the reward comes from a learned model of human preference.
 
 ## References
 
@@ -73,5 +73,5 @@ qa:
 - Schulman, J., Levine, S., Abbeel, P., Jordan, M., & Moritz, P. (2015). Trust region policy optimization. *ICML*. — TRPO
 - Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). Proximal policy optimization algorithms. arXiv:1707.06347 — PPO
 - Haarnoja, T., Zhou, A., Abbeel, P., & Levine, S. (2018). Soft actor-critic: Off-policy maximum entropy deep reinforcement learning with a stochastic actor. *ICML*. — SAC
-- [Reinforcement Learning](/view.html?p=notes/epistemica/adaptative/reinforcement-learning-rl.md) — the master note and the algorithm families
-- [Markov Decision Process](/view.html?p=notes/epistemica/adaptative/markov-decision-processes-mdp.md) — the objective's formal setting
+- [Reinforcement Learning](/view.html?p=notes/technica/cybernetic/reinforcement-learning-rl.md) — the master note and the algorithm families
+- [Markov Decision Process](/view.html?p=notes/technica/cybernetic/markov-decision-processes-mdp.md) — the objective's formal setting

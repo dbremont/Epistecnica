@@ -51,7 +51,7 @@ That is why [mechanism design](/view.html?p=notes/epistemica/mechanism/mechanism
 
 ## Three modelling idioms
 
-- **Control theory** — the loop as a transfer function; gain, phase, stability. See [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) and [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md).
+- **Control theory** — the loop as a transfer function; gain, phase, stability. See [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) and [Servomechanism](/view.html?p=notes/technica/cybernetic/servomechanism.md).
 - **System dynamics** — the loop as stocks and flows with delays; the idiom for policy resistance and overshoot.
 - **Agent-based modelling** — the loop as agents responding to local signals; the idiom for heterogeneity and emergence.
 
@@ -63,8 +63,8 @@ The catalogue of signals — natural and economic — lives in [Feedback](/view.
 - [Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md) — the theory of loops with strategic agents.
 - [Incentive](/view.html?p=notes/epistemica/mechanism/incentive.md) — the action → feedback pair.
 - [Incentive Structure](/view.html?p=notes/epistemica/mechanism/incentive-structure.md) — the arrangement the loop runs through.
-- [Control System](/view.html?p=notes/epistemica/adaptative/control-system.md) · [Servomechanism](/view.html?p=notes/epistemica/adaptative/servomechanism.md) — the engineering form of the loop.
-- [Cybernetics](/view.html?p=notes/epistemica/adaptative/cybernetics.md) — the general theory of control and communication.
+- [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) · [Servomechanism](/view.html?p=notes/technica/cybernetic/servomechanism.md) — the engineering form of the loop.
+- [Cybernetics](/view.html?p=notes/technica/cybernetic/cybernetics.md) — the general theory of control and communication.
 - [Atlas of Collective Action Pathology and Antipattern](/corpus/notes/social/representation/collective-action-antipatterns.html) — what happens when the loop is gamed.
 
 ## References
