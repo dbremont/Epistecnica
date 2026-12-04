@@ -100690,7 +100690,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Complete the unfinished stub: the reproduction-failure definition, the sources and forms of crisis, and the link to economy self-sustainability."
+    "summary": "Complete the unfinished stub: the reproduction-failure definition, the sources and forms of crisis, and the link to economy self-sustainability.",
+    "commit": "906fa5d658104674cfc602d1a61ebd570cf97021",
+    "before": "ccee960b50ce0c2825a0deb587addd6efbe55791"
    }
   ]
  },
@@ -102284,7 +102286,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Add the system-level notes index and link economy self-sustainability from the shelf master."
+    "summary": "Add the system-level notes index and link economy self-sustainability from the shelf master.",
+    "commit": "906fa5d658104674cfc602d1a61ebd570cf97021",
+    "before": "ccee960b50ce0c2825a0deb587addd6efbe55791"
    }
   ]
  },
@@ -170063,7 +170067,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Add the economy self-sustainability note: the economy as the interaction layer, the conditions of self-sustenance, technique as a deflationary force, the lineage, the naming survey, the autarkic and excess-viability cases, and the failure condition."
+    "summary": "Add the economy self-sustainability note: the economy as the interaction layer, the conditions of self-sustenance, technique as a deflationary force, the lineage, the naming survey, the autarkic and excess-viability cases, and the failure condition.",
+    "commit": "906fa5d658104674cfc602d1a61ebd570cf97021"
    }
   ]
  }
