@@ -166828,7 +166828,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Autoregia master note from the Autoregia Notion export and turn it into the shelf master."
+    "summary": "Import the Autoregia master note from the Autoregia Notion export and turn it into the shelf master.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166838,7 +166839,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Life note (philosophy of life and normative theories) from the Autoregia Notion export."
+    "summary": "Import the Life note (philosophy of life and normative theories) from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166848,7 +166850,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Medicine note (problem, technique and area space) from the Autoregia Notion export."
+    "summary": "Import the Medicine note (problem, technique and area space) from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166858,7 +166861,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Anthropology note (philosophical-anthropology questions) from the Autoregia Notion export."
+    "summary": "Import the Anthropology note (philosophical-anthropology questions) from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166868,7 +166872,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Mental Health note (problem, technique, field and school space) from the Autoregia Notion export."
+    "summary": "Import the Mental Health note (problem, technique, field and school space) from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166878,7 +166883,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Personal Accounting note (Personal Accounting Framework and technique table) from the Autoregia Notion export."
+    "summary": "Import the Personal Accounting note (Personal Accounting Framework and technique table) from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166888,7 +166894,8 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Import the Personal Asset Inventory System (PAIS) stub from the Autoregia Notion export."
+    "summary": "Import the Personal Asset Inventory System (PAIS) stub from the Autoregia Notion export.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166898,7 +166905,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-collection-of-bash-utilities-for-everyday-tasks.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-collection-of-bash-utilities-for-everyday-tasks.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166908,7 +166916,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-general-guide-to-representation-estimation.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-general-guide-to-representation-estimation.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166918,7 +166927,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-general-guide-to-system-performance-analysis.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-general-guide-to-system-performance-analysis.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166928,7 +166938,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-general-set-of-programming-tips.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-general-set-of-programming-tips.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166938,7 +166949,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guid-to-rooting-phone-systems.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guid-to-rooting-phone-systems.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166948,7 +166960,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-on-ai-assisted-programming.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-on-ai-assisted-programming.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166958,7 +166971,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-on-becoming-a-great-thinker.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-on-becoming-a-great-thinker.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166968,7 +166982,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-on-intellectuals-dialogs.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-on-intellectuals-dialogs.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166978,7 +166993,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-on-the-use-of-algebra-in-computer-science.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-on-the-use-of-algebra-in-computer-science.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166988,7 +167004,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-a-production-observability-system.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-a-production-observability-system.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -166998,7 +167015,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-action.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-action.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167008,7 +167026,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-agentic-driven-production.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-agentic-driven-production.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167018,7 +167037,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-akamai-linode.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-akamai-linode.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167028,7 +167048,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-anki.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-anki.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167038,7 +167059,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-bibliography.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-bibliography.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167048,7 +167070,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-binary-tools.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-binary-tools.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167058,7 +167081,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-build-debug-the-linux-kernel.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-build-debug-the-linux-kernel.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167068,7 +167092,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-building-knowledge-forest.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-building-knowledge-forest.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167078,7 +167103,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-clipboard-management.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-clipboard-management.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167088,7 +167114,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-cloud-storage.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-cloud-storage.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167098,7 +167125,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-communication.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-communication.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167108,7 +167136,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-computer-science-research.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-computer-science-research.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167118,7 +167147,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-cron-jobs.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-cron-jobs.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167128,7 +167158,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-curl.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-curl.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167138,7 +167169,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-daily-log.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-daily-log.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167148,7 +167180,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-dbeaver.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-dbeaver.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167158,7 +167191,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-debug-others-people-s-minds.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-debug-others-people-s-minds.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167168,7 +167202,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-dotfiles-configs-management.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-dotfiles-configs-management.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167178,7 +167213,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-elfutils.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-elfutils.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167188,7 +167224,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-emails.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-emails.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167198,7 +167235,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-gnu-binutils.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-gnu-binutils.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167208,7 +167246,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-google-search.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-google-search.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167218,7 +167257,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-grep.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-grep.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167228,7 +167268,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-hardware-hacking.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-hardware-hacking.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167238,7 +167279,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-ideas-generation-evaluation.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-ideas-generation-evaluation.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167248,7 +167290,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-image-processing.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-image-processing.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167258,7 +167301,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-implementing-a-let-s-encrypt-certificat.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-implementing-a-let-s-encrypt-certificat.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167268,7 +167312,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-improve-spanish-diction.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-improve-spanish-diction.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167278,7 +167323,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-improving-computational-systems-in-a-pr.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-improving-computational-systems-in-a-pr.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167288,7 +167334,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-language-and-cognition.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-language-and-cognition.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167298,7 +167345,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-linux-tools.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-linux-tools.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167308,7 +167356,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-literature-review.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-literature-review.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167318,7 +167367,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-long-term-information-storage.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-long-term-information-storage.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167328,7 +167378,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-mastering-the-art-of-beautiful-technica.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-mastering-the-art-of-beautiful-technica.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167338,7 +167389,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-mathematical-frameworks.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-mathematical-frameworks.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167348,7 +167400,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-mathematical-problem-solving.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-mathematical-problem-solving.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167358,7 +167411,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-ml-infrastructure-tooling.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-ml-infrastructure-tooling.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167368,7 +167422,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-negotiation.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-negotiation.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167378,7 +167433,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-neuroscience-research.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-neuroscience-research.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167388,7 +167444,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-notion.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-notion.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167398,7 +167455,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-personal-getting-things-done-gtd-sy.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-personal-getting-things-done-gtd-sy.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167408,7 +167466,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-personal-knowledge-management.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-personal-knowledge-management.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167418,7 +167477,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-programming-languages.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-programming-languages.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167428,7 +167488,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-questioning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-questioning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167438,7 +167499,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-reading-biography.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-reading-biography.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167448,7 +167510,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-reading.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-reading.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167458,7 +167521,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-social-science-research.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-social-science-research.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167468,7 +167532,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-standards-computational-system-performa.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-standards-computational-system-performa.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167478,7 +167543,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-study-human-languages.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-study-human-languages.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167488,7 +167554,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-study-programming-language.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-study-programming-language.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167498,7 +167565,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-study-social-reality.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-study-social-reality.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167508,7 +167576,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-study.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-study.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167518,7 +167587,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-system-performance-analysis.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-system-performance-analysis.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167528,7 +167598,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-tagging-system.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-tagging-system.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167538,7 +167609,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-the-learning-log.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-the-learning-log.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167548,7 +167620,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-the-philosopher-toolbox.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-the-philosopher-toolbox.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167558,7 +167631,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-the-study-of-modeling-tools.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-the-study-of-modeling-tools.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167568,7 +167642,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-thinking-deeply-about-software-systems.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-thinking-deeply-about-software-systems.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167578,7 +167653,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-time-management.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-time-management.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167588,7 +167664,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-times-series-regime-change.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-times-series-regime-change.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167598,7 +167675,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-trello.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-trello.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167608,7 +167686,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-vimium.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-vimium.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167618,7 +167697,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-wealth-preservation.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-wealth-preservation.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167628,7 +167708,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-wetty.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-wetty.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167638,7 +167719,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-guide-to-writing.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-guide-to-writing.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167648,7 +167730,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-practical-guide-to-1password.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-practical-guide-to-1password.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167658,7 +167741,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/a-set-of-mental-models-about-ml.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/a-set-of-mental-models-about-ml.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167668,7 +167752,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-hair-loss.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-hair-loss.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167678,7 +167763,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-limits-of-things.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-limits-of-things.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167688,7 +167774,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-pattern-prediction-randomness-and-ex.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-pattern-prediction-randomness-and-ex.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167698,7 +167785,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-personal-programming-workflow.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-personal-programming-workflow.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167708,7 +167796,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-representation-in-computationally-synt.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-representation-in-computationally-synt.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167725,7 +167814,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/an-essay-on-self-education.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/an-essay-on-self-education.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167735,7 +167825,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/aromatization/an-essay-on-clothes-aromataization.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/aromatization/an-essay-on-clothes-aromataization.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167745,7 +167836,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/aromatization/an-essay-on-essential-oils.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/aromatization/an-essay-on-essential-oils.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167755,7 +167847,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/aromatization/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/aromatization/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167765,7 +167858,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/boud-s-model-of-reflection.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/boud-s-model-of-reflection.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167775,7 +167869,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/breviarium.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/breviarium.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167785,7 +167880,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/brookfield-s-reflective-framework.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/brookfield-s-reflective-framework.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167795,7 +167891,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cleaning/a-guide-on-book-cleaning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cleaning/a-guide-on-book-cleaning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167805,7 +167902,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-cleaning-electronic-devices.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-cleaning-electronic-devices.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167815,7 +167913,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-clothing-cleaning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-clothing-cleaning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167825,7 +167924,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-house-cleaning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cleaning/an-essay-on-house-cleaning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167835,7 +167935,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cleaning/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cleaning/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167845,7 +167946,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/commonplace-book.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/commonplace-book.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167855,7 +167957,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/como-remover-los-primeros-x-bytes-de-un-archivo.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/como-remover-los-primeros-x-bytes-de-un-archivo.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167865,7 +167968,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/an-essay-on-air-fryer.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/an-essay-on-air-fryer.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167875,7 +167979,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/an-essay-on-fridge-organization.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/an-essay-on-fridge-organization.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167885,7 +167990,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/an-essay-on-induction-cooking.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/an-essay-on-induction-cooking.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167895,7 +168001,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/processing/conseva/conserva.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/processing/conseva/conserva.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167905,7 +168012,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/processing/conseva/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/processing/conseva/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167915,7 +168023,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/processing/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/processing/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167925,7 +168034,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167935,7 +168045,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cooking/recipe/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cooking/recipe/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167945,7 +168056,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/cybernetic-framework-of-human-systems.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/cybernetic-framework-of-human-systems.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167955,7 +168067,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/epistemic-tool-template.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/epistemic-tool-template.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167965,7 +168078,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/general-topic-note-template.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/general-topic-note-template.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167975,7 +168089,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/gibbs-reflective-cycle.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/gibbs-reflective-cycle.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167985,7 +168100,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/guia.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/guia.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -167995,7 +168111,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/guide-to-observability-tools-for-c-c-on-linux.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/guide-to-observability-tools-for-c-c-on-linux.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168005,7 +168122,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-air-conditioning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-air-conditioning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168015,7 +168133,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-bricolage.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-bricolage.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168025,7 +168144,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-ceiling-fan.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-ceiling-fan.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168035,7 +168155,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-drill.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-drill.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168045,7 +168166,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-house-electricty.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-house-electricty.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168055,7 +168177,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-screw.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-screw.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168065,7 +168188,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-wall-mountin.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-wall-mountin.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168075,7 +168199,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/an-essay-on-washer-dryer.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/an-essay-on-washer-dryer.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168085,7 +168210,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/organization/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/organization/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168095,7 +168221,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/house/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/house/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168105,7 +168232,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-i-intercept-and-reuse-an-existing-database.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-i-intercept-and-reuse-an-existing-database.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168115,7 +168243,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-i-use-grep-to-show-just-filenames-on-linux.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-i-use-grep-to-show-just-filenames-on-linux.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168125,7 +168254,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-capture-and-analyze-network-traffic-on.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-capture-and-analyze-network-traffic-on.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168135,7 +168265,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-convert-binary-data-into-a-hexadecimal.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-convert-binary-data-into-a-hexadecimal.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168145,7 +168276,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-determine-the-compilation-and-linking.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-determine-the-compilation-and-linking.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168155,7 +168287,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-display-a-terminal-based-matrix-style.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-display-a-terminal-based-matrix-style.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168165,7 +168298,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-list-detailed-information-about-all-pc.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-list-detailed-information-about-all-pc.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168175,7 +168309,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-list-open-files-and-the-processes-that.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-list-open-files-and-the-processes-that.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168185,7 +168320,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-monitor-system-performance-metrics-suc.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-monitor-system-performance-metrics-suc.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168195,7 +168331,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-obtain-detailed-hardware-information-a.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-obtain-detailed-hardware-information-a.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168205,7 +168342,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-refer-to-a-terminal-interface-in-linux.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-refer-to-a-terminal-interface-in-linux.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168215,7 +168353,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-can-you-visualize-real-time-system-resource-us.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-can-you-visualize-real-time-system-resource-us.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168225,7 +168364,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-do-we-organize-many-to-many-relations-in-knowl.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-do-we-organize-many-to-many-relations-in-knowl.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168235,7 +168375,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-do-you-search-for-all-files-in-linux-using-the.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-do-you-search-for-all-files-in-linux-using-the.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168245,7 +168386,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-do-you-store-share-text-online.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-do-you-store-share-text-online.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168255,7 +168397,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-choose-good-papers-to-read-improve-my-kno.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-choose-good-papers-to-read-improve-my-kno.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168265,7 +168408,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-configure-networking-on-a-virtual-machine.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-configure-networking-on-a-virtual-machine.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168275,7 +168419,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-convert-json-structures-to-pandas-dataframe.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-convert-json-structures-to-pandas-dataframe.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168285,7 +168430,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-create-a-patch-file.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-create-a-patch-file.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168295,7 +168441,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-get-the-command-line-args-passed-to-a-runni.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-get-the-command-line-args-passed-to-a-runni.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168305,7 +168452,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-name-things.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-name-things.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168315,7 +168463,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-pick-a-random-element-from-a-list-in-linu.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-pick-a-random-element-from-a-list-in-linu.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168325,7 +168474,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-profile-an-algorithm.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-profile-an-algorithm.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168335,7 +168485,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-query-search-installed-libraries-in-ubuntu.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-query-search-installed-libraries-in-ubuntu.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168345,7 +168496,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-see-the-diff-between-two-files-in-linux.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-see-the-diff-between-two-files-in-linux.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168355,7 +168507,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-split-a-file-in-linux.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-split-a-file-in-linux.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168365,7 +168518,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/how-to-study-quantum-mechanics.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/how-to-study-quantum-mechanics.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168375,7 +168529,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/johns-model-for-structured-reflection.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/johns-model-for-structured-reflection.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168385,7 +168540,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/knowledge-system.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/knowledge-system.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168395,7 +168551,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/on-the-limits-of-language-for-representation-and-i.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/on-the-limits-of-language-for-representation-and-i.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168405,7 +168562,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/production-topic-note-template.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/production-topic-note-template.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168415,7 +168573,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/readme.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/readme.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168425,7 +168584,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/reflective-practice.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/reflective-practice.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168435,7 +168595,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/rolfe-s-framework-for-reflexive-learning.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/rolfe-s-framework-for-reflexive-learning.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168445,7 +168606,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/schon-s-reflective-practitioner-model.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/schon-s-reflective-practitioner-model.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168455,7 +168617,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/section-of-reality-template.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/section-of-reality-template.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168465,7 +168628,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/the-process-vs-the-result-a-praxis-based-reflectio.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/the-process-vs-the-result-a-praxis-based-reflectio.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168475,7 +168639,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/what-is-the-keyboard-layout-for-writing-spanish.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/what-is-the-keyboard-layout-for-writing-spanish.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168485,7 +168650,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/what-is-the-role-of-documentation-in-program-compr.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/what-is-the-role-of-documentation-in-program-compr.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168495,7 +168661,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/which-command-line-tool-is-used-to-count-lines-of.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/which-command-line-tool-is-used-to-count-lines-of.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168505,7 +168672,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/why-saying-we-will-explore-concept-x-is-idiotic.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/why-saying-we-will-explore-concept-x-is-idiotic.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168515,7 +168683,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/why-study-physics.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/why-study-physics.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168525,7 +168694,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-computation-flow-primitive.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-computation-flow-primitive.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168535,7 +168705,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-execution-system.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-execution-system.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168545,7 +168716,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-interoperability.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-interoperability.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168555,7 +168727,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-language-specification.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-language-specification.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168565,7 +168738,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-language-system-interface.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-language-system-interface.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168575,7 +168749,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-metaprogramming.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-metaprogramming.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168585,7 +168760,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-modularization.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-modularization.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168595,7 +168771,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-performance.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-performance.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168605,7 +168782,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-representation.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-representation.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168615,7 +168793,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-standard-library.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-standard-library.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168625,7 +168804,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-tooling-ecosystem.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-tooling-ecosystem.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168635,7 +168815,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/x-type-system.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/x-type-system.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168645,7 +168826,8 @@
    {
     "date": "2026-12-04",
     "kind": "move",
-    "summary": "Move from miscellanea/personal/zettelkasten-method.md: consolidate the personal corpus under the Autoregia shelf."
+    "summary": "Move from miscellanea/personal/zettelkasten-method.md: consolidate the personal corpus under the Autoregia shelf.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
    }
   ]
  },
@@ -168655,7 +168837,9 @@
    {
     "date": "2026-12-04",
     "kind": "create",
-    "summary": "Keep a moved-shelf stub at miscellanea/personal/ pointing at technica/autoregia/personal/."
+    "summary": "Keep a moved-shelf stub at miscellanea/personal/ pointing at technica/autoregia/personal/.",
+    "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb",
+    "before": "5dabdc5aa3adf2af460903677b1092f08a811a28"
    }
   ]
  }
