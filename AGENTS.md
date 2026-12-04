@@ -556,6 +556,14 @@ repeated design iterations. Follow them before inventing a new surface.
   keep the circuit and design notes. It is the electronic reading; the physical
   foundation stays in `fisicatecnica/`.
 
+- **Communication is the organizational-communication shelf**
+  (`technica/communication/`): the Communication master (`readme.md`) with the
+  data-flow, information-pathway, feedback, documentation, knowledge and
+  information-source questions, and the practical notes on communication
+  models, documentation models, meetings models, feedback life cycles and mail
+  strategies. It links the older Negotenica governance shells
+  (`technica/negotenica/toolkit/governance/`) without moving or editing them.
+
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own
   decomposition table. The engineering family: `geotechnical-engineering.md`

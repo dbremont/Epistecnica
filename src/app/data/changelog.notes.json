@@ -169276,5 +169276,65 @@
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
    }
   ]
+ },
+ {
+  "file_path": "technica/communication/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the Communication shelf master: the organizational-communication questions, the tool index, the mail strategies and the references."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/communication/communication-models.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the communication-models note: transmission, SMCR, transactional, media-richness and network-topology models, and how to choose one."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/communication/documentation-models.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the documentation-models note: the genres, the single-source, docs-as-code, Diátaxis, knowledge-base and records-management models, and the document lifecycle."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/communication/meetings-models.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the meetings-models note: the meeting formats, the memorandum/minuta pair, the protocol and the decision record."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/communication/feedback-life-cycle-models.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the feedback-life-cycle note: the loop stages, PDCA, OODA, single/double-loop learning, after-action review and the loop measurements."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/communication/mail-strategies.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "create",
+    "summary": "Create the mail-strategies note: the working strategies, the email norms and the channel limits."
+   }
+  ]
  }
 ]

@@ -249,6 +249,24 @@ note, the component, circuit, design and sensing notes, and the normalized
   through the retargeted links; the atlas forest is unchanged.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Communication corpus
+
+`/corpus/notes/technica/communication/` holds the organizational-communication
+shelf: the Communication master (`readme.md`), the communication-model,
+documentation-model, meetings-model, feedback-life-cycle and mail-strategy
+notes.
+
+- The master carries the firm-side questions — data-flow topology, problem
+  solving, information pathways, feedback-loop structure, documentation
+  models, knowledge preservation and propagation, information recall and
+  information sources — and the reference list of the source working note.
+- The practical notes are authored for the shelf. The older Negotenica
+  governance shells (`enterprise-information-flow-models`, `business-mail`,
+  `meetings-models`, `mail-strategies`) stay in
+  `technica/negotenica/toolkit/governance/`; the shelf links them as the
+  earlier reading and does not move or edit them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Human corpus
 
 `data/nature/human/human/` holds the human cognition and behaviour notes migrated
