@@ -551,6 +551,24 @@
    "to": "social/dynamic/trade/bb-nn-model.md",
    "label": "BB–NN Model",
    "kind": "related"
+  },
+  {
+   "from": "technica/",
+   "to": "technica/autoregia/",
+   "label": "Autoregia",
+   "kind": "related"
+  },
+  {
+   "from": "technica/autoregia/",
+   "to": "technica/autoregia/personal/",
+   "label": "Personal",
+   "kind": "related"
+  },
+  {
+   "from": "miscellanea/",
+   "to": "technica/autoregia/personal/",
+   "label": "Personal",
+   "kind": "related"
   }
  ]
 }

@@ -50,9 +50,10 @@ src/app/                hub (index.html, /) + explorer.html (directory explorer)
 src/corpus/             content only: notes/ (sections + live notes), documents/
                             (papers, articles, books), courses/ (course dirs with
                             readme.md + lectures); the three READMEs sit here.
-                            Notes sections: epistemica, nature, personal,
-                            production (the Produciologia lab corpus), social,
-                            technica, unclassified
+                            Notes sections: epistemica, miscellanea, nature,
+                            social, technica (technica/autoregia/ is the
+                            personal well-being shelf and carries the personal
+                            corpus at personal/)
 src/glossarium/…        lexical corpus + catalog/term view + lookup popup — see src/glossarium/README.md
 src/qa/…                Q/A log + catalog/entry viewer — see src/qa/README.md
 spec/                   general spec + shared design system + epistemic-content extraction method
@@ -529,6 +530,13 @@ repeated design iterations. Follow them before inventing a new surface.
   scientific facet pages where it applies.
 
 ## On Technical Notes
+
+- **Autoregia is the personal well-being shelf** (`technica/autoregia/`): the
+  imported Autoregia master (`readme.md`), `life.md`, `medicine.md`,
+  `anthropology.md`, `mental-health.md`, `personal-accounting.md` and `pais.md`,
+  plus the former `miscellanea/personal/` working-knowledge forest now at
+  `personal/`. `miscellanea/personal/` keeps a moved-shelf stub; `links.json`
+  links the shelf from `technica/` and `miscellanea/`.
 
 - **Discipline notes** live in `miscellanea/discipline/` — one note per technical
   practice or technique, each with the technica shell and its own

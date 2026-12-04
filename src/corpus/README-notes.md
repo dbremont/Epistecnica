@@ -263,6 +263,16 @@ Change note.
   diagram — map, connectors, observational equivalence, identifiability.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Personal and Autoregia corpus
+
+`/corpus/notes/technica/autoregia/` is the personal well-being shelf: the
+Autoregia master (`readme.md`), the Life, Medicine, Anthropology, Mental
+Health, Personal Accounting and PAIS notes, and the former
+`miscellanea/personal/` working-knowledge forest under `personal/`.
+`miscellanea/personal/` keeps a moved-shelf stub.
+
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Catalog
 
 `/explorer.html` follows the Naturgnosis catalog model (the same engine is
