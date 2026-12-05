@@ -105720,6 +105720,11 @@
     "summary": "Add the Social Element, Onticity Map and Economy entries to the shelf.",
     "commit": "69c6673cb794cafb011d60c3ea16309d5e94c2e0",
     "before": "07483f2e871363ef8b7ccc751a0be0f8529dd4fa"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Remove the Onticity Map row and point the shelf at the merged Social Element note."
    }
   ]
  },
@@ -105827,6 +105832,11 @@
     "summary": "Point the ontology to the Social Element note and the moved Onticity Map.",
     "commit": "69c6673cb794cafb011d60c3ea16309d5e94c2e0",
     "before": "07483f2e871363ef8b7ccc751a0be0f8529dd4fa"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the onticity ladder links to the merged Social Element note."
    }
   ]
  },
@@ -180904,6 +180914,11 @@
     "kind": "feat",
     "summary": "Add the Social Element schema note and the space of social elements.",
     "commit": "69c6673cb794cafb011d60c3ea16309d5e94c2e0"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Absorb the Onticity Map into the Social Element note: the onticity ladder, element map, price case and open work."
    }
   ]
  },
@@ -180926,6 +180941,11 @@
     "kind": "move",
     "summary": "Move the onticity map from the representation guide to the meta shelf.",
     "commit": "69c6673cb794cafb011d60c3ea16309d5e94c2e0"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "merge",
+    "summary": "Merge into social-element.md."
    }
   ]
  }

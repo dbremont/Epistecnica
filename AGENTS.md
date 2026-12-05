@@ -204,13 +204,13 @@ frontend-facing surface in the deployment; there is no database behind it
   production matrix, productivity, utility, rent, scarcity, income,
   poverty, stagflation, technology and trade).
 - **`social/meta/` is the reflexive shelf** — the schema the social corpus is
-  written against: `social-element.md` (the root type and the space of social
-  elements), `facet.md` (the single facet catalogue), `social-ontology.md`,
-  `structure.md`, the method notes, and `guide/` (the onticity map and the
-  economic ontological scaffold, moved from the representation shelf). The
-  old social atlas survives at `social/representation/atlas.html` (“The
-  Architecture of Social Reality”); its former guide files now sit in
-  `social/meta/guide/`.
+  written against: `social-element.md` (the root type, the space of social
+  elements, and the onticity ladder), `facet.md` (the single facet
+  catalogue), `social-ontology.md`, `structure.md`, the method notes, and
+  `guide/` (the economic ontological scaffold, moved from the representation
+  shelf). The old social atlas survives at
+  `social/representation/atlas.html` (“The Architecture of Social Reality”);
+  its economic guide file now sits in `social/meta/guide/`.
 - A directory under `data/epistemica/` is a **target/operation scope**, not a
   metaphor: a cross-cutting method family is a tag. The former
   `natural-computing/` scope was dissolved on 2026-10-31 into the scopes that
