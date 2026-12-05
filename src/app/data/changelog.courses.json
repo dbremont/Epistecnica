@@ -633,7 +633,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Retarget the Chemical Engineering link after the discipline-shelf reorganization."
+    "summary": "Retarget the Chemical Engineering link after the discipline-shelf reorganization.",
+    "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
+    "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
    }
   ]
  },
