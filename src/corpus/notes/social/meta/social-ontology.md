@@ -8,6 +8,8 @@ tags: [note, social]
 
 > ⚠️ Note: To explore complex terrain, a map is often necessary, but it is always incomplete and can be flawed. **Exploration beyond the map is recommended** — to build a better map and to rediscover the terrain itself. The map should orient, not dictate.
 
+> **Where it stands.** This note supplies the substantive ontology that fills the root type. The root type and the classification space are stated in [Social Element](/view.html?p=notes/social/meta/social-element.md); the onticity ladder is developed in [Onticity Map](/view.html?p=notes/social/meta/guide/onticity-map.md).
+
 Doing:
 
 * **Threshold** – used in social network theory and collective behavior; the minimal number of adopters or participants required for a behavior, norm, or innovation to spread.
@@ -156,7 +158,7 @@ It supports stochastic modeling of perception errors, interpretation biases, and
 
 > Note: There should be a general ontological entry for Behavior; however, each Interaction Unit should also have its own specific Behavior entry reflecting its unique patterns of action and response.
 
-> See more in Onticity Map
+> See more in [Onticity Map](/view.html?p=notes/social/meta/guide/onticity-map.md).
 
 | **Level**         | **Ontological Element**        | **Description**                                                                                    | **Basic Ontological Form (If Applicable)**      | **Tags**                                  |
 | ----------------- | ------------------------------ | -------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ----------------------------------------- |

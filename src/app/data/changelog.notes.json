@@ -105713,6 +105713,11 @@
     "summary": "Mark Reflexivity as written and remove the broken Social Element Types row.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the Social Element, Onticity Map and Economy entries to the shelf."
    }
   ]
  },
@@ -105813,6 +105818,11 @@
     "summary": "Retarget the toolkit link to the guidance shelf.",
     "commit": "19c4939bdc907cde51bc270e2a38439a2e69a267",
     "before": "3e37e0b3a527e90a0f986b23f97a0aaf1e79f0bc"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Point the ontology to the Social Element note and the moved Onticity Map."
    }
   ]
  },
@@ -105836,6 +105846,11 @@
     "kind": "move",
     "summary": "Move from social/structural/structure.md, and absorb the one-line Hierarchy note: the social section no longer keeps a structural shelf, because this note argues structure is an analytical construct rather than an element type.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Retarget the Social Element link and remove the broken Social Element Types reference."
    }
   ]
  },
@@ -106687,6 +106702,11 @@
     "summary": "Link the peoples shelf from the social master.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3",
     "before": "eb746d4f7ad154014caaaa2a8694762b751e9a78"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the social element schema and the surviving social architecture atlas."
    }
   ]
  },
@@ -180865,6 +180885,36 @@
     "kind": "feat",
     "summary": "Add the David Graeber persona note with the Wikipedia and Anarchist Library links.",
     "commit": "826edfb7fccb98efd5050f3865f382af52d084c7"
+   }
+  ]
+ },
+ {
+  "file_path": "social/meta/social-element.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Social Element schema note and the space of social elements."
+   }
+  ]
+ },
+ {
+  "file_path": "social/meta/guide/economy.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move the economic ontological scaffold from the representation guide to the meta shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/meta/guide/onticity-map.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Move the onticity map from the representation guide to the meta shelf."
    }
   ]
  }

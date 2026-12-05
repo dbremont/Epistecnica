@@ -5,7 +5,7 @@ tags: [note, social, unfinished]
 
 > In this note, we will explore a highly relevant concept in the ontology of social reality.
 
-> **Where it stands.** This is the social section's argument that *structure* is not a social element type. It sits on the [Social Meta](/view.html?p=notes/social/meta/meta.md) shelf because that is the question it answers — *is this an element at all?* — and the corpus files no notes under a `Structure` kind. What the element notes do declare is the **Structural category** of element types (Social Compound, Region, City), catalogued in [Social Element Types](/view.html?p=notes/social/meta/social-element-types.md); the unsettled part is the criterion, not the filing.
+> **Where it stands.** This is the social section's argument that *structure* is not a social element type. It sits on the [Social Meta](/view.html?p=notes/social/meta/meta.md) shelf because that is the question it answers — *is this an element at all?* — and the corpus files no notes under a `Structure` kind. What the element notes do declare is the **Structural category** of element types (Social Compound, Region, City), stated in [Social Element](/view.html?p=notes/social/meta/social-element.md); the unsettled part is the criterion, not the filing.
 
 ## Guiding Questions
 

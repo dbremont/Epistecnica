@@ -13,11 +13,16 @@ tags: [note, social, social-ontology, meta]
 | Note | Answers |
 | --- | --- |
 | [Facet](/view.html?p=notes/social/meta/facet.md) | What a facet is, the authoritative catalogue of facets in use, facet against field, facets against layers, and the contract a per-facet note follows. |
+| [Social Element](/view.html?p=notes/social/meta/social-element.md) | What the root type is, the kinds it classifies, and the space in which an element is placed. |
 | [Social Ontology](/view.html?p=notes/social/meta/social-ontology.md) | What the elements of social reality are, and the formalism that types them. |
+| [Onticity Map](/view.html?p=notes/social/meta/guide/onticity-map.md) | Which elements are ontic, synontic or noetic, and how the onticity ladder reads. |
+| [Economy](/view.html?p=notes/social/meta/guide/economy.md) | The ontological scaffold of economic science, read through its primitive and derivative elements. |
 | [Structure](/view.html?p=notes/social/meta/structure.md) | Why *structure* is an analytical construct rather than an element type, and what the structural reading still has to explain. |
 | [Multi Layer](/view.html?p=notes/social/meta/multi-layer.md) | The element that inhabits more than one analytical layer at once — ontic and synontic, for instance. |
 | [Reflexivity](/view.html?p=notes/social/meta/reflexivity.md) | The fact that agents interpret the structures they are part of, and thereby alter them. |
 | [Contingency](/view.html?p=notes/social/meta/contingency.md) | The fact that a social arrangement could have been otherwise, so that its persistence needs explaining. |
+
+The guide material moved from the representation shelf sits in [`guide/`](/explorer.html?dir=notes/social/meta/guide): the onticity ladder and the economic scaffold are now read from here.
 
 The last three are placeholders: they are named and held in the shelf so the schema has a home. [Reflexivity](/view.html?p=notes/social/meta/reflexivity.md) is now worked in its note; [Multi Layer](/view.html?p=notes/social/meta/multi-layer.md) and [Contingency](/view.html?p=notes/social/meta/contingency.md) still wait for the note that states them.
 
@@ -36,6 +41,9 @@ Keeping them as separate notes also keeps the facet catalogue usable as a catalo
 ## References
 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
+- [Social Element](/view.html?p=notes/social/meta/social-element.md)
 - [Social Ontology](/view.html?p=notes/social/meta/social-ontology.md)
 - [Facet](/view.html?p=notes/social/meta/facet.md)
+- [Onticity Map](/view.html?p=notes/social/meta/guide/onticity-map.md)
+- [Economy](/view.html?p=notes/social/meta/guide/economy.md)
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) (the same shelf in the technica corpus)
