@@ -51,12 +51,17 @@ button:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px}
 /* ---------- breadcrumbs ---------- */
 
 /* ---------- header ---------- */
-.atlas-intro{max-width:900px;margin:18px 0 0;padding:0 0 0 17px;border-left:2px solid var(--accent-gold);font-size:15px;line-height:1.6;color:var(--text-secondary)}
+.atlas-hero{padding-bottom:1.6rem;border-bottom:1px solid var(--border-medium)}
+.atlas-kicker{margin-top:1.15rem;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-gold)}
+.atlas-intro{max-width:820px;margin:1.15rem 0 0;padding:0 0 0 17px;border-left:2px solid var(--accent-gold);font-size:15.5px;line-height:1.65;color:var(--text-secondary)}
 .atlas-intro b{font-weight:600;color:var(--text-primary)}
 
 /* ---------- viewbar ---------- */
-.viewbar{display:flex;align-items:center;gap:18px;width:100%;max-width:1280px;margin:0 auto;padding:8px 2rem;border-bottom:1px solid var(--border-subtle);min-height:46px;flex-shrink:0;background:var(--nav-bg)}
-#viewControls{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.viewbar{display:flex;align-items:center;gap:22px;width:100%;max-width:1280px;margin:0 auto;padding:10px 2rem;border-top:1px solid var(--border-medium);border-bottom:1px solid var(--border-strong);min-height:52px;flex-shrink:0;background:var(--bg-surface);box-shadow:inset 0 1px 0 rgba(255,255,255,.02)}
+.vb-group{display:flex;align-items:center;gap:10px;min-width:0}
+.vb-group.right{margin-left:auto;justify-content:flex-end}
+.vb-label{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);padding-right:10px;border-right:1px solid var(--border-subtle);white-space:nowrap}
+#viewControls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .tbtn{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;padding:5px 12px;border:1px solid var(--text-primary);background:transparent;cursor:pointer;transition:background .15s,color .15s}
 .tbtn:hover{background:var(--text-primary);color:var(--bg-void)}
 #atlasTools{position:relative;display:flex;align-items:center;gap:8px;flex-shrink:0}
@@ -79,7 +84,9 @@ button:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px}
 .csep{color:var(--border-strong)}
 
 /* ---------- main ---------- */
-main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;padding:0 2rem}
+main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;padding:0 2rem;position:relative}
+.atlas-canvas{box-shadow:inset 0 1px 0 var(--border-subtle)}
+.stage-label{position:absolute;z-index:6;top:12px;left:2.9rem;pointer-events:none;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);background:var(--bg-void);padding:3px 8px;border:1px solid var(--border-subtle)}
 #stage{flex:1;position:relative;overflow:hidden;background-image:radial-gradient(var(--border-strong) 1px,transparent 1.1px);background-size:24px 24px}
 #stage.view-tree{overflow:auto}
 #stage svg{display:block}
@@ -131,6 +138,12 @@ svg text{font-family:var(--font-mono);user-select:none}
 #tip b{font-weight:500}
 #tip .ts{opacity:.65}
 @media (max-width:1100px){#inspector{width:280px}}
+@media (max-width:900px){
+  .viewbar{flex-wrap:wrap;gap:10px}
+  .vb-group.right{margin-left:0;width:100%}
+  .vb-group.right #viewControls{margin-left:auto}
+  #atlasFind{width:min(230px,42vw)}
+}
 h1.note-title em{font-style:italic;color:var(--accent-gold)}
 .subtitle b{font-family:var(--font-mono);font-weight:400;font-size:11px;letter-spacing:.04em;color:var(--text-muted)}
     </style>
@@ -152,7 +165,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
     </div>
 </nav>
 
-<div class="masthead">
+<div class="masthead atlas-hero">
 <nav class="crumbs" aria-label="Breadcrumbs">
         <a href="/explorer.html">corpus</a><span class="sep">/</span>
         <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
@@ -160,13 +173,24 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
         <a href="/explorer.html?view=browse&amp;dir=notes/social/representation">representation</a><span class="sep">/</span>
         <span class="here">The Architecture of Social Reality</span>
     </nav>
+<div class="atlas-kicker">Type Atlas · Social Reality</div>
 <h1 class="note-title">The Architecture of <em>Social&nbsp;Reality</em></h1>
 <blockquote class="atlas-intro">Which set of social-element concepts is needed to parse the flux of social reality? In this diagram we expand the abstract <b>Social Element</b> into the type tree of <i>Philosophia Socialium et Operis</i> — agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics — factor each node into its prime generators, and link it to the corpus note that defines it.</blockquote>
 </div>
 
-<div class="viewbar"><div id="atlasTools"></div><div id="viewControls"></div></div>
+<div class="viewbar atlas-workbench">
+  <div class="vb-group">
+    <span class="vb-label">Find</span>
+    <div id="atlasTools"></div>
+  </div>
+  <div class="vb-group right">
+    <span class="vb-label">Tree</span>
+    <div id="viewControls"></div>
+  </div>
+</div>
 
-<main>
+<main class="atlas-canvas">
+  <div class="stage-label">Type tree · <span id="stageCount"></span> elements</div>
   <section id="stage"></section>
   <aside id="inspector"></aside>
 </main>
@@ -598,6 +622,7 @@ fetch('atlas.json', { cache: 'no-cache' }).then(function (r) {
   GENERATORS = Object.fromEntries(data.generators.map(function (g) { return [g.id, g]; }));
   GEN_ORDER = data.generators.map(function (g) { return g.id; });
   NODES = data.nodes;
+  document.getElementById('stageCount').textContent = NODES.length;
   buildDerived();
   SURFACE = currentSurface();
   wireShell();
