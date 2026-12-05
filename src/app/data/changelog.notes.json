@@ -179152,7 +179152,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link the David Graeber citation to the persona note and external archives."
+    "summary": "Link the David Graeber citation to the persona note and external archives.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7",
+    "before": "c4b63b9e357ef55cad40a9f1502eadfbe94153f9"
    }
   ]
  },
@@ -180534,7 +180536,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Add the Mary Douglas Wikipedia link and the 1964 matriliny and pawnship article to the Lele references."
+    "summary": "Add the Mary Douglas Wikipedia link and the 1964 matriliny and pawnship article to the Lele references.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7",
+    "before": "c4b63b9e357ef55cad40a9f1502eadfbe94153f9"
    }
   ]
  },
@@ -180550,7 +180554,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Link Mary Douglas from the Lele row in the Peoples table."
+    "summary": "Link Mary Douglas from the Lele row in the Peoples table.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7",
+    "before": "c4b63b9e357ef55cad40a9f1502eadfbe94153f9"
    }
   ]
  },
@@ -180835,7 +180841,8 @@
    {
     "date": "2026-12-04",
     "kind": "feat",
-    "summary": "Add the Mary Douglas persona note with the Wikipedia and JSTOR links."
+    "summary": "Add the Mary Douglas persona note with the Wikipedia and JSTOR links.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7"
    }
   ]
  },
@@ -180845,7 +180852,8 @@
    {
     "date": "2026-12-04",
     "kind": "feat",
-    "summary": "Add the M. N. Srinivas persona note with the Wikipedia link."
+    "summary": "Add the M. N. Srinivas persona note with the Wikipedia link.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7"
    }
   ]
  },
@@ -180855,7 +180863,8 @@
    {
     "date": "2026-12-04",
     "kind": "feat",
-    "summary": "Add the David Graeber persona note with the Wikipedia and Anarchist Library links."
+    "summary": "Add the David Graeber persona note with the Wikipedia and Anarchist Library links.",
+    "commit": "826edfb7fccb98efd5050f3865f382af52d084c7"
    }
   ]
  }
