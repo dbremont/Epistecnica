@@ -51,19 +51,11 @@ button:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px}
 /* ---------- breadcrumbs ---------- */
 
 /* ---------- header ---------- */
-#tabs{display:flex;flex-direction:row;width:100%;max-width:1280px;margin:0 auto;padding:0 2rem;flex-shrink:0;border-bottom:1px solid var(--border-subtle)}
-.tab{display:flex;align-items:baseline;gap:10px;padding:10px 20px 10px 0;border:0;border-bottom:2px solid transparent;background:none;cursor:pointer;text-align:left;opacity:.5;transition:opacity .18s}
-.tab:hover{opacity:.85}
-.tab.on{opacity:1;border-bottom-color:var(--accent-gold)}
-.tno{font-family:var(--font-mono);font-size:9.5px;color:var(--text-muted)}
-.tab.on .tno{color:var(--accent-gold)}
-.tname{font-family:var(--font-display);font-size:15.5px;font-weight:600;white-space:nowrap}
-.tab.on .tname{text-decoration:underline;text-decoration-color:var(--accent-gold);text-decoration-thickness:1.5px;text-underline-offset:4px}
-.td{margin-left:auto;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+.atlas-intro{max-width:900px;margin:18px 0 0;padding:0 0 0 17px;border-left:2px solid var(--accent-gold);font-size:15px;line-height:1.6;color:var(--text-secondary)}
+.atlas-intro b{font-weight:600;color:var(--text-primary)}
 
 /* ---------- viewbar ---------- */
-.viewbar{display:flex;align-items:center;gap:24px;width:100%;max-width:1280px;margin:0 auto;padding:8px 2rem;border-bottom:1px solid var(--border-subtle);min-height:46px;flex-shrink:0;background:var(--nav-bg)}
-#viewDesc{font-style:italic;font-size:13px;color:var(--text-secondary)}
+.viewbar{display:flex;align-items:center;gap:18px;width:100%;max-width:1280px;margin:0 auto;padding:8px 2rem;border-bottom:1px solid var(--border-subtle);min-height:46px;flex-shrink:0;background:var(--nav-bg)}
 #viewControls{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .tbtn{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;padding:5px 12px;border:1px solid var(--text-primary);background:transparent;cursor:pointer;transition:background .15s,color .15s}
 .tbtn:hover{background:var(--text-primary);color:var(--bg-void)}
@@ -78,6 +70,8 @@ button:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px}
 .afind-row .afn{font-size:12px;color:var(--text-primary)}
 .afind-row .afm{margin-left:auto;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
 .afind-none{padding:9px;font-family:var(--font-mono);font-size:10px;color:var(--text-muted)}
+.afind-count{padding:6px 9px;border-bottom:1px solid var(--border-subtle);font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.afind-hl{color:var(--accent-gold);font-weight:600}
 #crumb{display:flex;gap:2px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:10px}
 .crum{background:none;border:0;cursor:pointer;color:var(--text-muted);padding:2px 3px}
 .crum:hover{color:var(--accent-gold)}
@@ -100,7 +94,8 @@ main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;
 .ifact h4,.irels h4{font-family:var(--font-mono);font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);margin:16px 0 6px;padding-top:12px;border-top:1px solid var(--border-subtle)}
 .ifact h4{margin-top:0;padding-top:0;border-top:0}
 .fexpr{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
-.fchip{display:inline-flex;align-items:baseline;gap:2px;font-family:var(--font-mono);font-size:9.5px;line-height:1.4;color:var(--text-primary);border:1px solid var(--border-strong);background:var(--bg-surface);padding:3px 7px;border-radius:2px}
+.fchip{display:inline-flex;align-items:baseline;gap:2px;font-family:var(--font-mono);font-size:9.5px;line-height:1.4;color:var(--text-primary);border:1px solid var(--border-strong);background:var(--bg-surface);padding:3px 7px;border-radius:2px;cursor:pointer}
+.fchip:hover{border-color:var(--accent-gold);color:var(--accent-gold)}
 .fchip sup{font-size:7.5px;color:var(--accent-gold)}
 .fx{font-family:var(--font-mono);font-size:10px;color:var(--text-muted)}
 .fnote{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-top:7px}
@@ -127,6 +122,10 @@ svg text{font-family:var(--font-mono);user-select:none}
 .tn text{font-size:10.5px;fill:var(--text-secondary);cursor:pointer}
 .tn:hover text{fill:var(--accent-gold)}
 .tn.sel text{fill:var(--accent-gold);font-weight:500}
+.tn.sel circle{stroke:var(--accent-gold);stroke-width:2.6}
+.tn .tog{font-size:11px;fill:var(--text-muted);cursor:pointer;opacity:0;transition:opacity .12s}
+.tn:hover .tog,.tn.sel .tog{opacity:1}
+.tn .tog:hover{fill:var(--accent-gold)}
 
 #tip{position:fixed;z-index:60;pointer-events:none;background:var(--bg-elevated);color:var(--text-primary);border:1px solid var(--border-strong);font-family:var(--font-mono);font-size:10px;line-height:1.55;padding:7px 10px;border-radius:3px;max-width:270px;opacity:0;transition:opacity .12s}
 #tip b{font-weight:500}
@@ -162,15 +161,10 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
         <span class="here">The Architecture of Social Reality</span>
     </nav>
 <h1 class="note-title">The Architecture of <em>Social&nbsp;Reality</em></h1>
-<p class="subtitle">From the abstract <b>Social Element</b> — whose type of order is the <b>Social Order</b> — expanded into the full type tree of <i>Philosophia Socialium et Operis</i>: agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics. Two instruments, one dataset: the taxonomy and its proportions, with each element factored into prime generators and linked to its reference note.</p>
+<blockquote class="atlas-intro">Which set of social-element concepts is needed to parse the flux of social reality? In this diagram we expand the abstract <b>Social Element</b> into the type tree of <i>Philosophia Socialium et Operis</i> — agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics — factor each node into its prime generators, and link it to the corpus note that defines it.</blockquote>
 </div>
 
-<nav id="tabs">
-    <button class="tab" data-view="tree"><span class="tno">01</span><span class="tname">Dendrogram</span><span class="td">the taxonomy</span></button>
-    <button class="tab" data-view="sunburst"><span class="tno">02</span><span class="tname">Sunburst</span><span class="td">the proportions</span></button>
-  </nav>
-
-<div class="viewbar"><div id="atlasTools"></div><p id="viewDesc"></p><div id="viewControls"></div></div>
+<div class="viewbar"><div id="atlasTools"></div><div id="viewControls"></div></div>
 
 <main>
   <section id="stage"></section>
@@ -197,9 +191,9 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 /* ================= state + derived data ================= */
 var CATS = {}, GENERATORS = {}, GEN_ORDER = [], byId = {}, NODES = [], SURFACE = '#0b0e14';
 var depthOf = {}, SUBTREE = {};
-var CURRENT = null, SELECTED = null;
+var SELECTED = null, FINDER = null;
 
-var stage = document.getElementById('stage'), viewDesc = document.getElementById('viewDesc'),
+var stage = document.getElementById('stage'),
     vc = document.getElementById('viewControls'), inspector = document.getElementById('inspector'),
     tip = document.getElementById('tip');
 
@@ -244,8 +238,12 @@ function factorChips(n) {
   if (!parts.length) return '<span class="fx">unfactored</span>';
   return parts.map(function (f, i) {
     return (i ? '<span class="fx">·</span>' : '') +
-      '<span class="fchip">' + f.label + (f.count > 1 ? '<sup>' + f.count + '</sup>' : '') + '</span>';
+      '<button type="button" class="fchip" data-gen="' + f.id + '" title="' + (GENERATORS[f.id] || {}).description + '">' +
+      f.label + (f.count > 1 ? '<sup>' + f.count + '</sup>' : '') + '</button>';
   }).join('');
+}
+function factorText(n) {
+  return factorCounts(n).map(function (f) { return f.label + (f.count > 1 ? '²' : ''); }).join(' · ');
 }
 
 /* ================= shell, tooltip, inspector ================= */
@@ -294,17 +292,31 @@ function renderInspectorDefault() {
       }).join('') +
     '</div>';
 }
-inspector.addEventListener('click', function (e) { var b = e.target.closest('.relrow'); if (b) selectNode(b.dataset.go); });
+inspector.addEventListener('click', function (e) {
+  var b = e.target.closest('.relrow');
+  if (b) { selectNode(b.dataset.go); return; }
+  var f = e.target.closest('.fchip');
+  if (f && FINDER) FINDER.open((GENERATORS[f.dataset.gen] || {}).label || f.dataset.gen);
+});
 
+function setNodeURL(id) {
+  try {
+    var u = new URL(location.href);
+    if (id) u.searchParams.set('node', id); else u.searchParams.delete('node');
+    history.replaceState(null, '', u);
+  } catch (e) { /* file:// and old browsers */ }
+}
 function selectNode(id, opts) {
   opts = opts || {};
   if (!byId[id]) return;
   SELECTED = id; renderInspector(id);
-  if (!opts.fromView && CURRENT && VIEWS[CURRENT].select) VIEWS[CURRENT].select(id);
+  if (!opts.fromView) VTree.select(id);
+  setNodeURL(id);
 }
 function clearSelection() {
   SELECTED = null; renderInspectorDefault();
-  if (CURRENT && VIEWS[CURRENT].clear) VIEWS[CURRENT].clear();
+  VTree.clear();
+  setNodeURL(null);
 }
 
 /* ================= local finder + random node ================= */
@@ -336,15 +348,22 @@ function wireAtlasTools() {
       drop = document.getElementById('atlasFindDrop'),
       rows = [], idx = -1;
 
+  function hl(text, q) {
+    var i = text.toLowerCase().indexOf(q.toLowerCase());
+    if (i < 0) return text;
+    return text.slice(0, i) + '<span class="afind-hl">' + text.slice(i, i + q.length) + '</span>' + text.slice(i + q.length);
+  }
   function paint() {
     var q = input.value.trim();
     if (!q) { drop.hidden = true; rows = []; idx = -1; return; }
-    rows = atlasMatches(q).slice(0, 8);
+    var matched = atlasMatches(q);
+    rows = matched.slice(0, 8);
     idx = rows.length ? 0 : -1;
-    drop.innerHTML = rows.length ? rows.map(function (n, i) {
-      return '<button type="button" class="afind-row' + (i === idx ? ' on' : '') + '" data-id="' + n.id + '">' +
-        '<span class="afn">' + n.name + '</span><span class="afm">' + CATS[n.type].label + '</span></button>';
-    }).join('') : '<div class="afind-none">No matching element.</div>';
+    drop.innerHTML = (matched.length ? '<div class="afind-count">' + matched.length + ' match' + (matched.length === 1 ? '' : 'es') + '</div>' : '') +
+      (rows.length ? rows.map(function (n, i) {
+        return '<button type="button" class="afind-row' + (i === idx ? ' on' : '') + '" data-id="' + n.id + '">' +
+          '<span class="afn">' + hl(n.name, q) + '</span><span class="afm">' + CATS[n.type].label + '</span></button>';
+      }).join('') : '<div class="afind-none">No matching element.</div>');
     drop.hidden = false;
   }
   function choose(i) {
@@ -379,7 +398,16 @@ function wireAtlasTools() {
   document.getElementById('atlasRandom').onclick = function () {
     var pool = input.value.trim() ? atlasMatches(input.value) : atlasMatches('');
     if (!pool.length) pool = atlasMatches('');
+    if (pool.length > 1) pool = pool.filter(function (n) { return n.id !== SELECTED; });
     focusNode(pool[Math.floor(Math.random() * pool.length)].id);
+  };
+  FINDER = {
+    open: function (q) {
+      input.value = q || '';
+      open(true);
+      paint();
+      input.focus();
+    }
   };
 }
 
@@ -431,21 +459,28 @@ var VTree = (function () {
     var ndE = nd.enter().append('g').attr('class', 'tn')
       .attr('transform', function (d) { return first ? 'translate(' + d.y + ',' + d.x + ')' : 'translate(' + source.y0 + ',' + source.x0 + ')'; })
       .attr('opacity', 0)
-      .on('click', function (ev, d) { ev.stopPropagation(); selectLabel(d); });
-    ndE.append('circle')
-      .on('click', function (ev, d) { ev.stopPropagation(); toggle(d); })
-      .on('mousemove', function (ev, d) { showTip('<b>' + d.data.name + '</b><br><span class="ts">' + CATS[d.data.type].label + (d.children ? ' — click to fold' : d._children ? ' — click to unfold' : '') + '</span>', ev.clientX, ev.clientY); })
+      .on('click', function (ev, d) { ev.stopPropagation(); selectLabel(d); })
+      .on('dblclick', function (ev, d) { if (d.children || d._children) { ev.stopPropagation(); toggle(d); } })
+      .on('mousemove', function (ev, d) {
+        showTip('<b>' + d.data.name + '</b><br><span class="ts">' + CATS[d.data.type].label + ' · ' + factorText(d.data) + (d.children ? ' — double-click to fold' : d._children ? ' — double-click to unfold' : '') + '</span>', ev.clientX, ev.clientY);
+      })
       .on('mouseout', hideTip);
-    ndE.append('text');
+    ndE.append('circle');
+    ndE.append('text').attr('class', 'lbl');
+    ndE.append('text').attr('class', 'tog')
+      .on('click', function (ev, d) { ev.stopPropagation(); toggle(d); });
     var all = ndE.merge(nd);
     all.select('circle')
       .attr('r', function (d) { return d.data.type === 'root' ? 7 : (d._children ? 6 : 4.5); })
       .attr('fill', function (d) { return d._children ? 'var(--bg-void)' : catColor(d.data.type); })
       .attr('stroke', function (d) { return catColor(d.data.type); }).attr('stroke-width', 1.7);
-    all.select('text').text(function (d) { return d.data.name; })
+    all.select('text.lbl').text(function (d) { return d.data.name; })
       .attr('dy', '.34em')
       .attr('x', function (d) { return (d.children || d._children) ? -13 : 13; })
       .attr('text-anchor', function (d) { return (d.children || d._children) ? 'end' : 'start'; });
+    all.select('text.tog')
+      .text(function (d) { return (d.children || d._children) ? (d.children ? '−' : '+') : ''; })
+      .attr('dy', '.34em').attr('x', 13).attr('text-anchor', 'start');
     all.transition().duration(340).ease(d3.easeCubicOut)
       .attr('transform', function (d) { return 'translate(' + d.y + ',' + d.x + ')'; }).attr('opacity', 1);
     nd.exit().transition().duration(340)
@@ -479,195 +514,79 @@ var VTree = (function () {
       hn = root.descendants().find(function (n) { return n.data.id === id; });
     }
     highlight(hn);
+    if (hn) {
+      stage.scrollLeft = Math.max(0, hn.y - stage.clientWidth / 2);
+      stage.scrollTop = Math.max(0, hn.x - stage.clientHeight / 2);
+    }
   }
   function clear() {
     gN.selectAll('g.tn').classed('sel', false);
     gL.selectAll('path.tlink').attr('stroke', 'var(--border-strong)').attr('stroke-width', 1.2);
   }
   return {
-    desc: 'The Social Element expanded as a foldable dendrogram. Click a dot to unfold a branch; click a name to select it — its path to the root is then traced.',
     build: build, select: select, clear: clear,
-    restore: function () { if (SELECTED) { var hn = root.descendants().find(function (n) { return n.data.id === SELECTED; }); highlight(hn); } },
-    controls: function () {
-      vc.appendChild(txtBtn('Unfold all', function () { st.expanded = new Set(NODES.filter(function (n) { return childrenOf(n.id).length; }).map(function (n) { return n.id; })); applyState(root); update(root); }));
-      vc.appendChild(txtBtn('Fold to top', function () { st.expanded = new Set(['social-element']); applyState(root); update(root); }));
-    }
-  };
-})();
-
-/* ================= 02 · SUNBURST ================= */
-var VSun = (function () {
-  var st = { focusId: 'social-element' };
-  var svg, g, gA, gL2, gC, curW, curH, cur = new Map(), curRW = null, Rcur = 0;
-  function build() {
-    stage.className = ''; stage.innerHTML = '';
-    curW = stage.clientWidth; curH = stage.clientHeight;
-    svg = d3.select(stage).append('svg').attr('width', curW).attr('height', curH);
-    svg.style('opacity', 0).transition().duration(400).style('opacity', 1);
-    svg.on('click', function (ev) { if (ev.target === svg.node()) clearSelection(); });
-    g = svg.append('g');
-    gA = g.append('g'); gL2 = g.append('g');
-    gC = g.append('g').attr('cursor', 'pointer')
-      .on('click', function (ev) {
-        ev.stopPropagation();
-        var p = byId[st.focusId].parent;
-        go(p ? p.id : 'social-element');
-      });
-    gC.append('circle').attr('fill', 'var(--bg-card)').attr('stroke', 'var(--border-medium)');
-    gC.append('text').attr('class', 'cname').attr('text-anchor', 'middle')
-      .attr('font-family', 'var(--font-display)').attr('font-weight', 600).attr('font-size', 15).attr('fill', 'var(--text-primary)');
-    gC.append('text').attr('class', 'cinfo').attr('text-anchor', 'middle').attr('font-size', 8.5).attr('fill', 'var(--text-muted)');
-    gC.append('text').attr('class', 'chint').attr('text-anchor', 'middle').attr('font-size', 7.5)
-      .attr('letter-spacing', '1.5px').attr('fill', 'var(--accent-gold)');
-    render(false);
-  }
-  function subLayout(fid) {
-    var h = d3.hierarchy(byId[fid], function (d) { return childrenOf(d.id); }).count();
-    d3.partition().size([2 * Math.PI, 1]).paddingAngle(.004)(h);
-    return h;
-  }
-  function labAttrs(d, a0, a1, r0, r1) {
-    var m = (a0 + a1) / 2, rm = (r0 + r1) / 2, flip = m > Math.PI / 2 && m < 3 * Math.PI / 2;
-    var maxC = Math.floor((Rcur - rm - 8) / 6.2);
-    if (maxC < 5) return null;
-    var t = d.name.length > maxC ? d.name.slice(0, maxC - 1) + '…' : d.name;
-    return { tf: 'rotate(' + (m * 180 / Math.PI - 90) + ') translate(' + (rm + 2) + ',0) rotate(' + (flip ? 180 : 0) + ')', anchor: flip ? 'end' : 'start', text: t };
-  }
-  function render(animate) {
-    g.attr('transform', 'translate(' + (curW / 2) + ',' + (curH / 2) + ')');
-    var R = Math.max(120, Math.min(curW, curH) / 2 - 24);
-    var hole = Math.min(72, R * .30);
-    var sub = subLayout(st.focusId);
-    var rw = (R - hole) / Math.max(1, sub.height || 1);
-    var fromRW = curRW == null ? rw : curRW;
-    var arcs = sub.descendants().filter(function (d) { return d.depth > 0; }).map(function (d) {
-      return { id: d.data.id, name: d.data.name, type: d.data.type, depth: d.depth - 1, x0: d.x0, x1: d.x1, val: d.value, parentId: d.parent && d.parent.data.id };
-    });
-    arcs.forEach(function (a) {
-      var prev = cur.get(a.id); var f;
-      if (prev) f = { a0: prev.a0, a1: prev.a1, r0: prev.r0, r1: prev.r1 };
-      else {
-        var pp = a.parentId && cur.get(a.parentId);
-        var m = pp ? (pp.a0 + pp.a1) / 2 : 0;
-        f = { a0: m, a1: m, r0: pp ? pp.r0 : hole + a.depth * fromRW, r1: pp ? pp.r1 : hole + (a.depth + 1) * fromRW };
-      }
-      a.fa0 = f.a0; a.fa1 = f.a1; a.fr0 = f.r0; a.fr1 = f.r1;
-      a.tr0 = hole + a.depth * rw + 1; a.tr1 = hole + (a.depth + 1) * rw - 1;
-      a.a0 = animate ? a.fa0 : a.x0; a.a1 = animate ? a.fa1 : a.x1;
-      a.r0 = animate ? a.fr0 : a.tr0; a.r1 = animate ? a.fr1 : a.tr1;
-      cur.set(a.id, { a0: a.x0, a1: a.x1, r0: a.tr0, r1: a.tr1 });
-    });
-    curRW = rw; Rcur = R;
-    var arcG = d3.arc().startAngle(function (d) { return d.a0; }).endAngle(function (d) { return d.a1; }).innerRadius(function (d) { return d.r0; }).outerRadius(function (d) { return d.r1; });
-    var sel = gA.selectAll('path.sa').data(arcs, function (d) { return d.id; });
-    var ent = sel.enter().append('path').attr('class', 'sa').attr('cursor', 'pointer')
-      .attr('stroke', 'var(--bg-void)').attr('stroke-width', 1.2)
-      .attr('fill', function (d) { return fillFor(d.type, d.depth); })
-      .attr('d', arcG).attr('opacity', animate ? 0 : 1);
-    var all = ent.merge(sel);
-    all.on('mousemove', function (ev, d) {
-        var s = SUBTREE[d.id];
-        showTip('<b>' + d.name + '</b><br><span class="ts">' + CATS[d.type].label + ' · ' + s.total + ' elements · ' + s.leaves + ' terminal</span>', ev.clientX, ev.clientY);
-      })
-      .on('mouseout', hideTip)
-      .on('click', function (ev, d) { ev.stopPropagation(); go(d.id); });
-    if (animate) {
-      all.transition().duration(480).ease(d3.easeCubicOut)
-        .attrTween('d', function (d) {
-          var i0 = d3.interpolate(d.fa0, d.x0), i1 = d3.interpolate(d.fa1, d.x1),
-              ir0 = d3.interpolate(d.fr0, d.tr0), ir1 = d3.interpolate(d.fr1, d.tr1);
-          return function (q) { d.a0 = i0(q); d.a1 = i1(q); d.r0 = ir0(q); d.r1 = ir1(q); return arcG(d); };
-        })
-        .attr('opacity', 1);
-    }
-    sel.exit().transition().duration(280).attr('opacity', 0).remove();
-    var lab = arcs.filter(function (a) { return a.x1 - a.x0 > .22; });
-    var ls = gL2.selectAll('text.sl').data(lab, function (d) { return d.id; });
-    var le = ls.enter().append('text').attr('class', 'sl')
-      .attr('font-size', 9.5).attr('fill', 'var(--text-secondary)').attr('pointer-events', 'none');
-    var lall = le.merge(ls);
-    lall.each(function (d) {
-      var a = labAttrs(d, d.x0, d.x1, d.tr0, d.tr1);
-      var s = d3.select(this);
-      if (!a) { s.attr('opacity', 0).text(''); return; }
-      s.attr('text-anchor', a.anchor).text(a.text).attr('opacity', animate ? 0 : 1);
-    });
-    if (animate) {
-      lall.transition().duration(480).ease(d3.easeCubicOut)
-        .attrTween('transform', function (d) {
-          var i0 = d3.interpolate(d.fa0, d.x0), i1 = d3.interpolate(d.fa1, d.x1),
-              ir0 = d3.interpolate(d.fr0, d.tr0), ir1 = d3.interpolate(d.fr1, d.tr1);
-          return function (q) {
-            var m = (i0(q) + i1(q)) / 2, rm = (ir0(q) + ir1(q)) / 2, flip = m > Math.PI / 2 && m < 3 * Math.PI / 2;
-            return 'rotate(' + (m * 180 / Math.PI - 90) + ') translate(' + (rm + 2) + ',0) rotate(' + (flip ? 180 : 0) + ')';
-          };
-        })
-        .attr('opacity', function () { return d3.select(this).text() ? 1 : 0; });
-    } else {
-      lall.attr('transform', function (d) {
-        var m = (d.x0 + d.x1) / 2, rm = (d.tr0 + d.tr1) / 2, flip = m > Math.PI / 2 && m < 3 * Math.PI / 2;
-        return 'rotate(' + (m * 180 / Math.PI - 90) + ') translate(' + (rm + 2) + ',0) rotate(' + (flip ? 180 : 0) + ')';
-      });
-    }
-    ls.exit().transition().duration(250).attr('opacity', 0).remove();
-    gC.select('circle').attr('r', hole - 3);
-    var fn = byId[st.focusId], isRoot = st.focusId === 'social-element';
-    gC.select('.cname')
-      .attr('y', isRoot ? -2 : -4)
-      .text(fn.name.length > 16 ? fn.name.slice(0, 15) + '…' : fn.name);
-    gC.select('.cinfo').attr('y', isRoot ? 14 : 12)
-      .text(SUBTREE[st.focusId].total + ' elements · ' + SUBTREE[st.focusId].leaves + ' terminal');
-    gC.select('.chint').attr('y', isRoot ? 28 : 26).text(isRoot ? '' : 'CLICK TO STEP OUT');
-  }
-  function go(fid) { if (!byId[fid]) return; st.focusId = fid; render(true); crumb(); }
-  function crumb() {
-    var c = document.getElementById('crumb'); if (!c) return;
-    c.innerHTML = '';
-    chainOf(st.focusId).forEach(function (cid, i) {
-      if (i) c.insertAdjacentHTML('beforeend', '<span class="csep">›</span>');
-      var b = document.createElement('button');
-      b.className = 'crum' + (cid === st.focusId ? ' here' : '');
-      b.textContent = byId[cid].name;
-      b.onclick = function () { go(cid); selectNode(cid, { fromView: true }); };
-      c.appendChild(b);
-    });
-  }
-  return {
-    desc: 'The same tree as proportions — concentric rings from the Social Element down to terminal types. Click any arc to zoom into that branch; click the centre to step back.',
-    build: build,
-    select: function (id) { go(id); },
-    clear: function () {},
-    restore: function () { crumb(); },
-    controls: function () { var c = document.createElement('div'); c.id = 'crumb'; vc.appendChild(c); }
+    visibleIds: function () { return root.descendants().map(function (n) { return n.data.id; }); },
+    parentId: function (id) { var n = byId[id]; return n && n.parent; },
+    toggleId: function (id) {
+      var hn = root.descendants().find(function (n) { return n.data.id === id; });
+      if (hn && (hn.children || hn._children)) toggle(hn);
+    },
+    expandAll: function () { st.expanded = new Set(NODES.filter(function (n) { return childrenOf(n.id).length; }).map(function (n) { return n.id; })); applyState(root); update(root); },
+    collapse: function () { st.expanded = new Set(['social-element']); applyState(root); update(root); },
+    restore: function () { if (SELECTED) { var hn = root.descendants().find(function (n) { return n.data.id === SELECTED; }); highlight(hn); } }
   };
 })();
 
 /* ================= shell wiring ================= */
-var VIEWS = { tree: VTree, sunburst: VSun };
-function renderControls(v) { vc.innerHTML = ''; if (VIEWS[v].controls) VIEWS[v].controls(); }
-function showView(v) {
+function showTree() {
   if (!NODES.length) return;
-  CURRENT = v;
-  document.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b.dataset.view === v); });
-  viewDesc.textContent = VIEWS[v].desc;
-  renderControls(v);
-  VIEWS[v].build();
-  if (VIEWS[v].restore) VIEWS[v].restore();
+  vc.innerHTML = '';
+  vc.appendChild(txtBtn('Expand all', VTree.expandAll));
+  vc.appendChild(txtBtn('Collapse', VTree.collapse));
+  vc.appendChild(txtBtn('Reset', function () {
+    clearSelection();
+    VTree.collapse();
+    stage.scrollTop = 0; stage.scrollLeft = 0;
+  }));
+  VTree.build();
+  VTree.restore();
 }
 function wireShell() {
-  document.querySelectorAll('.tab').forEach(function (b) { b.onclick = function () { showView(b.dataset.view); }; });
   var rsT;
   addEventListener('resize', function () {
     clearTimeout(rsT);
-    rsT = setTimeout(function () { if (CURRENT) { SURFACE = currentSurface(); VIEWS[CURRENT].build(); if (VIEWS[CURRENT].restore) VIEWS[CURRENT].restore(); } }, 200);
+    rsT = setTimeout(function () {
+      if (!NODES.length) return;
+      SURFACE = currentSurface(); VTree.build(); VTree.restore();
+    }, 200);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!NODES.length || e.metaKey || e.ctrlKey || e.altKey) return;
+    var tag = (e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea') return;
+    var ids = VTree.visibleIds();
+    if (!ids.length) return;
+    var i = SELECTED ? ids.indexOf(SELECTED) : -1;
+    if (e.key === 'Escape') { clearSelection(); return; }
+    if (e.key === 'ArrowDown') { e.preventDefault(); focusNode(ids[Math.min(ids.length - 1, i + 1)]); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); focusNode(ids[Math.max(0, i - 1)]); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); if (SELECTED) VTree.toggleId(SELECTED); }
+    else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      if (!SELECTED) return;
+      var p = VTree.parentId(SELECTED);
+      if (p) focusNode(p); else VTree.toggleId(SELECTED);
+    } else if (e.key === 'Enter' && SELECTED) {
+      var link = document.querySelector('#inspector .inote');
+      if (link) { e.preventDefault(); link.click(); }
+    }
   });
 }
 /* the shared chrome flips the theme; rebuild the surface when it does */
 new MutationObserver(function () {
-  if (!CURRENT) return;
+  if (!NODES.length) return;
   SURFACE = currentSurface();
-  VIEWS[CURRENT].build();
-  if (VIEWS[CURRENT].restore) VIEWS[CURRENT].restore();
+  VTree.build(); VTree.restore();
 }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
 /* ================= boot ================= */
@@ -684,9 +603,10 @@ fetch('atlas.json', { cache: 'no-cache' }).then(function (r) {
   wireShell();
   wireAtlasTools();
   renderInspectorDefault();
-  showView('tree');
+  showTree();
+  var deep = new URLSearchParams(location.search).get('node');
+  if (deep && byId[deep]) focusNode(deep);
 }).catch(function (e) {
-  viewDesc.textContent = 'Data failed to load.';
   stage.innerHTML = '';
   inspector.innerHTML = '<div class="icat"><span class="idot" style="background:#c9956c"></span>Atlas</div>' +
     '<div class="iname">Unavailable</div><p class="idef">Could not load <code>atlas.json</code> — ' + e.message + '.</p>';

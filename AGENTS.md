@@ -549,6 +549,16 @@ The atlas is the representation of the social-element type tree. Its store,
 hard-code node data, factors, or note links in the HTML — the page only renders
 the store.
 
+- **One view only — the dendrogram.** There is no sunburst view and no tab
+  switcher; the page mounts the tree directly. Do not reintroduce a second
+  view without an explicit request.
+- **Interaction contract.** Clicking a node selects it; the `+`/`−` toggle
+  folds or unfolds a branch; double-click toggles too. Selection expands
+  ancestors, scrolls the node into view, traces its root path, and writes
+  `?node=<id>` into the URL. `Expand all`, `Collapse` and `Reset` sit in the
+  viewbar. Arrow keys walk the visible tree, `←` steps to the parent, `→`
+  toggles the selected branch, `Enter` opens the reference note, and `Esc`
+  clears the selection.
 - **Every node carries two enrichment fields.**
   - `factors` — a non-empty multiset of **prime generators**. Duplicate ids
     express powers (`["actor","actor","intention"]` → `Actor² · Intention`).
