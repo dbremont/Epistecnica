@@ -41427,5 +41427,15 @@
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
    }
   ]
+ },
+ {
+  "file_path": "papers/maciejowski-1979-model-discrimination-algorithmic-information-criterion.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "create",
+    "summary": "Add the Maciejowski (1979) paper on model discrimination by an algorithmic information criterion: the small-sample problem, the \"badly defined\" systems target, and the criterion's place between system identification and MDL."
+   }
+  ]
  }
 ]
