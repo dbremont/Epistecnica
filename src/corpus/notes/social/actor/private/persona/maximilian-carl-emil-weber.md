@@ -86,7 +86,7 @@ Against a single economic axis, Weber distinguishes three dimensions of the dist
 | **Status** (*Stand*) | A group sharing a social estimation of honour, expressed in lifestyle, consumption and exclusion | Prestige, descent, education, style of life |
 | **Party** (*Partei*) | An association aiming at power, whether for a programme or for the spoils of office | Organisation, ideology, leadership |
 
-The three can cut against each other: a class can be rising economically while losing status; a status group can hold political power without economic weight. The distinction is the basis of the corpus's [status](/view.html?p=notes/social/synontic/status.md) and [social class](/view.html?p=notes/social/collective/class/social-class.md) notes, and it is why Weber is read as a corrective to a purely economic account of stratification.
+The three can cut against each other: a class can be rising economically while losing status; a status group can hold political power without economic weight. The distinction is the basis of the corpus's [status](/view.html?p=notes/social/synontic/social-status.md) and [social class](/view.html?p=notes/social/collective/class/social-class.md) notes, and it is why Weber is read as a corrective to a purely economic account of stratification.
 
 ## The Protestant Ethic
 
@@ -115,7 +115,7 @@ The lecture is a job description for the politician, written in the middle of th
 
 - [Authority](/view.html?p=notes/social/normative/authority.md) — the concept the domination typology specifies
 - [Legitimacy](/view.html?p=notes/social/normative/legitimacy.md) — belief in the validity of an order
-- [Status](/view.html?p=notes/social/synontic/status.md) — the *Stand* dimension
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) — the *Stand* dimension
 - [Social Class](/view.html?p=notes/social/collective/class/social-class.md) — the *Klasse* dimension
 - [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md) — the status group Weber's Germany was organised around
 - [Civil Service](/view.html?p=notes/social/collective/governance/bureaucracy/civil-service.md) — the legal-rational office

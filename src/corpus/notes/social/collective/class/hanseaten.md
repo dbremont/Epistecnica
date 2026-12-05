@@ -147,7 +147,7 @@ Readable secondarily as a **ruling class** — they were the government, and the
 - [Hamburg](/view.html?p=notes/social/collective/polity/instance/deu/region/hamburg.md) (the largest of the three republics)
 - [Lübeck](/view.html?p=notes/social/collective/polity/instance/deu/region/lubeck.md) (the city of Mann's family and of *Buddenbrooks*)
 - [Hanseatic League](/view.html?p=notes/social/collective/polity/instance/hsa/hanseatic-league.md) (the medieval confederation the name remembers, and not the class)
-- [Status](/view.html?p=notes/social/synontic/status.md) (the standing the city conferred)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (the standing the city conferred)
 - [Salon](/view.html?p=notes/social/dynamic/cultural/salon.md) (the sociability in which the educated stratum met the mercantile one)
 - Mann, T. (1901). *Buddenbrooks: Verfall einer Familie*.
 - Seegers, L. (2016). *Hanseaten: Mythos und Realität des ehrbaren Kaufmanns seit dem 19. Jahrhundert*. In the catalogue of the European Hansemuseum.

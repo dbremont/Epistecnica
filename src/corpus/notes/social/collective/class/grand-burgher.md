@@ -142,7 +142,7 @@ Readable secondarily as a **ruling class** where the grand burghers governed —
 - [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md) (the neighbouring stratum: cultivation rather than legal standing)
 - [Social Class](/view.html?p=notes/social/collective/class/social-class.md) (the relational cut; the class the order's holders belonged to)
 - [Citizenship](/view.html?p=notes/social/synontic/citizenship.md) (the municipal membership the right realizes)
-- [Status](/view.html?p=notes/social/synontic/status.md) (the standing the collective conferred on the right)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (the standing the collective conferred on the right)
 - [Hamburg](/view.html?p=notes/social/collective/polity/instance/deu/region/hamburg.md) (the republic the right governed until 1919)
 - [Lübeck](/view.html?p=notes/social/collective/polity/instance/deu/region/lubeck.md) (the other Hanseatic city-republic)
 - [Hanseatic League](/view.html?p=notes/social/collective/polity/instance/hsa/hanseatic-league.md)

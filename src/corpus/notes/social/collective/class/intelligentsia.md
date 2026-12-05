@@ -154,7 +154,7 @@ Readable secondarily as an **Interaction Unit** where it organized — the journ
 - [Bildungsbürgertum](/view.html?p=notes/social/collective/class/bildungsburgertum.md) (the Western counterpart, and the boundary the two notes share)
 - [Social Class](/view.html?p=notes/social/collective/class/social-class.md) (the relational cut the *prosloyka* answers in the negative)
 - [Collective](/view.html?p=notes/social/collective/collective.md) (the genus: aggregate kinds of the social compound)
-- [Status](/view.html?p=notes/social/synontic/status.md) (the standing the stratum claimed and was accorded)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (the standing the stratum claimed and was accorded)
 - [University](/view.html?p=notes/social/actor/university.md) (the institution of the credential and the professoriate)
 - [Russia](/view.html?p=notes/social/collective/polity/instance/rus/russia.md) (the polity whose opposition the stratum became)
 - [Poland](/view.html?p=notes/social/collective/polity/instance/pol/poland.md) (the partitioned nation the stratum was coined to lead)

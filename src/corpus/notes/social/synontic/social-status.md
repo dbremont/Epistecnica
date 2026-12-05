@@ -2,25 +2,25 @@
 tags: [note, social, social-element, status, recognition]
 ---
 
-# Status
+# Social Status
 
-> A **Status** is the relative standing recognized by a collective: the position from which an actor is evaluated, deferred to, or looked up to — prestige earned, rank assigned, seniority accrued, membership certified.
+> A **Social Status** is the relative standing recognized by a collective: the position from which an actor is evaluated, deferred to, or looked up to — prestige earned, rank assigned, seniority accrued, membership certified.
 
 ## Formulation
 
 ### What is this social instance?
 
-> A status fixes *where one stands and in whose eyes*: the collective that recognizes, the criteria it applies, and the deference, precedence, or entitlement that follows. Standing without recognition is vanity; recognition without criteria is rumor. Every status kind below is one stabilized way a collective answers "who counts, and for what."
+> A social status fixes *where one stands and in whose eyes*: the collective that recognizes, the criteria it applies, and the deference, precedence, or entitlement that follows. Standing without recognition is vanity; recognition without criteria is rumor. Every social status kind below is one stabilized way a collective answers "who counts, and for what."
 
 ### What type of social element does this instance belong to?
 
-**Status belongs to the attributive reading of standing** — it attaches to an actor rather than standing alone: `Social Actor (→ Attribute)` in the guide's own link grammar. Its layer is **Synontic** where it exists through collective recognition (honor, prestige, reputation) with **Ontic** anchors where it is inscribed (badges, titles, offices, registers). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology.
+**Social Status belongs to the `Status` attribute type, in the attributive reading of standing** — it attaches to an actor rather than standing alone: `Social Actor (→ Attribute)` in the guide's own link grammar. Its layer is **Synontic** where it exists through collective recognition (honor, prestige, reputation) with **Ontic** anchors where it is inscribed (badges, titles, offices, registers). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology.
 
 Readable secondarily as **Normative** where rank orders are backed by enforceable rules, and as a **Social Role** where a standing is occupied as an expectation-tag (office, degree, rank). Those readings are prose, not second trees; the tree below is typed once.
 
 ### Is the type of this `social element instance` unambiguous?
 
-> Yes. Status is unambiguously an attributive standing: the Normative rank-order and Social Role occupancy aspects are secondary readings of the same standing, not rival roots — no second tree is required.
+> Yes. Social Status is unambiguously an attributive standing: the Normative rank-order and Social Role occupancy aspects are secondary readings of the same standing, not rival roots — no second tree is required.
 
 ### Which facet does this element belong to, if applicable?
 
@@ -30,23 +30,23 @@ Readable secondarily as **Normative** where rank orders are backed by enforceabl
 
 | Instance Tree Path                   | Description                                                                                                                                                                             |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Status                               | Root: relative standing recognized by a collective.                                                                                                                                     |
-| Status `(→ Kind)` Prestige           | Esteem accorded for achievement, character, reputation, or distinction.                                                                                                                 |
-| Status `(→ Kind)` Rank               | Ordered position in a hierarchy.                                                                                                                                                        |
-| Status `(→ Kind)` Seniority          | Standing based on tenure, age, or precedence.                                                                                                                                           |
-| Status `(→ Kind)` Citizenship Status | Membership standing in a polity; see [Citizenship](/view.html?p=notes/social/synontic/citizenship.md).                                                                                           |
-| Status `(→ Kind)` Vecino             | (Castille)  Recognized membership status in a local community, historically associated with locality-specific rights, obligations, and forms of participation in Iberian societies.                 |
-| Status `(→ Kind)` Burgess Status     | Recognized standing as a member of a borough or chartered town, potentially carrying civic rights, privileges, and obligations in historical Britain and other European contexts.       |
-| Status `(→ Kind)` Freeman Status     | Standing as a person recognized as free under a particular legal or communal order, potentially distinguishing the person from serfs, enslaved persons, or other dependent populations. |
-| Status `(→ Kind)` Serf Status        | Standing as a person subject to legally or customarily defined obligations and dependencies on a lord or estate, particularly in certain medieval European societies.                   |
-| Status `(→ Part)` Recognition        | Collective acknowledgment through which a particular standing is socially established or maintained.                                                                                    |
-| Status `(→ Part)` Status Marks       | Badges, titles, insignia, offices, and registers through which standing is represented or identified.                                                                                   |
+| Social Status                               | Root: relative standing recognized by a collective.                                                                                                                                     |
+| Social Status `(→ Kind)` Prestige           | Esteem accorded for achievement, character, reputation, or distinction.                                                                                                                 |
+| Social Status `(→ Kind)` Rank               | Ordered position in a hierarchy.                                                                                                                                                        |
+| Social Status `(→ Kind)` Seniority          | Standing based on tenure, age, or precedence.                                                                                                                                           |
+| Social Status `(→ Kind)` Citizenship Status | Membership standing in a polity; see [Citizenship](/view.html?p=notes/social/synontic/citizenship.md).                                                                                           |
+| Social Status `(→ Kind)` Vecino             | (Castille)  Recognized membership status in a local community, historically associated with locality-specific rights, obligations, and forms of participation in Iberian societies.                 |
+| Social Status `(→ Kind)` Burgess Status     | Recognized standing as a member of a borough or chartered town, potentially carrying civic rights, privileges, and obligations in historical Britain and other European contexts.       |
+| Social Status `(→ Kind)` Freeman Status     | Standing as a person recognized as free under a particular legal or communal order, potentially distinguishing the person from serfs, enslaved persons, or other dependent populations. |
+| Social Status `(→ Kind)` Serf Status        | Standing as a person subject to legally or customarily defined obligations and dependencies on a lord or estate, particularly in certain medieval European societies.                   |
+| Social Status `(→ Part)` Recognition        | Collective acknowledgment through which a particular standing is socially established or maintained.                                                                                    |
+| Social Status `(→ Part)` Status Marks       | Badges, titles, insignia, offices, and registers through which standing is represented or identified.                                                                                   |
 
 ## QA
 
-### What distinguishes Status from a Social Role?
+### What distinguishes Social Status from a Social Role?
 
-> A status is standing *attributed* — where one ranks in others' eyes. A role is conduct *expected* — what one must do from a position. The two meet constantly: offices confer rank, and rank licenses office. Type the standing as Status, the expectations as Social Role, and the binding between them as the occupying relation — never merge them into one row.
+> A social status is standing *attributed* — where one ranks in others' eyes. A role is conduct *expected* — what one must do from a position. The two meet constantly: offices confer rank, and rank licenses office. Type the standing as Social Status, the expectations as Social Role, and the binding between them as the occupying relation — never merge them into one row.
 
 ### What is status honor?
 

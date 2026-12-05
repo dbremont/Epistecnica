@@ -133,7 +133,7 @@ Readable secondarily as an **Interaction Unit** where it organized — the profe
 - [Stratum](/view.html?p=notes/social/collective/class/stratum.md) (the shelf and the gradational reading)
 - [Social Class](/view.html?p=notes/social/collective/class/social-class.md) (the relational cut; the class this stratum belongs to)
 - [Collective](/view.html?p=notes/social/collective/collective.md) (the genus: aggregate kinds of the social compound)
-- [Status](/view.html?p=notes/social/synontic/status.md) (the standing cultivation commanded)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (the standing cultivation commanded)
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) (the patterns the stratum carried and enforced)
 - [University](/view.html?p=notes/social/actor/university.md) (the Humboldtian form as a kind, and the professor's institution)
 - [Education Actor](/view.html?p=notes/social/collective/governance/actor/instance/education/education-actor.md) (the older transmission actor the Gymnasium and university descend from)

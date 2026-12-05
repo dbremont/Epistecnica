@@ -33,7 +33,7 @@ Three parts:
 | [`property/`](/view.html?p=notes/social/property/readme.md) | Properties and attributes: power, order, sovereignty, sociality, elasticity, return. |
 | [`relation/`](/view.html?p=notes/social/relation/readme.md) | Social relations and networks: tie, pair, link, solidarity, kinship. |
 | [`representation/`](/explorer.html?dir=notes/social/representation) | Atlases and live representation surfaces: the [action atlas](/corpus/notes/social/representation/collective-action-atlas.html), the [social architecture](/corpus/notes/social/representation/atlas.html), government and public-organization representations. |
-| [`synontic/`](/view.html?p=notes/social/synontic/readme.md) | The synontic stratum — what exists through shared recognition: status, trust, assets. |
+| [`synontic/`](/view.html?p=notes/social/synontic/readme.md) | The synontic stratum — what exists through shared recognition: social status, trust, assets. |
 
 ## Key entry
 

@@ -78497,6 +78497,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -78534,6 +78539,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -78576,6 +78586,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -78613,6 +78628,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -78658,6 +78678,11 @@
     "summary": "Add Equites as the ancient boundary case in the class-versus-stratum QA.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -78702,6 +78727,11 @@
     "summary": "Add Equites to the members table.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -101910,6 +101940,11 @@
     "summary": "Link the French salon case note from the lineage and References.",
     "commit": "4e1e9de0b81369f0de86f080da39c11b2d371070",
     "before": "64be46bb1d3b8d5d43f9b64ae0f090117c87583a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -107758,6 +107793,11 @@
     "summary": "Link the social element schema and the surviving social architecture atlas.",
     "commit": "69c6673cb794cafb011d60c3ea16309d5e94c2e0",
     "before": "07483f2e871363ef8b7ccc751a0be0f8529dd4fa"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -107880,6 +107920,11 @@
     "summary": "Add a one-line definition of citizenship as a status of an element of a collective.",
     "commit": "86431a50f18d3f109e479f8e2b440cabde55f826",
     "before": "e207428a99f3c88875a83cb635ebd5bc7c556cd9"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -166378,6 +166423,11 @@
     "summary": "Fill the Max Weber persona note: profile, Verstehen and the ideal type, the four types of social action, value-freedom, rationalization and disenchantment with the stahlhartes Gehaeuse translation, the three dominations and bureaucracy, the state, class/status/party, the Protestant Ethic and the comparative religion studies, the two vocation lectures, and an assessment.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Re-point the Status link to the renamed Social Status note."
    }
   ]
  },
@@ -183364,6 +183414,16 @@
     "kind": "move",
     "summary": "Move the note from the discipline shelf to the miscellanea root; its history stays at the old path.",
     "commit": "66e602c0f149f95f2136e5f2e6510e3840444c3c"
+   }
+  ]
+ },
+ {
+  "file_path": "social/synontic/social-status.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Rename the note from Status to Social Status, with its decomposition root and kind rows renamed to match; its history stays at the old path."
    }
   ]
  }

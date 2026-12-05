@@ -32,13 +32,13 @@ tags: [note, social, collective, social-element, stratum, social-class]
 
 ## Scales
 
-> A stratum is only as determinate as the scale it is drawn on, and the scale is part of the definition rather than an afterthought. The scales this corpus uses are cultivation (schooling, canon, credential), income and wealth, prestige (the standing a collective confers — see [Status](/view.html?p=notes/social/synontic/status.md)), occupation, authority, and civic right (the legal standing of municipal membership, where a charter rather than a market sets the rank). Naming a stratum without naming its scale leaves the gradation unmeasured, and a gradation nobody can order is not a stratum.
+> A stratum is only as determinate as the scale it is drawn on, and the scale is part of the definition rather than an afterthought. The scales this corpus uses are cultivation (schooling, canon, credential), income and wealth, prestige (the standing a collective confers — see [Social Status](/view.html?p=notes/social/synontic/social-status.md)), occupation, authority, and civic right (the legal standing of municipal membership, where a charter rather than a market sets the rank). Naming a stratum without naming its scale leaves the gradation unmeasured, and a gradation nobody can order is not a stratum.
 
 ## References
 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Social Class](/view.html?p=notes/social/collective/class/social-class.md) (the relational cut against which the gradational one is defined)
-- [Status](/view.html?p=notes/social/synontic/status.md) (the standing a collective confers, and the scale it ranks on)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (the standing a collective confers, and the scale it ranks on)
 - [Structure](/view.html?p=notes/social/meta/structure.md) (the wider frame the layers sit in)
 - [Social stratification](https://en.wikipedia.org/wiki/Social_stratification)
 - [Social class](https://en.wikipedia.org/wiki/Social_class)

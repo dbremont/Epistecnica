@@ -104,7 +104,7 @@ Readable secondarily as an **Interaction Unit** where mobilized (strikes, partie
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Collective](/view.html?p=notes/social/collective/readme.md) (the genus: aggregate kinds of the social compound)
 - [Actor](/view.html?p=notes/social/actor/private-actor.md) (root hub: classes act as Interaction Units when mobilized)
-- [Status](/view.html?p=notes/social/synontic/status.md) (class honor and prestige as standing)
+- [Social Status](/view.html?p=notes/social/synontic/social-status.md) (class honor and prestige as standing)
 - [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md)
 - Marx, K., & Engels, F. (1848). *The Communist manifesto*.
 - Weber, M. (1978). *Economy and society: An outline of interpretive sociology* (G. Roth & C. Wittich, Eds.). University of California Press. (Original work published 1922)
