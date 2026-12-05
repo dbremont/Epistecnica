@@ -80,5 +80,5 @@ The concept under evaluation is **Wastewater Treatment System**, defined above a
 - https://es.wikipedia.org/wiki/Tratamiento_de_aguas_residuales
 - https://www.epa.gov/septic/types-septic-systems — the on-site facility types
 - [Water Supply and Sanitation System] — the supply side of the same network
-- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) — the ground practice behind drains, lagoons and landfills
+- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/engineering/geotechnical-engineering.md) — the ground practice behind drains, lagoons and landfills
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

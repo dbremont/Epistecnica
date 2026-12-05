@@ -60,6 +60,6 @@ qa:
 - [Forest Products Laboratory — Wikipedia](https://en.wikipedia.org/wiki/Forest_Products_Laboratory) — the founding, the divisions and the building.
 - [Wood Handbook: Wood as an Engineering Material](https://research.fs.usda.gov/fpl/wood-handbook) (FPL-GTR-282).
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Research Actor](/view.html?p=notes/social/actor/research.md) — the actor form
 - [Public Research Institutes](/view.html?p=notes/social/collective/governance/actor/type/pri.md) — the type

@@ -47,4 +47,4 @@ For each, the MM algorithm is written explicitly, the surrogate is exhibited, an
 - [Ordering](/view.html?p=notes/epistemica/quantification/ordering.md) — the ordinal scale a pairing produces
 - [Matching](/view.html?p=notes/epistemica/singular/matching.md) — the assignment problem the comparison data often comes from
 - [Generalized Linear Models](/view.html?p=notes/epistemica/observational/computational/generalized-linear-models-glm.md) — the likelihood family Bradley–Terry belongs to
-- [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) — the discipline
+- [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md) — the discipline

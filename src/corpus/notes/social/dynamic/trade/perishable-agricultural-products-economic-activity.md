@@ -595,7 +595,7 @@ $$
 - https://onlinelibrary.wiley.com/doi/10.1111/jbl.12367
 - [Economic Activity](/view.html?p=notes/social/dynamic/economic-activity.md)
 - [Commerce Economic Activity](/view.html?p=notes/social/dynamic/trade/commerce-economic-activity.md)
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md)
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md)
 - [Production Function](/view.html?p=notes/epistemica/singular/production-function.md)
 - [Retail Supply–Demand Matching](/view.html?p=notes/technica/production/industry/retail/retail-supply-demand-matching.md)
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md)

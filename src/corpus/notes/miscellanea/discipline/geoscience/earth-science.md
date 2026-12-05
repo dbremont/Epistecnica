@@ -470,7 +470,7 @@ The claims the domain supports, each carrying its scope conditions: a subsurface
 - [Philosophia Artium Epistemicarum et Operis](/view.html?p=notes/philosophia-artium-epistemicarum-et-operis.md) (decomposition workflow; element-type table; well-formedness rule)
 - [Philosophia Naturalis et Operis](/view.html?p=notes/philosophia-naturalis-et-operis.md) (the Earth as a natural instance belongs there, not here)
 - Ambiguity Resolution (`guideline/ambiguity_resolution.md`) (the instrument technically, the formation naturally)
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) (consumer: crop models, soil, and climate are Earth Science outputs)
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) (consumer: crop models, soil, and climate are Earth Science outputs)
 - [Well Logging](/view.html?p=notes/technica/production/industry/mining/well-logging.md) (the borehole as Earth Science's narrowest technical instrument)
 - [Remote Sensing](/view.html?p=notes/technica/production/industry/unclassified/remote-sensing.md) (the observation layer, decomposed technically)
 - [Mining System](/view.html?p=notes/technica/production/industry/mining/mining-system.md) (the extraction interior as technique)

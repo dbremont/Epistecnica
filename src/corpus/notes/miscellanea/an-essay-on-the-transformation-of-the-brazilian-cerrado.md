@@ -122,5 +122,5 @@ That is the economic principle the case illustrates: natural resources become pr
 - Embrapa. (n.d.). [Biological nitrogen fixation](https://www.embrapa.br/tema-fixacao-biologica-de-nitrogenio).
 - Wikipedia. (2026). [Cerrado](https://en.wikipedia.org/wiki/Cerrado); [Oxisol](https://en.wikipedia.org/wiki/Oxisol); [No-till farming](https://en.wikipedia.org/wiki/No-till_farming).
 - [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the natural instance the technology acts on.
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that produced the knowledge.
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline that produced the knowledge.
 - [Oliveira, L. B. de (Ed.). (1979). Manual de Métodos de Análise de Solo](/view.html?p=documents/books/oliveira-1979-manual-metodos-analise-solo.md) — the laboratory standard behind the soil-analysis recommendations.

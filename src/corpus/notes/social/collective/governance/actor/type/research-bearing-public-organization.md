@@ -130,7 +130,7 @@ Readable secondarily as a **Research Organization** or a **Policy Research Organ
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the actor type this note belongs to
 - [Government Industrial Research Establishment (GIRE)](/view.html?p=notes/social/collective/governance/actor/type/government-industrial-research-establishment.md) — the research-first establishment type
 - [Government Policy Advisory Body](/view.html?p=notes/social/collective/governance/actor/type/government-policy-advisory-body.md) — the advisory body type
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline USDA's research served
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline USDA's research served
 - [USDA](https://www.usda.gov/)
 - [USGS](https://www.usgs.gov/)
 - [NIST — history of the National Bureau of Standards](https://www.nist.gov/history)

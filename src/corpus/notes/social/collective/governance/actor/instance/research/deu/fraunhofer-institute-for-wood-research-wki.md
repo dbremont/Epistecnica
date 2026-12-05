@@ -58,6 +58,6 @@ qa:
 - [Fraunhofer-Institut für Holzforschung — Wikipedia (de)](https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Holzforschung) — the founding, the 1952 affiliation and the 1972 admission to the Fraunhofer-Gesellschaft.
 - [Fraunhofer WKI](https://www.wki.fraunhofer.de/) — the institute's site.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Fraunhofer Society](/view.html?p=notes/social/collective/governance/actor/instance/research/deu/fraunhofer-society.md) — the parent body
 - [Research Actor](/view.html?p=notes/social/actor/research.md)

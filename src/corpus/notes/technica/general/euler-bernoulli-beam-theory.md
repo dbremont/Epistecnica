@@ -75,7 +75,7 @@ The concept under evaluation is **Euler–Bernoulli Beam Theory**, defined above
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) — the practice this principle governs the members of
+- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/engineering/structural-mechanics.md) — the practice this principle governs the members of
 - [Stability Analysis](/view.html?p=notes/technica/general/stability-analysis.md) — the technique that uses the member stiffness this principle defines
 - [Structure](/view.html?p=notes/nature/body/structure.md) — the natural reading of the body the member belongs to
 - https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory

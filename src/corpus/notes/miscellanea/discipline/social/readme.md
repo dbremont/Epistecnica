@@ -8,7 +8,7 @@ tags: [note, discipline, social-science, catalog]
 
 > It files the *discipline*, not the object. The social world itself is the [Social Reality](/view.html?p=notes/social/readme.md) corpus; the human organism and mind are the [Human](/view.html?p=notes/nature/life/organism/human/human.md) corpus; the material remains archaeology and paleontology read are natural and historical instances. This shelf is the inquiry itself: its objects, its methods and the historical division of labour among its disciplines.
 
-> The boundaries are historical, not natural. Sociology, ethnography, anthropology, ethnology, archaeology and paleontology share objects, borrow methods and have been redefined repeatedly. The shelf records the division as a working arrangement, not as a set of hard kinds.
+> The boundaries are historical, not natural. Sociology, ethnography, anthropology, ethnology, archaeology, paleontology, organizational theory and marketing science share objects, borrow methods and have been redefined repeatedly. The shelf records the division as a working arrangement, not as a set of hard kinds.
 
 ## The shelf
 
@@ -24,6 +24,8 @@ tags: [note, discipline, social-science, catalog]
 - [Ethnology](/view.html?p=notes/miscellanea/discipline/social/ethnology.md) — the comparative study of cultures and cultural groups.
 - [Archaeology](/view.html?p=notes/miscellanea/discipline/social/archaeology.md) — past human societies read through their material remains.
 - [Paleontology](/view.html?p=notes/miscellanea/discipline/social/paleontology.md) — past life read through the fossil record, including the deep-time boundary of the human sciences.
+- [Organizational Theory](/view.html?p=notes/miscellanea/discipline/social/organizational-theory.md) — organizations as social units: structure, coordination, authority and environment.
+- [Marketing Science](/view.html?p=notes/miscellanea/discipline/social/marketing-science.md) — markets, consumers and the systematic study of exchange.
 
 **Objects of study** — the instances the disciplines read.
 

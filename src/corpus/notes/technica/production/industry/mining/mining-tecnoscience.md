@@ -35,11 +35,11 @@ The techniques that matter are the ones that break rock selectively and the ones
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
 | Geology | Where the body is, what it contains, how it is structured | [Geology](/view.html?p=notes/miscellanea/discipline/geoscience/geology.md) |
-| Geophysics | The subsurface inferred from physical response | [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) |
+| Geophysics | The subsurface inferred from physical response | [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) |
 | Geochemistry | Grade, mineralogy and element distribution from samples | [Geoscience](/view.html?p=notes/miscellanea/discipline/geoscience/readme.md) |
-| Geotechnical engineering | Slope, support and the stability of the excavation | [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) |
+| Geotechnical engineering | Slope, support and the stability of the excavation | [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/engineering/geotechnical-engineering.md) |
 | Metallurgy and mineral processing | Liberation, separation and reduction | [Metallurgical](/view.html?p=notes/technica/production/industry/metallurgical/readme.md) |
-| Environmental science | Acid drainage, tailings, closure | [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) |
+| Environmental science | Acid drainage, tailings, closure | [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) |
 
 ## The Chain
 

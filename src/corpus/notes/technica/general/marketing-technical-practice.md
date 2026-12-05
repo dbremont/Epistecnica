@@ -963,7 +963,7 @@ It is an Element Set because it is a coherent, bounded collection of heterogeneo
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md)
-- [Marketing Science](/view.html?p=notes/miscellanea/discipline/marketing-science.md)
+- [Marketing Science](/view.html?p=notes/miscellanea/discipline/social/marketing-science.md)
 - [M3AAWG Messaging Best Practices](https://www.m3aawg.org/)
 - [IAB Transparency & Consent Framework](https://iabtechlab.com/)
 - [RFC 7489 DMARC](https://www.rfc-editor.org/rfc/rfc7489.html)

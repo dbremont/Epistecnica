@@ -148,8 +148,11 @@ frontend-facing surface in the deployment; there is no database behind it
   `guidance/principle/` for rules of proceeding (`occam-razor`,
   `minimum-description-length-mdl`, `least-action-principle`, …), and
   `guidance/method/` for the philosophical-method notes.
-- `data/miscellanea/discipline/` holds the discipline catalogues
-  (mathematics, statistics, computer science, …).
+- `data/miscellanea/discipline/` holds the discipline catalogues, grouped into
+  the `mathematical/`, `physical/`, `chemical/`, `life/`, `geoscience/`,
+  `engineering/`, `psychology/`, `language/`, `philosophy/`, `social/` and
+  `economy/` shelves; `readme.md` is the shelf master and
+  `study-of-technique.md` stays at the root as a cross-cutting note.
 - **`social/dynamic/` is the dynamical dimension shelf** — change, action and
   interaction in social reality. `readme.md` is its entry point and shelf
   master (the former `dynamical.md` was merged into it on 2026-11-19); the
@@ -588,7 +591,7 @@ repeated design iterations. Follow them before inventing a new surface.
   specification systems, gamut, profiles and the reproduction pipeline;
   `color-theory.md` carries the wheel, harmony, palette evaluation, psychology
   and accessibility. The science reading stays in
-  `miscellanea/discipline/color-science.md` and the elements in `nature/`.
+  `miscellanea/discipline/engineering/color-science.md` and the elements in `nature/`.
 
 - **Literature is the literary-studies shelf** (`miscellanea/literature/`): the
   Literatura master (`readme.md`), the genre notes, the rhetorical-figure notes,
@@ -612,18 +615,26 @@ repeated design iterations. Follow them before inventing a new surface.
   designs is read naturally as a `Natural Object` — `nature/body/structure.md`,
   the discrete body whose parts are held by a load path — never as a second
   technica root.
+- **The discipline shelf is grouped by family** — `mathematical/`, `physical/`,
+  `chemical/`, `life/`, `geoscience/`, `engineering/`, `psychology/`,
+  `language/`, `philosophy/`, `social/` and `economy/`, each with its own
+  `readme.md`; `miscellanea/discipline/readme.md` is the shelf master.
+  `study-of-technique.md` stays at the root because polity, history and
+  technica notes cite it across the corpus.
 - **The social-studies shelf** is `miscellanea/discipline/social/` — the
   discipline home of the inquiries that take humans, societies and cultures as
-  their object: sociology, ethnography, anthropology, ethnology, archaeology
-  and paleontology. `history-of-social-studies-of-humans.md` is the historical
-  account of their differentiation. Paleontology cross-links to the geoscience
-  shelf; archaeology cross-links to the social and human corpora.
+  their object: sociology, ethnography, anthropology, ethnology, archaeology,
+  paleontology, organizational theory and marketing science.
+  `history-of-social-studies-of-humans.md` is the historical account of their
+  differentiation. Paleontology cross-links to the geoscience shelf;
+  archaeology cross-links to the social and human corpora.
 - **The geoscience shelf** is `miscellanea/discipline/geoscience/` — the
-  discipline home of the solid-Earth sciences, with `readme.md` as its master
-  and `geology.md` as the first discipline profile. It files the inquiry, not
+  discipline home of the solid-Earth and surface-process sciences, with
+  `readme.md` as its master, `geology.md` as the first discipline profile, and
+  `earth-science.md` and `geography.md` beside it. It files the inquiry, not
   the object: the rocks, minerals, sediments and soils it reads stay under
   `nature/matter/geological/`, and the broader all-sphere domain is
-  `miscellanea/discipline/earth-science.md`. Lab tools, omics method sets and
+  `miscellanea/discipline/geoscience/earth-science.md`. Lab tools, omics method sets and
   phylogenetics are techniques and live under `technica/general/`.
 
 - **Industry tecnoscience notes** — every industry directory under

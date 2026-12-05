@@ -80,7 +80,7 @@ The governing relation — the Euler turbomachinery equation, the energy transfe
 ## See also
 
 - [Hydraulic Technical Domain](/view.html?p=notes/technica/general/hydraulic-technical-domain.md) — the domain whose `Hydraulic Machinery Set` this note belongs to
-- [Hydraulics](/view.html?p=notes/miscellanea/discipline/hydraulics.md) — the discipline that predicts the machine's behaviour
+- [Hydraulics](/view.html?p=notes/miscellanea/discipline/engineering/hydraulics.md) — the discipline that predicts the machine's behaviour
 - [Turbine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/turbine.md) — the turbine reading of the same machine family
 - [Thermodynamic System](/view.html?p=notes/technica/general/fisicatecnica/mechanical/thermodynamic-system.md) — the machine schema this note follows
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the schema this note follows

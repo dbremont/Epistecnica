@@ -155,7 +155,7 @@
       "notes": [
         {
           "label": "Logic",
-          "path": "miscellanea/discipline/logic.md"
+          "path": "miscellanea/discipline/mathematical/logic.md"
         }
       ],
       "related": [
@@ -1650,7 +1650,7 @@
       "notes": [
         {
           "label": "Harmonic Analysis",
-          "path": "miscellanea/discipline/harmonic-analysis.md"
+          "path": "miscellanea/discipline/mathematical/harmonic-analysis.md"
         },
         {
           "label": "Fourier Series",
@@ -1705,7 +1705,7 @@
       "notes": [
         {
           "label": "Probability",
-          "path": "miscellanea/discipline/probability.md"
+          "path": "miscellanea/discipline/mathematical/probability.md"
         },
         {
           "label": "Probability Density Function",
@@ -1756,7 +1756,7 @@
       "notes": [
         {
           "label": "Statistics",
-          "path": "miscellanea/discipline/statistics.md"
+          "path": "miscellanea/discipline/mathematical/statistics.md"
         },
         {
           "label": "Statistical Hypothesis Testing",
@@ -1997,7 +1997,7 @@
       "notes": [
         {
           "label": "Computer Science",
-          "path": "miscellanea/discipline/computer-science.md"
+          "path": "miscellanea/discipline/engineering/computer-science.md"
         }
       ],
       "related": [

@@ -33,7 +33,7 @@ qa:
 ## Why it matters here
 
 - **The laboratory before the institute.** The Arsenal shows that a research laboratory can exist inside an administration, funded by an office and judged by an academy, without a research institution to house it.
-- **The instrument as the argument.** The balance and the gasometer are not aids to a theory; they are what made the theory checkable, which is why the [wood-science](/view.html?p=notes/miscellanea/discipline/wood-science.md) reading of instruments as epistemic infrastructure applies to chemistry as much as to materials.
+- **The instrument as the argument.** The balance and the gasometer are not aids to a theory; they are what made the theory checkable, which is why the [wood-science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) reading of instruments as epistemic infrastructure applies to chemistry as much as to materials.
 - **The fragility of the private bench.** The laboratory died with its patron. The Institut de France, the École polytechnique and the Muséum were built in the following five years partly because the Arsenal had shown what a laboratory could do and how little could survive it.
 
 ## See also

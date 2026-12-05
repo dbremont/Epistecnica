@@ -57,5 +57,5 @@ qa:
 - [Institut technologique FCBA — Wikipédia (fr)](https://fr.wikipedia.org/wiki/FCBA) — the 2007 merger, the 1949 CTBA lineage, the sites and the 2024 revenue split.
 - [FCBA](https://www.fcba.fr/) — the institute's site.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Research Actor](/view.html?p=notes/social/actor/research.md) · [Public Research Institutes](/view.html?p=notes/social/collective/governance/actor/type/pri.md)

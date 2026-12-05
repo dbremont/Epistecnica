@@ -81,7 +81,7 @@ where $S(\lambda)$ is the spectral power distribution, $f$ models the human visu
 - [Color Technology](/view.html?p=notes/technica/color/readme.md) — the shelf master.
 - [Color Reproduction](/view.html?p=notes/technica/color/color-reproduction.md) — the device side: models, gamut, profiles.
 - [Color Theory](/view.html?p=notes/technica/color/color-theory.md) — the design side: palettes, contrast, accessibility.
-- [Color Science](/view.html?p=notes/miscellanea/discipline/color-science.md) — the discipline reading.
+- [Color Science](/view.html?p=notes/miscellanea/discipline/engineering/color-science.md) — the discipline reading.
 - [Light](/view.html?p=notes/nature/light.md) — the stimulus.
 - [Human Vision System](/view.html?p=notes/nature/life/organism/human/human-vision-system.md) — the observer.
 

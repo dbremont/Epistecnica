@@ -78,6 +78,6 @@ The concept under evaluation is **Dam System**, defined above as *the barrier to
 - https://en.wikipedia.org/wiki/Embankment_dam
 - https://en.wikipedia.org/wiki/Arch_dam
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the generation system a dam may feed
-- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) — the ground practice that seals and keys the barrier
+- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/engineering/geotechnical-engineering.md) — the ground practice that seals and keys the barrier
 - [Three Gorges Dam] — exemplar gravity dam on the Yangtze
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

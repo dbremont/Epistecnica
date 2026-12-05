@@ -189,7 +189,7 @@ The point of the table is not chronology for its own sake. Each row is an **epis
 - [Wood as a good](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the traded material
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sampled laboratories and institutes that carry the discipline
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the production scope
-- [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical-sciences.md) — the discipline family wood science sits in, beside mechanics and the material sciences
+- [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical/physical-sciences.md) — the discipline family wood science sits in, beside mechanics and the material sciences
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in
 - Dinwoodie, J. M. (2000). *Timber: Its Nature and Behaviour* (2nd ed.). E & FN Spon.
 - Kollmann, F. F. P. (1951–1955). *Technologie des Holzes und der Holzwerkstoffe* (2nd ed.). Springer. — the standard German handbook of the discipline's mid-century form.

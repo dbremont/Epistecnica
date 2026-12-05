@@ -43,6 +43,6 @@ tags: [note, discipline, economy, catalog]
 ## Read it with
 
 - [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md) — the economy as an aggregator ontology of agents, interactions, regulation, states and dynamics.
-- [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) — the inference machinery econometrics draws on.
+- [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md) — the inference machinery econometrics draws on.
 - [Discipline](/explorer.html?dir=notes/miscellanea/discipline) — the wider discipline shelf this folder sits in.
 - [Economic Actor Space](/view.html?p=notes/social/actor/economic-actor-space.md) — the actors the economy is populated by.

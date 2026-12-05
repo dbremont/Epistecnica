@@ -629,6 +629,11 @@
     "kind": "feat",
     "summary": "Course entry created from MIT OpenCourseWare. 10.34 Numerical Methods Applied to Chemical Engineering, Fall 2015, graduate, Chemical Engineering, taught by William Green, Jr. and James W. Swan. Entry records the course's actual contention: numerical linear algebra, nonlinear equations and ODEs, PDEs including Navier-Stokes, and molecular dynamics and geometry optimisation, each presented inside a chemical-engineering problem rather than as abstract mathematics; structured-programming familiarity assumed. Topics list drawn from the OCW description, resources line (lecture notes, videos, programming assignments, exams with solutions), reference to the OCW page, and a cross-link to the chemical-engineering discipline note.",
     "commit": "935d61638edd65809c782e34261ac1a0ce58e8c4"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget the Chemical Engineering link after the discipline-shelf reorganization."
    }
   ]
  },

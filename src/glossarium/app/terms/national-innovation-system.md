@@ -15,4 +15,4 @@ Policy reads the NIS to find where the flow of knowledge, resources and ideas is
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
 - [Research](/view.html?p=notes/social/collective/governance/action/instrument/research/research-system.md)
 - [An Essay on the Term National Innovation System](/view.html?p=notes/miscellanea/research/an-essay-on-the-term-national-innovation-system.md)
-- [Innovation Economics](/view.html?p=notes/miscellanea/discipline/innovation.md)
+- [Innovation Economics](/view.html?p=notes/miscellanea/discipline/economy/innovation.md)

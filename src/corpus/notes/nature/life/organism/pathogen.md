@@ -109,6 +109,6 @@ The boundary against a **parasite** is convention and degree: parasitism is the 
 - [Virulence Factor](/view.html?p=notes/nature/life/organism/bacteria/virulence-factor.md) — the molecules of the mechanism
 - [Pathogenesis](/view.html?p=notes/nature/life/organism/bacteria/pathogenesis.md) — the process from exposure to symptom
 - [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) — the apparatus that diagnoses and controls
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that studies the populations
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline that studies the populations
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

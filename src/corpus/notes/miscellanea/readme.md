@@ -8,7 +8,7 @@ tags: [note, miscellanea]
 
 ## Shelves
 
-- [Discipline](/explorer.html?dir=notes/miscellanea/discipline) — the inquiry-domain profiles: economics, social studies, biology, chemistry, geoscience and the other disciplines read as epistemic practices.
+- [Discipline](/view.html?p=notes/miscellanea/discipline/readme.md) — the inquiry-domain profiles, grouped into mathematical, physical, chemical, life, geoscience, engineering, psychology, language, philosophy, social and economic shelves.
 - [Literature](/view.html?p=notes/miscellanea/literature/readme.md) — the literary-studies shelf: genres, rhetorical figures, writing concepts and technical documents.
 - [The root essays](/explorer.html?dir=notes/miscellanea) — the essays and guides that belong to no shelf.
 

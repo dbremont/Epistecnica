@@ -605,12 +605,6 @@
    "to": "technica/autoregia/personal/",
    "label": "Personal",
    "kind": "related"
-  },
-  {
-   "from": "miscellanea/",
-   "to": "miscellanea/literature/",
-   "label": "Literature",
-   "kind": "related"
   }
  ]
 }

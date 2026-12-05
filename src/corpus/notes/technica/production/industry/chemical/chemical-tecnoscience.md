@@ -34,10 +34,10 @@ The core techniques are reaction engineering (mixing, residence time, heat remov
 
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
-| Chemistry | What reacts, how far, and how fast | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemistry.md) |
-| Chemical engineering | Scale-up, transport and unit operations | [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical-engineering.md) |
-| Thermodynamics and kinetics | Equilibrium and rate, the two bounds on any reactor | [Kinetics](/view.html?p=notes/miscellanea/discipline/kinetics.md) |
-| Electrochemistry | Reactions driven by potential rather than heat | [Electrochemistry](/view.html?p=notes/miscellanea/discipline/electrochemistry.md) |
+| Chemistry | What reacts, how far, and how fast | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemical/chemistry.md) |
+| Chemical engineering | Scale-up, transport and unit operations | [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical/chemical-engineering.md) |
+| Thermodynamics and kinetics | Equilibrium and rate, the two bounds on any reactor | [Kinetics](/view.html?p=notes/miscellanea/discipline/chemical/kinetics.md) |
+| Electrochemistry | Reactions driven by potential rather than heat | [Electrochemistry](/view.html?p=notes/miscellanea/discipline/chemical/electrochemistry.md) |
 | Materials science | Corrosion, catalysis and vessel integrity | [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) |
 
 ## The Chain
@@ -60,6 +60,6 @@ The bounds are thermodynamic and kinetic first — a reaction that is not favour
 
 - [Chemical](/view.html?p=notes/technica/production/industry/chemical/readme.md) — the industry profile.
 - [Chemical Basics](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) — the technical domain note.
-- [Chemistry](/view.html?p=notes/miscellanea/discipline/chemistry.md) and [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical-engineering.md) — the sciences.
+- [Chemistry](/view.html?p=notes/miscellanea/discipline/chemical/chemistry.md) and [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical/chemical-engineering.md) — the sciences.
 - [Fertilizer](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) — a worked production set.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

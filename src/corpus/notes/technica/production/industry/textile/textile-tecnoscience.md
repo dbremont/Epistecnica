@@ -34,7 +34,7 @@ The cut against apparel is the garment: the textile domain ends at the finished 
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
 | Polymer science | Fibre formation, orientation and mechanical behaviour | [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) |
-| Chemistry | Dye affinity, finishing reactions and effluent load | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemistry.md) |
+| Chemistry | Dye affinity, finishing reactions and effluent load | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemical/chemistry.md) |
 | Mechanical engineering | Spinning, weaving and knitting machinery | [Mechanical](/view.html?p=notes/technica/production/industry/imachinary/mechanical-system.md) |
 | Materials science | Fibre blends, composites and performance fabrics | [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) |
 
@@ -59,5 +59,5 @@ The bounds are fibre properties, machine mechanics and chemistry: a fibre can on
 - [Textile](/view.html?p=notes/technica/production/industry/textile/readme.md) — the industry profile.
 - [Textile Technical Domain](/view.html?p=notes/technica/general/textile-technical-domain.md) — the domain note.
 - [Textile Production](/view.html?p=notes/technica/production/industry/textile/textile-production.md) — the production system.
-- [Chemistry](/view.html?p=notes/miscellanea/discipline/chemistry.md) — the science of dyeing and finishing.
+- [Chemistry](/view.html?p=notes/miscellanea/discipline/chemical/chemistry.md) — the science of dyeing and finishing.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

@@ -56,5 +56,5 @@ qa:
 - [Luleå University of Technology](https://www.ltu.se/) — the university's site.
 - Sandberg, D., & Niemz, P. (2025). From forestry schools to wood physics as a scientific discipline. *Holzforschung*, 79(11), 582–602. [doi:10.1515/hf-2025-0033](https://doi.org/10.1515/hf-2025-0033)
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Research Actor](/view.html?p=notes/social/actor/research.md)

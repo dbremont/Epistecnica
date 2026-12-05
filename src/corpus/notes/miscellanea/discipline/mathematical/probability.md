@@ -41,7 +41,7 @@ In more general settings, where the context may be heterogeneous or non-stationa
 > 
 > Examples include point processes and other generative or event-based models, where the structure of outcomes is not strictly fixed in advance but can emerge dynamically through the process itself.
 > 
-> See more in [Probability Representation Regime](../observational/probability-representation-regime.md).
+> See more in [Probability Representation Regime](/view.html?p=notes/epistemica/observational/probability/probability-representation-regime.md).
 > 
 
 ## TODO
@@ -282,7 +282,7 @@ Within this framework:
 
 ### Property
 
-> See [Property](https://app.notion.com/p/Property-271c0f5171ec80498865e3db652beafb?pvs=21) and [Independence](../observational/independence.md).
+> See [Property](https://app.notion.com/p/Property-271c0f5171ec80498865e3db652beafb?pvs=21) and [Independence](/view.html?p=notes/epistemica/observational/probability/independence.md).
 > 
 
 > Which are the **`properties`** associated with the **elements** of **probability theory**?
@@ -360,7 +360,7 @@ Within this framework:
 > A fundamental concept that maps the sample space, outcomes, and events to a numerical domain, either simple or complex,  facilitating the certain numerical computations, like expectation etc.
 > 
 
-> See more [Distribution](/view.html?p=notes/epistemica/observational/distribution/distribution.md),  [Random Object](../observational/random-object.md) and [Statistical Function](/view.html?p=notes/epistemica/observational/statistical-function.md).
+> See more [Distribution](/view.html?p=notes/epistemica/observational/distribution/distribution.md),  [Random Object](/view.html?p=notes/epistemica/observational/probability/random-object.md) and [Statistical Function](/view.html?p=notes/epistemica/observational/statistical-function.md).
 > 
 
 ### Join Probability
@@ -396,7 +396,7 @@ Within this framework:
 
 ### Bayesian Theorem
 
-> See more in [**Bayes’ Theorem**](../observational/bayes-theorem.md).
+> See more in [**Bayes’ Theorem**](/view.html?p=notes/epistemica/observational/probability/bayes-theorem.md).
 > 
 
 ### Law of Total Probability
@@ -537,7 +537,7 @@ Building Blocks:
 > **Note:** To build complex representations, we derive them through compositions of simpler representations.
 > 
 
-> [Random Object](../observational/random-object.md): – An entity whose value is **not deterministic** but governed by a probability distribution; can be a variable, vector, or more complex structure.
+> [Random Object](/view.html?p=notes/epistemica/observational/probability/random-object.md): – An entity whose value is **not deterministic** but governed by a probability distribution; can be a variable, vector, or more complex structure.
 > 
 
 > [Statistical Function](/view.html?p=notes/epistemica/observational/statistical-function.md):  A function or transformation that **acts on random objects or distributions**, producing new objects or modifying their properties (e.g., sum, scaling, convolution).
@@ -758,7 +758,7 @@ Formally, it involves:
 > What is the limiting distribution of a sequence of random variables? How fast does convergence occur (rate of convergence)? How likely are large deviations from expected behavior in the limit?
 > 
 
-> See more in [Theory of Probability](../observational/theory-of-probability.md).
+> See more in [Theory of Probability](/view.html?p=notes/epistemica/observational/probability/theory-of-probability.md).
 > 
 
 ### Interpretation
@@ -784,7 +784,7 @@ Formally, it involves:
 > In probability, a **σ-algebra** represents the collection of events to which probabilities can be assigned.
 > 
 
-> See [Free Probability Theory](../observational/free-probability-theory.md), [Imprecise Probability](../observational/imprecise-probability.md), [**Formulation**](probability.md).
+> See [Free Probability Theory](/view.html?p=notes/epistemica/observational/probability/free-probability-theory.md), [Imprecise Probability](/view.html?p=notes/epistemica/observational/probability/imprecise-probability.md), [**Formulation**](probability.md).
 > 
 
 | **Formalization** | **Core Idea** | **Mathematical Framework** |
@@ -999,7 +999,7 @@ Formally, it involves:
 
 ## References
 
-- [σ-algebra](../mathematical/algebra-2.md)
+- [σ-algebra](/view.html?p=notes/epistemica/mathematical/structure/algebra/sigma-algebra.md)
 - http://bactra.org/notebooks/probability.html
 - [‣](https://app.notion.com/p/10e598edb790816293a7c8ae6bd662ff?pvs=21)
 - [‣](https://app.notion.com/p/10e598edb790813e9bc3e6df60b3011e?pvs=21)

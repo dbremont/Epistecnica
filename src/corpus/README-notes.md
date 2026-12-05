@@ -292,7 +292,7 @@ Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
   (2026-12-04) as the **technical** reading only: the discipline survey, the
   study-template meta block and the dead Notion links were dropped, the math
   repaired, and the colorimetry, reproduction and design material kept.
-- The epistemic reading stays in `miscellanea/discipline/color-science.md`; the
+- The epistemic reading stays in `miscellanea/discipline/engineering/color-science.md`; the
   stimulus and observer elements stay in `nature/` (`light`,
   `optical-phenomena`, `human-vision-system`, `perception`). The shelf
   cross-links them and does not duplicate them.
@@ -350,8 +350,11 @@ the ontic condition notes at its root (`equilibrium`, `stable`, …),
 `minimum-description-length-mdl`, …), and `guidance/method/` for the
 philosophical-method notes.
 
-`/corpus/notes/miscellanea/discipline/` holds the discipline catalogues
-(mathematics, statistics, computer science, …).
+`/corpus/notes/miscellanea/discipline/` holds the discipline catalogues,
+grouped into the mathematical, physical, chemical, life, geoscience,
+engineering, psychology, language, philosophy, social and economic shelves;
+`readme.md` is the shelf master and `study-of-technique.md` stays at the root
+as a cross-cutting note.
 
 `data/nature/theory/` holds the natural-ontology theory scope: the ontic
 element notes (event, causality, system, segment, reality, …), the local

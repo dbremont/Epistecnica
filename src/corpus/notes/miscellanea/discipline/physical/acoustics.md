@@ -193,9 +193,9 @@ of the chain behind the number.
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical-sciences.md) — the family this discipline is a member of
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) — the formalism the wave equation is written in
-- [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) — the inference behind uncertainty, band averaging and survey design
+- [Physical Sciences](/view.html?p=notes/miscellanea/discipline/physical/physical-sciences.md) — the family this discipline is a member of
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the formalism the wave equation is written in
+- [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md) — the inference behind uncertainty, band averaging and survey design
 - [Sound](/view.html?p=notes/nature/sound.md) · [Wave](/view.html?p=notes/nature/wave/wave.md) · [Wave Equation](/view.html?p=notes/nature/wave/wave-equation.md) · [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) · [Propagation of Sound](/view.html?p=notes/nature/propagation-of-sound.md) — the segment, decomposed in the naturalis grammar
 - [Perception of Sound](/view.html?p=notes/nature/life/organism/human/perception-of-sound.md) · [Human Auditory System](/view.html?p=notes/nature/life/organism/human/human-auditory-system.md) — the perceptual reading of the same field
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in

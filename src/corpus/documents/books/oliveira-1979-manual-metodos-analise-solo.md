@@ -31,5 +31,5 @@ qa:
 - [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the natural instance the methods measure.
 - [Soil Profiles / Pedons](/view.html?p=notes/nature/matter/geological/soil-profiles-pedons.md) — the field unit the samples come from.
 - [Soil Quality Indices](/view.html?p=notes/nature/soil-quality-indices.md) — what the numbers are used for.
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline the manual serves.
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline the manual serves.
 - Wikipedia. (2026). [Soil test](https://en.wikipedia.org/wiki/Soil_test) — the general account of the routine suite.

@@ -70,7 +70,7 @@ It is a parameter because it is measured, not made: the grower acts on the lever
 | **Water** | Relieving drought stress and matching supply to demand | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
 | **Protection** | Reducing the loss to weeds, pests and pathogens | [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) · [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md) |
 | **Management** | Timing, density, rotation and tillage | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
-| **Climate** | The ceiling and the variability — not a lever | [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) |
+| **Climate** | The ceiling and the variability — not a lever | [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) |
 
 > The levers are not additive. Liebig's law of the minimum says the scarcest resource sets the yield; the response to relieving any one lever is therefore a function of the others, which is why a fertilizer trial in a dry year and a wet year can give opposite answers. The yield gap is not a single number to be closed but a set of constraints to be relieved in order.
 

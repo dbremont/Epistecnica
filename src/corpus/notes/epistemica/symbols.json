@@ -1056,7 +1056,7 @@
    ],
    "notes": [
     "epistemica/mathematical/change/series.md",
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {
@@ -1260,7 +1260,7 @@
     "mu"
    ],
    "notes": [
-    "miscellanea/discipline/probability.md"
+    "miscellanea/discipline/mathematical/probability.md"
    ],
    "sources": [
     {
@@ -1359,7 +1359,7 @@
     "sigma"
    ],
    "notes": [
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {
@@ -1394,8 +1394,8 @@
     "conditional-bar"
    ],
    "notes": [
-    "miscellanea/discipline/probability.md",
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/probability.md",
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {
@@ -1429,7 +1429,7 @@
     "expectation"
    ],
    "notes": [
-    "miscellanea/discipline/probability.md",
+    "miscellanea/discipline/mathematical/probability.md",
     "epistemica/mathematical/structure/linear/vector.md"
    ],
    "sources": [
@@ -1466,7 +1466,7 @@
     "element-of"
    ],
    "notes": [
-    "miscellanea/discipline/probability.md",
+    "miscellanea/discipline/mathematical/probability.md",
     "epistemica/mathematical/set.md"
    ],
    "sources": [
@@ -1710,7 +1710,7 @@
     "alpha"
    ],
    "notes": [
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {
@@ -1746,7 +1746,7 @@
    ],
    "notes": [
     "epistemica/mathematical/measure/measure.md",
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {
@@ -1782,7 +1782,7 @@
    ],
    "notes": [
     "epistemica/mathematical/measure/measure.md",
-    "miscellanea/discipline/statistics.md"
+    "miscellanea/discipline/mathematical/statistics.md"
    ],
    "sources": [
     {

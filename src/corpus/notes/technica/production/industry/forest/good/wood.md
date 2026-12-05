@@ -69,7 +69,7 @@ The residue stream is not waste; it is a second product line. Bark, chips, sawdu
 ## References
 
 - [Wood](/view.html?p=notes/nature/matter/wood.md) — the material this good is made of: composition, anatomy, moisture and anisotropy
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline that grades, tests and specifies it
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline that grades, tests and specifies it
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the production scope, from silviculture to panels
 - [Resin](/view.html?p=notes/technica/production/industry/forest/good/resin.md) — the other product of the same forest, and the naval-stores trade
 - [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the shelf this good belongs to

@@ -8,7 +8,7 @@ qa:
 
 # Wood Research Institutions
 
-> **Wood research institutions** are the research actors whose primary mission is inquiry into wood as a material: the laboratories that measure its properties, the institutes that test and certify its products, and the centres that develop the technologies — drying, preservation, modification, composites, engineered timber — by which the material becomes a product. They are the institutional base of [wood science](/view.html?p=notes/miscellanea/discipline/wood-science.md).
+> **Wood research institutions** are the research actors whose primary mission is inquiry into wood as a material: the laboratories that measure its properties, the institutes that test and certify its products, and the centres that develop the technologies — drying, preservation, modification, composites, engineered timber — by which the material becomes a product. They are the institutional base of [wood science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md).
 
 > This note is a **representation, not an inventory**. It states the population, the sampling frame, the strata and the cases drawn from them, so that the institute notes can be read as evidence about **operation models** — how a wood research body is owned, funded and tied to industry — rather than as a directory. Nine cases carry the argument; the argument is about the models, not the nine.
 
@@ -74,7 +74,7 @@ The population is large and poorly enumerated. Every national forest-research sy
 
 ## Relevance to the corpus
 
-- **The discipline's authority is institutional.** [Wood science](/view.html?p=notes/miscellanea/discipline/wood-science.md) claims that "a property value is only as portable as the institution that standardised the test". These nine notes are the evidence: the *Wood Handbook* is an FPL product, CLT design values are a Japanese, Austrian and Canadian institutional product, and the durability classes are an ITD and FCBA certification product.
+- **The discipline's authority is institutional.** [Wood science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) claims that "a property value is only as portable as the institution that standardised the test". These nine notes are the evidence: the *Wood Handbook* is an FPL product, CLT design values are a Japanese, Austrian and Canadian institutional product, and the durability classes are an ITD and FCBA certification product.
 - **The good's grades are these institutions' outputs.** [Wood as a good](/view.html?p=notes/technica/production/industry/forest/good/wood.md) sells by species group, strength class, moisture content and grade. Each of those four is a research institution's construction before it is a trade convention.
 - **The forest sector is the client.** [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) is where the institutes' results are applied, and the funding mix explains which parts of it get research attention.
 
@@ -84,7 +84,7 @@ All nine follow one schema, so the matrix above can be checked against the cases
 
 ## References
 
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline these institutions carry
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline these institutions carry
 - [Wood](/view.html?p=notes/nature/matter/wood.md) — the material under study
 - [Wood as a good](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the traded output of the research
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the industry these bodies serve

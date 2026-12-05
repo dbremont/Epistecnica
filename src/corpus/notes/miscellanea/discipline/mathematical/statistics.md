@@ -403,7 +403,7 @@ design and the honesty of the reader.
 
 ### Representation Toolbox
 
-> See ([Trainable Computational System Space](/view.html?p=notes/epistemica/observational/computational/computational-learning.md) ) for Cl and ([**Representation Toolbox**](/view.html?p=notes/miscellanea/discipline/probability.md)) for Probabilistic ones.
+> See ([Trainable Computational System Space](/view.html?p=notes/epistemica/observational/computational/computational-learning.md) ) for Cl and ([**Representation Toolbox**](/view.html?p=notes/miscellanea/discipline/mathematical/probability.md)) for Probabilistic ones.
 > 
 
 > **Note:** A statistical model is basically a **trainable computational system, but here we will only cover the more traditional ones.**
@@ -477,7 +477,7 @@ design and the honesty of the reader.
 > What inferences can we make from a statistical representation or from raw pieces of reality? What are the tools used to make these inferences?
 > 
 
-> See [Problem Space](/view.html?p=notes/miscellanea/discipline/statistics.md), [Statistical Function](/view.html?p=notes/epistemica/observational/statistical-function.md),  [(Statistic) Estimator](/view.html?p=notes/epistemica/observational/estimator/statistic-estimator.md), …
+> See [Problem Space](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md), [Statistical Function](/view.html?p=notes/epistemica/observational/statistical-function.md),  [(Statistic) Estimator](/view.html?p=notes/epistemica/observational/estimator/statistic-estimator.md), …
 > 
 
 | **Category** | **Inference** | **Description** |
@@ -751,7 +751,7 @@ design and the honesty of the reader.
 - [Statistical Hypothesis Testing](/view.html?p=notes/epistemica/validation/statistical-hypothesis-testing.md)
 - [p-value](/view.html?p=notes/epistemica/validation/p-value.md) · [e-value](/view.html?p=notes/epistemica/validation/e-value.md)
 - [Exploratory Data Analysis](/view.html?p=notes/epistemica/observational/exploratory-data-analysis-eda.md)
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) — the parent formal discipline
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the parent formal discipline
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in
 - [Statistics](https://en.wikipedia.org/wiki/Statistics)
 - [Statistical model](https://en.wikipedia.org/wiki/Statistical_model)

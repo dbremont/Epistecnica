@@ -107,7 +107,7 @@ The National Prize in 2011 was shared with Carla Cordua, his wife and occasional
 - [Time Dilation](/view.html?p=notes/nature/time-dilation.md) — a relativistic effect discussed in the disputed questions
 - [Spacetime as Substrate](/view.html?p=notes/nature/spacetime-as-substrate.md) — the spacetime picture his philosophy of relativity presupposes
 - [Epistemology](/view.html?p=notes/epistemica/meta/theory/epistemology.md) — the theory of knowledge his Kantian position belongs to
-- [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) — the discipline whose theories he reconstructed
+- [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) — the discipline whose theories he reconstructed
 - [Theory of Probability](/view.html?p=notes/epistemica/observational/probability/theory-of-probability.md) — the probability debates he treated in *Creative Understanding*
 - [Mario Bunge](/view.html?p=notes/social/actor/private/persona/mario-bunge.md) — the other major Latin American philosopher of science of the period
 

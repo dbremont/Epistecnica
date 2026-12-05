@@ -1403,6 +1403,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -1667,6 +1672,11 @@
     "kind": "feat",
     "summary": "Import the Formal System conceptual model from Notion.",
     "commit": "bc6c7d4f5faf78b752ddeafcd89cff70773e25ce"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -2835,6 +2845,11 @@
     "summary": "Add a Related list linking the natural pattern (Oscillation) and its spectral reading (Harmonic Analysis).",
     "commit": "cf270cae66506d0fac2400eda17196c6bbff40c9",
     "before": "cf270cae66506d0fac2400eda17196c6bbff40c9"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -5358,6 +5373,11 @@
     "date": "2026-11-12",
     "kind": "feat",
     "summary": "Fill the Triangle stub: definition, properties, theorems and taxonomy, plus the instance decomposition from Geometric Shape down to the triangle kinds and their constituents."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -11028,6 +11048,11 @@
     "summary": "QA opened: what transport means, which problems are modelled as transport problems, and what the essence of the formulation is.",
     "commit": "df7ac0bf03e5bd14251625b55a7009f80039346b",
     "before": "904c936fdda2f5a7f04b6760c7525c2f629e7849"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -11040,6 +11065,11 @@
     "summary": "New note on the Monge–Kantorovich theory: Monge’s 1781 earthworks problem and why his map can fail to exist, Kantorovich’s 1942 coupling and the linear program it becomes, Kantorovich duality and the shipper’s prices, Brenier’s gradient-of-a-convex-potential theorem, McCann’s displacement convexity and Otto’s Wasserstein geometry, the Benamou–Brenier dynamic formulation, and the Sinkhorn/Cuturi computational turn. The literature map sorts the field into seven clusters — origins and the linear program, the measure-theoretic formulation, geometry and PDE, computation, economics and matching, statistics and machine learning, applications — each with its canonical works and what they established, plus one integrated APA list of 30 sources and QA on the plan versus the map, the role of the cost, and whether Wasserstein is a metric.",
     "commit": "f72bedaae708797b5c9b0b07f38c5125c112b7e9",
     "before": "f72bedaae708797b5c9b0b07f38c5125c112b7e9"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -13727,6 +13757,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -15784,6 +15819,11 @@
     "kind": "edit",
     "summary": "References now link the new discipline entry, so the concept note points to the discipline's own note.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -16551,6 +16591,11 @@
     "summary": "Link to the removed experiment.csv collection repointed to the dated-cases directory.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -16577,6 +16622,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -18050,6 +18100,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -18568,6 +18623,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -19938,6 +19998,11 @@
     "summary": "Repair the branching model reference: the old relative link pointed at a retired science directory, so it now resolves to the note in the science scope.",
     "commit": "baef33b92e76c4f415b8603f26b8027bb0d23f8a",
     "before": "761cdc6638b7a548535e343ecf07a0d354a679df"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -20444,6 +20509,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -20531,6 +20601,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -20556,6 +20631,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -22165,6 +22245,11 @@
     "kind": "move",
     "summary": "Move from epistemica/measurement/categorization.md: the scope is renamed quantification — the class the corpus develops furthest — while measurement.md keeps the genus.",
     "commit": "33736ab249e582af06bc36e77fb61e9e253c44bb"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -22636,6 +22721,11 @@
     "summary": "Retarget the Fourier-transform and wavelet links into the signal shelf; the two stale paths were the last ones the move left behind.",
     "commit": "c6db934eec043e05abf6f415920cc46e20e08e06",
     "before": "c6db934eec043e05abf6f415920cc46e20e08e06"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -24221,6 +24311,11 @@
     "kind": "update",
     "summary": "Merge the former social/dynamic/production/production-function note: the economic reading is subsumed by the canonical blueprint.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -36088,6 +36183,11 @@
     "summary": "Retarget the moved technique note's link to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
     "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -36167,6 +36267,11 @@
     "kind": "create",
     "summary": "New note: the foundation, the support through which a structure delivers its load to the ground — the one building block whose other half is a substance. Shallow (strip, pad, raft) and deep (pile, caisson) families, the joint quantities of the ground-foundation system (bearing pressure, settlement) and four bounds (bearing capacity, tolerable movement, sliding, overturning). Its most important statement is about which bound governs: foundations rarely break, they move, which is why the settlement bound — about use rather than survival — usually decides the size.",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -36178,6 +36283,11 @@
     "kind": "create",
     "summary": "New note: the structural member, the building block structure.md names but had no note for. Typed as a Building Block specialized to Structural Member, and read as a body in its own right: the same steel section is a beam where it bends, a column where it is compressed and a tie where it hangs, so the member kinds are classified by the state of stress they are designed for rather than by shape. Six member kinds (bar, beam, column, cable, surface), the attributes that decide behaviour (cross-section, span) and the two bounds every member meets (strength, stability).",
     "commit": "024ab4e4979c825ddd09d24ab21c50f67fc5f8dc"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -36223,6 +36333,11 @@
     "summary": "Retarget the moved technique note's link to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
     "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -51500,6 +51615,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "The boundary text and the references no longer point at the folded Disease Processes note; the causal chain is read in the Plant Health section of the host note."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -58399,6 +58519,11 @@
     "summary": "Retarget the moved technique note's link to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf",
     "before": "056fa79cece18fd57adfb368d53bb5166d61f310"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -62559,6 +62684,11 @@
     "summary": "Retarget the links into the restructured natural tree: nature/bio/ → nature/life/, ecosystem out to nature/ecosystem/, human under life/organism/human/, physical-object → nature/body/, and the general organism notes up to life/organism/.",
     "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0",
     "before": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -66170,6 +66300,11 @@
     "summary": "Retarget the MEMS Oscillator link to technica/electrotenica/.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
     "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -66405,6 +66540,11 @@
     "summary": "Add the instance inventory the deleted wave notes used to carry: a 65-row table of the waves of nature grouped by substrate family — mechanical, electromagnetic, gravitational, plasma, astrophysical, biological, chemical and quantum — each with its substrate and propagation mechanism; the references keep the corrected link list (oscillation and wave equation) and drop the pointers to the notes that no longer exist.",
     "commit": "cf270cae66506d0fac2400eda17196c6bbff40c9",
     "before": "cf270cae66506d0fac2400eda17196c6bbff40c9"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -75320,6 +75460,11 @@
     "summary": "Repoint the welfare-economics links to the economy discipline shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -86438,6 +86583,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -86475,6 +86625,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -86509,6 +86664,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -86602,6 +86762,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -87479,6 +87644,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -87720,6 +87890,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -87830,6 +88005,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -87980,6 +88160,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88109,6 +88294,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88166,6 +88356,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88200,6 +88395,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88329,6 +88529,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88730,6 +88935,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88801,6 +89011,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88868,6 +89083,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88905,6 +89125,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -88969,6 +89194,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -89063,6 +89293,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -89097,6 +89332,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -89197,6 +89437,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -89444,6 +89689,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -101920,6 +102170,11 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -153021,6 +153276,11 @@
     "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -154775,6 +155035,11 @@
     "summary": "References now link the Corning firm note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -155055,6 +155320,11 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -155074,6 +155344,11 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -155289,6 +155564,11 @@
     "summary": "Rare-earth link repointed to the rare-earth-elements note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -156776,6 +157056,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163559,6 +163844,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163638,6 +163928,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163648,6 +163943,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on the USDA Forest Products Laboratory: the 1909-1910 founding and Cline, the eight original divisions, the state-owned national-laboratory operation model, the technology and instruments (timber physics, preservation, engineering, the Wood Handbook, pilot lines), industry interaction through standards and publication, appropriation funding, and the mass-timber and wood-water research agenda."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163658,6 +163958,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on Scion: the 1947 Forest Experiment Station lineage, the 1992 Crown Research Institute and 2005 name, the 2025 merger into the New Zealand Institute for Bioeconomy Science, the CRI operation model and purchase funding, the radiata-pine technology set, the sector-programme industry interface, and the single-species research problem."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163668,6 +163973,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on FPInnovations: the 2007 amalgamation of Forintek (1918), FERIC (1975) and Paprican (1925), the not-for-profit consortium model (400+ specialists, about CA$76 million, 180 members, board with industry and governments), the four technology areas, membership as the industry interface, the tripartite funding mix and the consensus problem."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163678,6 +163988,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on Fraunhofer WKI: the 1946 founding by Wilhelm Klauditz, the 1949 renaming, the 1952 TU Braunschweig affiliation and the 1972 Fraunhofer accession; the contract-research operation model and base-plus-contract funding; composites, binders, surfaces, preservation, emissions and recycling; InnovaWood and the Lower Saxony network; and the emissions, bio-binder and panel-recycling problems."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163688,6 +164003,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on FCBA: the 2007 AFOCEL-CTBA merger and the 1949 CTBA lineage, the industrial-technical-centre operation model with a board and ministers appointing the director general, 350 specialists and 25,000 square metres of laboratories, the parafiscal funding split (29.6 million euros in 2024, half collective and half private), the construction, fire, furniture and cellulose technology set, and the tall-timber and eco-design research problems."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163705,6 +164025,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163715,6 +164040,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on FFPRI: the 1905 forest experiment station origin, the 2017 reorganisation into the Forest Research and Management Organization, the Tsukuba headquarters and regional branches, the forestry-agency operation model, the CLT and durability technology set, the standards and prefectural-extension interface, and the seismic-code and domestic-species research problems."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163732,6 +164062,11 @@
     "summary": "Retarget the goods link to the technica production goods shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163742,6 +164077,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New research-actor note on Wood Science and Engineering at Lulea University of Technology: the 1971-1997 university lineage and the Skelleftea campus, the university-centre operation model (teaching plus grants), the anatomy, physics, modification and timber-engineering technology set, the industrial-doctoral and regional industry interface, the funding floor from teaching, and the doctoral-reproduction role in the sample."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -163932,6 +164272,11 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New actor note on Lavoisier's Arsenal laboratory (1775-1792): the laboratory inside the Régie des poudres, its staff and instruments, the oxygen theory, the conservation of mass, the 1787 nomenclature and the 1789 Traité, and the reading of the pre-institutional laboratory and the instrument as the argument."
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -164582,6 +164927,11 @@
     "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -164593,6 +164943,11 @@
     "kind": "feat",
     "summary": "New hydraulic machine note: the Machine decomposition of pumps, turbines, motors, cylinders and ram pumps, with ports, energy-exchange parts, machine families, parameters, requirements, standards and practices.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165040,6 +165395,11 @@
     "summary": "Drop the link to the retired economy.md placeholder the shelf readme already declares pending.",
     "commit": "c56182ca9cb4f12cbb271911c9fb89ee1b477f6d",
     "before": "d70b32c6ca422d03123fc811d3b8eebc5941a9c4"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165204,6 +165564,11 @@
     "kind": "refactor",
     "summary": "Move Agriculture and Agri-Food Canada from the research shelf to the administration shelf and retype it as a Public Organization / Ministry: the federal department combines policy, programmes, research and trade analysis; its research centres are a branch, not the actor; the CFIA is the separate inspection agency.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165439,6 +165804,11 @@
     "kind": "docs",
     "summary": "Link the PTRPO contrast type.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165956,6 +166326,11 @@
     "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165968,6 +166343,11 @@
     "summary": "Rename the nested `Marketing Technical Domain Set` to `Marketing Technical Domain` and type it as a `Technical Domain`; the demand-generation field is a domain aggregate, its operative model a separate `Technical Domain Reality Model`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -165997,6 +166377,11 @@
     "summary": "Retarget the Remote Sensing links to technica/electrotenica/.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56",
     "before": "729264a59f5ff95ac314fa981c03f09ca70c6f86"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -166412,6 +166797,11 @@
     "summary": "Fill the Roberto Torretti persona note: the Chilean and Puerto Rican career, the Kant book and the limits-of-knowledge position, the geometry and relativity reference works, the structuralist account of theories and pragmatic realism, The Philosophy of Physics and El Paraíso de Cantor, the editorial and translation work, and an assessment; references use the SEP curriculum vitae and the Cassini obituary.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -168900,6 +169290,11 @@
     "kind": "create",
     "summary": "Create the Electrotenica shelf master: scope, component set, conceptual model and related shelves.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -169634,6 +170029,11 @@
     "kind": "create",
     "summary": "Create the Color Technology shelf master: the technical scope, the note index, the technical-domain routing and the references.",
     "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -169645,6 +170045,11 @@
     "kind": "create",
     "summary": "Create the colorimetry note: stimulus and observer, the color mapping, the representation types, color properties, difference and appearance measures, and the device-dependence QA.",
     "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -170522,6 +170927,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a single technical principle is a technica note, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -170563,6 +170973,11 @@
     "summary": "Point Paleontology at its profile in the social-studies shelf.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
     "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Add Geography and Earth Science to the geoscience shelf after the discipline reorganization."
    }
   ]
  },
@@ -170596,6 +171011,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a single constitutive technique is a technica note, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -177015,6 +177435,11 @@
     "kind": "move",
     "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
     "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -178163,6 +178588,11 @@
     "kind": "edit",
     "summary": "Rewrite the sector profile as the merged Agrifood master: primary production and the post-harvest chain in one sector.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -178825,6 +179255,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (forest/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179430,6 +179865,11 @@
     "kind": "docs",
     "summary": "Add the Geology discipline profile: the five formulation questions, the sub-field, method, artifact, standard and constraint decomposition, and the conceptuum evaluation.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179463,6 +179903,11 @@
     "kind": "docs",
     "summary": "Add the Cerrado essay: the weathered Oxisols and their constraints, Embrapa and CPAC, liming, the phosphorus reserve, biological nitrogen fixation, tropical breeding, no-till, integrated systems, the Polocentro/PRODECER economics, and the environmental cost.",
     "commit": "7623e1c08a358c1b1d8f1dbfd93a0a05c55514a6"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179485,6 +179930,11 @@
     "kind": "edit",
     "summary": "Add the Agroecosystem Management section: the plan, monitor, control, adapt cycle, its instruments, and the boundary and simplification tensions.",
     "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179540,6 +179990,11 @@
     "kind": "docs",
     "summary": "Add the Mining tecnoscience note: the geological-resource field, the exploration-to-refining chain, the technical space and the disciplines that warrant it.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179562,6 +180017,11 @@
     "kind": "edit",
     "summary": "Rewrite as Foodtecnica: the single technical field joining primary production (agrotecnica) to post-harvest processing and the cold chain.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179573,6 +180033,11 @@
     "kind": "docs",
     "summary": "Add the Electronics tecnoscience note: the layered field from solid-state physics to system design, the fabrication chain and its constraints.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179584,6 +180049,11 @@
     "kind": "docs",
     "summary": "Add the Chemical tecnoscience note: reaction and separation as one field, the chain from feedstock to formulation, and the thermodynamic bounds.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179595,6 +180065,11 @@
     "kind": "docs",
     "summary": "Add the Textile tecnoscience note: the fibre-to-fabric chain, the mechanical and chemical techniques, and the cut against apparel.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179606,6 +180081,11 @@
     "kind": "docs",
     "summary": "Add the Energy tecnoscience note: conversion, transmission and storage as one field, with the thermodynamic, material and grid bounds.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -179866,6 +180346,11 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180207,6 +180692,11 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180218,6 +180708,11 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (unclassified/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180537,6 +181032,11 @@
     "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model.",
     "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
     "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180561,6 +181061,11 @@
     "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note.",
     "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
     "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180584,6 +181089,11 @@
     "kind": "feat",
     "summary": "Add the ITAGRA.CT research-actor note: the Palencia private non-profit agricultural technology centre, its mandate, membership, research lines, services, projects, timeline and critical reading.",
     "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -180987,6 +181497,11 @@
     "summary": "Remove the personal-shelf stub and add social studies to the discipline shelf description.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
     "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Update the discipline shelf description after the shelf reorganization."
    }
   ]
  },
@@ -180998,6 +181513,11 @@
     "kind": "feat",
     "summary": "Create the social-studies shelf: its disciplines, objects, methods and cross-links.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Add Organizational Theory and Marketing Science to the social-studies shelf."
    }
   ]
  },
@@ -181064,6 +181584,11 @@
     "kind": "feat",
     "summary": "Add the Paleontology profile: past life through the fossil record and its human deep-time boundary.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization."
    }
   ]
  },
@@ -181075,6 +181600,696 @@
     "kind": "feat",
     "summary": "Add the history of the social studies of humans: the comparative table, the nineteenth-century division and the reflexive turn.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/chemical-engineering.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/chemical-engineering.md to miscellanea/discipline/chemical/chemical-engineering.md into the chemical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/chemical-sciences.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/chemical-sciences.md to miscellanea/discipline/chemical/chemical-sciences.md into the chemical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/chemistry.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/chemistry.md to miscellanea/discipline/chemical/chemistry.md into the chemical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/electrochemistry.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/electrochemistry.md to miscellanea/discipline/chemical/electrochemistry.md into the chemical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/kinetics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/kinetics.md to miscellanea/discipline/chemical/kinetics.md into the chemical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/relativistic-quantum-chemistry.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/relativistic-quantum-chemistry.md to miscellanea/discipline/chemical/relativistic-quantum-chemistry.md into the chemical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/agricultural-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/agricultural-science.md to miscellanea/discipline/engineering/agricultural-science.md into the engineering shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/ballistics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/ballistics.md to miscellanea/discipline/engineering/ballistics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/color-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/color-science.md to miscellanea/discipline/engineering/color-science.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/computer-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/computer-science.md to miscellanea/discipline/engineering/computer-science.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/electronics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/electronics.md to miscellanea/discipline/engineering/electronics.md into the engineering shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/engineering.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/engineering.md to miscellanea/discipline/engineering/engineering.md into the engineering shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/geotechnical-engineering.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/geotechnical-engineering.md to miscellanea/discipline/engineering/geotechnical-engineering.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/hydraulics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/hydraulics.md to miscellanea/discipline/engineering/hydraulics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/reliability-engineering.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/reliability-engineering.md to miscellanea/discipline/engineering/reliability-engineering.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/structural-mechanics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/structural-mechanics.md to miscellanea/discipline/engineering/structural-mechanics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/wood-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/wood-science.md to miscellanea/discipline/engineering/wood-science.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/geoscience/earth-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/earth-science.md to miscellanea/discipline/geoscience/earth-science.md into the geoscience shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/geoscience/geography.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/geography.md to miscellanea/discipline/geoscience/geography.md into the geoscience shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/etymology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/etymology.md to miscellanea/discipline/language/etymology.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/lexicology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/lexicology.md to miscellanea/discipline/language/lexicology.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/linguistics-semiotics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/linguistics-semiotics.md to miscellanea/discipline/language/linguistics-semiotics.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/linguistics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/linguistics.md to miscellanea/discipline/language/linguistics.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/morphology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/morphology.md to miscellanea/discipline/language/morphology.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/philosophy-of-language.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/philosophy-of-language.md to miscellanea/discipline/language/philosophy-of-language.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/phonetics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/phonetics.md to miscellanea/discipline/language/phonetics.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/phonology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/phonology.md to miscellanea/discipline/language/phonology.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/pragmatics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/pragmatics.md to miscellanea/discipline/language/pragmatics.md into the language shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/biological-sciences.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/biological-sciences.md to miscellanea/discipline/life/biological-sciences.md into the life shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/biology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/biology.md to miscellanea/discipline/life/biology.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/ecology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/ecology.md to miscellanea/discipline/life/ecology.md into the life shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/electrophysiology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/electrophysiology.md to miscellanea/discipline/life/electrophysiology.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/medicine.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/medicine.md to miscellanea/discipline/life/medicine.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/molecular-biology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/molecular-biology.md to miscellanea/discipline/life/molecular-biology.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/nanomedicine.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/nanomedicine.md to miscellanea/discipline/life/nanomedicine.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/neuroscience.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/neuroscience.md to miscellanea/discipline/life/neuroscience.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/plant-biology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/plant-biology.md to miscellanea/discipline/life/plant-biology.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/population-genetics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/population-genetics.md to miscellanea/discipline/life/population-genetics.md into the life shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/protein-engineering.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/protein-engineering.md to miscellanea/discipline/life/protein-engineering.md into the life shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/radiology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/radiology.md to miscellanea/discipline/life/radiology.md into the life shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/toxicology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/toxicology.md to miscellanea/discipline/life/toxicology.md into the life shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/harmonic-analysis.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/harmonic-analysis.md to miscellanea/discipline/mathematical/harmonic-analysis.md into the mathematical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/logic.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/logic.md to miscellanea/discipline/mathematical/logic.md into the mathematical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/mathematics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/mathematics.md to miscellanea/discipline/mathematical/mathematics.md into the mathematical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/probability.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/probability.md to miscellanea/discipline/mathematical/probability.md into the mathematical shelf as part of the discipline-shelf reorganization. Retarget links after the move. Repair the note’s relative links while moving it."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/statistics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/statistics.md to miscellanea/discipline/mathematical/statistics.md into the mathematical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/philosophy/philosophy.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/philosophy.md to miscellanea/discipline/philosophy/philosophy.md into the philosophy shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/acoustics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/acoustics.md to miscellanea/discipline/physical/acoustics.md into the physical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/classical-mechanics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/classical-mechanics.md to miscellanea/discipline/physical/classical-mechanics.md into the physical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/kinematics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/kinematics.md to miscellanea/discipline/physical/kinematics.md into the physical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/nuclear-physics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/nuclear-physics.md to miscellanea/discipline/physical/nuclear-physics.md into the physical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/physical-sciences.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/physical-sciences.md to miscellanea/discipline/physical/physical-sciences.md into the physical shelf as part of the discipline-shelf reorganization. Retarget links after the move."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/physics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/physics.md to miscellanea/discipline/physical/physics.md into the physical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/spintronics.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/spintronics.md to miscellanea/discipline/physical/spintronics.md into the physical shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/psychology/behavioral-psychology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/behavioral-psychology.md to miscellanea/discipline/psychology/behavioral-psychology.md into the psychology shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/psychology/cognitive-psychology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/cognitive-psychology.md to miscellanea/discipline/psychology/cognitive-psychology.md into the psychology shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/psychology/cultural-psychology-anthropology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/cultural-psychology-anthropology.md to miscellanea/discipline/psychology/cultural-psychology-anthropology.md into the psychology shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/psychology/developmental-psychology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/developmental-psychology.md to miscellanea/discipline/psychology/developmental-psychology.md into the psychology shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/marketing-science.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/marketing-science.md to miscellanea/discipline/social/marketing-science.md into the social shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/organizational-theory.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/organizational-theory.md to miscellanea/discipline/social/organizational-theory.md into the social shelf as part of the discipline-shelf reorganization."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the discipline shelf master: the family shelves and the cross-cutting study-of-technique note."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/mathematical/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the mathematical-sciences shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/physical/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the physical-sciences shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/chemical/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the chemical-sciences shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/life/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the life-sciences shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/engineering/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the engineering shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/psychology/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the psychology shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/language/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the language shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/philosophy/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the philosophy shelf master."
    }
   ]
  }

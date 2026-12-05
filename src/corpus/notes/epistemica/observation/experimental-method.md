@@ -122,7 +122,7 @@ order: 0
 - [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) — the allocation of conditions, which this scope does not own.
 - [Natural Science: Data Collection & Experimentation](/corpus/notes/epistemica/observation/experiment/) — the dated cases the routines recur across.
 - [Randomized Controlled Trial (RCT)](/view.html?p=notes/epistemica/causality/randomized-controlled-trial-rct.md) and [Do-Calculus](/view.html?p=notes/epistemica/causality/do-calculus.md) — the identification reading of an intervention.
-- [Biological Sciences](/view.html?p=notes/miscellanea/discipline/biological-sciences.md) — the practice that carries most of these routines.
+- [Biological Sciences](/view.html?p=notes/miscellanea/discipline/life/biological-sciences.md) — the practice that carries most of these routines.
 - Hacking, I. (1983). *Representing and Intervening: Introductory Topics in the Philosophy of Natural Science*. Cambridge University Press.
 - Franklin, A. (1986). *The Neglect of Experiment*. Cambridge University Press.
 - Mayo, D. G. (1996). *Error and the Growth of Experimental Knowledge*. University of Chicago Press.

@@ -58,7 +58,7 @@ tags: [note, production]
 * [Celulosa](https://es.wikipedia.org/wiki/Celulosa)
 * [Wood](/view.html?p=notes/technica/production/industry/forest/good/wood.md) — the good this sector harvests, grades and processes
 * [Wood (natural material)](/view.html?p=notes/nature/matter/wood.md) — the substance behind the log
-* [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline that tests and specifies it
+* [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline that tests and specifies it
 * [Pulpwood](https://en.wikipedia.org/wiki/Pulpwood)
 * [WestRock](https://en.wikipedia.org/wiki/WestRock)
 * [Packaging](https://en.wikipedia.org/wiki/Packaging)

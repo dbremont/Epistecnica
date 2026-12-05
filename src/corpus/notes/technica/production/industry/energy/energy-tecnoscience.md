@@ -34,9 +34,9 @@ The core techniques are thermodynamic conversion (steam, gas, hydro, wind), elec
 
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
-| Thermodynamics | The efficiency bound on any heat engine | [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) |
-| Electrochemistry | Cell potential, kinetics and degradation | [Electrochemistry](/view.html?p=notes/miscellanea/discipline/electrochemistry.md) |
-| Electromagnetism | Generation, transmission and conversion | [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) |
+| Thermodynamics | The efficiency bound on any heat engine | [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) |
+| Electrochemistry | Cell potential, kinetics and degradation | [Electrochemistry](/view.html?p=notes/miscellanea/discipline/chemical/electrochemistry.md) |
+| Electromagnetism | Generation, transmission and conversion | [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) |
 | Materials science | Electrodes, electrolytes, magnets and structural alloys | [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) |
 | Control theory | Balancing supply and demand in real time | [Automation Regime](/view.html?p=notes/technica/production/industry/imachinary/automation-regime.md) |
 
@@ -61,5 +61,5 @@ The bounds are thermodynamic (Carnot for heat engines, cell voltage for electroc
 - [Energy](/view.html?p=notes/technica/production/industry/energy/readme.md) — the industry profile.
 - [Battery Technical Domain](/view.html?p=notes/technica/general/battery-technical-domain.md) — the storage field.
 - [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/energy/stationary-energy-storage.md) — the production system.
-- [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) and [Electrochemistry](/view.html?p=notes/miscellanea/discipline/electrochemistry.md) — the sciences.
+- [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) and [Electrochemistry](/view.html?p=notes/miscellanea/discipline/chemical/electrochemistry.md) — the sciences.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

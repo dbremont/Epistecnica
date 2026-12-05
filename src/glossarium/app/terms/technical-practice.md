@@ -9,6 +9,6 @@ Discipline notes — geotechnical engineering, structural mechanics — are prac
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md)
-- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md)
+- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/engineering/structural-mechanics.md)
+- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/engineering/geotechnical-engineering.md)
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md)

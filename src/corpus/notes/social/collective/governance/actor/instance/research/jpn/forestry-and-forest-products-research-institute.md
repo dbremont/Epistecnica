@@ -56,5 +56,5 @@ qa:
 - [Forest Research and Management Organization — Wikipedia (ja)](https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9E%97%E7%A0%94%E7%A9%B6%E3%83%BB%E6%95%B4%E5%82%99%E6%A9%9F%E6%A7%8B) — the 1905 origin, the 2017 reorganisation, the branches and the mergers.
 - [FFPRI](https://www.ffpri.go.jp/) — the institute's site.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Research Actor](/view.html?p=notes/social/actor/research.md) · [Public Research Institutes](/view.html?p=notes/social/collective/governance/actor/type/pri.md)

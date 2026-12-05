@@ -18,6 +18,6 @@ Read as **technical invention**, the term names the creation of a previously non
 ## References
 
 - https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md
-- [Innovation Economics](/view.html?p=notes/miscellanea/discipline/innovation.md)
+- [Innovation Economics](/view.html?p=notes/miscellanea/discipline/economy/innovation.md)
 - [Technology Diffusion in Early 19th-Century Europe](/view.html?p=notes/miscellanea/on-the-diffusion-of-technology-in-early-19th-century-europe.md)
 - [Technical Space Representation](/view.html?p=notes/epistemica/representation/space/technical.md)

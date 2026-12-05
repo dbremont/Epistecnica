@@ -56,6 +56,6 @@ qa:
 - [FPInnovations — Wikipedia](https://en.wikipedia.org/wiki/FPInnovations) — the 2007 amalgamation and the three predecessor institutes.
 - [FPInnovations](https://web.fpinnovations.ca) — the institute's site.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Forest Sector](/view.html?p=notes/technica/production/industry/forest/readme.md) — the industry
 - [Research Actor](/view.html?p=notes/social/actor/research.md)

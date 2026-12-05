@@ -202,12 +202,12 @@ Its limits follow from the same source as its strength. A theorem is exact only 
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) — the parent discipline this one is a member of
-- [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) — the inference that reads the empirical spectrum, periodogram, and spectral density
-- [Probability](/view.html?p=notes/miscellanea/discipline/probability.md) — characteristic functions, and the Fourier reading of the central limit theorem
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the parent discipline this one is a member of
+- [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md) — the inference that reads the empirical spectrum, periodogram, and spectral density
+- [Probability](/view.html?p=notes/miscellanea/discipline/mathematical/probability.md) — characteristic functions, and the Fourier reading of the central limit theorem
 - [Fourier Series](/view.html?p=notes/epistemica/signal/fourier-series.md) · [Wavelet](/view.html?p=notes/epistemica/signal/wavelet.md) · [Integral Transform](/view.html?p=notes/epistemica/signal/integral-transform.md) · [Convolution Operator](/view.html?p=notes/epistemica/signal/convolution-operator.md) — the objects and transforms the discipline works on
 - [Nabla / Laplace Operator](/view.html?p=notes/epistemica/mathematical/change/nabla-laplace-operator.md) · [Spectrum](/view.html?p=notes/epistemica/mathematical/structure/linear/spectrum.md) — the operator whose eigenfunctions the harmonics are, and the spectral reading
-- [Acoustics](/view.html?p=notes/miscellanea/discipline/acoustics.md) · [Sound](/view.html?p=notes/nature/sound.md) · [Wave](/view.html?p=notes/nature/wave/wave.md) · [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the phenomenon the name came from, and the cases the harmonics measure
+- [Acoustics](/view.html?p=notes/miscellanea/discipline/physical/acoustics.md) · [Sound](/view.html?p=notes/nature/sound.md) · [Wave](/view.html?p=notes/nature/wave/wave.md) · [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the phenomenon the name came from, and the cases the harmonics measure
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in
 - Calderón, A. P., & Zygmund, A. (1952). On the existence of certain singular integrals. *Acta Mathematica*, 88, 85–139.
 - Coifman, R. R., & Meyer, Y. (1997). *Wavelets: Calderón–Zygmund and multilinear operators*. Cambridge University Press.

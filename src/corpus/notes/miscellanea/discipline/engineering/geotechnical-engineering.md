@@ -368,13 +368,13 @@ Verbs: a drilling rig, a piezometer or an analysis code *implements* the techniq
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) — the neighbouring inquiry into the Earth as an object
+- [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) — the neighbouring inquiry into the Earth as an object
 - [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the natural reading of the material
 - [Construction Technology](/view.html?p=notes/technica/production/industry/construction/construction-technology.md) — the construction methods this practice designs for
 - [Construction Project System](/view.html?p=notes/technica/production/industry/construction/construction-project-system.md) — the delivery system the works belong to
 - [EES](/view.html?p=notes/epistemica/ees.md) — the epistemic companion reading
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds
-- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/structural-mechanics.md) — the neighbouring practice that owns the superstructure and the load path
+- [Structural Mechanics](/view.html?p=notes/miscellanea/discipline/engineering/structural-mechanics.md) — the neighbouring practice that owns the superstructure and the load path
 - https://en.wikipedia.org/wiki/Geotechnical_engineering
 - Terzaghi, K. *Erdbaumechanik auf bodenphysikalischer Grundlage* (1925).
 - Terzaghi, K. *Theoretical Soil Mechanics* (1943).

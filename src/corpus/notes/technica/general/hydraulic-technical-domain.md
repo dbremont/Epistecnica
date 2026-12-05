@@ -4,7 +4,7 @@ tags: [note, hydraulics, water, technical-domain, technical-element-set]
 
 # Hydraulic Technical Domain
 
-> The **Hydraulic Technical Domain** is the civil technical field that stores, conveys, controls and converts water: open channels and pipes, hydraulic structures, pumps and turbines, sediment management, coastal and groundwater hydraulics, and the physical and numerical models through which the field is predicted. It is the technical field the discipline of [Hydraulics](/view.html?p=notes/miscellanea/discipline/hydraulics.md) makes measurable.
+> The **Hydraulic Technical Domain** is the civil technical field that stores, conveys, controls and converts water: open channels and pipes, hydraulic structures, pumps and turbines, sediment management, coastal and groundwater hydraulics, and the physical and numerical models through which the field is predicted. It is the technical field the discipline of [Hydraulics](/view.html?p=notes/miscellanea/discipline/engineering/hydraulics.md) makes measurable.
 
 > It is not **hydrology**. Hydrology owns the water cycle, the rainfall–runoff relation and the statistical description of flows; this domain takes the flow as a boundary condition and asks what the engineered system does with it. It is not **water treatment** — that belongs to environmental engineering — and it is not **plumbing**, which belongs to building services. Worked per [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md).
 
@@ -95,7 +95,7 @@ It is a domain aggregate rather than a `Production Technical System` because it 
 
 ## See also
 
-- [Hydraulics](/view.html?p=notes/miscellanea/discipline/hydraulics.md) — the discipline that measures and predicts the domain
+- [Hydraulics](/view.html?p=notes/miscellanea/discipline/engineering/hydraulics.md) — the discipline that measures and predicts the domain
 - [Hydraulic Machine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/hydraulic-machine.md) — the machine that exchanges energy with the flow
 - [Turbine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/turbine.md) — the energy-conversion machine
 - [Logistics](/view.html?p=notes/technica/production/industry/logistic/logistics.md) — the conveyance reading of the same networks

@@ -43,7 +43,7 @@ An object carries every tag it belongs to, so the rows overlap and do not sum to
 
 - [Fisicatecnica](/view.html?p=notes/technica/general/fisicatecnica/readme.md) — the physical-technique shelf the electronic system rests on.
 - [Electronics Technology](/view.html?p=notes/technica/general/electronics.md) — the technology account: technical objects, operational techniques and products.
-- [Electronics](/view.html?p=notes/miscellanea/discipline/electronics.md) — the discipline note.
+- [Electronics](/view.html?p=notes/miscellanea/discipline/engineering/electronics.md) — the discipline note.
 - [Electromagnetic System](/view.html?p=notes/nature/electromagnetic-system.md) — the natural-system reading.
 - [Semiconductor](/view.html?p=notes/technica/general/materiotecnia/semiconductor.md) — the material side.
 

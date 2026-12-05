@@ -113,7 +113,7 @@ The choice matters, and the other readings fail for reasons worth stating. An os
 - [Frequency (Periodicity)](/view.html?p=notes/nature/frequency-periodicity.md) · [Periodic](/view.html?p=notes/nature/periodic.md) · [Amplitude](/view.html?p=notes/nature/amplitude-a.md) — the quantities and the weaker property
 - [Oscillation](/view.html?p=notes/nature/wave/oscillation.md) — the pattern this quantity counts
 - [Alternating Current](/view.html?p=notes/nature/alternating-current-ac.md) — the electrical instance of the pattern
-- [Harmonic Analysis](/view.html?p=notes/miscellanea/discipline/harmonic-analysis.md) — the discipline that decomposes an oscillation into its harmonics
+- [Harmonic Analysis](/view.html?p=notes/miscellanea/discipline/mathematical/harmonic-analysis.md) — the discipline that decomposes an oscillation into its harmonics
 - [Stability Theory](/view.html?p=notes/epistemica/mathematical/change/stability-theory.md) — the dynamical reading: equilibrium, linearization, limit cycle
 - [Coupled Oscillator Network](/view.html?p=notes/epistemica/mathematical/change/rsp/coupled-oscillator-network.html) — the playground that simulates the coupled case
 - [MEMS Oscillator](/view.html?p=notes/technica/electrotenica/mems-oscillator.md) — the engineered instance

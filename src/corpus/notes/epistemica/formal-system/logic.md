@@ -226,7 +226,7 @@ However, logic is **indispensable** when combined with:
 
 ## See also
 
-- [Logic (discipline)](/view.html?p=notes/miscellanea/discipline/logic.md)
+- [Logic (discipline)](/view.html?p=notes/miscellanea/discipline/mathematical/logic.md)
 
 ## References
 

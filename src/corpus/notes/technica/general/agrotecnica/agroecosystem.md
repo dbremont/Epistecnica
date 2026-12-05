@@ -100,7 +100,7 @@ What remains is exactly the part a cultivation decision has to represent: the st
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema and the `Technical Domain Reality Model` type.
 - [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the domain whose reality this model is.
 - [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) — the super-domain and its organism-to-harvest cut.
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the inquiry that warrants claims about the model's behaviour.
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the inquiry that warrants claims about the model's behaviour.
 - [Soil](/view.html?p=notes/nature/matter/geological/soil.md) — the natural body the model represents as an entity.
 - Conway, G. R. (1987). The properties of agroecosystems. *Agricultural Systems, 24*(2), 95–117.
 - Loucks, O. L. (1977). Emergence of research on agro-ecosystems. *Annual Review of Ecology and Systematics, 8*, 173–192.

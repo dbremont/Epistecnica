@@ -69,4 +69,4 @@ The practices that move soil health are the ones that add organic matter and red
 - [Oliveira, L. B. de (Ed.). (1979). Manual de Métodos de Análise de Solo](/view.html?p=documents/books/oliveira-1979-manual-metodos-analise-solo.md) — the laboratory conventions.
 - [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) — the yield the quality is supposed to sustain.
 - [Agroecosystem](/view.html?p=notes/technica/general/agrotecnica/agroecosystem.md) — the field model the quality is a state of.
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that warrants the indicators.
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline that warrants the indicators.

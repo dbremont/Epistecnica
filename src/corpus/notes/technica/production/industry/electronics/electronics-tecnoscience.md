@@ -36,11 +36,11 @@ The domain is layered, and the layers are different sciences. The bottom layer i
 
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
-| Physics | Band structure, transport, quantum effects at the device scale | [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) |
-| Electronics | Device behaviour, circuits and signals | [Electronics](/view.html?p=notes/miscellanea/discipline/electronics.md) |
+| Physics | Band structure, transport, quantum effects at the device scale | [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) |
+| Electronics | Device behaviour, circuits and signals | [Electronics](/view.html?p=notes/miscellanea/discipline/engineering/electronics.md) |
 | Materials science | Defects, thin films, interfaces and reliability | [Material Technology](/view.html?p=notes/technica/production/industry/material/material-technology.md) |
-| Chemistry | Etching, deposition and contamination control | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemistry.md) |
-| Computer science | Logic, architecture and the design flow | [Computer Science](/view.html?p=notes/miscellanea/discipline/computer-science.md) |
+| Chemistry | Etching, deposition and contamination control | [Chemistry](/view.html?p=notes/miscellanea/discipline/chemical/chemistry.md) |
+| Computer science | Logic, architecture and the design flow | [Computer Science](/view.html?p=notes/miscellanea/discipline/engineering/computer-science.md) |
 
 ## The Chain
 
@@ -63,5 +63,5 @@ The bounds are physical and economic at once: the wavelength of the light used t
 - [Electronics](/view.html?p=notes/technica/production/industry/electronics/readme.md) — the industry profile.
 - [Electronics Technology](/view.html?p=notes/technica/production/industry/electronics/electronics-technology.md) — the technical domain note.
 - [Semiconductor Fabrication](/view.html?p=notes/technica/production/industry/electronics/semiconductor-fabrication.md) — the process.
-- [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) and [Electronics](/view.html?p=notes/miscellanea/discipline/electronics.md) — the sciences.
+- [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) and [Electronics](/view.html?p=notes/miscellanea/discipline/engineering/electronics.md) — the sciences.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

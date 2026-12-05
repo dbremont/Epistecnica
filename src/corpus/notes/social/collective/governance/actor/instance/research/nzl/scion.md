@@ -55,5 +55,5 @@ qa:
 - [Scion](https://www.scionresearch.com/) — the institute's site.
 - New Zealand Institute for Bioeconomy Science — the successor body created by the 2025 merger.
 - [Wood Research Institutions](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md) — the sample this case belongs to
-- [Wood Science](/view.html?p=notes/miscellanea/discipline/wood-science.md) — the discipline
+- [Wood Science](/view.html?p=notes/miscellanea/discipline/engineering/wood-science.md) — the discipline
 - [Research Actor](/view.html?p=notes/social/actor/research.md) · [Public Research Institutes](/view.html?p=notes/social/collective/governance/actor/type/pri.md)

@@ -45,11 +45,11 @@ The post-harvest techniques are the ones that make the field an industry: therma
 
 | Discipline | What it warrants | Note |
 | --- | --- | --- |
-| Agricultural science | How the plant and animal respond to regime | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) |
-| Food chemistry | Composition, reactions and degradation pathways | [Chemical Sciences](/view.html?p=notes/miscellanea/discipline/chemical-sciences.md) |
-| Microbiology | Growth, inactivation and spoilage | [Biological Sciences](/view.html?p=notes/miscellanea/discipline/biological-sciences.md) |
-| Process engineering | Heat, mass and momentum transfer in the line | [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical-engineering.md) |
-| Nutrition | What the product delivers to the eater | [Medicine](/view.html?p=notes/miscellanea/discipline/medicine.md) |
+| Agricultural science | How the plant and animal respond to regime | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) |
+| Food chemistry | Composition, reactions and degradation pathways | [Chemical Sciences](/view.html?p=notes/miscellanea/discipline/chemical/chemical-sciences.md) |
+| Microbiology | Growth, inactivation and spoilage | [Biological Sciences](/view.html?p=notes/miscellanea/discipline/life/biological-sciences.md) |
+| Process engineering | Heat, mass and momentum transfer in the line | [Chemical Engineering](/view.html?p=notes/miscellanea/discipline/chemical/chemical-engineering.md) |
+| Nutrition | What the product delivers to the eater | [Medicine](/view.html?p=notes/miscellanea/discipline/life/medicine.md) |
 
 ## The Chain
 
@@ -77,5 +77,5 @@ Food is constrained by biology before economics: microbial growth rates, enzyme 
 - [Agrotecnica](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the primary-production technique shelf.
 - [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) — the organism-to-harvest domain.
 - [Agrifood Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the goods.
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the science of the organism under regime.
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the science of the organism under regime.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

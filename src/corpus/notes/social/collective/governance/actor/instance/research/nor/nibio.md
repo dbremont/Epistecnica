@@ -8,7 +8,7 @@ tags: [note, social, actor, research-institute, state-agency, norway, bioeconomy
 
 > It is the instrument through which Norwegian agricultural research became one body rather than five. Before the merger, plant genetics, forest, agricultural economics, and applied agricultural research sat in separate institutes with separate mandates and separate relationships to the state. After it, they answer to one board, under one ministry, from one site at Ås. The institute defines the bioeconomy it serves in its own words: an economy that exploits biological resources from land and sea, and waste, as inputs for food, energy, and other goods and services.
 
-> Framed per [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md). The science it produces is decomposed as [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) and [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md); the instruments it runs are technique; the farming economy it serves is production.
+> Framed per [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md). The science it produces is decomposed as [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) and [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md); the instruments it runs are technique; the farming economy it serves is production.
 
 ## Formulation
 
@@ -114,5 +114,5 @@ Lineage: scattered agricultural experiment stations and forestry research under 
 - [Brønnøysundregistrene — organization 988983837](https://virksomhet.brreg.no/nb/oppslag/enheter/988983837) (legal identity)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) (decomposition schema; layer and facet test)
 - [Philosophia Artium Epistemicarum et Operis](/view.html?p=notes/philosophia-artium-epistemicarum-et-operis.md) (the science this institute produces)
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) · [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) (the domains NIBIO's output enters)
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) · [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) (the domains NIBIO's output enters)
 - [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) (the activity its gene bank and breeding division feed)

@@ -72,7 +72,7 @@ It is not the **Canadian Food Inspection Agency** — the CFIA is a separate age
 
 > The research centres are the reason the note was filed as a research institute. They are a real and large part of the department — Ottawa's Central Experimental Farm dates from 1886 — and they produce the agronomic and food science the sector uses. But they are a **branch**, funded and directed inside a policy ministry.
 
-> That placement is the design question the note records: a research branch inside a promotion ministry is close to the sector's problems and close to the minister's priorities; it is also less independent than a research council. The corpus's [agricultural science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) note keeps the epistemic side separate, and the [agricultural research organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) register lists AAFC among the public research providers.
+> That placement is the design question the note records: a research branch inside a promotion ministry is close to the sector's problems and close to the minister's priorities; it is also less independent than a research council. The corpus's [agricultural science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) note keeps the epistemic side separate, and the [agricultural research organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) register lists AAFC among the public research providers.
 
 ## Reading
 
@@ -90,5 +90,5 @@ It is not the **Canadian Food Inspection Agency** — the CFIA is a separate age
 - [Canadian Food Inspection Agency](https://inspection.canada.ca/en)
 - [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) — the actor type this note belongs to
 - [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register of public research providers
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline the research branch practises
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline the research branch practises
 - [Canada](/view.html?p=notes/social/collective/polity/instance/can/canada.md) — the polity

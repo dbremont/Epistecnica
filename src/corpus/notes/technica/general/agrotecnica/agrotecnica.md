@@ -16,7 +16,7 @@ tags: [note, agrotecnica, agriculture, production, domain]
 
 It is a set and not a single practice because cultivation, protection, breeding, irrigation, fertilization, harvesting and the input industries are different technical element types that co-operate inside one domain. It is not a `Production Technical System` in the narrow sense — that type belongs to a particular organized system (a farm, a plant, a line), and agro is the family of systems and practices, not one of them.
 
-The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agrotecnica is the technical work in between — the practices a grower or a herd manager actually runs.
+The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agrotecnica is the technical work in between — the practices a grower or a herd manager actually runs.
 
 ### What is this technical instance?
 
@@ -45,7 +45,7 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | **The field model** | [Agroecosystem](/view.html?p=notes/technica/general/agrotecnica/agroecosystem.md) | The operative model of the field, and its management cycle |
 | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) | Sub-sectors, industries, land terms and the market organisation |
 | **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) | The harvested and processed products as goods |
-| **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
+| **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
 
 ## Reading Order
 
@@ -141,7 +141,7 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [Agriculture](https://en.wikipedia.org/wiki/Agriculture)
 - [Agricultural science](https://en.wikipedia.org/wiki/Agricultural_science) · [Horticulture](https://en.wikipedia.org/wiki/Horticulture) · [Agronomy](https://en.wikipedia.org/wiki/Agronomy)
 - [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) — the sector master this domain sits inside
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline that explains the domain
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline that explains the domain
 - [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the goods the domain produces
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) · [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) · [Glyphosate](/view.html?p=notes/technica/general/agrotecnica/glyphosate.md)
 - [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)

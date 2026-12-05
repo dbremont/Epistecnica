@@ -17,4 +17,4 @@ tags: [note, social, actor, university, agriculture, norway]
 
 - [Norwegian University of Life Sciences (NMBU)](https://www.nmbu.no/en)
 - [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-training-organisations) — the register this institute belongs to
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline it practises
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline it practises

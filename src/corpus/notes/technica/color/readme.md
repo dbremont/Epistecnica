@@ -14,7 +14,7 @@ tags: [note, technica, color]
 
 | Reading | What it covers | Home |
 | --- | --- | --- |
-| **The science** | The organized inquiry into color: stimulus, observer, condition, measurement and reproduction. | [Color Science](/view.html?p=notes/miscellanea/discipline/color-science.md) — the discipline note. |
+| **The science** | The organized inquiry into color: stimulus, observer, condition, measurement and reproduction. | [Color Science](/view.html?p=notes/miscellanea/discipline/engineering/color-science.md) — the discipline note. |
 | **The elements** | Light, optical phenomena, the photoreceptors and visual perception. | [Light](/view.html?p=notes/nature/light.md), [Optical Phenomena](/view.html?p=notes/nature/optical-phenomena.md), [Human Vision System](/view.html?p=notes/nature/life/organism/human/human-vision-system.md), [Perception](/view.html?p=notes/nature/life/organism/human/perception.md). |
 | **The technique** | Measurement, representation, reproduction, management and design use. | This shelf. |
 
@@ -45,7 +45,7 @@ tags: [note, technica, color]
 
 ## Related
 
-- [Color Science](/view.html?p=notes/miscellanea/discipline/color-science.md) — the epistemic reading: the discipline, its practice decomposition and its warrant.
+- [Color Science](/view.html?p=notes/miscellanea/discipline/engineering/color-science.md) — the epistemic reading: the discipline, its practice decomposition and its warrant.
 - [Visiotecnica](/view.html?p=notes/technica/general/visiotecnica.md) — visualization and vision systems.
 - [Computer Vision](/view.html?p=notes/technica/computation/miscelanea/computer-vision.md) — color-space conversion in machine vision.
 - [Image Processing](/view.html?p=notes/technica/computation/miscelanea/image-procesing.md) — color-space conversion in image pipelines.

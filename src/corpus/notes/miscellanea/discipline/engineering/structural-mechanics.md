@@ -115,7 +115,7 @@ The concept under evaluation is **Structural Mechanics**, defined above as *the 
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/geotechnical-engineering.md) — the neighbouring practice that owns the ground and the foundation's interaction with it
+- [Geotechnical Engineering](/view.html?p=notes/miscellanea/discipline/engineering/geotechnical-engineering.md) — the neighbouring practice that owns the ground and the foundation's interaction with it
 - [Stability Analysis](/view.html?p=notes/technica/general/stability-analysis.md) — the constitutive technique this practice runs on
 - [Euler–Bernoulli Beam Theory](/view.html?p=notes/technica/general/euler-bernoulli-beam-theory.md) — the beam model stated on its own
 - [Structure](/view.html?p=notes/nature/body/structure.md) — the natural reading of a load-bearing body

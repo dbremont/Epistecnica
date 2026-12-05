@@ -17,4 +17,4 @@ tags: [note, social, actor, research-institute, agriculture, belgium]
 
 - [Centre wallon de Recherches agronomiques (CRA-W)](https://www.cra.wallonie.be/en)
 - [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register this institute belongs to
-- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/agricultural-science.md) — the discipline it practises
+- [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline it practises

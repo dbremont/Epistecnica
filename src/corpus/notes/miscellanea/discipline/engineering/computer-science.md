@@ -178,8 +178,8 @@ machine model and the fidelity of the specification.
 - [Computational Science](/view.html?p=notes/epistemica/singular/science.md) — computation as a method for studying other targets
 - [Optimization](/view.html?p=notes/epistemica/optimization/optimization.md) — including the nature-inspired (`@natural-computing`) method family
 - [Formal Concept Analysis](/view.html?p=notes/epistemica/singular/formal-concept-analysis-fca.md)
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) — the parent formal discipline
-- [Logic](/view.html?p=notes/miscellanea/discipline/logic.md) — the parent formal discipline of inference
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the parent formal discipline
+- [Logic](/view.html?p=notes/miscellanea/discipline/mathematical/logic.md) — the parent formal discipline of inference
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in
 - [Computer science](https://en.wikipedia.org/wiki/Computer_science)
 - [Computability theory](https://en.wikipedia.org/wiki/Computability_theory)

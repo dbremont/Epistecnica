@@ -126,8 +126,8 @@ tags: [note, discipline, engineering, hydraulics, fluid-mechanics, water]
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — evaluation criteria
 - [Hydraulic Technical Domain](/view.html?p=notes/technica/general/hydraulic-technical-domain.md) — the technical field this discipline serves
 - [Hydraulic Machine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/hydraulic-machine.md) — the machine side
-- [Physics](/view.html?p=notes/miscellanea/discipline/physics.md) — the conservation laws the discipline borrows
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) — the formalism
+- [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) — the conservation laws the discipline borrows
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the formalism
 - [Hydraulics — Wikipedia](https://en.wikipedia.org/wiki/Hydraulics)
 - Chow, V. T. (1959). *Open-Channel Hydraulics*. McGraw-Hill.
 - Henderson, F. M. (1966). *Open Channel Flow*. Macmillan.

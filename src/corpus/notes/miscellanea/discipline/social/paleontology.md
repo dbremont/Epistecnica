@@ -38,7 +38,7 @@ Fossil collection and preparation, comparative anatomy, biostratigraphy, chronom
 - [Anthropology](/view.html?p=notes/miscellanea/discipline/social/anthropology.md)
 - [Geoscience](/view.html?p=notes/miscellanea/discipline/geoscience/readme.md)
 - [Geology](/view.html?p=notes/miscellanea/discipline/geoscience/geology.md)
-- [Biological Sciences](/view.html?p=notes/miscellanea/discipline/biological-sciences.md)
+- [Biological Sciences](/view.html?p=notes/miscellanea/discipline/life/biological-sciences.md)
 
 ## References
 

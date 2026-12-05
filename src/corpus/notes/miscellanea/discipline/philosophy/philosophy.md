@@ -172,8 +172,8 @@ the quality of its own argumentation.
 - [Philosophy](/view.html?p=notes/epistemica/meta/theory/philosophy.md) — the domain note on natural philosophy
 - [Ontology](/explorer.html?dir=nature/theory) — the ontology concept notes
 - [Philosophia Naturalis](/view.html?p=notes/epistemica/meta/nature/philosophia-naturalis.md)
-- [Logic](/view.html?p=notes/miscellanea/discipline/logic.md) — the carved-out discipline of valid inference
-- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematics.md) · [Statistics](/view.html?p=notes/miscellanea/discipline/statistics.md) · [Computer Science](/view.html?p=notes/miscellanea/discipline/computer-science.md)
+- [Logic](/view.html?p=notes/miscellanea/discipline/mathematical/logic.md) — the carved-out discipline of valid inference
+- [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) · [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md) · [Computer Science](/view.html?p=notes/miscellanea/discipline/engineering/computer-science.md)
 - [EES](/view.html?p=notes/epistemica/ees.md) — the inventory this discipline is indexed in
 - [Philosophy](https://en.wikipedia.org/wiki/Philosophy)
 - [Epistemology](https://en.wikipedia.org/wiki/Epistemology)

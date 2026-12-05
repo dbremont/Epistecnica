@@ -124,7 +124,7 @@ Two verdicts carry the weight. **Determinacy** is partial because geology is def
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) — the epistemic schema, the five questions and the decomposition contract.
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the evaluation criteria applied above.
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the natural instances geology reads: [Rock](/view.html?p=notes/nature/matter/geological/rock.md), [Mineral](/view.html?p=notes/nature/matter/geological/mineral.md), [Soil](/view.html?p=notes/nature/matter/geological/soil.md).
-- [Earth Science](/view.html?p=notes/miscellanea/discipline/earth-science.md) — the umbrella domain this discipline belongs to.
+- [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) — the umbrella domain this discipline belongs to.
 - Lyell, C. (1830–1833). *Principles of geology*. John Murray. — the uniformitarian programme the discipline still argues with.
 - Grotzinger, J. P., & Jordan, T. H. (2020). *Understanding Earth* (8th ed.). W. H. Freeman. — the standard general account of the field.
 - Wikipedia. (2026). [Geology](https://en.wikipedia.org/wiki/Geology). — consulted for the sub-field inventory.

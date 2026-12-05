@@ -28,7 +28,7 @@ Topics:
     - Nanomaterials
     - Nanomechanics
     - Nanoelectronics
-    - [Nanomedicine](/view.html?p=notes/miscellanea/discipline/nanomedicine.md)
+    - [Nanomedicine](/view.html?p=notes/miscellanea/discipline/life/nanomedicine.md)
     - Nanophotonics
     - Nanosensors
     - …
