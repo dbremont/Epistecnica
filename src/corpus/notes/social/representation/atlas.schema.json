@@ -2,12 +2,18 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://naturgnosis.org/schemas/atlas.schema.json",
   "title": "Atlas of Social Reality",
-  "description": "The Social Element type tree from Philosophia Socialium et Operis: rooted at the abstract Social Element and expanded through the Social Order.",
+  "description": "The Social Element type tree from Philosophia Socialium et Operis, with each node factored into prime social generators and linked to the corpus note that defines it.",
   "$comment": "Data objects in atlas.json must keep their object key order identical to this schema's property order.",
   "type": "object",
   "properties": {
     "meta": {
       "$ref": "#/$defs/meta"
+    },
+    "generators": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/generator"
+      }
     },
     "categories": {
       "type": "array",
@@ -24,6 +30,7 @@
   },
   "required": [
     "meta",
+    "generators",
     "categories",
     "nodes"
   ],
@@ -37,12 +44,33 @@
         },
         "version": {
           "type": "integer",
-          "minimum": 1
+          "minimum": 2
         }
       },
       "required": [
         "description",
         "version"
+      ],
+      "additionalProperties": false
+    },
+    "generator": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "description"
       ],
       "additionalProperties": false
     },
@@ -111,6 +139,20 @@
           "items": {
             "type": "string"
           }
+        },
+        "factors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "description": "Multiset of prime-generator ids; duplicate ids express powers."
+        },
+        "note": {
+          "type": "string",
+          "pattern": "\\.md$",
+          "description": "Corpus-relative path of the note that defines or documents this element."
         }
       },
       "required": [
@@ -119,7 +161,9 @@
         "type",
         "parent",
         "def",
-        "ex"
+        "ex",
+        "factors",
+        "note"
       ],
       "additionalProperties": false
     }

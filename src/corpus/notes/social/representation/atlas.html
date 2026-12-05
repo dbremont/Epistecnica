@@ -67,6 +67,17 @@ button:focus-visible{outline:2px solid var(--accent-gold);outline-offset:2px}
 #viewControls{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .tbtn{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;padding:5px 12px;border:1px solid var(--text-primary);background:transparent;cursor:pointer;transition:background .15s,color .15s}
 .tbtn:hover{background:var(--text-primary);color:var(--bg-void)}
+#atlasTools{position:relative;display:flex;align-items:center;gap:8px;flex-shrink:0}
+#atlasFindWrap{position:relative;display:none}
+#atlasFindWrap.on{display:block}
+#atlasFind{width:230px;font-family:var(--font-mono);font-size:10px;color:var(--text-primary);background:var(--bg-surface);border:1px solid var(--border-strong);padding:6px 9px;outline:none}
+#atlasFind:focus{border-color:var(--accent-gold)}
+#atlasFindDrop{position:absolute;z-index:40;top:calc(100% + 5px);left:0;width:310px;max-height:280px;overflow-y:auto;background:var(--bg-elevated);border:1px solid var(--border-strong);box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.afind-row{display:flex;align-items:baseline;gap:8px;width:100%;padding:7px 9px;border:0;border-bottom:1px dashed var(--border-subtle);background:none;cursor:pointer;text-align:left}
+.afind-row:hover,.afind-row.on{background:var(--bg-surface)}
+.afind-row .afn{font-size:12px;color:var(--text-primary)}
+.afind-row .afm{margin-left:auto;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.afind-none{padding:9px;font-family:var(--font-mono);font-size:10px;color:var(--text-muted)}
 #crumb{display:flex;gap:2px;flex-wrap:wrap;align-items:center;font-family:var(--font-mono);font-size:10px}
 .crum{background:none;border:0;cursor:pointer;color:var(--text-muted);padding:2px 3px}
 .crum:hover{color:var(--accent-gold)}
@@ -85,7 +96,19 @@ main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;
 .idef{font-size:13.5px;line-height:1.55;color:var(--text-secondary)}
 .iex{font-family:var(--font-mono);font-size:10px;line-height:1.7;color:var(--text-muted);margin-top:10px}
 .ipath{font-family:var(--font-mono);font-size:9px;line-height:1.8;letter-spacing:.04em;color:var(--text-muted);margin-top:14px;padding-top:10px;border-top:1px dashed var(--border-subtle)}
-.irels h4{font-family:var(--font-mono);font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);margin:16px 0 6px;padding-top:12px;border-top:1px solid var(--border-subtle)}
+.ifact{margin-top:16px;padding-top:12px;border-top:1px dashed var(--border-subtle)}
+.ifact h4,.irels h4{font-family:var(--font-mono);font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);margin:16px 0 6px;padding-top:12px;border-top:1px solid var(--border-subtle)}
+.ifact h4{margin-top:0;padding-top:0;border-top:0}
+.fexpr{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.fchip{display:inline-flex;align-items:baseline;gap:2px;font-family:var(--font-mono);font-size:9.5px;line-height:1.4;color:var(--text-primary);border:1px solid var(--border-strong);background:var(--bg-surface);padding:3px 7px;border-radius:2px}
+.fchip sup{font-size:7.5px;color:var(--accent-gold)}
+.fx{font-family:var(--font-mono);font-size:10px;color:var(--text-muted)}
+.fnote{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-top:7px}
+.inote{display:inline-flex;flex-direction:column;gap:2px;margin-top:14px;padding-top:10px;border-top:1px dashed var(--border-subtle);font-family:var(--font-mono);font-size:10px;color:var(--accent-gold);text-decoration:none}
+.inote span{font-size:8.5px;letter-spacing:.04em;color:var(--text-muted);word-break:break-all}
+.inote:hover{color:var(--text-primary)}
+.grow{display:flex;align-items:center;gap:9px;padding:3.5px 0;font-family:var(--font-mono);font-size:9.5px;color:var(--text-secondary)}
+.grow .cn{margin-left:auto;color:var(--text-primary)}
 .relrow{display:flex;align-items:center;gap:8px;width:100%;padding:6px 4px;border:0;border-bottom:1px dashed var(--border-subtle);background:none;cursor:pointer;text-align:left}
 .relrow:hover{background:var(--bg-surface)}
 .rdot{width:7px;height:7px;border-radius:2px;flex-shrink:0}
@@ -139,7 +162,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
         <span class="here">The Architecture of Social Reality</span>
     </nav>
 <h1 class="note-title">The Architecture of <em>Social&nbsp;Reality</em></h1>
-<p class="subtitle">From the abstract <b>Social Element</b> — whose type of order is the <b>Social Order</b> — expanded into the full type tree of <i>Philosophia Socialium et Operis</i>: agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics. Two instruments, one dataset: the taxonomy and its proportions.</p>
+<p class="subtitle">From the abstract <b>Social Element</b> — whose type of order is the <b>Social Order</b> — expanded into the full type tree of <i>Philosophia Socialium et Operis</i>: agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics. Two instruments, one dataset: the taxonomy and its proportions, with each element factored into prime generators and linked to its reference note.</p>
 </div>
 
 <nav id="tabs">
@@ -147,7 +170,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
     <button class="tab" data-view="sunburst"><span class="tno">02</span><span class="tname">Sunburst</span><span class="td">the proportions</span></button>
   </nav>
 
-<div class="viewbar"><p id="viewDesc"></p><div id="viewControls"></div></div>
+<div class="viewbar"><div id="atlasTools"></div><p id="viewDesc"></p><div id="viewControls"></div></div>
 
 <main>
   <section id="stage"></section>
@@ -172,7 +195,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 "use strict";
 
 /* ================= state + derived data ================= */
-var CATS = {}, byId = {}, NODES = [], SURFACE = '#0b0e14';
+var CATS = {}, GENERATORS = {}, GEN_ORDER = [], byId = {}, NODES = [], SURFACE = '#0b0e14';
 var depthOf = {}, SUBTREE = {};
 var CURRENT = null, SELECTED = null;
 
@@ -209,6 +232,22 @@ var catColor = function (t) { return CATS[t].color; };
 var chainOf = function (id) { var p = [], a = id; while (a) { p.unshift(a); a = byId[a].parent; } return p; };
 var fillFor = function (t, ring) { return d3.interpolateLab(CATS[t].color, SURFACE)(Math.min(.55, .06 + ring * .15)); };
 
+function factorCounts(n) {
+  var counts = {};
+  (n.factors || []).forEach(function (id) { counts[id] = (counts[id] || 0) + 1; });
+  return GEN_ORDER.filter(function (id) { return counts[id]; }).map(function (id) {
+    return { id: id, count: counts[id], label: (GENERATORS[id] || {}).label || id };
+  });
+}
+function factorChips(n) {
+  var parts = factorCounts(n);
+  if (!parts.length) return '<span class="fx">unfactored</span>';
+  return parts.map(function (f, i) {
+    return (i ? '<span class="fx">·</span>' : '') +
+      '<span class="fchip">' + f.label + (f.count > 1 ? '<sup>' + f.count + '</sup>' : '') + '</span>';
+  }).join('');
+}
+
 /* ================= shell, tooltip, inspector ================= */
 function showTip(html, x, y) { tip.innerHTML = html; tip.style.opacity = 1; moveTip(x, y); }
 function moveTip(x, y) {
@@ -226,6 +265,8 @@ function renderInspector(id) {
     '<div class="iname">' + n.name + '</div>' +
     '<p class="idef">' + n.def + '</p>' +
     (n.ex && n.ex.length ? '<p class="iex">e.g.&nbsp; ' + n.ex.join(' · ') + '</p>' : '') +
+    '<div class="ifact"><h4>Factorization</h4><div class="fexpr">' + factorChips(n) + '</div><p class="fnote">prime generators</p></div>' +
+    (n.note ? '<a class="inote" href="/view.html?p=notes/' + n.note + '">Reference note ↗<span>' + n.note + '</span></a>' : '') +
     '<p class="ipath">' + chainOf(id).map(function (i) { return byId[i].name; }).join('  ›  ') + '</p>' +
     '<div class="irels"><h4>Subtypes · ' + kids.length + '</h4>' +
       (kids.length ? kids.map(function (k) {
@@ -245,7 +286,13 @@ function renderInspectorDefault() {
         var c = CATS[k];
         return '<div class="crow"><span class="idot" style="background:' + c.color + '"></span><span>' + c.plural + '</span><span class="cn">' + (counts[k] || 0) + '</span></div>';
       }).join('') +
-      '<div class="crow total"><span>elements</span><span class="cn">' + NODES.length + '</span></div></div>';
+      '<div class="crow total"><span>elements</span><span class="cn">' + NODES.length + '</span></div></div>' +
+    '<div class="irels"><h4>Prime generators</h4>' +
+      GEN_ORDER.map(function (gid) {
+        var used = NODES.filter(function (n) { return (n.factors || []).indexOf(gid) >= 0; }).length;
+        return '<div class="grow"><span>' + GENERATORS[gid].label + '</span><span class="cn">' + used + '</span></div>';
+      }).join('') +
+    '</div>';
 }
 inspector.addEventListener('click', function (e) { var b = e.target.closest('.relrow'); if (b) selectNode(b.dataset.go); });
 
@@ -258,6 +305,82 @@ function selectNode(id, opts) {
 function clearSelection() {
   SELECTED = null; renderInspectorDefault();
   if (CURRENT && VIEWS[CURRENT].clear) VIEWS[CURRENT].clear();
+}
+
+/* ================= local finder + random node ================= */
+function focusNode(id) {
+  if (!byId[id]) return;
+  selectNode(id);
+}
+function atlasMatches(q) {
+  q = (q || '').trim().toLowerCase();
+  var pool = NODES.filter(function (n) { return n.type !== 'root'; });
+  if (!q) return pool;
+  var terms = q.split(/\s+/);
+  return pool.filter(function (n) {
+    var hay = [n.name, n.id, n.def, n.note || '', (n.ex || []).join(' '),
+      factorCounts(n).map(function (f) { return f.label; }).join(' ')].join(' ').toLowerCase();
+    return terms.every(function (t) { return hay.indexOf(t) >= 0; });
+  });
+}
+function wireAtlasTools() {
+  var tools = document.getElementById('atlasTools');
+  if (!tools) return;
+  tools.innerHTML =
+    '<button type="button" class="tbtn" id="atlasFindBtn">Find</button>' +
+    '<div id="atlasFindWrap"><input id="atlasFind" type="search" placeholder="find an element…" autocomplete="off" aria-label="Find an element in the atlas"><div id="atlasFindDrop" hidden></div></div>' +
+    '<button type="button" class="tbtn" id="atlasRandom">Random</button>';
+  var btn = document.getElementById('atlasFindBtn'),
+      wrap = document.getElementById('atlasFindWrap'),
+      input = document.getElementById('atlasFind'),
+      drop = document.getElementById('atlasFindDrop'),
+      rows = [], idx = -1;
+
+  function paint() {
+    var q = input.value.trim();
+    if (!q) { drop.hidden = true; rows = []; idx = -1; return; }
+    rows = atlasMatches(q).slice(0, 8);
+    idx = rows.length ? 0 : -1;
+    drop.innerHTML = rows.length ? rows.map(function (n, i) {
+      return '<button type="button" class="afind-row' + (i === idx ? ' on' : '') + '" data-id="' + n.id + '">' +
+        '<span class="afn">' + n.name + '</span><span class="afm">' + CATS[n.type].label + '</span></button>';
+    }).join('') : '<div class="afind-none">No matching element.</div>';
+    drop.hidden = false;
+  }
+  function choose(i) {
+    if (i < 0 || i >= rows.length) return;
+    focusNode(rows[i].id);
+    drop.hidden = true;
+  }
+  function open(on) {
+    wrap.classList.toggle('on', on);
+    btn.classList.toggle('on', on);
+    if (on) { input.focus(); input.select(); paint(); }
+    else { drop.hidden = true; }
+  }
+  btn.onclick = function () { open(!wrap.classList.contains('on')); };
+  input.oninput = paint;
+  input.onkeydown = function (e) {
+    if (e.key === 'Escape') { open(false); input.blur(); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (!rows.length) return;
+      idx = (idx + (e.key === 'ArrowDown' ? 1 : rows.length - 1)) % rows.length;
+      drop.querySelectorAll('.afind-row').forEach(function (r, i) { r.classList.toggle('on', i === idx); });
+      var on = drop.querySelector('.afind-row.on'); if (on) on.scrollIntoView({ block: 'nearest' });
+    } else if (e.key === 'Enter') { e.preventDefault(); choose(idx); }
+  };
+  drop.onclick = function (e) {
+    var b = e.target.closest('.afind-row'); if (b) focusNode(b.dataset.id);
+  };
+  document.addEventListener('click', function (e) {
+    if (!wrap.contains(e.target) && !btn.contains(e.target)) drop.hidden = true;
+  });
+  document.getElementById('atlasRandom').onclick = function () {
+    var pool = input.value.trim() ? atlasMatches(input.value) : atlasMatches('');
+    if (!pool.length) pool = atlasMatches('');
+    focusNode(pool[Math.floor(Math.random() * pool.length)].id);
+  };
 }
 
 /* control builders */
@@ -553,10 +676,13 @@ fetch('atlas.json', { cache: 'no-cache' }).then(function (r) {
   return r.json();
 }).then(function (data) {
   CATS = Object.fromEntries(data.categories.map(function (c) { return [c.id, c]; }));
+  GENERATORS = Object.fromEntries(data.generators.map(function (g) { return [g.id, g]; }));
+  GEN_ORDER = data.generators.map(function (g) { return g.id; });
   NODES = data.nodes;
   buildDerived();
   SURFACE = currentSurface();
   wireShell();
+  wireAtlasTools();
   renderInspectorDefault();
   showView('tree');
 }).catch(function (e) {

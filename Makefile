@@ -25,7 +25,7 @@ ifneq (,$(wildcard .env))
 ENV_MOUNT := -v $(CURDIR)/.env:/srv/.env:ro
 endif
 
-.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-local deploy-server logs stop
+.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check social-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-local deploy-server logs stop
 
 help: ## list targets
 	@grep -E '^[a-zA-Z_-]+:.*## ' Makefile | awk 'BEGIN {FS = ":.*## "}; {printf "  %-15s %s\n", $$1, $$2}'
@@ -45,6 +45,7 @@ check: ## py_compile all servers + index builders + validate the EES tree + tech
 	python3 bin/gof_check.py
 	python3 bin/math_atlas_check.py
 	python3 bin/shape_atlas_check.py
+	python3 bin/social_atlas_check.py
 	python3 bin/object_taxonomy_check.py
 	python3 bin/approximation_check.py
 	python3 bin/safety_check.py
@@ -129,6 +130,9 @@ shape-atlas-index: ## rebuild the geometric shape atlas store (after any geometr
 
 shape-atlas-check: ## validate the geometric shape atlas store (src/corpus/notes/epistemica/mathematical/geometry/atlas.json)
 	python3 bin/shape_atlas_check.py
+
+social-atlas-check: ## validate the social-reality atlas store (src/corpus/notes/social/representation/atlas.json)
+	python3 bin/social_atlas_check.py
 
 object-taxonomy-check: ## validate the technical-object taxonomy section of the atlas store (atlas.json → taxonomy)
 	python3 bin/object_taxonomy_check.py

@@ -1,8 +1,80 @@
 {
   "meta": {
     "description": "The Social Element type tree from Philosophia Socialium et Operis: rooted at the abstract Social Element — whose type of order is the Social Order — and expanded into agents, agencies, intentions, actions, relations, norms, coordinators, structures and dynamics.",
-    "version": 1
+    "version": 2
   },
+  "generators": [
+    {
+      "id": "actor",
+      "label": "Actor",
+      "description": "An interaction unit capable of action."
+    },
+    {
+      "id": "intention",
+      "label": "Intention",
+      "description": "Directedness: goal, belief, expectation, or value."
+    },
+    {
+      "id": "action",
+      "label": "Action",
+      "description": "Performance, behaviour, practice, or act."
+    },
+    {
+      "id": "relation",
+      "label": "Relation",
+      "description": "A tie linking elements: exchange, power, kinship, or network."
+    },
+    {
+      "id": "role",
+      "label": "Role",
+      "description": "A position or standing with expectations attached."
+    },
+    {
+      "id": "norm",
+      "label": "Norm",
+      "description": "A rule, right, obligation, or institution."
+    },
+    {
+      "id": "recognition",
+      "label": "Recognition",
+      "description": "Collective acceptance, trust, legitimacy, or symbolic validity."
+    },
+    {
+      "id": "interaction-pattern",
+      "label": "Interaction Pattern",
+      "description": "A recurring sequence of interaction: competition, exchange, cooperation, or hierarchy."
+    },
+    {
+      "id": "structure",
+      "label": "Structure",
+      "description": "Part-whole composition, compound, class, or hierarchy."
+    },
+    {
+      "id": "process",
+      "label": "Process",
+      "description": "Event, change, cycle, or transformation."
+    },
+    {
+      "id": "resource",
+      "label": "Resource",
+      "description": "Material basis: wealth, property, infrastructure, or means."
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "description": "Territory, region, city, or jurisdiction."
+    },
+    {
+      "id": "coordination",
+      "label": "Coordination",
+      "description": "A mechanism aligning action: market, money, price, or organization."
+    },
+    {
+      "id": "representation",
+      "label": "Representation",
+      "description": "Sign, meaning, knowledge, discourse, narrative, or symbol."
+    }
+  ],
   "categories": [
     {
       "id": "root",
@@ -66,7 +138,13 @@
       "type": "root",
       "parent": null,
       "def": "A concept denoting an element participating in the association-oriented and coordination-oriented dimension of collective life experienced by humans or other purposeful agents. The organized association side: units, agencies, actions, relations, norms, coordinators, structures, and dynamics through which agents hang together.",
-      "ex": []
+      "ex": [],
+      "factors": [
+        "actor",
+        "relation",
+        "coordination"
+      ],
+      "note": "social/meta/social-element.md"
     },
     {
       "id": "interaction-unit",
@@ -81,7 +159,11 @@
         "party",
         "nation-state",
         "virtual community"
-      ]
+      ],
+      "factors": [
+        "actor"
+      ],
+      "note": "social/actor/interaction-unit.md"
     },
     {
       "id": "social-actor",
@@ -92,7 +174,12 @@
       "ex": [
         "A ministry as actor",
         "a household as actor"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "role"
+      ],
+      "note": "social/actor/private-actor.md"
     },
     {
       "id": "state-actor",
@@ -106,7 +193,13 @@
         "central bank",
         "state laboratory",
         "municipality"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "norm",
+        "recognition"
+      ],
+      "note": "social/collective/governance/actor/public-agency.md"
     },
     {
       "id": "societal-actor",
@@ -121,7 +214,12 @@
         "association",
         "party",
         "movement"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "relation"
+      ],
+      "note": "social/actor/private-actor.md"
     },
     {
       "id": "agency",
@@ -133,7 +231,13 @@
         "Deliberative council",
         "automated policy engine",
         "charismatic leadership"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "intention",
+        "action"
+      ],
+      "note": "social/actor/interaction-unit.md"
     },
     {
       "id": "individual-agency",
@@ -144,7 +248,13 @@
       "ex": [
         "A manager's hiring decision",
         "a voter's ballot"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "intention",
+        "action"
+      ],
+      "note": "social/actor/individual.md"
     },
     {
       "id": "joint-agency",
@@ -156,7 +266,14 @@
         "A bargaining pair",
         "co-signing ministers",
         "a crew's shared commitment"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "actor",
+        "intention",
+        "recognition"
+      ],
+      "note": "social/actor/interaction-unit.md"
     },
     {
       "id": "collective-agency",
@@ -168,7 +285,14 @@
         "A board's decision",
         "a legislature's vote",
         "a firm's market entry"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "actor",
+        "intention",
+        "coordination"
+      ],
+      "note": "social/actor/organization.md"
     },
     {
       "id": "intention",
@@ -179,7 +303,11 @@
       "ex": [
         "A firm's expansion commitment",
         "a worker's intent to strike"
-      ]
+      ],
+      "factors": [
+        "intention"
+      ],
+      "note": "social/synontic/expectation.md"
     },
     {
       "id": "problematization",
@@ -190,7 +318,12 @@
       "ex": [
         "Inflation framed as monetary vs supply-driven",
         "a harbor safety deficit"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "representation"
+      ],
+      "note": "social/collective/governance/problematization.md"
     },
     {
       "id": "deliberation",
@@ -201,7 +334,14 @@
       "ex": [
         "Cabinet debate",
         "board deliberation"
-      ]
+      ],
+      "factors": [
+        "action",
+        "relation",
+        "norm",
+        "representation"
+      ],
+      "note": "social/dynamic/behavior/decision-maker.md"
     },
     {
       "id": "decision-choice",
@@ -212,7 +352,13 @@
       "ex": [
         "Vote to acquire",
         "decision to hire"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "norm"
+      ],
+      "note": "social/dynamic/behavior/decision-maker.md"
     },
     {
       "id": "goal",
@@ -224,7 +370,11 @@
         "Profit",
         "full employment",
         "carbon neutrality"
-      ]
+      ],
+      "factors": [
+        "intention"
+      ],
+      "note": "social/synontic/expectation.md"
     },
     {
       "id": "objective-target",
@@ -235,7 +385,12 @@
       "ex": [
         "20% market share",
         "50% emissions cut"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "structure"
+      ],
+      "note": "social/dynamic/action/organization/plan.md"
     },
     {
       "id": "collective-organization",
@@ -248,7 +403,14 @@
         "trade union",
         "congregation",
         "platform cooperative"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "norm",
+        "structure",
+        "coordination"
+      ],
+      "note": "social/actor/organization.md"
     },
     {
       "id": "organizational-unit",
@@ -259,7 +421,13 @@
       "ex": [
         "Ministry department",
         "factory division"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "role",
+        "structure"
+      ],
+      "note": "social/actor/organization.md"
     },
     {
       "id": "social-action",
@@ -273,7 +441,13 @@
         "strike",
         "treaty signature",
         "meme cascade"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "interaction-pattern"
+      ],
+      "note": "social/dynamic/action/action.md"
     },
     {
       "id": "activity",
@@ -286,7 +460,13 @@
         "commuting",
         "trade negotiation",
         "teaching a course"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/action/action.md"
     },
     {
       "id": "technical-activity",
@@ -297,7 +477,14 @@
       "ex": [
         "Technology development",
         "plant commissioning"
-      ]
+      ],
+      "factors": [
+        "action",
+        "process",
+        "resource",
+        "representation"
+      ],
+      "note": "technica/meta/technical-activity.md"
     },
     {
       "id": "action-guidance",
@@ -311,7 +498,13 @@
         "Principle",
         "Rule",
         "Doctrine"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "norm",
+        "representation"
+      ],
+      "note": "social/dynamic/action/guidance/policy.md"
     },
     {
       "id": "strategy",
@@ -322,7 +515,14 @@
       "ex": [
         "Industrial strategy",
         "market-entry strategy"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "structure",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/guidance/strategy.md"
     },
     {
       "id": "policy",
@@ -333,7 +533,13 @@
       "ex": [
         "Tax policy",
         "language policy"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "norm",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/guidance/policy.md"
     },
     {
       "id": "principle",
@@ -344,7 +550,13 @@
       "ex": [
         "Precautionary principle",
         "subsidiarity"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "norm",
+        "representation"
+      ],
+      "note": "social/dynamic/action/guidance/social-action-principle.md"
     },
     {
       "id": "rule",
@@ -355,7 +567,11 @@
       "ex": [
         "Quorum rule",
         "eligibility rule"
-      ]
+      ],
+      "factors": [
+        "norm"
+      ],
+      "note": "social/dynamic/action/guidance/rule.md"
     },
     {
       "id": "doctrine",
@@ -366,7 +582,13 @@
       "ex": [
         "Monroe Doctrine",
         "counterinsurgency doctrine"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "norm",
+        "representation"
+      ],
+      "note": "social/dynamic/action/guidance/doctrine.md"
     },
     {
       "id": "framework",
@@ -377,7 +599,13 @@
       "ex": [
         "TP-SF-ATF",
         "Social Region Change Toolkit Foundation"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "structure",
+        "representation"
+      ],
+      "note": "social/dynamic/action/guidance/framework.md"
     },
     {
       "id": "action-organization",
@@ -395,7 +623,13 @@
         "Roadmap",
         "Charter",
         "Agenda"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/organization/plan.md"
     },
     {
       "id": "plan",
@@ -406,7 +640,13 @@
       "ex": [
         "Evacuation plan",
         "business plan"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "structure"
+      ],
+      "note": "social/dynamic/action/organization/plan.md"
     },
     {
       "id": "program",
@@ -417,7 +657,14 @@
       "ex": [
         "Vaccination program",
         "electrification program"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "process",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/organization/program.md"
     },
     {
       "id": "project",
@@ -428,7 +675,14 @@
       "ex": [
         "Bridge construction project",
         "ERP rollout"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "process",
+        "resource"
+      ],
+      "note": "social/dynamic/action/organization/project.md"
     },
     {
       "id": "workflow",
@@ -439,7 +693,13 @@
       "ex": [
         "Approval workflow",
         "clinical workflow"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/action/organization/workflow.md"
     },
     {
       "id": "schedule",
@@ -450,7 +710,13 @@
       "ex": [
         "Production schedule",
         "class timetable"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/action/organization/schedule.md"
     },
     {
       "id": "initiative",
@@ -461,7 +727,13 @@
       "ex": [
         "Open-data initiative",
         "reform initiative"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/organization/initiative.md"
     },
     {
       "id": "roadmap",
@@ -472,7 +744,13 @@
       "ex": [
         "Product roadmap",
         "decarbonization roadmap"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/action/organization/roadmap.md"
     },
     {
       "id": "charter",
@@ -483,7 +761,13 @@
       "ex": [
         "Project charter",
         "team charter"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "recognition",
+        "structure"
+      ],
+      "note": "social/dynamic/action/organization/charter.md"
     },
     {
       "id": "agenda",
@@ -494,7 +778,13 @@
       "ex": [
         "2030 Agenda",
         "industrial agenda"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "action",
+        "structure"
+      ],
+      "note": "social/dynamic/action/organization/agenda.md"
     },
     {
       "id": "action-instrument",
@@ -509,7 +799,14 @@
         "sanction",
         "monitoring dashboard",
         "enforcement order"
-      ]
+      ],
+      "factors": [
+        "action",
+        "structure",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/dynamic/action/instrument.md"
     },
     {
       "id": "interaction-pattern",
@@ -521,7 +818,11 @@
         "Patronage cycle",
         "rotation system",
         "bargaining round"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern"
+      ],
+      "note": "social/dynamic/interaction.md"
     },
     {
       "id": "allocation",
@@ -533,7 +834,13 @@
         "Rationing",
         "spectrum auction",
         "quota assignment"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/dynamic/finance/allocation.md"
     },
     {
       "id": "behavior",
@@ -545,7 +852,12 @@
         "Consumer behavior",
         "voting behavior",
         "firm behavior"
-      ]
+      ],
+      "factors": [
+        "action",
+        "interaction-pattern"
+      ],
+      "note": "social/dynamic/behavior/behavior.md"
     },
     {
       "id": "social-relation-network",
@@ -557,7 +869,13 @@
         "Supply chain",
         "patronage web",
         "kinship system"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "interaction-pattern",
+        "structure"
+      ],
+      "note": "social/relation/social-relation.md"
     },
     {
       "id": "institution",
@@ -569,7 +887,14 @@
         "Central bank",
         "marriage",
         "land registry"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "recognition",
+        "structure"
+      ],
+      "note": "social/normative/norm.md"
     },
     {
       "id": "social-role",
@@ -581,7 +906,13 @@
         "Teacher role",
         "fiduciary role",
         "citizenship"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "recognition"
+      ],
+      "note": "social/synontic/role.md"
     },
     {
       "id": "power-relation",
@@ -593,7 +924,13 @@
         "Creditor–debtor",
         "platform–complementor",
         "metropole–colony"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "role",
+        "resource"
+      ],
+      "note": "social/property/power.md"
     },
     {
       "id": "link",
@@ -604,7 +941,11 @@
       "ex": [
         "Kinship link",
         "trade link"
-      ]
+      ],
+      "factors": [
+        "relation"
+      ],
+      "note": "social/relation/link.md"
     },
     {
       "id": "supply-chain",
@@ -615,7 +956,14 @@
       "ex": [
         "Coffee chain",
         "chip chain"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "process",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/dynamic/trade/global-value-chain.md"
     },
     {
       "id": "pair",
@@ -626,7 +974,13 @@
       "ex": [
         "Patron–client pair",
         "mentor–mentee pair"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "actor",
+        "relation"
+      ],
+      "note": "social/relation/pair.md"
     },
     {
       "id": "norm-regulation",
@@ -638,7 +992,11 @@
         "Queuing norm",
         "accounting standard",
         "ceasefire"
-      ]
+      ],
+      "factors": [
+        "norm"
+      ],
+      "note": "social/normative/norm.md"
     },
     {
       "id": "right-obligation",
@@ -650,7 +1008,12 @@
         "Property right",
         "duty of disclosure",
         "franchise"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm"
+      ],
+      "note": "social/normative/right.md"
     },
     {
       "id": "legitimacy",
@@ -661,7 +1024,12 @@
       "ex": [
         "Electoral mandate",
         "expert accreditation"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "recognition"
+      ],
+      "note": "social/normative/legitimacy.md"
     },
     {
       "id": "authority",
@@ -672,7 +1040,13 @@
       "ex": [
         "Judicial authority",
         "episcopal authority"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "recognition"
+      ],
+      "note": "social/normative/authority.md"
     },
     {
       "id": "convention",
@@ -684,7 +1058,13 @@
         "Driving side",
         "citation practices",
         "handshake"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "recognition",
+        "interaction-pattern"
+      ],
+      "note": "social/normative/norm.md"
     },
     {
       "id": "cultural-script",
@@ -696,7 +1076,13 @@
         "Wedding script",
         "courtroom script",
         "bargaining script"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "interaction-pattern",
+        "representation"
+      ],
+      "note": "social/synontic/culture/culture.md"
     },
     {
       "id": "symbolic-system",
@@ -708,7 +1094,13 @@
         "Heraldry",
         "liturgical calendar",
         "scientific nomenclature"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "structure",
+        "representation"
+      ],
+      "note": "social/synontic/symbolic.md"
     },
     {
       "id": "status",
@@ -720,7 +1112,13 @@
         "Prestige",
         "rank",
         "seniority"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "role",
+        "recognition"
+      ],
+      "note": "social/synontic/social-status.md"
     },
     {
       "id": "jurisdiction",
@@ -732,7 +1130,13 @@
         "Municipality",
         "court district",
         "diocese"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "space"
+      ],
+      "note": "social/normative/legal-system.md"
     },
     {
       "id": "polity",
@@ -743,7 +1147,14 @@
       "ex": [
         "City-state",
         "tribal confederation"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "norm",
+        "recognition",
+        "space"
+      ],
+      "note": "social/collective/polity/polity.md"
     },
     {
       "id": "regime",
@@ -755,7 +1166,13 @@
         "Democracy",
         "monarchy",
         "one-party rule"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "structure"
+      ],
+      "note": "social/collective/polity/polity.md"
     },
     {
       "id": "governance-structure",
@@ -767,7 +1184,14 @@
         "Hierarchy",
         "federalism",
         "collegial board"
-      ]
+      ],
+      "factors": [
+        "role",
+        "norm",
+        "structure",
+        "coordination"
+      ],
+      "note": "social/collective/governance/readme.md"
     },
     {
       "id": "collective-decision-mechanism",
@@ -779,7 +1203,14 @@
         "Election",
         "consensus conference",
         "sortition"
-      ]
+      ],
+      "factors": [
+        "action",
+        "norm",
+        "recognition",
+        "coordination"
+      ],
+      "note": "social/collective/governance/readme.md"
     },
     {
       "id": "interest",
@@ -790,7 +1221,12 @@
       "ex": [
         "Political interest",
         "vested interest"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "relation"
+      ],
+      "note": "social/synontic/value.md"
     },
     {
       "id": "constraint",
@@ -802,7 +1238,13 @@
         "Regulation",
         "scarcity",
         "quota"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "structure",
+        "resource"
+      ],
+      "note": "social/normative/norm.md"
     },
     {
       "id": "incentive",
@@ -814,7 +1256,13 @@
         "Wage",
         "tax benefit",
         "bonus"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "resource",
+        "coordination"
+      ],
+      "note": "epistemica/mechanism/incentive.md"
     },
     {
       "id": "habitus",
@@ -825,7 +1273,13 @@
       "ex": [
         "Bureaucratic habitus",
         "entrepreneurial habitus"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "structure",
+        "representation"
+      ],
+      "note": "social/synontic/culture/culture.md"
     },
     {
       "id": "belief-expectation",
@@ -836,7 +1290,12 @@
       "ex": [
         "Inflation expectations",
         "eligibility beliefs"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "representation"
+      ],
+      "note": "social/synontic/ideational/belief.md"
     },
     {
       "id": "value-ideology",
@@ -848,7 +1307,13 @@
         "Developmentalism",
         "meritocracy",
         "nationalism"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "recognition",
+        "representation"
+      ],
+      "note": "social/synontic/ideology.md"
     },
     {
       "id": "collective-representation",
@@ -860,7 +1325,13 @@
         "Flag",
         "anthem",
         "founding myth"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "structure",
+        "representation"
+      ],
+      "note": "social/relation/representation.md"
     },
     {
       "id": "collective-identity",
@@ -871,7 +1342,13 @@
       "ex": [
         "Diaspora identity",
         "professional identity"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "recognition",
+        "representation"
+      ],
+      "note": "social/synontic/identity/identity.md"
     },
     {
       "id": "collective-mental-model",
@@ -882,7 +1359,13 @@
       "ex": [
         "Safety culture model",
         "growth doctrine of a firm"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "recognition",
+        "representation"
+      ],
+      "note": "social/meta/collective-cognition.md"
     },
     {
       "id": "discourse",
@@ -893,7 +1376,13 @@
       "ex": [
         "Development discourse",
         "security discourse"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "interaction-pattern",
+        "representation"
+      ],
+      "note": "social/collective/governance/writing/informe/a-report-on-discourse-and-paradigms-in-collective-action.md"
     },
     {
       "id": "narrative",
@@ -904,7 +1393,13 @@
       "ex": [
         "Progress narrative",
         "decline narrative"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "process",
+        "representation"
+      ],
+      "note": "social/synontic/symbolic.md"
     },
     {
       "id": "symbol",
@@ -916,7 +1411,12 @@
         "Logo",
         "uniform",
         "seal"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "representation"
+      ],
+      "note": "social/synontic/symbolic.md"
     },
     {
       "id": "language",
@@ -928,7 +1428,13 @@
         "Spanish",
         "sign language",
         "legalese"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "structure",
+        "representation"
+      ],
+      "note": "technica/cybernetic/domain/language/language.md"
     },
     {
       "id": "medium",
@@ -940,7 +1446,13 @@
         "Gazette",
         "broadcast",
         "platform feed"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "resource",
+        "representation"
+      ],
+      "note": "social/synontic/symbolic.md"
     },
     {
       "id": "knowledge",
@@ -951,7 +1463,13 @@
       "ex": [
         "Engineering knowledge",
         "agronomic calendar"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "structure",
+        "representation"
+      ],
+      "note": "social/dynamic/knowledge/readme.md"
     },
     {
       "id": "tagging-system",
@@ -963,7 +1481,13 @@
         "Credit ratings",
         "industry codes",
         "diagnostic labels"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "coordination",
+        "representation"
+      ],
+      "note": "social/noetic/industry.md"
     },
     {
       "id": "social-compound",
@@ -974,7 +1498,13 @@
       "ex": [
         "Port city labor market",
         "river basin community"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "relation",
+        "structure"
+      ],
+      "note": "social/meta/social-element.md"
     },
     {
       "id": "social-structure",
@@ -985,7 +1515,13 @@
       "ex": [
         "Class structure",
         "core–periphery layout"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "role",
+        "structure"
+      ],
+      "note": "social/meta/structure.md"
     },
     {
       "id": "environment",
@@ -997,7 +1533,13 @@
         "River basin",
         "spectrum commons",
         "diaspora network"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "resource",
+        "space"
+      ],
+      "note": "social/ontic/environment.md"
     },
     {
       "id": "region",
@@ -1009,7 +1551,12 @@
         "Port city",
         "borderland",
         "special economic zone"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "space"
+      ],
+      "note": "social/collective/space/region.md"
     },
     {
       "id": "city",
@@ -1020,7 +1567,13 @@
       "ex": [
         "Capital city",
         "port city"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "structure",
+        "space"
+      ],
+      "note": "social/collective/space/city.md"
     },
     {
       "id": "province",
@@ -1032,7 +1585,13 @@
         "Province",
         "canton",
         "territorial department"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "structure",
+        "space"
+      ],
+      "note": "social/collective/space/region.md"
     },
     {
       "id": "class",
@@ -1043,7 +1602,13 @@
       "ex": [
         "Working class",
         "rentier class"
-      ]
+      ],
+      "factors": [
+        "role",
+        "structure",
+        "resource"
+      ],
+      "note": "social/collective/class/social-class.md"
     },
     {
       "id": "hierarchy",
@@ -1054,7 +1619,13 @@
       "ex": [
         "Bureaucratic hierarchy",
         "caste order"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "role",
+        "structure"
+      ],
+      "note": "social/meta/structure.md"
     },
     {
       "id": "social-field",
@@ -1066,7 +1637,14 @@
         "Scientific field",
         "political field",
         "artistic field"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "interaction-pattern",
+        "structure",
+        "resource"
+      ],
+      "note": "social/meta/structure.md"
     },
     {
       "id": "domain",
@@ -1078,7 +1656,13 @@
         "Education",
         "defense",
         "health"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "structure",
+        "space"
+      ],
+      "note": "social/collective/governance/domain/readme.md"
     },
     {
       "id": "infrastructure",
@@ -1090,7 +1674,13 @@
         "Roads",
         "power grid",
         "payment rails"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "process",
+        "resource"
+      ],
+      "note": "social/collective/governance/domain/infrastructure/infrastructure.md"
     },
     {
       "id": "resource",
@@ -1102,7 +1692,11 @@
         "Land",
         "water rights",
         "spectrum"
-      ]
+      ],
+      "factors": [
+        "resource"
+      ],
+      "note": "social/dynamic/production/production-resource.md"
     },
     {
       "id": "property",
@@ -1114,7 +1708,13 @@
         "Wealth",
         "population size",
         "centrality"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "norm",
+        "resource"
+      ],
+      "note": "social/normative/property.md"
     },
     {
       "id": "wealth",
@@ -1125,7 +1725,13 @@
       "ex": [
         "Household wealth",
         "sovereign wealth"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "structure",
+        "resource"
+      ],
+      "note": "social/observation/state/wealth.md"
     },
     {
       "id": "rent",
@@ -1137,7 +1743,13 @@
         "Land rent",
         "monopoly rent",
         "data rent"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/observation/state/rent.md"
     },
     {
       "id": "process-event",
@@ -1150,7 +1762,11 @@
         "bank run",
         "election",
         "schism"
-      ]
+      ],
+      "factors": [
+        "process"
+      ],
+      "note": "social/dynamic/readme.md"
     },
     {
       "id": "mechanism-phenomenon",
@@ -1162,7 +1778,12 @@
         "Norm emergence",
         "trust consolidation",
         "legitimacy crisis"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "process"
+      ],
+      "note": "social/dynamic/readme.md"
     },
     {
       "id": "state",
@@ -1174,7 +1795,12 @@
         "Fiscal stance",
         "coalition map",
         "readiness posture"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "process"
+      ],
+      "note": "social/observation/readme.md"
     },
     {
       "id": "social-event",
@@ -1186,7 +1812,13 @@
         "Summit",
         "festival",
         "funeral"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "action",
+        "process"
+      ],
+      "note": "social/dynamic/readme.md"
     },
     {
       "id": "systemic-transformation",
@@ -1197,7 +1829,13 @@
       "ex": [
         "Revolution",
         "market liberalization"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/social-change.md"
     },
     {
       "id": "crisis",
@@ -1208,7 +1846,14 @@
       "ex": [
         "Financial crisis",
         "cabinet crisis"
-      ]
+      ],
+      "factors": [
+        "norm",
+        "structure",
+        "process",
+        "resource"
+      ],
+      "note": "social/dynamic/crisis/economic-crisis.md"
     },
     {
       "id": "cycle",
@@ -1219,7 +1864,12 @@
       "ex": [
         "Business cycle",
         "electoral cycle"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/phenomena/cycle.md"
     },
     {
       "id": "corruption",
@@ -1230,7 +1880,14 @@
       "ex": [
         "Bribery ring",
         "procurement kickback"
-      ]
+      ],
+      "factors": [
+        "action",
+        "role",
+        "norm",
+        "resource"
+      ],
+      "note": "social/collective/governance/failure/corruption.md"
     },
     {
       "id": "crime",
@@ -1241,7 +1898,13 @@
       "ex": [
         "Theft wave",
         "fraud scheme"
-      ]
+      ],
+      "factors": [
+        "action",
+        "role",
+        "norm"
+      ],
+      "note": "social/dynamic/conflict/crime.md"
     },
     {
       "id": "violence",
@@ -1252,7 +1915,13 @@
       "ex": [
         "Riot",
         "pogrom"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "action",
+        "relation"
+      ],
+      "note": "social/dynamic/conflict/violence.md"
     },
     {
       "id": "polarization",
@@ -1263,7 +1932,13 @@
       "ex": [
         "Party polarization",
         "confessional split"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "structure",
+        "process"
+      ],
+      "note": "social/dynamic/conflict/polarization.md"
     },
     {
       "id": "globalization",
@@ -1274,7 +1949,14 @@
       "ex": [
         "Supply-chain globalization",
         "financial integration"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "process",
+        "space",
+        "coordination"
+      ],
+      "note": "social/dynamic/globalization/globalization.md"
     },
     {
       "id": "mobility",
@@ -1285,7 +1967,13 @@
       "ex": [
         "Rural–urban migration",
         "social mobility"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "process",
+        "space"
+      ],
+      "note": "social/dynamic/mobility.md"
     },
     {
       "id": "movement",
@@ -1296,7 +1984,14 @@
       "ex": [
         "Labor movement",
         "temperance movement"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "recognition",
+        "interaction-pattern",
+        "process"
+      ],
+      "note": "social/dynamic/movement/social-movement.md"
     },
     {
       "id": "work",
@@ -1307,7 +2002,13 @@
       "ex": [
         "Harvest",
         "shift work"
-      ]
+      ],
+      "factors": [
+        "action",
+        "process",
+        "resource"
+      ],
+      "note": "social/dynamic/work.md"
     },
     {
       "id": "socialization",
@@ -1318,7 +2019,14 @@
       "ex": [
         "Schooling",
         "onboarding"
-      ]
+      ],
+      "factors": [
+        "role",
+        "recognition",
+        "interaction-pattern",
+        "process"
+      ],
+      "note": "social/dynamic/socialization.md"
     },
     {
       "id": "segregation",
@@ -1329,7 +2037,14 @@
       "ex": [
         "Residential segregation",
         "occupational segregation"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "structure",
+        "process",
+        "space"
+      ],
+      "note": "social/dynamic/phenomena/segregation.md"
     },
     {
       "id": "competition",
@@ -1340,7 +2055,13 @@
       "ex": [
         "Price war",
         "electoral race"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "interaction-pattern",
+        "resource"
+      ],
+      "note": "social/collective/governance/domain/competition/competition.md"
     },
     {
       "id": "technical-change",
@@ -1351,7 +2072,13 @@
       "ex": [
         "Electrification",
         "mechanization"
-      ]
+      ],
+      "factors": [
+        "process",
+        "resource",
+        "representation"
+      ],
+      "note": "technica/meta/technical-change.md"
     },
     {
       "id": "synontic-element",
@@ -1364,7 +2091,13 @@
         "border",
         "stop sign",
         "reputation score"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "recognition",
+        "structure"
+      ],
+      "note": "social/synontic/synontic.md"
     },
     {
       "id": "capital-labor",
@@ -1376,7 +2109,13 @@
         "Venture pool",
         "care labor",
         "data asset"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "process",
+        "resource"
+      ],
+      "note": "social/coordinator/capital.md"
     },
     {
       "id": "price-asset",
@@ -1388,7 +2127,13 @@
         "Spot price",
         "license",
         "quota"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/coordinator/price/price.md"
     },
     {
       "id": "trust",
@@ -1399,7 +2144,13 @@
       "ex": [
         "Consumer trust",
         "institutional trust"
-      ]
+      ],
+      "factors": [
+        "intention",
+        "relation",
+        "recognition"
+      ],
+      "note": "social/synontic/trust.md"
     },
     {
       "id": "money",
@@ -1410,7 +2161,13 @@
       "ex": [
         "Fiat currency",
         "cryptocurrency"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/coordinator/money.md"
     },
     {
       "id": "label",
@@ -1421,7 +2178,13 @@
       "ex": [
         "Credit rating",
         "certification mark"
-      ]
+      ],
+      "factors": [
+        "recognition",
+        "structure",
+        "representation"
+      ],
+      "note": "social/synontic/label.md"
     },
     {
       "id": "technique",
@@ -1432,7 +2195,13 @@
       "ex": [
         "Double-entry bookkeeping",
         "lean method"
-      ]
+      ],
+      "factors": [
+        "action",
+        "coordination",
+        "representation"
+      ],
+      "note": "technica/meta/technique.md"
     },
     {
       "id": "economic-activity",
@@ -1447,7 +2216,14 @@
         "transport",
         "retail",
         "care"
-      ]
+      ],
+      "factors": [
+        "action",
+        "process",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/dynamic/economic-activity.md"
     },
     {
       "id": "producer",
@@ -1462,7 +2238,13 @@
         "carrier",
         "shop",
         "utility"
-      ]
+      ],
+      "factors": [
+        "actor",
+        "action",
+        "resource"
+      ],
+      "note": "social/actor/firm.md"
     },
     {
       "id": "producer-type",
@@ -1476,7 +2258,13 @@
         "assembler",
         "distributor",
         "service provider"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "resource",
+        "representation"
+      ],
+      "note": "social/noetic/industry.md"
     },
     {
       "id": "industry",
@@ -1489,7 +2277,14 @@
         "steel",
         "retail",
         "software"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "structure",
+        "resource",
+        "representation"
+      ],
+      "note": "social/noetic/industry.md"
     },
     {
       "id": "sector",
@@ -1502,7 +2297,12 @@
         "secondary",
         "tertiary",
         "quaternary"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "representation"
+      ],
+      "note": "social/noetic/industry.md"
     },
     {
       "id": "producer-taxonomy",
@@ -1514,7 +2314,13 @@
         "ISIC",
         "NAICS",
         "GICS"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "coordination",
+        "representation"
+      ],
+      "note": "social/noetic/industry.md"
     },
     {
       "id": "market",
@@ -1526,7 +2332,14 @@
         "Fish market",
         "labor market",
         "stock exchange"
-      ]
+      ],
+      "factors": [
+        "relation",
+        "interaction-pattern",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/coordinator/market/market.md"
     },
     {
       "id": "market-segment",
@@ -1538,7 +2351,13 @@
         "Premium",
         "rural",
         "SME"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "resource",
+        "representation"
+      ],
+      "note": "social/coordinator/market/market.md"
     },
     {
       "id": "subsegment",
@@ -1549,7 +2368,12 @@
       "ex": [
         "Luxury sedan",
         "entry sedan"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "representation"
+      ],
+      "note": "social/coordinator/market/market.md"
     },
     {
       "id": "niche",
@@ -1559,7 +2383,13 @@
       "def": "Narrow slice served by a specialized offer (Noetic).",
       "ex": [
         "Vintage typewriter repair"
-      ]
+      ],
+      "factors": [
+        "interaction-pattern",
+        "structure",
+        "resource"
+      ],
+      "note": "social/coordinator/market/market.md"
     },
     {
       "id": "market-taxonomy",
@@ -1571,7 +2401,13 @@
         "B2B/B2C",
         "geographic",
         "demographic"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "coordination",
+        "representation"
+      ],
+      "note": "social/coordinator/market/market.md"
     },
     {
       "id": "product",
@@ -1583,7 +2419,13 @@
         "Lemon",
         "cheese",
         "insurance policy"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "resource",
+        "coordination"
+      ],
+      "note": "social/good/product.md"
     },
     {
       "id": "product-type",
@@ -1594,7 +2436,12 @@
       "ex": [
         "Beverage",
         "footwear"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "representation"
+      ],
+      "note": "social/good/product.md"
     },
     {
       "id": "product-family",
@@ -1604,7 +2451,13 @@
       "def": "Family grouping related types (Noetic).",
       "ex": [
         "Soft drinks"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "resource",
+        "representation"
+      ],
+      "note": "social/good/product.md"
     },
     {
       "id": "product-category",
@@ -1614,7 +2467,12 @@
       "def": "Market-facing category (Noetic).",
       "ex": [
         "Carbonated drinks"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "representation"
+      ],
+      "note": "social/good/product.md"
     },
     {
       "id": "product-class",
@@ -1624,7 +2482,12 @@
       "def": "Broadest rank (Noetic).",
       "ex": [
         "Beverages"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "representation"
+      ],
+      "note": "social/good/product.md"
     },
     {
       "id": "product-taxonomy",
@@ -1636,7 +2499,13 @@
         "UNSPSC",
         "HS",
         "own nomenclature"
-      ]
+      ],
+      "factors": [
+        "structure",
+        "coordination",
+        "representation"
+      ],
+      "note": "social/good/readme.md"
     }
   ]
 }

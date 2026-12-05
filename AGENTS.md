@@ -542,6 +542,41 @@ repeated design iterations. Follow them before inventing a new surface.
   variant. When they do, implement the chosen variant in both technical and
   scientific facet pages where it applies.
 
+## On the Social Atlas (`social/representation/atlas.html`)
+
+The atlas is the representation of the social-element type tree. Its store,
+`social/representation/atlas.json`, is the single source of truth; never
+hard-code node data, factors, or note links in the HTML — the page only renders
+the store.
+
+- **Every node carries two enrichment fields.**
+  - `factors` — a non-empty multiset of **prime generators**. Duplicate ids
+    express powers (`["actor","actor","intention"]` → `Actor² · Intention`).
+    Factorize the element into its fundamental generators, not into a
+    paraphrase of its definition, and keep the reading canonical for the atlas.
+  - `note` — a corpus-relative path to the note that defines or documents the
+    element. Prefer a dedicated note; when the type has no file of its own,
+    point to the note whose section defines it. The path must resolve inside
+    `src/corpus/notes/`.
+- **Factorization is a prime reading, not a claim of unique decomposition.**
+  The generators are a closed vocabulary declared in `atlas.json → generators`
+  (`actor`, `intention`, `action`, `relation`, `role`, `norm`, `recognition`,
+  `interaction-pattern`, `structure`, `process`, `resource`, `space`,
+  `coordination`, `representation`). Add a generator only when no existing one
+  carries the primitive; ids stay lowercase kebab-case.
+- **The inspector renders both.** Selecting a node shows its factorization
+  chips and a `Reference note ↗` link to
+  `/view.html?p=notes/<note>`. The default inspector lists the prime-generator
+  legend.
+- **The atlas finder and random control are local instruments.** The `Find`
+  button searches the atlas nodes only, and `Random` selects a random node
+  (from the current finder results when a query is active). They are not the
+  shared universal search (`src/app/shared/usearch.js`) and must not be wired
+  to it.
+- **Validate after every store edit** with `make social-atlas-check` (part of
+  `make check`): unique ids, one root, resolving parents and notes, no cycles,
+  a closed generator vocabulary, and a factorization on every node.
+
 ## On Technical Notes
 
 - **Autoregia is the personal well-being shelf** (`technica/autoregia/`): the
