@@ -72,7 +72,7 @@ Three consequences for the schema:
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the note that already states the reflexive character of social systems.
 - [Individual](/view.html?p=notes/social/actor/individual.md) — the agent whose preferences are formally reflexive, and whose conduct is socially reflexive.
 - [Research](/view.html?p=notes/social/meta/research.md) — the shelf where the corpus's own methods are described.
-- [Sociology](/view.html?p=notes/miscellanea/discipline/sociology.md) — the discipline whose central problem this is.
+- [Sociology](/view.html?p=notes/miscellanea/discipline/social/sociology.md) — the discipline whose central problem this is.
 - [Pierre Bourdieu](/view.html?p=notes/social/actor/private/persona/pierre-bourdieu.md) · [Bruno Latour](/view.html?p=notes/social/actor/private/persona/bruno-latour.md) — the two strongest statements of the observer's problem.
 - [Skepticism](/view.html?p=notes/epistemica/meta/theory/skepticism.md) — the epistemica cousin: doubt about testimony, applied to the observer.
 

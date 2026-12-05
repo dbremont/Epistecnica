@@ -162688,6 +162688,11 @@
     "summary": "Fill the reflexivity shelf note: the definition (agents interpret the structures they are part of and thereby alter them); the three loops (agent, observer, system); why the shelf needs it; the forms table (self-fulfilling prophecy, double hermeneutic, reflexive modernization, performativity, reflexive sociology, strong reflexivity, Soros, Archer, second-order cybernetics); the disambiguations (not reflection, not recursion, not the formal reflexivity of a relation); the limits (regress, uneven distribution, the trap); and the corpus links.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget the Sociology link to the new social-studies shelf."
    }
   ]
  },
@@ -168754,6 +168759,11 @@
     "summary": "Keep a moved-shelf stub at miscellanea/personal/ pointing at technica/autoregia/personal/.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb",
     "before": "5dabdc5aa3adf2af460903677b1092f08a811a28"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "remove",
+    "summary": "Remove the moved-shelf stub; the Personal shelf is linked from technica/autoregia only."
    }
   ]
  },
@@ -170542,6 +170552,11 @@
     "kind": "move",
     "summary": "Retire the imported Geoscience stub into the shelf master: keep its field table, state the cut against earth-science.md, and open the shelf with Geology as its first profile.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Point Paleontology at its profile in the social-studies shelf."
    }
   ]
  },
@@ -180954,6 +180969,96 @@
     "summary": "Merge into social-element.md.",
     "commit": "4da9d23b98e509559dbdd2326e5bb4a1c8fbf5bb",
     "before": "98975791f873255c055986d98ccbe71bc8a4f52a"
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Remove the personal-shelf stub and add social studies to the discipline shelf description."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Create the social-studies shelf: its disciplines, objects, methods and cross-links."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/sociology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "move",
+    "summary": "Move from miscellanea/discipline/sociology.md into the social-studies shelf and rewrite as a discipline profile."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/ethnography.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the Ethnography profile: close study of a setting, fieldwork method and genre."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/anthropology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the Anthropology profile: the four-field study of human biological, cultural, social and linguistic diversity."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/ethnology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the Ethnology profile: comparative analysis of cultures and cultural groups."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/archaeology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the Archaeology profile: past human societies read through material remains."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/paleontology.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the Paleontology profile: past life through the fossil record and its human deep-time boundary."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/social/history-of-social-studies-of-humans.md",
+  "logs": [
+   {
+    "date": "2026-12-05",
+    "kind": "feat",
+    "summary": "Add the history of the social studies of humans: the comparative table, the nineteenth-century division and the reflexive turn."
    }
   ]
  }

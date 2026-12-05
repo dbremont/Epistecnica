@@ -23,7 +23,7 @@ tags: [note, discipline, geoscience, catalog]
 - **Geophysics** — the physical reading of the interior, from seismology to gravity and magnetism. *Pending.*
 - **Geochemistry** — the chemical reading of Earth materials, isotopes and their cycles. *Pending.*
 - **Physical Geography** — landforms and the surface processes that shape them. *Pending.*
-- **Paleontology** — the fossil record and the history of life. *Pending.*
+- **Paleontology** — the fossil record and the history of life; see [Paleontology](/view.html?p=notes/miscellanea/discipline/social/paleontology.md) for the profile, including its human deep-time boundary.
 
 **Objects of study** — the natural instances the branch reads.
 

@@ -545,8 +545,7 @@ repeated design iterations. Follow them before inventing a new surface.
   imported Autoregia master (`readme.md`), `life.md`, `medicine.md`,
   `anthropology.md`, `mental-health.md`, `personal-accounting.md` and `pais.md`,
   plus the former `miscellanea/personal/` working-knowledge forest now at
-  `personal/`. `miscellanea/personal/` keeps a moved-shelf stub; `links.json`
-  links the shelf from `technica/` and `miscellanea/`.
+  `personal/`. `links.json` links the shelf from `technica/`.
 
 - **Argumentation is the argumentation/rhetoric/dialogue shelf**
   (`technica/argumentation/`): the Argumentation master (`readme.md`), the
@@ -613,6 +612,12 @@ repeated design iterations. Follow them before inventing a new surface.
   designs is read naturally as a `Natural Object` — `nature/body/structure.md`,
   the discrete body whose parts are held by a load path — never as a second
   technica root.
+- **The social-studies shelf** is `miscellanea/discipline/social/` — the
+  discipline home of the inquiries that take humans, societies and cultures as
+  their object: sociology, ethnography, anthropology, ethnology, archaeology
+  and paleontology. `history-of-social-studies-of-humans.md` is the historical
+  account of their differentiation. Paleontology cross-links to the geoscience
+  shelf; archaeology cross-links to the social and human corpora.
 - **The geoscience shelf** is `miscellanea/discipline/geoscience/` — the
   discipline home of the solid-Earth sciences, with `readme.md` as its master
   and `geology.md` as the first discipline profile. It files the inquiry, not
