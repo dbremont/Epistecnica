@@ -105724,7 +105724,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Remove the Onticity Map row and point the shelf at the merged Social Element note."
+    "summary": "Remove the Onticity Map row and point the shelf at the merged Social Element note.",
+    "commit": "4da9d23b98e509559dbdd2326e5bb4a1c8fbf5bb",
+    "before": "98975791f873255c055986d98ccbe71bc8a4f52a"
    }
   ]
  },
@@ -105836,7 +105838,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Retarget the onticity ladder links to the merged Social Element note."
+    "summary": "Retarget the onticity ladder links to the merged Social Element note.",
+    "commit": "4da9d23b98e509559dbdd2326e5bb4a1c8fbf5bb",
+    "before": "98975791f873255c055986d98ccbe71bc8a4f52a"
    }
   ]
  },
@@ -180918,7 +180922,9 @@
    {
     "date": "2026-12-04",
     "kind": "docs",
-    "summary": "Absorb the Onticity Map into the Social Element note: the onticity ladder, element map, price case and open work."
+    "summary": "Absorb the Onticity Map into the Social Element note: the onticity ladder, element map, price case and open work.",
+    "commit": "4da9d23b98e509559dbdd2326e5bb4a1c8fbf5bb",
+    "before": "98975791f873255c055986d98ccbe71bc8a4f52a"
    }
   ]
  },
@@ -180945,7 +180951,9 @@
    {
     "date": "2026-12-04",
     "kind": "merge",
-    "summary": "Merge into social-element.md."
+    "summary": "Merge into social-element.md.",
+    "commit": "4da9d23b98e509559dbdd2326e5bb4a1c8fbf5bb",
+    "before": "98975791f873255c055986d98ccbe71bc8a4f52a"
    }
   ]
  }
