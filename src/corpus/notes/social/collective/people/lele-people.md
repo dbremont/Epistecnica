@@ -152,11 +152,13 @@ The note does **not** type the Lele as a `Polity`. There is no Lele state, no si
 ## References
 
 - Douglas, M. (1963). *The Lele of the Kasai*. Oxford University Press for the International African Institute.
+- Douglas, M. (1964). Matriliny and pawnship in Central Africa. *Africa*, 34(4), 301–313. https://www.jstor.org/stable/1157471
 - Douglas, M. (1999). Sorcery accusations unleashed: The Lele revisited. In *Implicit meanings* (2nd ed., pp. 78–80). Routledge.
 - *Encyclopedia of African Peoples* (2000), s.v. “Lele,” p. 125. Fitzroy Dearborn.
 - Ethnologue (25th ed., 2022), Lele (Democratic Republic of the Congo), https://www.ethnologue.com/25/language/lel
 - De Heusch, L. (1964). Structure et praxis sociales chez les Lele du Kasai. *L’Homme*, 4(3), 87–109.
 - Wikipedia, “Lele people,” https://en.wikipedia.org/wiki/Lele_people
+- Wikipedia, “Mary Douglas,” https://en.wikipedia.org/wiki/Mary_Douglas — see also [Mary Douglas](/view.html?p=notes/social/actor/private/persona/mary-douglas.md).
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md)
 - [Collective](/view.html?p=notes/social/collective/readme.md) · [Society](/view.html?p=notes/social/collective/type/society.md) · [Kinship](/view.html?p=notes/social/relation/kinship.md) — the corpus neighbours.

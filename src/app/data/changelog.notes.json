@@ -179148,6 +179148,11 @@
     "kind": "feat",
     "summary": "New social note: debt as the state of imbalance between creditor and debtor — the claim, its direction and its restoration status — read from the gift and honor to the financial instrument, with its public, household, corporate and financial-sector instances.",
     "commit": "c50318b5386ffd7e309ef6014fcee0719bd35975"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link the David Graeber citation to the persona note and external archives."
    }
   ]
  },
@@ -180525,6 +180530,11 @@
     "kind": "feat",
     "summary": "Add the Lele People note: the DRC/Bashilele Lele of the Kasai, their matrilineal clans, autonomous villages, economy, marriage, ritual, colonial transformation and conceptual evaluation.",
     "commit": "d5089e8f77792045b03638c6e8881854366e3e9b"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Add the Mary Douglas Wikipedia link and the 1964 matriliny and pawnship article to the Lele references."
    }
   ]
  },
@@ -180536,6 +180546,11 @@
     "kind": "feat",
     "summary": "Add the Peoples branch master: the comparative ethnographic shelf with the 26-row table, regional groupings and links to the group notes.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "summary": "Link Mary Douglas from the Lele row in the Peoples table."
    }
   ]
  },
@@ -180811,6 +180826,36 @@
     "kind": "feat",
     "summary": "Add the Amish People note: autonomous church districts, the Ordnung, adult baptism, Meidung and separation from the world.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/mary-douglas.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the Mary Douglas persona note with the Wikipedia and JSTOR links."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/m-n-srinivas.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the M. N. Srinivas persona note with the Wikipedia link."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/persona/david-graeber.md",
+  "logs": [
+   {
+    "date": "2026-12-04",
+    "kind": "feat",
+    "summary": "Add the David Graeber persona note with the Wikipedia and Anarchist Library links."
    }
   ]
  }

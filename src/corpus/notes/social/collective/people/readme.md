@@ -18,7 +18,7 @@ The **Why study this?** column is the comparative payoff: what the case makes vi
 
 | Human Group | Type | Geographic Area | Why study this? | Canonical Book |
 |---|---|---|---|---|
-| [Lele](/view.html?p=notes/social/collective/people/lele-people.md) | Age-set and matrilineal organisation | Kasai, DRC | Village organisation, age associations, marriage, kinship and decentralised authority. | *The Lele of the Kasai* (1963) — Mary Douglas |
+| [Lele](/view.html?p=notes/social/collective/people/lele-people.md) | Age-set and matrilineal organisation | Kasai, DRC | Village organisation, age associations, marriage, kinship and decentralised authority. | *The Lele of the Kasai* (1963) — [Mary Douglas](https://en.wikipedia.org/wiki/Mary_Douglas) |
 | [Nuer](/view.html?p=notes/social/collective/people/nuer-people.md) | Segmentary lineage society | South Sudan | Segmentary political organisation, cattle relationships, kinship and authority without centralised government. | *The Nuer* (1940) — E. E. Evans-Pritchard |
 | [Tallensi](/view.html?p=notes/social/collective/people/tallensi-people.md) | Patrilineal and clan organisation | Ghana | Descent, lineage segmentation, ancestor relationships and political organisation. | *The Dynamics of Clanship among the Tallensi* (1945) — Meyer Fortes |
 | [Trobriand Islanders](/view.html?p=notes/social/collective/people/trobriand-islanders.md) | Matrilineal and exchange-based society | Papua New Guinea | Kula exchange, reciprocal obligations, inheritance, marriage and ceremonial relationships. | *Argonauts of the Western Pacific* (1922) — Bronisław Malinowski |

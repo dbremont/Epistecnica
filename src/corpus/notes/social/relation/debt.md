@@ -184,7 +184,7 @@ The economic facet — the [Economic Facet](/view.html?p=notes/social/meta/facet
 - Nietzsche, F. (1887). *Zur Genealogie der Moral* — the *Schuld* that names guilt and debt at once.
 - Simmel, G. (1907). *Philosophie des Geldes*.
 - Polanyi, K. (1944). *The Great Transformation*.
-- Graeber, D. (2011). *Debt: The First 5,000 Years*. Melville House.
+- Graeber, D. (2011). *Debt: The First 5,000 Years*. Melville House. — [David Graeber](/view.html?p=notes/social/actor/private/persona/david-graeber.md); [Wikipedia](https://en.wikipedia.org/wiki/David_Graeber); [Anarchist Library](https://theanarchistlibrary.org/category/author/david-graeber).
 - Bourdieu, P. (1986). The forms of capital. In J. G. Richardson (Ed.), *Handbook of Theory and Research for the Sociology of Education* (pp. 241–258). Greenwood.
 - Lazzarato, M. (2012). *The Making of the Indebted Man*. Semiotext(e).
 - Ingham, G. (2004). *The Nature of Money*. Polity.
