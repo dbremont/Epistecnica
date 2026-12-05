@@ -82,7 +82,7 @@ The Piracicaba end closed in 1890. The CMISP was the largest capital-goods firm 
 
 ## Why he matters here
 
-- **A practitioner, not a systematizer.** Engelberg belongs to the first level of the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md): the people who build and patent. He did not write a *Technologie* or a history of inventions; his knowledge is in the machine and the patent, not in a treatise.
+- **A practitioner, not a systematizer.** Engelberg belongs to the first level of the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md): the people who build and patent. He did not write a *Technologie* or a history of inventions; his knowledge is in the machine and the patent, not in a treatise.
 - **The technical object as the unit.** The huller shows a technique that is neither a science nor a craft secret but a designed object with adjustable parameters — the plate gap is the interface that lets one machine serve two crops. The [rice](/view.html?p=notes/nature/life/organism/plant/rice-oryza-sativa.md) and coffee are different grains; the machine is the same.
 - **The patent as a source.** The 1890 specification is one of the best descriptions of a nineteenth-century huller, and it records the coffee adaptation in the inventor's own words. For the history of technique, the patent is both a legal instrument and a technical text.
 - **The immigrant mechanic and planter capital.** The firm is a clear case of the matrix Warren Dean described for São Paulo: technical command with immigrants, capital with the coffee planters. The Piracicaba partnership and its absorption into the CMISP show the model at the scale of a single firm.
@@ -99,5 +99,5 @@ The Piracicaba end closed in 1890. The CMISP was the largest capital-goods firm 
 - Elias Netto, C. (2018, 10 July). Um piracicabano na Academia Parisiense de Inventores. *A Província*. [aprovincia.com.br](https://www.aprovincia.com.br/icen/conteudo-noticias/um-piracicabano-na-academia-parisiense-de-inventores-26066/).
 - Vintage Machinery. (2010). *Engelberg, Inc.* [vintagemachinery.org](http://vintagemachinery.org/mfgindex/detail.aspx?id=294) — patent list and company history.
 - [Evaristo Conrado Engelberg portrait](https://commons.wikimedia.org/wiki/File:Evaristo_Conrado_Engelberg.jpg), Wikimedia Commons.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.
 - [Brazil](/view.html?p=notes/social/collective/polity/instance/bra/brazil.md) — the polity.

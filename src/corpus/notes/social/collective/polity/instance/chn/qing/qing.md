@@ -139,4 +139,4 @@ The *Qingshi gao*, the *Da Qing Huidian*, Grand Council records, and the Manchu-
 - [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the technical reading.

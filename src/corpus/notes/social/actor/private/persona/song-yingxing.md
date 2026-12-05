@@ -45,4 +45,4 @@ The book's transmission is part of its history: it was lost in China and survive
 - Sung, Y. (1637). *T'ien-kung K'ai-wu* [The exploitation of the works of nature].
 - Sun, E-tu Zen, & Sun, S.-c. (Trans.). (1966). *T'ien-kung K'ai-wu: Chinese Technology in the Seventeenth Century*. Pennsylvania State University Press.
 - [al-Jazarī](/view.html?p=notes/social/actor/private/persona/al-jazari.md) — the Arabic counterpart.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.

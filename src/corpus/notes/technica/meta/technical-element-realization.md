@@ -73,5 +73,5 @@ Three qualifications keep the chain honest:
 - [Technical Element](/view.html?p=notes/technica/meta/technical-element.md) — the root type, its space and its life cycle.
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) — the glossary, including the realization chain.
 - [Technique](/view.html?p=notes/technica/meta/technique.md) · [Technical Activity](/view.html?p=notes/technica/meta/technical-activity.md) — the technique and activity kinds realization draws on.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the historical reading of the same process.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the historical reading of the same process.
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the canonical guide.

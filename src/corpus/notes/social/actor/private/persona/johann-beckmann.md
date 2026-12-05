@@ -76,7 +76,7 @@ The cameralist setting matters. The German cameral sciences trained the administ
 
 ## Reading
 
-- **The hinge of the field.** Beckmann is where the practitioner's treatise, the machine book, the history of inventions and the cameralist survey are turned into a science — the transition the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) describes.
+- **The hinge of the field.** Beckmann is where the practitioner's treatise, the machine book, the history of inventions and the cameralist survey are turned into a science — the transition the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md) describes.
 - **The name and the chair.** He shows that a field can be created by naming it, teaching it and giving it a syllabus.
 - **The two halves.** The *Technologie* (principles) and the *Beyträge* (history) are the two halves of the modern study: the general and the genetic.
 - **The cameralist bridge.** He connects the cameralist organisation of production to the later philosophy and history of technique, which is why he sits between the [cameralists](/view.html?p=notes/social/actor/private/persona/veit-ludwig-von-seckendorff.md) and the moderns.
@@ -104,5 +104,5 @@ The cameralist setting matters. The German cameral sciences trained the administ
 - Bayerl, G., & Beckmann, J. (Eds.). (1999). *Johann Beckmann (1739–1811): Beiträge zu Leben, Werk und Wirkung des Begründers der allgemeinen Technologie*. Waxmann.
 - Kernbauer, A. (Ed.). (2002). *Beckmanns Allgemeine Technologie*. Graz.
 - Exner, W. F. (1878). *Johann Beckmann, Begründer der technologischen Wissenschaft*.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.
 - [Veit Ludwig von Seckendorff](/view.html?p=notes/social/actor/private/persona/veit-ludwig-von-seckendorff.md) · [Anders Berch](/view.html?p=notes/social/actor/private/persona/anders-berch.md) — the cameralist predecessors.

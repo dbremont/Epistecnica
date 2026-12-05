@@ -12,9 +12,9 @@ tags: [note, discipline, philosophy, catalog]
 
 - [Philosophy](/view.html?p=notes/miscellanea/discipline/philosophy/philosophy.md) — the discipline of philosophical inquiry: its branches, problems and methods.
 
-## Cross-cutting
+## See also
 
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the historical and philosophical study of technique, kept at the discipline root because polity, history and technica notes cite it across the corpus.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the historical and philosophical study of technique, at the miscellanea root because polity, history and technica notes cite it across the corpus.
 
 ## Read it with
 

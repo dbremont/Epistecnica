@@ -16,6 +16,8 @@ tags: [note, miscellanea]
 
 > The notes at this root are the miscellanea essays proper: the historical and methodological studies that do not belong to a discipline profile or a literary shelf — the history of national accounts, the discovery of the law of falling bodies, the diffusion of technology, the modelling essays and the case studies.
 
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the historical and philosophical study of technique, cited across the polity, history and technica corpora.
+
 ## References
 
 - [Technica](/explorer.html?dir=notes/technica) — the technical corpus the essays read against.

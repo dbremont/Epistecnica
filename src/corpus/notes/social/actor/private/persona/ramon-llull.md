@@ -11,7 +11,7 @@ qa:
 
 > **Ramon Llull** (c. 1232 – 1315/16) was a Majorcan philosopher, theologian, mystic, missionary and writer. He designed the **Art** — *Ars Magna* — a combinatorial method for generating and organising knowledge, intended to demonstrate Christian truth in interfaith debate. He was one of the first writers to use Catalan for philosophy and science, and his work became the source of **Lullism**, a tradition that runs through Nicholas of Cusa, Giordano Bruno, Athanasius Kircher, Johann Heinrich Alsted and Leibniz.
 
-> He is a **systematizer**, not a practitioner and not a thinker about technique in the strict sense: his contribution is a **method and a notation** for ordering knowledge, not a body of technique and not a philosophy of technique. That is why he belongs in the genealogy of the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) as a precursor of systematic knowledge, and in the history of memory through Frances Yates's *Art of Memory*.
+> He is a **systematizer**, not a practitioner and not a thinker about technique in the strict sense: his contribution is a **method and a notation** for ordering knowledge, not a body of technique and not a philosophy of technique. That is why he belongs in the genealogy of the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md) as a precursor of systematic knowledge, and in the history of memory through Frances Yates's *Art of Memory*.
 
 ## Profile
 
@@ -53,7 +53,7 @@ The mechanics are the point. The Art uses an alphabet of letters (B–K) for div
 
 ## Why he matters here
 
-- **A systematizer of knowledge.** Llull belongs to the middle term of the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md): he does not make technique and does not reflect on technique as such, but he designs a **method** for collecting, ordering and generating knowledge. The Art is a systematizing form, like the encyclopaedia or the memory theatre.
+- **A systematizer of knowledge.** Llull belongs to the middle term of the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md): he does not make technique and does not reflect on technique as such, but he designs a **method** for collecting, ordering and generating knowledge. The Art is a systematizing form, like the encyclopaedia or the memory theatre.
 - **The art of memory.** Frances Yates's [The Art of Memory](/view.html?p=documents/books/yates-1966-the-art-of-memory.md) treats Lullism as a memory art: the combinatorial figures are a way of holding and generating the order of knowledge, not merely a logic.
 - **The combinatorial tradition.** Lullism runs through [Johann Heinrich Alsted](/view.html?p=notes/social/actor/private/persona/johann-heinrich-alsted.md), [Athanasius Kircher](/view.html?p=documents/books/kircher-1650-musurgia-universalis.md),
   Giordano Bruno and Leibniz's *ars combinatoria*; it is the ancestor of the dream of a universal calculus.
@@ -69,4 +69,4 @@ The mechanics are the point. The Art uses an alphabet of letters (B–K) for div
 - Hillgarth, J. N. (1971). *Ramon Lull and Lullism in Fourteenth-Century France*. Oxford University Press.
 - [Qui és Ramon Llull — chronology](https://www.quisestlullus.narpan.net/en/chronology) · [lletrA profile](https://lletra.uoc.edu/en/author/ramon-llull/detall).
 - [Johann Heinrich Alsted](/view.html?p=notes/social/actor/private/persona/johann-heinrich-alsted.md) — the Lullist encyclopaedist.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the systematizer's place in the field.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the systematizer's place in the field.

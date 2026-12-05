@@ -136,4 +136,4 @@ The *Journal officiel* of the Commune, the records of the Commune Council and it
 - [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social ontology.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the technical reading.

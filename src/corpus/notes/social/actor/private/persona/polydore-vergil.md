@@ -41,4 +41,4 @@ The book is not a technical treatise: it does not describe how to make anything.
 - Vergil, P. (1499). *De inventoribus rerum*. Venice.
 - Hay, D. (1952). *Polydore Vergil: Renaissance Historian and Man of Letters*. Oxford University Press.
 - [Johann Beckmann](/view.html?p=notes/social/actor/private/persona/johann-beckmann.md) — the critical successor.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.

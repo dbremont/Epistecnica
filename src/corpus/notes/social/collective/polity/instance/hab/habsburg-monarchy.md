@@ -333,4 +333,4 @@ It is distinct from the `Holy Roman Empire` — the Habsburgs held its imperial 
 - [Guidance](/explorer.html?dir=notes/social/dynamic/action/guidance) · [Action Organization](/explorer.html?dir=notes/social/dynamic/action/organization) — the types behind the agency table.
 - [Technical Facet](/view.html?p=notes/social/meta/facet/technical.md) · [Human Formation Facet](/view.html?p=notes/social/meta/facet/human-formation.md) · [Economic Facet](/view.html?p=notes/social/meta/facet/economic.md).
 - [Culture](/view.html?p=notes/social/synontic/culture/culture.md) — the cultural dimension.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the technical reading.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the technical reading.

@@ -36,6 +36,6 @@ tags: [note, discipline, catalog]
 
 - [Philosophy](/view.html?p=notes/miscellanea/discipline/philosophy/readme.md) — philosophy as a discipline and its reflexive problems.
 
-## Cross-cutting
+## See also
 
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the historical and philosophical study of technique. It stays at the root because polity, history and technica notes cite it across the corpus.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the historical and philosophical study of technique, at the miscellanea root because polity, history and technica notes cite it across the corpus.

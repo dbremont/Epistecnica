@@ -41,4 +41,4 @@ The plates range from the practical to the theatrical: water-raising machines fo
 - [Agostino Ramelli — Wikipedia](https://en.wikipedia.org/wiki/Agostino_Ramelli).
 - Ramelli, A. (1588). *Le diverse et artificiose machine*. Paris.
 - Gnudi, M. T., & Ferguson, E. S. (Trans.). (1976). *The Various and Ingenious Machines of Agostino Ramelli*. Johns Hopkins University Press.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.

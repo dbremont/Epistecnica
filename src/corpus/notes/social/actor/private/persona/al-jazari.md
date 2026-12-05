@@ -37,7 +37,7 @@ The drawings are not decoration. They are the part of the book that makes the de
 
 - **The technical treatise as a genre.** Al-Jazarī is the clearest medieval case of a practitioner turning a repertoire into a **catalogue** — the precondition of a science of technique.
 - **The automaton tradition.** The book shows that the boundary between the useful machine and the display object was not fixed: the same engineering serves the clock, the toy and the pump.
-- **The systematizer's position.** He is neither the philosopher of technique nor the anonymous craftsman; he is the engineer who writes the system down — the middle term the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) has to keep in view.
+- **The systematizer's position.** He is neither the philosopher of technique nor the anonymous craftsman; he is the engineer who writes the system down — the middle term the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md) has to keep in view.
 
 ## References
 
@@ -45,4 +45,4 @@ The drawings are not decoration. They are the part of the book that makes the de
 - Hill, D. R. (Trans.). (1974). *The Book of Knowledge of Ingenious Mechanical Devices* by Ibn al-Razzāz al-Jazarī. Reidel.
 - Hill, D. R. (1993). *Studies in Medieval Islamic Technology*.
 - [Johann Beckmann](/view.html?p=notes/social/actor/private/persona/johann-beckmann.md) — the later systematizer of technique.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.

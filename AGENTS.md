@@ -151,8 +151,8 @@ frontend-facing surface in the deployment; there is no database behind it
 - `data/miscellanea/discipline/` holds the discipline catalogues, grouped into
   the `mathematical/`, `physical/`, `chemical/`, `life/`, `geoscience/`,
   `engineering/`, `psychology/`, `language/`, `philosophy/`, `social/` and
-  `economy/` shelves; `readme.md` is the shelf master and
-  `study-of-technique.md` stays at the root as a cross-cutting note.
+  `economy/` shelves; `readme.md` is the shelf master. The
+  `study-of-technique.md` material sits at the miscellanea root.
 - **`social/dynamic/` is the dynamical dimension shelf** — change, action and
   interaction in social reality. `readme.md` is its entry point and shelf
   master (the former `dynamical.md` was merged into it on 2026-11-19); the
@@ -619,8 +619,8 @@ repeated design iterations. Follow them before inventing a new surface.
   `chemical/`, `life/`, `geoscience/`, `engineering/`, `psychology/`,
   `language/`, `philosophy/`, `social/` and `economy/`, each with its own
   `readme.md`; `miscellanea/discipline/readme.md` is the shelf master.
-  `study-of-technique.md` stays at the root because polity, history and
-  technica notes cite it across the corpus.
+  `miscellanea/study-of-technique.md` sits at the miscellanea root because
+  polity, history and technica notes cite it across the corpus.
 - **The social-studies shelf** is `miscellanea/discipline/social/` — the
   discipline home of the inquiries that take humans, societies and cultures as
   their object: sociology, ethnography, anthropology, ethnology, archaeology,

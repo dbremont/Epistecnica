@@ -353,8 +353,8 @@ philosophical-method notes.
 `/corpus/notes/miscellanea/discipline/` holds the discipline catalogues,
 grouped into the mathematical, physical, chemical, life, geoscience,
 engineering, psychology, language, philosophy, social and economic shelves;
-`readme.md` is the shelf master and `study-of-technique.md` stays at the root
-as a cross-cutting note.
+`readme.md` is the shelf master. The `study-of-technique.md` material sits at
+the miscellanea root.
 
 `data/nature/theory/` holds the natural-ontology theory scope: the ontic
 element notes (event, causality, system, segment, reality, …), the local

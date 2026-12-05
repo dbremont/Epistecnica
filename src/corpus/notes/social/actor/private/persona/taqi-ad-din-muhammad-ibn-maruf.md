@@ -58,14 +58,14 @@ The distinction is worth holding: the machine that impresses a court and the mac
 
 - **The observatory as an instrument workshop.** Taqi ad-Din's institution is the case where astronomy, instrument-making and clockmaking are one practice, and where the quality of the table is the quality of the workshop.
 - **The fragility of a research institution.** Four years from foundation to demolition, on one patron's interest: the contrast with the [wood research institutes](/view.html?p=notes/social/collective/governance/actor/instance/research/wood-research-institutions.md), which outlive their founders, is the point.
-- **The demonstration/machine line.** The steam jack is the cleanest early case of a principle demonstrated without a productive application — the line the [study of technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) draws between the ingenious device and the industrial machine.
+- **The demonstration/machine line.** The steam jack is the cleanest early case of a principle demonstrated without a productive application — the line the [study of technique](/view.html?p=notes/miscellanea/study-of-technique.md) draws between the ingenious device and the industrial machine.
 
 ## See also
 
 - [Thermodynamic System](/view.html?p=notes/technica/general/fisicatecnica/mechanical/thermodynamic-system.md) — the history table in which his steam jack is a row
 - [al-Jazarī](/view.html?p=notes/social/actor/private/persona/al-jazari.md) — the earlier Islamic tradition of the machine book
 - [Ottoman Empire](/view.html?p=notes/social/collective/polity/instance/oto/ottoman-empire.md) — the polity that patronised the observatory
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the discipline this case feeds
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the discipline this case feeds
 
 ## References
 

@@ -40,4 +40,4 @@ The three books cover the arts of the monastery and the workshop: pigments and i
 
 - [Theophilus Presbyter — Wikipedia](https://en.wikipedia.org/wiki/Theophilus_Presbyter).
 - Theophilus. (1963). *On Divers Arts* (J. G. Hawthorne & C. S. Smith, Trans.). University of Chicago Press.
-- [The Study of Technique](/view.html?p=notes/miscellanea/discipline/study-of-technique.md) — the field guide.
+- [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the field guide.
