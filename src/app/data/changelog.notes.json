@@ -78501,7 +78501,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -78543,7 +78545,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -78590,7 +78594,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -78632,7 +78638,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -78682,7 +78690,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -78731,7 +78741,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -101944,7 +101956,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -107797,7 +107811,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -107924,7 +107940,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -166427,7 +166445,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Re-point the Status link to the renamed Social Status note."
+    "summary": "Re-point the Status link to the renamed Social Status note.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
+    "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
    }
   ]
  },
@@ -183423,7 +183443,8 @@
    {
     "date": "2026-12-05",
     "kind": "move",
-    "summary": "Rename the note from Status to Social Status, with its decomposition root and kind rows renamed to match; its history stays at the old path."
+    "summary": "Rename the note from Status to Social Status, with its decomposition root and kind rows renamed to match; its history stays at the old path.",
+    "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d"
    }
   ]
  }
