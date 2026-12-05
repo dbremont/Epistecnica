@@ -162692,7 +162692,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Retarget the Sociology link to the new social-studies shelf."
+    "summary": "Retarget the Sociology link to the new social-studies shelf.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
+    "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
    }
   ]
  },
@@ -168763,7 +168765,9 @@
    {
     "date": "2026-12-05",
     "kind": "remove",
-    "summary": "Remove the moved-shelf stub; the Personal shelf is linked from technica/autoregia only."
+    "summary": "Remove the moved-shelf stub; the Personal shelf is linked from technica/autoregia only.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
+    "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
    }
   ]
  },
@@ -170556,7 +170560,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Point Paleontology at its profile in the social-studies shelf."
+    "summary": "Point Paleontology at its profile in the social-studies shelf.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
+    "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
    }
   ]
  },
@@ -180978,7 +180984,9 @@
    {
     "date": "2026-12-05",
     "kind": "docs",
-    "summary": "Remove the personal-shelf stub and add social studies to the discipline shelf description."
+    "summary": "Remove the personal-shelf stub and add social studies to the discipline shelf description.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d",
+    "before": "e4b126e0f10f709b6f08ad3fde81e197cb373af1"
    }
   ]
  },
@@ -180988,7 +180996,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Create the social-studies shelf: its disciplines, objects, methods and cross-links."
+    "summary": "Create the social-studies shelf: its disciplines, objects, methods and cross-links.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -180998,7 +181007,8 @@
    {
     "date": "2026-12-05",
     "kind": "move",
-    "summary": "Move from miscellanea/discipline/sociology.md into the social-studies shelf and rewrite as a discipline profile."
+    "summary": "Move from miscellanea/discipline/sociology.md into the social-studies shelf and rewrite as a discipline profile.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181008,7 +181018,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the Ethnography profile: close study of a setting, fieldwork method and genre."
+    "summary": "Add the Ethnography profile: close study of a setting, fieldwork method and genre.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181018,7 +181029,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the Anthropology profile: the four-field study of human biological, cultural, social and linguistic diversity."
+    "summary": "Add the Anthropology profile: the four-field study of human biological, cultural, social and linguistic diversity.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181028,7 +181040,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the Ethnology profile: comparative analysis of cultures and cultural groups."
+    "summary": "Add the Ethnology profile: comparative analysis of cultures and cultural groups.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181038,7 +181051,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the Archaeology profile: past human societies read through material remains."
+    "summary": "Add the Archaeology profile: past human societies read through material remains.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181048,7 +181062,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the Paleontology profile: past life through the fossil record and its human deep-time boundary."
+    "summary": "Add the Paleontology profile: past life through the fossil record and its human deep-time boundary.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  },
@@ -181058,7 +181073,8 @@
    {
     "date": "2026-12-05",
     "kind": "feat",
-    "summary": "Add the history of the social studies of humans: the comparative table, the nineteenth-century division and the reflexive turn."
+    "summary": "Add the history of the social studies of humans: the comparative table, the nineteenth-century division and the reflexive turn.",
+    "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
    }
   ]
  }
