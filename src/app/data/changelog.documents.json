@@ -37478,7 +37478,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "add project page, Plato's Key and CKA references"
+    "summary": "add project page, Plato's Key and CKA references",
+    "commit": "41fe4be6dee9ad0588c4fe48b6a6ebc8fb67c74c",
+    "before": "415840abf9f538f3f778ed196fa78d9ba96f2b38"
    }
   ]
  },
@@ -37994,7 +37996,8 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "add Kornblith et al. (2019) similarity of neural network representations paper"
+    "summary": "add Kornblith et al. (2019) similarity of neural network representations paper",
+    "commit": "41fe4be6dee9ad0588c4fe48b6a6ebc8fb67c74c"
    }
   ]
  },
