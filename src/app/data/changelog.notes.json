@@ -182654,7 +182654,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Add APA references for Linton's The Study of Man and allied key works in anthropology and sociology."
+    "summary": "Add APA references for Linton's The Study of Man and allied key works in anthropology and sociology.",
+    "commit": "351ab0ce6787bb4bd58ad6de3e0280f03fb88b13",
+    "before": "4b189f43c76ad11805642f2e43ca2e691a54f40a"
    }
   ]
  },
