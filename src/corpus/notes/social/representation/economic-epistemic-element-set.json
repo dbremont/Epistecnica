@@ -2331,6 +2331,91 @@
       "work": "A Treatise on Money",
       "workType": "treatise",
       "note": "Keynes's first attempt at monetary theory used Wicksell's distinction between the market and the natural rates of interest to explain movements in prices. When the market rate is low, investment exceeds saving and prices rise; when it is high, they fall. His Cambridge colleagues found the book's central equations unconvincing, and out of their seminars came the multiplier and then the General Theory."
+    },
+    {
+      "id": "effectiveprotection",
+      "name": "Effective protection",
+      "year": 1971,
+      "dateType": "exact",
+      "dateLabel": "1971",
+      "section": "trade",
+      "school": "neoclassical",
+      "kind": "concept",
+      "figures": "Bela Balassa and associates",
+      "work": "The Structure of Protection in Developing Countries",
+      "workType": "comparative study",
+      "note": "Effective protection measures the protection given to the value added in an industry, not merely to its final output. It exposed how tariff structures could penalise exports and favour assembly while appearing moderate on paper. The measure became central to the comparative study of trade regimes in developing countries.",
+      "rootNote": "A measurement concept developed in the 1960s from the theory of trade policy, not a single predecessor in this atlas.",
+      "parents": [],
+      "influences": [],
+      "people": [
+        "bela-balassa"
+      ],
+      "source": {
+        "label": "World Bank: Development Strategies in Semi-Industrial Economies",
+        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
+    },
+    {
+      "id": "develstrategies",
+      "name": "Development Strategies in Semi-Industrial Economies",
+      "year": 1982,
+      "dateType": "exact",
+      "dateLabel": "1982",
+      "section": "growth",
+      "school": "neoclassical",
+      "kind": "theory",
+      "figures": "Bela Balassa, with Julio Berlinski, Larry E. Westphal and others",
+      "work": "Development Strategies in Semi-Industrial Economies",
+      "workType": "World Bank research publication",
+      "note": "A comparative study of incentives and industrial performance in six semi-industrial developing economies. It quantified effective protection and the bias of trade regimes, and argued that export-oriented strategies outperformed inward-looking ones. Its Korea chapter, by Westphal and Kim, became a reference case for export-led growth.",
+      "parents": [
+        {
+          "id": "effectiveprotection",
+          "type": "builds"
+        },
+        {
+          "id": "comparative",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "people": [
+        "bela-balassa",
+        "larry-westphal"
+      ],
+      "source": {
+        "label": "World Bank PDF",
+        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
+    },
+    {
+      "id": "koreaexport",
+      "name": "Korea: export-led industrialisation",
+      "year": 1982,
+      "dateType": "exact",
+      "dateLabel": "1982",
+      "section": "growth",
+      "school": "neoclassical",
+      "kind": "model",
+      "figures": "Larry E. Westphal and Kwang Suk Kim",
+      "work": "Development Strategies and Economic Performance: Korea",
+      "workType": "chapter in Balassa et al.",
+      "note": "The Korea chapter traces how a poor, aid-dependent economy shifted to manufactured exports and sustained rapid industrial growth. It connects incentives, effective protection, learning and technological effort, and treats export orientation as a discipline on firms rather than a simple opening of trade.",
+      "parents": [
+        {
+          "id": "develstrategies",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "people": [
+        "larry-westphal"
+      ],
+      "source": {
+        "label": "World Bank PDF",
+        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
     }
   ],
   "references": [
@@ -2349,6 +2434,48 @@
     {
       "label": "Philosophia Socialium et Operis",
       "href": "/view.html?p=notes/philosophia-socialium-et-operis.md"
+    }
+  ],
+  "people": [
+    {
+      "id": "bela-balassa",
+      "name": "Bela Balassa",
+      "years": "1928–1991",
+      "fields": [
+        "trade",
+        "development",
+        "economic integration"
+      ],
+      "affiliation": "Johns Hopkins University; World Bank",
+      "note": "Hungarian-born economist and a central figure in the post-war shift from import substitution to export-oriented development. He developed the measurement of effective protection, worked on economic integration and purchasing-power parity, and directed the comparative study of incentives in semi-industrial economies.",
+      "works": [
+        "effectiveprotection",
+        "develstrategies"
+      ],
+      "source": {
+        "label": "World Bank: Development Strategies in Semi-Industrial Economies",
+        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
+    },
+    {
+      "id": "larry-westphal",
+      "name": "Larry E. Westphal",
+      "years": "fl. 1970s–1990s",
+      "fields": [
+        "development",
+        "industrialisation",
+        "technological capability"
+      ],
+      "affiliation": "World Bank; development economics",
+      "note": "Development economist known for the study of Korea's export-led industrialisation, technological capability and the East Asian growth experience. He co-authored the Korea chapter of Balassa's 1982 comparative study and wrote the earlier World Bank paper on Korea's export-led development.",
+      "works": [
+        "koreaexport",
+        "develstrategies"
+      ],
+      "source": {
+        "label": "World Bank: Development Strategies in Semi-Industrial Economies",
+        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
     }
   ]
 }

@@ -186,6 +186,12 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 }
 #sectionList .fitem.active{border-color:var(--accent-gold);color:var(--accent-gold)}
 #sectionList .fitem.active .fcount{color:var(--accent-gold);opacity:.8}
+.person-item .person-avatar{
+  width:1.15rem;height:1.15rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:.42rem;font-weight:700;color:var(--accent-gold);
+  border:1px solid var(--border-strong);background:var(--bg-hover);flex:0 0 auto;letter-spacing:-.02em;
+}
+.person-item.active .person-avatar{border-color:var(--accent-gold);color:var(--accent-gold)}
 
 /* ---------- stage ---------- */
 .stage{position:relative;display:flex;flex-direction:column;overflow:hidden}
@@ -320,6 +326,16 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 .detail-note{font-size:.8rem;line-height:1.62;color:var(--text-secondary);margin:.8rem 0 .75rem}
 .detail-work{font-family:var(--font-display);font-size:.92rem;font-style:italic;line-height:1.45;color:var(--text-secondary);margin:.7rem 0 0}
 .detail-work span{font-family:var(--font-mono);font-style:normal;font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-ghost);margin-left:.45rem}
+.detail-people{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0 .1rem}
+.person-chip{
+  display:inline-flex;align-items:baseline;gap:.32rem;border:1px solid var(--border-medium);border-radius:999px;
+  background:var(--bg-surface);padding:.18rem .55rem;font-size:.66rem;color:var(--text-secondary);cursor:pointer;
+}
+.person-chip small{font-family:var(--font-mono);font-size:.46rem;color:var(--text-ghost);white-space:nowrap}
+.person-chip:hover{border-color:var(--accent-cyan);color:var(--accent-cyan)}
+.detail-source{font-size:.7rem;line-height:1.5;margin:0}
+.detail-source a{color:var(--accent-cyan);border-bottom:1px solid var(--border-subtle)}
+.detail-source a:hover{border-bottom-color:var(--accent-cyan)}
 .detail-certainty{font-size:.68rem;line-height:1.5;color:var(--text-muted);margin:.55rem 0 0;padding-left:.55rem;border-left:2px solid var(--border-strong)}
 .detail-root{font-size:.68rem;line-height:1.5;color:var(--text-muted);margin:.5rem 0 0;padding-left:.55rem;border-left:2px solid var(--accent-gold)}
 .rel-chip.infl{border-style:dashed;color:var(--text-ghost)}
@@ -463,6 +479,10 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
       <button type="button" class="drawer-close" id="closeFilters" aria-label="Close filters">×</button>
     </div>
     <section class="rail-block">
+      <div class="rail-head"><h2>People</h2><button type="button" class="rail-clear" id="clearPeople">all</button></div>
+      <div id="peopleList"></div>
+    </section>
+    <section class="rail-block">
       <div class="rail-head"><h2>Sections</h2><button type="button" class="rail-clear" id="clearSection">all</button></div>
       <div id="sectionList"></div>
     </section>
@@ -526,8 +546,8 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 (function () {
 "use strict";
 
-var DATA = null, SECTIONS = [], SCHOOLS = [], KINDS = [], IDEAS = [];
-var byId = {}, childrenOf = {}, sectionById = {}, schoolById = {}, kindById = {};
+var DATA = null, SECTIONS = [], SCHOOLS = [], KINDS = [], IDEAS = [], PEOPLE = [];
+var byId = {}, childrenOf = {}, sectionById = {}, schoolById = {}, kindById = {}, peopleById = {};
 var nodeLayer = document.getElementById("nodes");
 var svg = document.getElementById("edges");
 var canvas = document.getElementById("canvas");
@@ -572,7 +592,7 @@ var ROW_INFO = {};
 
 var state = {
   linear: false,
-  schools: new Set(), kinds: new Set(), eras: new Set(),
+  schools: new Set(), kinds: new Set(), eras: new Set(), people: new Set(),
   focusSection: null, search: "", selected: null, highlight: null, hovered: null,
   showRelations: new Set(["builds", "critique", "influence"]), zoom: 1
 };
@@ -634,12 +654,14 @@ function init() {
   SCHOOLS = DATA.schools || [];
   KINDS = DATA.kinds || [];
   IDEAS = DATA.ideas || [];
+  PEOPLE = DATA.people || [];
   YEAR0 = (DATA.meta && DATA.meta.yearStart) || 1770;
   YEAR_END = (DATA.meta && DATA.meta.yearEnd) || 2030;
 
   sectionById = Object.fromEntries(SECTIONS.map(function (s) { return [s.id, s]; }));
   schoolById = Object.fromEntries(SCHOOLS.map(function (s) { return [s.id, s]; }));
   kindById = Object.fromEntries(KINDS.map(function (k) { return [k.id, k]; }));
+  peopleById = Object.fromEntries(PEOPLE.map(function (p) { return [p.id, p]; }));
   byId = Object.fromEntries(IDEAS.map(function (n) { return [n.id, n]; }));
   childrenOf = {};
   IDEAS.forEach(function (n) { childrenOf[n.id] = []; });
@@ -647,7 +669,7 @@ function init() {
     (n.parents || []).forEach(function (p) {
       if (childrenOf[p.id]) childrenOf[p.id].push({ id: n.id, type: p.type });
     });
-    n._hay = [n.name, n.figures, n.note, n.work, n.workType, n.dateLabel, n.dateNote, n.rootNote, n.year, sectionById[n.section] ? sectionById[n.section].name : "", schoolById[n.school] ? schoolById[n.school].name : "", kindById[n.kind] ? kindById[n.kind].label : ""].join(" ").toLowerCase();
+    n._hay = [n.name, n.figures, n.note, n.work, n.workType, n.dateLabel, n.dateNote, n.rootNote, n.year, sectionById[n.section] ? sectionById[n.section].name : "", schoolById[n.school] ? schoolById[n.school].name : "", kindById[n.kind] ? kindById[n.kind].label : "", (n.people || []).map(function (id) { return peopleById[id] ? peopleById[id].name + " " + peopleById[id].note : ""; }).join(" ")].join(" ").toLowerCase();
   });
 
   state.schools = new Set(SCHOOLS.map(function (s) { return s.id; }));
@@ -692,6 +714,15 @@ function buildRail() {
       '<span class="kind-sym">' + esc(k.symbol) + '</span><span class="flabel">' + esc(k.label) + '</span>' +
       '<span class="fcount">' + count + '</span></button>';
   }).join("");
+
+  var peopleList = document.getElementById("peopleList");
+  peopleList.innerHTML = PEOPLE.map(function (p) {
+    var count = IDEAS.filter(function (n) { return (n.people || []).indexOf(p.id) >= 0; }).length;
+    var initials = p.name.split(/\s+/).map(function (x) { return x[0] || ""; }).slice(0, 2).join("");
+    return '<button type="button" class="fitem person-item" data-person="' + esc(p.id) + '" title="' + esc(p.name) + '">' +
+      '<span class="person-avatar">' + esc(initials) + '</span><span class="flabel">' + esc(p.name) + '</span>' +
+      '<span class="fcount">' + count + '</span></button>';
+  }).join("");
 }
 
 function bindEvents() {
@@ -717,11 +748,22 @@ function bindEvents() {
     toggleSet(state.kinds, b.getAttribute("data-kind"));
     update();
   });
+  document.getElementById("peopleList").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-person]");
+    if (!b) return;
+    toggleSet(state.people, b.getAttribute("data-person"));
+    update();
+    if (state.people.size) {
+      var first = visibleIdeas().sort(function (a, b) { return a.year - b.year || a.name.localeCompare(b.name); })[0];
+      if (first) scrollToNode(first, false);
+    }
+  });
 
   document.getElementById("clearSection").addEventListener("click", function () { setFocusSection(null); });
   document.getElementById("clearEra").addEventListener("click", function () { state.eras = new Set(ERAS.map(function (e) { return e.id; })); update(); });
   document.getElementById("clearSchool").addEventListener("click", function () { state.schools = new Set(SCHOOLS.map(function (s) { return s.id; })); update(); });
   document.getElementById("clearKind").addEventListener("click", function () { state.kinds = new Set(KINDS.map(function (k) { return k.id; })); update(); });
+  document.getElementById("clearPeople").addEventListener("click", function () { state.people = new Set(); update(); });
 
   document.getElementById("reset").addEventListener("click", clearAll);
   document.getElementById("emptyReset").addEventListener("click", clearAll);
@@ -805,13 +847,24 @@ function bindEvents() {
     }
     if (e.key === "Enter") {
       var first = searchMatches()[0];
+      var firstPerson = searchPeople()[0];
       if (first) {
         select(first.id);
+        searchDrop.hidden = true;
+      } else if (firstPerson) {
+        openPersonProfile(firstPerson);
         searchDrop.hidden = true;
       }
     }
   });
   searchDrop.addEventListener("click", function (e) {
+    var p = e.target.closest("[data-person]");
+    if (p) {
+      var person = peopleById[p.getAttribute("data-person")];
+      if (person) openPersonProfile(person);
+      searchDrop.hidden = true;
+      return;
+    }
     var b = e.target.closest("[data-go]");
     if (!b) return;
     select(b.getAttribute("data-go"));
@@ -825,12 +878,23 @@ function bindEvents() {
   });
 
   inspector.addEventListener("click", function (e) {
+    var person = e.target.closest("[data-person]");
+    if (person) {
+      var p = peopleById[person.getAttribute("data-person")];
+      if (p) openPersonProfile(p);
+      return;
+    }
     var go = e.target.closest("[data-go]");
     if (go) { select(go.getAttribute("data-go")); return; }
     var act = e.target.closest("[data-act]");
     if (!act) return;
-    if (act.getAttribute("data-act") === "clear") { deselect(); return; }
-    if (act.getAttribute("data-act") === "center" && state.selected) {
+    var action = act.getAttribute("data-act");
+    if (action === "clear") { deselect(); return; }
+    if (action === "back" && state.selected && byId[state.selected]) {
+      openInspector(byId[state.selected]);
+      return;
+    }
+    if (action === "center" && state.selected) {
       var n = byId[state.selected];
       if (n) scrollToNode(n, false);
     }
@@ -923,6 +987,7 @@ function off(n) {
   if (!state.schools.has(n.school)) return true;
   if (!state.kinds.has(n.kind)) return true;
   if (!state.eras.has(eraOfIdea(n))) return true;
+  if (state.people.size && !(n.people || []).some(function (id) { return state.people.has(id); })) return true;
   if (state.focusSection && n.section !== state.focusSection) return true;
   return false;
 }
@@ -933,6 +998,12 @@ function matchesSearch(n) {
 
 function searchMatches() {
   return IDEAS.filter(function (n) { return !off(n) && matchesSearch(n); });
+}
+function searchPeople() {
+  if (!state.search) return [];
+  return PEOPLE.filter(function (p) {
+    return [p.name, p.years, (p.fields || []).join(" "), p.affiliation, p.note].join(" ").toLowerCase().indexOf(state.search) >= 0;
+  });
 }
 
 function visibleIdeas() {
@@ -1132,7 +1203,7 @@ function update() {
   var total = IDEAS.length;
   var vis = visibleIdeas().length;
   var matches = searchMatches().length;
-  var filtered = state.focusSection || state.schools.size !== SCHOOLS.length || state.kinds.size !== KINDS.length || state.eras.size !== ERAS.length;
+  var filtered = state.focusSection || state.schools.size !== SCHOOLS.length || state.kinds.size !== KINDS.length || state.eras.size !== ERAS.length || state.people.size > 0;
   if (state.search) {
     resultCount.textContent = matches + " match" + (matches === 1 ? "" : "es") + " · " + vis + " visible of " + total;
   } else if (filtered) {
@@ -1154,7 +1225,8 @@ function update() {
   var filterN = (state.focusSection ? 1 : 0) +
     (state.schools.size !== SCHOOLS.length ? 1 : 0) +
     (state.kinds.size !== KINDS.length ? 1 : 0) +
-    (state.eras.size !== ERAS.length ? 1 : 0);
+    (state.eras.size !== ERAS.length ? 1 : 0) +
+    (state.people.size ? 1 : 0);
   filterCount.textContent = filterN;
   filterCount.hidden = filterN === 0;
   zoomLabel.textContent = Math.round((SCALE / BASE_SCALE) * 100) + "%";
@@ -1186,23 +1258,37 @@ function syncRail() {
     b.classList.toggle("off", !on);
     b.setAttribute("aria-pressed", on ? "true" : "false");
   });
+  document.querySelectorAll("#peopleList .fitem").forEach(function (b) {
+    var id = b.getAttribute("data-person");
+    var active = state.people.has(id);
+    b.classList.toggle("active", active);
+    b.classList.toggle("off", state.people.size > 0 && !active);
+    b.setAttribute("aria-pressed", active ? "true" : "false");
+  });
 }
 
 function renderSearchDrop() {
   if (!state.search) { searchDrop.hidden = true; return; }
   var matches = searchMatches();
-  if (!matches.length) {
-    searchDrop.innerHTML = '<div class="find-none">No ideas match.</div>';
+  var people = searchPeople();
+  if (!matches.length && !people.length) {
+    searchDrop.innerHTML = '<div class="find-none">No ideas or people match.</div>';
     searchDrop.hidden = false;
     return;
   }
-  var head = '<div class="find-count">' + matches.length + ' match' + (matches.length === 1 ? "" : "es") + '</div>';
+  var total = matches.length + people.length;
+  var head = '<div class="find-count">' + total + ' match' + (total === 1 ? "" : "es") + '</div>';
+  var personRows = people.slice(0, 4).map(function (p) {
+    return '<button type="button" class="find-row" data-person="' + esc(p.id) + '">' +
+      '<span class="fn">' + esc(p.name) + '</span>' +
+      '<span class="fm">person · ' + esc(p.years || "") + '</span></button>';
+  }).join("");
   var rows = matches.slice(0, 8).map(function (n) {
     return '<button type="button" class="find-row" data-go="' + esc(n.id) + '">' +
       '<span class="fn">' + esc(n.name) + '</span>' +
-      '<span class="fm">' + n.year + ' · ' + esc(sectionById[n.section] ? sectionById[n.section].name : n.section) + '</span></button>';
+      '<span class="fm">' + esc(dateLabel(n)) + ' · ' + esc(sectionById[n.section] ? sectionById[n.section].name : n.section) + '</span></button>';
   }).join("");
-  searchDrop.innerHTML = head + rows;
+  searchDrop.innerHTML = head + personRows + rows;
   searchDrop.hidden = false;
 }
 
@@ -1217,6 +1303,7 @@ function ensureVisible(n) {
   if (!state.schools.has(n.school)) state.schools.add(n.school);
   if (!state.kinds.has(n.kind)) state.kinds.add(n.kind);
   if (!state.eras.has(eraOfIdea(n))) state.eras.add(eraOfIdea(n));
+  if (state.people.size && !(n.people || []).some(function (id) { return state.people.has(id); })) state.people = new Set();
   if (state.focusSection && state.focusSection !== n.section) state.focusSection = null;
 }
 
@@ -1254,6 +1341,7 @@ function clearAll() {
   state.schools = new Set(SCHOOLS.map(function (s) { return s.id; }));
   state.kinds = new Set(KINDS.map(function (k) { return k.id; }));
   state.eras = new Set(ERAS.map(function (e) { return e.id; }));
+  state.people = new Set();
   state.showRelations = new Set(["builds", "critique", "influence"]);
   state.linear = false;
   state.zoom = 1;
@@ -1400,6 +1488,7 @@ function openInspector(n) {
   var critBy = kids.filter(function (k) { return k.type === "critique"; }).map(function (k) { return k.id; });
   var influencedBy = (n.influences || []).filter(function (id) { return byId[id]; });
   var influenced = IDEAS.filter(function (m) { return (m.influences || []).indexOf(n.id) >= 0; }).map(function (m) { return m.id; });
+  var people = (n.people || []).map(function (id) { return peopleById[id]; }).filter(Boolean);
 
   function relBlock(label, ids, cls) {
     if (!ids.length) return "";
@@ -1415,6 +1504,7 @@ function openInspector(n) {
       '<h2 class="detail-name">' + esc(n.name) + '</h2>' +
       '<p class="detail-meta">' + esc(dateLabel(n)) + ' · ' + esc(sec.name) + ' · ' + esc(n.figures) + '</p>' +
       (n.work ? '<p class="detail-work"><em>' + esc(n.work) + '</em>' + (n.workType ? '<span>' + esc(n.workType) + '</span>' : '') + '</p>' : '') +
+      (people.length ? '<div class="detail-people">' + people.map(function (p) { return '<button type="button" class="person-chip" data-person="' + esc(p.id) + '">' + esc(p.name) + '<small>' + esc(p.years || '') + '</small></button>'; }).join('') + '</div>' : '') +
       '<p class="detail-certainty">' + esc(dateKind(n)) + (n.dateNote ? ' ' + esc(n.dateNote) : '') + '</p>' +
       ((!n.parents || !n.parents.length) ? '<p class="detail-root"><b>No single predecessor.</b> ' + esc(n.rootNote || 'It is treated as a starting point in this atlas.') + '</p>' : '') +
     '</div>' +
@@ -1429,6 +1519,7 @@ function openInspector(n) {
         return (i ? '<span class="arr">→</span>' : "") + '<button type="button" data-go="' + esc(id) + '">' + esc(byId[id].name) + '</button>';
       }).join("") + '</div>' : '<div class="rel-none">No recorded ancestors.</div>') +
     '</div>' +
+    (n.source ? '<div class="detail-section"><div class="rel-lbl">Source</div><p class="detail-source"><a href="' + esc(n.source.url) + '" target="_blank" rel="noopener">' + esc(n.source.label) + ' ↗</a></p></div>' : '') +
     relBlock("Builds on", buildsOn) +
     relBlock("Critiques", crits, "crit") +
     relBlock("Influenced by", influencedBy, "infl") +
@@ -1437,6 +1528,28 @@ function openInspector(n) {
     relBlock("Criticised by", critBy, "crit") +
     (!buildsOn.length && !crits.length && !extendsBy.length && !critBy.length && !influencedBy.length && !influenced.length ? '<div class="detail-section"><div class="rel-none">No recorded relations.</div></div>' : '');
 
+  detail.hidden = false;
+  inspector.hidden = false;
+  insBody.scrollTop = 0;
+  clampInspector();
+}
+
+function openPersonProfile(p) {
+  var works = (p.works || []).map(function (id) { return byId[id]; }).filter(Boolean);
+  var back = state.selected && byId[state.selected] ? '<button type="button" class="dbtn" data-act="back">← Back to idea</button>' : '';
+  detail.innerHTML =
+    '<div class="detail-head">' +
+      '<div class="detail-kicker">Person · ' + esc(p.years || '') + '</div>' +
+      '<h2 class="detail-name">' + esc(p.name) + '</h2>' +
+      '<p class="detail-meta">' + esc((p.fields || []).join(' · ')) + '</p>' +
+      '<p class="detail-work"><em>' + esc(p.affiliation || '') + '</em></p>' +
+    '</div>' +
+    '<p class="detail-note">' + esc(p.note || '') + '</p>' +
+    '<div class="detail-actions">' + back + '<button type="button" class="dbtn" data-act="clear">Close</button></div>' +
+    '<div class="detail-section"><div class="rel-lbl">Works in this atlas</div><div class="rel-chips">' +
+      works.map(function (n) { return '<button type="button" class="rel-chip" data-go="' + esc(n.id) + '">' + esc(n.name) + '</button>'; }).join('') +
+    '</div></div>' +
+    (p.source ? '<div class="detail-section"><div class="rel-lbl">Source</div><p class="detail-source"><a href="' + esc(p.source.url) + '" target="_blank" rel="noopener">' + esc(p.source.label) + ' ↗</a></p></div>' : '');
   detail.hidden = false;
   inspector.hidden = false;
   insBody.scrollTop = 0;
