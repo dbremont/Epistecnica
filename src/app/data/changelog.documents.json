@@ -41485,7 +41485,8 @@
    {
     "date": "2026-12-06",
     "kind": "create",
-    "summary": "Add the Dahlman and Westphal (1981) article on technological mastery: transfer as a substitute for local mastery, the distinction between access and capability, and the Korean learning case."
+    "summary": "Add the Dahlman and Westphal (1981) article on technological mastery: transfer as a substitute for local mastery, the distinction between access and capability, and the Korean learning case.",
+    "commit": "d9e069695d4a1199833d943ceda0364aa121ada2"
    }
   ]
  }
