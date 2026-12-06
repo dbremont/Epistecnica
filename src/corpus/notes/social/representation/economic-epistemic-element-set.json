@@ -2416,6 +2416,31 @@
         "label": "World Bank PDF",
         "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
       }
+    },
+    {
+      "id": "taiwanplanned",
+      "name": "Taiwan: planned market economy",
+      "year": 1954,
+      "yearEnd": 1963,
+      "dateType": "range",
+      "dateLabel": "1954–63",
+      "section": "growth",
+      "school": "institutional",
+      "kind": "doctrine",
+      "figures": "K. Y. Yin",
+      "work": "Policy programme of the Ministry of Economic Affairs and the Bank of Taiwan",
+      "workType": "policy programme",
+      "note": "Yin's programme combined state planning with private-sector expansion. It allocated US aid, imported raw cotton to build a domestic textile industry, reformed the foreign-exchange system, privatised several state enterprises and used the Bank of Taiwan to encourage savings and lend to small and medium firms. The result was a planned market economy rather than a pure command or laissez-faire model.",
+      "rootNote": "A policy programme rather than a single authored work.",
+      "parents": [],
+      "influences": [],
+      "people": [
+        "k-y-yin"
+      ],
+      "source": {
+        "label": "Wikipedia: K. Y. Yin",
+        "url": "https://en.wikipedia.org/wiki/K._Y._Yin"
+      }
     }
   ],
   "references": [
@@ -2475,6 +2500,26 @@
       "source": {
         "label": "World Bank: Development Strategies in Semi-Industrial Economies",
         "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+      }
+    },
+    {
+      "id": "k-y-yin",
+      "name": "K. Y. Yin",
+      "years": "1903–1963",
+      "fields": [
+        "economic policy",
+        "industrialisation",
+        "trade",
+        "finance"
+      ],
+      "affiliation": "Republic of China / Taiwan; Ministry of Economic Affairs; Bank of Taiwan",
+      "note": "Taiwanese economic official, widely called the father of Taiwan's industry. As minister of economic affairs and later chairman of the Bank of Taiwan, he combined state planning with private-sector expansion: US-aid allocation, textile import substitution, foreign-exchange reform, privatisation and low-interest lending to firms. He is a central figure in Taiwan's 1950s stabilisation and its later export-oriented turn.",
+      "works": [
+        "taiwanplanned"
+      ],
+      "source": {
+        "label": "Wikipedia: K. Y. Yin",
+        "url": "https://en.wikipedia.org/wiki/K._Y._Yin"
       }
     }
   ]
