@@ -103,7 +103,7 @@ Common types include:
 
 | Type of Price           | Definition / Description                                                         | Notes                                           |
 | ----------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------- |
-| **Relative Prices**     | Prices expressed in terms of other goods; reflect opportunity cost               | 1 chicken = 3 eggs                              |
+| **[Relative Prices](/view.html?p=notes/social/coordinator/price/relative-price.md)** | Prices expressed in terms of other goods; reflect opportunity cost | 1 chicken = 3 eggs |
 | **Nominal Prices**      | Prices expressed in monetary units                                               | Bread = 100 pesos                               |
 | **Real Prices**         | Nominal prices adjusted for purchasing power                                     | Bread relative to consumption basket            |
 | **Shadow Prices**       | Implicit prices representing true marginal opportunity cost                      | Cost of carbon in emissions trading             |
@@ -112,6 +112,15 @@ Common types include:
 | **Expected Prices**     | Prices anticipated by agents, guiding planning and production                    | Forecasted oil prices for investment decisions  |
 | **Transfer Prices**     | Internal prices used within organizations                                        | Division-to-division pricing in a firm          |
 | **Distorted Prices**    | Prices diverging from opportunity cost due to taxes, subsidies, monopolies       | Subsidized fuel below production cost           |
+
+## Price phenomena and indicators
+
+- [Relative Price](/view.html?p=notes/social/coordinator/price/relative-price.md) — the ratio between goods, and the benchmark for distortion
+- [Price Distortion](/view.html?p=notes/social/coordinator/price/phenomena/distortion.md) — relative-price inversion and administered mispricing
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level in motion
+- [Deflation](/view.html?p=notes/social/coordinator/price/phenomena/deflation.md) — the price level falling
+- [Hyperinflation](/view.html?p=notes/social/coordinator/price/phenomena/hyperinflation.md) — the extreme monetary case
+- [Consumer Price Index](/view.html?p=notes/social/coordinator/price/indicator/consumer-price-index.md) — the basket measure that separates the price level from relative prices
 
 ## Dynamics
 

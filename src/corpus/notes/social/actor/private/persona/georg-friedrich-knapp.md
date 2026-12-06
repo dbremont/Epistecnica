@@ -64,7 +64,7 @@ The theory's afterlife is the **chartalist** tradition: the state's power to def
 - [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — the system the state theory classifies.
 - [Central Bank](/view.html?p=notes/social/normative/institution/central-bank.md) — the institution that issues the state's money.
 - [Monetary Authority](/view.html?p=notes/social/collective/governance/domain/finance/monetary-authority.md) — the governance side.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the phenomenon a theory of money's value must explain.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the phenomenon a theory of money's value must explain.
 - [Joseph Schumpeter](/view.html?p=notes/social/actor/private/persona/joseph-alois-schumpeter.md) — the reviewer and fellow member of the historical school.
 - [Gustav von Schmoller](/view.html?p=notes/social/actor/private/persona/gustav-von-schmoller.md) — the leader of the German historical school.
 

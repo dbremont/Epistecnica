@@ -16,7 +16,7 @@ tags: [note, social, observation, indicator]
 
 - [Consumer Confidence](/view.html?p=notes/social/observation/indicator/consumer-confidence.md) — households' reported optimism about their finances and the economy.
 - [Consumer Confidence Index](/view.html?p=notes/social/observation/indicator/consumer-confidence-index.md) — the index number built from the confidence survey.
-- [Consumer Price Index (CPI)](/view.html?p=notes/social/observation/indicator/consumer-price-index.md) — the price of a consumer basket, and the headline inflation measure.
+- [Consumer Price Index (CPI)](/view.html?p=notes/social/coordinator/price/indicator/consumer-price-index.md) — the price of a consumer basket, and the headline inflation measure.
 
 ## Labour
 

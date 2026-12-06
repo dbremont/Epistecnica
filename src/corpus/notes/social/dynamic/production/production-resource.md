@@ -122,7 +122,7 @@ The **nominal wage** $W$ is what the contract pays; the **real wage** $w = W/P$ 
 
 A **price** is the rate at which a good or resource exchanges, and for a resource it does two jobs: it allocates the resource across uses and it distributes income between the parties to the exchange.
 
-- **Relative prices** move resources: a higher copper price draws investment into copper, a higher wage draws labour into the paying sector. **The price level** is the weighted average, and **inflation** is its sustained rise.
+- **[Relative prices](/view.html?p=notes/social/coordinator/price/relative-price.md)** move resources: a higher copper price draws investment into copper, a higher wage draws labour into the paying sector. **The price level** is the weighted average, and **inflation** is its sustained rise.
 - **Resource prices** are volatile — commodities, energy and food especially — because supply is slow to adjust and demand is cyclical. A resource exporter lives on a price it does not set, which is the **terms-of-trade** problem behind the resource curse.
 - **Cost-push** inflation runs from resource prices into final prices; **demand-pull** runs the other way. Most episodes mix the two, and the distributional question is which claim absorbs the adjustment.
 - **Price signals fail** where resources are not traded (clean air, common land, unused knowledge) or where market power sets the price. That is the case for regulation, tax or public provision — and the reason "let prices clear" is not a complete resource policy.
@@ -160,7 +160,7 @@ The policy response is demand management: fiscal spending and transfers, monetar
 - [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — the forward-looking beliefs behind the Phillips curve and animal spirits
 - [Recession](/view.html?p=notes/social/dynamic/crisis/recession.md) — the contraction phase
 - [Price](/view.html?p=notes/social/coordinator/price/price.md) — the price form
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level in motion
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level in motion
 - [Employment Rate](/view.html?p=notes/social/observation/indicator/employment-rate.md) · [Unemployment Rate](/view.html?p=notes/social/observation/indicator/unemployment-rate.md) · [Labor Force Participation Rate](/view.html?p=notes/social/observation/indicator/labor-force-participation-rate.md) — the labour indicators
 - [Production Matrix](/view.html?p=notes/social/observation/state/matrix.md) — the composition of what is produced
 - [Productivity](/view.html?p=notes/social/observation/state/productivity.md) — output per unit of resource

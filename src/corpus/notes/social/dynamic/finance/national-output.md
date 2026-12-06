@@ -74,7 +74,7 @@ Potential is not measurable independently of the method. A trend filter, a produ
 - [Production Matrix](/view.html?p=notes/social/observation/state/matrix.md) — the composition of what is produced.
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the stock that output and saving accumulate into.
 - [Trade Balance](/view.html?p=notes/social/observation/indicator/trade-balance.md) and [Trade as % of GDP](/view.html?p=notes/social/observation/indicator/trade-as-percent-of-gdp.md) — the external face and the openness ratio.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level, the GDP deflator and the nominal-real distinction.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level, the GDP deflator and the nominal-real distinction.
 - [Money](/view.html?p=notes/social/coordinator/money.md) — the claim on output that money represents.
 
 ## References

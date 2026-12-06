@@ -38,7 +38,7 @@ tags: [note, social, dynamic, crisis, economic]
 - [2007 Financial Crisis](/view.html?p=notes/social/dynamic/crisis/2007-financial-crisis.md) — the financial-fragility case.
 - [Asian Financial Crisis](/view.html?p=notes/social/dynamic/crisis/asian-financial-crisis.md) — the currency and capital-flow case.
 - [Recession](/view.html?p=notes/social/dynamic/crisis/recession.md) — the contraction form.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price-side phenomenon.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price-side phenomenon.
 - [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — the coordination layer that can break.
 
 ## References

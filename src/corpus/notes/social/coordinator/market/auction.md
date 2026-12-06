@@ -64,7 +64,7 @@ The conflict is not a technicalit. The state selling a spectrum licence is not s
 | --- | --- |
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena; an auction is one of the procedures by which a market clears |
 | [Market System](/view.html?p=notes/social/coordinator/market/market-system.md) | The structure of markets; the auction is the procedural counterpart to it |
-| [Price](/view.html?p=notes/social/coordinator/price-asset/price.md) | What the auction exists to discover — its clearing price |
+| [Price](/view.html?p=notes/social/coordinator/price/price.md) | What the auction exists to discover — its clearing price |
 | [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) | A market that clears by continuous double auction |
 | [Procurement](/view.html?p=notes/social/collective/governance/system/procurement.md) | The reverse auction: the state as buyer rather than seller |
 
@@ -79,7 +79,7 @@ The conflict is not a technicalit. The state selling a spectrum licence is not s
 - Roth, A. E. (2002). The economist as engineer: Game theory, experimentation, and computation as tools for design economics. *Econometrica*, 70(4), 1341–1378. — market design as a discipline, of which auction design is the worked case
 - [Auction](https://en.wikipedia.org/wiki/Auction)
 - [Market](/view.html?p=notes/social/coordinator/market/market.md) · [Market System](/view.html?p=notes/social/coordinator/market/market-system.md) — the arena and its structure
-- [Price](/view.html?p=notes/social/coordinator/price-asset/price.md) — the clearing price an auction discovers
+- [Price](/view.html?p=notes/social/coordinator/price/price.md) — the clearing price an auction discovers
 
 - Cattle Auction System
   - https://mylivestock.co.nz/go/home/index

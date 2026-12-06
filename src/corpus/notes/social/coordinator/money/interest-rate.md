@@ -58,7 +58,8 @@ From the family's shape comes the **yield curve**: the set of yields across matu
 | [Money](/view.html?p=notes/social/coordinator/money.md) | What the rate is the price of — over time, and across risk |
 | [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) | The system whose policy rate anchors the family |
 | [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) | The market where the short rates are actually made |
-| [Price](/view.html?p=notes/social/coordinator/price-asset/price.md) | The general concept a rate is the temporal form of |
+| [Price](/view.html?p=notes/social/coordinator/price/price.md) | The general concept a rate is the temporal form of |
+| [Relative Price](/view.html?p=notes/social/coordinator/price/relative-price.md) | The ratio a rate applies across time |
 | [Return](/view.html?p=notes/social/relation/economic/return.md) | The realised counterpart: what the rate promised versus what was earned |
 | [Investment](/view.html?p=notes/social/collective/governance/domain/finance/investment.md) | Where the rate becomes an instrument rather than a price |
 

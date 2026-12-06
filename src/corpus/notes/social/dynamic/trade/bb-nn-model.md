@@ -12,7 +12,7 @@ qa:
 
 > Competitiveness is the vertical axis, written **e/w**: the nominal exchange rate `e` (local currency per unit of foreign currency) divided by the nominal wage `w`. A country whose workers cost more dollars is less competitive, so `e/w` is the inverse of the dollar wage, and a rise in it is a real depreciation.
 
-The model takes the real exchange rate as the price that clears two markets at the same time. The nominal exchange rate is the price of one currency in another; the real exchange rate is a relative price — the cost of labour here against the cost of labour abroad — and it is the relative price, not the nominal one, that decides where production locates. Capital is assumed to be internationally mobile and to earn the same risk-adjusted return everywhere, so the adjustment falls on the one factor that does not move: labour. What remains to be priced is the wage in foreign currency, and `e/w` is its inverse.
+The model takes the real exchange rate as the price that clears two markets at the same time. The nominal exchange rate is the price of one currency in another; the real exchange rate is [a relative price](/view.html?p=notes/social/coordinator/price/relative-price.md) — the cost of labour here against the cost of labour abroad — and it is the relative price, not the nominal one, that decides where production locates. Capital is assumed to be internationally mobile and to earn the same risk-adjusted return everywhere, so the adjustment falls on the one factor that does not move: labour. What remains to be priced is the wage in foreign currency, and `e/w` is its inverse.
 
 ## What the model determines
 
@@ -120,7 +120,7 @@ The same geometry carries a second sustainability constraint. The **environmenta
 - [National Competitiveness](/view.html?p=notes/social/collective/governance/domain/competition/national-competitiveness.md) — the capacity reading of the vertical axis.
 - [International Monetary System (IMS)](/view.html?p=notes/social/coordinator/money/international.md) — the reserve and adjustment setting.
 - [Economic Growth](/view.html?p=notes/social/dynamic/phenomena/economic-growth.md) — the productivity shift behind a sustainable appreciation.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the unsustainable route to appreciation.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the unsustainable route to appreciation.
 - [International Economy](/view.html?p=notes/miscellanea/discipline/economy/international.md) — the discipline shelf.
 - [Macro Economic](/view.html?p=notes/miscellanea/discipline/economy/macroeconomia.md) — the model list this note belongs to.
 

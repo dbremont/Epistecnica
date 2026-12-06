@@ -605,6 +605,30 @@
    "to": "technica/autoregia/personal/",
    "label": "Personal",
    "kind": "related"
+  },
+  {
+   "from": "social/coordinator/",
+   "to": "social/coordinator/price/",
+   "label": "Price",
+   "kind": "hierarchy"
+  },
+  {
+   "from": "social/dynamic/phenomena/",
+   "to": "social/coordinator/price/phenomena/",
+   "label": "Price phenomena",
+   "kind": "related"
+  },
+  {
+   "from": "social/observation/state/",
+   "to": "social/coordinator/price/phenomena/",
+   "label": "Price phenomena",
+   "kind": "related"
+  },
+  {
+   "from": "social/observation/indicator/",
+   "to": "social/coordinator/price/indicator/",
+   "label": "Price indicators",
+   "kind": "related"
   }
  ]
 }

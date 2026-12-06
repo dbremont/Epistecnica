@@ -122,9 +122,9 @@ The common errors are comparing a consumption share across countries with differ
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the volatile component that consumption stabilises against.
 - [Economic Growth](/view.html?p=notes/social/dynamic/phenomena/economic-growth.md) — the long-run rise in consumption per person.
 - [Economic Cycle](/view.html?p=notes/social/dynamic/phenomena/cycle.md) — the fluctuation that consumption smooths.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level that separates nominal from real consumption.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level that separates nominal from real consumption.
 - [Consumer Confidence](/view.html?p=notes/social/observation/indicator/consumer-confidence.md) and [Consumer Confidence Index](/view.html?p=notes/social/observation/indicator/consumer-confidence-index.md) — the expectations reading.
-- [Consumer Price Index](/view.html?p=notes/social/observation/indicator/consumer-price-index.md) — the basket that deflates consumption.
+- [Consumer Price Index](/view.html?p=notes/social/coordinator/price/indicator/consumer-price-index.md) — the basket that deflates consumption.
 - [Production Resource](/view.html?p=notes/social/dynamic/production/production-resource.md) — the demand that utilization depends on.
 
 ## References

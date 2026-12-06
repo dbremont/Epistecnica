@@ -173,7 +173,7 @@ Several fundamental principles and policy tools characterize the Keynesian frame
 - [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — the flow that finances investment, and the saving–investment identity.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — capital formation, the accelerator and the cost of capital.
 - [Economic Cycle](/view.html?p=notes/social/dynamic/phenomena/cycle.md) — the fluctuation around the growth path.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level and the competing inflation models.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level and the competing inflation models.
 - [Productivity](/view.html?p=notes/social/observation/state/productivity.md) — output per unit of input, the source of sustained growth.
 
 ## References

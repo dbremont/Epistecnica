@@ -127,8 +127,8 @@ The honest formulation is not "GDP is bad" but "GDP measures the market value of
 - [Economic Cycle](/view.html?p=notes/social/dynamic/phenomena/cycle.md) — the fluctuation of output around its trend.
 - [Productivity](/view.html?p=notes/social/observation/state/productivity.md) — output per unit of input.
 - [Production Resource](/view.html?p=notes/social/dynamic/production/production-resource.md) — utilization, potential output and the output gap.
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the price level and the nominal-real distinction.
-- [Consumer Price Index (CPI)](/view.html?p=notes/social/observation/indicator/consumer-price-index.md) — the other price index, and why it differs from the deflator.
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price level and the nominal-real distinction.
+- [Consumer Price Index (CPI)](/view.html?p=notes/social/coordinator/price/indicator/consumer-price-index.md) — the other price index, and why it differs from the deflator.
 - [Trade as % of GDP](/view.html?p=notes/social/observation/indicator/trade-as-percent-of-gdp.md) — openness, with GDP as the denominator.
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the stock, as against the flow.
 - [Macroeconomia](/view.html?p=notes/miscellanea/discipline/economy/macroeconomia.md) — the discipline that takes GDP as its central aggregate.

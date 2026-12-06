@@ -34,5 +34,5 @@ tags: [note, social, observation, indicator, economic, cpi]
 - [United States Consumer Price Index](https://en.wikipedia.org/wiki/United_States_Consumer_Price_Index)
 - [U.S. Bureau of Labor Statistics — CPI](https://www.bls.gov/cpi/)
 - [OECD — Inflation (CPI)](https://www.oecd.org/en/data/indicators/inflation-cpi.html)
-- [Inflation](/view.html?p=notes/social/dynamic/phenomena/inflation.md) — the phenomenon the index measures
+- [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the phenomenon the index measures
 - [Terms of Trade](/view.html?p=notes/social/dynamic/trade/terms-of-trade.md) — the relative-price measure on the trade side

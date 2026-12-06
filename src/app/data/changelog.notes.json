@@ -100337,6 +100337,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Repair the stale price-asset link to the price note."
    }
   ]
  },
@@ -100566,6 +100571,11 @@
     "summary": "Retarget the Money links to the coordinator root.",
     "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
     "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Repair the stale price-asset link and add Relative Price to the relation table."
    }
   ]
  },
@@ -101690,6 +101700,11 @@
     "summary": "Link permanent and expected income to Economic Expectation and add it to the consumption corpus list.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -101779,6 +101794,11 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -101807,6 +101827,11 @@
     "summary": "Complete the unfinished stub: the reproduction-failure definition, the sources and forms of crisis, and the link to economy self-sustainability.",
     "commit": "906fa5d658104674cfc602d1a61ebd570cf97021",
     "before": "ccee960b50ce0c2825a0deb587addd6efbe55791"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -101852,6 +101877,11 @@
     "summary": "Point the History of Economic Thinking link at the merged Economic Research note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -102636,6 +102666,11 @@
     "summary": "Link Expectation Anchoring to Economic Expectation and add the reference.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the Balassa–Samuelson relative-price row to the Relative Price note."
    }
   ]
  },
@@ -107260,6 +107295,11 @@
     "summary": "Add an Output section with GDP, list National Output as the concept the measure belongs to, and drop the dangling Trade Tags pointer.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -164382,6 +164422,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Fill the Raúl Prebisch note: the career, centre–periphery and the terms-of-trade thesis, the import-substitution programme and its revision, the critique, and the corpus links."
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -166292,6 +166337,11 @@
     "summary": "Add the BB–NN model to the Model list.",
     "commit": "ba1f3cde0fd824c7799f10cbb591109ff49f4f88",
     "before": "a1d38640d585beef2f68630f3d12419aa66f59ab"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -167278,6 +167328,11 @@
     "summary": "Link the Phillips curve and animal spirits to Economic Expectation; add it to See also.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link relative prices in the resource allocation section; retarget the moved inflation link."
    }
   ]
  },
@@ -167825,6 +167880,11 @@
     "kind": "update",
     "summary": "Trim the measure detail (the gross/net/domestic/national table, the boundary and the SNA measurement list) into the new GDP indicator note; keep the flow concept, the identity, potential output and the output gap, and replace the uses section with a concept-level why-it-matters.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -167894,6 +167954,11 @@
     "kind": "create",
     "summary": "New indicator-shelf note on GDP as a measure of national output: the three equivalent constructions, the GDP/GNI/NDP/NNI family, nominal versus real and the deflator, the production boundary and imputations, SNA construction and revisions, and the uses and welfare critique.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -167905,6 +167970,11 @@
     "kind": "create",
     "summary": "New synontic note on economic expectation: the economic intentional object; the distinction from social expectation; types; adaptive, rational, bounded, behavioural, heterogeneous and higher-order formation; survey and market measurement; transmission through consumption, saving, investment, pricing, asset prices and policy; reflexivity and limits.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -167950,6 +168020,11 @@
     "kind": "create",
     "summary": "New note: the BB–NN model of internal and external balance — the equilibrium real exchange rate at the crossing of the labour-market (NN) and balance-of-payments (BB) loci, the four-region diagnosis and the policy assignment, automatic adjustment, the shocks that move the curves, the social-peace and environmental lines, the Salter–Swan ancestry, the country applications and the model's limits.",
     "commit": "ba1f3cde0fd824c7799f10cbb591109ff49f4f88"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the real exchange rate as a relative price; retarget the moved inflation link."
    }
   ]
  },
@@ -171712,6 +171787,11 @@
     "kind": "create",
     "summary": "Add the Georg Friedrich Knapp persona: the state theory of money, chartalism, the historical school and the reception of the legal theory of money.",
     "commit": "674b3354412b952cdf4cf39fd0c95d64c810b12b"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -180702,6 +180782,11 @@
     "kind": "docs",
     "summary": "Add the Ralph George Hawtrey persona note: the Treasury career, the cash-balance and income approach, the bank-rate theory of the cycle, the gold-standard explanation of the Depression, and the Treasury view against the multiplier he had stated himself.",
     "commit": "536774d762120ef195133df4540c1bcd3102441f"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
    }
   ]
  },
@@ -183459,6 +183544,76 @@
     "kind": "move",
     "summary": "Rename the note from Status to Social Status, with its decomposition root and kind rows renamed to match; its history stays at the old path.",
     "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d"
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/relative-price.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the Relative Price note: the ratio between goods, numéraire dependence, the price-level distinction, distortion benchmarks, measurement and coordination."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/phenomena/inflation.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "move",
+    "summary": "Move from social/dynamic/phenomena/inflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/phenomena/deflation.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "move",
+    "summary": "Move from social/dynamic/phenomena/deflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/phenomena/hyperinflation.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "move",
+    "summary": "Move from social/observation/state/hyperinflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/indicator/consumer-price-index.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "move",
+    "summary": "Move from social/observation/indicator/consumer-price-index.md into the price shelf; retarget links to the price phenomena and indicator notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/price.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link Relative Price from the price kinds and add the price phenomena and indicator index."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/price/phenomena/distortion.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link Relative Price from the distortion benchmark discussion."
    }
   ]
  }

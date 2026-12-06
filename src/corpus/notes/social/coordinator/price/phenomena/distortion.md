@@ -82,3 +82,5 @@ Price ≠ opportunity cost
 | Distortion     | Price distortion         |                             |
 | Distortion     | Relative price inversion | Wrong sectoral ordering of returns                  |
 | Distortion     | Administered mispricing  | Non-market signal injection                         |
+
+The benchmark needed to call a price distorted is the subject of [Relative Price](/view.html?p=notes/social/coordinator/price/relative-price.md). A relative-price inversion is a wrong ordering of ratios, not a wrong price level; the correction depends on which ratio is being compared and against what.
