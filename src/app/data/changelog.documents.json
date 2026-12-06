@@ -37474,6 +37474,11 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "add project page, Plato's Key and CKA references"
    }
   ]
  },
@@ -37980,6 +37985,16 @@
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   }
+  ]
+ },
+ {
+  "file_path": "papers/kornblith-2019-similarity-neural-network-representations-revisited.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "add Kornblith et al. (2019) similarity of neural network representations paper"
    }
   ]
  },
