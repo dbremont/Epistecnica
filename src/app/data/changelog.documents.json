@@ -41456,5 +41456,25 @@
     "commit": "61354619871213821815f0750c58f29a8822f68b"
    }
   ]
+ },
+ {
+  "file_path": "papers/choi-levchenko-2021-long-term-effects-industrial-policy.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "create",
+    "summary": "Add the Choi and Levchenko (2021) NBER paper on South Korea's Heavy and Chemical Industry Drive: firm-level subsidies, thirty-year persistence, learning-by-doing and financial frictions, and the long-run welfare result."
+   }
+  ]
+ },
+ {
+  "file_path": "articles/zheng-2026-sustainable-cement-liquid-phase-pathway.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "create",
+    "summary": "Add the Zheng et al. (2026) Nature paper on liquid-phase plasma cement: microwave carbon-plasma clinkering, seconds-scale processing, waste-concrete feedstock and the techno-economic caveats."
+   }
+  ]
  }
 ]
