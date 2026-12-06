@@ -2497,10 +2497,16 @@
         "koreaexport",
         "develstrategies"
       ],
-      "source": {
-        "label": "World Bank: Development Strategies in Semi-Industrial Economies",
-        "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
-      }
+      "sources": [
+        {
+          "label": "World Bank: Development Strategies in Semi-Industrial Economies",
+          "url": "https://documents1.worldbank.org/curated/en/917731468766812681/pdf/multi0page.pdf"
+        },
+        {
+          "label": "NBER profile: Larry E. Westphal",
+          "url": "https://www.nber.org/people/larry_westphal?page=1&perPage=50"
+        }
+      ]
     },
     {
       "id": "k-y-yin",

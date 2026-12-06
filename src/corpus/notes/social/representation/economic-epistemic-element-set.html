@@ -1536,6 +1536,7 @@ function openInspector(n) {
 
 function openPersonProfile(p) {
   var works = (p.works || []).map(function (id) { return byId[id]; }).filter(Boolean);
+  var sources = p.sources || (p.source ? [p.source] : []);
   var back = state.selected && byId[state.selected] ? '<button type="button" class="dbtn" data-act="back">← Back to idea</button>' : '';
   detail.innerHTML =
     '<div class="detail-head">' +
@@ -1549,7 +1550,9 @@ function openPersonProfile(p) {
     '<div class="detail-section"><div class="rel-lbl">Works in this atlas</div><div class="rel-chips">' +
       works.map(function (n) { return '<button type="button" class="rel-chip" data-go="' + esc(n.id) + '">' + esc(n.name) + '</button>'; }).join('') +
     '</div></div>' +
-    (p.source ? '<div class="detail-section"><div class="rel-lbl">Source</div><p class="detail-source"><a href="' + esc(p.source.url) + '" target="_blank" rel="noopener">' + esc(p.source.label) + ' ↗</a></p></div>' : '');
+    (sources.length ? '<div class="detail-section"><div class="rel-lbl">Sources</div>' + sources.map(function (s) {
+      return '<p class="detail-source"><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + ' ↗</a></p>';
+    }).join('') + '</div>' : '');
   detail.hidden = false;
   inspector.hidden = false;
   insBody.scrollTop = 0;
