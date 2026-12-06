@@ -17,6 +17,15 @@ Topics:
 - Research Techniques,
 - …
 
+## Notes
+
+- [Biosensing](/view.html?p=notes/technica/general/biotecnica/biosensing.md) — biological signal to measurement.
+- [Polymerase Chain Reaction](/view.html?p=notes/technica/general/biotecnica/polymerase-chain-reaction.md) — the amplification technique behind construction and testing.
+- [Plant Genetic Engineering](/view.html?p=notes/technica/general/biotecnica/genetic/plant-genetic-engineering.md) — the plant route through the genetic-engineering stack.
+- [Synthetic Biology](/view.html?p=notes/technica/general/biotecnica/synthetic-biology/readme.md) — the engineering sub-shelf.
+  - [Synthetic Biology Technical Domain](/view.html?p=notes/technica/general/biotecnica/synthetic-biology/synthetic-biology.md) — design, synthesis, circuits, chassis, governance.
+  - [Synthetic Cell](/view.html?p=notes/technica/general/biotecnica/synthetic-biology/synthetic-cell.md) — top-down, bottom-up and semi-synthetic cells.
+
 ## References
 
 - [Nature](https://www.notion.so/Nature-554701ca10264f4091f1e9e8fd7aec04?pvs=21)

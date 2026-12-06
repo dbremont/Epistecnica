@@ -183659,5 +183659,45 @@
     "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
+ },
+ {
+  "file_path": "technica/general/biotecnica/synthetic-biology/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the synthetic-biology sub-shelf master."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/biotecnica/synthetic-biology/synthetic-biology.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the Synthetic Biology Technical Domain note: design-build-test-learn, parts and circuits, chassis and genome engineering, synthetic cells, metrology, biosafety and governance."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/biotecnica/synthetic-biology/synthetic-cell.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the Synthetic Cell note: top-down, bottom-up and semi-synthetic routes, minimal genomes, protocells, containment and open questions."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/biotecnica/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the biotecnica notes and the new synthetic-biology sub-shelf."
+   }
+  ]
  }
 ]
