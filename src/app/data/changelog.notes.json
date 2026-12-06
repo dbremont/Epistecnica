@@ -107814,6 +107814,11 @@
     "summary": "Re-point the Status link to the renamed Social Status note.",
     "commit": "53f26c29ef8adf4dd0ffc15fba2cc1bcb433301d",
     "before": "3deb61f6e6cfe8e0a5797778bc0a294726ebac2c"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Add the economic epistemic atlas to the representation row."
    }
   ]
  },
