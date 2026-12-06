@@ -100341,7 +100341,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Repair the stale price-asset link to the price note."
+    "summary": "Repair the stale price-asset link to the price note.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -100575,7 +100577,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Repair the stale price-asset link and add Relative Price to the relation table."
+    "summary": "Repair the stale price-asset link and add Relative Price to the relation table.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -101704,7 +101708,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -101798,7 +101804,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -101831,7 +101839,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -101881,7 +101891,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -102670,7 +102682,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the Balassa–Samuelson relative-price row to the Relative Price note."
+    "summary": "Link the Balassa–Samuelson relative-price row to the Relative Price note.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -107299,7 +107313,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -164426,7 +164442,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -166341,7 +166359,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -167332,7 +167352,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link relative prices in the resource allocation section; retarget the moved inflation link."
+    "summary": "Link relative prices in the resource allocation section; retarget the moved inflation link.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -167884,7 +167906,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -167958,7 +167982,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -167974,7 +168000,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -168024,7 +168052,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the real exchange rate as a relative price; retarget the moved inflation link."
+    "summary": "Link the real exchange rate as a relative price; retarget the moved inflation link.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -171791,7 +171821,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -180786,7 +180818,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/."
+    "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -183553,7 +183587,8 @@
    {
     "date": "2026-12-06",
     "kind": "feat",
-    "summary": "Add the Relative Price note: the ratio between goods, numéraire dependence, the price-level distinction, distortion benchmarks, measurement and coordination."
+    "summary": "Add the Relative Price note: the ratio between goods, numéraire dependence, the price-level distinction, distortion benchmarks, measurement and coordination.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef"
    }
   ]
  },
@@ -183563,7 +183598,8 @@
    {
     "date": "2026-12-06",
     "kind": "move",
-    "summary": "Move from social/dynamic/phenomena/inflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+    "summary": "Move from social/dynamic/phenomena/inflation.md into the price shelf; retarget links to the price phenomena and indicator notes.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef"
    }
   ]
  },
@@ -183573,7 +183609,8 @@
    {
     "date": "2026-12-06",
     "kind": "move",
-    "summary": "Move from social/dynamic/phenomena/deflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+    "summary": "Move from social/dynamic/phenomena/deflation.md into the price shelf; retarget links to the price phenomena and indicator notes.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef"
    }
   ]
  },
@@ -183583,7 +183620,8 @@
    {
     "date": "2026-12-06",
     "kind": "move",
-    "summary": "Move from social/observation/state/hyperinflation.md into the price shelf; retarget links to the price phenomena and indicator notes."
+    "summary": "Move from social/observation/state/hyperinflation.md into the price shelf; retarget links to the price phenomena and indicator notes.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef"
    }
   ]
  },
@@ -183593,7 +183631,8 @@
    {
     "date": "2026-12-06",
     "kind": "move",
-    "summary": "Move from social/observation/indicator/consumer-price-index.md into the price shelf; retarget links to the price phenomena and indicator notes."
+    "summary": "Move from social/observation/indicator/consumer-price-index.md into the price shelf; retarget links to the price phenomena and indicator notes.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef"
    }
   ]
  },
@@ -183603,7 +183642,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link Relative Price from the price kinds and add the price phenomena and indicator index."
+    "summary": "Link Relative Price from the price kinds and add the price phenomena and indicator index.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  },
@@ -183613,7 +183654,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link Relative Price from the distortion benchmark discussion."
+    "summary": "Link Relative Price from the distortion benchmark discussion.",
+    "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
+    "before": "c979570b5c317acef26499549071ed9972694280"
    }
   ]
  }
