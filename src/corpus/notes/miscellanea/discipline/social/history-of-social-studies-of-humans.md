@@ -103,8 +103,12 @@ The table is useful because it names a real division of labour, but it hides the
 - Weber, M. (1904–1905). *Die protestantische Ethik und der Geist des Kapitalismus*.
 - Boas, F. (1911). *The Mind of Primitive Man*.
 - Malinowski, B. (1922). *Argonauts of the Western Pacific*.
+- Benedict, R. (1934). *Patterns of culture*. Houghton Mifflin.
+- Linton, R. (1936). *The study of man: An introduction*. Appleton-Century. https://archive.org/details/studyofman031904mbp
+- Parsons, T. (1937). *The structure of social action*. McGraw-Hill.
 - Kroeber, A. L. (1948). *Anthropology: Race, Language, Culture, Psychology, Prehistory*.
 - Lévi-Strauss, C. (1958). *Anthropologie structurale*.
+- Mills, C. W. (1959). *The sociological imagination*. Oxford University Press.
 - Foucault, M. (1966). *Les mots et les choses*.
 - Stocking, G. W. (1968). *Race, Culture, and Evolution: Essays in the History of Anthropology*.
 - Trigger, B. G. (1989). *A History of Archaeological Thought*.

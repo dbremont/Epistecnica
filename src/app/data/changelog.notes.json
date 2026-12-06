@@ -182650,6 +182650,11 @@
     "kind": "feat",
     "summary": "Add the history of the social studies of humans: the comparative table, the nineteenth-century division and the reflexive turn.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Add APA references for Linton's The Study of Man and allied key works in anthropology and sociology."
    }
   ]
  },
