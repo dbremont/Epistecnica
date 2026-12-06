@@ -568,12 +568,12 @@ the store.
     element. Prefer a dedicated note; when the type has no file of its own,
     point to the note whose section defines it. The path must resolve inside
     `src/corpus/notes/`.
-- **Concrete elements live in the `elements` catalogue, not as tree nodes.**
-  The tree is the type backbone; `atlas.json → elements` carries the concrete
-  social elements under a `parent` type. Every element entry has `id`, `name`,
-  `family`, `parent`, `def`, `factors` and `note`. Names are **singular**.
-  Elements are searchable, selectable with `?element=<id>`, and included in the
-  random control; do not add them as dendrogram leaves or as a second view.
+- **Concrete elements are nodes in the same tree.** The tree carries both the
+  type groupings and the concrete social elements; every `nodes` entry has
+  `id`, `name`, `type`, `parent`, `def`, `ex`, `factors` and `note`. Names are
+  **singular**. `social-form` is the open grouping for elements that do not yet
+  sit under a specific type. Old `?element=<id>` links alias to `?node=<id>`.
+  Do not add a second catalogue or a parallel view.
 - **Factorization is a prime reading, not a claim of unique decomposition.**
   The generators are a closed vocabulary declared in `atlas.json → generators`
   (`actor`, `intention`, `action`, `relation`, `role`, `norm`, `recognition`,

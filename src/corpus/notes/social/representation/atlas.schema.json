@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://naturgnosis.org/schemas/atlas.schema.json",
   "title": "Atlas of Social Reality",
-  "description": "The Social Element type tree from Philosophia Socialium et Operis, with each node factored into prime social generators and linked to the corpus note that defines it, plus a catalogue of concrete social elements under their type parents.",
+  "description": "The Social Element tree from Philosophia Socialium et Operis, with each node factored into prime social generators and linked to the corpus note that defines it. Concrete social elements are nodes under their type parents.",
   "$comment": "Data objects in atlas.json must keep their object key order identical to this schema's property order.",
   "type": "object",
   "properties": {
@@ -26,20 +26,13 @@
       "items": {
         "$ref": "#/$defs/node"
       }
-    },
-    "elements": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/element"
-      }
     }
   },
   "required": [
     "meta",
     "generators",
     "categories",
-    "nodes",
-    "elements"
+    "nodes"
   ],
   "additionalProperties": false,
   "$defs": {
@@ -51,7 +44,7 @@
         },
         "version": {
           "type": "integer",
-          "minimum": 3
+          "minimum": 4
         }
       },
       "required": [
@@ -169,65 +162,6 @@
         "parent",
         "def",
         "ex",
-        "factors",
-        "note"
-      ],
-      "additionalProperties": false
-    },
-    "element": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "pattern": "^[a-z][a-z0-9-]*$"
-        },
-        "name": {
-          "type": "string"
-        },
-        "family": {
-          "type": "string",
-          "enum": [
-            "kinship",
-            "kinship-role",
-            "household",
-            "descent-group",
-            "association",
-            "rule",
-            "ritual",
-            "record",
-            "settlement-element",
-            "resource-element",
-            "exchange",
-            "status-element",
-            "social-role",
-            "unclassified"
-          ]
-        },
-        "parent": {
-          "type": "string"
-        },
-        "def": {
-          "type": "string"
-        },
-        "factors": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "type": "string",
-            "pattern": "^[a-z][a-z0-9-]*$"
-          }
-        },
-        "note": {
-          "type": "string",
-          "pattern": "\\.md$"
-        }
-      },
-      "required": [
-        "id",
-        "name",
-        "family",
-        "parent",
-        "def",
         "factors",
         "note"
       ],

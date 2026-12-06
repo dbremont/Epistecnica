@@ -190,7 +190,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 </div>
 
 <main class="atlas-canvas">
-  <div class="stage-label">Type tree · <span id="stageCount"></span></div>
+  <div class="stage-label">Element tree · <span id="stageCount"></span></div>
   <section id="stage"></section>
   <aside id="inspector"></aside>
 </main>
@@ -213,16 +213,9 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 "use strict";
 
 /* ================= state + derived data ================= */
-var CATS = {}, GENERATORS = {}, GEN_ORDER = [], byId = {}, NODES = [], ELEMENTS = [], elemById = {}, SURFACE = '#0b0e14';
+var CATS = {}, GENERATORS = {}, GEN_ORDER = [], byId = {}, NODES = [], SURFACE = '#0b0e14';
 var depthOf = {}, SUBTREE = {};
-var SELECTED = null, SELECTED_ELEMENT = null, FINDER = null;
-var FAMILY_LABEL = {
-  'kinship':'Kinship', 'kinship-role':'Kinship Role', 'household':'Household',
-  'descent-group':'Descent Group', 'association':'Association', 'rule':'Rule',
-  'ritual':'Ritual', 'record':'Record', 'settlement-element':'Place',
-  'resource-element':'Resource', 'exchange':'Exchange', 'status-element':'Status',
-  'social-role':'Role', 'unclassified':'Social Form'
-};
+var SELECTED = null, FINDER = null;
 
 var stage = document.getElementById('stage'),
     vc = document.getElementById('viewControls'), inspector = document.getElementById('inspector'),
@@ -231,7 +224,6 @@ var stage = document.getElementById('stage'),
 function childrenOf(id) { return NODES.filter(function (n) { return n.parent === id; }); }
 function buildDerived() {
   byId = Object.fromEntries(NODES.map(function (n) { return [n.id, n]; }));
-  elemById = Object.fromEntries(ELEMENTS.map(function (e) { return [e.id, e]; }));
   depthOf = {};
   var get = function (id) {
     if (depthOf[id] != null) return depthOf[id];
@@ -299,41 +291,24 @@ function renderInspector(id) {
     (n.note ? '<a class="inote" href="/view.html?p=notes/' + n.note + '">Reference note ↗<span>' + n.note + '</span></a>' : '') +
     '<p class="ipath">' + chainOf(id).map(function (i) { return byId[i].name; }).join('  ›  ') + '</p>' +
     '<div class="irels"><h4>Subtypes · ' + kids.length + '</h4>' +
-      (kids.length ? kids.map(function (k) {
+      (kids.length ? kids.slice(0, 80).map(function (k) {
         return '<button class="relrow" data-go="' + k.id + '"><span class="rdot" style="background:' + CATS[k.type].color + '"></span><span class="rn">' + k.name + '</span></button>';
-      }).join('') : '<p class="inone">Terminal type — no subtypes.</p>') +
+      }).join('') + (kids.length > 80 ? '<p class="inone">+ ' + (kids.length - 80) + ' more — expand the node or use Find.</p>' : '') : '<p class="inone">Terminal type — no subtypes.</p>') +
     '</div>';
 }
-function renderElement(id) {
-  var e = elemById[id];
-  if (!e) return;
-  var p = byId[e.parent] || { name: 'Social Element', type: 'root' };
-  inspector.innerHTML =
-    '<div class="icat"><span class="idot" style="background:' + catColor(p.type) + '"></span>Element · ' + (FAMILY_LABEL[e.family] || e.family) + '</div>' +
-    '<div class="iname">' + e.name + '</div>' +
-    '<p class="idef">' + e.def + '</p>' +
-    '<div class="ifact"><h4>Factorization</h4><div class="fexpr">' + factorChips(e) + '</div><p class="fnote">prime generators</p></div>' +
-    '<a class="inote" href="/view.html?p=notes/' + e.note + '">Reference note ↗<span>' + e.note + '</span></a>' +
-    '<p class="ipath">' + e.name + '  ›  ' + p.name + '</p>' +
-    '<div class="irels"><h4>Type parent</h4>' +
-      '<button class="relrow" data-go="' + p.id + '"><span class="rdot" style="background:' + catColor(p.type) + '"></span><span class="rn">' + p.name + '</span></button>' +
-    '</div>';
-}
-
 function renderInspectorDefault() {
   var counts = {}; NODES.forEach(function (n) { counts[n.type] = (counts[n.type] || 0) + 1; });
   inspector.innerHTML =
     '<div class="icat"><span class="idot" style="background:#C4B998"></span>Overview</div>' +
     '<div class="iname">One ontology,<br>two instruments</div>' +
-    '<p class="idef">Everything social is a <b>Social Element</b>. The tree below expands that abstract root through the Social Order into the types agents use to coordinate, constrain and constitute one another. The catalogue holds the concrete elements; use <b>Find</b> to search both, or <b>Random</b> to land anywhere.</p>' +
+    '<p class="idef">Everything social is a <b>Social Element</b>. The tree below expands that abstract root through the Social Order into the types and concrete elements agents use to coordinate, constrain and constitute one another. Use <b>Find</b> to search, or <b>Random</b> to land anywhere.</p>' +
     '<div class="iformula">Units → Relations → Coordination.<span>the most abstract formulation of association</span></div>' +
-    '<div class="irels"><h4>The catalogue</h4>' +
+    '<div class="irels"><h4>The tree</h4>' +
       Object.keys(CATS).filter(function (k) { return k !== 'root'; }).map(function (k) {
         var c = CATS[k];
         return '<div class="crow"><span class="idot" style="background:' + c.color + '"></span><span>' + c.plural + '</span><span class="cn">' + (counts[k] || 0) + '</span></div>';
       }).join('') +
-      '<div class="crow total"><span>types</span><span class="cn">' + NODES.length + '</span></div>' +
-      '<div class="crow total"><span>catalogued elements</span><span class="cn">' + ELEMENTS.length + '</span></div></div>' +
+      '<div class="crow total"><span>nodes</span><span class="cn">' + NODES.length + '</span></div></div>' +
     '<div class="irels"><h4>Prime generators</h4>' +
       GEN_ORDER.map(function (gid) {
         var used = NODES.filter(function (n) { return (n.factors || []).indexOf(gid) >= 0; }).length;
@@ -348,50 +323,31 @@ inspector.addEventListener('click', function (e) {
   if (f && FINDER) FINDER.open((GENERATORS[f.dataset.gen] || {}).label || f.dataset.gen);
 });
 
-function setAtlasURL(nodeId, elementId) {
+function setAtlasURL(id) {
   try {
     var u = new URL(location.href);
-    if (nodeId) u.searchParams.set('node', nodeId); else u.searchParams.delete('node');
-    if (elementId) u.searchParams.set('element', elementId); else u.searchParams.delete('element');
+    if (id) u.searchParams.set('node', id); else u.searchParams.delete('node');
+    u.searchParams.delete('element');
     history.replaceState(null, '', u);
   } catch (e) { /* file:// and old browsers */ }
 }
 function selectNode(id, opts) {
   opts = opts || {};
   if (!byId[id]) return;
-  SELECTED = id; SELECTED_ELEMENT = null; renderInspector(id);
+  SELECTED = id; renderInspector(id);
   if (!opts.fromView) VTree.select(id);
-  setAtlasURL(id, null);
-}
-function selectElement(id) {
-  var e = elemById[id];
-  if (!e) return;
-  SELECTED = null; SELECTED_ELEMENT = id; renderElement(id);
-  if (byId[e.parent]) VTree.select(e.parent);
-  setAtlasURL(null, id);
+  setAtlasURL(id);
 }
 function clearSelection() {
-  SELECTED = null; SELECTED_ELEMENT = null; renderInspectorDefault();
+  SELECTED = null; renderInspectorDefault();
   VTree.clear();
-  setAtlasURL(null, null);
+  setAtlasURL(null);
 }
 
 /* ================= local finder + random node ================= */
 function focusNode(id) {
   if (!byId[id]) return;
   selectNode(id);
-}
-function focusResult(item) {
-  if (!item) return;
-  if (item.kind === 'element') selectElement(item.id);
-  else focusNode(item.id);
-}
-function searchPool() {
-  return NODES.filter(function (n) { return n.type !== 'root'; }).map(function (n) {
-    return { kind: 'node', id: n.id, name: n.name, label: CATS[n.type].label, obj: n };
-  }).concat(ELEMENTS.map(function (e) {
-    return { kind: 'element', id: e.id, name: e.name, label: 'Element · ' + (FAMILY_LABEL[e.family] || e.family), obj: e };
-  }));
 }
 function searchScore(item, q) {
   var name = item.name.toLowerCase();
@@ -402,14 +358,15 @@ function searchScore(item, q) {
 }
 function atlasMatches(q) {
   q = (q || '').trim().toLowerCase();
-  var pool = searchPool();
+  var pool = NODES.filter(function (n) { return n.type !== 'root'; }).map(function (n) {
+    return { id: n.id, name: n.name, label: CATS[n.type].label, obj: n };
+  });
   if (!q) return pool;
   var terms = q.split(/\s+/);
   return pool.filter(function (item) {
     var o = item.obj;
     var hay = [item.name, item.id, o.def, o.note || '', (o.ex || []).join(' '),
-      factorCounts(o).map(function (f) { return f.label; }).join(' '),
-      item.kind === 'element' ? (FAMILY_LABEL[o.family] || o.family) : ''].join(' ').toLowerCase();
+      factorCounts(o).map(function (f) { return f.label; }).join(' ')].join(' ').toLowerCase();
     return terms.every(function (t) { return hay.indexOf(t) >= 0; });
   }).sort(function (a, b) { return searchScore(b, q) - searchScore(a, q); });
 }
@@ -439,14 +396,14 @@ function wireAtlasTools() {
     idx = rows.length ? 0 : -1;
     drop.innerHTML = (matched.length ? '<div class="afind-count">' + matched.length + ' match' + (matched.length === 1 ? '' : 'es') + '</div>' : '') +
       (rows.length ? rows.map(function (item, i) {
-        return '<button type="button" class="afind-row' + (i === idx ? ' on' : '') + '" data-kind="' + item.kind + '" data-id="' + item.id + '">' +
+        return '<button type="button" class="afind-row' + (i === idx ? ' on' : '') + '" data-id="' + item.id + '">' +
           '<span class="afn">' + hl(item.name, q) + '</span><span class="afm">' + item.label + '</span></button>';
       }).join('') : '<div class="afind-none">No matching element.</div>');
     drop.hidden = false;
   }
   function choose(i) {
     if (i < 0 || i >= rows.length) return;
-    focusResult(rows[i]);
+    focusNode(rows[i].id);
     drop.hidden = true;
   }
   function open(on) {
@@ -469,7 +426,7 @@ function wireAtlasTools() {
   };
   drop.onclick = function (e) {
     var b = e.target.closest('.afind-row');
-    if (b) focusResult({ kind: b.dataset.kind, id: b.dataset.id });
+    if (b) focusNode(b.dataset.id);
   };
   document.addEventListener('click', function (e) {
     if (!wrap.contains(e.target) && !btn.contains(e.target)) drop.hidden = true;
@@ -477,11 +434,8 @@ function wireAtlasTools() {
   document.getElementById('atlasRandom').onclick = function () {
     var pool = input.value.trim() ? atlasMatches(input.value) : atlasMatches('');
     if (!pool.length) pool = atlasMatches('');
-    if (pool.length > 1) pool = pool.filter(function (item) {
-      return !(item.kind === 'node' && item.id === SELECTED) &&
-             !(item.kind === 'element' && item.id === SELECTED_ELEMENT);
-    });
-    focusResult(pool[Math.floor(Math.random() * pool.length)]);
+    if (pool.length > 1) pool = pool.filter(function (item) { return item.id !== SELECTED; });
+    focusNode(pool[Math.floor(Math.random() * pool.length)].id);
   };
   FINDER = {
     open: function (q) {
@@ -502,7 +456,10 @@ var VTree = (function () {
   var svg, gL, gN, root, curW, curH, first = true;
   function ensureState() {
     if (st.expanded) return;
-    st.expanded = new Set(NODES.filter(function (n) { return depthOf[n.id] <= 1 && childrenOf(n.id).length; }).map(function (n) { return n.id; }));
+    st.expanded = new Set(NODES.filter(function (n) {
+      var d = depthOf[n.id], kids = childrenOf(n.id).length;
+      return kids && (d === 0 || (d === 1 && kids <= 40));
+    }).map(function (n) { return n.id; }));
   }
   function applyState(d) {
     var kids = d.children || d._children; if (!kids) return;
@@ -680,8 +637,7 @@ fetch('atlas.json', { cache: 'no-cache' }).then(function (r) {
   GENERATORS = Object.fromEntries(data.generators.map(function (g) { return [g.id, g]; }));
   GEN_ORDER = data.generators.map(function (g) { return g.id; });
   NODES = data.nodes;
-  ELEMENTS = data.elements || [];
-  document.getElementById('stageCount').textContent = NODES.length + ' types · ' + ELEMENTS.length + ' elements';
+  document.getElementById('stageCount').textContent = NODES.length + ' nodes';
   buildDerived();
   SURFACE = currentSurface();
   wireShell();
@@ -689,10 +645,8 @@ fetch('atlas.json', { cache: 'no-cache' }).then(function (r) {
   renderInspectorDefault();
   showTree();
   var params = new URLSearchParams(location.search);
-  var deepElement = params.get('element');
-  var deepNode = params.get('node');
-  if (deepElement && elemById[deepElement]) selectElement(deepElement);
-  else if (deepNode && byId[deepNode]) focusNode(deepNode);
+  var deep = params.get('node') || params.get('element');
+  if (deep && byId[deep]) focusNode(deep);
 }).catch(function (e) {
   stage.innerHTML = '';
   inspector.innerHTML = '<div class="icat"><span class="idot" style="background:#c9956c"></span>Atlas</div>' +

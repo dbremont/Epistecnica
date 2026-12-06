@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Validate the Atlas of Social Reality store (social/representation/atlas.json).
 
-Checks the social-element type tree and its element catalogue against the
-schema contract: unique ids, resolving parents, exactly one root, no cycles, a
-non-empty prime-generator factorization, a closed generator vocabulary, and a
-reference note that exists in the corpus.
+Checks the social-element tree against the schema contract: unique ids,
+resolving parents, exactly one root, no cycles, a non-empty prime-generator
+factorization, a closed generator vocabulary, and a reference note that exists
+in the corpus.
 
 Part of ``make check``.
 """
@@ -21,12 +21,6 @@ ATLAS = NOTES / "social" / "representation" / "atlas.json"
 NODE_TYPES = {
     "root", "meta", "agent", "cognitive", "normative", "action",
     "relation", "structural", "dynamic", "coordinator",
-}
-
-ELEMENT_FAMILIES = {
-    "kinship", "kinship-role", "household", "descent-group", "association",
-    "rule", "ritual", "record", "settlement-element", "resource-element",
-    "exchange", "status-element", "social-role", "unclassified",
 }
 
 errors: list[str] = []
@@ -54,8 +48,8 @@ def main() -> int:
     meta = data.get("meta") or {}
     if not meta.get("description"):
         errors.append("meta: missing description")
-    if not isinstance(meta.get("version"), int) or meta["version"] < 3:
-        errors.append("meta: version must be an integer >= 3")
+    if not isinstance(meta.get("version"), int) or meta["version"] < 4:
+        errors.append("meta: version must be an integer >= 4")
 
     generators = data.get("generators") or []
     generator_ids: set[str] = set()
@@ -145,49 +139,11 @@ def main() -> int:
     for nid in by_id:
         visit(nid)
 
-    elements = data.get("elements")
-    if not isinstance(elements, list):
-        errors.append("elements: missing or not an array")
-        elements = []
-    element_ids: set[str] = set()
-    for element in elements:
-        eid = element.get("id")
-        if not eid:
-            errors.append("elements: an entry has no id")
-            continue
-        if eid in element_ids:
-            errors.append(f"elements: duplicate id {eid!r}")
-        if eid in by_id:
-            errors.append(f"elements: id {eid!r} collides with a node id")
-        element_ids.add(eid)
-        if not str(element.get("name") or "").strip():
-            errors.append(f"elements: {eid!r} has empty name")
-        if element.get("family") not in ELEMENT_FAMILIES:
-            errors.append(f"elements: {eid!r} has unknown family {element.get('family')!r}")
-        if element.get("parent") not in by_id:
-            errors.append(f"elements: {eid!r} names missing parent {element.get('parent')!r}")
-        if not str(element.get("def") or "").strip():
-            errors.append(f"elements: {eid!r} has empty definition")
-        factors = element.get("factors")
-        if not isinstance(factors, list) or not factors:
-            errors.append(f"elements: {eid!r} has no factors")
-        else:
-            for fid in factors:
-                if fid not in generator_ids:
-                    errors.append(f"elements: {eid!r} cites unknown generator {fid!r}")
-        note = element.get("note")
-        if not note:
-            errors.append(f"elements: {eid!r} has no reference note")
-        elif resolve_note(note) is None:
-            errors.append(f"elements: {eid!r} names missing note {note!r}")
-
     factored = sum(1 for n in nodes if n.get("factors"))
     linked = sum(1 for n in nodes if n.get("note") and resolve_note(n["note"]))
-    elem_linked = sum(1 for e in elements if e.get("note") and resolve_note(e["note"]))
     print(
-        f"[social-atlas] ok: {len(nodes)} nodes, {len(elements)} elements, "
-        f"{len(generators)} prime generators, {factored} factored, "
-        f"{linked} node notes, {elem_linked} element notes"
+        f"[social-atlas] ok: {len(nodes)} nodes, {len(generators)} prime generators, "
+        f"{factored} factored, {linked} linked to corpus notes"
     )
     return finish()
 
