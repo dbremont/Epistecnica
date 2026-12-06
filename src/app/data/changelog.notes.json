@@ -107818,7 +107818,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Add the economic epistemic atlas to the representation row."
+    "summary": "Add the economic epistemic atlas to the representation row.",
+    "commit": "4b87445ae8e873497a9a62419005f64eb4c77614",
+    "before": "e212c065cfcb84f0f03ac0c2bba3984475d28b14"
    }
   ]
  },
