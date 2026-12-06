@@ -23577,6 +23577,11 @@
     "summary": "Add Hayek-objection and savings/consumption questions, plus the JSTOR reference for The Maintenance of Capital.",
     "commit": "0d0739a27d8535f47fddab0871652dd5c6fe5115",
     "before": "89a3d4e5044b34e0894c23bc7472b9a74386f027"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Expand the consumption and multiplier sections: subjective factors, income and wage units, the Kahn multiplier and open questions."
    }
   ]
  },

@@ -226,7 +226,42 @@ Factors that change the propensitity:
 
 ### The Propensity to Consume II: The Subjective Factors
 
+> Consumption,  Income Level, Wage Units.
+
+Subjective Elements That Affects Consumption:
+
+- To build up a reserve against unforeseen contigencies;
+- To provide for an anticipated future relation between the income and the needs of th eindividual or his family different from that which exist in the preent, as, for example, in relation to old age, family education, or the miantenace of dependents.
+- To enjoy interest and appreciation, i.e because a larger real consumption at a later date in preferred to a smaller inmmediate consumption;
+- To enjoy a gradually increasing expenditure, sinse it gratifies a comon instinct to look foward to a gradually improving standard of life rather than the countrary, even tougth the capacity for ejoyment may be diminishing.
+- To enjoy a sense of independece and th e power to do things, though without a clear idea or definite intention of specific action,
+- To secure a mase de manouvre to carry otu a speculative or business projects,
+- To beaqueath a fortune,
+- To sastify pure miserliness, i.e unresonable but insistent inhibitions against acts of expediture as such.
+
+Other Expedinture Capacity is Hold:
+
+- Firms, Goverment, etc.
+
+> How interest rates change the propensity to consume  or expend?
+
+> Should I Even Used the Term Expend?
+
+> Does employment can only growth with investment? What is an investment?
+
 ### The Marginal Propensity to Consume and Multipliers
+
+> Multiplier -> R.F Kahn.  (https://en.wikipedia.org/wiki/Multiplier_(economics)) - The Relation of Home Investment to Unemployment.
+
+> Mariginal Propensity to Consume.
+
+> Effect Propagation, Feedback Loops, etc.
+
+> See the limits of this concepts, or even how to understant it.
+
+> Because in economic network they are many multipliers, take the case of new technique, rises on energy prices, etc.
+
+> ...
 
 ## The Inducement of Investment
 

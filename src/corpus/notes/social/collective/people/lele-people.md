@@ -127,6 +127,59 @@ The note does **not** type the Lele as a `Polity`. There is no Lele state, no si
 
 > Verdict: the concept passes identification for the DRC/Bashilele Lele, intensional adequacy, distinctiveness, leverage, and parsimony. It is weaker in definitional clarity, boundary determinacy, demographic measurement, and temporal stability. The concept earns its place when qualified as a **community of matrilineal clans and autonomous villages**, not as a bounded tribe or a centralized polity. Its characteristic risk is the colonial habit of turning a field of villages and clans into a single “tribe”; the note’s type answer and disambiguation are designed to resist that.
 
+## Social Element Space
+
+| Social Element | Description | Prime Decomposition |
+|---|---|---|
+| Person | Individual human participant in Lele society. | Social Entity |
+| Woman | Person socially classified by sex and associated social positions, rights, and obligations. | Social Entity + Social Classification |
+| Man | Person socially classified by sex and associated social positions, rights, and obligations. | Social Entity + Social Classification |
+| Child | Person occupying a socially recognized age and dependency position. | Social Entity + Social Classification + Social Position |
+| Elder | Person occupying a socially recognized position associated with seniority and authority. | Social Entity + Social Classification + Social Position |
+| Clan Member | Person belonging to a matrilineal clan. | Social Entity + Social Classification + Social Relationship |
+| Founding Clan Member | Member of the founding clan of a village. | Social Entity + Social Classification + Social Position |
+| Attached Clan Member | Member of a clan represented in a village through attachment. | Social Entity + Social Classification + Social Relationship |
+| Kin | Person connected to another through recognized kinship relations. | Social Entity + Social Relationship |
+| Maternal Relative | Person connected through matrilineal descent. | Social Entity + Social Relationship |
+| Spouse | Person occupying a marital position relative to another person. | Social Entity + Social Position + Social Relationship |
+| Wife | Woman occupying a recognized marital position. | Social Entity + Social Classification + Social Position |
+| Husband | Man occupying a recognized marital position. | Social Entity + Social Classification + Social Position |
+| Marriageable Woman | Woman occupying a socially regulated position within the marriage system. | Social Entity + Social Classification + Social Position + Social Rule |
+| Pawn | Person occupying a subordinated position within a pawnship arrangement. | Social Entity + Social Position + Institutional Context |
+| Pawnholder | Person occupying the position of holder of a pawn. | Social Entity + Social Position + Social Relationship |
+| Creditor | Person or collective holding a recognized claim against another. | Social Entity + Social Position + Social Relationship |
+| Debtor | Person or collective bearing an outstanding obligation. | Social Entity + Social Position + Social Relationship |
+| Village Headman | Nominal village head, generally the eldest male of the founding clan. | Social Entity + Social Position + Social Rules |
+| Village Spokesman | Person selected to speak and represent the village and manage collective affairs. | Social Entity + Social Position + Collective Mandate |
+| Ritual Specialist | Person occupying a recognized position in the performance and interpretation of ritual practices. | Social Entity + Social Position + Social Rules |
+| Nyimi | Ritual figure associated with the Tundu clan and possessing prestige over the wider Lele. | Social Entity + Social Position + Collective Recognition |
+| Age-Grade Member | Person occupying a position within the age-set system. | Social Entity + Social Classification + Social Position |
+| Village Wife | Woman occupying a communal position associated with an age-grade, distinct from ordinary marriage. | Social Entity + Social Position + Collective Recognition + Social Rules |
+| Matrilineal Clan | Descent-based collective whose membership is constituted through matrilineal relations. | Collective Social Entity + Social Classification + Kinship Relationships |
+| Founding Clan | Clan whose members established a village and retain founding precedence. | Collective Social Entity + Social Position + Kinship Relationships |
+| Attached Clan | Clan represented in a village without founding precedence. | Collective Social Entity + Social Relationship |
+| Age-Set | Collective of individuals organized through age-grade membership and associated obligations. | Collective Social Entity + Social Classification + Social Rules |
+| Village | Autonomous territorial and corporate collective with its own institutions and collective affairs. | Collective Social Entity + Territorial Relationship + Institutional Configuration |
+| Village Assembly | Institutionalized gathering through which village members deliberate and address collective matters. | Collective Social Entity + Social Positions + Interaction Rules |
+| Household | Domestic and productive social unit constituted through marriage, kinship, and dependency relations. | Collective Social Entity + Kinship Relationships + Social Rules |
+| Lele People | Community constituted through shared identity, language, territory, kinship, and cultural practices. | Collective Social Entity + Collective Identity + Social Relationships |
+| Marriage Alliance | Social connection established between households, clans, or villages through marriage. | Social Relationship + Social Interaction + Social Rules |
+| Kinship | Recognized relationship connecting individuals through descent and family connections. | Social Relationship + Social Classification + Social Rules |
+| Affinal Relationship | Relationship established through marriage between individuals and their respective kin groups. | Social Relationship + Social Rules |
+| Political Authority | Recognized capacity to exercise influence, representation, or decision-making within a social configuration. | Social Position + Social Recognition + Social Rules |
+| Prestige | Socially recognized distinction or standing attributed to an individual or collective. | Social Property + Social Recognition |
+| Village Corporate Personality | Recognized capacity of a village to act as a collective legal and social entity. | Collective Social Entity + Collective Agency + Institutional Recognition |
+| Blood Debt | Outstanding compensatory obligation between individuals or clans, associated with death or other recognized transgressions. | Social Relationship + Obligation + Social Rules |
+| Bridewealth | Transfer of goods or valuables associated with the establishment and maintenance of marriage relations. | Social Interaction + Social Property + Social Rules |
+| Bride Service | Labour performed as part of the establishment or maintenance of a marriage alliance. | Social Interaction + Social Obligation + Social Rules |
+| Sorcery Accusation | Social act attributing misfortune or death to another person's alleged sorcery. | Social Interaction + Social Classification + Social Rules |
+| Poison Ordeal | Institutionalized procedure used to test accusations of sorcery. | Social Interaction + Institutional Configuration + Social Rules |
+| Village Cult | Collective ritual organization through which village religious practices and unity are maintained. | Collective Social Entity + Collective Practice + Social Rules |
+| Anti-Sorcery Movement | Collective mobilization intended to address accumulated sorcery accusations. | Collective Social Entity + Collective Agency + Collective Intentionality |
+| Trade Relationship | Relationship between individuals or collectives established through exchange. | Social Relationship + Social Interaction + Exchange Rules |
+| Neighbouring-People Relationship | Relations connecting Lele communities with neighbouring peoples through exchange, marriage, rivalry, and other interactions. | Social Relationship + Social Interaction |
+
+
 ## QA
 
 ### Are the Lele a tribe?

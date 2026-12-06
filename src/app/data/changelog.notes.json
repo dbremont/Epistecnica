@@ -51348,6 +51348,11 @@
     "kind": "move",
     "summary": "Move from nature/life/organism/human/role-of-the-memory-system.md: the shelf moved.",
     "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "chore",
+    "summary": "Remove the placeholder Role of the Memory System note; its decomposition was never worked."
    }
   ]
  },
@@ -107877,6 +107882,11 @@
     "summary": "Add the economic epistemic atlas to the representation row.",
     "commit": "4b87445ae8e873497a9a62419005f64eb4c77614",
     "before": "e212c065cfcb84f0f03ac0c2bba3984475d28b14"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retarget the relation shelf link to the explorer directory after the readme removal."
    }
   ]
  },
@@ -180791,6 +180801,11 @@
     "summary": "List the Debt note on the relation shelf.",
     "commit": "c50318b5386ffd7e309ef6014fcee0719bd35975",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "chore",
+    "summary": "Remove the relation shelf readme; the shelf is now reached through the explorer directory."
    }
   ]
  },
@@ -182275,6 +182290,11 @@
     "summary": "Add the Mary Douglas Wikipedia link and the 1964 matriliny and pawnship article to the Lele references.",
     "commit": "826edfb7fccb98efd5050f3865f382af52d084c7",
     "before": "c4b63b9e357ef55cad40a9f1502eadfbe94153f9"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the Social Element Space table to the Lele note."
    }
   ]
  },
@@ -183702,6 +183722,26 @@
     "summary": "Link the biotecnica notes and the new synthetic-biology sub-shelf.",
     "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59",
     "before": "48d56e86c3f9f87668701f5a70e513da9d858815"
+   }
+  ]
+ },
+ {
+  "file_path": "social/relation/kinship.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Expand the kinship system space, system types and references; move the QA list into front matter."
+   }
+  ]
+ },
+ {
+  "file_path": "social/relation/tie.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Retitle to Social Tie and trim the placeholder content."
    }
   ]
  }
