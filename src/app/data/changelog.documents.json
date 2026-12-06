@@ -41478,5 +41478,15 @@
     "commit": "54464fa59906356bcc7bf9e2363041641f941187"
    }
   ]
+ },
+ {
+  "file_path": "articles/dahlman-westphal-1981-meaning-technological-mastery-transfer-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "create",
+    "summary": "Add the Dahlman and Westphal (1981) article on technological mastery: transfer as a substitute for local mastery, the distinction between access and capability, and the Korean learning case."
+   }
+  ]
  }
 ]
