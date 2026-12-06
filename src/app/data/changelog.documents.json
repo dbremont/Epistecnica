@@ -41463,7 +41463,8 @@
    {
     "date": "2026-12-06",
     "kind": "create",
-    "summary": "Add the Choi and Levchenko (2021) NBER paper on South Korea's Heavy and Chemical Industry Drive: firm-level subsidies, thirty-year persistence, learning-by-doing and financial frictions, and the long-run welfare result."
+    "summary": "Add the Choi and Levchenko (2021) NBER paper on South Korea's Heavy and Chemical Industry Drive: firm-level subsidies, thirty-year persistence, learning-by-doing and financial frictions, and the long-run welfare result.",
+    "commit": "54464fa59906356bcc7bf9e2363041641f941187"
    }
   ]
  },
@@ -41473,7 +41474,8 @@
    {
     "date": "2026-12-06",
     "kind": "create",
-    "summary": "Add the Zheng et al. (2026) Nature paper on liquid-phase plasma cement: microwave carbon-plasma clinkering, seconds-scale processing, waste-concrete feedstock and the techno-economic caveats."
+    "summary": "Add the Zheng et al. (2026) Nature paper on liquid-phase plasma cement: microwave carbon-plasma clinkering, seconds-scale processing, waste-concrete feedstock and the techno-economic caveats.",
+    "commit": "54464fa59906356bcc7bf9e2363041641f941187"
    }
   ]
  }
