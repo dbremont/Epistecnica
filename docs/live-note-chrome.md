@@ -262,7 +262,7 @@ footer. Exemplar: `src/corpus/notes/epistemica/playground/burstiness-index.html`
   <nav class="site-nav"><!-- §3 --></nav>
   <div class="layout">
     <div class="note-header">
-      <div class="crumbs"><a href="NOTEindex.html">notes</a><span class="sep">/</span><a href="NOTEindex.html?dir=epistemica">epistemica</a><span class="sep">/</span><a href="NOTEindex.html?dir=epistemica/observational">observational</a><span class="sep">/</span><span class="here">SLUG</span></div>
+      <div class="crumbs"><a href="/explorer.html">notes</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica">epistemica</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica/observational">observational</a><span class="sep">/</span><span class="here">SLUG</span></div>
       <h1 class="note-title">Title (== <title> + catalog entry)</h1>
       <div class="note-meta">
         <span class="chip">live note</span>
@@ -284,9 +284,14 @@ footer. Exemplar: `src/corpus/notes/epistemica/playground/burstiness-index.html`
   <footer class="site-footer"><!-- §4 --></footer>
 ```
 
+Crumb links use absolute explorer URLs and the library namespace:
+`/explorer.html?dir=notes/...` — not `/explorer.html?dir=epistemica`.
+The prefix is the corpus (`notes`, `documents`, `courses`), matching the
+explorer's browse paths.
+
 The crumb lists every directory level from `notes` down to the note's own
-folder, each as a `NOTEindex.html?dir=<path>` link (e.g. the exemplar reads
-`notes / epistemica / observational / burstiness-index`), ending in the
+folder, each as an `/explorer.html?dir=notes/<path>` link (e.g. the exemplar
+reads `notes / epistemica / playground / burstiness-index`), ending in the
 non-clickable `<span class="here">SLUG</span>`.
 
 CSS needed on top of §2: `#ambientCanvas`, `.layout`, `.cols`,
