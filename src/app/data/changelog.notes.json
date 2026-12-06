@@ -183666,7 +183666,8 @@
    {
     "date": "2026-12-06",
     "kind": "feat",
-    "summary": "Add the synthetic-biology sub-shelf master."
+    "summary": "Add the synthetic-biology sub-shelf master.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
    }
   ]
  },
@@ -183676,7 +183677,8 @@
    {
     "date": "2026-12-06",
     "kind": "feat",
-    "summary": "Add the Synthetic Biology Technical Domain note: design-build-test-learn, parts and circuits, chassis and genome engineering, synthetic cells, metrology, biosafety and governance."
+    "summary": "Add the Synthetic Biology Technical Domain note: design-build-test-learn, parts and circuits, chassis and genome engineering, synthetic cells, metrology, biosafety and governance.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
    }
   ]
  },
@@ -183686,7 +183688,8 @@
    {
     "date": "2026-12-06",
     "kind": "feat",
-    "summary": "Add the Synthetic Cell note: top-down, bottom-up and semi-synthetic routes, minimal genomes, protocells, containment and open questions."
+    "summary": "Add the Synthetic Cell note: top-down, bottom-up and semi-synthetic routes, minimal genomes, protocells, containment and open questions.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
    }
   ]
  },
@@ -183696,7 +183699,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the biotecnica notes and the new synthetic-biology sub-shelf."
+    "summary": "Link the biotecnica notes and the new synthetic-biology sub-shelf.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59",
+    "before": "48d56e86c3f9f87668701f5a70e513da9d858815"
    }
   ]
  }
