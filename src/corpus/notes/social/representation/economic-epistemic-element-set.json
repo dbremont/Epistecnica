@@ -1,43 +1,184 @@
 {
   "meta": {
     "title": "Atlas of Economic Epistemic Element Set",
-    "description": "An evolutionary atlas of economic ideas: one card per dated epistemic element, rows as thematic sections, colour as school metadata, and arrows as lineage.",
+    "description": "An evolutionary atlas of economic ideas and the works that carry them: one card per dated epistemic element, rows as thematic sections, colour as school metadata, and arrows as lineage or influence.",
     "version": 1,
-    "yearStart": 1770,
-    "yearEnd": 2030
+    "yearStart": -400,
+    "yearEnd": 2030,
+    "rangeLabel": "c. 362 BCE–2030"
   },
   "sections": [
-    { "id": "value", "name": "Value & Distribution" },
-    { "id": "money", "name": "Money & Monetary Policy" },
-    { "id": "macro", "name": "Macro & Fluctuations" },
-    { "id": "micro", "name": "Markets & Competition" },
-    { "id": "trade", "name": "Trade & Location" },
-    { "id": "growth", "name": "Growth & Development" },
-    { "id": "info", "name": "Information & Incentives" },
-    { "id": "welfare", "name": "Welfare & Public Economics" },
-    { "id": "inst", "name": "Institutions & Behaviour" }
+    {
+      "id": "foundations",
+      "name": "Foundations & Household"
+    },
+    {
+      "id": "mercantile",
+      "name": "Mercantilism & the State"
+    },
+    {
+      "id": "value",
+      "name": "Value & Distribution"
+    },
+    {
+      "id": "money",
+      "name": "Money & Monetary Policy"
+    },
+    {
+      "id": "macro",
+      "name": "Macro & Fluctuations"
+    },
+    {
+      "id": "micro",
+      "name": "Markets & Competition"
+    },
+    {
+      "id": "trade",
+      "name": "Trade & Location"
+    },
+    {
+      "id": "growth",
+      "name": "Growth & Development"
+    },
+    {
+      "id": "info",
+      "name": "Information & Incentives"
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Information"
+    },
+    {
+      "id": "welfare",
+      "name": "Welfare & Public Economics"
+    },
+    {
+      "id": "inst",
+      "name": "Institutions & Behaviour"
+    },
+    {
+      "id": "ecology",
+      "name": "Economy & Ecology"
+    }
   ],
   "schools": [
-    { "id": "classical", "short": "Classical", "name": "Classical political economy" },
-    { "id": "marxian", "short": "Marxian", "name": "Marxian" },
-    { "id": "neoclassical", "short": "Neoclassical", "name": "Marginalist & neoclassical" },
-    { "id": "keynesian", "short": "Keynesian", "name": "Keynesian" },
-    { "id": "newclass", "short": "Monetarist/NC", "name": "Monetarist & new classical" },
-    { "id": "austrian", "short": "Austrian", "name": "Austrian" },
-    { "id": "institutional", "short": "Institutional", "name": "Institutional & behavioural" },
-    { "id": "heterodox", "short": "Welfare/Hetero", "name": "Welfare & heterodox" }
+    {
+      "id": "early",
+      "short": "Early",
+      "name": "Early thought"
+    },
+    {
+      "id": "merc",
+      "short": "Mercantilist",
+      "name": "Mercantilist & national"
+    },
+    {
+      "id": "classical",
+      "short": "Classical",
+      "name": "Classical political economy"
+    },
+    {
+      "id": "marxian",
+      "short": "Marxian",
+      "name": "Marxian"
+    },
+    {
+      "id": "neoclassical",
+      "short": "Neoclassical",
+      "name": "Marginalist & neoclassical"
+    },
+    {
+      "id": "austrian",
+      "short": "Austrian",
+      "name": "Austrian"
+    },
+    {
+      "id": "keynesian",
+      "short": "Keynesian",
+      "name": "Keynesian"
+    },
+    {
+      "id": "newclass",
+      "short": "Monetarist/NC",
+      "name": "Monetarist & new classical"
+    },
+    {
+      "id": "newkeynesian",
+      "short": "New Keynesian",
+      "name": "New Keynesian & DSGE"
+    },
+    {
+      "id": "behavioral",
+      "short": "Behavioral",
+      "name": "Behavioral"
+    },
+    {
+      "id": "info",
+      "short": "Information",
+      "name": "Information, games & finance"
+    },
+    {
+      "id": "institutional",
+      "short": "Institutional",
+      "name": "Institutional & ecological"
+    },
+    {
+      "id": "heterodox",
+      "short": "Welfare/Hetero",
+      "name": "Welfare & heterodox"
+    }
   ],
   "kinds": [
-    { "id": "concept", "label": "Concept", "symbol": "○" },
-    { "id": "law", "label": "Law", "symbol": "§" },
-    { "id": "doctrine", "label": "Doctrine", "symbol": "◈" },
-    { "id": "theory", "label": "Theory", "symbol": "✦" },
-    { "id": "model", "label": "Model", "symbol": "▦" },
-    { "id": "theorem", "label": "Theorem", "symbol": "∴" },
-    { "id": "rule", "label": "Rule", "symbol": "⊢" },
-    { "id": "mechanism", "label": "Mechanism", "symbol": "⚙" },
-    { "id": "method", "label": "Method", "symbol": "⌘" },
-    { "id": "debate", "label": "Debate", "symbol": "⚖" }
+    {
+      "id": "concept",
+      "label": "Concept",
+      "symbol": "○"
+    },
+    {
+      "id": "law",
+      "label": "Law",
+      "symbol": "§"
+    },
+    {
+      "id": "doctrine",
+      "label": "Doctrine",
+      "symbol": "◈"
+    },
+    {
+      "id": "theory",
+      "label": "Theory",
+      "symbol": "✦"
+    },
+    {
+      "id": "model",
+      "label": "Model",
+      "symbol": "▦"
+    },
+    {
+      "id": "theorem",
+      "label": "Theorem",
+      "symbol": "∴"
+    },
+    {
+      "id": "rule",
+      "label": "Rule",
+      "symbol": "⊢"
+    },
+    {
+      "id": "mechanism",
+      "label": "Mechanism",
+      "symbol": "⚙"
+    },
+    {
+      "id": "method",
+      "label": "Method",
+      "symbol": "⌘"
+    },
+    {
+      "id": "debate",
+      "label": "Debate",
+      "symbol": "⚖"
+    }
   ],
   "ideas": [
     {
@@ -49,7 +190,11 @@
       "kind": "concept",
       "figures": "Adam Smith, Wealth of Nations",
       "note": "Splitting a task into specialised operations raises output per worker, and the extent of the market limits how far the split can go. Productivity becomes a question about the organisation of work.",
-      "parents": []
+      "parents": [],
+      "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "influences": [
+        "hume"
+      ]
     },
     {
       "id": "invisiblehand",
@@ -60,7 +205,14 @@
       "kind": "concept",
       "figures": "Adam Smith, Wealth of Nations",
       "note": "Individuals pursuing their own interest are led, as if by an invisible hand, to an outcome that serves the public interest. Prices coordinate without a coordinator.",
-      "parents": [{ "id": "division", "type": "builds" }]
+      "parents": [
+        {
+          "id": "division",
+          "type": "builds"
+        }
+      ],
+      "work": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "influences": []
     },
     {
       "id": "malthus",
@@ -71,7 +223,11 @@
       "kind": "law",
       "figures": "Thomas Malthus, Essay on the Principle of Population",
       "note": "Population grows geometrically, subsistence arithmetically; the resulting checks hold wages near subsistence. The first formal theory of long-run stagnation.",
-      "parents": []
+      "parents": [],
+      "work": "An Essay on the Principle of Population",
+      "influences": [
+        "invisiblehand"
+      ]
     },
     {
       "id": "sayslaw",
@@ -82,7 +238,14 @@
       "kind": "doctrine",
       "figures": "J.-B. Say, Traité d’économie politique",
       "note": "Supply creates its own demand: income earned in production is spent, so general gluts are impossible and money is a veil. The proposition Keynes wrote the General Theory to destroy.",
-      "parents": [{ "id": "invisiblehand", "type": "builds" }]
+      "parents": [
+        {
+          "id": "invisiblehand",
+          "type": "builds"
+        }
+      ],
+      "work": "A Treatise on Political Economy",
+      "influences": []
     },
     {
       "id": "diminishing",
@@ -93,7 +256,14 @@
       "kind": "law",
       "figures": "David Ricardo, Essay on the Influence of a Low Price of Corn",
       "note": "Adding more labour and capital to a fixed plot of land yields successively smaller increments. The first statement of a constraint that migrates into production theory, growth theory and the theory of the firm.",
-      "parents": [{ "id": "malthus", "type": "builds" }]
+      "parents": [
+        {
+          "id": "malthus",
+          "type": "builds"
+        }
+      ],
+      "work": "Essay on the Influence of a Low Price of Corn on the Profits of Stock",
+      "influences": []
     },
     {
       "id": "rent",
@@ -104,7 +274,14 @@
       "kind": "concept",
       "figures": "David Ricardo",
       "note": "Rent is the surplus accruing to the better land, not a reward for productive effort. Distribution between rent, wages and profit becomes the central question of economics.",
-      "parents": [{ "id": "diminishing", "type": "builds" }]
+      "parents": [
+        {
+          "id": "diminishing",
+          "type": "builds"
+        }
+      ],
+      "work": "Essay on the Influence of a Low Price of Corn on the Profits of Stock",
+      "influences": []
     },
     {
       "id": "ltv",
@@ -115,7 +292,14 @@
       "kind": "theory",
       "figures": "Ricardo; later Marx and Sraffa",
       "note": "The value of a commodity is the labour socially necessary to produce it. Dissolved by the marginalist revolution, kept alive by Marx, revived by Sraffa as a rival price theory.",
-      "parents": [{ "id": "rent", "type": "builds" }]
+      "parents": [
+        {
+          "id": "rent",
+          "type": "builds"
+        }
+      ],
+      "work": "On the Principles of Political Economy and Taxation; Das Kapital",
+      "influences": []
     },
     {
       "id": "surplus",
@@ -126,7 +310,14 @@
       "kind": "concept",
       "figures": "Karl Marx, Capital, Volume I",
       "note": "Profit is unpaid labour extracted in production, not a reward for waiting or risk. The labour theory of value becomes a theory of class rather than a theory of price.",
-      "parents": [{ "id": "ltv", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ltv",
+          "type": "builds"
+        }
+      ],
+      "work": "Das Kapital, Volume I",
+      "influences": []
     },
     {
       "id": "marginal",
@@ -137,7 +328,16 @@
       "kind": "concept",
       "figures": "Jevons, Menger, Walras — discovered independently",
       "note": "Value is set by the usefulness of the last unit consumed, not by labour embodied. One move dissolves the labour theory of value and puts optimisation at the centre of economics.",
-      "parents": [{ "id": "ltv", "type": "critique" }]
+      "parents": [
+        {
+          "id": "ltv",
+          "type": "critique"
+        }
+      ],
+      "work": "Jevons, The Theory of Political Economy; Menger, Grundsätze der Volkswirthschaftslehre; Walras, Éléments d'économie politique pure",
+      "influences": [
+        "gossen"
+      ]
     },
     {
       "id": "ge",
@@ -148,7 +348,14 @@
       "kind": "model",
       "figures": "Léon Walras, Éléments d’économie politique pure",
       "note": "All prices and quantities are determined simultaneously; every market clears at once. The architecture of almost all later theory — and the target of nearly every heterodox critique.",
-      "parents": [{ "id": "marginal", "type": "builds" }]
+      "parents": [
+        {
+          "id": "marginal",
+          "type": "builds"
+        }
+      ],
+      "work": "Éléments d'économie politique pure",
+      "influences": []
     },
     {
       "id": "partial",
@@ -159,7 +366,16 @@
       "kind": "model",
       "figures": "Alfred Marshall, Principles of Economics",
       "note": "One market at a time, supply and demand as two blades of a pair of scissors, everything else held constant. The simplification that made economics teachable.",
-      "parents": [{ "id": "marginal", "type": "builds" }]
+      "parents": [
+        {
+          "id": "marginal",
+          "type": "builds"
+        }
+      ],
+      "work": "Principles of Economics",
+      "influences": [
+        "cournot"
+      ]
     },
     {
       "id": "elasticity",
@@ -170,7 +386,14 @@
       "kind": "concept",
       "figures": "Alfred Marshall",
       "note": "A unit-free measure of how strongly quantity responds to price or income. Turns a qualitative statement into a number that can be estimated, compared and used for policy.",
-      "parents": [{ "id": "partial", "type": "builds" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "builds"
+        }
+      ],
+      "work": "Principles of Economics",
+      "influences": []
     },
     {
       "id": "ordinal",
@@ -181,7 +404,14 @@
       "kind": "concept",
       "figures": "Vilfredo Pareto, Manuale di economia politica",
       "note": "Preferences need only be rankable, not measurable in utils; indifference curves replace utility magnitudes. Removes an unfalsifiable psychological quantity from demand theory.",
-      "parents": [{ "id": "marginal", "type": "builds" }]
+      "parents": [
+        {
+          "id": "marginal",
+          "type": "builds"
+        }
+      ],
+      "work": "Manuale di economia politica",
+      "influences": []
     },
     {
       "id": "paretoeff",
@@ -192,7 +422,14 @@
       "kind": "concept",
       "figures": "Vilfredo Pareto",
       "note": "An allocation is efficient if nobody can be made better off without making someone worse off. A criterion that requires no interpersonal comparisons — and therefore judges markets without asking who deserves what.",
-      "parents": [{ "id": "ge", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ge",
+          "type": "builds"
+        }
+      ],
+      "work": "Manuale di economia politica",
+      "influences": []
     },
     {
       "id": "sraffa",
@@ -203,7 +440,18 @@
       "kind": "model",
       "figures": "Piero Sraffa, Production of Commodities by Means of Commodities",
       "note": "Commodities produced by means of commodities: prices and the wage–profit split determined without marginal utility or marginal product. Classical political economy revived as a formal alternative.",
-      "parents": [{ "id": "ltv", "type": "builds" }, { "id": "rent", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ltv",
+          "type": "builds"
+        },
+        {
+          "id": "rent",
+          "type": "builds"
+        }
+      ],
+      "work": "Production of Commodities by Means of Commodities",
+      "influences": []
     },
     {
       "id": "rg",
@@ -214,7 +462,14 @@
       "kind": "law",
       "figures": "Thomas Piketty, Capital in the Twenty-First Century",
       "note": "When the return on capital exceeds the growth rate, wealth concentrates unless politics intervenes. Long-run tax and inheritance data rejoin classical distribution theory.",
-      "parents": [{ "id": "rent", "type": "builds" }]
+      "parents": [
+        {
+          "id": "rent",
+          "type": "builds"
+        }
+      ],
+      "work": "Capital in the Twenty-First Century",
+      "influences": []
     },
     {
       "id": "qtm",
@@ -225,7 +480,14 @@
       "kind": "theory",
       "figures": "Irving Fisher, The Purchasing Power of Money",
       "note": "MV = PT: the price level moves proportionally with the money stock. The oldest durable proposition in monetary economics and the direct ancestor of monetarism.",
-      "parents": [{ "id": "partial", "type": "builds" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "builds"
+        }
+      ],
+      "work": "The Purchasing Power of Money",
+      "influences": []
     },
     {
       "id": "liquidity",
@@ -236,7 +498,14 @@
       "kind": "concept",
       "figures": "J. M. Keynes, General Theory",
       "note": "Interest is the reward for parting with liquidity, not for saving. Under uncertainty the demand for cash can hold an economy at low employment — the possibility of a liquidity trap.",
-      "parents": [{ "id": "effectivedemand", "type": "builds" }]
+      "parents": [
+        {
+          "id": "effectivedemand",
+          "type": "builds"
+        }
+      ],
+      "work": "The General Theory of Employment, Interest and Money",
+      "influences": []
     },
     {
       "id": "portfolio",
@@ -247,7 +516,14 @@
       "kind": "model",
       "figures": "James Tobin, “Liquidity Preference as Behavior Towards Risk”",
       "note": "Risk-averse investors hold a mix of money and interest-bearing assets rather than all of one. Liquidity preference becomes a theory of asset demand under risk.",
-      "parents": [{ "id": "liquidity", "type": "builds" }]
+      "parents": [
+        {
+          "id": "liquidity",
+          "type": "builds"
+        }
+      ],
+      "work": "“Liquidity Preference as Behavior Towards Risk”",
+      "influences": []
     },
     {
       "id": "tobinq",
@@ -258,7 +534,14 @@
       "kind": "concept",
       "figures": "James Tobin",
       "note": "Investment responds to the ratio of a firm’s market value to the replacement cost of its capital. Asset prices acquire a direct channel into real investment.",
-      "parents": [{ "id": "portfolio", "type": "builds" }]
+      "parents": [
+        {
+          "id": "portfolio",
+          "type": "builds"
+        }
+      ],
+      "work": "“A General Equilibrium Approach to Monetary Theory”",
+      "influences": []
     },
     {
       "id": "monetarism",
@@ -269,7 +552,14 @@
       "kind": "doctrine",
       "figures": "Milton Friedman, “The Quantity Theory of Money: A Restatement”",
       "note": "The money stock, not fiscal fine-tuning, drives nominal income; inflation is always and everywhere a monetary phenomenon. The counter-revolution against Keynesian demand management.",
-      "parents": [{ "id": "qtm", "type": "builds" }]
+      "parents": [
+        {
+          "id": "qtm",
+          "type": "builds"
+        }
+      ],
+      "work": "A Monetary History of the United States, 1867–1960",
+      "influences": []
     },
     {
       "id": "timeincons",
@@ -280,18 +570,34 @@
       "kind": "theorem",
       "figures": "Finn Kydland & Edward Prescott",
       "note": "The ex-ante optimal policy is not the ex-post optimal one, so discretionary policy suffers a systematic inflation bias. The intellectual case for rules and independent central banks.",
-      "parents": [{ "id": "ratsexp", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        }
+      ],
+      "influences": []
     },
     {
       "id": "taylor",
       "name": "Taylor rule",
       "year": 1993,
       "section": "money",
-      "school": "keynesian",
+      "school": "newkeynesian",
       "kind": "rule",
       "figures": "John Taylor",
       "note": "Set the policy rate as a simple feedback function of inflation and the output gap. Descriptive of what central banks did, prescriptive of what they should do, and startlingly accurate for a while.",
-      "parents": [{ "id": "timeincons", "type": "builds" }, { "id": "newkeynesian", "type": "builds" }]
+      "parents": [
+        {
+          "id": "timeincons",
+          "type": "builds"
+        },
+        {
+          "id": "newkeynesian",
+          "type": "builds"
+        }
+      ],
+      "influences": []
     },
     {
       "id": "multiplier",
@@ -302,7 +608,9 @@
       "kind": "mechanism",
       "figures": "Richard Kahn (1931); J. M. Keynes",
       "note": "An initial injection of spending becomes income, part of which is spent again, so total output rises by a multiple of the injection. The arithmetic that gives fiscal policy its leverage.",
-      "parents": []
+      "parents": [],
+      "work": "“The Relation of Home Investment to Unemployment”",
+      "influences": []
     },
     {
       "id": "effectivedemand",
@@ -313,7 +621,24 @@
       "kind": "concept",
       "figures": "J. M. Keynes, General Theory",
       "note": "Output and employment settle where planned spending equals expected sales — not where the labour market clears. The economy can rest at an equilibrium with involuntary unemployment.",
-      "parents": [{ "id": "sayslaw", "type": "critique" }, { "id": "multiplier", "type": "builds" }]
+      "parents": [
+        {
+          "id": "sayslaw",
+          "type": "critique"
+        },
+        {
+          "id": "multiplier",
+          "type": "builds"
+        },
+        {
+          "id": "treatise",
+          "type": "builds"
+        }
+      ],
+      "work": "The General Theory of Employment, Interest and Money",
+      "influences": [
+        "malthus"
+      ]
     },
     {
       "id": "islm",
@@ -324,7 +649,18 @@
       "kind": "model",
       "figures": "John Hicks (1937); Alvin Hansen",
       "note": "Goods-market equilibrium (IS) and money-market equilibrium (LM) jointly determine output and the interest rate. The General Theory translated into general-equilibrium form — and thereby made teachable.",
-      "parents": [{ "id": "effectivedemand", "type": "builds" }, { "id": "ge", "type": "builds" }]
+      "parents": [
+        {
+          "id": "effectivedemand",
+          "type": "builds"
+        },
+        {
+          "id": "ge",
+          "type": "builds"
+        }
+      ],
+      "work": "“Mr. Keynes and the Classics”, Econometrica",
+      "influences": []
     },
     {
       "id": "synthesis",
@@ -335,7 +671,14 @@
       "kind": "doctrine",
       "figures": "Paul Samuelson, Economics (1948)",
       "note": "Keynesian demand management in the short run, neoclassical allocation in the long run. The orthodoxy of the postwar boom, exported to the world in a million textbook copies.",
-      "parents": [{ "id": "islm", "type": "builds" }]
+      "parents": [
+        {
+          "id": "islm",
+          "type": "builds"
+        }
+      ],
+      "work": "Economics: An Introductory Analysis",
+      "influences": []
     },
     {
       "id": "phillips",
@@ -346,7 +689,14 @@
       "kind": "law",
       "figures": "A. W. Phillips (1958); Samuelson & Solow (1960)",
       "note": "An apparently stable empirical trade-off between inflation and unemployment, read as a menu of policy choices. It held just long enough to be relied upon.",
-      "parents": [{ "id": "effectivedemand", "type": "builds" }]
+      "parents": [
+        {
+          "id": "effectivedemand",
+          "type": "builds"
+        }
+      ],
+      "work": "“The Relationship between Unemployment and the Rate of Change of Money Wages in the United Kingdom, 1861–1957”",
+      "influences": []
     },
     {
       "id": "naturalrate",
@@ -357,7 +707,18 @@
       "kind": "concept",
       "figures": "Milton Friedman; Edmund Phelps",
       "note": "There is no permanent inflation–unemployment trade-off: expectations adjust and unemployment returns to its natural rate. Predicted stagflation while the synthesis insisted it could not happen.",
-      "parents": [{ "id": "phillips", "type": "critique" }, { "id": "monetarism", "type": "builds" }]
+      "parents": [
+        {
+          "id": "phillips",
+          "type": "critique"
+        },
+        {
+          "id": "monetarism",
+          "type": "builds"
+        }
+      ],
+      "work": "Friedman, “The Role of Monetary Policy”; Phelps, “Money-Wage Dynamics and Labor-Market Equilibrium”",
+      "influences": []
     },
     {
       "id": "ratsexp",
@@ -368,7 +729,18 @@
       "kind": "concept",
       "figures": "John Muth (1961); Robert Lucas",
       "note": "Agents use all available information, including the structure of the model and the policy rule. Forecast errors become random rather than systematic, so the Keynesian apparatus must be rebuilt.",
-      "parents": [{ "id": "nash", "type": "builds" }, { "id": "naturalrate", "type": "builds" }]
+      "parents": [
+        {
+          "id": "nash",
+          "type": "builds"
+        },
+        {
+          "id": "naturalrate",
+          "type": "builds"
+        }
+      ],
+      "work": "“Rational Expectations and the Theory of Price Movements”",
+      "influences": []
     },
     {
       "id": "policyineff",
@@ -379,7 +751,14 @@
       "kind": "theorem",
       "figures": "Thomas Sargent & Neil Wallace",
       "note": "Under rational expectations only unanticipated money moves real output; systematic monetary policy is neutral. A result that briefly threatened to abolish macroeconomics as a policy subject.",
-      "parents": [{ "id": "ratsexp", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        }
+      ],
+      "work": "“Some Unpleasant Monetarist Arithmetic”",
+      "influences": []
     },
     {
       "id": "lucascritique",
@@ -390,7 +769,14 @@
       "kind": "method",
       "figures": "Robert Lucas, “Econometric Policy Evaluation: A Critique”",
       "note": "Policy changes alter behavioural parameters, so models estimated under the old regime cannot forecast the effects of a new one. A methodological argument that reshaped all applied economics.",
-      "parents": [{ "id": "ratsexp", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        }
+      ],
+      "work": "“Econometric Policy Evaluation: A Critique”",
+      "influences": []
     },
     {
       "id": "rbc",
@@ -401,29 +787,62 @@
       "kind": "model",
       "figures": "Kydland & Prescott; Long & Plosser",
       "note": "Recessions are efficient responses to technology shocks in a frictionless equilibrium model; money is a veil. Provocative — and it forced Keynesians to build microfounded models of their own.",
-      "parents": [{ "id": "ratsexp", "type": "builds" }, { "id": "solow", "type": "builds" }]
+      "parents": [
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        },
+        {
+          "id": "solow",
+          "type": "builds"
+        }
+      ],
+      "work": "“Time to Build and Aggregate Fluctuations”",
+      "influences": []
     },
     {
       "id": "newkeynesian",
       "name": "Sticky prices",
       "year": 1983,
       "section": "macro",
-      "school": "keynesian",
+      "school": "newkeynesian",
       "kind": "mechanism",
       "figures": "Calvo (1983); Taylor; Mankiw; Romer",
       "note": "Menu costs or staggered contracts keep prices from clearing, so demand shocks have real effects even with optimising agents. The microfounded return of Keynesian macroeconomics.",
-      "parents": [{ "id": "islm", "type": "builds" }, { "id": "monopolistic", "type": "builds" }, { "id": "ratsexp", "type": "builds" }]
+      "parents": [
+        {
+          "id": "islm",
+          "type": "builds"
+        },
+        {
+          "id": "monopolistic",
+          "type": "builds"
+        },
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        }
+      ],
+      "work": "Calvo (1983); Taylor; Mankiw; Romer",
+      "influences": []
     },
     {
       "id": "imperfect",
       "name": "Imperfect competition",
       "year": 1933,
       "section": "micro",
-      "school": "heterodox",
+      "school": "neoclassical",
       "kind": "model",
       "figures": "Joan Robinson, The Economics of Imperfect Competition",
       "note": "A firm facing downward-sloping demand sets price above marginal cost, so the textbook competitive firm is a special case. Exploitation can arise in the product market, not only the labour market.",
-      "parents": [{ "id": "partial", "type": "critique" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "critique"
+        }
+      ],
+      "work": "The Economics of Imperfect Competition",
+      "influences": []
     },
     {
       "id": "monopolistic",
@@ -434,18 +853,34 @@
       "kind": "model",
       "figures": "Edward Chamberlin, The Theory of Monopolistic Competition",
       "note": "Product differentiation gives every firm some market power, and equilibrium carries excess capacity. Half a century later, the standard setting for micro-founded sticky prices.",
-      "parents": [{ "id": "partial", "type": "critique" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "critique"
+        }
+      ],
+      "work": "The Theory of Monopolistic Competition",
+      "influences": []
     },
     {
       "id": "nash",
       "name": "Nash equilibrium",
       "year": 1950,
       "section": "micro",
-      "school": "neoclassical",
+      "school": "info",
       "kind": "theorem",
       "figures": "John Nash; von Neumann & Morgenstern",
       "note": "A profile of strategies in which no player gains by deviating alone. Imported from mathematics, it turned economics into the study of strategic interaction.",
-      "parents": []
+      "parents": [
+        {
+          "id": "vnm",
+          "type": "builds"
+        }
+      ],
+      "work": "“Equilibrium Points in N-Person Games”",
+      "influences": [
+        "cournot"
+      ]
     },
     {
       "id": "comparative",
@@ -456,7 +891,16 @@
       "kind": "theorem",
       "figures": "David Ricardo, Principles of Political Economy and Taxation",
       "note": "Even a less productive nation gains by specialising where its relative — not absolute — costs are lowest. Still the most robust result in economics, and still the hardest to explain to a politician.",
-      "parents": [{ "id": "division", "type": "builds" }]
+      "parents": [
+        {
+          "id": "division",
+          "type": "builds"
+        }
+      ],
+      "work": "On the Principles of Political Economy and Taxation",
+      "influences": [
+        "malthus"
+      ]
     },
     {
       "id": "hoso",
@@ -467,139 +911,252 @@
       "kind": "theorem",
       "figures": "Eli Heckscher & Bertil Ohlin",
       "note": "Countries export goods intensive in their abundant factor, so trade equalises factor prices across borders. Comparative advantage finally gets a cause — and a distributional consequence.",
-      "parents": [{ "id": "comparative", "type": "builds" }]
+      "parents": [
+        {
+          "id": "comparative",
+          "type": "builds"
+        }
+      ],
+      "work": "Heckscher & Ohlin, Interregional and International Trade",
+      "influences": []
     },
     {
       "id": "newtrade",
       "name": "New trade theory",
       "year": 1980,
       "section": "trade",
-      "school": "newclass",
+      "school": "neoclassical",
       "kind": "model",
       "figures": "Paul Krugman",
       "note": "With increasing returns and differentiated goods, trade happens between similar countries and the gains come from variety and scale rather than from endowment-based specialisation.",
-      "parents": [{ "id": "comparative", "type": "critique" }, { "id": "imperfect", "type": "builds" }]
+      "parents": [
+        {
+          "id": "comparative",
+          "type": "critique"
+        },
+        {
+          "id": "imperfect",
+          "type": "builds"
+        }
+      ],
+      "work": "“Increasing Returns, Monopolistic Competition, and International Trade”",
+      "influences": []
     },
     {
       "id": "geog",
       "name": "Economic geography",
       "year": 1991,
       "section": "trade",
-      "school": "newclass",
+      "school": "neoclassical",
       "kind": "model",
       "figures": "Paul Krugman, “Increasing Returns and Economic Geography”",
       "note": "Increasing returns plus transport costs make location path-dependent: firms cluster where markets are large, and markets are large where firms cluster. Comparative advantage becomes partly made, not given.",
-      "parents": [{ "id": "newtrade", "type": "builds" }]
+      "parents": [
+        {
+          "id": "newtrade",
+          "type": "builds"
+        }
+      ],
+      "work": "“Increasing Returns and Economic Geography”",
+      "influences": []
     },
     {
       "id": "solow",
       "name": "Solow growth model",
       "year": 1956,
       "section": "growth",
-      "school": "keynesian",
+      "school": "neoclassical",
       "kind": "model",
       "figures": "Robert Solow, “A Contribution to the Theory of Economic Growth”",
       "note": "Capital deepening runs into diminishing returns, so sustained growth must come from technical progress — which the model takes as given. The workhorse of growth accounting.",
-      "parents": [{ "id": "synthesis", "type": "builds" }]
+      "parents": [
+        {
+          "id": "synthesis",
+          "type": "builds"
+        }
+      ],
+      "work": "“A Contribution to the Theory of Economic Growth”",
+      "influences": []
     },
     {
       "id": "endogrowth",
       "name": "Endogenous growth",
       "year": 1986,
       "section": "growth",
-      "school": "newclass",
+      "school": "neoclassical",
       "kind": "model",
       "figures": "Paul Romer; Robert Lucas",
       "note": "Knowledge is non-rival and spills over, so increasing returns mean growth is produced by the economy rather than delivered from outside. Policy can shift the growth rate permanently.",
-      "parents": [{ "id": "solow", "type": "critique" }]
+      "parents": [
+        {
+          "id": "solow",
+          "type": "critique"
+        }
+      ],
+      "work": "“Increasing Returns and Long-Run Growth”",
+      "influences": []
     },
     {
       "id": "capabilities",
       "name": "Capabilities",
       "year": 1979,
       "section": "growth",
-      "school": "heterodox",
+      "school": "institutional",
       "kind": "concept",
       "figures": "Amartya Sen, “Equality of What?”",
       "note": "Well-being is what people are able to do and to be, not what they consume. Famines occur without food shortages because entitlements fail. Development reoriented toward freedom and agency.",
-      "parents": [{ "id": "externalities", "type": "critique" }]
+      "parents": [
+        {
+          "id": "externalities",
+          "type": "critique"
+        },
+        {
+          "id": "arrow",
+          "type": "builds"
+        }
+      ],
+      "work": "“Equality of What?”",
+      "influences": [
+        "arrow"
+      ]
     },
     {
       "id": "lemons",
       "name": "Market for lemons",
       "year": 1970,
       "section": "info",
-      "school": "neoclassical",
+      "school": "info",
       "kind": "concept",
       "figures": "George Akerlof, “The Market for Lemons”",
       "note": "When sellers know more than buyers, the average price drives good units out, which lowers the average, which drives more out. A market can unravel with no externality and no monopoly.",
-      "parents": [{ "id": "partial", "type": "critique" }, { "id": "nash", "type": "builds" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "critique"
+        },
+        {
+          "id": "nash",
+          "type": "builds"
+        }
+      ],
+      "work": "“The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism”",
+      "influences": []
     },
     {
       "id": "signalling",
       "name": "Signalling",
       "year": 1973,
       "section": "info",
-      "school": "neoclassical",
+      "school": "info",
       "kind": "concept",
       "figures": "Michael Spence, “Job Market Signaling”",
       "note": "The informed party can spend resources to credibly reveal its type, and the signal is credible only if it is cheaper for the good type. Education as a filter, not only as human capital.",
-      "parents": [{ "id": "lemons", "type": "builds" }]
+      "parents": [
+        {
+          "id": "lemons",
+          "type": "builds"
+        }
+      ],
+      "work": "“Job Market Signaling”",
+      "influences": []
     },
     {
       "id": "screening",
       "name": "Screening",
       "year": 1976,
       "section": "info",
-      "school": "neoclassical",
+      "school": "info",
       "kind": "concept",
       "figures": "Rothschild & Stiglitz; Stiglitz & Weiss",
       "note": "The uninformed party designs a menu of contracts that induces the informed to sort themselves. Credit rationing follows: banks ration rather than simply raising the interest rate.",
-      "parents": [{ "id": "lemons", "type": "builds" }]
+      "parents": [
+        {
+          "id": "lemons",
+          "type": "builds"
+        }
+      ],
+      "work": "“Equilibrium in Competitive Insurance Markets”",
+      "influences": []
     },
     {
       "id": "mechanism",
       "name": "Mechanism design",
       "year": 1973,
       "section": "info",
-      "school": "neoclassical",
+      "school": "info",
       "kind": "theory",
       "figures": "Hurwicz; Maskin; Myerson",
       "note": "Instead of describing markets, design the rules so that self-interested agents reveal what they know and behave well. Economics as engineering — the theory behind auctions and matching markets.",
-      "parents": [{ "id": "nash", "type": "builds" }]
+      "parents": [
+        {
+          "id": "nash",
+          "type": "builds"
+        }
+      ],
+      "work": "Hurwicz, Maskin and Myerson",
+      "influences": []
     },
     {
       "id": "externalities",
       "name": "Externalities",
       "year": 1920,
       "section": "welfare",
-      "school": "heterodox",
+      "school": "neoclassical",
       "kind": "concept",
       "figures": "A. C. Pigou, The Economics of Welfare",
       "note": "Private and social cost diverge, so a market can clear at an allocation nobody would choose. Taxes, subsidies or regulation can improve on laissez-faire — the charter of the interventionist state.",
-      "parents": [{ "id": "partial", "type": "builds" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "builds"
+        }
+      ],
+      "work": "The Economics of Welfare",
+      "influences": []
     },
     {
       "id": "publicchoice",
       "name": "Public choice",
       "year": 1962,
       "section": "welfare",
-      "school": "newclass",
+      "school": "info",
       "kind": "theory",
       "figures": "James Buchanan & Gordon Tullock, The Calculus of Consent",
       "note": "Politicians, bureaucrats and voters are self-interested too. Market failure is not a sufficient case for intervention unless government failure has been ruled out.",
-      "parents": [{ "id": "externalities", "type": "critique" }]
+      "parents": [
+        {
+          "id": "externalities",
+          "type": "critique"
+        },
+        {
+          "id": "arrow",
+          "type": "builds"
+        }
+      ],
+      "work": "The Calculus of Consent",
+      "influences": []
     },
     {
       "id": "commons",
       "name": "Commons governance",
       "year": 1990,
       "section": "welfare",
-      "school": "heterodox",
+      "school": "institutional",
       "kind": "concept",
       "figures": "Elinor Ostrom, Governing the Commons",
       "note": "Communities routinely solve common-pool problems with self-designed rules — without privatisation and without a central state. An empirical refutation of the tragedy of the commons.",
-      "parents": [{ "id": "tcosts", "type": "builds" }]
+      "parents": [
+        {
+          "id": "tcosts",
+          "type": "builds"
+        },
+        {
+          "id": "coase60",
+          "type": "builds"
+        }
+      ],
+      "work": "Governing the Commons",
+      "influences": []
     },
     {
       "id": "veblen",
@@ -610,7 +1167,14 @@
       "kind": "concept",
       "figures": "Thorstein Veblen, The Theory of the Leisure Class",
       "note": "Consumption is positional: status competition and emulation, not utility, drive much of demand. Institutions are evolving habits of thought, not equilibria.",
-      "parents": []
+      "parents": [
+        {
+          "id": "hist",
+          "type": "builds"
+        }
+      ],
+      "work": "The Theory of the Leisure Class",
+      "influences": []
     },
     {
       "id": "calculation",
@@ -621,7 +1185,14 @@
       "kind": "debate",
       "figures": "Ludwig von Mises; F. A. Hayek",
       "note": "Without market prices for capital goods there is no common unit for comparing alternative uses, so rational central planning is impossible. An argument that split the twentieth century.",
-      "parents": [{ "id": "ge", "type": "critique" }]
+      "parents": [
+        {
+          "id": "ge",
+          "type": "critique"
+        }
+      ],
+      "work": "“Die Wirtschaftsrechnung im sozialistischen Gemeinwesen”",
+      "influences": []
     },
     {
       "id": "tcosts",
@@ -632,7 +1203,14 @@
       "kind": "concept",
       "figures": "Ronald Coase, “The Nature of the Firm”",
       "note": "If using the price system were free there would be no firms. Firms exist because transactions themselves cost something — the beginning of the economics of institutions.",
-      "parents": [{ "id": "partial", "type": "critique" }]
+      "parents": [
+        {
+          "id": "partial",
+          "type": "critique"
+        }
+      ],
+      "work": "“The Nature of the Firm”",
+      "influences": []
     },
     {
       "id": "destruction",
@@ -643,7 +1221,14 @@
       "kind": "concept",
       "figures": "Joseph Schumpeter, Capitalism, Socialism and Democracy",
       "note": "Capitalism advances by destroying existing firms, skills and rents. Innovation — not marginal price competition — is the engine, and its institutions may not survive their own success.",
-      "parents": [{ "id": "ge", "type": "critique" }]
+      "parents": [
+        {
+          "id": "ge",
+          "type": "critique"
+        }
+      ],
+      "work": "Capitalism, Socialism and Democracy",
+      "influences": []
     },
     {
       "id": "knowledge",
@@ -654,18 +1239,38 @@
       "kind": "concept",
       "figures": "F. A. Hayek, “The Use of Knowledge in Society”",
       "note": "The knowledge needed for planning never exists in a single mind. Prices are not just incentives but a discovery procedure that economises on information nobody possesses in full.",
-      "parents": [{ "id": "ge", "type": "critique" }]
+      "parents": [
+        {
+          "id": "ge",
+          "type": "critique"
+        }
+      ],
+      "work": "“The Use of Knowledge in Society”",
+      "influences": [
+        "calculation"
+      ]
     },
     {
       "id": "bounded",
       "name": "Bounded rationality",
       "year": 1955,
       "section": "inst",
-      "school": "institutional",
+      "school": "behavioral",
       "kind": "concept",
       "figures": "Herbert Simon, “A Behavioral Model of Rational Choice”",
       "note": "Agents cannot optimise over everything; they satisfice with rules of thumb. The gap between model and mind becomes a legitimate object of study rather than a residual.",
-      "parents": [{ "id": "ge", "type": "critique" }]
+      "parents": [
+        {
+          "id": "ge",
+          "type": "critique"
+        },
+        {
+          "id": "vnm",
+          "type": "critique"
+        }
+      ],
+      "work": "“A Behavioral Model of Rational Choice”",
+      "influences": []
     },
     {
       "id": "alertness",
@@ -676,46 +1281,1074 @@
       "kind": "concept",
       "figures": "Israel Kirzner, Competition and Entrepreneurship",
       "note": "Equilibrium analysis has no room for the entrepreneur. Alertness to unexploited profit opportunities drives the market toward — but never quite to — equilibrium.",
-      "parents": [{ "id": "knowledge", "type": "builds" }]
+      "parents": [
+        {
+          "id": "knowledge",
+          "type": "builds"
+        }
+      ],
+      "work": "Competition and Entrepreneurship",
+      "influences": []
     },
     {
       "id": "prospect",
       "name": "Prospect theory",
       "year": 1979,
       "section": "inst",
-      "school": "institutional",
+      "school": "behavioral",
       "kind": "theory",
       "figures": "Daniel Kahneman & Amos Tversky",
       "note": "Losses hurt more than equivalent gains please, and evaluation depends on a reference point. A descriptive theory of choice replaces expected utility rather than repairing it.",
-      "parents": [{ "id": "bounded", "type": "builds" }, { "id": "ordinal", "type": "critique" }]
+      "parents": [
+        {
+          "id": "bounded",
+          "type": "builds"
+        },
+        {
+          "id": "ordinal",
+          "type": "critique"
+        },
+        {
+          "id": "allais",
+          "type": "builds"
+        }
+      ],
+      "work": "“Prospect Theory: An Analysis of Decision under Risk”",
+      "influences": []
     },
     {
       "id": "mentalaccounting",
       "name": "Mental accounting",
       "year": 1985,
       "section": "inst",
-      "school": "institutional",
+      "school": "behavioral",
       "kind": "concept",
       "figures": "Richard Thaler, “Mental Accounting and Consumer Choice”",
       "note": "People sort money into separate mental budgets — rent, windfall, holiday — and treat them as non-fungible. Violates the fungibility assumption at the heart of standard consumer theory.",
-      "parents": [{ "id": "prospect", "type": "builds" }]
+      "parents": [
+        {
+          "id": "prospect",
+          "type": "builds"
+        }
+      ],
+      "work": "“Mental Accounting and Consumer Choice”",
+      "influences": []
     },
     {
       "id": "nudge",
       "name": "Nudges",
       "year": 2008,
       "section": "inst",
-      "school": "institutional",
+      "school": "behavioral",
       "kind": "mechanism",
       "figures": "Richard Thaler & Cass Sunstein, Nudge",
       "note": "Defaults, framing and salience steer behaviour without changing prices or forbidding options. Choice architecture becomes a policy instrument.",
-      "parents": [{ "id": "mentalaccounting", "type": "builds" }]
+      "parents": [
+        {
+          "id": "mentalaccounting",
+          "type": "builds"
+        }
+      ],
+      "work": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+      "influences": []
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "xenophon",
+      "name": "Oeconomicus",
+      "year": -362,
+      "dateType": "circa",
+      "dateLabel": "c. 362 BCE",
+      "section": "foundations",
+      "school": "early",
+      "kind": "concept",
+      "figures": "Xenophon",
+      "work": "Oeconomicus",
+      "workType": "Socratic dialogue",
+      "note": "A dialogue about running a household estate, the oikos, which gives economics its name. It treats the estate as something to be ordered and measured: a good manager knows what each task yields and keeps the workforce healthy and busy. It praises agriculture as the foundation of household wealth and treats money only as a means, not as wealth itself.",
+      "dateNote": "Scholars lean towards a late date in Xenophon's life for its composition, perhaps after 362 BCE. No ancient source gives a precise year.",
+      "rootNote": "No earlier economic writing is known that it draws on. It is one of the starting points of the written tradition."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "aristotle",
+      "name": "Politics & Ethics",
+      "year": -335,
+      "yearEnd": -323,
+      "dateType": "range",
+      "dateLabel": "335–323 BCE",
+      "section": "foundations",
+      "school": "early",
+      "kind": "theory",
+      "figures": "Aristotle",
+      "work": "Politics, Book I; Nicomachean Ethics, Book V",
+      "workType": "treatise",
+      "note": "Aristotle separates wealth for the household, which has a natural limit, from money-making without limit. In the Ethics he explains exchange between people with different skills, the role of money as a measure that makes goods comparable, and the difference between using a thing and trading it. He also condemns charging interest on loans, an argument that shaped teaching about lending for centuries.",
+      "dateNote": "Aristotle worked on the Politics between 335 and 323 BCE while teaching in Athens. The text was probably arranged later, so a single year cannot be given.",
+      "rootNote": "It draws on Plato and on the constitutions Aristotle studied, not on an earlier economic text. Xenophon's dialogue is a parallel starting point rather than a source."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "arthashastra",
+      "name": "Arthashastra",
+      "year": -150,
+      "yearEnd": 300,
+      "dateType": "contested",
+      "dateLabel": "c. 150 BCE–300 CE",
+      "section": "foundations",
+      "school": "early",
+      "kind": "doctrine",
+      "figures": "Attributed to Kauṭilya",
+      "work": "Arthashastra",
+      "workType": "manual of government",
+      "note": "A Sanskrit manual of government that gives much space to the treasury: land revenue and how it is assessed, taxes on trade, state monopolies such as mining and salt, wages, and the control of weights and prices. It describes an appointed administration that must account for its revenue. It is a guide for a ruler's officials rather than a philosophical argument about the household.",
+      "dateNote": "The text was built in layers. Its oldest sources are dated roughly 150 BCE to 50 CE and the surviving redaction to about 175 to 300 CE, although tradition attributes it to Kauṭilya and dates it to the 3rd century BCE.",
+      "rootNote": "An independent Indian tradition of statecraft. It does not descend from the Greek texts shown beside it."
+    },
+    {
+      "parents": [
+        {
+          "id": "aristotle",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "aquinas",
+      "name": "Just price & usury",
+      "year": 1265,
+      "yearEnd": 1274,
+      "dateType": "range",
+      "dateLabel": "1265–74",
+      "section": "foundations",
+      "school": "early",
+      "kind": "doctrine",
+      "figures": "Thomas Aquinas",
+      "work": "Summa Theologiae, II-II, questions 77 and 78",
+      "workType": "summa",
+      "note": "Aquinas asks what makes a sale just and whether a lender may charge for the use of money. He answers with Aristotle: a price is just when it matches the thing's value, and interest is wrong because money is consumed in use and so cannot be rented out. These questions kept economic reasoning alive in the universities and framed policy on lending for centuries.",
+      "dateNote": "The Summa Theologiae was written from about 1265 and left unfinished at Aquinas's death in 1274."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "khaldun",
+      "name": "Muqaddimah",
+      "year": 1377,
+      "dateType": "exact",
+      "dateLabel": "1377",
+      "section": "foundations",
+      "school": "early",
+      "kind": "theory",
+      "figures": "Ibn Khaldun",
+      "work": "Muqaddimah (Introduction to the Kitāb al-ʻIbar)",
+      "workType": "introduction",
+      "note": "An introduction to a history of the world that explains how civilisation, crafts and wealth rise with political unity and decline with it. Ibn Khaldun links prosperity to the division of labour and the size of the city, and observes that a new dynasty taxes lightly and collects much, while an old one raises taxes until its revenue falls. These passages are often read as early statements of ideas later credited to Smith and to modern theories of taxation.",
+      "rootNote": "An independent North African analysis of dynasties and taxation. It had no known influence on the European lineage shown here."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "mercantilism",
+      "name": "Mercantilism",
+      "year": 1500,
+      "yearEnd": 1750,
+      "dateType": "diffuse",
+      "dateLabel": "16th c.–1750",
+      "section": "mercantile",
+      "school": "merc",
+      "kind": "doctrine",
+      "figures": "A doctrine, not a school with a founder",
+      "work": "Thomas Mun, England's Treasure by Forraign Trade (written in the 1620s, published 1664)",
+      "workType": "pamphlet and policy",
+      "note": "The view that a state grows strong by exporting more than it imports and by accumulating precious metals, supported by tariffs, trading monopolies and navigation laws. Writers and ministers such as Thomas Mun in England and Jean-Baptiste Colbert in France developed it. Adam Smith later attacked it as the 'mercantile system', and his name is how a loosely connected group of pamphleteers became one 'school'.",
+      "dateNote": "The bar runs from the 16th century, when the doctrine became dominant, to 1750, where the classical school begins on this chart. The word itself is a critic's label and entered English from German only in the early 19th century.",
+      "rootNote": "No founding text. It was a cluster of writers and officials, and the word for it came into English only in the early 19th century, after its heyday."
+    },
+    {
+      "parents": [
+        {
+          "id": "mercantilism",
+          "type": "critique"
+        }
+      ],
+      "influences": [],
+      "id": "hume",
+      "name": "Price–specie flow",
+      "year": 1752,
+      "dateType": "exact",
+      "dateLabel": "1752",
+      "section": "money",
+      "school": "classical",
+      "kind": "theory",
+      "figures": "David Hume",
+      "work": "“Of the Balance of Trade”, Political Discourses",
+      "workType": "essay",
+      "note": "Hume argued that a trade surplus cannot last. The gold it brings in raises prices at home, which makes exports dearer and imports cheaper until the flow reverses. Because it shows money finding its own level between countries, the argument became the standard answer to the mercantilist goal of piling up bullion. It also fed the quantity theory of money."
+    },
+    {
+      "parents": [
+        {
+          "id": "mercantilism",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "cantillon",
+      "name": "Essai (Cantillon)",
+      "year": 1730,
+      "yearEnd": 1755,
+      "dateType": "range",
+      "dateLabel": "c. 1730–55",
+      "section": "value",
+      "school": "classical",
+      "kind": "theory",
+      "figures": "Richard Cantillon",
+      "work": "Essai sur la Nature du Commerce en Général",
+      "workType": "essay",
+      "note": "A banker's account of how prices, incomes and trade fit together, built on the idea that land and labour are the sources of wealth and that spending flows between social classes. Cantillon described the entrepreneur as someone who takes risks for an uncertain return, and he showed how money entering a country raises prices unevenly. The physiocrats learned directly from the book.",
+      "dateNote": "Cantillon died in 1734. His manuscript, written around 1730, circulated privately and was only published in 1755, so it is unclear when its ideas first reached other writers."
+    },
+    {
+      "parents": [
+        {
+          "id": "cantillon",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "physiocrats",
+      "name": "Tableau économique",
+      "year": 1758,
+      "dateType": "exact",
+      "dateLabel": "1758",
+      "section": "value",
+      "school": "classical",
+      "kind": "model",
+      "figures": "François Quesnay",
+      "work": "Tableau économique",
+      "workType": "diagram and treatise",
+      "note": "Quesnay drew the economy as a circular flow of spending between farmers, landowners and artisans, and argued that only agriculture yields a surplus, which he called the net product. The picture made the economy a system that can be analysed in terms of flows and reproduction, and it is an ancestor of national accounting. The group's slogan of laissez-faire passed to the next generation."
+    },
+    {
+      "parents": [
+        {
+          "id": "mercantilism",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "hamilton",
+      "name": "Report on Manufactures",
+      "year": 1791,
+      "dateType": "exact",
+      "dateLabel": "1791",
+      "section": "mercantile",
+      "school": "merc",
+      "kind": "doctrine",
+      "figures": "Alexander Hamilton",
+      "work": "Report on Manufactures",
+      "workType": "state report",
+      "note": "Hamilton argued that the young United States should use tariffs, subsidies and other aids to build manufacturing rather than remain a supplier of raw materials. His case rested on national security and on the gains from having many kinds of industry, not on a favourable balance of trade. It became the reference point for later arguments to protect infant industries."
+    },
+    {
+      "parents": [
+        {
+          "id": "hamilton",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "list",
+      "name": "National System",
+      "year": 1841,
+      "dateType": "exact",
+      "dateLabel": "1841",
+      "section": "mercantile",
+      "school": "merc",
+      "kind": "theory",
+      "figures": "Friedrich List",
+      "work": "The National System of Political Economy",
+      "workType": "treatise",
+      "note": "List argued that free trade suits countries that already have industry, while latecomers need temporary protection to build what he called productive power. He praised Hamilton's report, having lived in the United States, and his writings fed protectionist policy there and in Germany. His nationalism put him outside the classical mainstream."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "hist",
+      "name": "German Historical School",
+      "year": 1843,
+      "yearEnd": 1883,
+      "dateType": "range",
+      "dateLabel": "1843–83",
+      "section": "inst",
+      "school": "institutional",
+      "kind": "method",
+      "figures": "Wilhelm Roscher, Bruno Hildebrand, Karl Knies, later Gustav Schmoller",
+      "work": "Roscher, Grundriß zu Vorlesungen über die Staatswissenschaft nach geschichtlicher Methode",
+      "workType": "programmatic outline",
+      "note": "These economists argued that economic rules depend on a nation's history and stage of development, and should be studied with historical materials rather than abstract theory. Their quarrel with Carl Menger over method in the 1880s made the argument famous. The school shaped Max Weber and, through students who trained in Germany, the American institutionalists.",
+      "dateNote": "A school rather than a single work. 1843 is the year of Roscher's founding outline; 1883 is the year Menger's reply opened the battle of methods.",
+      "rootNote": "It rejected the classical claim to universal laws and drew on history and law instead, so it has no single economic ancestor."
+    },
+    {
+      "parents": [
+        {
+          "id": "ltv",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "mill",
+      "name": "Principles (Mill)",
+      "year": 1848,
+      "dateType": "exact",
+      "dateLabel": "1848",
+      "section": "value",
+      "school": "classical",
+      "kind": "theory",
+      "figures": "John Stuart Mill",
+      "work": "Principles of Political Economy",
+      "workType": "treatise",
+      "note": "Mill organised the whole of classical economics into one textbook that dominated teaching for decades. He kept the labour theory of value but softened it, and he separated the laws of production, which he saw as fixed, from the rules of distribution, which society chooses. His chapters on the stationary state made him the most open-minded of the classical writers."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "cournot",
+      "name": "Cournot duopoly",
+      "year": 1838,
+      "dateType": "exact",
+      "dateLabel": "1838",
+      "section": "micro",
+      "school": "info",
+      "kind": "model",
+      "figures": "Antoine Augustin Cournot",
+      "work": "Recherches sur les principes mathématiques de la théorie des richesses",
+      "workType": "mathematical treatise",
+      "note": "Cournot analysed two sellers of the same good, each choosing an output while taking the other's as given, and found the stable outcome now called the Cournot equilibrium. It was the first solution of a problem of strategic interdependence in economics. He also gave the first modern treatment of monopoly pricing, built on a demand curve.",
+      "rootNote": "Cournot was a mathematician and administrator who drew on probability rather than on existing economic writing. His book was ignored by economists for decades."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "gossen",
+      "name": "Gossen's laws",
+      "year": 1854,
+      "dateType": "exact",
+      "dateLabel": "1854",
+      "section": "value",
+      "school": "neoclassical",
+      "kind": "law",
+      "figures": "Hermann Heinrich Gossen",
+      "work": "Entwickelung der Gesetze des menschlichen Verkehrs",
+      "workType": "treatise",
+      "note": "Gossen stated the two laws of marginal utility before anyone else: the pleasure from each extra unit of a good fades, and a person allocates spending so that the last unit of each good gives equal satisfaction. His book found almost no readers. Jevons and Walras later acknowledged him, which makes him a classic case of an idea that appeared before the profession was ready for it.",
+      "dateNote": "The publication year is exact, but its influence begins about twenty years later: Jevons and Walras learned of the book only after 1871.",
+      "rootNote": "He worked in isolation and his book sold so poorly that he withdrew it. The marginalists of the 1870s discovered it only after publishing their own ideas."
+    },
+    {
+      "parents": [
+        {
+          "id": "marginal",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "bohm",
+      "name": "Capital & Interest",
+      "year": 1889,
+      "dateType": "exact",
+      "dateLabel": "1889",
+      "section": "value",
+      "school": "austrian",
+      "kind": "theory",
+      "figures": "Eugen von Böhm-Bawerk",
+      "work": "Capital and Interest, Volume II: Positive Theory of Capital",
+      "workType": "treatise",
+      "note": "Böhm-Bawerk explained interest and capital from time. Production is roundabout, goods in hand are worth more than the same goods later, and so people lend and invest only if they receive interest. His history and criticism of earlier interest theories were widely read, and his critique of Marx attacked the labour theory of value at its root."
+    },
+    {
+      "parents": [
+        {
+          "id": "bohm",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "ge"
+      ],
+      "id": "wicksell",
+      "name": "Natural rate of interest",
+      "year": 1898,
+      "dateType": "exact",
+      "dateLabel": "1898",
+      "section": "money",
+      "school": "neoclassical",
+      "kind": "theory",
+      "figures": "Knut Wicksell",
+      "work": "Interest and Prices (Geldzins und Güterpreise)",
+      "workType": "treatise",
+      "note": "Wicksell separated the market rate of interest, set by banks, from a natural rate, set by the return on real investment. If banks lend below the natural rate, prices rise in a cumulative process with no built-in limit; if they lend above it, prices fall. This made the price level depend on bank credit and interest rates. It shaped both the Austrian theory of the business cycle and Keynes's monetary thinking."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "bachelier",
+      "name": "Random walk",
+      "year": 1900,
+      "dateType": "exact",
+      "dateLabel": "1900",
+      "section": "finance",
+      "school": "info",
+      "kind": "model",
+      "figures": "Louis Bachelier",
+      "work": "Théorie de la spéculation",
+      "workType": "mathematical thesis",
+      "note": "Bachelier modelled stock prices as a random walk, in which successive price changes are independent and their spread widens with the square root of time. He used the model to price options, decades before Black and Scholes. His examiners praised the thesis, but it found no readers in economics. Similar mathematics was developed for the motion of pollen grains in water by Einstein in 1905.",
+      "rootNote": "A mathematics thesis on the Paris exchange. It had no economic predecessor, was ignored for half a century, and was noticed in the 1950s after the same mathematics had been invented again for physics."
+    },
+    {
+      "parents": [
+        {
+          "id": "paretoeff",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "externalities"
+      ],
+      "id": "kaldor",
+      "name": "Kaldor–Hicks test",
+      "year": 1939,
+      "dateType": "exact",
+      "dateLabel": "1939",
+      "section": "welfare",
+      "school": "neoclassical",
+      "kind": "method",
+      "figures": "Nicholas Kaldor and John Hicks",
+      "work": "Kaldor, “Welfare Propositions of Economics and Interpersonal Comparisons of Utility”; Hicks, “The Foundations of Welfare Economics”",
+      "workType": "two papers",
+      "note": "A change that makes the rich richer and the poor poorer fails Pareto's test even if it creates more wealth than it destroys. Kaldor and Hicks argued that such a change is still desirable if the gainers could compensate the losers and still be better off. This potential-compensation test founded the new welfare economics and underlies the cost-benefit analysis used by governments today."
+    },
+    {
+      "parents": [
+        {
+          "id": "ge",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "calculation"
+      ],
+      "id": "lange",
+      "name": "Market socialism",
+      "year": 1936,
+      "yearEnd": 1937,
+      "dateType": "range",
+      "dateLabel": "1936–37",
+      "section": "inst",
+      "school": "info",
+      "kind": "model",
+      "figures": "Oskar Lange",
+      "work": "“On the Economic Theory of Socialism”, Review of Economic Studies",
+      "workType": "two-part article",
+      "note": "Lange accepted Mises's point that prices are indispensable but denied that they require private ownership. Planners, he argued, could set prices, observe shortages and surpluses and adjust them exactly as a market would, while the profits stayed public. His model convinced many economists for a decade, until Hayek argued that planners could never gather the knowledge they would need.",
+      "dateNote": "The article appeared in two parts, in 1936 and 1937, so the bar covers both years."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "vnm",
+      "name": "Theory of Games",
+      "year": 1944,
+      "dateType": "exact",
+      "dateLabel": "1944",
+      "section": "micro",
+      "school": "info",
+      "kind": "theory",
+      "figures": "John von Neumann and Oskar Morgenstern",
+      "work": "Theory of Games and Economic Behavior",
+      "workType": "treatise",
+      "note": "The book set out a mathematics of strategy in which players choose moves to improve their own payoff while anticipating the moves of others. Von Neumann had already proved that two-person zero-sum games always have a solution in mixed strategies. The book also derived conditions under which a person's preferences can be represented by expected utility, a tool later used everywhere from finance to macroeconomics.",
+      "rootNote": "It grew out of von Neumann's 1928 paper on the mathematics of parlor games, not out of economic theory."
+    },
+    {
+      "parents": [
+        {
+          "id": "ge",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "vnm"
+      ],
+      "id": "arrowdebreu",
+      "name": "Arrow–Debreu equilibrium",
+      "year": 1954,
+      "dateType": "exact",
+      "dateLabel": "1954",
+      "section": "value",
+      "school": "neoclassical",
+      "kind": "theorem",
+      "figures": "Kenneth Arrow and Gérard Debreu",
+      "work": "“Existence of an Equilibrium for a Competitive Economy”, Econometrica",
+      "workType": "article",
+      "note": "Walras counted equations and unknowns but never proved that a set of prices clearing every market exists. Arrow and Debreu used recent mathematics, fixed-point theorems, to show that under stated conditions such an equilibrium does exist. Together with proofs that it is efficient, this became the rigorous core of neoclassical theory."
+    },
+    {
+      "parents": [
+        {
+          "id": "effectivedemand",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "harrod",
+      "name": "Harrod–Domar growth",
+      "year": 1939,
+      "yearEnd": 1946,
+      "dateType": "range",
+      "dateLabel": "1939–46",
+      "section": "macro",
+      "school": "keynesian",
+      "kind": "model",
+      "figures": "Roy Harrod and Evsey Domar",
+      "work": "Harrod, “An Essay in Dynamic Theory”; Domar, “Capital Expansion, Rate of Growth, and Employment”",
+      "workType": "two papers",
+      "note": "Harrod asked what growth rate keeps investment just large enough to absorb saving at full employment, and found the economy balanced on a knife-edge: any departure from the warranted path makes itself worse. Domar reached a matching formula independently. Their model made growth a Keynesian problem and set the question that Solow answered in 1956."
+    },
+    {
+      "parents": [
+        {
+          "id": "islm",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "mundell",
+      "name": "Mundell–Fleming",
+      "year": 1962,
+      "yearEnd": 1963,
+      "dateType": "range",
+      "dateLabel": "1962–63",
+      "section": "macro",
+      "school": "keynesian",
+      "kind": "model",
+      "figures": "Robert Mundell and Marcus Fleming",
+      "work": "Fleming, “Domestic Financial Policies under Fixed and under Floating Exchange Rates”; Mundell, “Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates”",
+      "workType": "two papers",
+      "note": "The model extends IS-LM to an open economy and shows that the power of policy depends on the exchange-rate regime. With fixed exchange rates and mobile capital, fiscal policy works and monetary policy does not; with floating rates the reverse holds. From it comes the impossible trinity: a country cannot combine fixed exchange rates, free capital movement and an independent monetary policy."
+    },
+    {
+      "parents": [
+        {
+          "id": "ratsexp",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "naturalrate"
+      ],
+      "id": "lucas72",
+      "name": "Islands model",
+      "year": 1972,
+      "dateType": "exact",
+      "dateLabel": "1972",
+      "section": "macro",
+      "school": "newclass",
+      "kind": "model",
+      "figures": "Robert Lucas",
+      "work": "“Expectations and the Neutrality of Money”, Journal of Economic Theory",
+      "workType": "article",
+      "note": "Lucas built a model in which people see the price of what they sell more clearly than prices in general. An unexpected rise in the money supply therefore makes them work more, before they realise that all prices have risen. Output moves only in response to surprises, and expected changes in money have no real effect. The model explained business cycles with rational people and flexible prices."
+    },
+    {
+      "parents": [
+        {
+          "id": "paretoeff",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "vnm"
+      ],
+      "id": "arrow",
+      "name": "Impossibility theorem",
+      "year": 1951,
+      "dateType": "exact",
+      "dateLabel": "1951",
+      "section": "welfare",
+      "school": "info",
+      "kind": "theorem",
+      "figures": "Kenneth Arrow",
+      "work": "Social Choice and Individual Values",
+      "workType": "monograph",
+      "note": "Arrow listed a few mild conditions that any fair way of combining individual rankings into a social ranking should meet, among them that no single person's preferences should decide the outcome. He proved that no voting rule can satisfy all of them when there are more than two options. The theorem showed that there is no perfect way to turn individual preferences into a collective choice and began modern social choice theory."
+    },
+    {
+      "parents": [
+        {
+          "id": "vnm",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "markowitz",
+      "name": "Portfolio selection",
+      "year": 1952,
+      "dateType": "exact",
+      "dateLabel": "1952",
+      "section": "finance",
+      "school": "info",
+      "kind": "model",
+      "figures": "Harry Markowitz",
+      "work": "“Portfolio Selection”, Journal of Finance",
+      "workType": "article",
+      "note": "Markowitz showed that a rational investor should judge a portfolio by its expected return and by the variance of that return, and should diversify, because assets that move differently reduce risk without reducing return. The analysis treated risk as something to be measured rather than avoided. It was extended into the capital asset pricing model in the 1960s."
+    },
+    {
+      "parents": [
+        {
+          "id": "markowitz",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "capm",
+      "name": "CAPM",
+      "year": 1964,
+      "yearEnd": 1966,
+      "dateType": "range",
+      "dateLabel": "1964–66",
+      "section": "finance",
+      "school": "info",
+      "kind": "model",
+      "figures": "William Sharpe, John Lintner and Jan Mossin",
+      "work": "Sharpe, “Capital Asset Prices”; Lintner, 1965; Mossin, 1966",
+      "workType": "three papers",
+      "note": "The capital asset pricing model asks what happens when every investor holds a diversified portfolio. It concludes that an asset's expected return depends only on its sensitivity to the market as a whole, its beta, and not on its specific risk, which diversification removes. For decades beta was the standard measure of the cost of capital, and its later failures inspired the study of market anomalies."
+    },
+    {
+      "parents": [
+        {
+          "id": "bachelier",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "emh",
+      "name": "Efficient markets",
+      "year": 1970,
+      "dateType": "exact",
+      "dateLabel": "1970",
+      "section": "finance",
+      "school": "info",
+      "kind": "theory",
+      "figures": "Eugene Fama",
+      "work": "“Efficient Capital Markets: A Review of Theory and Empirical Work”, Journal of Finance",
+      "workType": "review article",
+      "note": "Fama defined an efficient market as one in which prices reflect all available information, so that no one can beat the market by studying it. He reviewed the theory and the evidence, much of it tests that share price changes look like a random walk. The hypothesis became the benchmark for judging financial markets, and the debate over its exceptions drove the growth of behavioural finance."
+    },
+    {
+      "parents": [
+        {
+          "id": "capm",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "bachelier"
+      ],
+      "id": "bs",
+      "name": "Black–Scholes",
+      "year": 1973,
+      "dateType": "exact",
+      "dateLabel": "1973",
+      "section": "finance",
+      "school": "info",
+      "kind": "model",
+      "figures": "Fischer Black, Myron Scholes and Robert Merton",
+      "work": "“The Pricing of Options and Corporate Liabilities”, Journal of Political Economy",
+      "workType": "article",
+      "note": "Black and Scholes derived a formula for the price of an option that does not depend on the buyer's attitude to risk. The trick is to combine the option with a continually adjusted holding of the underlying asset so that the risks cancel, leaving a position that must earn the risk-free rate of interest. Merton generalised the result. The formula made trading in options a practical industry."
+    },
+    {
+      "parents": [
+        {
+          "id": "emh",
+          "type": "critique"
+        }
+      ],
+      "influences": [],
+      "id": "shiller",
+      "name": "Excess volatility",
+      "year": 1981,
+      "dateType": "exact",
+      "dateLabel": "1981",
+      "section": "finance",
+      "school": "info",
+      "kind": "method",
+      "figures": "Robert Shiller",
+      "work": "“Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?”, American Economic Review",
+      "workType": "article",
+      "note": "Shiller compared actual share prices with the present value of the dividends that were actually paid afterwards. He found that prices swing far more than later dividends justify, which is hard to explain if markets always price rationally. One answer was that discount rates vary with risk; another was that markets are moved by fashions and crowds. The test became a starting point for behavioural finance."
+    },
+    {
+      "parents": [
+        {
+          "id": "tcosts",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "coase60",
+      "name": "The Coase theorem",
+      "year": 1960,
+      "dateType": "exact",
+      "dateLabel": "1960",
+      "section": "inst",
+      "school": "institutional",
+      "kind": "theorem",
+      "figures": "Ronald Coase",
+      "work": "“The Problem of Social Cost”, Journal of Law and Economics",
+      "workType": "article",
+      "note": "Coase considered a factory whose smoke harms a neighbour. If bargaining is costless, the two sides will reach the efficient outcome whatever the law says about who must pay, so the legal rule only decides who gets the money. When bargaining is costly, the law matters and should be chosen to keep the total of harm and bargaining costs low. The result, later named the Coase theorem, underlies the economic analysis of law."
+    },
+    {
+      "parents": [
+        {
+          "id": "vnm",
+          "type": "critique"
+        }
+      ],
+      "influences": [],
+      "id": "allais",
+      "name": "Allais paradox",
+      "year": 1953,
+      "dateType": "exact",
+      "dateLabel": "1953",
+      "section": "inst",
+      "school": "behavioral",
+      "kind": "debate",
+      "figures": "Maurice Allais",
+      "work": "“Le comportement de l'homme rationnel devant le risque”, Econometrica",
+      "workType": "article",
+      "note": "Allais constructed pairs of gambles in which most people choose in a way that expected utility theory calls inconsistent. The result showed that people treat small probabilities and certain gains differently from the theory's assumptions. For years it was treated as a curiosity, but it gave Kahneman and Tversky a starting point for a new theory of choice under risk."
+    },
+    {
+      "parents": [
+        {
+          "id": "imperfect",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "menu",
+      "name": "Menu costs",
+      "year": 1985,
+      "dateType": "exact",
+      "dateLabel": "1985",
+      "section": "macro",
+      "school": "newkeynesian",
+      "kind": "mechanism",
+      "figures": "N. Gregory Mankiw",
+      "work": "“Small Menu Costs and Large Business Cycles: A Macroeconomic Model of Monopoly”, Quarterly Journal of Economics",
+      "workType": "article",
+      "note": "Mankiw asked whether the small cost of changing prices, such as printing a new menu, can explain why prices fail to adjust in a recession. In a model with monopolistic competition he showed that it can. A firm that does not cut its price when demand falls loses little, but when all firms behave this way the effect on the economy is large. The paper reached a Keynesian conclusion about sticky prices while keeping firms fully rational."
+    },
+    {
+      "parents": [
+        {
+          "id": "lemons",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "efficiency",
+      "name": "Efficiency wages",
+      "year": 1984,
+      "dateType": "exact",
+      "dateLabel": "1984",
+      "section": "macro",
+      "school": "newkeynesian",
+      "kind": "mechanism",
+      "figures": "Carl Shapiro and Joseph Stiglitz",
+      "work": "“Equilibrium Unemployment as a Worker Discipline Device”, American Economic Review",
+      "workType": "article",
+      "note": "Why do firms not cut wages when workers are queuing for jobs? Because, Shapiro and Stiglitz answered, workers who are paid more have more to lose and so work harder. A firm that pays the lowest possible wage ends up with staff it cannot trust to work unsupervised. Firms therefore offer wages above the level that would clear the market, and the workers not hired remain unemployed."
+    },
+    {
+      "parents": [
+        {
+          "id": "rbc",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "islm",
+        "wicksell"
+      ],
+      "id": "nkdsg",
+      "name": "New Keynesian DSGE",
+      "year": 1997,
+      "yearEnd": 1999,
+      "dateType": "range",
+      "dateLabel": "1997–99",
+      "section": "macro",
+      "school": "newkeynesian",
+      "kind": "model",
+      "figures": "Goodfriend and King, Rotemberg and Woodford, Clarida, Galí and Gertler",
+      "work": "Goodfriend and King, “The New Neoclassical Synthesis and the Role of Monetary Policy”; Clarida, Galí and Gertler, “The Science of Monetary Policy: A New Keynesian Perspective”",
+      "workType": "two papers",
+      "note": "These models combine the methods of real business cycle theory, households and firms that optimise with rational expectations, with the Keynesian assumption that prices adjust slowly. The result is a system in which the central bank's interest-rate decisions affect output in the short run and inflation in the long run. A three-equation version, an IS curve, a Phillips curve and an interest-rate rule, replaced IS-LM as the standard teaching model."
+    },
+    {
+      "parents": [
+        {
+          "id": "nkdsg",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "hank",
+      "name": "HANK models",
+      "year": 2018,
+      "dateType": "exact",
+      "dateLabel": "2018",
+      "section": "macro",
+      "school": "newkeynesian",
+      "kind": "model",
+      "figures": "Greg Kaplan, Benjamin Moll and Giovanni Violante",
+      "work": "“Monetary Policy According to HANK”, American Economic Review",
+      "workType": "article",
+      "note": "Standard macroeconomic models assume a single representative household. Heterogeneous-agent New Keynesian models let households differ in income, wealth and in how easily they can borrow. The difference matters: a fall in interest rates helps borrowers and hurts savers in ways that the average household hides. The models became a main direction of research after the financial crisis."
+    },
+    {
+      "parents": [
+        {
+          "id": "effectivedemand",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "minsky",
+      "name": "Financial instability",
+      "year": 1986,
+      "dateType": "exact",
+      "dateLabel": "1986",
+      "section": "macro",
+      "school": "keynesian",
+      "kind": "theory",
+      "figures": "Hyman Minsky",
+      "work": "Stabilizing an Unstable Economy",
+      "workType": "treatise",
+      "note": "Minsky argued that stability breeds instability. After a run of good years, firms, banks and households take on more debt, moving from safe borrowing to positions in which interest can be paid only by borrowing more. A small shock then forces them to sell assets, which drives prices down further. Largely ignored before 2008, his account of a debt-driven collapse was widely invoked during that crisis."
+    },
+    {
+      "parents": [
+        {
+          "id": "coase60",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "north",
+      "name": "Institutions & growth",
+      "year": 1990,
+      "dateType": "exact",
+      "dateLabel": "1990",
+      "section": "inst",
+      "school": "institutional",
+      "kind": "theory",
+      "figures": "Douglass North",
+      "work": "Institutions, Institutional Change and Economic Performance",
+      "workType": "treatise",
+      "note": "North defined institutions as the rules of the game, the formal laws and informal norms that shape how people deal with each other. Economies grow, he argued, when institutions keep transaction costs low and reward productive activity, and they stagnate when institutions reward taking wealth from others. He applied the idea to the rise of Western Europe and to why reforms fail when laws change but norms do not."
+    },
+    {
+      "parents": [
+        {
+          "id": "externalities",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "boulding",
+      "name": "Spaceship Earth",
+      "year": 1966,
+      "dateType": "exact",
+      "dateLabel": "1966",
+      "section": "ecology",
+      "school": "institutional",
+      "kind": "concept",
+      "figures": "Kenneth Boulding",
+      "work": "“The Economics of the Coming Spaceship Earth”",
+      "workType": "essay",
+      "note": "Boulding contrasted a cowboy economy of open resources and endless waste with a spaceman economy in which the Earth is a closed system and materials must circulate. Growth in the physical throughput of the economy, he argued, cannot continue on a finite planet, so economics should pay attention to the state of its stocks rather than only to the flow of production. The essay became a founding text of ecological economics."
+    },
+    {
+      "parents": [
+        {
+          "id": "boulding",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "dice",
+      "name": "Climate economics (DICE)",
+      "year": 1992,
+      "dateType": "exact",
+      "dateLabel": "1992",
+      "section": "ecology",
+      "school": "institutional",
+      "kind": "model",
+      "figures": "William Nordhaus",
+      "work": "“An Optimal Transition Path for Controlling Greenhouse Gases”, Science",
+      "workType": "article and model",
+      "note": "Nordhaus built a model that links economic output, carbon emissions, the climate and the damage it causes, and then calculates the path of emissions control that maximises global welfare. The model made climate change a standard problem of externalities and discounting. Its conclusion, that gradual cuts are justified, depends on how future damage is discounted, which is why it is compared with the more urgent Stern Review."
+    },
+    {
+      "parents": [
+        {
+          "id": "dice",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "stern",
+      "name": "Stern Review",
+      "year": 2006,
+      "dateType": "exact",
+      "dateLabel": "2006",
+      "section": "ecology",
+      "school": "institutional",
+      "kind": "method",
+      "figures": "Nicholas Stern",
+      "work": "The Economics of Climate Change: The Stern Review",
+      "workType": "review",
+      "note": "The review, commissioned by the British government, estimated the costs of climate change and of preventing it. It concluded that spending about one per cent of world income a year on cutting emissions would avoid damage of between five and twenty per cent of world income. The main reason its answer differed from Nordhaus's was ethical: it gave the welfare of future generations nearly the same weight as our own. The debate made discounting the central question of climate economics."
+    },
+    {
+      "parents": [
+        {
+          "id": "boulding",
+          "type": "builds"
+        }
+      ],
+      "influences": [],
+      "id": "raworth",
+      "name": "Doughnut economics",
+      "year": 2017,
+      "dateType": "exact",
+      "dateLabel": "2017",
+      "section": "ecology",
+      "school": "institutional",
+      "kind": "concept",
+      "figures": "Kate Raworth",
+      "work": "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist",
+      "workType": "book",
+      "note": "Raworth pictures a safe and just space for humanity as a ring. Its outer edge is set by planetary boundaries, such as climate change and biodiversity loss, and its inner edge by what everyone needs for a good life. Economics, she argues, should aim between the two. The book is a framework rather than a formal model, and it has been taken up by cities, starting with Amsterdam, as a planning tool."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "schelling",
+      "name": "Segregation model",
+      "year": 1971,
+      "dateType": "exact",
+      "dateLabel": "1971",
+      "section": "inst",
+      "school": "institutional",
+      "kind": "model",
+      "figures": "Thomas Schelling",
+      "work": "“Dynamic Models of Segregation”, Journal of Mathematical Sociology",
+      "workType": "article",
+      "note": "Schelling showed with a checkerboard that mild individual preferences can produce stark collective results. If each household wants only a few neighbours like itself and moves when it has none, the board ends up almost completely segregated. The model needed no malice and no computer, and it became the best-known example of a social pattern that emerges from simple rules. It inspired the agent-based models now used in economics.",
+      "rootNote": "Schelling invented the model with coins on a chessboard. It did not grow out of an earlier economic model."
+    },
+    {
+      "parents": [],
+      "influences": [],
+      "id": "arthur",
+      "name": "Increasing returns & lock-in",
+      "year": 1989,
+      "dateType": "exact",
+      "dateLabel": "1989",
+      "section": "inst",
+      "school": "institutional",
+      "kind": "model",
+      "figures": "W. Brian Arthur",
+      "work": "“Competing Technologies, Increasing Returns, and Lock-In by Historical Events”, Economic Journal",
+      "workType": "article",
+      "note": "Arthur studied technologies that improve the more people use them. In such markets small early events, rather than quality, can decide which technology wins: once one is ahead it attracts more users, and the others fall behind. The result is lock-in. The models challenged the assumption that markets always select the best outcome.",
+      "rootNote": "Arthur built his model on a probability experiment with urns published in 1923, not on an economic theory. Increasing returns had been mentioned before but not modelled."
+    },
+    {
+      "parents": [
+        {
+          "id": "calculation",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "wicksell"
+      ],
+      "id": "hayek31",
+      "name": "Prices & Production",
+      "year": 1931,
+      "dateType": "exact",
+      "dateLabel": "1931",
+      "section": "macro",
+      "school": "austrian",
+      "kind": "theory",
+      "figures": "Friedrich Hayek",
+      "work": "Prices and Production",
+      "workType": "lectures",
+      "note": "Hayek argued that when banks hold interest below its equilibrium level, credit expands, investment is drawn into long-dated projects and a boom follows that must end in a slump. The remedy is to let prices adjust, not to stimulate spending. In the early 1930s this was the main rival to Keynes's explanation of the Depression."
+    },
+    {
+      "parents": [
+        {
+          "id": "wicksell",
+          "type": "builds"
+        }
+      ],
+      "influences": [
+        "partial"
+      ],
+      "id": "treatise",
+      "name": "A Treatise on Money",
+      "year": 1930,
+      "dateType": "exact",
+      "dateLabel": "1930",
+      "section": "macro",
+      "school": "keynesian",
+      "kind": "theory",
+      "figures": "John Maynard Keynes",
+      "work": "A Treatise on Money",
+      "workType": "treatise",
+      "note": "Keynes's first attempt at monetary theory used Wicksell's distinction between the market and the natural rates of interest to explain movements in prices. When the market rate is low, investment exceeds saving and prices rise; when it is high, they fall. His Cambridge colleagues found the book's central equations unconvincing, and out of their seminars came the multiplier and then the General Theory."
     }
   ],
   "references": [
-    { "label": "Economy — ontological scaffold", "href": "/view.html?p=notes/social/meta/guide/economy.md" },
-    { "label": "Economic Facet", "href": "/view.html?p=notes/social/meta/facet/economic.md" },
-    { "label": "Economic Activity", "href": "/view.html?p=notes/social/dynamic/economic-activity.md" },
-    { "label": "Philosophia Socialium et Operis", "href": "/view.html?p=notes/philosophia-socialium-et-operis.md" }
+    {
+      "label": "Economy — ontological scaffold",
+      "href": "/view.html?p=notes/social/meta/guide/economy.md"
+    },
+    {
+      "label": "Economic Facet",
+      "href": "/view.html?p=notes/social/meta/facet/economic.md"
+    },
+    {
+      "label": "Economic Activity",
+      "href": "/view.html?p=notes/social/dynamic/economic-activity.md"
+    },
+    {
+      "label": "Philosophia Socialium et Operis",
+      "href": "/view.html?p=notes/philosophia-socialium-et-operis.md"
+    }
   ]
 }

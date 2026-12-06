@@ -22,7 +22,9 @@
   --accent-blue:#6ea8ff;
   --school-classical:#c9956c; --school-marxian:#c47d8a; --school-neoclassical:#6b8caa;
   --school-keynesian:#7ba388; --school-newclass:#9b7eb0; --school-austrian:#d4a857;
-  --school-institutional:#4dd4c4; --school-heterodox:#6ea8ff;
+  --school-newkeynesian:#159a9c; --school-behavioral:#cf4a86; --school-info:#3a93d6;
+  --school-early:#8a7a6a; --school-merc:#5f7d96;
+  --school-institutional:#7c9a3d; --school-heterodox:#6ea8ff; --edge-influence:#8a857a;
   --border-subtle:rgba(255,255,255,0.05); --border-medium:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.12);
   --card-bg:rgba(22,27,38,0.72); --nav-bg:rgba(11,14,20,0.85);
   --font-display:'Cormorant Garamond',serif; --font-body:'Inter',sans-serif; --font-mono:'JetBrains Mono',monospace;
@@ -38,7 +40,9 @@ html[data-theme="light"]{
   --accent-blue:#1f5fd6;
   --school-classical:#9a7b3f; --school-marxian:#a55a68; --school-neoclassical:#4e6e8c;
   --school-keynesian:#4e7a5e; --school-newclass:#7a5f8c; --school-austrian:#9a742f;
-  --school-institutional:#0e7c72; --school-heterodox:#1f5fd6;
+  --school-newkeynesian:#0b7c7e; --school-behavioral:#a82f66; --school-info:#1f6fae;
+  --school-early:#6f5f4f; --school-merc:#3f5f78;
+  --school-institutional:#5f7d2e; --school-heterodox:#1f5fd6; --edge-influence:#6f6a60;
   --border-subtle:rgba(20,22,30,0.10); --border-medium:rgba(20,22,30,0.14); --border-strong:rgba(20,22,30,0.22);
   --card-bg:rgba(255,253,248,0.72); --nav-bg:rgba(245,242,234,0.85);
   --shadow-sm:0 2px 8px rgba(0,0,0,0.08); --shadow-md:0 8px 24px rgba(0,0,0,0.10);
@@ -64,9 +68,8 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 /* ---------- viewbar ---------- */
 .viewbar{
   flex:0 0 auto;width:100%;max-width:1280px;margin:0 auto;
-  padding:.45rem 2rem;border-top:1px solid var(--border-medium);border-bottom:1px solid var(--border-strong);
-  background:var(--bg-surface);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
-  align-items:center;gap:1rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.02);
+  padding:.45rem 2rem .15rem;border:0;background:transparent;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;gap:1rem;
 }
 .vb-left,.vb-center,.vb-right{display:flex;align-items:center;gap:.4rem;min-width:0;flex-wrap:nowrap}
 .vb-center{justify-self:center}
@@ -199,7 +202,7 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 #edges .edge{pointer-events:none}
 #nodes{position:absolute;left:0;top:0}
 .node{
-  position:absolute;display:flex;flex-direction:column;gap:2px;padding:7px 10px 8px 11px;
+  position:absolute;display:flex;flex-direction:column;gap:2px;min-width:8rem;padding:7px 10px 8px 11px;
   border:1px solid var(--border-medium);border-left:3px solid var(--sc,var(--accent-gold));
   border-radius:7px;background:var(--card-bg);box-shadow:0 1px 2px rgba(0,0,0,.12);
   cursor:pointer;transition:opacity .2s ease,box-shadow .2s ease,transform .2s ease,border-color .2s;
@@ -208,6 +211,8 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 .node .nm{font-size:.73rem;font-weight:600;line-height:1.22;letter-spacing:-.005em;max-width:11.5rem;color:var(--text-primary)}
 .node .meta{display:flex;align-items:center;gap:.35rem;font-family:var(--font-mono);font-size:.5rem;color:var(--text-muted)}
 .node .kind-sym{font-family:var(--font-body);font-size:.62rem;color:var(--text-muted);line-height:1}
+.node .date-mark{font-family:var(--font-body);font-size:.58rem;color:var(--text-ghost);line-height:1}
+.node .meta .yr{white-space:nowrap}
 .node .yr{font-variant-numeric:tabular-nums;letter-spacing:.06em}
 .node:hover{box-shadow:var(--shadow-md);transform:translateY(-1px);border-color:var(--border-strong)}
 .node.lit{z-index:4;border-color:var(--border-strong);box-shadow:0 2px 8px rgba(0,0,0,.14)}
@@ -221,6 +226,11 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 }
 .edge.t-critique{stroke-dasharray:4 3.5}
 .edge.school-classical{stroke:var(--school-classical)}
+.edge.school-early{stroke:var(--school-early)}
+.edge.school-merc{stroke:var(--school-merc)}
+.edge.school-info{stroke:var(--school-info)}
+.edge.school-behavioral{stroke:var(--school-behavioral)}
+.edge.school-newkeynesian{stroke:var(--school-newkeynesian)}
 .edge.school-marxian{stroke:var(--school-marxian)}
 .edge.school-neoclassical{stroke:var(--school-neoclassical)}
 .edge.school-keynesian{stroke:var(--school-keynesian)}
@@ -229,10 +239,16 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 .edge.school-institutional{stroke:var(--school-institutional)}
 .edge.school-heterodox{stroke:var(--school-heterodox)}
 .edge.t-critique{stroke:var(--accent-rose)}
+.edge.t-influence{stroke:var(--edge-influence);stroke-dasharray:5 4}
 .edge.hovered{stroke-opacity:.58;stroke-width:1.6}
 .edge.traced{stroke-opacity:.9;stroke-width:1.9}
 .edge.hidden,.edge.off{stroke-opacity:0 !important}
 #mk-classical path{fill:var(--school-classical)}
+#mk-early path{fill:var(--school-early)}
+#mk-merc path{fill:var(--school-merc)}
+#mk-info path{fill:var(--school-info)}
+#mk-behavioral path{fill:var(--school-behavioral)}
+#mk-newkeynesian path{fill:var(--school-newkeynesian)}
 #mk-marxian path{fill:var(--school-marxian)}
 #mk-neoclassical path{fill:var(--school-neoclassical)}
 #mk-keynesian path{fill:var(--school-keynesian)}
@@ -241,6 +257,7 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 #mk-institutional path{fill:var(--school-institutional)}
 #mk-heterodox path{fill:var(--school-heterodox)}
 #mk-critique path{fill:var(--accent-rose)}
+#mk-influence path{fill:var(--edge-influence)}
 .yrlbl{font-size:9px;fill:var(--text-ghost);text-anchor:middle;font-family:var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:.05em}
 .rowlbl{
   font-size:8.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;fill:var(--text-muted);
@@ -253,6 +270,7 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 .axisline{stroke:var(--border-medium)}
 .tick{stroke:var(--border-medium)}
 .gridline{stroke:var(--border-subtle);stroke-opacity:.45}
+.era-title{fill:var(--text-ghost);font-size:8.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-family:var(--font-mono)}
 .stage-empty{
   position:absolute;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);
   width:min(21rem,calc(100% - 2rem));padding:1.1rem 1.2rem;text-align:center;
@@ -300,6 +318,14 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 }
 .detail-meta{font-family:var(--font-mono);font-size:.56rem;line-height:1.55;color:var(--text-muted)}
 .detail-note{font-size:.8rem;line-height:1.62;color:var(--text-secondary);margin:.8rem 0 .75rem}
+.detail-work{font-family:var(--font-display);font-size:.92rem;font-style:italic;line-height:1.45;color:var(--text-secondary);margin:.7rem 0 0}
+.detail-work span{font-family:var(--font-mono);font-style:normal;font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-ghost);margin-left:.45rem}
+.detail-certainty{font-size:.68rem;line-height:1.5;color:var(--text-muted);margin:.55rem 0 0;padding-left:.55rem;border-left:2px solid var(--border-strong)}
+.detail-root{font-size:.68rem;line-height:1.5;color:var(--text-muted);margin:.5rem 0 0;padding-left:.55rem;border-left:2px solid var(--accent-gold)}
+.rel-chip.infl{border-style:dashed;color:var(--text-ghost)}
+.rel-chip.infl:hover{border-color:var(--edge-influence);color:var(--text-secondary)}
+.era-band{fill:var(--text-primary);opacity:.018}
+.era-band.alt{opacity:.038}
 .detail-actions{display:flex;flex-wrap:wrap;gap:.35rem;margin:.15rem 0 .85rem}
 .dbtn{
   font-family:var(--font-mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;
@@ -353,7 +379,7 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
 }
 @media (max-width:760px){
   .masthead{padding-left:1.2rem;padding-right:1.2rem}
-  .viewbar{padding:.5rem 1.2rem}
+  .viewbar{padding:.5rem 1.2rem .1rem}
   .vb-left{flex-wrap:wrap}
   .workbench{padding:0 1.2rem 1.5rem}
   .stage{height:60vh;min-height:420px}
@@ -401,8 +427,8 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
     <span class="here">Atlas of Economic Epistemic Element Set</span>
   </nav>
   <h1 class="note-title">Atlas of Economic <em>Epistemic Element Set</em></h1>
-  <p class="subtitle">An evolutionary atlas of economic ideas. Each card is one epistemic element — a concept, law, theorem, model, mechanism, doctrine, debate, rule or method — placed at the year it entered the literature. Rows are thematic sections; colour is school metadata; solid arrows build, dashed arrows critique.</p>
-  <p class="subtitle subtitle-note">The timeline is the evolutionary axis: hover to see immediate connections, click to trace an idea’s full ancestry and descendants. Read it beside the <a href="/view.html?p=notes/social/meta/guide/economy.md">Economy guide</a>, the <a href="/view.html?p=notes/social/meta/facet/economic.md">Economic Facet</a> and <a href="/view.html?p=notes/social/dynamic/economic-activity.md">Economic Activity</a>.</p>
+  <p class="subtitle">An evolutionary atlas of economic ideas and the works that carry them. Each card is an idea, a doctrine, or a foundational work such as <em>Oeconomicus</em>, <em>Arthashastra</em>, <em>Muqaddimah</em> or the <em>Tableau économique</em>. Colour is school; solid arrows build, dashed arrows critique, grey arrows influence.</p>
+  <p class="subtitle subtitle-note">The timeline is the evolutionary axis. Hover for edges, click for lineage. Dates: <b>●</b> exact, <b>○</b> approximate, <b>↔</b> range, <b>≈</b> disputed. Read it beside the <a href="/view.html?p=notes/social/meta/guide/economy.md">Economy guide</a>, <a href="/view.html?p=notes/social/meta/facet/economic.md">Economic Facet</a> and <a href="/view.html?p=notes/social/dynamic/economic-activity.md">Economic Activity</a>.</p>
 </div>
 
 <div class="viewbar">
@@ -420,11 +446,13 @@ html[data-theme="light"] .relchip.active{background:rgba(154,123,63,.08)}
     <span id="zoomLabel">100%</span>
     <button type="button" class="tb" data-zoom="in" aria-label="Zoom in">+</button>
     <button type="button" class="tb" data-zoom="fit">Fit</button>
+    <button type="button" class="tb" id="toggleScale" aria-pressed="false" title="Compare with a true linear time scale">True scale</button>
   </div>
   <div class="vb-right">
     <span class="vb-label">Relations</span>
     <button type="button" class="relchip active" data-rel="builds" aria-pressed="true"><span class="edge-sym">→</span> builds</button>
     <button type="button" class="relchip active" data-rel="critique" aria-pressed="true"><span class="edge-sym">⇢</span> critiques</button>
+    <button type="button" class="relchip active" data-rel="influence" aria-pressed="true"><span class="edge-sym">⇢</span> influences</button>
   </div>
 </div>
 
@@ -523,36 +551,83 @@ var zoomLabel = document.getElementById("zoomLabel");
 var eraNote = document.getElementById("eraNote");
 
 var ERAS = [
-  { id: "18", label: "18th century", from: 1770, to: 1799 },
-  { id: "19", label: "19th century", from: 1800, to: 1899 },
-  { id: "20", label: "20th century", from: 1900, to: 1999 },
-  { id: "21", label: "21st century", from: 2000, to: 2030 }
+  { id: "antiquity", label: "Antiquity", from: -400, to: 500, weight: 0.30 },
+  { id: "medieval", label: "Medieval & Islamic", from: 500, to: 1450, weight: 0.30 },
+  { id: "mercantile", label: "Mercantilist era", short: "Mercantile", from: 1450, to: 1750, weight: 0.55 },
+  { id: "classical", label: "Classical political economy", from: 1750, to: 1870, weight: 4.5 },
+  { id: "neoclassical", label: "Neoclassical", from: 1870, to: 1929, weight: 5.0 },
+  { id: "keynesian", label: "Keynesian era", from: 1929, to: 1973, weight: 7.0 },
+  { id: "rational", label: "Rational expectations", short: "Rational exp.", from: 1973, to: 1995, weight: 12.0 },
+  { id: "contemporary", label: "Contemporary", from: 1995, to: 2030, weight: 8.0 }
 ];
 var ERA_BY_ID = Object.fromEntries(ERAS.map(function (e) { return [e.id, e]; }));
 
-var YEAR0 = 1770, YEAR_END = 2030;
-var PAD_L = 82, PAD_R = 70, TOP = 96, SECTION_HEADER = 28, LANE_H = 58, ROW_PAD = 38;
-var BASE_SCALE = 5.2, MIN_SCALE = 1.6, MAX_SCALE = 14;
+var Y_MIN = -400, Y_MAX = 2030, YEAR0 = Y_MIN, YEAR_END = Y_MAX;
+var TICK_YEARS = [-400, -200, 0, 500, 1000, 1200, 1400, 1500, 1600, 1700, 1750, 1800, 1820, 1840, 1860, 1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020];
+var PAD_L = 82, PAD_R = 70, TOP = 112, SECTION_HEADER = 28, LANE_H = 58, ROW_PAD = 38;
+var BASE_SCALE = 1, MIN_SCALE = 0.1, MAX_SCALE = 6;
 var SCALE = BASE_SCALE;
+var TIME_SEGMENTS = [], TIME_UNITS = 1;
 var ROW_INFO = {};
 
 var state = {
+  linear: false,
   schools: new Set(), kinds: new Set(), eras: new Set(),
   focusSection: null, search: "", selected: null, highlight: null, hovered: null,
-  showRelations: new Set(["builds", "critique"]), zoom: 1
+  showRelations: new Set(["builds", "critique", "influence"]), zoom: 1
 };
 
 function esc(t) {
   return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
+function fmtYear(year) { return year < 0 ? Math.abs(year) + " BCE" : String(year); }
 function eraOf(year) {
   for (var i = ERAS.length - 1; i >= 0; i--) if (year >= ERAS[i].from) return ERAS[i].id;
   return ERAS[0].id;
 }
+function eraOfIdea(n) { return n.era || eraOf(n.year); }
 function eraLabel(year) { return (ERA_BY_ID[eraOf(year)] || ERAS[0]).label; }
-function xOf(year) { return PAD_L + (year - YEAR0) * SCALE; }
-function yearAt(x) { return YEAR0 + (x - PAD_L) / SCALE; }
+function buildTimeScale() {
+  TIME_SEGMENTS = state.linear ? [{ from: Y_MIN, to: Y_MAX, weight: 1 }] : ERAS.map(function (e) {
+    return { from: e.from, to: e.to, weight: e.weight };
+  });
+  TIME_UNITS = TIME_SEGMENTS.reduce(function (sum, s) { return sum + (s.to - s.from) * s.weight; }, 0);
+}
+function xOf(year) {
+  if (year <= Y_MIN) return PAD_L;
+  if (year >= Y_MAX) return PAD_L + TIME_UNITS * SCALE;
+  var acc = 0;
+  for (var i = 0; i < TIME_SEGMENTS.length; i++) {
+    var s = TIME_SEGMENTS[i], w = (s.to - s.from) * s.weight;
+    if (year < s.to || i === TIME_SEGMENTS.length - 1) return PAD_L + (acc + (year - s.from) * s.weight) * SCALE;
+    acc += w;
+  }
+  return PAD_L + TIME_UNITS * SCALE;
+}
+function yearAt(x) {
+  var units = (x - PAD_L) / SCALE;
+  var acc = 0;
+  for (var i = 0; i < TIME_SEGMENTS.length; i++) {
+    var s = TIME_SEGMENTS[i], w = (s.to - s.from) * s.weight;
+    if (units < acc + w || i === TIME_SEGMENTS.length - 1) return s.from + (units - acc) / s.weight;
+    acc += w;
+  }
+  return Y_MAX;
+}
 function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+function dateLabel(n) { return n.dateLabel || fmtYear(n.year); }
+function dateMark(n) {
+  var t = n.dateType || "exact";
+  return t === "exact" ? "●" : t === "circa" ? "○" : t === "range" ? "↔" : "≈";
+}
+function dateKind(n) {
+  var t = n.dateType || "exact";
+  return t === "exact" ? "Dated to the year of first publication." :
+    t === "circa" ? "Approximate: the year is not known for certain." :
+    t === "range" ? "A span of years rather than a single date." :
+    t === "contested" ? "Disputed: scholars place it very differently." :
+    "Spread out over time: it has no single date.";
+}
 
 function init() {
   SECTIONS = DATA.sections || [];
@@ -572,7 +647,7 @@ function init() {
     (n.parents || []).forEach(function (p) {
       if (childrenOf[p.id]) childrenOf[p.id].push({ id: n.id, type: p.type });
     });
-    n._hay = [n.name, n.figures, n.note, n.year, sectionById[n.section] ? sectionById[n.section].name : "", schoolById[n.school] ? schoolById[n.school].name : "", kindById[n.kind] ? kindById[n.kind].label : ""].join(" ").toLowerCase();
+    n._hay = [n.name, n.figures, n.note, n.work, n.workType, n.dateLabel, n.dateNote, n.rootNote, n.year, sectionById[n.section] ? sectionById[n.section].name : "", schoolById[n.school] ? schoolById[n.school].name : "", kindById[n.kind] ? kindById[n.kind].label : ""].join(" ").toLowerCase();
   });
 
   state.schools = new Set(SCHOOLS.map(function (s) { return s.id; }));
@@ -597,7 +672,7 @@ function buildRail() {
 
   var eraList = document.getElementById("eraList");
   eraList.innerHTML = ERAS.map(function (era) {
-    var count = IDEAS.filter(function (n) { return eraOf(n.year) === era.id; }).length;
+    var count = IDEAS.filter(function (n) { return eraOfIdea(n) === era.id; }).length;
     return '<button type="button" class="fitem" data-era="' + esc(era.id) + '">' +
       '<span class="flabel">' + esc(era.label) + '</span><span class="fcount">' + count + '</span></button>';
   }).join("");
@@ -695,6 +770,16 @@ function bindEvents() {
 
   document.querySelectorAll("[data-zoom]").forEach(function (b) {
     b.addEventListener("click", function () { zoomAction(b.getAttribute("data-zoom")); });
+  });
+  var scaleBtn = document.getElementById("toggleScale");
+  scaleBtn.addEventListener("click", function () {
+    state.linear = !state.linear;
+    scaleBtn.classList.toggle("active", state.linear);
+    scaleBtn.setAttribute("aria-pressed", state.linear ? "true" : "false");
+    setBaseScale();
+    state.zoom = 1;
+    render();
+    scroller.scrollTo({ left: 0, top: 0, behavior: "smooth" });
   });
 
   document.querySelectorAll("[data-rel]").forEach(function (b) {
@@ -837,7 +922,7 @@ function clampInspector() {
 function off(n) {
   if (!state.schools.has(n.school)) return true;
   if (!state.kinds.has(n.kind)) return true;
-  if (!state.eras.has(eraOf(n.year))) return true;
+  if (!state.eras.has(eraOfIdea(n))) return true;
   if (state.focusSection && n.section !== state.focusSection) return true;
   return false;
 }
@@ -866,13 +951,13 @@ function render() {
     el.setAttribute("data-id", n.id);
     el.setAttribute("tabindex", "0");
     el.setAttribute("role", "button");
-    el.setAttribute("aria-label", n.name + ", " + n.year + ", " + (schoolById[n.school] ? schoolById[n.school].name : n.school));
+    el.setAttribute("aria-label", n.name + ", " + dateLabel(n) + ", " + (schoolById[n.school] ? schoolById[n.school].name : n.school));
     el.style.setProperty("--sc", "var(--school-" + n.school + ")");
-    el.title = n.name + " — " + n.year + " · " + n.figures;
+    el.title = n.name + " — " + dateLabel(n) + " · " + n.figures + (n.work ? " · " + n.work : "");
     el.innerHTML =
       '<span class="nm">' + esc(n.name) + '</span>' +
-      '<span class="meta"><span class="kind-sym" title="' + esc(kindById[n.kind] ? kindById[n.kind].label : n.kind) + '">' + esc(kindById[n.kind] ? kindById[n.kind].symbol : "") + '</span>' +
-      '<span class="yr">' + n.year + '</span></span>';
+      '<span class="meta"><span class="date-mark" title="' + esc(dateKind(n)) + '">' + esc(dateMark(n)) + '</span>' +
+      '<span class="yr">' + esc(dateLabel(n)) + '</span></span>';
     el.style.left = "0px";
     el.style.top = "0px";
     el.style.visibility = "hidden";
@@ -911,7 +996,7 @@ function render() {
 
   var maxRight = 0;
   IDEAS.forEach(function (n) { maxRight = Math.max(maxRight, n.cx + n.w / 2); });
-  var W = Math.max(maxRight + PAD_R, scroller.clientWidth - 1);
+  var W = Math.max(xOf(Y_MAX) + PAD_R, maxRight + 12, scroller.clientWidth - 1);
   var H = y + 30;
   canvas.style.width = W + "px";
   canvas.style.height = H + "px";
@@ -921,8 +1006,18 @@ function render() {
 
   var s = markerSVG();
 
-  for (var yr = Math.ceil(YEAR0 / 20) * 20; yr <= YEAR_END; yr += 20) {
-    var x = xOf(yr);
+  ERAS.forEach(function (era, i) {
+    var x0 = xOf(era.from), x1 = xOf(era.to);
+    s += '<rect class="era-band' + (i % 2 ? " alt" : "") + '" x="' + x0 + '" y="0" width="' + (x1 - x0) + '" height="' + H + '"/>';
+    var label = (era.short || era.label).toUpperCase();
+    var width = label.length * 5.4;
+    if (x1 - x0 > width + 8) {
+      s += '<text class="era-title" x="' + ((x0 + x1) / 2) + '" y="24" text-anchor="middle">' + esc(label) + '</text>';
+    }
+  });
+
+  for (var ti = 0; ti < TICK_YEARS.length; ti++) {
+    var yr = TICK_YEARS[ti], x = xOf(yr);
     if (x < 0 || x > W) continue;
     s += '<line class="gridline" x1="' + x + '" y1="62" x2="' + x + '" y2="' + H + '"/>';
   }
@@ -934,11 +1029,16 @@ function render() {
   });
 
   s += '<line class="axisline" x1="0" y1="62" x2="' + W + '" y2="62" stroke-width="1"/>';
-  for (var yt = Math.ceil(YEAR0 / 20) * 20; yt <= YEAR_END; yt += 20) {
-    var xt = xOf(yt);
+  var lastLabelRight = -Infinity;
+  for (var yi = 0; yi < TICK_YEARS.length; yi++) {
+    var yt = TICK_YEARS[yi], xt = xOf(yt);
     if (xt < 0 || xt > W) continue;
     s += '<line class="tick" x1="' + xt + '" y1="57" x2="' + xt + '" y2="67" stroke-width="1"/>';
-    s += '<text x="' + xt + '" y="47" class="yrlbl">' + yt + '</text>';
+    var label = fmtYear(yt), labelW = label.length * 5.6 + 4;
+    if (xt - labelW / 2 > lastLabelRight + 4) {
+      s += '<text x="' + xt + '" y="47" class="yrlbl">' + esc(label) + '</text>';
+      lastLabelRight = xt + labelW / 2;
+    }
   }
 
   IDEAS.forEach(function (n) {
@@ -947,6 +1047,11 @@ function render() {
       if (!par) return;
       var cls = "edge t-" + p.type + (p.type === "critique" ? "" : " school-" + par.school);
       s += '<path class="' + cls + '" data-from="' + esc(p.id) + '" data-to="' + esc(n.id) + '" data-type="' + esc(p.type) + '" d="' + edgePath(par, n) + '"/>';
+    });
+    (n.influences || []).forEach(function (id) {
+      var src = byId[id];
+      if (!src) return;
+      s += '<path class="edge t-influence" data-from="' + esc(id) + '" data-to="' + esc(n.id) + '" data-type="influence" d="' + edgePath(src, n) + '"/>';
     });
   });
 
@@ -962,7 +1067,7 @@ function markerSVG() {
   }
   var out = '<defs>';
   SCHOOLS.forEach(function (s) { out += marker(s.id); });
-  out += marker("critique") + '</defs>';
+  out += marker("critique") + marker("influence") + '</defs>';
   return out;
 }
 
@@ -976,7 +1081,7 @@ function edgePath(a, b) {
 }
 
 function setMarker(el, a, type) {
-  el.setAttribute("marker-end", "url(#mk-" + (type === "critique" ? "critique" : a.school) + ")");
+  el.setAttribute("marker-end", "url(#mk-" + (type === "critique" ? "critique" : type === "influence" ? "influence" : a.school) + ")");
 }
 
 function update() {
@@ -1035,7 +1140,7 @@ function update() {
   } else {
     resultCount.textContent = total + " ideas · " + SECTIONS.length + " sections · " + SCHOOLS.length + " schools";
   }
-  eraNote.textContent = YEAR0 + "–" + YEAR_END;
+  eraNote.textContent = (DATA.meta && DATA.meta.rangeLabel) || (fmtYear(Y_MIN) + "–" + fmtYear(Y_MAX));
 
   var noMatches = matches === 0;
   empty.hidden = !noMatches;
@@ -1111,7 +1216,7 @@ function clearSearch() {
 function ensureVisible(n) {
   if (!state.schools.has(n.school)) state.schools.add(n.school);
   if (!state.kinds.has(n.kind)) state.kinds.add(n.kind);
-  if (!state.eras.has(eraOf(n.year))) state.eras.add(eraOf(n.year));
+  if (!state.eras.has(eraOfIdea(n))) state.eras.add(eraOfIdea(n));
   if (state.focusSection && state.focusSection !== n.section) state.focusSection = null;
 }
 
@@ -1149,8 +1254,13 @@ function clearAll() {
   state.schools = new Set(SCHOOLS.map(function (s) { return s.id; }));
   state.kinds = new Set(KINDS.map(function (k) { return k.id; }));
   state.eras = new Set(ERAS.map(function (e) { return e.id; }));
-  state.showRelations = new Set(["builds", "critique"]);
+  state.showRelations = new Set(["builds", "critique", "influence"]);
+  state.linear = false;
   state.zoom = 1;
+  var scaleBtn = document.getElementById("toggleScale");
+  scaleBtn.classList.remove("active");
+  scaleBtn.setAttribute("aria-pressed", "false");
+  setBaseScale();
   document.querySelectorAll("[data-rel]").forEach(function (b) {
     var on = state.showRelations.has(b.getAttribute("data-rel"));
     b.classList.toggle("active", on);
@@ -1185,6 +1295,11 @@ function lineageOf(id) {
   var set = ancestorsOf(id);
   descendantsOf(id).forEach(function (x) { set.add(x); });
   set.add(id);
+  var n = byId[id];
+  (n.influences || []).forEach(function (x) { if (byId[x]) set.add(x); });
+  IDEAS.forEach(function (m) {
+    if ((m.influences || []).indexOf(id) >= 0) set.add(m.id);
+  });
   return set;
 }
 function ancestorsOf(id) {
@@ -1245,7 +1360,7 @@ function zoomAction(action) {
   var centerYear = yearAt(scroller.scrollLeft + scroller.clientWidth / 2);
   var top = scroller.scrollTop;
   if (action === "fit") {
-    var fit = (scroller.clientWidth - PAD_L - PAD_R) / (YEAR_END - YEAR0);
+    var fit = (scroller.clientWidth - PAD_L - PAD_R) / TIME_UNITS;
     state.zoom = clamp(fit / BASE_SCALE, MIN_SCALE / BASE_SCALE, MAX_SCALE / BASE_SCALE);
   } else if (action === "in") {
     state.zoom = clamp(state.zoom * 1.2, MIN_SCALE / BASE_SCALE, MAX_SCALE / BASE_SCALE);
@@ -1268,7 +1383,8 @@ function reflow() {
 
 function setBaseScale() {
   if (!scroller.clientWidth) return;
-  BASE_SCALE = clamp((scroller.clientWidth - PAD_L - PAD_R) / (YEAR_END - YEAR0), MIN_SCALE, MAX_SCALE);
+  buildTimeScale();
+  BASE_SCALE = clamp((scroller.clientWidth - PAD_L - PAD_R) / TIME_UNITS, MIN_SCALE, MAX_SCALE);
 }
 
 function openInspector(n) {
@@ -1282,11 +1398,14 @@ function openInspector(n) {
   var kids = childrenOf[n.id] || [];
   var extendsBy = kids.filter(function (k) { return k.type === "builds"; }).map(function (k) { return k.id; });
   var critBy = kids.filter(function (k) { return k.type === "critique"; }).map(function (k) { return k.id; });
+  var influencedBy = (n.influences || []).filter(function (id) { return byId[id]; });
+  var influenced = IDEAS.filter(function (m) { return (m.influences || []).indexOf(n.id) >= 0; }).map(function (m) { return m.id; });
 
   function relBlock(label, ids, cls) {
     if (!ids.length) return "";
+    var chip = "rel-chip" + (cls === "infl" ? " infl" : "");
     return '<div class="detail-section"><div class="rel-lbl ' + (cls || "") + '">' + esc(label) + '</div><div class="rel-chips">' +
-      ids.map(function (id) { return '<button type="button" class="rel-chip" data-go="' + esc(id) + '">' + esc(byId[id].name) + '</button>'; }).join("") +
+      ids.map(function (id) { return '<button type="button" class="' + chip + '" data-go="' + esc(id) + '">' + esc(byId[id].name) + '</button>'; }).join("") +
       '</div></div>';
   }
 
@@ -1294,7 +1413,10 @@ function openInspector(n) {
     '<div class="detail-head" style="--sc:var(--school-' + esc(n.school) + ')">' +
       '<div class="detail-kicker"><span class="dot" style="background:var(--sc)"></span>' + esc(sch.name) + ' · ' + esc(knd.label) + '</div>' +
       '<h2 class="detail-name">' + esc(n.name) + '</h2>' +
-      '<p class="detail-meta">' + n.year + ' · ' + esc(sec.name) + ' · ' + esc(n.figures) + '</p>' +
+      '<p class="detail-meta">' + esc(dateLabel(n)) + ' · ' + esc(sec.name) + ' · ' + esc(n.figures) + '</p>' +
+      (n.work ? '<p class="detail-work"><em>' + esc(n.work) + '</em>' + (n.workType ? '<span>' + esc(n.workType) + '</span>' : '') + '</p>' : '') +
+      '<p class="detail-certainty">' + esc(dateKind(n)) + (n.dateNote ? ' ' + esc(n.dateNote) : '') + '</p>' +
+      ((!n.parents || !n.parents.length) ? '<p class="detail-root"><b>No single predecessor.</b> ' + esc(n.rootNote || 'It is treated as a starting point in this atlas.') + '</p>' : '') +
     '</div>' +
     '<p class="detail-note">' + esc(n.note) + '</p>' +
     '<div class="detail-actions">' +
@@ -1309,9 +1431,11 @@ function openInspector(n) {
     '</div>' +
     relBlock("Builds on", buildsOn) +
     relBlock("Critiques", crits, "crit") +
+    relBlock("Influenced by", influencedBy, "infl") +
+    relBlock("Influenced", influenced, "infl") +
     relBlock("Extended by", extendsBy) +
     relBlock("Criticised by", critBy, "crit") +
-    (!buildsOn.length && !crits.length && !extendsBy.length && !critBy.length ? '<div class="detail-section"><div class="rel-none">No recorded relations.</div></div>' : '');
+    (!buildsOn.length && !crits.length && !extendsBy.length && !critBy.length && !influencedBy.length && !influenced.length ? '<div class="detail-section"><div class="rel-none">No recorded relations.</div></div>' : '');
 
   detail.hidden = false;
   inspector.hidden = false;
