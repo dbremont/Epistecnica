@@ -88,7 +88,7 @@ main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;
 .atlas-canvas{box-shadow:inset 0 1px 0 var(--border-subtle)}
 .stage-label{position:absolute;z-index:6;top:12px;left:2.9rem;pointer-events:none;font-family:var(--font-mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);background:var(--bg-void);padding:3px 8px;border:1px solid var(--border-subtle)}
 #stage{flex:1;position:relative;overflow:hidden;background-image:radial-gradient(var(--border-strong) 1px,transparent 1.1px);background-size:24px 24px}
-#stage.view-tree{overflow:auto}
+#stage.view-tree{overflow:auto;scrollbar-gutter:stable}
 #stage svg{display:block}
 #inspector{width:330px;flex-shrink:0;border-left:1px solid var(--border-strong);background:var(--card-bg);padding:22px 24px 30px;overflow-y:auto}
 .idot{width:9px;height:9px;border-radius:2px;display:inline-block;flex-shrink:0}
@@ -97,6 +97,10 @@ main{flex:1;display:flex;min-height:0;width:100%;max-width:1280px;margin:0 auto;
 .idef{font-size:13.5px;line-height:1.55;color:var(--text-secondary)}
 .iex{font-family:var(--font-mono);font-size:10px;line-height:1.7;color:var(--text-muted);margin-top:10px}
 .ipath{font-family:var(--font-mono);font-size:9px;line-height:1.8;letter-spacing:.04em;color:var(--text-muted);margin-top:14px;padding-top:10px;border-top:1px dashed var(--border-subtle)}
+.iacts{display:flex;flex-wrap:wrap;gap:6px;margin:13px 0 2px}
+.iact{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border:1px solid var(--border-strong);background:transparent;color:var(--text-secondary);cursor:pointer}
+.iact:hover{border-color:var(--accent-gold);color:var(--accent-gold)}
+.draft{display:inline-block;margin-top:8px;padding:2px 6px;border:1px solid var(--accent-amber);font-family:var(--font-mono);font-size:8px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-amber)}
 .ifact{margin-top:16px;padding-top:12px;border-top:1px dashed var(--border-subtle)}
 .ifact h4,.irels h4{font-family:var(--font-mono);font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);margin:16px 0 6px;padding-top:12px;border-top:1px solid var(--border-subtle)}
 .ifact h4{margin-top:0;padding-top:0;border-top:0}
@@ -130,19 +134,33 @@ svg text{font-family:var(--font-mono);user-select:none}
 .tn:hover text{fill:var(--accent-gold)}
 .tn.sel text{fill:var(--accent-gold);font-weight:500}
 .tn.sel circle{stroke:var(--accent-gold);stroke-width:2.6}
-.tn .tog{font-size:11px;fill:var(--text-muted);cursor:pointer;opacity:0;transition:opacity .12s}
-.tn:hover .tog,.tn.sel .tog{opacity:1}
-.tn .tog:hover{fill:var(--accent-gold)}
+.tn .tog{font-size:9.5px;fill:var(--text-secondary);cursor:pointer;opacity:1;transition:fill .12s}
+.tn:hover .tog,.tn.sel .tog{fill:var(--accent-gold)}
+.toghit{fill:var(--bg-void);opacity:.82;cursor:pointer}
 
 #tip{position:fixed;z-index:60;pointer-events:none;background:var(--bg-elevated);color:var(--text-primary);border:1px solid var(--border-strong);font-family:var(--font-mono);font-size:10px;line-height:1.55;padding:7px 10px;border-radius:3px;max-width:270px;opacity:0;transition:opacity .12s}
 #tip b{font-weight:500}
 #tip .ts{opacity:.65}
-@media (max-width:1100px){#inspector{width:280px}}
 @media (max-width:900px){
-  .viewbar{flex-wrap:wrap;gap:10px}
+  html,body{height:auto;min-height:100%}
+  body{overflow:auto}
+  .viewbar{flex-wrap:wrap;gap:10px;padding:10px 1rem}
   .vb-group.right{margin-left:0;width:100%}
   .vb-group.right #viewControls{margin-left:auto}
   #atlasFind{width:min(230px,42vw)}
+  main{flex-direction:column;padding:0 1rem;min-height:0}
+  #stage{flex:none;width:100%;height:55vh;min-height:340px}
+  #inspector{width:100%;max-height:none;border-left:0;border-top:1px solid var(--border-strong)}
+  .stage-label{left:1.9rem}
+  #atlasFindDrop{left:50%;right:auto;transform:translateX(-50%);width:min(310px,calc(100vw - 4rem))}
+}
+@media (max-width:600px){
+  .atlas-hero{padding-bottom:1rem}
+  .atlas-intro{font-size:14px;line-height:1.55}
+  .atlas-kicker{margin-top:.8rem}
+  .tfr-foot{font-size:9px}
+  .view-tree svg text{font-size:10px}
+  .tn .tog{font-size:8.5px}
 }
 h1.note-title em{font-style:italic;color:var(--accent-gold)}
 .subtitle b{font-family:var(--font-mono);font-weight:400;font-size:11px;letter-spacing:.04em;color:var(--text-muted)}
@@ -192,7 +210,7 @@ h1.note-title em{font-style:italic;color:var(--accent-gold)}
 <main class="atlas-canvas">
   <div class="stage-label">Element tree · <span id="stageCount"></span></div>
   <section id="stage"></section>
-  <aside id="inspector"></aside>
+  <aside id="inspector" aria-label="Node inspector"></aside>
 </main>
 
 <footer class="tfr-foot">
@@ -282,18 +300,30 @@ function hideTip() { tip.style.opacity = 0; }
 
 function renderInspector(id) {
   var n = byId[id], c = CATS[n.type], kids = childrenOf(id);
+  var chain = chainOf(id);
+  var crumbs = chain.map(function (i, idx) {
+    return '<button type="button" class="crum' + (i === id ? ' here' : '') + '" data-go="' + i + '"' + (i === id ? ' aria-current="page"' : '') + '>' + byId[i].name + '</button>' +
+      (idx < chain.length - 1 ? '<span class="csep">›</span>' : '');
+  }).join('');
   inspector.innerHTML =
     '<div class="icat"><span class="idot" style="background:' + c.color + '"></span>' + c.label + '</div>' +
     '<div class="iname">' + n.name + '</div>' +
     '<p class="idef">' + n.def + '</p>' +
+    (n.def && n.def.indexOf('A social element:') === 0 ? '<span class="draft">Draft definition</span>' : '') +
     (n.ex && n.ex.length ? '<p class="iex">e.g.&nbsp; ' + n.ex.join(' · ') + '</p>' : '') +
+    '<div class="iacts">' +
+      '<button type="button" class="iact" data-act="reveal">Reveal</button>' +
+      '<button type="button" class="iact" data-act="expand">Expand subtree</button>' +
+      '<button type="button" class="iact" data-act="collapse">Collapse subtree</button>' +
+      '<button type="button" class="iact" data-act="center">Center</button>' +
+    '</div>' +
     '<div class="ifact"><h4>Factorization</h4><div class="fexpr">' + factorChips(n) + '</div><p class="fnote">prime generators</p></div>' +
     (n.note ? '<a class="inote" href="/view.html?p=notes/' + n.note + '">Reference note ↗<span>' + n.note + '</span></a>' : '') +
-    '<p class="ipath">' + chainOf(id).map(function (i) { return byId[i].name; }).join('  ›  ') + '</p>' +
-    '<div class="irels"><h4>Subtypes · ' + kids.length + '</h4>' +
+    '<div id="crumb" class="ipath" aria-label="Tree path">' + crumbs + '</div>' +
+    '<div class="irels"><h4>Children · ' + kids.length + '</h4>' +
       (kids.length ? kids.slice(0, 80).map(function (k) {
-        return '<button class="relrow" data-go="' + k.id + '"><span class="rdot" style="background:' + CATS[k.type].color + '"></span><span class="rn">' + k.name + '</span></button>';
-      }).join('') + (kids.length > 80 ? '<p class="inone">+ ' + (kids.length - 80) + ' more — expand the node or use Find.</p>' : '') : '<p class="inone">Terminal type — no subtypes.</p>') +
+        return '<button type="button" class="relrow" data-go="' + k.id + '"><span class="rdot" style="background:' + CATS[k.type].color + '"></span><span class="rn">' + k.name + '</span></button>';
+      }).join('') + (kids.length > 80 ? '<p class="inone">+ ' + (kids.length - 80) + ' more — use Find to locate one.</p>' : '') : '<p class="inone">No children.</p>') +
     '</div>';
 }
 function renderInspectorDefault() {
@@ -319,6 +349,16 @@ function renderInspectorDefault() {
 inspector.addEventListener('click', function (e) {
   var b = e.target.closest('.relrow');
   if (b) { selectNode(b.dataset.go); return; }
+  var c = e.target.closest('.crum');
+  if (c) { selectNode(c.dataset.go); return; }
+  var a = e.target.closest('[data-act]');
+  if (a && SELECTED) {
+    if (a.dataset.act === 'reveal') VTree.select(SELECTED);
+    else if (a.dataset.act === 'expand') VTree.expandSubtree(SELECTED);
+    else if (a.dataset.act === 'collapse') VTree.collapseSubtree(SELECTED);
+    else if (a.dataset.act === 'center') VTree.centerOn(SELECTED);
+    return;
+  }
   var f = e.target.closest('.fchip');
   if (f && FINDER) FINDER.open((GENERATORS[f.dataset.gen] || {}).label || f.dataset.gen);
 });
@@ -426,7 +466,7 @@ function wireAtlasTools() {
   };
   drop.onclick = function (e) {
     var b = e.target.closest('.afind-row');
-    if (b) focusNode(b.dataset.id);
+    if (b) { focusNode(b.dataset.id); drop.hidden = true; }
   };
   document.addEventListener('click', function (e) {
     if (!wrap.contains(e.target) && !btn.contains(e.target)) drop.hidden = true;
@@ -448,26 +488,48 @@ function wireAtlasTools() {
 }
 
 /* control builders */
-function txtBtn(label, fn) { var b = document.createElement('button'); b.className = 'tbtn'; b.textContent = label; b.onclick = fn; return b; }
+function txtBtn(label, fn, title) { var b = document.createElement('button'); b.className = 'tbtn'; b.textContent = label; b.title = title || ''; b.onclick = fn; return b; }
 
 /* ================= 01 · DENDROGRAM ================= */
 var VTree = (function () {
   var st = { expanded: null };
   var svg, gL, gN, root, curW, curH, first = true;
+
+  function rootId() { return NODES.length ? NODES[0].id : null; }
+  function childCount(d) { return (d.children || d._children || []).length; }
+  function findVisible(id) { return root ? root.descendants().find(function (n) { return n.data.id === id; }) : null; }
+  function setCount(visible) {
+    var el = document.getElementById('stageCount');
+    if (el) el.textContent = visible + ' / ' + NODES.length + ' visible';
+  }
   function ensureState() {
     if (st.expanded) return;
-    st.expanded = new Set(NODES.filter(function (n) {
-      var d = depthOf[n.id], kids = childrenOf(n.id).length;
-      return kids && (d === 0 || (d === 1 && kids <= 40));
-    }).map(function (n) { return n.id; }));
+    st.expanded = new Set([rootId()]);
   }
   function applyState(d) {
     var kids = d.children || d._children; if (!kids) return;
     if (st.expanded.has(d.data.id)) { d.children = d._children || d.children; d._children = null; d.children.forEach(applyState); }
     else { d._children = d.children || d._children; d.children = null; d._children.forEach(applyState); }
   }
+  function centerRoot() {
+    if (!root) return;
+    stage.scrollTop = Math.max(0, root.x - stage.clientHeight / 2);
+    stage.scrollLeft = 0;
+  }
+  function centerOn(id) {
+    var hn = findVisible(id);
+    if (!hn) return;
+    stage.scrollLeft = Math.max(0, hn.y - stage.clientWidth / 2);
+    stage.scrollTop = Math.max(0, hn.x - stage.clientHeight / 2);
+  }
   function build() {
-    stage.className = 'view-tree'; ensureState(); stage.innerHTML = '';
+    stage.className = 'view-tree';
+    stage.setAttribute('role', 'tree');
+    stage.setAttribute('aria-label', 'Social element tree');
+    ensureState();
+    var wasBuilt = !!root;
+    var prevTop = stage.scrollTop, prevLeft = stage.scrollLeft;
+    stage.innerHTML = '';
     curW = stage.clientWidth; curH = stage.clientHeight;
     svg = d3.select(stage).append('svg').attr('width', curW).attr('height', curH);
     svg.style('opacity', 0).transition().duration(400).style('opacity', 1);
@@ -476,16 +538,23 @@ var VTree = (function () {
     applyState(root);
     root.x0 = 0; root.y0 = 0;
     svg.on('click', function (ev) { if (ev.target === svg.node()) clearSelection(); });
+    first = true;
     update(root);
+    if (wasBuilt) { stage.scrollTop = prevTop; stage.scrollLeft = prevLeft; }
+    else centerRoot();
   }
   function update(source) {
     var leaves = root.leaves().length || 1;
     var svgH = Math.max(curH, leaves * 24 + 40);
     svg.attr('height', svgH);
-    var innerW = Math.max(200, curW - 390);
+    var narrow = curW < 620;
+    var rootY = narrow ? 110 : 190;
+    var innerW = narrow ? Math.max(70, curW - 280) : Math.max(200, curW - 390);
+    svg.attr('width', Math.max(curW, rootY + innerW + (narrow ? 200 : 0)));
     d3.tree().size([svgH - 60, innerW])(root);
-    root.each(function (d) { d.x += 30; d.y += 190; });
+    root.each(function (d) { d.x += 30; d.y += rootY; });
     var nodes = root.descendants(), links = root.links();
+    setCount(nodes.length);
     var linkGen = d3.linkHorizontal().x(function (p) { return p.y; }).y(function (p) { return p.x; });
     var lk = gL.selectAll('path.tlink').data(links, function (d) { return d.target.data.id; });
     var lkE = lk.enter().append('path').attr('class', 'tlink').attr('fill', 'none')
@@ -496,18 +565,25 @@ var VTree = (function () {
       .attr('d', linkGen({ source: { x: source.x, y: source.y }, target: { x: source.x, y: source.y } })).remove();
     var nd = gN.selectAll('g.tn').data(nodes, function (d) { return d.data.id; });
     var ndE = nd.enter().append('g').attr('class', 'tn')
+      .attr('role', 'treeitem')
       .attr('transform', function (d) { return first ? 'translate(' + d.y + ',' + d.x + ')' : 'translate(' + source.y0 + ',' + source.x0 + ')'; })
       .attr('opacity', 0)
       .on('click', function (ev, d) { ev.stopPropagation(); selectLabel(d); })
-      .on('dblclick', function (ev, d) { if (d.children || d._children) { ev.stopPropagation(); toggle(d); } })
+      .on('dblclick', function (ev, d) { if (childCount(d)) { ev.stopPropagation(); toggleSubtree(d); } })
       .on('mousemove', function (ev, d) {
-        showTip('<b>' + d.data.name + '</b><br><span class="ts">' + CATS[d.data.type].label + ' · ' + factorText(d.data) + (d.children ? ' — double-click to fold' : d._children ? ' — double-click to unfold' : '') + '</span>', ev.clientX, ev.clientY);
+        var kids = childCount(d);
+        showTip('<b>' + d.data.name + '</b><br><span class="ts">' + CATS[d.data.type].label + ' · ' + factorText(d.data) +
+          (kids ? ' · ' + kids + ' children · ' + (d.children ? 'expanded' : 'collapsed') : ' · leaf') +
+          ' — click to inspect</span>', ev.clientX, ev.clientY);
       })
       .on('mouseout', hideTip);
     ndE.append('circle');
     ndE.append('text').attr('class', 'lbl');
+    ndE.append('rect').attr('class', 'toghit')
+      .on('click', function (ev, d) { ev.stopPropagation(); toggle(d); });
     ndE.append('text').attr('class', 'tog')
       .on('click', function (ev, d) { ev.stopPropagation(); toggle(d); });
+    ndE.append('title');
     var all = ndE.merge(nd);
     all.select('circle')
       .attr('r', function (d) { return d.data.type === 'root' ? 7 : (d._children ? 6 : 4.5); })
@@ -515,11 +591,26 @@ var VTree = (function () {
       .attr('stroke', function (d) { return catColor(d.data.type); }).attr('stroke-width', 1.7);
     all.select('text.lbl').text(function (d) { return d.data.name; })
       .attr('dy', '.34em')
-      .attr('x', function (d) { return (d.children || d._children) ? -13 : 13; })
-      .attr('text-anchor', function (d) { return (d.children || d._children) ? 'end' : 'start'; });
+      .attr('x', function (d) { return childCount(d) ? -13 : 13; })
+      .attr('text-anchor', function (d) { return childCount(d) ? 'end' : 'start'; });
+    all.select('rect.toghit')
+      .attr('display', function (d) { return childCount(d) ? null : 'none'; })
+      .attr('x', 6).attr('y', -9)
+      .attr('width', function (d) { return Math.max(26, (String(childCount(d)).length + 2) * 6); })
+      .attr('height', 18).attr('rx', 3);
     all.select('text.tog')
-      .text(function (d) { return (d.children || d._children) ? (d.children ? '−' : '+') : ''; })
-      .attr('dy', '.34em').attr('x', 13).attr('text-anchor', 'start');
+      .text(function (d) { var n = childCount(d); return n ? (d.children ? '−' : '+') + n : ''; })
+      .attr('dy', '.34em').attr('x', 10).attr('text-anchor', 'start');
+    all.select('title').text(function (d) {
+      var n = childCount(d);
+      return d.data.name + ' — ' + CATS[d.data.type].label + (n ? ' — ' + n + ' children' : '');
+    });
+    all.attr('aria-label', function (d) {
+      var n = childCount(d);
+      return d.data.name + ', ' + CATS[d.data.type].label + (n ? ', ' + n + ' children' : '');
+    });
+    all.attr('aria-expanded', function (d) { return childCount(d) ? (d.children ? 'true' : 'false') : null; });
+    all.attr('aria-selected', function (d) { return d.data.id === SELECTED ? 'true' : 'false'; });
     all.transition().duration(340).ease(d3.easeCubicOut)
       .attr('transform', function (d) { return 'translate(' + d.y + ',' + d.x + ')'; }).attr('opacity', 1);
     nd.exit().transition().duration(340)
@@ -532,47 +623,92 @@ var VTree = (function () {
     else if (d._children) { st.expanded.add(d.data.id); d.children = d._children; d._children = null; }
     update(d);
   }
+  function toggleSubtree(d) {
+    if (!childCount(d)) return;
+    if (d.children) collapseSubtree(d.data.id);
+    else expandSubtree(d.data.id);
+  }
+  function expandOne(id) {
+    var hn = findVisible(id);
+    if (!hn) { select(id); hn = findVisible(id); }
+    if (hn && childCount(hn)) { st.expanded.add(id); applyState(root); update(root); }
+  }
+  function collapseOne(id) {
+    var hn = findVisible(id);
+    if (!hn) return;
+    st.expanded.delete(id); applyState(root); update(root);
+  }
+  function expandSubtree(id) {
+    var hn = findVisible(id);
+    if (!hn) { select(id); hn = findVisible(id); }
+    if (!hn) return;
+    hn.descendants().forEach(function (d) { if (childCount(d)) st.expanded.add(d.data.id); });
+    applyState(root); update(root);
+  }
+  function collapseSubtree(id) {
+    var hn = findVisible(id);
+    if (!hn) return;
+    hn.descendants().forEach(function (d) { st.expanded.delete(d.data.id); });
+    applyState(root); update(root);
+  }
   function selectLabel(d) {
-    if (SELECTED === d.data.id) { clearSelection(); return; }
-    selectNode(d.data.id, { fromView: true }); highlight(d);
+    selectNode(d.data.id, { fromView: true });
+    highlight(d);
   }
   function highlight(d) {
     if (!d) return;
     gN.selectAll('g.tn').classed('sel', function (f) { return f === d; });
+    gN.selectAll('g.tn').attr('aria-selected', function (f) { return f === d ? 'true' : 'false'; });
     var chain = new Set(d.ancestors().map(function (a) { return a.data.id; }));
     gL.selectAll('path.tlink')
       .attr('stroke', function (l) { return chain.has(l.target.data.id) ? 'var(--accent-gold)' : 'var(--border-strong)'; })
       .attr('stroke-width', function (l) { return chain.has(l.target.data.id) ? 1.8 : 1.2; });
   }
   function select(id) {
-    var hn = root.descendants().find(function (n) { return n.data.id === id; });
+    var hn = findVisible(id);
     if (!hn) {
       var a = byId[id];
-      while (a.parent) { st.expanded.add(a.parent); a = byId[a.parent]; }
+      while (a && a.parent) { st.expanded.add(a.parent); a = byId[a.parent]; }
       applyState(root); update(root);
-      hn = root.descendants().find(function (n) { return n.data.id === id; });
+      hn = findVisible(id);
     }
     highlight(hn);
-    if (hn) {
-      stage.scrollLeft = Math.max(0, hn.y - stage.clientWidth / 2);
-      stage.scrollTop = Math.max(0, hn.x - stage.clientHeight / 2);
-    }
+    if (hn) centerOn(id);
   }
   function clear() {
-    gN.selectAll('g.tn').classed('sel', false);
+    gN.selectAll('g.tn').classed('sel', false).attr('aria-selected', 'false');
     gL.selectAll('path.tlink').attr('stroke', 'var(--border-strong)').attr('stroke-width', 1.2);
   }
   return {
     build: build, select: select, clear: clear,
     visibleIds: function () { return root.descendants().map(function (n) { return n.data.id; }); },
     parentId: function (id) { var n = byId[id]; return n && n.parent; },
+    isVisible: function (id) { return !!findVisible(id); },
     toggleId: function (id) {
-      var hn = root.descendants().find(function (n) { return n.data.id === id; });
-      if (hn && (hn.children || hn._children)) toggle(hn);
+      var hn = findVisible(id);
+      if (hn && childCount(hn)) toggle(hn);
     },
-    expandAll: function () { st.expanded = new Set(NODES.filter(function (n) { return childrenOf(n.id).length; }).map(function (n) { return n.id; })); applyState(root); update(root); },
-    collapse: function () { st.expanded = new Set(['social-element']); applyState(root); update(root); },
-    restore: function () { if (SELECTED) { var hn = root.descendants().find(function (n) { return n.data.id === SELECTED; }); highlight(hn); } }
+    expandOne: expandOne,
+    collapseOne: collapseOne,
+    expandSubtree: expandSubtree,
+    collapseSubtree: collapseSubtree,
+    centerRoot: centerRoot,
+    centerOn: centerOn,
+    expandAll: function () {
+      st.expanded = new Set(NODES.filter(function (n) { return childrenOf(n.id).length; }).map(function (n) { return n.id; }));
+      applyState(root); update(root); centerRoot();
+    },
+    collapseAll: function () {
+      st.expanded = new Set();
+      applyState(root); update(root); centerRoot();
+    },
+    reset: function () {
+      st.expanded = new Set([rootId()]);
+      applyState(root); update(root); centerRoot();
+    },
+    restore: function () {
+      if (SELECTED) { var hn = findVisible(SELECTED); if (hn) highlight(hn); }
+    }
   };
 })();
 
@@ -580,13 +716,22 @@ var VTree = (function () {
 function showTree() {
   if (!NODES.length) return;
   vc.innerHTML = '';
-  vc.appendChild(txtBtn('Expand all', VTree.expandAll));
-  vc.appendChild(txtBtn('Collapse', VTree.collapse));
+  vc.appendChild(txtBtn('Expand one level', function () {
+    if (SELECTED) VTree.expandOne(SELECTED);
+  }, 'Expand the selected node one level'));
+  vc.appendChild(txtBtn('Expand all', function () {
+    if (NODES.length > 800 && !window.confirm('Expand all ' + NODES.length + ' nodes? This will make the tree very tall.')) return;
+    VTree.expandAll();
+  }, 'Expand every branch'));
+  vc.appendChild(txtBtn('Collapse all', function () {
+    clearSelection();
+    VTree.collapseAll();
+  }, 'Collapse every branch, leaving only the root'));
   vc.appendChild(txtBtn('Reset', function () {
     clearSelection();
-    VTree.collapse();
-    stage.scrollTop = 0; stage.scrollLeft = 0;
-  }));
+    VTree.reset();
+  }, 'Root open, all branches collapsed, root centred'));
+  vc.appendChild(txtBtn('Home', function () { VTree.centerRoot(); }, 'Centre the root'));
   VTree.build();
   VTree.restore();
 }
@@ -601,18 +746,33 @@ function wireShell() {
   });
   document.addEventListener('keydown', function (e) {
     if (!NODES.length || e.metaKey || e.ctrlKey || e.altKey) return;
-    var tag = (e.target.tagName || '').toLowerCase();
-    if (tag === 'input' || tag === 'textarea') return;
+    var t = e.target;
+    if (t && t.closest && t.closest('button, a, input, select, textarea, [contenteditable="true"]')) return;
     var ids = VTree.visibleIds();
     if (!ids.length) return;
     var i = SELECTED ? ids.indexOf(SELECTED) : -1;
     if (e.key === 'Escape') { clearSelection(); return; }
+    if (e.key === 'Home') { e.preventDefault(); VTree.centerRoot(); return; }
+    if (e.key === 'End') { e.preventDefault(); VTree.centerOn(ids[ids.length - 1]); return; }
+    if (e.key === '+' || e.key === '=') {
+      e.preventDefault();
+      if (SELECTED) VTree.expandOne(SELECTED);
+      return;
+    }
+    if (e.key === '-' || e.key === '_') {
+      e.preventDefault();
+      if (SELECTED) VTree.collapseOne(SELECTED);
+      return;
+    }
     if (e.key === 'ArrowDown') { e.preventDefault(); focusNode(ids[Math.min(ids.length - 1, i + 1)]); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); focusNode(ids[Math.max(0, i - 1)]); }
-    else if (e.key === 'ArrowRight') { e.preventDefault(); if (SELECTED) VTree.toggleId(SELECTED); }
-    else if (e.key === 'ArrowLeft') {
+    else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      if (SELECTED) { if (e.shiftKey) VTree.expandSubtree(SELECTED); else VTree.toggleId(SELECTED); }
+    } else if (e.key === 'ArrowLeft') {
       e.preventDefault();
       if (!SELECTED) return;
+      if (e.shiftKey) { VTree.collapseSubtree(SELECTED); return; }
       var p = VTree.parentId(SELECTED);
       if (p) focusNode(p); else VTree.toggleId(SELECTED);
     } else if (e.key === 'Enter' && SELECTED) {
