@@ -22045,7 +22045,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the Pareto Frontier note from the optimisation references."
+    "summary": "Link the Pareto Frontier note from the optimisation references.",
+    "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -22125,7 +22127,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the Pareto Frontier note from the trade-off references."
+    "summary": "Link the Pareto Frontier note from the trade-off references.",
+    "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -166521,7 +166525,9 @@
    {
     "date": "2026-12-06",
     "kind": "docs",
-    "summary": "Link the Pareto Frontier note from the welfare-economics references."
+    "summary": "Link the Pareto Frontier note from the welfare-economics references.",
+    "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -183934,7 +183940,8 @@
    {
     "date": "2026-12-06",
     "kind": "feat",
-    "summary": "Add the Pareto Frontier note: dominance and the non-dominated set, the welfare and multi-objective readings, scalarisation limits, the efficiency-equity gap, and the decision the frontier cannot make."
+    "summary": "Add the Pareto Frontier note: dominance and the non-dominated set, the welfare and multi-objective readings, scalarisation limits, the efficiency-equity gap, and the decision the frontier cannot make.",
+    "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a"
    }
   ]
  }
