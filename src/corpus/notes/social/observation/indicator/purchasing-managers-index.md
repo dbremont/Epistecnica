@@ -84,6 +84,6 @@ The providers differ in sample, sector coverage, question wording, seasonal adju
 
 - Institute for Supply Management. *ISM Report on Business*. https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/
 - S&P Global. *Purchasing Managers' Index*. https://www.pmi.spglobal.com/
-- Caixin. *Caixin China PMI*. https://www.caixinglobal.com/caixin-pmi/
+- Caixin. *Caixin China Manufacturing PMI*. https://www.caixinglobal.com/caixin-manufacturing-pmi/
 - OECD. *Business confidence index*. https://www.oecd.org/en/data/indicators/business-confidence-index-bci.html
 - European Commission. *Business and consumer surveys*. https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys_en

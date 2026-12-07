@@ -83,7 +83,7 @@ The main measurement choices are:
 
 - Board of Governors of the Federal Reserve System. *G.17 Industrial Production and Capacity Utilization*. https://www.federalreserve.gov/releases/g17/
 - OECD. *Industrial production*. https://www.oecd.org/en/data/indicators/industrial-production.html
-- Eurostat. *Industrial production*. https://ec.europa.eu/eurostat/web/industry-trade/services/data/database
+- Eurostat. *Production in industry — monthly data*. https://ec.europa.eu/eurostat/cache/metadata/EN/sts_ind_prod_esms_ba.htm
 - United Nations Industrial Development Organization. *Industrial statistics*. https://www.unido.org/data-and-statistics
 - U.S. Bureau of Labor Statistics. *Productivity and Costs*. https://www.bls.gov/lpc/
 - OECD. *OECD Economic Outlook*. https://www.oecd.org/en/publications/oecd-economic-outlook.html

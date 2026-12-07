@@ -67,6 +67,6 @@ The **Federal Reserve** publishes the US G.17 capacity utilization series for ma
 
 - Board of Governors of the Federal Reserve System. *G.17 Industrial Production and Capacity Utilization*. https://www.federalreserve.gov/releases/g17/
 - OECD. *Capacity utilisation*. https://www.oecd.org/en/data/indicators/capacity-utilisation.html
-- Eurostat. *Business and consumer surveys*. https://ec.europa.eu/eurostat/web/business-and-consumer-surveys
+- European Commission. *Business and consumer surveys*. https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys_en
 - U.S. Bureau of Economic Analysis. *Gross Domestic Product*. https://www.bea.gov/data/gdp/gross-domestic-product
 - OECD. *OECD Economic Outlook*. https://www.oecd.org/en/publications/oecd-economic-outlook.html

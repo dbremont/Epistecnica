@@ -93,7 +93,7 @@ The indices differ in weights, components and country coverage. A single number 
 
 - Federal Reserve Bank of Chicago. *National Financial Conditions Index*. https://www.chicagofed.org/research/data/nfci/current-data
 - Board of Governors of the Federal Reserve System. *Senior Loan Officer Opinion Survey*. https://www.federalreserve.gov/data/sloos.htm
-- Board of Governors of the Federal Reserve System. *Yield Curve Tables*. https://www.federalreserve.gov/data/yield-curve-tables.htm
+- Board of Governors of the Federal Reserve System. *H.15 Selected Interest Rates*. https://www.federalreserve.gov/releases/h15/
 - European Central Bank. *Financial markets and interest rates*. https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/html/index.en.html
 - IMF. *Financial Soundness Indicators*. https://www.imf.org/en/Data
 - Cboe. *VIX*. https://www.cboe.com/tradable_products/vix/
