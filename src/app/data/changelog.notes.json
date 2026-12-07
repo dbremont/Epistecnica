@@ -184068,7 +184068,9 @@
    {
     "date": "2026-12-07",
     "kind": "fix",
-    "summary": "Correct the Caixin reference to the current manufacturing PMI page."
+    "summary": "Correct the Caixin reference to the current manufacturing PMI page.",
+    "commit": "618b788ed274c11cd9e9022b497f9042649af985",
+    "before": "5a3fd52da6372274a0e41f7a701f131f2dd6951a"
    }
   ]
  },
@@ -184084,7 +184086,9 @@
    {
     "date": "2026-12-07",
     "kind": "fix",
-    "summary": "Point the European business-survey reference at the Commission survey page rather than the retired Eurostat route."
+    "summary": "Point the European business-survey reference at the Commission survey page rather than the retired Eurostat route.",
+    "commit": "618b788ed274c11cd9e9022b497f9042649af985",
+    "before": "5a3fd52da6372274a0e41f7a701f131f2dd6951a"
    }
   ]
  },
@@ -184100,7 +184104,9 @@
    {
     "date": "2026-12-07",
     "kind": "fix",
-    "summary": "Replace the retired Federal Reserve yield-curve table link with the H.15 release."
+    "summary": "Replace the retired Federal Reserve yield-curve table link with the H.15 release.",
+    "commit": "618b788ed274c11cd9e9022b497f9042649af985",
+    "before": "5a3fd52da6372274a0e41f7a701f131f2dd6951a"
    }
   ]
  },
@@ -184116,7 +184122,9 @@
    {
     "date": "2026-12-07",
     "kind": "fix",
-    "summary": "Point the Eurostat industrial-production reference at the short-term-statistics metadata page."
+    "summary": "Point the Eurostat industrial-production reference at the short-term-statistics metadata page.",
+    "commit": "618b788ed274c11cd9e9022b497f9042649af985",
+    "before": "5a3fd52da6372274a0e41f7a701f131f2dd6951a"
    }
   ]
  },
