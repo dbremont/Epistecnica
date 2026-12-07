@@ -100421,7 +100421,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add the OTC, wholesale and institutional character of the market, and indirect retail access through money-market funds, from the retired finance-shelf duplicate."
+    "summary": "Add the OTC, wholesale and institutional character of the market, and indirect retail access through money-market funds, from the retired finance-shelf duplicate.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -102111,7 +102113,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the investment note to the Marginal Efficiency of Capital and Gross Fixed Capital Formation notes."
+    "summary": "Link the investment note to the Marginal Efficiency of Capital and Gross Fixed Capital Formation notes.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -107257,7 +107261,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Patriarchy note from the normative shelf."
+    "summary": "Link the Patriarchy note from the normative shelf.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -157936,7 +157942,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Fabozzi, Brigo–Mercurio and Filipović book entries in References and align the cited editions."
+    "summary": "Link the Fabozzi, Brigo–Mercurio and Filipović book entries in References and align the cited editions.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -157963,7 +157971,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System."
+    "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -167989,7 +167999,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "List the Marginal Efficiency of Capital and Gross Fixed Capital Formation specialized notes on the finance shelf."
+    "summary": "List the Marginal Efficiency of Capital and Gross Fixed Capital Formation specialized notes on the finance shelf.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -180876,7 +180888,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Retarget the Money Market link to the canonical social money-market note."
+    "summary": "Retarget the Money Market link to the canonical social money-market note.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -183798,7 +183812,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the Patriarchy note: Lerner's family-to-society definition, the compound decomposition (gender order, appropriation, kinship, law, religion, state, ideology, enforcement, agency), the neighbour concepts and the concept assessment."
+    "summary": "Add the Patriarchy note: Lerner's family-to-society definition, the compound decomposition (gender order, appropriation, kinship, law, religion, state, ideology, enforcement, agency), the neighbour concepts and the concept assessment.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183808,7 +183823,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the patriarchal gender system to the Patriarchy note."
+    "summary": "Link the patriarchal gender system to the Patriarchy note.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -183823,7 +183840,8 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add the explicit type-ambiguity answer and link the discount rate and discount factor to their dedicated parameter notes."
+    "summary": "Add the explicit type-ambiguity answer and link the discount rate and discount factor to their dedicated parameter notes.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183833,7 +183851,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the canonical Discount Rate note: the five-question formulation, the parameter, its components, rate families, constraints, common errors and evaluation."
+    "summary": "Add the canonical Discount Rate note: the five-question formulation, the parameter, its components, rate families, constraints, common errors and evaluation.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183843,7 +183862,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the canonical Discount Factor note: the five-question formulation, the derived multiplier, its properties, conventions, constraints, errors and evaluation."
+    "summary": "Add the canonical Discount Factor note: the five-question formulation, the derived multiplier, its properties, conventions, constraints, errors and evaluation.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183853,7 +183873,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the Marginal Efficiency of Capital note: Keynes’s expected-return criterion, the MEC schedule, its relation to the interest rate, IRR, MPK and modern investment theory."
+    "summary": "Add the Marginal Efficiency of Capital note: Keynes’s expected-return criterion, the MEC schedule, its relation to the interest rate, IRR, MPK and modern investment theory.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183863,7 +183884,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the Gross Fixed Capital Formation note: the national-accounts flow measure, its inclusions and exclusions, the gross/net/stock distinction, and comparability caveats."
+    "summary": "Add the Gross Fixed Capital Formation note: the national-accounts flow measure, its inclusions and exclusions, the gross/net/stock distinction, and comparability caveats.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -183873,7 +183895,9 @@
    {
     "date": "2026-12-07",
     "kind": "refactor",
-    "summary": "Retire the thin money-market duplicate and replace it with a pointer note to the canonical Money Market, Monetary System, Money and Money Market Instrument notes."
+    "summary": "Retire the thin money-market duplicate and replace it with a pointer note to the canonical Money Market, Monetary System, Money and Money Market Instrument notes.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -183883,7 +183907,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add a compact Money Creation entry and a mechanism table (mechanism, description, principle, origin), with the double-entry closing note."
+    "summary": "Add a compact Money Creation entry and a mechanism table (mechanism, description, principle, origin), with the double-entry closing note.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  }

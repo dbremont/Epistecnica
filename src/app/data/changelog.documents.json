@@ -12523,7 +12523,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the 2005 edition notes to the 1967 first-edition scan and bibliographic entry."
+    "summary": "Link the 2005 edition notes to the 1967 first-edition scan and bibliographic entry.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
+    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
    }
   ]
  },
@@ -41508,7 +41510,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add Gerda Lerner's The Creation of Patriarchy (1986): the historical-construction thesis, the family-to-society definition, the chapter sequence, and the reception and critiques."
+    "summary": "Add Gerda Lerner's The Creation of Patriarchy (1986): the historical-construction thesis, the family-to-society definition, the chapter sequence, and the reception and critiques.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -41518,7 +41521,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add Chiang’s Fundamental Methods of Mathematical Economics (1967), with the archive scan and a short note on the book’s role as a mathematical-economics text."
+    "summary": "Add Chiang’s Fundamental Methods of Mathematical Economics (1967), with the archive scan and a short note on the book’s role as a mathematical-economics text.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -41528,7 +41532,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add Fabozzi’s Bond Markets, Analysis and Strategies (2nd ed., 1993), with the archive scan and a note on the book’s applied bond-market coverage."
+    "summary": "Add Fabozzi’s Bond Markets, Analysis and Strategies (2nd ed., 1993), with the archive scan and a note on the book’s applied bond-market coverage.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -41538,7 +41543,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add Brigo and Mercurio’s Interest Rate Models: Theory and Practice (2001), with the Springer DOI, the archive scan and a note on the short-rate and market models."
+    "summary": "Add Brigo and Mercurio’s Interest Rate Models: Theory and Practice (2001), with the Springer DOI, the archive scan and a note on the short-rate and market models.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  },
@@ -41548,7 +41554,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add Filipović’s Term-Structure Models: A Graduate Course (2009), with the Springer DOI and a note on the mathematical treatment of the term structure."
+    "summary": "Add Filipović’s Term-Structure Models: A Graduate Course (2009), with the Springer DOI and a note on the mathematical treatment of the term structure.",
+    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
    }
   ]
  }
