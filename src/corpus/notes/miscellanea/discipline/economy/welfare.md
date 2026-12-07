@@ -114,5 +114,6 @@ tags: [note, discipline]
 
 ## References
 
+- [Pareto Frontier](/view.html?p=notes/epistemica/optimization/pareto-frontier.md) — the utility-possibility frontier and the efficiency–equity separation
 - [Welfare Economics](https://en.wikipedia.org/wiki/Welfare_economics)
 - [Francis Ysidro Edgeworth](/view.html?p=notes/social/actor/private/persona/francis-ysidro-edgeworth.md) — the box, the contract curve and the hedonic calculus

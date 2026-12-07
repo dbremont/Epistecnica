@@ -88,6 +88,7 @@ There is a Trade-Off when:
 
 ## References
 
+- [Pareto Frontier](/view.html?p=notes/epistemica/optimization/pareto-frontier.md) — the non-dominated set that a trade-off describes
 - https://en.wikipedia.org/wiki/Trade-off
 - https://en.wikipedia.org/wiki/Pareto_efficiency
 - https://en.wikipedia.org/wiki/Multi-objective_optimization

@@ -22041,6 +22041,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the Pareto Frontier note from the optimisation references."
    }
   ]
  },
@@ -22116,6 +22121,11 @@
     "summary": "Move images to the shared /assets/ store and update the references.",
     "commit": "feed6a551203b75b1968e5a2925bbf8a8e890e72",
     "before": "f22da359e0b9733c86bad2a1c3e8310f2f8db3b3"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the Pareto Frontier note from the trade-off references."
    }
   ]
  },
@@ -166507,6 +166517,11 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/welfare.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the Pareto Frontier note from the welfare-economics references."
    }
   ]
  },
@@ -183910,6 +183925,16 @@
     "summary": "Add a compact Money Creation entry and a mechanism table (mechanism, description, principle, origin), with the double-entry closing note.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/optimization/pareto-frontier.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the Pareto Frontier note: dominance and the non-dominated set, the welfare and multi-objective readings, scalarisation limits, the efficiency-equity gap, and the decision the frontier cannot make."
    }
   ]
  }

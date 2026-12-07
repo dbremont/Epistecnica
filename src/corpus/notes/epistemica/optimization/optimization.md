@@ -147,6 +147,7 @@ Conceptual Model: Optimization
 ## References
 
 - [Satisficing](https://en.wikipedia.org/wiki/Satisficing)
+- [Pareto Frontier](/view.html?p=notes/epistemica/optimization/pareto-frontier.md) — the non-dominated set, its welfare reading and the limits of weighted sums
 - [Pareto Front](https://en.wikipedia.org/wiki/Pareto_front)
 - [Decision Making](https://en.wikipedia.org/wiki/Decision-making)
 - [Optimality model](https://en.wikipedia.org/wiki/Optimality_model)
