@@ -35,3 +35,5 @@ tags: [note, social, observation, indicator, economic, consumer-confidence]
 - [OECD — Consumer confidence index](https://www.oecd.org/en/data/indicators/consumer-confidence-index-cci.html)
 - [University of Michigan — Surveys of Consumers](https://data.sca.isr.umich.edu/)
 - [Demand](/view.html?p=notes/social/dynamic/consumption/demand.md) — the consumption the indicator is read against
+- [Business Confidence](/view.html?p=notes/social/observation/indicator/business-confidence.md) — the firm-side counterpart
+- [Economic Sensing](/view.html?p=notes/social/observation/indicator/economic-sensing.md) — how confidence fits the wider dashboard

@@ -113,6 +113,8 @@ It is misused when it is treated as:
 ## In the corpus
 
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic concept GFCF measures.
+- [Investment Statistics](/view.html?p=notes/social/observation/indicator/investment-statistics.md) — the measurement system around GFCF, the capital stock and the investment cycle.
+- [Economic Sensing](/view.html?p=notes/social/observation/indicator/economic-sensing.md) — how GFCF is read with the rest of the dashboard.
 - [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md) — the expenditure identity GFCF enters.
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the stock that GFCF accumulates.
 - [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — the flow that finances investment.

@@ -15,6 +15,11 @@ tags: [note, social, observation]
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md) — the stock reading of the economic condition.
 - [Income](/view.html?p=notes/social/dynamic/finance/income.md) — the period flow reading of receipts and claims, paired with wealth; it lives on the finance shelf, not here.
 
+## Indicators
+
+- [Indicators](/view.html?p=notes/social/observation/indicator/readme.md) — the measured series through which the state of an economy is observed.
+- [Economic Sensing](/view.html?p=notes/social/observation/indicator/economic-sensing.md) — how leading, coincident and lagging indicators are read together.
+
 ## References
 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

@@ -23,6 +23,7 @@ Labour is the input a country cannot import at scale, so the growth question is 
 ## Read it with
 
 - [Labor](/view.html?p=notes/social/collective/governance/domain/labor/labor.md) — the factor itself; this note is the market that prices it.
+- [Labor Market Statistics](/view.html?p=notes/social/observation/indicator/labor-market-statistics.md) — the surveys and indicators that measure employment, unemployment and participation.
 - [Education](/view.html?p=notes/social/collective/governance/domain/education/educational-field.md) — the supply side of skill.
 - [Employment rate](/view.html?p=notes/social/observation/indicator/employment-rate.md) — the quantity read as an indicator.
 - [Unemployment rate](/view.html?p=notes/social/observation/indicator/unemployment-rate.md)

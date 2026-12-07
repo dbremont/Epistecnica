@@ -102130,6 +102130,11 @@
     "summary": "Link the investment note to the Marginal Efficiency of Capital and Gross Fixed Capital Formation notes.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the investment note to Investment Statistics and Economic Sensing."
    }
   ]
  },
@@ -107300,6 +107305,11 @@
     "kind": "feat",
     "summary": "Add the consumer-confidence indicator note: what the survey measures, how it is read, and its limits.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link consumer confidence to Business Confidence and Economic Sensing."
    }
   ]
  },
@@ -107358,6 +107368,11 @@
     "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
     "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
     "before": "c979570b5c317acef26499549071ed9972694280"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Restructure the indicator shelf around output, labour, investment, credit, trade and sentiment, and add the new statistics notes."
    }
   ]
  },
@@ -107430,6 +107445,11 @@
     "summary": "Retarget income to the finance shelf and remove the flows (demand, investment, income) from the state-shelf description.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add the Indicators section linking the indicator shelf and Economic Sensing."
    }
   ]
  },
@@ -107441,6 +107461,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/state/economic/business/business-climate.md. Move into social/observation/state/, the new observation shelf (the state/economic subtree was flattened).",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the business-climate state note to Business Confidence, PMI, Capacity Utilization and Financial Conditions."
    }
   ]
  },
@@ -164378,6 +164403,11 @@
     "summary": "Retarget the Labor link to the labor-domain factor note.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the governance labor-market note to Labor Market Statistics."
    }
   ]
  },
@@ -168023,6 +168053,11 @@
     "summary": "List the Marginal Efficiency of Capital and Gross Fixed Capital Formation specialized notes on the finance shelf.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the finance shelf to Investment Statistics."
    }
   ]
  },
@@ -183907,6 +183942,11 @@
     "kind": "feat",
     "summary": "Add the Gross Fixed Capital Formation note: the national-accounts flow measure, its inclusions and exclusions, the gross/net/stock distinction, and comparability caveats.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link GFCF to Investment Statistics and Economic Sensing."
    }
   ]
  },
@@ -183953,6 +183993,96 @@
     "kind": "move",
     "summary": "Move from nature/thyroxine-t4.md into the human organism corpus, beside the other hormone notes.",
     "commit": "eca624b026cbc03272c5befe9c68330e2e1ddca8"
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/labor-market-statistics.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the labor-market statistics note: the labour-force classification, the core rates and identities, the survey and administrative instruments, the indicator family, and comparability limits."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/investment-statistics.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the investment-statistics note: real versus financial investment, GFCF and the capital stock, the investment rate and ICOR, leading signals, public investment and measurement traps."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/economic-sensing.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the economic-sensing note: detection, diagnosis and nowcasting; the leading/coincident/lagging ladder; the dashboard by question; composite indices, nowcasting and reading rules."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/business-confidence.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the business-confidence note: what business surveys measure, the balance-statistic construction, the main surveys, the investment link and the limits of stated sentiment."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/purchasing-managers-index.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the Purchasing Managers' Index note: the diffusion-index construction, the headline and subindices, providers, the 50 line and the limits of survey breadth."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/capacity-utilization.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the capacity-utilization note: the output-to-capacity ratio, survey and peak-output methods, the investment and inflation readings, and the limits of an unobserved capacity."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/financial-conditions.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the financial-conditions note: the price and availability of finance, the component family, the main indices, transmission and the limits of composite measures."
+   }
+  ]
+ },
+ {
+  "file_path": "social/observation/indicator/industrial-production.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the industrial-production note: the volume index of manufacturing, mining and utilities, its construction, its coincident reading and its coverage limits."
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/market/instance/labor/labor-market.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the labor-market note to Labor Market Statistics and the three labour rates."
    }
   ]
  }

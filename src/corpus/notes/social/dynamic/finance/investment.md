@@ -102,6 +102,7 @@ For state investment the test is explicitly **additionality**: would the project
 ## Measurement
 
 - **Gross fixed capital formation (GFCF)** — the national-accounts measure of investment in fixed assets, excluding inventories. See [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md).
+- **Investment statistics** — the measurement system that relates GFCF, the capital stock, the investment rate and the leading signals. See [Investment Statistics](/view.html?p=notes/social/observation/indicator/investment-statistics.md).
 - **Gross capital formation** — GFCF plus inventory change.
 - **Capital stock** — the accumulated investment net of depreciation, usually estimated by the perpetual-inventory method.
 - **Investment rate** — investment as a share of GDP; the denominator problem applies.
@@ -113,6 +114,8 @@ For state investment the test is explicitly **additionality**: would the project
 - [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — the flow that finances investment.
 - [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md) — the expected return that drives the investment decision.
 - [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md) — the national-accounts measure of fixed investment.
+- [Investment Statistics](/view.html?p=notes/social/observation/indicator/investment-statistics.md) — the measurement system and leading signals.
+- [Economic Sensing](/view.html?p=notes/social/observation/indicator/economic-sensing.md) — how investment series are read with the rest of the dashboard.
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the stock that investment accumulates.
 - [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — expected returns, animal spirits, and the option to wait under uncertainty.
 - [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) — how the investable funds are distributed.

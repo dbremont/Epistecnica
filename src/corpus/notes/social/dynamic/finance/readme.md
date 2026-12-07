@@ -37,6 +37,7 @@ The loop is moved by [Economic Expectation](/view.html?p=notes/social/synontic/e
 
 - [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md) — the expected return on a capital asset, compared with the cost of finance.
 - [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md) — the national-accounts measure of fixed investment.
+- [Investment Statistics](/view.html?p=notes/social/observation/indicator/investment-statistics.md) — the measurement system behind GFCF, the capital stock and the investment cycle.
 
 The **measure** of the output row is [Gross Domestic Product (GDP)](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md) on the indicator shelf: GDP is a measure of national output, not the concept itself. The constructions, the deflator and the production boundary are worked there.
 
