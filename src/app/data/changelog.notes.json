@@ -102134,7 +102134,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the investment note to Investment Statistics and Economic Sensing."
+    "summary": "Link the investment note to Investment Statistics and Economic Sensing.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -107309,7 +107311,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link consumer confidence to Business Confidence and Economic Sensing."
+    "summary": "Link consumer confidence to Business Confidence and Economic Sensing.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -107372,7 +107376,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Restructure the indicator shelf around output, labour, investment, credit, trade and sentiment, and add the new statistics notes."
+    "summary": "Restructure the indicator shelf around output, labour, investment, credit, trade and sentiment, and add the new statistics notes.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -107449,7 +107455,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add the Indicators section linking the indicator shelf and Economic Sensing."
+    "summary": "Add the Indicators section linking the indicator shelf and Economic Sensing.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -107465,7 +107473,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the business-climate state note to Business Confidence, PMI, Capacity Utilization and Financial Conditions."
+    "summary": "Link the business-climate state note to Business Confidence, PMI, Capacity Utilization and Financial Conditions.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -164407,7 +164417,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the governance labor-market note to Labor Market Statistics."
+    "summary": "Link the governance labor-market note to Labor Market Statistics.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -168057,7 +168069,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the finance shelf to Investment Statistics."
+    "summary": "Link the finance shelf to Investment Statistics.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -183946,7 +183960,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link GFCF to Investment Statistics and Economic Sensing."
+    "summary": "Link GFCF to Investment Statistics and Economic Sensing.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  },
@@ -184002,7 +184018,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the labor-market statistics note: the labour-force classification, the core rates and identities, the survey and administrative instruments, the indicator family, and comparability limits."
+    "summary": "Add the labor-market statistics note: the labour-force classification, the core rates and identities, the survey and administrative instruments, the indicator family, and comparability limits.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184012,7 +184029,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the investment-statistics note: real versus financial investment, GFCF and the capital stock, the investment rate and ICOR, leading signals, public investment and measurement traps."
+    "summary": "Add the investment-statistics note: real versus financial investment, GFCF and the capital stock, the investment rate and ICOR, leading signals, public investment and measurement traps.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184022,7 +184040,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the economic-sensing note: detection, diagnosis and nowcasting; the leading/coincident/lagging ladder; the dashboard by question; composite indices, nowcasting and reading rules."
+    "summary": "Add the economic-sensing note: detection, diagnosis and nowcasting; the leading/coincident/lagging ladder; the dashboard by question; composite indices, nowcasting and reading rules.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184032,7 +184051,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the business-confidence note: what business surveys measure, the balance-statistic construction, the main surveys, the investment link and the limits of stated sentiment."
+    "summary": "Add the business-confidence note: what business surveys measure, the balance-statistic construction, the main surveys, the investment link and the limits of stated sentiment.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184042,7 +184062,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the Purchasing Managers' Index note: the diffusion-index construction, the headline and subindices, providers, the 50 line and the limits of survey breadth."
+    "summary": "Add the Purchasing Managers' Index note: the diffusion-index construction, the headline and subindices, providers, the 50 line and the limits of survey breadth.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184052,7 +184073,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the capacity-utilization note: the output-to-capacity ratio, survey and peak-output methods, the investment and inflation readings, and the limits of an unobserved capacity."
+    "summary": "Add the capacity-utilization note: the output-to-capacity ratio, survey and peak-output methods, the investment and inflation readings, and the limits of an unobserved capacity.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184062,7 +184084,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the financial-conditions note: the price and availability of finance, the component family, the main indices, transmission and the limits of composite measures."
+    "summary": "Add the financial-conditions note: the price and availability of finance, the component family, the main indices, transmission and the limits of composite measures.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184072,7 +184095,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the industrial-production note: the volume index of manufacturing, mining and utilities, its construction, its coincident reading and its coverage limits."
+    "summary": "Add the industrial-production note: the volume index of manufacturing, mining and utilities, its construction, its coincident reading and its coverage limits.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10"
    }
   ]
  },
@@ -184082,7 +184106,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the labor-market note to Labor Market Statistics and the three labour rates."
+    "summary": "Link the labor-market note to Labor Market Statistics and the three labour rates.",
+    "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
+    "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
    }
   ]
  }
