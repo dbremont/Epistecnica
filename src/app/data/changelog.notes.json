@@ -183944,5 +183944,15 @@
     "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a"
    }
   ]
+ },
+ {
+  "file_path": "nature/life/organism/human/thyroxine-t4.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "move",
+    "summary": "Move from nature/thyroxine-t4.md into the human organism corpus, beside the other hormone notes."
+   }
+  ]
  }
 ]
