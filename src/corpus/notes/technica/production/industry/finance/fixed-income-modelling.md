@@ -92,6 +92,7 @@ The boundary against the **asset** is the object: [Bond](/view.html?p=notes/tech
 - [Firm Finance](/view.html?p=notes/technica/negotenica/toolkit/finance/readme.md) — the firm-side capital and cost-of-capital reading
 - [Halperin (2026) — Three Matrices](/view.html?p=documents/papers/halperin-2026-three-matrices-observable-matrix-dynamics-portfolio-optimization-arxiv.md) — a price-dynamics and portfolio model that deliberately bypasses this stack
 - [Epistemic Model](/view.html?p=notes/epistemica/meta/theory/model.md) · [Calibration](/view.html?p=notes/epistemica/validation/calibration.md) · [Validation](/view.html?p=notes/epistemica/validation/validation.md) — the epistemic half
-- Fabozzi, F. J. (2013). *Bond markets, analysis, and strategies* (8th ed.). Pearson. — the practice as a stack of layers
-- Brigo, D., & Mercurio, F. (2006). *Interest rate models — theory and practice* (2nd ed.). Springer. — the term-structure and short-rate models
+- [Fabozzi, F. J. (1993). *Bond markets, analysis and strategies* (2nd ed.). Prentice Hall.](/view.html?p=documents/books/fabozzi-1993-bond-markets-analysis-strategies-prentice-hall.md) — the practice as a stack of layers; later editions expand the structured-products coverage.
+- [Brigo, D., & Mercurio, F. (2001). *Interest rate models — theory and practice*. Springer.](/view.html?p=documents/books/brigo-mercurio-2001-interest-rate-models-theory-practice-springer.md) — the term-structure and short-rate models, from the SDE to calibration; the expanded second edition is 2006.
+- [Filipović, D. (2009). *Term-structure models: a graduate course*. Springer.](/view.html?p=documents/books/filipovic-2009-term-structure-models-graduate-course-springer.md) — the mathematical treatment of the curve and its consistent parametrisations.
 - Hull, J. C. (2018). *Options, futures, and other derivatives* (10th ed.). Pearson. — duration, convexity, trees and Monte Carlo

@@ -1723,6 +1723,24 @@
       "note": "social/normative/property.md"
     },
     {
+      "id": "patriarchy",
+      "name": "Patriarchy",
+      "type": "structural",
+      "parent": "social-structure",
+      "def": "Institutionalized male dominance over women and children in the family, extended to the institutions of society at large.",
+      "ex": [
+        "Domestic patriarchy",
+        "Public patriarchy"
+      ],
+      "factors": [
+        "norm",
+        "role",
+        "structure",
+        "process"
+      ],
+      "note": "social/normative/patriarchy.md"
+    },
+    {
       "id": "wealth",
       "name": "Wealth",
       "type": "structural",

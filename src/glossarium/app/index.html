@@ -5,12 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Glossarium · Epistecnica</title>
     <link rel="icon" href="/img/favicon.ico">
-    <script>document.documentElement.dataset.theme = localStorage.getItem('naturgnosis-theme') === 'light' ? 'light' : 'dark';</script>
+    <script>
+        (function () {
+            var key = 'epistecnica-theme';
+            var theme = null;
+            try { theme = localStorage.getItem(key); } catch (e) { /* private mode */ }
+            if (!theme) {
+                try {
+                    theme = localStorage.getItem('naturgnosis-theme');
+                    if (theme) localStorage.setItem(key, theme);
+                } catch (e) { /* private mode */ }
+            }
+            document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+        })();
+    </script>
     <meta name="description" content="The lexical corpus behind Epistecnica — terms, definitions, and select-a-word lookup.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="glossarium.css">
+    <link rel="stylesheet" href="/shared/usearch.css">
+    <link rel="stylesheet" href="/shared/chrome.css">
     <script src="vendor/marked.min.js"></script>
     <style>
         :root {
@@ -115,74 +130,6 @@
             z-index: 0;
             opacity: 0.4;
             pointer-events: none;
-        }
-
-        .nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: var(--nav-bg);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .nav-inner {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0.95rem 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-brand {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.55rem;
-            font-family: var(--font-display);
-            font-size: 1.2rem;
-            font-weight: 400;
-            letter-spacing: 0.03em;
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .nav-brand em { font-style: italic; color: var(--accent-gold); }
-
-        .nav-links { display: flex; gap: 1.2rem; }
-
-        .nav-links a {
-            font-family: var(--font-mono);
-            font-size: 0.6rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover { color: var(--accent-cyan); }
-
-        .theme-toggle {
-            font-family: var(--font-mono);
-            font-size: 0.6rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--text-secondary);
-            background: var(--bg-card);
-            border: 1px solid var(--border-subtle);
-            padding: 0.45rem 0.75rem;
-            cursor: pointer;
-            transition: color 0.3s ease, border-color 0.3s ease;
-        }
-
-        .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
-
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
         }
 
         .page {
@@ -520,36 +467,9 @@
 
         .state a.back:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
 
-        footer {
-            position: relative;
-            z-index: 1;
-            border-top: 1px solid var(--border-subtle);
-            background: var(--footer-bg);
-        }
-
-        .foot-inner {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 1rem 2rem;
-            font-family: var(--font-mono);
-            font-size: 0.6rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-        }
-
-        .foot-inner a { color: var(--text-muted); text-decoration: none; transition: color 0.3s ease; }
-        .foot-inner a:hover { color: var(--accent-cyan); }
-
         @media (max-width: 860px) {
             .stats { grid-template-columns: 1fr; }
             .note-card { padding: 1.5rem; }
-            .nav-inner { flex-wrap: wrap; row-gap: 0.6rem; }
         }
     </style>
 </head>
@@ -558,11 +478,13 @@
 
     <nav class="nav">
         <div class="nav-inner">
-            <a class="nav-brand" href="/">Natur<em>gnosis</em></a>
+            <a class="nav-brand" href="/"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
             <div class="nav-right">
-                <div class="nav-links">
-                    <a href="/notes/">Notes</a>
-                    <a href="/glossarium/">Glossarium</a>
+                <div class="usearch-wrap">
+                    <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+                    <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+                    <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
                 </div>
                 <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
             </div>
@@ -625,12 +547,9 @@
         </article>
     </div>
 
-    <footer>
-        <div class="foot-inner">
-            <div>Epistecnica &middot; glossarium</div>
-            <div><span id="foot-date">&mdash;</span></div>
-            <div><a href="/notes/">&larr; NOTES</a></div>
-        </div>
+    <footer class="page-foot">
+        <p><strong>Epistecnica &middot; Glossarium</strong> &mdash; the lexical corpus. Data: <code>data/index.json</code> &middot; generated <span id="foot-date">&mdash;</span>.</p>
+        <p><a href="/">hub</a> &middot; <a href="/explorer.html">corpus</a> &middot; <a href="/qa/">Q/A</a></p>
     </footer>
 
     <script src="js/glossarium-lookup.js" data-glossarium="data/index.json" defer></script>
@@ -706,35 +625,6 @@
         window.addEventListener('resize', resize);
         resize();
         requestAnimationFrame(tick);
-
-        /* ---------- theme toggle (shared with the hub) ---------- */
-
-        var themeToggle = document.getElementById('themeToggle');
-        var themeLabel = document.getElementById('themeLabel');
-        var themeFading = false;
-
-        function applyThemeLabel() {
-            themeLabel.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT';
-        }
-
-        themeToggle.addEventListener('click', function () {
-            if (themeFading) return;
-            themeFading = true;
-            var root = document.documentElement;
-            var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var swap = function () {
-                root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-                try { localStorage.setItem('naturgnosis-theme', root.dataset.theme); } catch (e) { /* private mode */ }
-                applyThemeLabel();
-                root.classList.remove('theme-fading');
-                themeFading = false;
-            };
-            if (reduced) { swap(); return; }
-            root.classList.add('theme-fading');
-            setTimeout(swap, 190);
-        });
-
-        applyThemeLabel();
 
         /* ---------- helpers ---------- */
 
@@ -1017,5 +907,7 @@
         });
     })();
     </script>
+    <script src="/shared/usearch.js" data-root="/"></script>
+    <script src="/shared/chrome.js"></script>
 </body>
 </html>

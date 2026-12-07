@@ -92,6 +92,7 @@ An investment decision is judged by the return relative to the cost, over the li
 
 - **Net present value (NPV)** — discounted cash flows minus cost; positive means value created at the chosen discount rate.
 - **Internal rate of return (IRR)** — the discount rate at which NPV is zero; useful for comparison, misleading when cash flows change sign.
+- **Marginal efficiency of capital (MEC)** — Keynes's expected return on a capital asset: the rate that equates the present value of expected returns to the asset's supply price. It is compared with the cost of finance, not with the asset's accounting return; see [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md).
 - **Payback** — time to recover the cost; a liquidity criterion, not a value criterion.
 - **Real options** — the value of waiting, staging, or abandoning; irreversible investment under uncertainty is an option problem, not a single NPV.
 - **Social return** — externalities, additionality, and the counterfactual. The private return can be positive while the social return is negative, and the reverse.
@@ -100,7 +101,7 @@ For state investment the test is explicitly **additionality**: would the project
 
 ## Measurement
 
-- **Gross fixed capital formation (GFCF)** — the national-accounts measure of investment in fixed assets, excluding inventories.
+- **Gross fixed capital formation (GFCF)** — the national-accounts measure of investment in fixed assets, excluding inventories. See [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md).
 - **Gross capital formation** — GFCF plus inventory change.
 - **Capital stock** — the accumulated investment net of depreciation, usually estimated by the perpetual-inventory method.
 - **Investment rate** — investment as a share of GDP; the denominator problem applies.
@@ -110,6 +111,8 @@ For state investment the test is explicitly **additionality**: would the project
 ## Investment in the corpus
 
 - [Saving](/view.html?p=notes/social/dynamic/finance/saving.md) — the flow that finances investment.
+- [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md) — the expected return that drives the investment decision.
+- [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md) — the national-accounts measure of fixed investment.
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the stock that investment accumulates.
 - [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — expected returns, animal spirits, and the option to wait under uncertainty.
 - [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) — how the investable funds are distributed.

@@ -100417,6 +100417,11 @@
     "summary": "Retarget the Money link to the coordinator root.",
     "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
     "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add the OTC, wholesale and institutional character of the market, and indirect retail access through money-market funds, from the retired finance-shelf duplicate."
    }
   ]
  },
@@ -102102,6 +102107,11 @@
     "summary": "Link expected returns and animal spirits to Economic Expectation and add it to the investment corpus list.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3",
     "before": "0e3e77274c026937e2a762e4f50531261f6d3eab"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the investment note to the Marginal Efficiency of Capital and Gross Fixed Capital Formation notes."
    }
   ]
  },
@@ -107243,6 +107253,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Patriarchy note from the normative shelf."
    }
   ]
  },
@@ -157917,6 +157932,11 @@
     "summary": "Retarget the Firm Finance link to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
     "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Fabozzi, Brigo–Mercurio and Filipović book entries in References and align the cited editions."
    }
   ]
  },
@@ -157939,6 +157959,11 @@
     "summary": "Structured-finance and crisis references added: Gorton (2008), Coval/Jurek/Stafford (2009), Brunnermeier/Gorton/Krishnamurthy (2012), Adrian & Shin (2009).",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System."
    }
   ]
  },
@@ -167960,6 +167985,11 @@
     "kind": "update",
     "summary": "Add Economic Expectation as the forward-looking determinant beside the loop and reference it.",
     "commit": "b83c008dadb3b0dc0cb6c4a6a995c1d130fd6ee3"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "List the Marginal Efficiency of Capital and Gross Fixed Capital Formation specialized notes on the finance shelf."
    }
   ]
  },
@@ -180842,6 +180872,11 @@
     "summary": "Retarget links to the relocated price phenomena and indicators under social/coordinator/price/.",
     "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
     "before": "c979570b5c317acef26499549071ed9972694280"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Retarget the Money Market link to the canonical social money-market note."
    }
   ]
  },
@@ -183754,6 +183789,101 @@
     "summary": "Retitle to Social Tie and trim the placeholder content.",
     "commit": "bb6e1a30c25d51b69e824e41303578df73ba3fd4",
     "before": "76b1eb1bd0db2f96511ccae51fe746821e62fbb6"
+   }
+  ]
+ },
+ {
+  "file_path": "social/normative/patriarchy.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the Patriarchy note: Lerner's family-to-society definition, the compound decomposition (gender order, appropriation, kinship, law, religion, state, ideology, enforcement, agency), the neighbour concepts and the concept assessment."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/family.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the patriarchal gender system to the Patriarchy note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/investment/financial-discounting.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the canonical Financial Discounting note: the general technique, its discount-rate and timing constraints, its evaluation and its disambiguation from the social, behavioural, argumentative, reinforcement and commercial senses."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add the explicit type-ambiguity answer and link the discount rate and discount factor to their dedicated parameter notes."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/investment/discount-rate.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the canonical Discount Rate note: the five-question formulation, the parameter, its components, rate families, constraints, common errors and evaluation."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/investment/discount-factor.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the canonical Discount Factor note: the five-question formulation, the derived multiplier, its properties, conventions, constraints, errors and evaluation."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/finance/marginal-efficiency-of-capital.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the Marginal Efficiency of Capital note: Keynes’s expected-return criterion, the MEC schedule, its relation to the interest rate, IRR, MPK and modern investment theory."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/finance/gross-fixed-capital-formation.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the Gross Fixed Capital Formation note: the national-accounts flow measure, its inclusions and exclusions, the gross/net/stock distinction, and comparability caveats."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/money/money.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "refactor",
+    "summary": "Retire the thin money-market duplicate and replace it with a pointer note to the canonical Money Market, Monetary System, Money and Money Market Instrument notes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/normative/institution/central-bank.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add a compact Money Creation entry and a mechanism table (mechanism, description, principle, origin), with the double-entry closing note."
    }
   ]
  }

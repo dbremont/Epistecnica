@@ -109,7 +109,7 @@ Clara Mattei's *The Capital Order* (2022) reads Hawtrey as the theorist of auste
 - [Great Depression](/view.html?p=notes/social/dynamic/crisis/great-depression.md) — the crisis Hawtrey's gold thesis explains
 - [Deflation](/view.html?p=notes/social/coordinator/price/phenomena/deflation.md) and [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the two ends of the gold mechanism
 - [Central Bank](/view.html?p=notes/social/normative/institution/central-bank.md) — the lender of last resort and the art of central banking
-- [Money Market](/view.html?p=notes/technica/production/industry/finance/money/money.md) — the bill market Hawtrey made the lever
+- [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) — the bill market Hawtrey made the lever
 - [John Maynard Keynes, 1st Baron Keynes](/view.html?p=notes/social/actor/private/persona/john-maynard-keynes-1st-baron-keynes.md) — friend, interlocutor and rival
 - [The General Theory](/view.html?p=documents/books/keynes-1936-general-theory-employment-interest-money.md) — the book that displaced the monetary cycle
 

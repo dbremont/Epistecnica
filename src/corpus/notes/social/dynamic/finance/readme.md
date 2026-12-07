@@ -33,6 +33,11 @@ The loop is moved by [Economic Expectation](/view.html?p=notes/social/synontic/e
 | [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) | Investment | How is saving turned into productive capacity? |
 | [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) | Allocation | Which use gets the available claim, and by what mechanism? |
 
+## Specialized notes
+
+- [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md) — the expected return on a capital asset, compared with the cost of finance.
+- [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md) — the national-accounts measure of fixed investment.
+
 The **measure** of the output row is [Gross Domestic Product (GDP)](/view.html?p=notes/social/observation/indicator/gross-domestic-product.md) on the indicator shelf: GDP is a measure of national output, not the concept itself. The constructions, the deflator and the production boundary are worked there.
 
 Two neighbours complete the loop but live on other shelves:
@@ -65,6 +70,8 @@ The question is not "how much is saved" but "how is the saving held, by whom, an
 - [Consumption](/view.html?p=notes/social/dynamic/consumption/consumption.md)
 - [Saving](/view.html?p=notes/social/dynamic/finance/saving.md)
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md)
+- [Marginal Efficiency of Capital](/view.html?p=notes/social/dynamic/finance/marginal-efficiency-of-capital.md)
+- [Gross Fixed Capital Formation](/view.html?p=notes/social/dynamic/finance/gross-fixed-capital-formation.md)
 - [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md)
 - [Wealth](/view.html?p=notes/social/observation/state/wealth.md)
 - [Economic Growth](/view.html?p=notes/social/dynamic/phenomena/economic-growth.md)

@@ -2,25 +2,24 @@
 tags: [note, finance]
 ---
 
-# Money Market
+# Money
 
-> A Money Market is a segment of the financial industry that deals with the trading of short-term debt instruments. These instruments typically have maturities of one year or less and are used by governments, financial institutions, and corporations to manage liquidity, short-term funding, and risk.
+> The finance shelf's money entry is a **pointer**, not a second concept note. The money market and the monetary system are owned by the social coordinator corpus; this note sends the reader there and keeps the finance path alive.
 
-## Formulation
+## Canonical notes
 
-- **Market Type**: Primarily OTC, wholesale, short-term debt market.
-- **Function**: Provides liquidity, funding, and risk management for institutions.
-- **Accessibility**: Mostly institutional; retail access via money market funds.
+- [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) — the wholesale market for short-term debt: instruments, liquidity, policy transmission and the pathologies of the market.
+- [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — issuance, backing, circulation, control and the monetary order the market transmits.
+- [Money](/view.html?p=notes/social/coordinator/money.md) — the concept of money itself: functions, claims, currency and money schemes.
+- [Money Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the short-term debt instruments as a technical instrument catalogue.
 
-## Product Space
+## Why this pointer
 
-| Product                       | Description                                                     | Typical Maturity         |
-| ----------------------------- | --------------------------------------------------------------- | ------------------------ |
-| Treasury Bills (T-bills)      | Government-issued short-term debt                               | Few days to 1 year       |
-| Commercial Paper              | Short-term unsecured debt issued by corporations                | 1 to 270 days            |
-| Certificates of Deposit (CDs) | Bank-issued deposits with fixed term and interest               | 1 month to 1 year        |
-| Repurchase Agreements (Repos) | Short-term loans backed by securities, usually government bonds | Overnight to a few weeks |
+The former note here was a thin duplicate of the money-market note. Its useful content — the OTC, wholesale and institutional character of the market, and indirect retail access through money-market funds — now sits in the canonical [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) note.
+
+The monetary system is a different object from the market: the system issues and regulates money, while the market prices and transmits short-term claims. Keep the two linked, not merged.
 
 ## References
 
-- [Money Market](https://en.wikipedia.org/wiki/Money_market)
+- [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) — the parent market family.
+- [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) — the price quoted in the money market.

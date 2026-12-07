@@ -267,6 +267,24 @@ Other Expedinture Capacity is Hold:
 
 ### The Marginal Efficiency of Capital
 
+> Yield / Cost.
+
+> When a man buys an investment or capital-asset, he purchases the right to the series of prospective returns, which he expects to obtain from selling its output, after deducing the running expenses of obtaining that output, during the life of the asset. Isn initial cost + cost of ownership; called total cost of ownership?
+
+> What does the term investment **yield** means?
+
+> Replacement Cost.
+
+> Relation: Yield , Replacement Cost.
+
+> Yield of a Unit of Capital, Cost of Reproducing an Additional Unit of Capital its called the **marginal efficiency of capital** of that type.
+
+> Marginal efficiency of capital as being equal to that rate of discount whch woudl make the present value of the series of annuities given the returns expected from the capital-asset during its life just equal to its supply price.
+
+> Previous terms: Marginal Net Efficiency, Marginal Utility of Capital.
+
+> ...
+
 ### The State of Long-Term Expectation
 
 ### The General Theory of the Rate of Interest
@@ -458,6 +476,10 @@ Other Expedinture Capacity is Hold:
 | State of Long-Term Expectation | Behavioral Condition | General configuration of expectations concerning prospective capital yields. | Influences the investment schedule. |
 | Confidence in Expectations | Behavioral Condition | Degree of confidence attached to estimates of future returns. | Determines how strongly expectations translate into investment. |
 
+### Which new terms and ideas were introduced by Keynes?
+
+Element; Description; Does It Has Precedent?
+
 ## References
 
 - https://archive.org/details/bmshri.generaltheoryofe0000john_f3y1/mode/2up
@@ -486,3 +508,4 @@ Other Expedinture Capacity is Hold:
 - Aghion, P., Bergeaud, A., Boppart, T., Klenow, P. J., & Li, H. (2019). Missing growth from creative destruction. American Economic Review, 109(8), 2795–2822.
 - ( The National Income - by Colin Clark )  https://archive.org/details/bwb_KT-596-417
 - https://www.jstor.org/stable/2548607  (The Maintenance of Capital)
+- Theory of Interest (Fisher)

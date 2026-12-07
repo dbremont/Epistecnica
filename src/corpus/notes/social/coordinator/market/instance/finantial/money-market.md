@@ -33,6 +33,8 @@ Four features separate it from the capital market next door, and each is a sourc
 - **Low credit risk, by design.** The instruments are meant to be near-money, which is why a single doubt about a large issuer can stop the whole market rather than reprice it.
 - **Collateral.** Much of the market is secured (repo), which makes it safe in normal times and makes collateral quality the variable that matters in a crisis.
 
+The market is primarily **OTC**: deals are negotiated bilaterally rather than on an exchange, and the participants are institutions rather than households. Retail access is indirect, through money market funds or similar pooled vehicles.
+
 ## The functions
 
 | **Function** | **Who relies on it** |
