@@ -183951,7 +183951,8 @@
    {
     "date": "2026-12-07",
     "kind": "move",
-    "summary": "Move from nature/thyroxine-t4.md into the human organism corpus, beside the other hormone notes."
+    "summary": "Move from nature/thyroxine-t4.md into the human organism corpus, beside the other hormone notes.",
+    "commit": "eca624b026cbc03272c5befe9c68330e2e1ddca8"
    }
   ]
  }
