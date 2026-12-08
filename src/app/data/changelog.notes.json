@@ -19383,7 +19383,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Moving Average (SMA) and Exponential Moving Average (EMA) rows to the new moving-average note."
+    "summary": "Link the Moving Average (SMA) and Exponential Moving Average (EMA) rows to the new moving-average note.",
+    "commit": "8c1792aa43e6767501e148d094eda77f27b8a30e",
+    "before": "480798e6963465f1669b825de5f0992e5ab37888"
    }
   ]
  },
@@ -25275,7 +25277,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add a definition and link the smoothing stub to the moving-average note."
+    "summary": "Add a definition and link the smoothing stub to the moving-average note.",
+    "commit": "8c1792aa43e6767501e148d094eda77f27b8a30e",
+    "before": "480798e6963465f1669b825de5f0992e5ab37888"
    }
   ]
  },
@@ -25381,7 +25385,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Fill the Moving Average Filter row and link it to the moving-average note."
+    "summary": "Fill the Moving Average Filter row and link it to the moving-average note.",
+    "commit": "8c1792aa43e6767501e148d094eda77f27b8a30e",
+    "before": "480798e6963465f1669b825de5f0992e5ab37888"
    }
   ]
  },
@@ -184246,7 +184252,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the moving-average note: definition, SMA/centered/WMA/EMA variants, boxcar low-pass reading, lag, endpoint effects, window choice, limits, and the distinction from the MA(q) model."
+    "summary": "Add the moving-average note: definition, SMA/centered/WMA/EMA variants, boxcar low-pass reading, lag, endpoint effects, window choice, limits, and the distinction from the MA(q) model.",
+    "commit": "8c1792aa43e6767501e148d094eda77f27b8a30e"
    }
   ]
  }
