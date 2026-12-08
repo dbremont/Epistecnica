@@ -47676,7 +47676,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -51698,7 +51700,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -51748,7 +51752,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -73765,7 +73771,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -89420,7 +89428,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -103377,7 +103387,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -156697,7 +156709,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -156728,7 +156741,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -156955,7 +156969,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -158139,7 +158155,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -168033,7 +168051,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -168050,7 +168069,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -168074,7 +168094,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -168134,7 +168155,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -179254,7 +179276,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -179310,7 +179334,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -179342,7 +179368,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -180413,7 +180441,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -180448,7 +180478,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -180526,7 +180558,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -181927,7 +181961,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -182025,7 +182061,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -182128,7 +182166,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -183114,7 +183154,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -183136,7 +183178,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -183202,7 +183246,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -183251,7 +183297,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -184012,7 +184060,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -185102,7 +185152,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -185112,7 +185163,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  }
