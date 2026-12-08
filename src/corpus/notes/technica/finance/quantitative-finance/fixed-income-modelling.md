@@ -4,6 +4,14 @@ qa:
  - Is fixed-income modelling a practice or a set of models — and does the answer change how it is validated?
  - Why can the same bond carry a different value in two models that both fit the market?
  - Where does the technical operation end and the epistemic model begin?
+ - What is the relationship between interest rates and fixed-income securities?
+ - How are returns generated, and what determines the price and yield of a fixed-income security?
+ - How do we model prices, yields, cash flows and duration?
+ - How do we model the term structure of interest rates, and why model it?
+ - What risks do fixed-income securities expose the investor to, and how are they measured?
+ - What is the scope of fixed-income modelling against stock-market modelling?
+ - Who receives the coupon when a bond is sold between coupon dates, and how is accrued interest settled?
+ - How is volatility modelled, and what are the limits of the models?
 ---
 
 # Fixed-Income Modelling
@@ -89,7 +97,7 @@ The boundary against the **asset** is the object: [Bond](/view.html?p=notes/tech
 
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry shelf this note belongs to
 - [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the instrument the practice models
-- [Firm Finance](/view.html?p=notes/technica/negotenica/toolkit/finance/readme.md) — the firm-side capital and cost-of-capital reading
+- [Firm Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the firm-side capital and cost-of-capital reading
 - [Halperin (2026) — Three Matrices](/view.html?p=documents/papers/halperin-2026-three-matrices-observable-matrix-dynamics-portfolio-optimization-arxiv.md) — a price-dynamics and portfolio model that deliberately bypasses this stack
 - [Epistemic Model](/view.html?p=notes/epistemica/meta/theory/model.md) · [Calibration](/view.html?p=notes/epistemica/validation/calibration.md) · [Validation](/view.html?p=notes/epistemica/validation/validation.md) — the epistemic half
 - [Fabozzi, F. J. (1993). *Bond markets, analysis and strategies* (2nd ed.). Prentice Hall.](/view.html?p=documents/books/fabozzi-1993-bond-markets-analysis-strategies-prentice-hall.md) — the practice as a stack of layers; later editions expand the structured-products coverage.

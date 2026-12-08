@@ -13,6 +13,7 @@ tags: [note, business, negotenica]
 - [Firm Ecosystem](/view.html?p=notes/technica/negotenica/firm-ecosystem.md) — the supporting systems the firm depends on but does not own.
 - [Firm Operation](/view.html?p=notes/technica/negotenica/toolkit/operation/firm-operation.md) — the practice framework: management, the VSM tool layers, the technical-practice set and the operation terminology.
 - [Toolkit](/view.html?p=notes/technica/negotenica/toolkit/readme.md) — the generic and special management techniques used to run a firm.
+- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the finance techniques the firm applies: investment, corporate finance, trading, valuation and risk, kept on the finance shelf rather than duplicated here.
 - [Marketing](/view.html?p=notes/technica/negotenica/toolkit/marketing/readme.md) — the market-facing practice, its technique space and research methods.
 - [Accounting](/view.html?p=notes/technica/negotenica/toolkit/accounting/readme.md) — recording, classifying, measuring and reporting economic events.
 - [Quantitative Management](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/readme.md) — operations research, demand, scheduling, survey and diagnosis.
@@ -20,7 +21,7 @@ tags: [note, business, negotenica]
 
 ## Scope
 
-> Negotenica is the firm-side shelf of the technica corpus. It covers the firm as an organized economic entity, the practices through which it operates, and the analytical methods it uses. It does not duplicate the general technical notes: a technique that is primarily an engineering or computational practice stays on its own shelf and is linked here when the firm uses it.
+> Negotenica is the firm-side shelf of the technica corpus. It covers the firm as an organized economic entity, the practices through which it operates, and the analytical methods it uses. It does not duplicate the general technical notes: a technique that is primarily an engineering, computational or finance practice stays on its own shelf and is linked here when the firm uses it.
 
 ## References
 

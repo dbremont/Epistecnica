@@ -610,6 +610,22 @@ the store.
   plus the former `miscellanea/personal/` working-knowledge forest now at
   `personal/`. `links.json` links the shelf from `technica/`.
 
+- **Finance is split into an industry shelf and a technique shelf**
+  (`technica/production/industry/finance/` and `technica/finance/`): the
+  industry shelf owns the institutions, markets, actors and instruments
+  (`readme.md`, `asset/`, `capital/`, `consumer/`, `money/`, `stock/`, `pe/`,
+  `venture/`, `dr/`, `rating.md`), with `finance-tecnoscience.md` as its
+  technical-domain reading; the technique shelf owns the methods —
+  `quantitative-finance/` (with `fixed-income-modelling.md` and
+  `computational-financial-agent/`), `digital-finance/` (the former
+  `finantecnica/`), `investment/`, `corporate-finance/`, `trading/`,
+  `valuation/` and `risk/`. The former `finantecnica/` and the finance shelves
+  under `negotenica/toolkit/` moved here; Negotenica keeps the firm reading and
+  links the techniques through `links.json`. Do not file a technique note on
+  the industry shelf, or the industry's institutions and markets on the
+  technique shelf. `social/dynamic/finance/` remains the social/economic
+  reading.
+
 - **Argumentation is the argumentation/rhetoric/dialogue shelf**
   (`technica/argumentation/`): the Argumentation master (`readme.md`), the
   formal model notes (argumentation model and Dung framework, Toulmin,

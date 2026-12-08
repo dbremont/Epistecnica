@@ -18520,6 +18520,11 @@
     "summary": "Retarget the Insurance link to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
     "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
@@ -108311,6 +108316,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Retitle the shelf master as Negotenica and list the firm-operation, marketing, accounting and quantitative-management shelves.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
@@ -108434,7 +108444,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/finance/readme.md",
+  "file_path": "technica/finance/corporate-finance/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -108452,6 +108462,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf, retitle Corporate Finance, and link the technique shelf and the industry."
    }
   ]
  },
@@ -108643,7 +108658,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/readme.md",
+  "file_path": "technica/finance/investment/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -108662,6 +108677,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Retarget the finance link to negotenica and drop the stale Notion metadata.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf; add the technique list and the boundary against quantitative finance and corporate finance."
    }
   ]
  },
@@ -109008,11 +109028,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Add the Firm Operation, Accounting and Quantitative Management shelves to the toolkit index.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/risk/insurance.md",
+  "file_path": "technica/finance/risk/insurance.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109025,11 +109050,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Strip the Notion metadata from the moved note.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/risk/ to technica/finance/risk/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/risk/readme.md",
+  "file_path": "technica/finance/risk/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109042,6 +109072,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and state the boundary against the insurance and industry readings."
    }
   ]
  },
@@ -109097,7 +109132,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/quantitative-trading-qt.md",
+  "file_path": "technica/finance/trading/quantitative-trading-qt.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109110,11 +109145,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/readme.md",
+  "file_path": "technica/finance/trading/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109127,11 +109167,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and state the boundary against investment and quantitative finance."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/technical-analysis-ta.md",
+  "file_path": "technica/finance/trading/technical-analysis-ta.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109144,11 +109189,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/technique/short.md",
+  "file_path": "technica/finance/trading/technique/short.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109161,11 +109211,16 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/technique/ to technica/finance/trading/technique/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/valuation/readme.md",
+  "file_path": "technica/finance/valuation/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109178,6 +109233,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and link the models it applies."
    }
   ]
  },
@@ -157792,6 +157852,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "New Strategies section: laddering (equal buckets across maturities, reinvestment dates diversified) and the barbell (both ends and no belly, exposures concentrated), with what each buys and costs and why neither dominates. Convertible Bonds bullet now links the new note, and the two Wikipedia references are added."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
@@ -157913,7 +157978,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/finance/fixed-income-modelling.md",
+  "file_path": "technica/finance/quantitative-finance/fixed-income-modelling.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -157945,6 +158010,11 @@
     "summary": "Link the Fabozzi, Brigo–Mercurio and Filipović book entries in References and align the cited editions.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to Quantitative Finance and merge the retired conceptual-model questions into the QA block."
    }
   ]
  },
@@ -157974,6 +158044,11 @@
     "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
@@ -180895,156 +180970,226 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/finantecnica.md",
+  "file_path": "technica/finance/digital-finance/digital-finance.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Finantecnica**, the section master — technology in finance and digital assets. The definition set (asset, money, currency, security, finance, token, digital contract, ledger, consensus mechanism, liquidity, collateral, fungibility, ownership and governance models), the problem space by instrument type (cryptographic money, programmable platforms, stable-value instruments, CBDCs, DeFi, wallets, payment rails, cross-border settlement, NFTs, RegTech, tokenisation), the technology space by method (blockchain, PoW and PoS, smart contracts, multi-signature wallets, token standards, hashing, public-key cryptography, oracles, layer-2 scaling, decentralised storage, compliance tooling) and the 2008–2023 history. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename Finantecnica to Digital Finance as a sub-shelf of Finance Technique."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/bitcoin.md",
+  "file_path": "technica/finance/digital-finance/bitcoin.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Bitcoin**, the largest page of the block: the system as a replicated state machine under proof of work — architecture and Bitcoin Core, the network layer and peer discovery, the consensus steps, the ownership model, the transaction system and confirmation, mining and the wallet system. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/bitcoin-lightning-network.md",
+  "file_path": "technica/finance/digital-finance/bitcoin-lightning-network.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Bitcoin Lightning Network**, the payment-channel layer — how the network works, its key features, advantages, challenges, applications and current status. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/blockchain.md",
+  "file_path": "technica/finance/digital-finance/blockchain.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Blockchain**, the definition stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/cryptocurrency.md",
+  "file_path": "technica/finance/digital-finance/cryptocurrency.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Cryptocurrency**, the performance comparison across networks; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/distributed-ledger.md",
+  "file_path": "technica/finance/digital-finance/distributed-ledger.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Distributed Ledger**, the definition and its references. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/ethereum.md",
+  "file_path": "technica/finance/digital-finance/ethereum.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Ethereum**, the platform stub — the open QA and todo lines and the developer reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/multi-token-blockchain.md",
+  "file_path": "technica/finance/digital-finance/multi-token-blockchain.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Multi-token Blockchain**, value and ownership across several tokens — the value and ownership readings, smart contracts and token standards, ownership transfer, the cross-token view, security and trust, with the worked scenario. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/how-visa-works.md",
+  "file_path": "technica/finance/digital-finance/how-visa-works.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **How Visa Works?**, the card network decomposed — core components, the step-by-step transaction flow (authorisation, clearing, settlement), the technology stack, fees and revenue, security, and the competitor comparison. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/ownership-model.md",
+  "file_path": "technica/finance/digital-finance/ownership-model.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Ownership Model**, the UTXO, account-based and privacy-enhanced models compared by the assets that use them. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/scalability.md",
+  "file_path": "technica/finance/digital-finance/scalability.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Scalability**, the solution space by layer — layer 1 (sharding, block size, consensus optimisation), layer 2 (payment channels, rollups, sidechains, plasma, state channels), on-chain optimisations and hybrid schemes. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/transaction.md",
+  "file_path": "technica/finance/digital-finance/transaction.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Transaction**, the transaction as the unit of value transfer, with the electronic-funds-transfer reading. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/unspent-transaction-output-utxo.md",
+  "file_path": "technica/finance/digital-finance/unspent-transaction-output-utxo.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Unspent Transaction Output (UTXO)**, the stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/decentralised-application-dapp.md",
+  "file_path": "technica/finance/digital-finance/decentralised-application-dapp.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Decentralised Application (dApp)**, the stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
    }
   ]
  },
@@ -181977,46 +182122,66 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/quantitative-finance.md",
+  "file_path": "technica/finance/quantitative-finance/quantitative-finance.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/readme.md",
+  "file_path": "technica/finance/quantitative-finance/readme.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the quantitative-finance shelf index: the main working note and the conceptual-model set.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf; update the CFA and fixed-income links and drop the duplicate bond note."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/price.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/price.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Price.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-price.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-price.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Stock Price.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
    }
   ]
  },
@@ -182032,24 +182197,34 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/bond-market.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/bond-market.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Bond Market.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-market.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-market.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Stock Market.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
    }
   ]
  },
@@ -182065,57 +182240,82 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/computational-financial-agent.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/computational-financial-agent.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Computational Financial Agent (CFA).",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-design.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-design.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Design.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-evolution.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-evolution.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Evolution.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-validation.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-validation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Validation.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-implementation.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-implementation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Implementation.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
    }
   ]
  },
@@ -183830,7 +184030,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/financial-discounting.md",
+  "file_path": "technica/finance/investment/financial-discounting.md",
   "logs": [
    {
     "date": "2026-12-07",
@@ -183842,28 +184042,43 @@
     "kind": "docs",
     "summary": "Add the explicit type-ambiguity answer and link the discount rate and discount factor to their dedicated parameter notes.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/discount-rate.md",
+  "file_path": "technica/finance/investment/discount-rate.md",
   "logs": [
    {
     "date": "2026-12-07",
     "kind": "feat",
     "summary": "Add the canonical Discount Rate note: the five-question formulation, the parameter, its components, rate families, constraints, common errors and evaluation.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/discount-factor.md",
+  "file_path": "technica/finance/investment/discount-factor.md",
   "logs": [
    {
     "date": "2026-12-07",
     "kind": "feat",
     "summary": "Add the canonical Discount Factor note: the five-question formulation, the derived multiplier, its properties, conventions, constraints, errors and evaluation.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
    }
   ]
  },
@@ -183875,6 +184090,11 @@
     "kind": "feat",
     "summary": "Add the Marginal Efficiency of Capital note: Keynes’s expected-return criterion, the MEC schedule, its relation to the interest rate, IRR, MPK and modern investment theory.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move."
    }
   ]
  },
@@ -183910,6 +184130,46 @@
     "summary": "Add a compact Money Creation entry and a mechanism table (mechanism, description, principle, origin), with the double-entry closing note.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/finance.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance Technique master: the technique space of the finance industry, the sub-shelf map, and the boundary against the industry, firm and social readings."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance Technique catalog over the moved finance sub-shelves."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital-finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Digital Finance catalog over the moved fintech notes."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/finance-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split."
    }
   ]
  }

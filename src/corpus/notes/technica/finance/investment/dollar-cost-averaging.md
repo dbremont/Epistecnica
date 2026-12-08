@@ -85,5 +85,5 @@ Dollar-cost averaging is the correct default for an investor whose investable mo
 - Edleson, M. E. (2007). *Value averaging: The safe and easy strategy for higher investment returns*. Wiley.
 - Vanguard. (2012). *Dollar-cost averaging just means taking risk later*. Vanguard Research.
 - Wikipedia. (2026). [Dollar-cost averaging](https://en.wikipedia.org/wiki/Dollar-cost_averaging).
-- [Investment toolkit](/view.html?p=notes/technica/negotenica/toolkit/investment/readme.md) — the shelf this technique belongs to.
+- [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this technique belongs to.
 - [A Guide to Wealth Preservation](/view.html?p=notes/technica/autoregia/personal/a-guide-to-wealth-preservation.md) — the personal-finance frame.

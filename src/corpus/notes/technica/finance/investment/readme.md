@@ -1,8 +1,10 @@
 ---
-tags: [note, firm]
+tags: [note, finance, firm, investment]
 ---
 
 # Investment
+
+> **Investment** is the actor-side application of [Finance Technique](/view.html?p=notes/technica/finance/finance.md): how an investor or a firm allocates capital across instruments, values a position, and averages into or out of it. It is not the industry that issues the instruments and not the model that prices them.
 
 > In this note we will cover the toolkit for Investments (..).
 
@@ -172,9 +174,20 @@ This balance creates a portfolio that's designed to perform in any economic envi
 | **Cash**   | You keep it — lowers net cost   |
 | **Equity** | You pay it — part of cost       |
 
+## Techniques
+
+- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the general technique that converts future cash flows to present value.
+- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the opportunity-cost parameter the technique uses.
+- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the rate produces for a date.
+- [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — the fixed-amount purchase technique.
+
 ## References
 
-- [Finantial Industry](/view.html?p=notes/technica/negotenica/toolkit/finance/readme.md)
+- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the shelf this actor-side technique belongs to.
+- [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry and the instruments the investor buys.
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the modelling reading of the same assets.
+- [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the firm-side financing reading.
+- [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the social/economic reading of investment.
 - [Investment](https://en.wikipedia.org/wiki/Investment)
 - [Martin Shkreli Shows How To Do Research On A Company](https://www.youtube.com/watch?v=o8ZFeriXBVA)
 

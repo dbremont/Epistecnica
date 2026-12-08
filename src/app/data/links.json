@@ -629,6 +629,48 @@
    "to": "social/coordinator/price/indicator/",
    "label": "Price indicators",
    "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/investment/",
+   "label": "Investment",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/corporate-finance/",
+   "label": "Corporate Finance",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/trading/",
+   "label": "Trading",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/valuation/",
+   "label": "Valuation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/risk/",
+   "label": "Risk",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/",
+   "to": "technica/production/industry/finance/",
+   "label": "Finance Sector",
+   "kind": "related"
+  },
+  {
+   "from": "technica/production/industry/finance/",
+   "to": "technica/finance/",
+   "label": "Finance Technique",
+   "kind": "related"
   }
  ]
 }

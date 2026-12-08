@@ -36991,6 +36991,11 @@
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
     "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance toolkit and quantitative trading links after the finance technique move."
    }
   ]
  },
@@ -41534,6 +41539,11 @@
     "kind": "feat",
     "summary": "Add Fabozzi’s Bond Markets, Analysis and Strategies (2nd ed., 1993), with the archive scan and a note on the book’s applied bond-market coverage.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
    }
   ]
  },
@@ -41545,6 +41555,11 @@
     "kind": "feat",
     "summary": "Add Brigo and Mercurio’s Interest Rate Models: Theory and Practice (2001), with the Springer DOI, the archive scan and a note on the short-rate and market models.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
    }
   ]
  },
@@ -41556,6 +41571,11 @@
     "kind": "feat",
     "summary": "Add Filipović’s Term-Structure Models: A Graduate Course (2009), with the Springer DOI and a note on the mathematical treatment of the term structure.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
    }
   ]
  }

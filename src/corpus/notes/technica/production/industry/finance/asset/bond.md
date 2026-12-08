@@ -52,7 +52,7 @@ Here are some common types of bonds:
 
 ## References
 
-- [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 - [Obligación negociable — Wikipedia (es)](https://es.wikipedia.org/wiki/Obligaci%C3%B3n_negociable) — the Spanish-language treatment of the bond as a negotiable security
 - [Barbell strategy — Wikipedia](https://en.wikipedia.org/wiki/Barbell_strategy) — the two-extremes portfolio shape, in its bond and its general form
 - [Laddering — Wikipedia](https://en.wikipedia.org/wiki/Laddering) — the maturity-ladder construction

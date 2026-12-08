@@ -10,7 +10,7 @@ aliases: [discount]
 
 The financial and economic senses turn on the time value of money:
 
-- `<Financial>` Discounting — converting a future cash flow to its present value at a chosen rate. See [Financial Discounting](/glossarium/?t=financial-discounting) and the full note [Financial Discounting](/view.html?p=notes/technica/negotenica/toolkit/investment/financial-discounting.md).
+- `<Financial>` Discounting — converting a future cash flow to its present value at a chosen rate. See [Financial Discounting](/glossarium/?t=financial-discounting) and the full note [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md).
 - `<Social>` Discounting — weighting future social welfare, as in the social discount rate used for climate policy and intergenerational cost-benefit analysis. See [Social Discounting](/glossarium/?t=social-discounting).
 - `<Hyperbolic>` Discounting — a behavioural model in which the discount factor falls more steeply in the near term than an exponential model predicts, producing present bias and time inconsistency. See [Hyperbolic Discounting](/glossarium/?t=hyperbolic-discounting).
 
@@ -36,9 +36,9 @@ The other senses are lexical neighbours rather than time-value operations:
 
 ## Related corpus notes
 
-- [Financial Discounting](/view.html?p=notes/technica/negotenica/toolkit/investment/financial-discounting.md) — the full technical treatment of the financial sense.
-- [Discount Rate](/view.html?p=notes/technica/negotenica/toolkit/investment/discount-rate.md) — the parameter that carries the economic judgment.
-- [Discount Factor](/view.html?p=notes/technica/negotenica/toolkit/investment/discount-factor.md) — the derived multiplier for a date.
+- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the full technical treatment of the financial sense.
+- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the parameter that carries the economic judgment.
+- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the derived multiplier for a date.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — investment in the economic and financial readings.
 - [Welfare](/view.html?p=notes/miscellanea/discipline/economy/welfare.md) — intertemporal welfare and the social discount rate.
 - [Behavioral](/view.html?p=notes/miscellanea/discipline/economy/behavioral.md) — hyperbolic discounting and time inconsistency.

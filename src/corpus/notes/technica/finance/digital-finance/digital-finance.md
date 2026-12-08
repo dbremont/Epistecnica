@@ -1,10 +1,12 @@
 ---
-tags: [note, finance, fintech]
+tags: [note, finance, digital-finance, fintech]
 ---
 
-# Finantecnica
+# Digital Finance
 
-> A note dedicated to the studies of technology related to finance, digital assets, etc.
+> **Digital finance** is the technique family that represents money, claims and financial agreements in digital systems: cryptographic money, programmable platforms, tokens, distributed ledgers and the payment rails built on them.
+
+> It is a shelf of [Finance Technique](/view.html?p=notes/technica/finance/finance.md), not a separate industry. The [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) still owns the institutions, markets and products; this note owns the digital techniques through which those objects are issued, transferred and settled.
 
 ## Formulation
 

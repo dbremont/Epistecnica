@@ -27,6 +27,6 @@ tags: [document, book, finance, fixed-income, mathematics]
 ## References
 
 - [Springer — Term-Structure Models: A Graduate Course](https://doi.org/10.1007/978-3-540-68015-4)
-- [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md) — the practice the models serve.
-- [Fixed Income Modelling](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/fixed-income-modelling.md) — the conceptual-model note on the term structure.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice the models serve.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice note on the term structure.
 - [Epistemic Model](/view.html?p=notes/epistemica/meta/theory/model.md) — the type of object a calibrated term-structure model is.

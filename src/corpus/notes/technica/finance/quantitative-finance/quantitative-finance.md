@@ -114,11 +114,11 @@ Finance:
 
 TODO:
 
-![What is the use of this for market data?](../assets/note/technica/finantecnica/quantitative-finance/image.png)
+![What is the use of this for market data?](../assets/note/technica/finance/quantitative-finance/image.png)
 
 What is the use of this for market data?
 
-![image.png](../assets/note/technica/finantecnica/quantitative-finance/image-1.png)
+![image.png](../assets/note/technica/finance/quantitative-finance/image-1.png)
 
 - What is the meaning of ‘margin call’? How is the pre-market trading used to fix that? https://www.youtube.com/watch?v=gh6CjVgIia8
 - How to reason about correlations between `stock markets`?
@@ -922,7 +922,7 @@ We have x options; pick the one to invest?
 > What is the structure of a CFA?
 > 
 
-> See more in [CFA: Design](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/cfa-design.md).
+> See more in [CFA: Design](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-design.md).
 > 
 
 ### Validation
@@ -930,7 +930,7 @@ We have x options; pick the one to invest?
 > How to validate my CFA? How to make sure that I am not being fool by randomness?
 > 
 
-> See more in [CFA: Validation](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/cfa-validation.md).
+> See more in [CFA: Validation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-validation.md).
 > 
 - Robustness Validation
 - Statistical Reliability
@@ -942,7 +942,7 @@ We have x options; pick the one to invest?
 > How to evaluate the  CFA?
 > 
 
-> See more in [CFA: Implementation](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/cfa-implementation.md).
+> See more in [CFA: Implementation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-implementation.md).
 > 
 
 ### Evaluation
@@ -990,7 +990,7 @@ We have x options; pick the one to invest?
 > When Should I Deprecated the CFA?
 > 
 
-> See more in [CFA: Evolution](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/cfa-evolution.md).
+> See more in [CFA: Evolution](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-evolution.md).
 > 
 
 ### Pitfalls

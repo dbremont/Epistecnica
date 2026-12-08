@@ -1,8 +1,10 @@
 ---
-tags: [note, firm]
+tags: [note, finance, firm, trading]
 ---
 
 # Trading
+
+> **Trading** is the execution technique of [Finance Technique](/view.html?p=notes/technica/finance/finance.md): it turns a position decision into orders, fills and exits. It is distinct from [Investment](/view.html?p=notes/technica/finance/investment/readme.md), which decides what to hold, and from [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md), which models the price.
 
 > Trading vs Investment: Trading exploits short-term price volatility through technical catalysts (liquidity, momentum, order flow), while investing hinges on long-term intrinsic value realization via fundamental drivers (cash flows, competitive advantages, discount rates).
 
@@ -39,4 +41,6 @@ tags: [note, firm]
 
 ## References
 
+- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the shelf this execution technique belongs to.
+- [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the holding decision the trader executes.
 - [Trader](https://es.wikipedia.org/wiki/Trading)
