@@ -9,6 +9,6 @@ The concept is the clearest case of a technical element whose social reading can
 ## References
 
 - Atlas of Dual-Use Technology — European Commission, Joint Research Centre (consult the current edition).
-- [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md)
+- [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md)
 - [Technical Risk](/glossarium/?t=technical-risk)
 - [Technology Assessment](/glossarium/?t=technology-assessment)

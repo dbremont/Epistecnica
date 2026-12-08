@@ -349,6 +349,30 @@
    "kind": "related"
   },
   {
+   "from": "technica/biotecnica/",
+   "to": "technica/agrotecnica/",
+   "label": "Agrotecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/agrotecnica/",
+   "to": "technica/biotecnica/",
+   "label": "Biotecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/biotecnica/",
+   "to": "technica/production/industry/pharmaceutical/",
+   "label": "Pharmaceutical Industry",
+   "kind": "related"
+  },
+  {
+   "from": "technica/biotecnica/",
+   "to": "technica/production/industry/health/",
+   "label": "Health Industry",
+   "kind": "related"
+  },
+  {
    "from": "nature/life/organism/human/",
    "to": "social/dynamic/behavior/",
    "label": "Behavior",

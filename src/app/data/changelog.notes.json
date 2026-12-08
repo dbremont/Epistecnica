@@ -152134,7 +152134,7 @@
   ]
  },
  {
-  "file_path": "technica/general/biosensor.md",
+  "file_path": "technica/biotecnica/biosensor.md",
   "logs": [
    {
     "date": "2026-11-12",
@@ -152176,11 +152176,16 @@
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
  {
-  "file_path": "technica/general/biotechnology.md",
+  "file_path": "technica/biotecnica/biotechnology.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -152188,6 +152193,11 @@
     "summary": "Repaired the companion-practice link to the marketing technical-practice note at its current path.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -152755,6 +152765,11 @@
     "summary": "Retarget links after the building notes moved into the Construction shelf.",
     "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
     "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -156743,6 +156758,11 @@
     "kind": "refactor",
     "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -168164,13 +168184,18 @@
   ]
  },
  {
-  "file_path": "technica/general/pharmaceutical-technical-domain.md",
+  "file_path": "technica/biotecnica/pharmaceutical-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
     "kind": "refactor",
     "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -168202,6 +168227,11 @@
     "kind": "refactor",
     "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -168224,6 +168254,11 @@
     "kind": "refactor",
     "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -172815,7 +172850,7 @@
   ]
  },
  {
-  "file_path": "technica/general/biology-lab-tools.md",
+  "file_path": "technica/biotecnica/biology-lab-tools.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -172833,6 +172868,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a priced equipment inventory is a technical object set, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -172860,7 +172900,7 @@
   ]
  },
  {
-  "file_path": "technica/general/genome-wide-phylogenetics.md",
+  "file_path": "technica/biotecnica/genome-wide-phylogenetics.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -172873,6 +172913,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: an inference method is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -172908,7 +172953,7 @@
   ]
  },
  {
-  "file_path": "technica/general/metabolomics.md",
+  "file_path": "technica/biotecnica/metabolomics.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -172921,6 +172966,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -172948,7 +172998,7 @@
   ]
  },
  {
-  "file_path": "technica/general/transcriptomics-proteomics.md",
+  "file_path": "technica/biotecnica/transcriptomics-proteomics.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -172961,6 +173011,11 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
    }
   ]
  },
@@ -181433,6 +181488,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -185026,6 +185086,11 @@
     "kind": "refactor",
     "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -185043,6 +185108,11 @@
     "kind": "refactor",
     "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  },
@@ -185061,6 +185131,11 @@
     "kind": "refactor",
     "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rebuild the Biotecnica shelf index around the moved notes."
    }
   ]
  },
@@ -185450,6 +185525,46 @@
     "summary": "Retarget links after the building notes moved into the Construction shelf.",
     "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
     "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/medtech.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf and give the stub a scope, sub-fields and cross-links."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/bioeconomy.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotech Production Ecosystem note into the Biotecnica shelf as the Bioeconomy sector reading, distinct from the industry note and its canonical decomposition."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/biosensing.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge the empty biosensing stub into biosensor.md and remove the file."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/life/organism/living-system.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
    }
   ]
  }

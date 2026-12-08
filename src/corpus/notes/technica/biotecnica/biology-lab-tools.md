@@ -1,10 +1,12 @@
 ---
-tags: [note, unfinished]
+tags: [note, technica, biotecnica, lab-tools, unfinished]
 ---
 
 # Biology Lab Tools
 
 > A priced inventory of the equipment a molecular-biology or cell-biology lab needs, by bench, imaging, biochemistry and data.
+>
+> It is the tooling side of the [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) shelf, beside the [Biosensor](/view.html?p=notes/technica/biotecnica/biosensor.md) instrument note.
 > …
 > 
 

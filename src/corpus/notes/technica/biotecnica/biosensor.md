@@ -1,5 +1,5 @@
 ---
-tags: [note, biosensor, instrument, measurement, analytical-chemistry]
+tags: [note, technica, biotecnica, biosensor, instrument, measurement, analytical-chemistry]
 ---
 
 # Biosensor
@@ -84,4 +84,6 @@ The concept under evaluation is **Biosensor**, defined above as *an analytical i
 - IUPAC Recommendations 1999. "Definition of a biosensor" — an integrated receptor–transducer device.
 - ISO 15197. *In vitro diagnostic test systems — Requirements for blood-glucose monitoring systems for self-testing*.
 - https://en.wikipedia.org/wiki/Biosensor
+- https://en.wikipedia.org/wiki/Biosignal
+- [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) — the shelf this instrument belongs to
 - [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the catalogue this technique belongs to

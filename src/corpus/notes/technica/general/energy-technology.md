@@ -167,6 +167,6 @@ Lineage: waterwheels and windmills → steam engine and dynamo → AC transmissi
 ## References
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md)
-- [Biotechnology (companion domain pattern)](/view.html?p=notes/technica/general/biotechnology.md)
+- [Biotechnology (companion domain pattern)](/view.html?p=notes/technica/biotecnica/biotechnology.md)
 - https://www.iea.org/reports/world-energy-outlook
 - https://www.entsoe.eu/

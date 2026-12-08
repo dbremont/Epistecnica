@@ -130,7 +130,7 @@ The [Synthetic Cell](/view.html?p=notes/technica/biotecnica/synthetic-biology/sy
 
 | **Concept** | **Relation** |
 | --- | --- |
-| [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) | The parent technical domain: engineering living substrates from construct to batch |
+| [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) | The parent technical domain: engineering living substrates from construct to batch |
 | [Biotechnica shelf](/view.html?p=notes/technica/biotecnica/readme.md) | The shelf this sub-domain belongs to |
 | [Synthetic Cell](/view.html?p=notes/technica/biotecnica/synthetic-biology/synthetic-cell.md) | The cell as the engineering target: top-down, bottom-up and semi-synthetic |
 | [Plant Genetic Engineering](/view.html?p=notes/technica/biotecnica/genetic/plant-genetic-engineering.md) | The plant route through the same genetic-engineering stack |

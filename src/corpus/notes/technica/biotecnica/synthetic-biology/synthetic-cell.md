@@ -120,7 +120,7 @@ Semi-synthetic cells keep a living host and add a designed layer: a genomically 
 | **Concept** | **Relation** |
 | --- | --- |
 | [Synthetic Biology](/view.html?p=notes/technica/biotecnica/synthetic-biology/synthetic-biology.md) | The domain that contains the synthetic cell as one of its targets |
-| [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) | The parent engineering field: living substrates from construct to batch |
+| [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) | The parent engineering field: living substrates from construct to batch |
 | [Biotechnica shelf](/view.html?p=notes/technica/biotecnica/readme.md) | The shelf this note belongs to |
 | [Genetic Material](/view.html?p=notes/nature/life/genome/genetic-material.md) | The natural information molecule the synthetic genome imitates |
 | [Cell](/view.html?p=notes/nature/life/cell/cell.md) | The natural cell the synthetic cell is measured against |

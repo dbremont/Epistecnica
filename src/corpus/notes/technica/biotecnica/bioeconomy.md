@@ -1,12 +1,12 @@
 ---
-tags: [note, production]
+tags: [note, technica, biotecnica, bioeconomy, biotech]
 ---
 
-# Biotech Production Ecosystem
+# Bioeconomy
 
-
-> A  technical  intensive cluster.
-> 
+> The **bioeconomy** is the economic activity that uses biotechnology and biomass to produce goods, services and energy — the industrial and territorial form the biotechnology domain takes when it leaves the laboratory.
+>
+> It is the sector reading of the [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) shelf. The technical domain itself is [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md); the canonical industry decomposition is [Biotech Production Ecosystem](/view.html?p=notes/technica/production/industry/pharmaceutical/biotech-production-ecosystem.md); the agricultural applications sit alongside [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md).
 
 > **Biobased economy**, **bioeconomy** or **biotechonomy** is economic activity involving the use of [biotechnology](https://en.wikipedia.org/wiki/Biotechnology) and [biomass](https://en.wikipedia.org/wiki/Biomass) in the production of goods, services, or energy.
 > 
@@ -64,6 +64,14 @@ Biotechnology in agriculture involves the use of genetic engineering, molecular 
 12. **Digital Agriculture and Biotech Data Analytics:**
     - Integration of biotechnology with data analytics for precision agriculture.
     - Helps optimize crop management, resource use, and decision-making on the farm.
+
+## Read it with
+
+- [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) — the technical domain behind the sector.
+- [Biotech Production Ecosystem](/view.html?p=notes/technica/production/industry/pharmaceutical/biotech-production-ecosystem.md) — the industry decomposition.
+- [Pharmaceutical Industry](/view.html?p=notes/technica/production/industry/pharmaceutical/readme.md) — the medicine branch of the bioeconomy.
+- [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — agricultural biotechnology and the cultivated field.
+- [Biomaterials](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md) — the material branch of the bio-based economy.
 
 ## References
 

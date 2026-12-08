@@ -298,6 +298,28 @@ Colortecnica master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
   cross-links them and does not duplicate them.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Biotecnica corpus
+
+`/corpus/notes/technica/biotecnica/` holds the biotechnology shelf: the
+Biotecnica master (`readme.md`), the technical-domain note and the methods,
+instruments and applications around it.
+
+- The technical domain is `biotechnology.md`; `bioeconomy.md` is the sector
+  reading. The instruments are `biosensor.md` and `biology-lab-tools.md`; the
+  molecular methods are `polymerase-chain-reaction.md`, `metabolomics.md`,
+  `transcriptomics-proteomics.md` and `genome-wide-phylogenetics.md`; the
+  genetic and synthetic-biology notes are in `genetic/` and
+  `synthetic-biology/`; the biomedical application is
+  `pharmaceutical-technical-domain.md` and `medtech.md`.
+- The notes were gathered out of `technica/general/` (2026-12-08), where they
+  had been left behind when the shelf was seeded. The `biosensing.md` stub was
+  merged into `biosensor.md` and removed.
+- The biological sciences stay in `miscellanea/discipline/life/`, the plant and
+  animal production regimes in `technica/agrotecnica/`, and the industries in
+  `technica/production/industry/pharmaceutical/` and
+  `technica/production/industry/health/`.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Agrotecnica corpus
 
 `/corpus/notes/technica/agrotecnica/` holds the cultivated-yield shelf. The

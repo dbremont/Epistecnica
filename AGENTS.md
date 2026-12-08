@@ -671,6 +671,19 @@ the store.
   `miscellanea/discipline/engineering/agricultural-science.md` and the sector
   in `technica/production/industry/agrifood/`.
 
+- **Biotecnica is the biotechnology shelf** (`technica/biotecnica/`): the
+  Biotecnica master (`readme.md`) routes the technical domain. It owns the
+  canonical `biotechnology.md` domain note and the `bioeconomy.md` sector
+  reading, the instruments (`biosensor.md`, `biology-lab-tools.md`), the
+  molecular methods (`polymerase-chain-reaction.md`, `metabolomics.md`,
+  `transcriptomics-proteomics.md`, `genome-wide-phylogenetics.md`), the genetic
+  engineering note, the synthetic-biology sub-shelf and the biomedical
+  application (`pharmaceutical-technical-domain.md`, `medtech.md`). The
+  biological sciences stay in `miscellanea/discipline/life/`, the plant and
+  animal production regimes in `technica/agrotecnica/`, and the industries in
+  `technica/production/industry/pharmaceutical/` and
+  `technica/production/industry/health/`.
+
 - **Construction is the building-technique shelf** (`technica/construction/`):
   the Construction master (`readme.md`) routes the technical domain. It owns
   the building-kind taxonomy (`building.md`, `residential-building.md`,

@@ -1,5 +1,5 @@
 ---
-tags: [note]
+tags: [note, technica, biotecnica, pharmaceutical, domain]
 ---
 
 # Pharmaceutical Technical Domain
@@ -7,6 +7,8 @@ tags: [note]
 > The Pharmaceutical Technical Domain is the technical ensemble that discovers, develops, manufactures, safeguards, and delivers medicines — from target identification through clinical investigation to finished dosage forms under Good Manufacturing Practice.
 
 > This note treats the pharmaceutical domain as a full ensemble at shallow depth: the root set plus its direct sub-domain constituents only, following the schema in [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md). Deeper expansion of any sub-domain is a separate decomposition per sub-domain.
+>
+> It is the biomedical application of the [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) shelf; the industry that makes and sells the medicine is [Pharmaceutical Industry](/view.html?p=notes/technica/production/industry/pharmaceutical/readme.md).
 
 ## Formulation
 
@@ -44,4 +46,4 @@ Lineage: plant and mineral remedies → synthetic organic chemistry and asepsis 
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (decomposition schema; shallow depth per the guideline depth rule)
-- [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) (sibling domain ensemble: engineering living substrates)
+- [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) (sibling domain ensemble: engineering living substrates)

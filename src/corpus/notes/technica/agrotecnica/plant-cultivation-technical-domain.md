@@ -145,5 +145,5 @@ Lineage: seed gathering and shifting cultivation → vegetative propagation and 
 - Agriculture Production (the sector-of-industries container this set is a member of; note removed, sector view lives in the social and production spaces)
 - Food Value Chain (what the harvest becomes after cultivation ends; note removed, post-harvest side)
 - [Remote Sensing](/view.html?p=notes/technica/electrotenica/remote-sensing.md) (the canopy and stand readings the field set consumes)
-- [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) (sibling domain ensemble: engineering living substrates)
+- [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) (sibling domain ensemble: engineering living substrates)
 - [Boote et al. (2013)](/view.html?p=documents/papers/boote-2013-putting-mechanisms-crop-production-models-plant-cell-environment.md) (the process crop model that integrates the management variables this set runs)

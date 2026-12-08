@@ -1,5 +1,5 @@
 ---
-tags: [note]
+tags: [note, technica, biotecnica, biotechnology, domain]
 ---
 
 # Biotechnology
@@ -9,6 +9,8 @@ tags: [note]
 > It is the complement of an observation: molecular biology states how living systems behave, while biotechnology intervenes in them — editing genomes, expressing proteins, culturing cells, and scaling fermentation from bench construct to manufactured batch.
 
 > This note treats biotechnology as a full ensemble — the technical domain plus its cell lines, vectors, instruments, bioreactor systems, bioinformatics objects, culture and editing practices, knowledge, agents, regulations, and institutions — following the schema in [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md).
+>
+> It is the technical-domain note of the [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) shelf: the bioeconomy sector is in [Bioeconomy](/view.html?p=notes/technica/biotecnica/bioeconomy.md), the instruments in [Biosensor](/view.html?p=notes/technica/biotecnica/biosensor.md) and [Biology Lab Tools](/view.html?p=notes/technica/biotecnica/biology-lab-tools.md), the measurement methods in [Metabolomics](/view.html?p=notes/technica/biotecnica/metabolomics.md), [Transcriptomics / Proteomics](/view.html?p=notes/technica/biotecnica/transcriptomics-proteomics.md) and [Genome-Wide Phylogenetics](/view.html?p=notes/technica/biotecnica/genome-wide-phylogenetics.md), and the biomedical application in [Pharmaceutical Technical Domain](/view.html?p=notes/technica/biotecnica/pharmaceutical-technical-domain.md) and [MedTech](/view.html?p=notes/technica/biotecnica/medtech.md).
 
 ## Formulation
 

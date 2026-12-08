@@ -225,7 +225,7 @@
   "guide": "Constitutive Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "4407.11",
-  "note": "technica/general/industry/material/technical-biogenic-material.md",
+  "note": "technica/production/industry/material/technical-biogenic-material.md",
   "atlas": "Technical Element → Technical Resource → Technical Biogenic Material Set → Constitutive Technical Object → Lumber",
   "desc": "Sawn and graded timber — the structural material of frame construction and the raw stock of furniture and formwork."
  },
@@ -433,7 +433,7 @@
   "guide": "Constitutive Technical Object, readable as Technical Element of a measurement chain",
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "9027.89",
-  "note": "technica/general/industry/pharmaceutical/biotech-production-ecosystem.md",
+  "note": "technica/production/industry/pharmaceutical/biotech-production-ecosystem.md",
   "atlas": "Technical Element → Technical Element Set → Biotechnology → Production Technical System → Upstream → Constitutive Technical Object → Sensor",
   "desc": "pH, dissolved-oxygen, CO₂ and temperature probes in a production line: constitutive of the control loop, and the element whose drift silently invalidates a batch."
  },
@@ -693,7 +693,7 @@
   "guide": "Production Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "8479.82",
-  "note": "technica/general/industry/pharmaceutical/biotech-production-ecosystem.md",
+  "note": "technica/production/industry/pharmaceutical/biotech-production-ecosystem.md",
   "desc": "A stirred, sparged, jacketed vessel in which cells grow: agitator, sparger and the probes that hold pH and dissolved oxygen. Stainless or single-use, the object is the same."
  },
  {
@@ -1065,7 +1065,7 @@
   "guide": "Production Technical Object",
   "good": "Private, Durable, Capital, Intermediate",
   "hs": "9027.80",
-  "note": "technica/general/industry/pharmaceutical/biotech-production-ecosystem.md",
+  "note": "technica/production/industry/pharmaceutical/biotech-production-ecosystem.md",
   "atlas": "Technical Element → Technical Element Set → Plant Health Technical Set → Technical Element Set → Diagnostic And Detection Set → Constitutive Technical Object → Sequencing Instrument",
   "desc": "A fluidic, optical and computational object that reads a DNA strand base by base — a producer whose delivered good is information."
  },
