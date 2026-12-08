@@ -12853,7 +12853,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Define antifragility as a convex response to stress, not robustness or resilience, and link the Barbell Strategy as its allocation heuristic."
+    "summary": "Define antifragility as a convex response to stress, not robustness or resilience, and link the Barbell Strategy as its allocation heuristic.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
+    "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
    }
   ]
  },
@@ -18529,7 +18531,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Barbell Strategy as a response to tail risk that protects the core and keeps a convex sleeve."
+    "summary": "Link the Barbell Strategy as a response to tail risk that protects the core and keeps a convex sleeve.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
+    "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
    }
   ]
  },
@@ -102104,7 +102108,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add the Barbell Strategy as an allocation rule that concentrates at the safe and speculative ends."
+    "summary": "Add the Barbell Strategy as an allocation rule that concentrates at the safe and speculative ends.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
+    "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
    }
   ]
  },
@@ -108730,7 +108736,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add the Barbell Strategy row to the investment-strategies table and link the dedicated note."
+    "summary": "Add the Barbell Strategy row to the investment-strategies table and link the dedicated note.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
+    "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
    }
   ]
  },
@@ -157865,7 +157873,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the new Barbell Strategy note from the strategies table and the references, keeping the bond-portfolio comparison."
+    "summary": "Link the new Barbell Strategy note from the strategies table and the references, keeping the bond-portfolio comparison.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
+    "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
    }
   ]
  },
@@ -184171,7 +184181,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the barbell strategy note: the fixed-income construction (short and long ends, no belly) and Taleb's general safe-core-plus-convex-sleeve reading, with the costs, fit conditions, variants and measurement."
+    "summary": "Add the barbell strategy note: the fixed-income construction (short and long ends, no belly) and Taleb's general safe-core-plus-convex-sleeve reading, with the costs, fit conditions, variants and measurement.",
+    "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8"
    }
   ]
  }
