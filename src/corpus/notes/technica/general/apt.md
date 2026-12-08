@@ -24,3 +24,4 @@ sudo apt install ripgrep
 
 - [apt](https://man7.org/linux/man-pages/man8/apt.8.html)
 - [dnf](/view.html?p=notes/technica/general/dnf.md)
+- [snap](/view.html?p=notes/technica/general/snap.md)

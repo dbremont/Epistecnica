@@ -24,3 +24,4 @@ sudo dnf install ripgrep
 
 - [dnf](https://man7.org/linux/man-pages/man8/dnf.8.html)
 - [apt](/view.html?p=notes/technica/general/apt.md)
+- [snap](/view.html?p=notes/technica/general/snap.md)

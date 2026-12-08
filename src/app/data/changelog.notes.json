@@ -152070,6 +152070,11 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: apt, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster."
    }
   ]
  },
@@ -152416,6 +152421,11 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: brew, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster."
    }
   ]
  },
@@ -152693,6 +152703,11 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: dnf, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster."
    }
   ]
  },
@@ -185594,6 +185609,16 @@
     "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
     "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
     "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/snap.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the snap note: Canonical package format, snapd, confinement and interfaces, channels and the host-dependency repair question in the QA."
    }
   ]
  }
