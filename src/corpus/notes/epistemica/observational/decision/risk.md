@@ -59,6 +59,7 @@ This is why risk is an institution as much as a quantity. Insurance pools and pr
 
 ## References
 
+- [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md) — a strategy that pairs a protected core with a convex tail exposure.
 - Knight, F. H. (1921). *Risk, uncertainty and profit*. Houghton Mifflin. — the distinction the concept turns on: measurable risk versus unmeasurable uncertainty.
 - Kornai, J. (1980). *Economics of shortage*. North-Holland. — the soft budget constraint as an institutional risk transfer, and the shortage economy as its consequence.
 - Slovic, P. (1987). Perception of risk. *Science*, 236(4799), 280–285. — dread and unknown as the dimensions of perceived risk.

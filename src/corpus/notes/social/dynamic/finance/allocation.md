@@ -6,6 +6,10 @@ tags: [note, social]
 
 > Allocation is a process — it’s the activity or mechanism through which resources, tasks, or goods are distributed within a system.
 
+## Allocation Strategies
+
+- [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md) — an allocation rule that concentrates at the safe and speculative ends rather than the middle.
+
 ## Allocative Efficiency
 
 > **Allocative efficiency** occurs when resources in an economy are distributed in a way that maximizes the overall social welfare — meaning that goods and services are produced in the right quantities according to consumer preferences.

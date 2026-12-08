@@ -50,8 +50,11 @@ Here are some common types of bonds:
 
 > Laddering diversifies **reinvestment dates**; the barbell concentrates **exposures**, on the view that the middle of the curve is the worst risk-adjusted value. They answer different questions, which is why neither dominates: a treasury desk ladders, a fund with a duration view barbells.
 
+> The general construction, its Taleb reading and its costs are worked in [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md); this table keeps the bond-portfolio comparison.
+
 ## References
 
+- [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md) — the dedicated note: the fixed-income barbell, the general Taleb barbell, and what each buys and costs
 - [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 - [Obligación negociable — Wikipedia (es)](https://es.wikipedia.org/wiki/Obligaci%C3%B3n_negociable) — the Spanish-language treatment of the bond as a negotiable security
 - [Barbell strategy — Wikipedia](https://en.wikipedia.org/wiki/Barbell_strategy) — the two-extremes portfolio shape, in its bond and its general form

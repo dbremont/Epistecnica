@@ -12849,6 +12849,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/guidance/antifragility.md to epistemica/epistemic/guidance/antifragility.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Define antifragility as a convex response to stress, not robustness or resilience, and link the Barbell Strategy as its allocation heuristic."
    }
   ]
  },
@@ -18520,6 +18525,11 @@
     "summary": "Retarget the Insurance link to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
     "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Barbell Strategy as a response to tail risk that protects the core and keeps a convex sleeve."
    }
   ]
  },
@@ -102090,6 +102100,11 @@
     "kind": "move",
     "summary": "Move from social/dynamic/economic/allocation.md. Move into economic/dynamics/ as part of consolidating the economic trees under dynamic/economic/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add the Barbell Strategy as an allocation rule that concentrates at the safe and speculative ends."
    }
   ]
  },
@@ -108711,6 +108726,11 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Retarget the finance link to negotenica and drop the stale Notion metadata.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add the Barbell Strategy row to the investment-strategies table and link the dedicated note."
    }
   ]
  },
@@ -157841,6 +157861,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "New Strategies section: laddering (equal buckets across maturities, reinvestment dates diversified) and the barbell (both ends and no belly, exposures concentrated), with what each buys and costs and why neither dominates. Convertible Bonds bullet now links the new note, and the two Wikipedia references are added."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the new Barbell Strategy note from the strategies table and the references, keeping the bond-portfolio comparison."
    }
   ]
  },
@@ -184137,6 +184162,16 @@
     "summary": "Link the labor-market note to Labor Market Statistics and the three labour rates.",
     "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
     "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/investment/barbell-strategy.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the barbell strategy note: the fixed-income construction (short and long ends, no belly) and Taleb's general safe-core-plus-convex-sleeve reading, with the costs, fit conditions, variants and measurement."
    }
   ]
  }

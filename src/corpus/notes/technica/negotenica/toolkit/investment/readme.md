@@ -80,6 +80,7 @@ tags: [note, firm]
 | **Technical Analysis** | Studies price patterns and indicators | Uses charts and historical price data for trade timing | Short-term trading, market timing |
 | **Environmental, Social, and Governance (ESG) Investing** | Focuses on sustainable and ethical criteria | Invests in companies with positive ESG metrics | Ethical investing, sustainability-oriented portfolios |
 | **Risk Parity** | Balances risk across asset classes | Allocates based on risk, not capital weight | Diversified portfolio, institutional investors |
+| **[Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md)** | Puts capital at the safe and speculative extremes, avoiding the middle | Protected core plus a small convex sleeve; gives up the middle's carry | Tail-risk-aware portfolios, personal capital allocation |
 | **Multi-Asset Investing** | Diversifies across asset types | Includes equities, bonds, commodities, and alternatives | Portfolio diversification, risk mitigation |
 | **Dividend Growth** | Seeks dividend-paying stocks with growth potential | Focuses on companies with increasing dividend payments | Reliable income, compounding returns |
 | **Sector Rotation** | Shifts between sectors based on economic cycles | Focuses on cyclical opportunities | Capital appreciation, economic cycle alignment |
