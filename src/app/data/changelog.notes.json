@@ -184183,6 +184183,11 @@
     "kind": "feat",
     "summary": "Add the barbell strategy note: the fixed-income construction (short and long ends, no belly) and Taleb's general safe-core-plus-convex-sleeve reading, with the costs, fit conditions, variants and measurement.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "fix",
+    "summary": "Correct the convexity sentence: the barbell gains more when rates fall and loses less when rates rise, not the reverse."
    }
   ]
  }

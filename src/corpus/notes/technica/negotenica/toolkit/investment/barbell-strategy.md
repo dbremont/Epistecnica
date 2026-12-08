@@ -38,7 +38,7 @@ $$
 
 where \(w_s\) and \(w_l\) are the portfolio weights and \(D_s\), \(D_l\) the durations of the short and long legs. The same duration can be built as a **bullet** concentrated in the belly or as a **barbell** at the ends. The difference is in **convexity** and **carry**:
 
-- The barbell usually has higher convexity than the bullet at the same duration. It gains more from large parallel rate moves and loses less when rates fall sharply, because the long leg's price response is convex.
+- The barbell usually has higher convexity than the bullet at the same duration. For large parallel rate moves it outperforms in both directions — it gains more when rates fall and loses less when rates rise — because the long leg's price response is convex.
 - The barbell usually gives up **carry** or **roll-down** that the belly offers in a normally upward-sloping curve. In a stable curve, the bullet can outperform.
 - The barbell is not a single directional bet. Its result depends on whether the curve steepens, flattens or shifts in parallel, and on which end moves.
 
