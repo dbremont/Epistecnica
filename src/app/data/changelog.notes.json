@@ -69363,7 +69363,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move the Dominican Republic financial-sector report from the finance industry shelf to the informe shelf; it is a country report, not a shelf readme."
+    "summary": "Move the Dominican Republic financial-sector report from the finance industry shelf to the informe shelf; it is a country report, not a shelf readme.",
+    "commit": "69c661be9f313a18ea4754a68f23d37095ccf8b0"
    }
   ]
  },
@@ -100800,7 +100801,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Link the Dominican Republic Financial Sector report as a country instance."
+    "summary": "Link the Dominican Republic Financial Sector report as a country instance.",
+    "commit": "69c661be9f313a18ea4754a68f23d37095ccf8b0",
+    "before": "5a2673fdd4c4c3b485e4416f95e9b9f4cb104d37"
    }
   ]
  },
@@ -162928,7 +162931,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "List the Dominican Republic Financial Sector report under country and development studies."
+    "summary": "List the Dominican Republic Financial Sector report under country and development studies.",
+    "commit": "69c661be9f313a18ea4754a68f23d37095ccf8b0",
+    "before": "5a2673fdd4c4c3b485e4416f95e9b9f4cb104d37"
    }
   ]
  },
