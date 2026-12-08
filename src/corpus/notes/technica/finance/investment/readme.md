@@ -4,7 +4,7 @@ tags: [note, finance, firm, investment]
 
 # Investment
 
-> **Investment** is the actor-side application of [Finance Technique](/view.html?p=notes/technica/finance/finance.md): how an investor or a firm allocates capital across instruments, values a position, and averages into or out of it. It is not the industry that issues the instruments and not the model that prices them.
+> **Investment** is the actor-side application of [Finance Technique](/view.html?p=notes/technica/finance/readme.md): how an investor or a firm allocates capital across instruments, values a position, and averages into or out of it. It is not the industry that issues the instruments and not the model that prices them.
 
 > In this note we will cover the toolkit for Investments (..).
 
@@ -184,7 +184,7 @@ This balance creates a portfolio that's designed to perform in any economic envi
 
 ## References
 
-- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the shelf this actor-side technique belongs to.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this actor-side technique belongs to.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry and the instruments the investor buys.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the modelling reading of the same assets.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the firm-side financing reading.

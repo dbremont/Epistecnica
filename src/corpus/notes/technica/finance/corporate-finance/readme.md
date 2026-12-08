@@ -4,7 +4,7 @@ tags: [note, finance, firm, corporate-finance]
 
 # Corporate Finance
 
-> **Corporate finance** is the firm-side application of [Finance Technique](/view.html?p=notes/technica/finance/finance.md): how a firm raises capital, chooses its capital structure, and prices the capital it uses. It is the bridge between the finance industry that supplies the capital and the firm that consumes it.
+> **Corporate finance** is the firm-side application of [Finance Technique](/view.html?p=notes/technica/finance/readme.md): how a firm raises capital, chooses its capital structure, and prices the capital it uses. It is the bridge between the finance industry that supplies the capital and the firm that consumes it.
 
 > **Capital Structure**: **Capital financial structure** refers to the specific composition and proportional weighting of a firm’s permanent financing sources—principally equity (common and preferred stock), long-term and short-term debt (including bonds, loans, and convertible instruments), and hybrid securities—optimized under constraints such as tax shields, bankruptcy costs, agency conflicts, and market conditions, to minimize the weighted average cost of capital (WACC) and maximize firm value.
 
@@ -55,7 +55,7 @@ Structure:
 
 ## References
 
-- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the shelf this firm-side technique belongs to.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this firm-side technique belongs to.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry that supplies the capital.
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 

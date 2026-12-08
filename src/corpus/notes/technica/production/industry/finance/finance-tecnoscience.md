@@ -10,7 +10,7 @@ qa:
 
 > The finance industry turns capital, information and trust into transferable claims. Its tecnoscience is the field that spans the instruments that carry the claims, the markets and infrastructure that transfer them, and the techniques that price, finance, trade and measure them.
 
-> The industry profile is [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md); this note is the technical-domain reading. The techniques themselves live on the [Finance Technique](/view.html?p=notes/technica/finance/finance.md) shelf, which is the point of the split.
+> The industry profile is [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md); this note is the technical-domain reading. The techniques themselves live on the [Finance Technique](/view.html?p=notes/technica/finance/readme.md) shelf, which is the point of the split.
 
 ## The Technical Field
 
@@ -72,11 +72,11 @@ Two constraints are distinctive. **Information asymmetry** is structural — the
 
 ## The Technique Split
 
-The techniques are not the industry. They sit on the [Finance Technique](/view.html?p=notes/technica/finance/finance.md) shelf: [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md), [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md), [Risk](/view.html?p=notes/technica/finance/risk/readme.md) and [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md). The industry shelf keeps the institutions, markets, actors and instruments; the technique shelf keeps the methods.
+The techniques are not the industry. They sit on the [Finance Technique](/view.html?p=notes/technica/finance/readme.md) shelf: [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md), [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md), [Risk](/view.html?p=notes/technica/finance/risk/readme.md) and [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md). The industry shelf keeps the institutions, markets, actors and instruments; the technique shelf keeps the methods.
 
 ## References
 
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry profile.
-- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the technique shelf: scope, boundary and sub-shelves.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the technique shelf: scope, boundary and sub-shelves.
 - [Financial Economics](/view.html?p=notes/miscellanea/discipline/economy/financial.md) — the discipline that warrants the models.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

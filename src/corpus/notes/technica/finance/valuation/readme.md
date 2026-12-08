@@ -10,6 +10,6 @@ tags: [note, finance, firm, valuation]
 
 ## References
 
-- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the shelf this technique belongs to.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique belongs to.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the allocation decision the valuation feeds.
 - [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation valuation is built on.

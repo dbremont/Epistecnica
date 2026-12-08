@@ -453,7 +453,7 @@ Ontic - Epistemic Category:
 ## References
 
 - [Finance — Tecnoscience](/view.html?p=notes/technica/production/industry/finance/finance-tecnoscience.md) — the technical-domain reading of the industry: field, technical space, sciences, chain and constraints
-- [Finance Technique](/view.html?p=notes/technica/finance/finance.md) — the technique shelf that carries the industry's methods (quantitative finance, investment, corporate finance, trading, valuation, risk, digital finance)
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the technique shelf that carries the industry's methods (quantitative finance, investment, corporate finance, trading, valuation, risk, digital finance)
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 
 - [A Guide to Profile an Industry](/view.html?p=notes/technica/general/breviarium/a-guide-to-profile-an-industry.md)

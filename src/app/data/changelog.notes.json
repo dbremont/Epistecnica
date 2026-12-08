@@ -108779,6 +108779,11 @@
     "summary": "Retarget the finance links and boundary after the finance technique move.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
     "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -108926,6 +108931,11 @@
     "kind": "refactor",
     "summary": "Move to the finance technique shelf, retitle Corporate Finance, and link the technique shelf and the industry.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -109162,6 +109172,11 @@
     "kind": "docs",
     "summary": "Reapply the Momentum Investing link and the Barbell Strategy row on the moved investment readme, retargeted to the finance shelf.",
     "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -109515,6 +109530,11 @@
     "summary": "Retarget the finance links and boundary after the finance technique move.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
     "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -109652,6 +109672,11 @@
     "kind": "refactor",
     "summary": "Move to the finance technique shelf and state the boundary against investment and quantitative finance.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -158761,6 +158786,11 @@
     "summary": "Retarget the finance links and boundary after the finance technique move.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
     "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -182073,6 +182103,11 @@
     "kind": "refactor",
     "summary": "Rename Finantecnica to Digital Finance as a sub-shelf of Finance Technique.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -185637,6 +185672,11 @@
     "kind": "refactor",
     "summary": "Move to the finance technique shelf and state the boundary against the insurance and industry readings.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -185660,6 +185700,11 @@
     "kind": "refactor",
     "summary": "Move to the finance technique shelf and link the models it applies.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -185913,6 +185958,11 @@
     "summary": "Merge the core quantitative-finance note into the shelf master: carry the formulation, environment, problem-space meta-structure, finance areas and QA, unify the child catalog, and keep the bibliography.",
     "commit": "eb513bfab57ede90af3619bce1230373a536e140",
     "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -185959,17 +186009,6 @@
   ]
  },
  {
-  "file_path": "technica/finance/finance.md",
-  "logs": [
-   {
-    "date": "2026-12-08",
-    "kind": "feat",
-    "summary": "Add the Finance Technique master: the technique space of the finance industry, the sub-shelf map, and the boundary against the industry, firm and social readings.",
-    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
-   }
-  ]
- },
- {
   "file_path": "technica/finance/readme.md",
   "logs": [
    {
@@ -185984,6 +186023,11 @@
     "summary": "Mention the quantitative-finance technique catalogue in the shelf description.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
     "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge the Finance Technique scope note into the shelf readme: carry the scope, boundary, shelf list and merged references, and make the readme the single shelf master."
    }
   ]
  },
@@ -185995,6 +186039,11 @@
     "kind": "feat",
     "summary": "Add the Digital Finance catalog over the moved fintech notes.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
@@ -186006,6 +186055,11 @@
     "kind": "feat",
     "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
    }
   ]
  },
