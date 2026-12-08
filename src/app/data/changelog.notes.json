@@ -108764,7 +108764,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Momentum Investing strategy row to the new momentum-investing note."
+    "summary": "Link the Momentum Investing strategy row to the new momentum-investing note.",
+    "commit": "a69d8098ef46c70a1c8164896edd572b352eaae9",
+    "before": "5cc5822e03b6d22a6971577731ee874b16349c5e"
    }
   ]
  },
@@ -184268,7 +184270,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the momentum-investing note: cross-sectional and time-series momentum, construction and parameters, evidence, explanations, crash risk, moving-average implementations and evaluation."
+    "summary": "Add the momentum-investing note: cross-sectional and time-series momentum, construction and parameters, evidence, explanations, crash risk, moving-average implementations and evaluation.",
+    "commit": "a69d8098ef46c70a1c8164896edd572b352eaae9"
    }
   ]
  }
