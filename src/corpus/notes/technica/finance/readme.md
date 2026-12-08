@@ -10,7 +10,7 @@ tags: [note, finance, technique, catalog]
 
 ## Shelves
 
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — price and market models, fixed-income modelling, the computational financial agent.
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — price and market models, the technique catalogue, fixed-income modelling, the computational financial agent.
 - [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md) — blockchain, cryptocurrencies, payments and tokenised assets.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — discounting, averaging and allocation.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — capital structure and firm financing.
