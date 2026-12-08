@@ -86,7 +86,7 @@ tags: [note, production]
 | **LG WashTower (Single Unit)** | LG | \$1,900 - \$2,500 | 4.5 / 7.4 | Excellent (Often ENERGY STAR) | Excellent (AI DD, TurboWash) | Excellent (Sensor Dry, Smart Pairing) | Very Good |
 | **Samsung Bespoke AI Combo (Ventless)** | Samsung | \$1,900 - \$2,300 | 5.3 / 5.3 (Combo) | Excellent (Heat Pump) | Very Good (AI OptiWash) | Very Good (Super Speed Dry) | Good - Very Good |
 | **GE Profile UltraFast Combo (Ventless)** | GE Profile | \$1,800 - \$2,200 | 4.8 / 4.8 (Combo) | Excellent (Heat Pump) | Excellent (OdorBlock, Microban) | Excellent (Fastest drying combo) | Very Good |
-| **Whirlpool Smart Capable Front Load Set** | Whirlpool | \$1,600 - \$2,000 | 4.5 / 7.4 | Very Good (Often ENERGY STAR) | Good - Very Good (Load & Go Dispense) | Good - Very Good (Wrinkle Shield) | Very Good |
+| **Whirlpool Smart Capable Front Load Set** | [Whirlpool](/view.html?p=notes/social/actor/private/firm/whirlpool-corporation.md) | \$1,600 - \$2,000 | 4.5 / 7.4 | Very Good (Often ENERGY STAR) | Good - Very Good (Load & Go Dispense) | Good - Very Good (Wrinkle Shield) | Very Good |
 | **Maytag Smart Top Load Set** | Maytag | \$1,400 - \$1,800 | 5.2 / 7.4 | Good - Very Good | Excellent (PowerWash, Deep Fill) | Very Good (Extra Power Option) | Excellent (Known for durability) |
 | **Electrolux Front Load Perfect Steam Set** | Electrolux | \$1,800 - \$2,400 | 4.5 / 8.0 | Excellent (Often ENERGY STAR) | Excellent (SmartBoost, StainTreat) | Excellent (Perfect Steam, LuxCare Dry) | Very Good |
 | **Bosch 300 Series Compact Set** | Bosch | \$1,800 - \$2,200 | 2.2 / 4.0 | Excellent (Ventless, ENERGY STAR) | Very Good | Good (Gentle, condenser drying) | Very Good - Excellent |
@@ -99,4 +99,5 @@ tags: [note, production]
 - Consumer Reports. Washer-Dryer Buying Guide.
 - Energy Star. Washer-Dryer Energy Performance Metrics.
 - Appliance manufacturer manuals (LG, Whirlpool, Midea).
+- [Whirlpool Corporation](/view.html?p=notes/social/actor/private/firm/whirlpool-corporation.md) — the manufacturer behind the Whirlpool, Maytag, KitchenAid and Amana brands.
 - Smith, J. (2022). Home Appliance Technologies and Efficiency.

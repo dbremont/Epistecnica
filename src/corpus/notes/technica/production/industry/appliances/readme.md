@@ -28,6 +28,10 @@ tags: [note, production]
 | Retail & Distribution                    | Sells appliances to end consumers via retail stores or e-commerce platforms           | 443141 / 454110 |
 | Software & Smart Home Integration        | Provides smart control systems and IoT integration for connected appliances           | 511210 / 541511 |
 
+## Firms
+
+- [Whirlpool Corporation](/view.html?p=notes/social/actor/private/firm/whirlpool-corporation.md) — the Benton Harbor major-appliance manufacturer and multi-brand group.
+
 ## References
 
 * [Household Appliance Manufacturing – NAICS](https://www.naics.com/search/)

@@ -157606,6 +157606,11 @@
     "summary": "Retarget the Breviarium links after technica/breviarium/ moved under technica/general/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add a Firms section linking Whirlpool Corporation as the major-appliance manufacturer."
    }
   ]
  },
@@ -169774,6 +169779,11 @@
     "kind": "move",
     "summary": "Move from miscellanea/personal/house/an-essay-on-washer-dryer.md: consolidate the personal corpus under the Autoregia shelf.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Whirlpool model and reference to the Whirlpool Corporation firm note."
    }
   ]
  },
@@ -184190,6 +184200,16 @@
     "summary": "Correct the convexity sentence: the barbell gains more when rates fall and loses less when rates rise, not the reverse.",
     "commit": "283db02d072584907b14d3c3ac003792bf337937",
     "before": "350128e28a1e2cb7a17c36050dcb77a36dbf1d71"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/whirlpool-corporation.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the Whirlpool Corporation firm note: the appliance manufacturer's identity, brand portfolio, corporate history, manufacturing footprint, business model, product-safety record and strategic position."
    }
   ]
  }
