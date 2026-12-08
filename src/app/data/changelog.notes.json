@@ -12860,7 +12860,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8",
+    "before": "b3473037eff80e971ae73baadbaaee2fef2a3750"
    }
   ]
  },
@@ -18550,7 +18552,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8",
+    "before": "b3473037eff80e971ae73baadbaaee2fef2a3750"
    }
   ]
  },
@@ -102475,7 +102479,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8",
+    "before": "b3473037eff80e971ae73baadbaaee2fef2a3750"
    }
   ]
  },
@@ -109141,7 +109147,8 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Reapply the Momentum Investing link and the Barbell Strategy row on the moved investment readme, retargeted to the finance shelf."
+    "summary": "Reapply the Momentum Investing link and the Barbell Strategy row on the moved investment readme, retargeted to the finance shelf.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
    }
   ]
  },
@@ -158543,7 +158550,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Barbell Strategy and fixed-income modelling links to the finance technique shelf after the merge."
+    "summary": "Retarget the Barbell Strategy and fixed-income modelling links to the finance technique shelf after the merge.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8",
+    "before": "b3473037eff80e971ae73baadbaaee2fef2a3750"
    }
   ]
  },
@@ -185547,7 +185556,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved discounting, averaging and fixed-income notes."
+    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved discounting, averaging and fixed-income notes.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
    }
   ]
  },
@@ -185585,7 +185595,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved investment, averaging and quantitative-finance notes."
+    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved investment, averaging and quantitative-finance notes.",
+    "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
    }
   ]
  },
