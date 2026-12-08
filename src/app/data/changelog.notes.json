@@ -152180,7 +152180,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -152197,7 +152198,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -152769,7 +152771,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -156762,7 +156766,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -168195,7 +168201,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -168231,7 +168238,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -168258,7 +168267,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -172872,7 +172883,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -172917,7 +172929,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -172970,7 +172983,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -173015,7 +173029,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf."
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -181492,7 +181507,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -185090,7 +185107,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -185112,7 +185131,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -185135,7 +185156,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Rebuild the Biotecnica shelf index around the moved notes."
+    "summary": "Rebuild the Biotecnica shelf index around the moved notes.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -185534,7 +185557,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Biotecnica shelf and give the stub a scope, sub-fields and cross-links."
+    "summary": "Move into the Biotecnica shelf and give the stub a scope, sub-fields and cross-links.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -185544,7 +185568,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move the Biotech Production Ecosystem note into the Biotecnica shelf as the Bioeconomy sector reading, distinct from the industry note and its canonical decomposition."
+    "summary": "Move the Biotech Production Ecosystem note into the Biotecnica shelf as the Bioeconomy sector reading, distinct from the industry note and its canonical decomposition.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -185554,7 +185579,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Merge the empty biosensing stub into biosensor.md and remove the file."
+    "summary": "Merge the empty biosensing stub into biosensor.md and remove the file.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -185564,7 +185591,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf."
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  }
