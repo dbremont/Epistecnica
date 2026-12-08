@@ -216,7 +216,7 @@ The concept under evaluation is **Discount Factor**, defined above as *the multi
 - [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation the factor serves
 - [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the rate that produces the factor
 - [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this parameter belongs to
-- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — curve-based factors
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — curve-based factors
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the bank-discount convention
 - Brealey, R. A., Myers, S. C., & Allen, F. (2020). *Principles of corporate finance* (13th ed.). McGraw-Hill.
 - Fabozzi, F. J. (2018). *Bond markets, analysis, and strategies* (10th ed.). Pearson.

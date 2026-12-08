@@ -126,7 +126,7 @@ A **Sharpe ratio** is a poor summary of a barbell. It penalizes upside volatilit
 ## In the corpus
 
 - [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the fixed-income instrument and the ladder/barbell comparison.
-- [Fixed Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the modelling stack for duration, curves and credit.
+- [Fixed Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — the modelling stack for duration, curves and credit.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment and the financial/real distinction.
 - [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) — the general allocation problem the barbell answers.
 - [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md) — risk, uncertainty and the tail.

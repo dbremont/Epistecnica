@@ -108940,6 +108940,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -109183,6 +109188,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -109687,6 +109697,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -158601,6 +158616,11 @@
     "summary": "Retarget the Barbell Strategy and fixed-income modelling links to the finance technique shelf after the merge.",
     "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8",
     "before": "b3473037eff80e971ae73baadbaaee2fef2a3750"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -158803,6 +158823,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185342,6 +185367,11 @@
     "kind": "refactor",
     "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185366,6 +185396,11 @@
     "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
     "commit": "eb513bfab57ede90af3619bce1230373a536e140",
     "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185383,6 +185418,11 @@
     "kind": "refactor",
     "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185617,6 +185657,11 @@
     "kind": "move",
     "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved discounting, averaging and fixed-income notes.",
     "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185663,6 +185708,11 @@
     "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
     "commit": "eb513bfab57ede90af3619bce1230373a536e140",
     "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -185723,6 +185773,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -186050,6 +186105,11 @@
     "summary": "Merge the Finance Technique scope note into the shelf readme: carry the scope, boundary, shelf list and merged references, and make the readme the single shelf master.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Add the Activities section mapping activities to techniques and directories, and link the Modelling master note."
    }
   ]
  },
@@ -186086,6 +186146,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
    }
   ]
  },
@@ -186397,6 +186462,116 @@
     "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
     "commit": "eb513bfab57ede90af3619bce1230373a536e140",
     "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/bond-market.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/computational-financial-agent.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/financial-market.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/fixed-income-modelling.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/price.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/research.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/stock-market.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/stock-price.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/technique/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/technique/factor-model.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
    }
   ]
  }

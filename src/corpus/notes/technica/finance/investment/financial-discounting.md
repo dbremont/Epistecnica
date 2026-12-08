@@ -242,7 +242,7 @@ The concept under evaluation is **Financial Discounting**, defined above as *the
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — a sibling investment technique
 - [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the parameter the technique uses
 - [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the technique applies
-- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — discounting at a yield or curve
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — discounting at a yield or curve
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the bank-discount convention
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment
 - [Firm Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the finance shelf

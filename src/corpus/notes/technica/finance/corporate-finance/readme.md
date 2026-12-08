@@ -57,7 +57,7 @@ Structure:
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this firm-side technique belongs to.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry that supplies the capital.
-- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 
 - How Do Firms Choose Their Capital Structures?” – Frank & Goyal (2009)
 - Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have” – Myers & Majluf (1984)

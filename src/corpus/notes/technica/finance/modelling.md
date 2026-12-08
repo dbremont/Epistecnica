@@ -14,32 +14,32 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 ### Market
 
-- [Financial Market](/view.html?p=notes/technica/finance/quantitative-finance/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.
+- [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.
 
 ### Technique
 
-- [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md) — the technique space, the quantitative method families and the technique catalogue.
-- [Factor Model](/view.html?p=notes/technica/finance/quantitative-finance/technique/factor-model.md) — factor-model families, evidence and failure modes.
+- [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md) — the technique space, the quantitative method families and the technique catalogue.
+- [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — factor-model families, evidence and failure modes.
 
 ### Agent
 
-- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md) — principles, design, validation, implementation, evaluation, evolution and pitfalls.
+- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md) — principles, design, validation, implementation, evaluation, evolution and pitfalls.
 
 ### Research
 
-- [Research](/view.html?p=notes/technica/finance/quantitative-finance/research.md) — the open questions and raw agenda.
+- [Research](/view.html?p=notes/technica/finance/modelling/research.md) — the open questions and raw agenda.
 
 ### Conceptual model
 
-- [Price](/view.html?p=notes/technica/finance/quantitative-finance/price.md) — the observable the whole field is about.
-- [Stock Price](/view.html?p=notes/technica/finance/quantitative-finance/stock-price.md) — the equity case.
-- [Bond Market](/view.html?p=notes/technica/finance/quantitative-finance/bond-market.md) — the market where the fixed-income instrument trades.
-- [Stock Market](/view.html?p=notes/technica/finance/quantitative-finance/stock-market.md) — the equity market.
+- [Price](/view.html?p=notes/technica/finance/modelling/price.md) — the observable the whole field is about.
+- [Stock Price](/view.html?p=notes/technica/finance/modelling/stock-price.md) — the equity case.
+- [Bond Market](/view.html?p=notes/technica/finance/modelling/bond-market.md) — the market where the fixed-income instrument trades.
+- [Stock Market](/view.html?p=notes/technica/finance/modelling/stock-market.md) — the equity market.
 - [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the fixed-income instrument itself, on the industry shelf.
 
 ### Practice
 
-- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice that prices, measures and stresses a debt position.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — the practice that prices, measures and stresses a debt position.
 
 ## Formulation
 

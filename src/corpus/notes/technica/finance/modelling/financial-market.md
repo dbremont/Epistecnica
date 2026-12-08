@@ -118,7 +118,7 @@ What is covered by the 13F report and law? What must funds tell the SEC, and wha
 
 > How do cycles work?
 
-Cycles are the temporal structure of the processes above. The methods used to detect them are catalogued in [Technique: Cyclicality Methods](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-cyclicality-methods).
+Cycles are the temporal structure of the processes above. The methods used to detect them are catalogued in [Technique: Cyclicality Methods](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-cyclicality-methods).
 
 ## Market Phenomena
 
@@ -194,8 +194,8 @@ Observed Reality
 ## References
 
 - [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) — the social-instance reading.
-- [Stock Market](/view.html?p=notes/technica/finance/quantitative-finance/stock-market.md) — the equity market.
-- [Bond Market](/view.html?p=notes/technica/finance/quantitative-finance/bond-market.md) — the fixed-income market.
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the core domain note.
-- [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md) — the technique catalogue.
+- [Stock Market](/view.html?p=notes/technica/finance/modelling/stock-market.md) — the equity market.
+- [Bond Market](/view.html?p=notes/technica/finance/modelling/bond-market.md) — the fixed-income market.
+- [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the core domain note.
+- [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md) — the technique catalogue.
 - [Form 13F](https://en.wikipedia.org/wiki/Form_13F) — the filing behind the actor snapshot.

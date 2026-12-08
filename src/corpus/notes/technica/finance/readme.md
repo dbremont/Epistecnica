@@ -10,13 +10,28 @@ tags: [note, finance, technique, catalog]
 
 ## Shelves
 
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — price and market models, the technique catalogue, fixed-income modelling, the computational financial agent.
+- [Modelling](/view.html?p=notes/technica/finance/modelling.md) — quantitative finance: price and market models, the technique catalogue, fixed-income modelling, the computational financial agent.
 - [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md) — blockchain, cryptocurrencies, payments and tokenised assets.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — discounting, averaging and allocation.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — capital structure and firm financing.
 - [Trading](/view.html?p=notes/technica/finance/trading/readme.md) — execution, quantitative trading and technical analysis.
 - [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) — enterprise and asset valuation.
 - [Risk](/view.html?p=notes/technica/finance/risk/readme.md) — financial risk and insurance.
+
+## Activities
+
+> The shelf is organised by the activity the work performs. Each activity maps to the techniques that carry it and the directory that owns them.
+
+| Activity | What is done | Techniques | Directory |
+| --- | --- | --- | --- |
+| **Pricing & Modelling** | Model a contract, price or market state and its sensitivities. | [Factor model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md), [fixed-income modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md), stochastic processes, CFA design | [Modelling](/view.html?p=notes/technica/finance/modelling.md) |
+| **Valuation** | Estimate what an asset, security or firm is worth and compare it to price. | DCF, multiples, asset-based valuation | [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) |
+| **Investing & Allocation** | Allocate capital across instruments and average in or out. | [Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md), [dollar-cost averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md), [momentum](/view.html?p=notes/technica/finance/investment/momentum-investing.md), [barbell](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) | [Investment](/view.html?p=notes/technica/finance/investment/readme.md) |
+| **Corporate Financing** | Raise capital and set the firm's capital structure. | Capital structure, WACC, debt and equity instruments | [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) |
+| **Trading & Execution** | Turn a position decision into orders, fills and exits. | [Technical analysis](/view.html?p=notes/technica/finance/trading/technical-analysis-ta.md), [quantitative trading](/view.html?p=notes/technica/finance/trading/quantitative-trading-qt.md), execution algorithms | [Trading](/view.html?p=notes/technica/finance/trading/readme.md) |
+| **Risk Management & Transfer** | Measure, price and transfer exposure. | Risk models, hedging, [insurance](/view.html?p=notes/technica/finance/risk/insurance.md) | [Risk](/view.html?p=notes/technica/finance/risk/readme.md) |
+| **Digital Payments & Settlement** | Represent and move money, claims and agreements digitally. | [Blockchain](/view.html?p=notes/technica/finance/digital-finance/blockchain.md), [cryptocurrency](/view.html?p=notes/technica/finance/digital-finance/cryptocurrency.md), payment rails | [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md) |
+| **Research & Signal Discovery** | Find and validate return signals. | [Technique catalogue](/view.html?p=notes/technica/finance/modelling/technique/readme.md), factor research, backtesting, signal validation | [Modelling: Research](/view.html?p=notes/technica/finance/modelling/research.md) |
 
 ## Boundary
 

@@ -96,11 +96,11 @@ Goal:
 
 TODO:
 
-![What is the use of this for market data?](../assets/note/technica/finance/quantitative-finance/image.png)
+![What is the use of this for market data?](../assets/note/technica/finance/modelling/image.png)
 
 What is the use of this for market data?
 
-![image.png](../assets/note/technica/finance/quantitative-finance/image-1.png)
+![image.png](../assets/note/technica/finance/modelling/image-1.png)
 
 - What is the meaning of ‘margin call’? How is the pre-market trading used to fix that? https://www.youtube.com/watch?v=gh6CjVgIia8
 - How to reason about correlations between `stock markets`?
@@ -385,4 +385,4 @@ Buy U.S. stocks (NYSE/NASDAQ)
 
 ## Status
 
-The settled tables and taxonomies were split into [Financial Market](/view.html?p=notes/technica/finance/quantitative-finance/financial-market.md), [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md), [Factor Model](/view.html?p=notes/technica/finance/quantitative-finance/technique/factor-model.md) and the [Computational Financial Agent](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md). What remains here is the research agenda: questions, hypotheses, data sources and loose mechanisms.
+The settled tables and taxonomies were split into [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md), [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md), [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) and the [Computational Financial Agent](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md). What remains here is the research agenda: questions, hypotheses, data sources and loose mechanisms.

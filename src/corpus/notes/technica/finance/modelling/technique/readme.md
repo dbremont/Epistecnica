@@ -8,12 +8,12 @@ tags: [note, finance, quantitative-finance, technique, catalog]
 
 ## Catalog
 
-- [Factor Model](/view.html?p=notes/technica/finance/quantitative-finance/technique/factor-model.md) — the factor-model family, its evidence and its failure modes.
-- [Technique Space](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-technique-space) — terminology, classes and the space of techniques.
-- [Quantitative Methods](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-quantitative-methods) — statistical, stochastic, machine-learning, optimization, signal-extraction, alternative-data and cyclicality methods.
-- [Market Microstructure Models](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-market-microstructure-models)
-- [Technical Analysis Tooling](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-technical-analysis-tooling)
-- [Signal Validation](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md#sec-signal-validation)
+- [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the factor-model family, its evidence and its failure modes.
+- [Technique Space](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-technique-space) — terminology, classes and the space of techniques.
+- [Quantitative Methods](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-quantitative-methods) — statistical, stochastic, machine-learning, optimization, signal-extraction, alternative-data and cyclicality methods.
+- [Market Microstructure Models](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-market-microstructure-models)
+- [Technical Analysis Tooling](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-technical-analysis-tooling)
+- [Signal Validation](/view.html?p=notes/technica/finance/modelling/technique/readme.md#sec-signal-validation)
 
 ## Technique Space
 
@@ -86,7 +86,7 @@ The space is the set of available techniques and the mapping from a market probl
 
 ## Quantitative Methods
 
-> The methods below are technique families, not a separate domain. They are the vocabulary with which the [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) problem space is solved.
+> The methods below are technique families, not a separate domain. They are the vocabulary with which the [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) problem space is solved.
 
 ### Methodological Families
 
@@ -377,7 +377,7 @@ The choice of filter follows the objective:
 
 ## References
 
-- [Factor Model](/view.html?p=notes/technica/finance/quantitative-finance/technique/factor-model.md)
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md)
-- [Financial Market](/view.html?p=notes/technica/finance/quantitative-finance/financial-market.md)
-- [Bibliography](/view.html?p=notes/technica/finance/quantitative-finance/readme.md#sec-bibliography)
+- [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md)
+- [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md)
+- [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md)
+- [Bibliography](/view.html?p=notes/technica/finance/modelling.md#sec-bibliography)
