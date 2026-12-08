@@ -183457,7 +183457,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -185312,7 +185314,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -185607,7 +185611,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -185904,7 +185910,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Merge the core quantitative-finance note into the shelf master: carry the formulation, environment, problem-space meta-structure, finance areas and QA, unify the child catalog, and keep the bibliography."
+    "summary": "Merge the core quantitative-finance note into the shelf master: carry the formulation, environment, problem-space meta-structure, finance areas and QA, unify the child catalog, and keep the bibliography.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -186259,7 +186267,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -186286,7 +186296,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  },
@@ -186302,7 +186314,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md.",
+    "commit": "eb513bfab57ede90af3619bce1230373a536e140",
+    "before": "920c589f9bb895ca977a55cd2a367e2cbaaf92b2"
    }
   ]
  }
