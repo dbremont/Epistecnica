@@ -100457,7 +100457,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -152750,7 +152752,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -154687,7 +154691,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -154703,7 +154708,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -154719,7 +154725,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -157315,7 +157322,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -157361,7 +157370,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -170385,7 +170395,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -171907,7 +171919,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -171970,7 +171984,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -181397,7 +181413,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -181470,7 +181488,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -182554,7 +182574,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -182577,7 +182598,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -182593,7 +182615,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -182609,7 +182632,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -184213,7 +184237,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -184258,7 +184284,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -185264,7 +185292,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185274,7 +185303,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185284,7 +185314,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185294,7 +185325,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185304,7 +185336,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185314,7 +185347,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Merge into technica/construction/construction-technology.md and remove the duplicate note; the core areas, technical-object taxonomy, process and trends are kept there."
+    "summary": "Merge into technica/construction/construction-technology.md and remove the duplicate note; the core areas, technical-object taxonomy, process and trends are kept there.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -185324,7 +185359,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Construction master: the shelf scope, building kinds, practice and systems, boundaries and reading order."
+    "summary": "Add the Construction master: the shelf scope, building kinds, practice and systems, boundaries and reading order.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185334,7 +185370,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Building note: the edifice as a technical object, the building-kind taxonomy, construction systems and the life cycle."
+    "summary": "Add the Building note: the edifice as a technical object, the building-kind taxonomy, construction systems and the life cycle.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185344,7 +185381,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Agricultural Building note: the farm edifice families and their ventilation, biosecurity, span, moisture and effluent constraints."
+    "summary": "Add the Agricultural Building note: the farm edifice families and their ventilation, biosecurity, span, moisture and effluent constraints.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185354,7 +185392,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Industrial Building note: production halls, process plants, warehouses, data centres and their design drivers."
+    "summary": "Add the Industrial Building note: production halls, process plants, warehouses, data centres and their design drivers.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185364,7 +185403,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Commercial Building note: offices, retail, hospitality and mixed use, with their fit-out and envelope drivers."
+    "summary": "Add the Commercial Building note: offices, retail, hospitality and mixed use, with their fit-out and envelope drivers.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185374,7 +185414,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Institutional Building note: education, health, government, culture, worship and research buildings."
+    "summary": "Add the Institutional Building note: education, health, government, culture, worship and research buildings.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185384,7 +185425,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Transport Building note: stations, terminals, hangars, logistics hubs and parking structures."
+    "summary": "Add the Transport Building note: stations, terminals, hangars, logistics hubs and parking structures.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185394,7 +185436,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Civil Works note: dams, bridges, tunnels, roads, retaining and marine works as construction without a habitable interior."
+    "summary": "Add the Civil Works note: dams, bridges, tunnels, roads, retaining and marine works as construction without a habitable interior.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -185404,7 +185447,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Retarget links after the building notes moved into the Construction shelf."
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  }
