@@ -108760,6 +108760,11 @@
     "summary": "Add the Barbell Strategy row to the investment-strategies table and link the dedicated note.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
     "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Momentum Investing strategy row to the new momentum-investing note."
    }
   ]
  },
@@ -184254,6 +184259,16 @@
     "kind": "feat",
     "summary": "Add the moving-average note: definition, SMA/centered/WMA/EMA variants, boxcar low-pass reading, lag, endpoint effects, window choice, limits, and the distinction from the MA(q) model.",
     "commit": "8c1792aa43e6767501e148d094eda77f27b8a30e"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/toolkit/investment/momentum-investing.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the momentum-investing note: cross-sectional and time-series momentum, construction and parameters, evidence, explanations, crash risk, moving-average implementations and evaluation."
    }
   ]
  }

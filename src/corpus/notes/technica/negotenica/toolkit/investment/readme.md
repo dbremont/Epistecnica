@@ -74,7 +74,7 @@ tags: [note, firm]
 | **Income Investing** | Seeks regular income | Emphasizes dividend-paying stocks, bonds, and REITs | Stable income, retirement planning |
 | **Index Investing** | Tracks a market index | Low-cost, passive strategy, broadly diversified | Broad market exposure, cost-efficient |
 | **Quantitative Investing** | Uses data-driven analysis | Algorithm-based, leverages statistical models | High-frequency trading, systematic investing |
-| **Momentum Investing** | Follows market trends | Buys trending assets, assumes continuation of price movement | Short-term returns, often used in volatile markets |
+| **[Momentum Investing](/view.html?p=notes/technica/negotenica/toolkit/investment/momentum-investing.md)** | Follows market trends | Buys trending assets, assumes continuation of price movement | Short-term returns, often used in volatile markets |
 | **Contrarian Investing** | Opposes market sentiment | Buys assets during downturns, expects market reversal | Long-term value capture, high risk tolerance |
 | **Fundamental Analysis** | Analyzes company fundamentals | Evaluates financial statements, management quality | Stock selection, long-term investing |
 | **Technical Analysis** | Studies price patterns and indicators | Uses charts and historical price data for trade timing | Short-term trading, market timing |
