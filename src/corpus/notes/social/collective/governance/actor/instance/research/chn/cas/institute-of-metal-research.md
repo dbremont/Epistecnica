@@ -84,7 +84,7 @@ Its location is part of its identity. Shenyang is the old industrial base of the
 - [China](/view.html?p=notes/social/collective/polity/instance/chn/prc/china.md) — the polity and industrial system
 - [Research System](/view.html?p=notes/social/collective/governance/domain/research/research-system.md) — the research-actor landscape
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md) — how institute results reach industry
-- [Alloy](/view.html?p=notes/technica/general/materiotecnia/alloy.md) — the material class at the centre of the mission
+- [Alloy](/view.html?p=notes/technica/materiotecnia/alloy.md) — the material class at the centre of the mission
 - [Material Technology](/view.html?p=notes/technica/general/material.md) — the technical domain
 - [Metallurgical Industry](/view.html?p=notes/technica/production/industry/metallurgical/readme.md) — the industrial base it grew from
 - [Metals Production](/view.html?p=notes/technica/production/industry/metal/metals-production.md) — the production process

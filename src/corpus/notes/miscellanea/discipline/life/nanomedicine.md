@@ -146,6 +146,6 @@ The concept under evaluation is **Nanomedicine**, defined above as *the technica
 - https://en.wikipedia.org/wiki/Quantum_dot
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the evaluation criteria
-- [Nanomaterial](/view.html?p=notes/technica/general/materiotecnia/nanomaterial.md) — the material family the platforms are built from
-- [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the materials shelf that lists nanomedicine under its nanotechnology branch
+- [Nanomaterial](/view.html?p=notes/technica/materiotecnia/nanomaterial.md) — the material family the platforms are built from
+- [Materiotecnia](/view.html?p=notes/technica/materiotecnia/readme.md) — the materials shelf that lists nanomedicine under its nanotechnology branch
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

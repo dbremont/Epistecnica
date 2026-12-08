@@ -23,7 +23,7 @@ aliases: [Commercial discounting, Promotional discounting, Price discounting]
 ## Related corpus notes
 
 - [Pricing](/view.html?p=notes/technica/negotenica/toolkit/pricing/readme.md)
-- [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md)
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md)
 - [Financial Discounting](/glossarium/?t=financial-discounting)
 
 ## References

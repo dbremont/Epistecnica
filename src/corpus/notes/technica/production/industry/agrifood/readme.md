@@ -6,7 +6,7 @@ tags: [note, production, agrifood, agriculture, food]
 
 > **Agrifood** is the industry family that carries biological material from the field to the shelf: primary production (crops, livestock, aquaculture, forestry) and the processing, preservation, packaging, distribution and retail that turn the harvest into a food or a fibre product. It is filed as one sector because the chain is one: the farm's output is the processor's input, and the processor's specification reaches back to the farm as a variety, a grade or a schedule.
 
-> The *technique* behind the sector is [Foodtecnica](/view.html?p=notes/technica/production/industry/agrifood/foodtecnica.md). The *goods* are under [Good](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md). The primary-production technique shelf is [Agrotecnica](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md), and the science is [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md).
+> The *technique* behind the sector is [Foodtecnica](/view.html?p=notes/technica/production/industry/agrifood/foodtecnica.md). The *goods* are under [Good](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md). The primary-production technique shelf is [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md), and the science is [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md).
 
 ## Sub-sector set
 
@@ -57,6 +57,6 @@ tags: [note, production, agrifood, agriculture, food]
 
 - [Foodtecnica](/view.html?p=notes/technica/production/industry/agrifood/foodtecnica.md) — the technical field of the sector.
 - [Good](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the goods index.
-- [Agrotecnica](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the primary-production technique shelf.
-- [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) — the organism-to-harvest domain.
+- [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the primary-production technique shelf.
+- [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) — the organism-to-harvest domain.
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline behind the primary side.

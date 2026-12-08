@@ -27,5 +27,5 @@ tags: [document, book, finance, fixed-income]
 ## References
 
 - [Archive.org — Bond Markets, Analysis and Strategies (1993)](https://archive.org/details/bondmarketsanaly0000fabo_w4n1)
-- [Fixed Income Modelling](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/fixed-income-modelling.md) — the corpus note that reads the practice this text describes.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice note the text describes.
 - [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the instrument the book prices.

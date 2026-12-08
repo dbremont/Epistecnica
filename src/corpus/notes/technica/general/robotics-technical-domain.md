@@ -62,7 +62,7 @@ Lineage: mechanical automata and clockwork devices → teleoperation and industr
 ## References
 
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) (decomposition schema; shallow depth per the guideline depth rule; No-repetition and Composite Instance Naming rules; default-root rule for secondary readings)
-- [Biotechnology](/view.html?p=notes/technica/general/biotechnology.md) (sibling domain ensemble: engineering living substrates)
+- [Biotechnology](/view.html?p=notes/technica/biotecnica/biotechnology.md) (sibling domain ensemble: engineering living substrates)
 - [Gazebo](/view.html?p=notes/technica/general/gazebo.md) (member decomposed elsewhere: robotics simulation)
 - [Carla](/view.html?p=notes/technica/general/carla.md) (member decomposed elsewhere: autonomous-driving simulation)
 - [UBtech Robotics](/view.html?p=notes/social/actor/private/firm/ubtech-robotics.md) (social-space cross-link: a robot builder, not a member of this set)

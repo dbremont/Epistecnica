@@ -208,14 +208,14 @@ Three frames act on the same object at different scales, and the corpus files ea
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the technical schema the carried decomposition follows
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the criteria applied in the evaluation above
 - [Urbanismo](/view.html?p=notes/social/collective/governance/domain/urbanism/urbanismo.md) — the urbanism scope the settlement is studied in
-- [Urban Design](/view.html?p=notes/technica/general/urbanism/urban-design.md) — the design of the settlement's form and public space
-- [Urban Mobility](/view.html?p=notes/technica/general/urbanism/urban-mobility.md) — the movement system the territory organizes
-- [Urban Drainage System](/view.html?p=notes/technica/general/urbanism/urban-drainage-system.md) — one technical network, worked in full
-- [Microclimate Engineering](/view.html?p=notes/technica/general/urbanism/microclimate-engineering.md) — the urban climate the fabric produces
-- [Waste Management & Valorisation](/view.html?p=notes/technica/general/urbanism/waste-management-valorisation.md) — the waste system of the settlement
-- [Architecture](/view.html?p=notes/technica/general/urbanism/architecture.md) — the building scale the city aggregates
-- [Residential Building](/view.html?p=notes/technica/general/urbanism/residential-building.md) — the dwelling stock's building type
-- [Construction Technology](/view.html?p=notes/technica/production/industry/construction/construction-technology.md) — how the fabric is built
+- [Urban Design](/view.html?p=notes/technica/urbantecnica/urban-design.md) — the design of the settlement's form and public space
+- [Urban Mobility](/view.html?p=notes/technica/urbantecnica/urban-mobility.md) — the movement system the territory organizes
+- [Urban Drainage System](/view.html?p=notes/technica/urbantecnica/urban-drainage-system.md) — one technical network, worked in full
+- [Microclimate Engineering](/view.html?p=notes/technica/urbantecnica/microclimate-engineering.md) — the urban climate the fabric produces
+- [Waste Management & Valorisation](/view.html?p=notes/technica/urbantecnica/waste-management-valorisation.md) — the waste system of the settlement
+- [Architecture](/view.html?p=notes/technica/urbantecnica/architecture.md) — the building scale the city aggregates
+- [Residential Building](/view.html?p=notes/technica/construction/residential-building.md) — the dwelling stock's building type
+- [Construction Technology](/view.html?p=notes/technica/construction/construction-technology.md) — how the fabric is built
 - [Construction Project System](/view.html?p=notes/technica/production/industry/construction/construction-project-system.md) — the project form that delivers it
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md) — the goods flow the city depends on
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the energy systems the city hosts

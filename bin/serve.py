@@ -231,7 +231,7 @@ INVESTMENT_MD_ALLOC = "/corpus/notes/social/koinomia/action/domain/finance/state
 INVESTMENT_MD_ALLOC_FLAT = "/corpus/notes/social/koinomia/action/problem/finance/state-capital-allocation.md"
 INVESTMENT_MD_NEW = "/corpus/notes/social/collective/governance/domain/finance/investment.md"
 URBANISM_SOCIAL = "/corpus/notes/social/koinomia/action/problem/urbanism/"
-URBANISM_TECH = "/corpus/notes/technica/general/urbanism/"
+URBANISM_TECH = "/corpus/notes/technica/urbantecnica/"
 URBANISM_MOVED = {
     "architecture.md",
     "cartogram.md",

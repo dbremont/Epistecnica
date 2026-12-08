@@ -22,4 +22,4 @@ Donald argued that breeding should design a plant type for the crop community ra
 ## References
 
 - https://en.wikipedia.org/wiki/Ideotype
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

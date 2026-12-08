@@ -17,5 +17,5 @@ tags: [note, social, actor, research-institute, agriculture, new-zealand]
 ## References
 
 - [Bioeconomy Science Institute](https://www.bioeconomyscience.co.nz/)
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register this institute belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-research-organisations) — the register this institute belongs to
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline it practises

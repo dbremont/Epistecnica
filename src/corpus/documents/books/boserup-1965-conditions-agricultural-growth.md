@@ -21,4 +21,4 @@ Boserup inverted Malthus: population pressure is what drives the intensification
 ## References
 
 - https://en.wikipedia.org/wiki/Ester_Boserup
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

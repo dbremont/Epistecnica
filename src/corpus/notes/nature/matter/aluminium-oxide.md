@@ -124,6 +124,6 @@ The concept under evaluation is **Aluminium Oxide**, defined above as *the compo
 - [Webmineral — corundum](https://www.webmineral.com/) — formula, crystallography and physical data for the α phase
 - [Bauxite](/view.html?p=notes/nature/matter/geological/bauxite.md) — the rock the compound is refined from
 - [Aluminium](/view.html?p=notes/nature/matter/chemical/aluminum.md) — the element the compound is reduced to
-- [Ceramic](/view.html?p=notes/technica/general/materiotecnia/ceramic.md) — the material family alumina ceramics belong to
+- [Ceramic](/view.html?p=notes/technica/materiotecnia/ceramic.md) — the material family alumina ceramics belong to
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

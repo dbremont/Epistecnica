@@ -27,4 +27,4 @@ Thornley's book is the founding statement of plant physiology as a **modelling**
 
 - [Archive.org — Mathematical Models in Plant Physiology (1976)](https://archive.org/details/mathematicalmode0000thor/page/n5/mode/2up)
 - [Thornley, J. H. M., & Johnson, I. R. (1990). Plant and Crop Modelling](/view.html?p=documents/books/thornley-johnson-1990-plant-and-crop-modelling.md) — the crop-level sequel
-- [Crop Productivity — Crop Yield Modelling](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md#sec-crop-yield-modelling) — the process-model tradition this book founded
+- [Crop Productivity — Crop Yield Modelling](/view.html?p=notes/technica/agrotecnica/crop-productivity.md#sec-crop-yield-modelling) — the process-model tradition this book founded

@@ -698,6 +698,13 @@
     "summary": "Retarget the Finance Toolkit and Quantitative Trading links after the firm shelf was renamed to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7",
     "before": "3a1c88ef1dca0cad459563d9b9f5f694e71da992"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance toolkit and quantitative trading links after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },

@@ -84,7 +84,7 @@ tags: [note, production, cattle, cow, beef, dairy, livestock]
 - [Ruminant](https://en.wikipedia.org/wiki/Ruminant) · [Calf](https://en.wikipedia.org/wiki/Calf)
 - [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agrifood/animal/beef-cattle-production.md) — the beef production stages
 - [Dairy Production](/view.html?p=notes/technica/production/industry/agrifood/dairy-production.md) — the milk system
-- [Dairy Husbandry](/view.html?p=notes/technica/general/dairy-husbandry.md) — the daily management of the milking herd
-- [Animal Husbandry Technical Set](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) · [Animal Health Technical Set](/view.html?p=notes/technica/general/animal-health-technical-set.md) · [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) — the three sets this production depends on
+- [Dairy Husbandry](/view.html?p=notes/technica/agrotecnica/dairy-husbandry.md) — the daily management of the milking herd
+- [Animal Husbandry Technical Set](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) · [Animal Health Technical Set](/view.html?p=notes/technica/agrotecnica/animal-health-technical-set.md) · [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) — the three sets this production depends on
 - [Animal Production](/view.html?p=notes/technica/production/industry/agrifood/animal/readme.md) — the animal shelf
-- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) · [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the sector and the domain
+- [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) · [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the sector and the domain

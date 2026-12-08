@@ -96,8 +96,8 @@ It is a domain aggregate rather than a `Production Technical System` because it 
 ## See also
 
 - [Hydraulics](/view.html?p=notes/miscellanea/discipline/engineering/hydraulics.md) — the discipline that measures and predicts the domain
-- [Hydraulic Machine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/hydraulic-machine.md) — the machine that exchanges energy with the flow
-- [Turbine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/turbine.md) — the energy-conversion machine
+- [Hydraulic Machine](/view.html?p=notes/technica/fisicatecnica/mechanical/hydraulic-machine.md) — the machine that exchanges energy with the flow
+- [Turbine](/view.html?p=notes/technica/fisicatecnica/mechanical/turbine.md) — the energy-conversion machine
 - [Logistics](/view.html?p=notes/technica/production/industry/logistic/logistics.md) — the conveyance reading of the same networks
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the schema this note follows
 

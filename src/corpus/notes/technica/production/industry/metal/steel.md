@@ -85,6 +85,6 @@ tags: [note, steel, alloy]
 ## References
 
 - Produceologia `docs/Foundation/Steel.md`
-- [Heat Treatment](/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md) — the cycles that make a grade a spring, a gear or a bearing
+- [Heat Treatment](/view.html?p=notes/technica/materiotecnia/heat-treatment.md) — the cycles that make a grade a spring, a gear or a bearing
 - [Welding](/view.html?p=notes/technica/general/welding.md) — joining, and the heat-affected zone the carbon equivalent controls
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md)

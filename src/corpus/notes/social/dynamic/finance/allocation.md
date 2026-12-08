@@ -8,7 +8,7 @@ tags: [note, social]
 
 ## Allocation Strategies
 
-- [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md) — an allocation rule that concentrates at the safe and speculative ends rather than the middle.
+- [Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) — an allocation rule that concentrates at the safe and speculative ends rather than the middle.
 
 ## Allocative Efficiency
 

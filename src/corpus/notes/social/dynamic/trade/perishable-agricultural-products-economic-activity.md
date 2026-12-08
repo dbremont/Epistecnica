@@ -599,7 +599,7 @@ $$
 - [Production Function](/view.html?p=notes/epistemica/singular/production-function.md)
 - [Retail Supply–Demand Matching](/view.html?p=notes/technica/production/industry/retail/retail-supply-demand-matching.md)
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md)
-- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md)
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md)
 - [Product](/view.html?p=notes/social/good/product.md)
 - [Market](/view.html?p=notes/social/coordinator/market/market.md)
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)

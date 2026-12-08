@@ -41,7 +41,7 @@ qa:
 - Fondation Curie — the foundation that absorbed the institute in 1978
 - [Pasteur Institute](/view.html?p=notes/social/actor/private/research/fra/pasteur-institute.md) — the model and the co-founder
 - [Institut de France](/view.html?p=notes/social/actor/private/research/fra/institut-de-france.md) — the academy that certified the work
-- [Thermodynamic System](/view.html?p=notes/technica/general/fisicatecnica/mechanical/thermodynamic-system.md) — the energy reading of the same laboratory culture
+- [Thermodynamic System](/view.html?p=notes/technica/fisicatecnica/mechanical/thermodynamic-system.md) — the energy reading of the same laboratory culture
 - [France — Technical Research Facet](/corpus/notes/social/representation/technical-facet-representation.html#view=detail&type=facet&id=france-technical-research) — the representation this institute belongs to
 
 ## References

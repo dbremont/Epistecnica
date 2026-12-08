@@ -10,4 +10,4 @@ tags: [note, social, actor, research-institute, railways, japan]
 
 - [Official site](https://www.rtri.or.jp/eng/)
 - Railway Technical Research Institute. In *Wikipedia*. https://en.wikipedia.org/wiki/Railway_Technical_Research_Institute
-- Related: [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md) · [Rail](/view.html?p=notes/technica/general/fisicatecnica/mechanical/rail.md)
+- Related: [Japan](/view.html?p=notes/social/collective/polity/instance/jpn/japan.md) · [Rail](/view.html?p=notes/technica/fisicatecnica/mechanical/rail.md)

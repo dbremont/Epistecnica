@@ -614,6 +614,22 @@ the store.
   plus the former `miscellanea/personal/` working-knowledge forest now at
   `personal/`. `links.json` links the shelf from `technica/`.
 
+- **Finance is split into an industry shelf and a technique shelf**
+  (`technica/production/industry/finance/` and `technica/finance/`): the
+  industry shelf owns the institutions, markets, actors and instruments
+  (`readme.md`, `asset/`, `capital/`, `consumer/`, `money/`, `stock/`, `pe/`,
+  `venture/`, `dr/`, `rating.md`), with `finance-tecnoscience.md` as its
+  technical-domain reading; the technique shelf owns the methods —
+  `quantitative-finance/` (with `fixed-income-modelling.md` and
+  `computational-financial-agent/`), `digital-finance/` (the former
+  `finantecnica/`), `investment/`, `corporate-finance/`, `trading/`,
+  `valuation/` and `risk/`. The former `finantecnica/` and the finance shelves
+  under `negotenica/toolkit/` moved here; Negotenica keeps the firm reading and
+  links the techniques through `links.json`. Do not file a technique note on
+  the industry shelf, or the industry's institutions and markets on the
+  technique shelf. `social/dynamic/finance/` remains the social/economic
+  reading.
+
 - **Argumentation is the argumentation/rhetoric/dialogue shelf**
   (`technica/argumentation/`): the Argumentation master (`readme.md`), the
   formal model notes (argumentation model and Dung framework, Toulmin,
@@ -624,13 +640,13 @@ the store.
   `epistemica/meta/theory/argumentation.md`.
 
 - **Electrotenica is the electronic-system shelf** (`technica/electrotenica/`):
-  the former `technica/general/fisicatecnica/electromagnetic/` tree, moved and
+  the former `technica/fisicatecnica/electromagnetic/` tree, moved and
   merged with the *Electronic System* export. The master (`readme.md`) indexes
   the component set and the conceptual model
   (`conceptual-model-electromagnetic-system.csv`); `electronic-system.md`
   carries the design workflow and abstraction levels; `circuit/` and `design/`
   keep the circuit and design notes. It is the electronic reading; the physical
-  foundation stays in `fisicatecnica/`.
+  foundation stays in `technica/fisicatecnica/`.
 
 - **Communication is the organizational-communication shelf**
   (`technica/communication/`): the Communication master (`readme.md`) with the
@@ -648,14 +664,61 @@ the store.
   decision-making, the social interaction unit, the communication shelf and the
   Autoregia personal negotiation guide.
 
-- **Color is the color-technology shelf** (`technica/color/`): the Color
-  Technology master (`readme.md`) routes the technical domains; `colorimetry.md`
+- **Agrotecnica is the cultivated-yield shelf** (`technica/agrotecnica/`): the
+  Agrotecnica master (`agrotecnica.md`) maps the domain, and the shelf owns the
+  plant and animal technique sets — `plant-cultivation-technical-domain.md`,
+  `plant-health-technical-set.md`, `plant-genetic-improvement.md`,
+  `animal-husbandry-technical-set.md`, `animal-health-technical-set.md`,
+  `dairy-husbandry.md`, `livestock-breeding-and-genetics.md` and the
+  super-domain `food-production-technical-domain.md` — beside the crop, soil,
+  water and pasture notes. The science stays in
+  `miscellanea/discipline/engineering/agricultural-science.md` and the sector
+  in `technica/production/industry/agrifood/`.
+
+- **Biotecnica is the biotechnology shelf** (`technica/biotecnica/`): the
+  Biotecnica master (`readme.md`) routes the technical domain. It owns the
+  canonical `biotechnology.md` domain note and the `bioeconomy.md` sector
+  reading, the instruments (`biosensor.md`, `biology-lab-tools.md`), the
+  molecular methods (`polymerase-chain-reaction.md`, `metabolomics.md`,
+  `transcriptomics-proteomics.md`, `genome-wide-phylogenetics.md`), the genetic
+  engineering note, the synthetic-biology sub-shelf and the biomedical
+  application (`pharmaceutical-technical-domain.md`, `medtech.md`). The
+  biological sciences stay in `miscellanea/discipline/life/`, the plant and
+  animal production regimes in `technica/agrotecnica/`, and the industries in
+  `technica/production/industry/pharmaceutical/` and
+  `technica/production/industry/health/`.
+
+- **Construction is the building-technique shelf** (`technica/construction/`):
+  the Construction master (`readme.md`) routes the technical domain. It owns
+  the building-kind taxonomy (`building.md`, `residential-building.md`,
+  `agricultural-building.md`, `industrial-building.md`, `commercial-building.md`,
+  `institutional-building.md`, `transport-building.md`, `civil-works.md`), the
+  practice and systems (`construction-technology.md`, `masonry.md`,
+  `hvac-system.md`), the dwelling and interior cluster (`house.md`,
+  `house-system.md`, `house/`, `interior.md`, `interior-environment.md`,
+  `ffe.md`) and the civil work (`dam-system.md`). The construction **industry**
+  stays in `technica/production/industry/construction/`; the settlement the
+  works compose stays in `technica/urbantecnica/`.
+
+- **Colortecnica is the color-technology shelf** (`technica/colortecnica/`): the
+  Colortecnica master (`readme.md`) routes the technical domains; `colorimetry.md`
   carries the stimulus, observer, tristimulus, color spaces, difference metrics
   and appearance models; `color-reproduction.md` carries the color models,
   specification systems, gamut, profiles and the reproduction pipeline;
   `color-theory.md` carries the wheel, harmony, palette evaluation, psychology
   and accessibility. The science reading stays in
   `miscellanea/discipline/engineering/color-science.md` and the elements in `nature/`.
+
+- **The domain shelves are top-level** (`technica/agrotecnica/`,
+  `technica/biotecnica/`, `technica/fisicatecnica/`, `technica/materiotecnia/`,
+  `technica/urbantecnica/`, `technica/colortecnica/`,
+  `technica/construction/`): the five former `technica/general/` domain
+  directories were promoted out of `general/`, and `urbanism` was renamed
+  `urbantecnica`. `construction` was added as a top-level shelf when the
+  building notes were gathered out of `general/` and the construction industry
+  shelf. `general/` keeps the cross-industry toolkit and the loose technique
+  notes; a domain shelf lives beside the other technica shelves, not inside
+  `general/`.
 
 - **Literature is the literary-studies shelf** (`miscellanea/literature/`): the
   Literatura master (`readme.md`), the genre notes, the rhetorical-figure notes,
@@ -710,8 +773,8 @@ the store.
   and the tecnoscience note; the technical elements live inside the
   directory, and the goods under its `good/`. Agriculture and food are one
   family, `technica/production/industry/agrifood/`, with a single merged
-  note, `foodtecnica.md`, that joins primary production (the `agrotecnica`
-  shelf) to post-harvest processing and the cold chain.
+  note, `foodtecnica.md`, that joins primary production (the
+  `technica/agrotecnica/` shelf) to post-harvest processing and the cold chain.
 
 Multinode notes (`src/corpus/notes/technica/general/es/multinode/`, e.g. `openapi.md`,
 `wildfly.md`, `jobrunr.md`) document one technical

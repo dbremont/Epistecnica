@@ -104,7 +104,7 @@ Lineage: scattered agricultural experiment stations and forestry research under 
 
 ## References
 
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register of institutes, funders, universities and databases this organisation belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-research-organisations) — the register of institutes, funders, universities and databases this organisation belongs to
 
 - [NIBIO — About us](https://www.nibio.no/en/about-eng/about-us) (mission, legal form, size, sites)
 - [NIBIO — Our divisions](https://www.nibio.no/en/about-eng/our-divisions) (the five subject divisions)
@@ -115,4 +115,4 @@ Lineage: scattered agricultural experiment stations and forestry research under 
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) (decomposition schema; layer and facet test)
 - [Philosophia Artium Epistemicarum et Operis](/view.html?p=notes/philosophia-artium-epistemicarum-et-operis.md) (the science this institute produces)
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) · [Earth Science](/view.html?p=notes/miscellanea/discipline/geoscience/earth-science.md) (the domains NIBIO's output enters)
-- [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) (the activity its gene bank and breeding division feed)
+- [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) (the activity its gene bank and breeding division feed)

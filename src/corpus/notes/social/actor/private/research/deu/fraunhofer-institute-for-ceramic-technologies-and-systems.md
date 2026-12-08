@@ -24,6 +24,6 @@ IKTS is the translation institute of the German ceramic system. The universities
 - [Fraunhofer IKTS](https://www.ikts.fraunhofer.de/en.html)
 - [IKTS — History](https://www.ikts.fraunhofer.de/en/aboutus/history.html) — founded in Dresden in 1992
 - [Fraunhofer-Gesellschaft](https://www.fraunhofer.de/en.html)
-- [Ceramic](/view.html?p=notes/technica/general/materiotecnia/ceramic.md) — the material class the institute works on
+- [Ceramic](/view.html?p=notes/technica/materiotecnia/ceramic.md) — the material class the institute works on
 - [Research Actor](/view.html?p=notes/social/actor/research.md) — the actor form it belongs to
 - [Enterprise Research Lab](/view.html?p=notes/social/actor/enterprise-research-lab.md) — the industrial-research contrast

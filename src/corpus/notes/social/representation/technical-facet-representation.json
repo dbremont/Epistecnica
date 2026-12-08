@@ -44,7 +44,7 @@
        "kind": "Constitutive Technical Object",
        "desc": "A metal combined with other elements to obtain properties the base metal does not have.",
        "atlas": "Technical Element → Constitutive Technical Object → Alloy",
-       "note": "technica/general/materiotecnia/alloy.md"
+       "note": "technica/materiotecnia/alloy.md"
       },
       {
        "label": "Ceramics",
@@ -224,7 +224,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/general/materiotecnia/alloy.md"
+         "url": "/view.html?p=notes/technica/materiotecnia/alloy.md"
         }
        ]
       },
@@ -415,14 +415,14 @@
        "kind": "Constitutive Technical Object",
        "desc": "A metal combined with other elements to obtain properties the base metal does not have.",
        "atlas": "Technical Element → Constitutive Technical Object → Alloy",
-       "note": "technica/general/materiotecnia/alloy.md"
+       "note": "technica/materiotecnia/alloy.md"
       },
       {
        "label": "Heat Treatment",
        "kind": "Technical Practice",
        "desc": "Controlled heating and cooling to set microstructure and properties.",
        "atlas": "Technical Element → Technical Practice → Heat Treatment",
-       "note": "technica/general/materiotecnia/heat-treatment.md"
+       "note": "technica/materiotecnia/heat-treatment.md"
       },
       {
        "label": "Metals Production",
@@ -538,7 +538,7 @@
         "label": "Alloy",
         "kind": "Constitutive Technical Object",
         "atlas": "Technical Element → Constitutive Technical Object → Alloy",
-        "note": "technica/general/materiotecnia/alloy.md"
+        "note": "technica/materiotecnia/alloy.md"
        },
        "note": "The base metal is alloyed, melted and cast."
       },
@@ -597,7 +597,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/general/materiotecnia/alloy.md"
+         "url": "/view.html?p=notes/technica/materiotecnia/alloy.md"
         }
        ]
       },
@@ -608,7 +608,7 @@
        "links": [
         {
          "label": "note",
-         "url": "/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md"
+         "url": "/view.html?p=notes/technica/materiotecnia/heat-treatment.md"
         }
        ]
       },

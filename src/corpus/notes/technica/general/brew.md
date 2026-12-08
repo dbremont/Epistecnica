@@ -24,3 +24,4 @@ brew install ripgrep
 
 - [brew](https://brew.sh/)
 - [apt](/view.html?p=notes/technica/general/apt.md)
+- [snap](/view.html?p=notes/technica/general/snap.md)

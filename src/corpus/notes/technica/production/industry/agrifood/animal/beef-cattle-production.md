@@ -26,4 +26,4 @@ tags: [note, production]
 
 - [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the herd, reproduction and feeding this stage sequence runs on
 - [Brangus](/view.html?p=notes/nature/life/organism/animal/brangus.md) — the subtropical composite breed used in pasture beef systems
-- [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) — the breeding practice behind the herd
+- [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) — the breeding practice behind the herd

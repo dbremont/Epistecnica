@@ -314,7 +314,7 @@
   },
   {
    "from": "social/collective/governance/domain/urbanism/",
-   "to": "technica/general/urbanism/",
+   "to": "technica/urbantecnica/",
    "label": "Urbanism (technical)",
    "kind": "related"
   },
@@ -325,9 +325,51 @@
    "kind": "related"
   },
   {
-   "from": "technica/general/urbanism/",
+   "from": "technica/urbantecnica/",
    "to": "social/collective/governance/domain/urbanism/",
    "label": "Urbanismo (policy)",
+   "kind": "related"
+  },
+  {
+   "from": "technica/urbantecnica/",
+   "to": "technica/construction/",
+   "label": "Construction",
+   "kind": "related"
+  },
+  {
+   "from": "technica/construction/",
+   "to": "technica/urbantecnica/",
+   "label": "Urbantecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/construction/",
+   "to": "technica/production/industry/construction/",
+   "label": "Construction Industry",
+   "kind": "related"
+  },
+  {
+   "from": "technica/biotecnica/",
+   "to": "technica/agrotecnica/",
+   "label": "Agrotecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/agrotecnica/",
+   "to": "technica/biotecnica/",
+   "label": "Biotecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/biotecnica/",
+   "to": "technica/production/industry/pharmaceutical/",
+   "label": "Pharmaceutical Industry",
+   "kind": "related"
+  },
+  {
+   "from": "technica/biotecnica/",
+   "to": "technica/production/industry/health/",
+   "label": "Health Industry",
    "kind": "related"
   },
   {
@@ -553,51 +595,15 @@
    "kind": "related"
   },
   {
-   "from": "technica/",
-   "to": "technica/autoregia/",
-   "label": "Autoregia",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/argumentation/",
-   "label": "Argumentation",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
+   "from": "technica/fisicatecnica/",
    "to": "technica/electrotenica/",
    "label": "Electrotenica",
-   "kind": "related"
-  },
-  {
-   "from": "technica/general/fisicatecnica/",
-   "to": "technica/electrotenica/",
-   "label": "Electrotenica",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/communication/",
-   "label": "Communication",
    "kind": "related"
   },
   {
    "from": "technica/communication/",
    "to": "technica/negotenica/toolkit/governance/",
    "label": "Governance Shell",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/negotiation/",
-   "label": "Negotiation",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/color/",
-   "label": "Color",
    "kind": "related"
   },
   {
@@ -628,6 +634,48 @@
    "from": "social/observation/indicator/",
    "to": "social/coordinator/price/indicator/",
    "label": "Price indicators",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/investment/",
+   "label": "Investment",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/corporate-finance/",
+   "label": "Corporate Finance",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/trading/",
+   "label": "Trading",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/valuation/",
+   "label": "Valuation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/negotenica/toolkit/",
+   "to": "technica/finance/risk/",
+   "label": "Risk",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/",
+   "to": "technica/production/industry/finance/",
+   "label": "Finance Sector",
+   "kind": "related"
+  },
+  {
+   "from": "technica/production/industry/finance/",
+   "to": "technica/finance/",
+   "label": "Finance Technique",
    "kind": "related"
   }
  ]

@@ -48,7 +48,7 @@ The choice of measure is not technical. It determines which risks are visible to
 
 Objective frequency and perceived risk diverge systematically. Slovic's psychometric work found that dread (involuntary, catastrophic, uncontrollable) and unknown (unobservable, delayed, unfamiliar) predict perceived risk better than annual fatality counts: nuclear power and pesticides rank high, driving and domestic accidents low, in inverse proportion to their tolls. The divergence is not public irrationality to be corrected — it is a different question being answered. A community asked "how bad is this?" answers about agency, control, and fairness, not about expected deaths.
 
-This is why risk is an institution as much as a quantity. Insurance pools and prices it; regulation sets acceptable levels and allocates the duty to reduce it; liability moves the cost to the party that can bear or prevent it; the risk register makes it visible to an organisation that would otherwise ignore it. - [Insurance](/view.html?p=notes/technica/negotenica/toolkit/risk/insurance.md) for the pooling mechanism and [Safety](/view.html?p=notes/social/good/safety.html) for the hazard-class reading of consumer products.
+This is why risk is an institution as much as a quantity. Insurance pools and prices it; regulation sets acceptable levels and allocates the duty to reduce it; liability moves the cost to the party that can bear or prevent it; the risk register makes it visible to an organisation that would otherwise ignore it. - [Insurance](/view.html?p=notes/technica/finance/risk/insurance.md) for the pooling mechanism and [Safety](/view.html?p=notes/social/good/safety.html) for the hazard-class reading of consumer products.
 
 ## In the corpus
 
@@ -59,7 +59,7 @@ This is why risk is an institution as much as a quantity. Insurance pools and pr
 
 ## References
 
-- [Barbell Strategy](/view.html?p=notes/technica/negotenica/toolkit/investment/barbell-strategy.md) — a strategy that pairs a protected core with a convex tail exposure.
+- [Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) — a strategy that pairs a protected core with a convex tail exposure.
 - Knight, F. H. (1921). *Risk, uncertainty and profit*. Houghton Mifflin. — the distinction the concept turns on: measurable risk versus unmeasurable uncertainty.
 - Kornai, J. (1980). *Economics of shortage*. North-Holland. — the soft budget constraint as an institutional risk transfer, and the shortage economy as its consequence.
 - Slovic, P. (1987). Perception of risk. *Science*, 236(4799), 280–285. — dread and unknown as the dimensions of perceived risk.

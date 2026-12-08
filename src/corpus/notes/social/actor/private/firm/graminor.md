@@ -54,9 +54,9 @@ tags: [note, social, actor, firm, plant-breeding, seeds, norway, agriculture, co
 - [About Graminor](https://graminor.no/about-graminor/?lang=en) — the breeding scope, business areas and market position
 - [Owners and board](https://graminor.no/about-graminor/owners-and-board/?lang=en) — the ownership table
 - [Njøs fruit and berry centre](https://www.njos.no/) — where the fruit and berry breeding is carried out
-- [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) — the technical apparatus this company runs
-- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the regime the varieties are planted into
-- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note
+- [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) — the technical apparatus this company runs
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) — the regime the varieties are planted into
+- [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain entry note
 - [NIBIO](/view.html?p=notes/social/collective/governance/actor/instance/research/nor/nibio.md) — the institute that co-owns the company
 - [Norway](/view.html?p=notes/social/collective/polity/instance/nor/norway.md) — the polity whose food policy the company serves
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social grammar

@@ -48,4 +48,4 @@ The concept was already general when it reached engineering: the same feedback l
 - [Control system — Wikipedia](https://en.wikipedia.org/wiki/Control_system)
 - Tsien, H. S. (1954). *Engineering Cybernetics*. McGraw-Hill. [Corpus note](/view.html?p=documents/books/tsien-1954-engineering-cybernetics.md)
 - [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) — the general loop this mechanism instantiates
-- [Computer Numerical Control (CNC)](/view.html?p=notes/technica/robotics/computer-numerical-control-cnc.md) — the positioning servo as a production system
+- [Computer Numerical Control (CNC)](/view.html?p=notes/technica/robotecnica/computer-numerical-control-cnc.md) — the positioning servo as a production system

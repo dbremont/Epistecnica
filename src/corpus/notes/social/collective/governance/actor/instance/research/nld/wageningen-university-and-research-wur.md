@@ -16,5 +16,5 @@ tags: [note, social, actor, university, agriculture, netherlands]
 ## References
 
 - [Wageningen University & Research (WUR)](https://www.wur.nl/)
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-training-organisations) — the register this institute belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-training-organisations) — the register this institute belongs to
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline it practises

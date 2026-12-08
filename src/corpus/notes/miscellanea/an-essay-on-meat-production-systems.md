@@ -194,7 +194,7 @@ Bry-Chevalier's (2026) multi-criteria assessment ranks plant-based meat highest,
 
 ## The Classification Problem
 
-The corpus's technical taxonomy puts meat production inside the [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md), whose boundary is the organism → harvest transformation. The domain's own note is candid that its animal side is thin: the meat member is a carcass-to-cut chain, and the husbandry that precedes it is not yet decomposed. The [Meat Production](/view.html?p=notes/technica/production/industry/agrifood/meat-production.md) system is a slaughter line, a cutting floor, and a cold store.
+The corpus's technical taxonomy puts meat production inside the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md), whose boundary is the organism → harvest transformation. The domain's own note is candid that its animal side is thin: the meat member is a carcass-to-cut chain, and the husbandry that precedes it is not yet decomposed. The [Meat Production](/view.html?p=notes/technica/production/industry/agrifood/meat-production.md) system is a slaughter line, a cutting floor, and a cold store.
 
 Cultivated meat fits neither the domain nor its member. There is no standing organism to keep, no harvest window, no carcass. The transformation is a fermentation, and the plant is a biotechnological production system whose output happens to be food. Filing it under agriculture would put it in a domain defined by a step it does not perform, and would obscure the very thing that makes its economics different: its binding constraint is capital and reactor productivity, not land and biological time.
 

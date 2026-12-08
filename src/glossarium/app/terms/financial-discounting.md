@@ -96,7 +96,7 @@ Money-market **bank discount yield** divides the discount by face value; it unde
 - `<Reinforcement>` — the RL discount factor; see [Reinforcement Discounting](/glossarium/?t=reinforcement-discounting).
 - `<Commercial>` — price reduction; see [Commercial Discounting](/glossarium/?t=commercial-discounting).
 
-The full technical treatment is the corpus note [Financial Discounting](/view.html?p=notes/technica/negotenica/toolkit/investment/financial-discounting.md).
+The full technical treatment is the corpus note [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md).
 
 ## References
 
@@ -104,6 +104,6 @@ The full technical treatment is the corpus note [Financial Discounting](/view.ht
 - Damodaran, A. (2012). *Investment valuation* (3rd ed.). Wiley.
 - Fisher, I. (1930). *The theory of interest*. Macmillan.
 - Fabozzi, F. J. (2018). *Bond markets, analysis, and strategies* (10th ed.). Pearson.
-- [Investment toolkit](/view.html?p=notes/technica/negotenica/toolkit/investment/readme.md)
-- [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md)
+- [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md)
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md)
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md)

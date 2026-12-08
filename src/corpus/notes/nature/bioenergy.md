@@ -98,6 +98,6 @@ $$\text{sunlight} \;\to\; \text{biomass} \;\to\; \text{carrier} \;\to\; \text{us
 - [Energy Transformation](/view.html?p=notes/nature/energy-transformation.md) — the general conversion logic
 - [Chemical Processes](/view.html?p=notes/nature/chemical-processes.md) — the reactions the mechanisms run
 - [Energy](/view.html?p=notes/technica/general/energy.md) — the technical conversion systems, with the biomass and bioenergy row
-- [Biogas](/view.html?p=notes/technica/general/materiotecnia/biogas.md) — the material note on the gaseous carrier
+- [Biogas](/view.html?p=notes/technica/materiotecnia/biogas.md) — the material note on the gaseous carrier
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

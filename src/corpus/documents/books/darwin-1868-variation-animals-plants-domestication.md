@@ -21,4 +21,4 @@ Darwin's two volumes gather the domesticated evidence for variation and inherita
 ## References
 
 - https://en.wikipedia.org/wiki/The_Variation_of_Animals_and_Plants_under_Domestication
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

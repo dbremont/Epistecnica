@@ -29,5 +29,5 @@ tags: [document, book, finance, fixed-income, mathematics]
 
 - [Springer — Interest Rate Models: Theory and Practice](https://doi.org/10.1007/978-3-662-04553-4)
 - [Archive.org — Interest Rate Models: Theory and Practice (2001)](https://archive.org/details/interestratemode0000brig)
-- [Fixed-Income Modelling](/view.html?p=notes/technica/production/industry/finance/fixed-income-modelling.md) — the practice that selects and calibrates these models.
-- [Fixed Income Modelling](/view.html?p=notes/technica/finantecnica/quantitative-finance/conceptual-model/fixed-income-modelling.md) — the conceptual-model note on the term structure.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice that selects and calibrates these models.
+- [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — the practice note on the term structure.

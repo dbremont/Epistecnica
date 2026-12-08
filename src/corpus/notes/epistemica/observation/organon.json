@@ -716,7 +716,7 @@
       "name": "Biosensor",
       "type": "sensor",
       "description": "A transducer coupled to a biological recognition element, so that a molecule becomes a signal.",
-      "note": "notes/technica/general/biosensor.md"
+      "note": "notes/technica/biotecnica/biosensor.md"
     },
     {
       "id": "spin-sensor",

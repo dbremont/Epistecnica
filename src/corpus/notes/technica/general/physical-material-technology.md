@@ -158,8 +158,8 @@ Lineage: bronze and iron smelting → Bessemer and open-hearth steel → Hall-H�
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md)
 - [Welding](/view.html?p=notes/technica/general/welding.md) — the joining practice the material system carries
-- [Heat Treatment](/view.html?p=notes/technica/general/materiotecnia/heat-treatment.md) — the thermal cycles the processing system runs
-- [Thermoplastic](/view.html?p=notes/technica/general/materiotecnia/thermoplastic.md) — the polymer class the PEEK and processing rows name
+- [Heat Treatment](/view.html?p=notes/technica/materiotecnia/heat-treatment.md) — the thermal cycles the processing system runs
+- [Thermoplastic](/view.html?p=notes/technica/materiotecnia/thermoplastic.md) — the polymer class the PEEK and processing rows name
 - [Energy Technology (companion domain pattern)](/view.html?p=notes/technica/general/energy-technology.md)
 - https://www.asminternational.org/
 - https://www.nist.gov/

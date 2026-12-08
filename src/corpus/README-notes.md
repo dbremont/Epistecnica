@@ -236,7 +236,7 @@ note, the component, circuit, design and sensing notes, and the normalized
 `conceptual-model-electromagnetic-system.csv`.
 
 - The shelf consolidates the former
-  `technica/general/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
+  `technica/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
   the *Electronic System* Notion export block imported over it.
 - The import normalized the filenames to kebab-case, lifted the CSV's `EE` /
   `Electronic Circuit` / `Semiconductor` / `Sensing` tags into front matter,
@@ -284,8 +284,8 @@ technique catalogue, checklist, pitfalls and results.
 
 ## Color corpus
 
-`/corpus/notes/technica/color/` holds the color-technology shelf: the Color
-Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
+`/corpus/notes/technica/colortecnica/` holds the color-technology shelf: the
+Colortecnica master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
 `color-theory.md`.
 
 - The note was imported from the Notion *Color Science* working note
@@ -296,6 +296,71 @@ Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
   stimulus and observer elements stay in `nature/` (`light`,
   `optical-phenomena`, `human-vision-system`, `perception`). The shelf
   cross-links them and does not duplicate them.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Biotecnica corpus
+
+`/corpus/notes/technica/biotecnica/` holds the biotechnology shelf: the
+Biotecnica master (`readme.md`), the technical-domain note and the methods,
+instruments and applications around it.
+
+- The technical domain is `biotechnology.md`; `bioeconomy.md` is the sector
+  reading. The instruments are `biosensor.md` and `biology-lab-tools.md`; the
+  molecular methods are `polymerase-chain-reaction.md`, `metabolomics.md`,
+  `transcriptomics-proteomics.md` and `genome-wide-phylogenetics.md`; the
+  genetic and synthetic-biology notes are in `genetic/` and
+  `synthetic-biology/`; the biomedical application is
+  `pharmaceutical-technical-domain.md` and `medtech.md`.
+- The notes were gathered out of `technica/general/` (2026-12-08), where they
+  had been left behind when the shelf was seeded. The `biosensing.md` stub was
+  merged into `biosensor.md` and removed.
+- The biological sciences stay in `miscellanea/discipline/life/`, the plant and
+  animal production regimes in `technica/agrotecnica/`, and the industries in
+  `technica/production/industry/pharmaceutical/` and
+  `technica/production/industry/health/`.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Agrotecnica corpus
+
+`/corpus/notes/technica/agrotecnica/` holds the cultivated-yield shelf. The
+master is `agrotecnica.md` (the routing map and reading order), and the shelf
+owns the plant and animal technique sets beside the crop, soil, water and
+pasture notes.
+
+- The plant sets are `plant-cultivation-technical-domain.md`,
+  `plant-health-technical-set.md` and `plant-genetic-improvement.md`; the animal
+  sets are `animal-husbandry-technical-set.md`, `animal-health-technical-set.md`,
+  `dairy-husbandry.md` and `livestock-breeding-and-genetics.md`;
+  `food-production-technical-domain.md` is the super-domain over both sides.
+- The notes were moved out of `technica/general/` (2026-12-08) where they had
+  been left behind when the agrotecnica shelf was seeded. The science reading
+  stays in `miscellanea/discipline/engineering/agricultural-science.md`, the
+  sector and post-harvest chain in
+  `technica/production/industry/agrifood/`, and the farm buildings in
+  `technica/construction/`.
+- They carry canonical instance-decomposition tables, so regenerate the atlas
+  (`make atlas-index`) after editing one.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Construction corpus
+
+`/corpus/notes/technica/construction/` holds the building-technique shelf: the
+Construction master (`readme.md`), the building-kind notes, the practice and
+systems, the dwelling and interior cluster and the civil works.
+
+- The building kinds are `building.md` (the taxonomy),
+  `residential-building.md`, `agricultural-building.md`,
+  `industrial-building.md`, `commercial-building.md`,
+  `institutional-building.md`, `transport-building.md` and `civil-works.md`.
+- The practice and systems are `construction-technology.md`, `masonry.md` and
+  `hvac-system.md`; the dwelling cluster is `house.md`, `house-system.md` and
+  `house/`; the interior cluster is `interior.md`, `interior-environment.md` and
+  `ffe.md`; the civil work is `dam-system.md`.
+- The shelf was gathered out of `technica/general/`,
+  `technica/urbantecnica/` (housing) and the construction industry directory
+  (2026-12-08). The **industry** reading stays in
+  `technica/production/industry/construction/`, the settlement in
+  `technica/urbantecnica/`, and the materials in `technica/materiotecnia/`.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
 ## Literature corpus

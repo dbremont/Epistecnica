@@ -211,7 +211,7 @@ Gray Areas:
 | **Electron Microscopy** | Viruses, organelles, nano-structures | SEM or TEM (up to millions of ×) |
 | **Culturing** | Viable microbes (bacteria, fungi) | Petri dishes with growth media |
 | **Molecular Methods** | DNA/RNA (for identity & abundance) | PCR, qPCR, metagenomics |
-| **Biochemical Sensing** | Enzymatic activity, ATP levels, respiration — the interaction read by a [Biosensor](/view.html?p=notes/technica/general/biosensor.md) | Luminometers, biosensors |
+| **Biochemical Sensing** | Enzymatic activity, ATP levels, respiration — the interaction read by a [Biosensor](/view.html?p=notes/technica/biotecnica/biosensor.md) | Luminometers, biosensors |
 | **Flow Cytometry** | Size, shape, and fluorescence of tiny cells | Laser-based counting system |
 
 ### What are the main classes?
@@ -241,5 +241,5 @@ Gray Areas:
 - [Gene](/view.html?p=notes/nature/life/genome/gene.md)
 - [DNA](/view.html?p=notes/nature/life/genome/dna.md)
 - [Protein](/view.html?p=notes/nature/life/molecular/protein.md)
-- [Biosensor](/view.html?p=notes/technica/general/biosensor.md) — the instrument built on the biological element this note describes
+- [Biosensor](/view.html?p=notes/technica/biotecnica/biosensor.md) — the instrument built on the biological element this note describes
 

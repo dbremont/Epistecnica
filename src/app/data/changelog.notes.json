@@ -12856,6 +12856,11 @@
     "summary": "Define antifragility as a convex response to stress, not robustness or resilience, and link the Barbell Strategy as its allocation heuristic.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
     "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
    }
   ]
  },
@@ -18534,6 +18539,18 @@
     "summary": "Link the Barbell Strategy as a response to tail risk that protects the core and keeps a convex sleeve.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
     "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
    }
   ]
  },
@@ -35988,6 +36005,13 @@
     "summary": "Type of energy link repointed to the energy property note.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -47707,6 +47731,13 @@
     "summary": "New natural note: Brangus as a composite beef breed, 3/8 Brahman and 5/8 Angus. Types it as an organism population held to a breeding standard rather than a natural kind; decomposes the ancestry contributions, colour, heat and parasite tolerance, carcass and maternal performance, frame and production uses, with the subtropical environment as the bound. Adds the ancestry-fraction, composite-family and cow-production sections and the conceptuum evaluation of a breed that is a standard, not a species.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2",
     "before": "429dc47716f7cec96ae6650866c9d680f99d6a8b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -51724,6 +51755,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -51769,6 +51807,13 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Removed the pointer to the folded Disease Processes note: the causal chain now lives in this note's Plant Health section, and the boundary text says so."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -52638,6 +52683,13 @@
     "summary": "References now link the Mindat and Webmineral corundum entries for the natural alpha phase, its varieties and its localities.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -73457,6 +73509,13 @@
     "kind": "feat",
     "summary": "New firm note: Corning as process leverage in glass - the market sequence (bulb ribbon machine, Pyrex, fibre optics, catalytic substrates, LCD glass, Gorilla Glass), the dormant-capability case of Chemcor shelved for forty years, and the exposure that follows from having one competence.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -73760,6 +73819,20 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -75671,6 +75744,13 @@
     "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
     "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
     "before": "5285610687d79b35606dbaf2c97f981376febad4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77504,6 +77584,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form the centre is organised as.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77522,6 +77609,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form an actor form.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77561,6 +77655,13 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77631,6 +77732,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form it belongs to.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77649,6 +77757,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form an actor form.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77697,6 +77812,13 @@
     "kind": "feat",
     "summary": "Note created. CASC as the structural-ceramics centre in Imperial College London's Department of Materials, started July 2008 on a five-year EPSRC grant of 5.5 million pounds, with an industry consortium and an annual summer school. Focus bullets (structural ceramics, ultra-high-temperature ceramics, composites, mechanical behaviour, processing and joining, coatings); place in the field stated through the choice of structural: load-bearing at temperature, with the consortium model tying research to a requirement rather than a grant cycle.",
     "commit": "247fda19f5fd896d10c2b5c6d3f245ed091d2634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77725,6 +77847,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form it grew out of.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77907,6 +78036,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form an actor form.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77925,6 +78061,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form an actor form.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -77964,6 +78107,13 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -78008,6 +78158,13 @@
     "summary": "Reference retargeted: the Laboratory link, whose note was retired into Research Actor, now points at Research Actor — the actor form an actor form.",
     "commit": "6e411f0bb20db78091a2891b976220eebbbc08da",
     "before": "f81a183490eeb489ec4fa3ee3130009cb59a17cf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -78057,6 +78214,13 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -78096,6 +78260,13 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -78107,6 +78278,13 @@
     "kind": "feat",
     "summary": "Note created. Penn State's Materials Research Institute as the university's interdisciplinary materials institute, with ceramic science at Penn State dating from 1923 and the Center for Dielectrics and Piezoelectrics as its best-known ceramics consortium. Focus bullets (dielectrics and piezoelectrics, structural and electronic ceramics, powder and colloidal processing, characterisation, 2D materials and thin films, education); place in the field stated as the university-institute model whose translation channel is the industry consortium.",
     "commit": "247fda19f5fd896d10c2b5c6d3f245ed091d2634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -86746,6 +86924,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -86831,6 +87016,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -86931,6 +87123,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -87001,6 +87200,13 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -87293,6 +87499,13 @@
     "summary": "Fill the Institute of Metal Research stub: identity and scale, the 1953 steel mission under Li Xun, the metallurgy-to-materials-science reorganisation (1970s ministry period, 1982 corrosion split, 1999 remerger, SYNL and the later centres), the structural and functional research system, its place in CAS and the Shenyang industrial base, a five-point critique, and references.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -87815,6 +88028,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88063,6 +88283,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88180,6 +88407,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88337,6 +88571,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88473,6 +88714,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88537,6 +88785,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88578,6 +88833,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -88714,6 +88976,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89122,6 +89391,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89200,6 +89476,20 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -89389,6 +89679,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89490,6 +89787,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89531,6 +89835,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89638,6 +89949,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -89892,6 +90210,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -100180,6 +100505,20 @@
     "kind": "move",
     "summary": "Move with the social corpus clean-up.",
     "commit": "4332ddfa2bfba4e94cb1a58d8cd5d49a8fbbe84a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -102132,6 +102471,11 @@
     "summary": "Add the Barbell Strategy as an allocation rule that concentrates at the safe and speculative ends.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
     "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Barbell Strategy link to the finance technique shelf after the investment move."
    }
   ]
  },
@@ -103124,6 +103468,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -108402,6 +108753,13 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Retitle the shelf master as Negotenica and list the firm-operation, marketing, accounting and quantitative-management shelves.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -108525,7 +108883,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/finance/readme.md",
+  "file_path": "technica/finance/corporate-finance/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -108543,6 +108901,12 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf, retitle Corporate Finance, and link the technique shelf and the industry.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -108734,7 +109098,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/readme.md",
+  "file_path": "technica/finance/investment/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -108767,6 +109131,17 @@
     "summary": "Link the Momentum Investing strategy row to the new momentum-investing note.",
     "commit": "a69d8098ef46c70a1c8164896edd572b352eaae9",
     "before": "5cc5822e03b6d22a6971577731ee874b16349c5e"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf; add the technique list and the boundary against quantitative finance and corporate finance.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Reapply the Momentum Investing link and the Barbell Strategy row on the moved investment readme, retargeted to the finance shelf."
    }
   ]
  },
@@ -109113,11 +109488,18 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Add the Firm Operation, Accounting and Quantitative Management shelves to the toolkit index.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/risk/insurance.md",
+  "file_path": "technica/finance/risk/insurance.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109130,6 +109512,12 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica. Strip the Notion metadata from the moved note.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/risk/ to technica/finance/risk/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109202,7 +109590,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/quantitative-trading-qt.md",
+  "file_path": "technica/finance/trading/quantitative-trading-qt.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109215,11 +109603,17 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/readme.md",
+  "file_path": "technica/finance/trading/readme.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109232,11 +109626,17 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and state the boundary against investment and quantitative finance.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/technical-analysis-ta.md",
+  "file_path": "technica/finance/trading/technical-analysis-ta.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109249,11 +109649,17 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/trading/technique/short.md",
+  "file_path": "technica/finance/trading/technique/short.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -109266,6 +109672,12 @@
     "kind": "move",
     "summary": "Rename the business shelf to negotenica.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/trading/technique/ to technica/finance/trading/technique/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -151771,6 +152183,13 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: apt, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -151835,7 +152254,7 @@
   ]
  },
  {
-  "file_path": "technica/general/biosensor.md",
+  "file_path": "technica/biotecnica/biosensor.md",
   "logs": [
    {
     "date": "2026-11-12",
@@ -151877,11 +152296,17 @@
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
  {
-  "file_path": "technica/general/biotechnology.md",
+  "file_path": "technica/biotecnica/biotechnology.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -151889,6 +152314,12 @@
     "summary": "Repaired the companion-practice link to the marketing technical-practice note at its current path.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -152105,6 +152536,13 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: brew, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -152382,6 +152820,13 @@
     "date": "2026-11-18",
     "kind": "feat",
     "summary": "New tool note: dnf, with its definition, its abstract task, its traditional or modern counterpart, the main advantage, a typical command and the manual or project link."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -152449,6 +152894,20 @@
     "summary": "Add see-also links to the Nuclear Technical Domain and Nuclear Industry.",
     "commit": "17006429196e46b2916ac73cfe2e88a3e808f862",
     "before": "6555688ad2b41f8b9291a10bd884391eed04a2f3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -154374,24 +154833,36 @@
   ]
  },
  {
-  "file_path": "technica/general/house/cleaning/readme.md",
+  "file_path": "technica/construction/house/cleaning/readme.md",
   "logs": [
    {
     "date": "2026-10-24",
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
  {
-  "file_path": "technica/general/house/nutrition/readme.md",
+  "file_path": "technica/construction/house/nutrition/readme.md",
   "logs": [
    {
     "date": "2026-10-24",
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -156013,7 +156484,7 @@
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/alloy.md",
+  "file_path": "technica/materiotecnia/alloy.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -156026,11 +156497,17 @@
     "summary": "References repaired after the corpus sweep (steel and materiotecnia paths) and extended with the heat-treatment and welding notes.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/cement.md",
+  "file_path": "technica/materiotecnia/cement.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156038,11 +156515,17 @@
     "summary": "Replace the import stub with the full material note: cement as a hydraulic binder, its clinker phases and hydration, the production chain, the EN 197-1 families, the concrete/mortar distinction, and the process-CO2 and clinker-substitution problem.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a",
     "before": "73a5695a2f9f93066c551e1eb334be8e02b5b2f6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/heat-treatment.md",
+  "file_path": "technica/materiotecnia/heat-treatment.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -156055,6 +156538,12 @@
     "summary": "New practice note: the controlled heating and cooling of metal to fix its structure and properties. Decomposes the purposes (harden, soften, toughen, refine the surface), the problems (distortion, quench cracking, hardenability, decarburisation, retained austenite), the tasks, the cycles (annealing, normalising, hardening, tempering, case hardening, precipitation hardening, induction), the constitutive techniques (TTT/CCT, quenchant, atmosphere), the equipment, instruments, parameters, AMS/ASTM/ISO standards, evaluations and constraints; adds the cycle, transformation and quenching tables and the conceptuum evaluation.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -156069,7 +156558,7 @@
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/readme.md",
+  "file_path": "technica/materiotecnia/readme.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156084,11 +156573,17 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/thermoplastic.md",
+  "file_path": "technica/materiotecnia/thermoplastic.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -156101,16 +156596,28 @@
     "summary": "New note: the re-meltable polymer class, typed as a Constitutive Technical Object. Decomposes the families (PE, PP, PVC, PS/ABS, PET, PA, PC, PEEK/PPS, PTFE), the parameters (Tg, Tm, crystallinity, melt flow, molecular weight, service temperature), the attributes (re-meltability, weldability, recyclability, anisotropy), the processes (extrude, inject, blow mould, thermoform, additive) and the constraints; adds the amorphous/semi-crystalline, family, processing and thermoplastic-versus-thermoset tables and the conceptuum evaluation.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/materiotecnia/tooling.md",
+  "file_path": "technica/materiotecnia/tooling.md",
   "logs": [
    {
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "References now link the heat-treatment note that hardens and tempers the tool grades."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -156349,7 +156856,7 @@
   ]
  },
  {
-  "file_path": "technica/general/plant-genetic-improvement.md",
+  "file_path": "technica/agrotecnica/plant-genetic-improvement.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -156371,11 +156878,24 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
  {
-  "file_path": "technica/general/plant-health-technical-set.md",
+  "file_path": "technica/agrotecnica/plant-health-technical-set.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156397,6 +156917,12 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -156619,6 +157145,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -156790,7 +157323,7 @@
   ]
  },
  {
-  "file_path": "technica/general/urbanism/architecture.md",
+  "file_path": "technica/urbantecnica/architecture.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156821,11 +157354,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/cartogram.md",
+  "file_path": "technica/urbantecnica/cartogram.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156856,11 +157395,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/microclimate-engineering.md",
+  "file_path": "technica/urbantecnica/microclimate-engineering.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156891,6 +157436,12 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -156913,7 +157464,7 @@
   ]
  },
  {
-  "file_path": "technica/general/urbanism/residential-building.md",
+  "file_path": "technica/construction/residential-building.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156944,11 +157495,23 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/thermal-power-station.md",
+  "file_path": "technica/urbantecnica/thermal-power-station.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156979,11 +157542,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/urban-design.md",
+  "file_path": "technica/urbantecnica/urban-design.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -157014,11 +157583,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/urban-drainage-system.md",
+  "file_path": "technica/urbantecnica/urban-drainage-system.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -157049,11 +157624,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/urban-mobility.md",
+  "file_path": "technica/urbantecnica/urban-mobility.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -157084,11 +157665,17 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/urbanism/waste-management-valorisation.md",
+  "file_path": "technica/urbantecnica/waste-management-valorisation.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -157119,6 +157706,12 @@
     "kind": "refactor",
     "summary": "Move from the social urbanism shelf to the technica urbanism shelf; the object is technical, not policy.",
     "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -157199,6 +157792,13 @@
     "summary": "New practice note: joining metal by fusion or pressure into a continuous joint. Decomposes the purposes, the problems (distortion, residual stress, hydrogen cracking, porosity, lack of fusion, HAZ degradation), the tasks including procedure qualification, the processes (SMAW, GMAW, GTAW, SAW, FCAW, resistance, laser/EB, friction stir, oxyfuel), the constitutive techniques (heat input, preheat and PWHT, shielding), the equipment, inspection instruments, parameters including heat input and carbon equivalent, AWS/ISO/ASME standards, evaluations and constraints; adds the process, joint, HAZ and defect tables and the conceptuum evaluation.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -157731,6 +158331,27 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link the organic input row to the organomineral fertilization practice note.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -157911,6 +158532,18 @@
     "summary": "Link the new Barbell Strategy note from the strategies table and the references, keeping the bond-portfolio comparison.",
     "commit": "4e1227cbf79ad886f9eefebb7e01463fdfc86cf8",
     "before": "c41147fde175bb2eed3da84f738b3ef9e5a0bf63"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Barbell Strategy and fixed-income modelling links to the finance technique shelf after the merge."
    }
   ]
  },
@@ -158032,7 +158665,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/finance/fixed-income-modelling.md",
+  "file_path": "technica/finance/quantitative-finance/fixed-income-modelling.md",
   "logs": [
    {
     "date": "2026-11-20",
@@ -158064,6 +158697,12 @@
     "summary": "Link the Fabozzi, Brigo–Mercurio and Filipović book entries in References and align the cited editions.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to Quantitative Finance and merge the retired conceptual-model questions into the QA block.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -158093,6 +158732,13 @@
     "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -158662,7 +159308,7 @@
   ]
  },
  {
-  "file_path": "technica/robotics/computer-numerical-control-cnc.md",
+  "file_path": "technica/robotecnica/computer-numerical-control-cnc.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158681,11 +159327,17 @@
     "kind": "move",
     "summary": "Move from technica/robotics/automatum-conceptual-model/computer-numerical-control-cnc.md: the automatum-conceptual-model wrapper is dissolved — technica/robotics already names the subject, so the note sits beside that dir entry page and the extra level, which repeated the same word, is gone.",
     "commit": "b0ae10bcec8e65d6fad5b38633892fc3fa86e2c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica.",
+    "commit": "ba96b24354665057c838fa11718e286a415620a0"
    }
   ]
  },
  {
-  "file_path": "technica/robotics/robotic-system.md",
+  "file_path": "technica/robotecnica/robotic-system.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158719,11 +159371,17 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica.",
+    "commit": "ba96b24354665057c838fa11718e286a415620a0"
    }
   ]
  },
  {
-  "file_path": "technica/robotics/topic.md",
+  "file_path": "technica/robotecnica/topic.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158742,6 +159400,12 @@
     "kind": "move",
     "summary": "Move from technica/robotics/automatum-conceptual-model/topic.md: the automatum-conceptual-model wrapper is dissolved — technica/robotics already names the subject, so the note sits beside that dir entry page and the extra level, which repeated the same word, is gone.",
     "commit": "b0ae10bcec8e65d6fad5b38633892fc3fa86e2c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica.",
+    "commit": "ba96b24354665057c838fa11718e286a415620a0"
    }
   ]
  },
@@ -162321,6 +162985,13 @@
     "kind": "create",
     "summary": "Add the Railway Technical Research Institute: the foundation created just before the JNR split that kept the national railway's research capacity whole.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -163939,6 +164610,13 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Retarget the education-actor links to the public education directory after the ownership-based move."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -165443,7 +166121,7 @@
   ]
  },
  {
-  "file_path": "technica/general/fisicatecnica/mechanical/thermodynamic-system.md",
+  "file_path": "technica/fisicatecnica/mechanical/thermodynamic-system.md",
   "logs": [
    {
     "date": "2026-11-27",
@@ -165459,6 +166137,12 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Link the 1551 Taqi al-Din row of the history table to the new persona note."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Fisicatecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -165476,6 +166160,13 @@
     "summary": "Re-point the study-of-technique link to its new miscellanea-root path.",
     "commit": "66e602c0f149f95f2136e5f2e6510e3840444c3c",
     "before": "925567d96c96dcda21077d9569536d6874552f6a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -165503,6 +166194,13 @@
     "date": "2026-11-27",
     "kind": "feat",
     "summary": "New actor note on the Institut du Radium (1909): the Carnegie endowment, the Curie and Pasteur sections, the radium standard, the dosimetry that built radium therapy, the Nobel lineage, and the reading of the building as instrument and the foundation as the form that routed around the university."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -166150,11 +166848,18 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
  {
-  "file_path": "technica/general/fisicatecnica/mechanical/hydraulic-machine.md",
+  "file_path": "technica/fisicatecnica/mechanical/hydraulic-machine.md",
   "logs": [
    {
     "date": "2026-11-27",
@@ -166168,6 +166873,12 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Fisicatecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -166814,6 +167525,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -167548,7 +168266,7 @@
   ]
  },
  {
-  "file_path": "technica/general/animal-husbandry-technical-set.md",
+  "file_path": "technica/agrotecnica/animal-husbandry-technical-set.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167556,11 +168274,17 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
  {
-  "file_path": "technica/general/dairy-husbandry.md",
+  "file_path": "technica/agrotecnica/dairy-husbandry.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167568,11 +168292,17 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
  {
-  "file_path": "technica/general/food-production-technical-domain.md",
+  "file_path": "technica/agrotecnica/food-production-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167587,6 +168317,12 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
    }
   ]
  },
@@ -167610,18 +168346,24 @@
   ]
  },
  {
-  "file_path": "technica/general/pharmaceutical-technical-domain.md",
+  "file_path": "technica/biotecnica/pharmaceutical-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
     "kind": "refactor",
     "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
  {
-  "file_path": "technica/general/plant-cultivation-technical-domain.md",
+  "file_path": "technica/agrotecnica/plant-cultivation-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167642,6 +168384,19 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -167664,6 +168419,13 @@
     "kind": "refactor",
     "summary": "Rename the note to drop `Set` and retype it as a `Technical Domain`: the field aggregate is a domain, not a set; rows re-rooted under `Technical Domain`.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -169845,6 +170607,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/personal/house/readme.md: consolidate the personal corpus under the Autoregia shelf.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -170608,6 +171377,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -171335,7 +172111,7 @@
   ]
  },
  {
-  "file_path": "technica/color/readme.md",
+  "file_path": "technica/colortecnica/readme.md",
   "logs": [
    {
     "date": "2026-12-04",
@@ -171349,11 +172125,24 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Color shelf to Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
  {
-  "file_path": "technica/color/colorimetry.md",
+  "file_path": "technica/colortecnica/colorimetry.md",
   "logs": [
    {
     "date": "2026-12-04",
@@ -171367,28 +172156,53 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Color shelf to Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/color/color-reproduction.md",
+  "file_path": "technica/colortecnica/color-reproduction.md",
   "logs": [
    {
     "date": "2026-12-04",
     "kind": "create",
     "summary": "Create the color-reproduction note: color models, specification systems, the reproduction pipeline, calibration, profiling, gamut mapping and LUTs.",
     "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Color shelf to Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/color/color-theory.md",
+  "file_path": "technica/colortecnica/color-theory.md",
   "logs": [
    {
     "date": "2026-12-04",
     "kind": "create",
     "summary": "Create the color-theory note: the color wheel, subjective properties, psychology, palettes and palette evaluation, the technique catalogue and color accessibility.",
     "commit": "adc58783f1911c2d55b52ccf178f797b4cc31888"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Color shelf to Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -172217,7 +173031,7 @@
   ]
  },
  {
-  "file_path": "technica/general/biology-lab-tools.md",
+  "file_path": "technica/biotecnica/biology-lab-tools.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -172235,6 +173049,12 @@
     "kind": "move",
     "summary": "Move out of the discipline shelf: a priced equipment inventory is a technical object set, not a discipline profile. Retarget inbound links to technica/general/.",
     "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
    }
   ]
  },
@@ -172436,6 +173256,13 @@
     "summary": "Add the Review of International Political Economy to the economics venues.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -178652,7 +179479,7 @@
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/agrotecnica.md",
+  "file_path": "technica/agrotecnica/agrotecnica.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -178727,11 +179554,43 @@
     "kind": "move",
     "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
     "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the organomineral fertilization input to the agrotecnica input table."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization.",
+    "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
+    "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/crop-productivity.md",
+  "file_path": "technica/agrotecnica/crop-productivity.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -178772,11 +179631,24 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/glyphosate.md",
+  "file_path": "technica/agrotecnica/glyphosate.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -178793,11 +179665,24 @@
     "kind": "move",
     "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
     "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/irrigation.md",
+  "file_path": "technica/agrotecnica/irrigation.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -178810,6 +179695,12 @@
     "kind": "move",
     "summary": "Rename the agro shelf to agrotecnica: the directory and the domain note are renamed, the H1 and self-description updated, and the inbound links retargeted.",
     "commit": "7220a2da57a92b06d952fec105516ec77986ef17"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
@@ -179838,6 +180729,13 @@
     "kind": "move",
     "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -179861,6 +180759,20 @@
     "kind": "move",
     "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -179927,6 +180839,20 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -180069,6 +180995,13 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (plastic/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -180124,6 +181057,13 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (metal/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -180300,6 +181240,13 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (transportation/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -180316,6 +181263,20 @@
     "kind": "move",
     "summary": "Move the technical element into its industry directory (chemical/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the organomineral fertilization note to See also, distinguishing the combined product from a living inoculant.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -180681,6 +181642,13 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -180698,6 +181666,13 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (pharmaceutical/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -180749,6 +181724,13 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -181049,156 +182031,240 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/finantecnica.md",
+  "file_path": "technica/finance/digital-finance/digital-finance.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Finantecnica**, the section master — technology in finance and digital assets. The definition set (asset, money, currency, security, finance, token, digital contract, ledger, consensus mechanism, liquidity, collateral, fungibility, ownership and governance models), the problem space by instrument type (cryptographic money, programmable platforms, stable-value instruments, CBDCs, DeFi, wallets, payment rails, cross-border settlement, NFTs, RegTech, tokenisation), the technology space by method (blockchain, PoW and PoS, smart contracts, multi-signature wallets, token standards, hashing, public-key cryptography, oracles, layer-2 scaling, decentralised storage, compliance tooling) and the 2008–2023 history. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename Finantecnica to Digital Finance as a sub-shelf of Finance Technique.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/bitcoin.md",
+  "file_path": "technica/finance/digital-finance/bitcoin.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Bitcoin**, the largest page of the block: the system as a replicated state machine under proof of work — architecture and Bitcoin Core, the network layer and peer discovery, the consensus steps, the ownership model, the transaction system and confirmation, mining and the wallet system. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/bitcoin-lightning-network.md",
+  "file_path": "technica/finance/digital-finance/bitcoin-lightning-network.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Bitcoin Lightning Network**, the payment-channel layer — how the network works, its key features, advantages, challenges, applications and current status. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/blockchain.md",
+  "file_path": "technica/finance/digital-finance/blockchain.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Blockchain**, the definition stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/cryptocurrency.md",
+  "file_path": "technica/finance/digital-finance/cryptocurrency.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Cryptocurrency**, the performance comparison across networks; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/distributed-ledger.md",
+  "file_path": "technica/finance/digital-finance/distributed-ledger.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Distributed Ledger**, the definition and its references. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/ethereum.md",
+  "file_path": "technica/finance/digital-finance/ethereum.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Ethereum**, the platform stub — the open QA and todo lines and the developer reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/multi-token-blockchain.md",
+  "file_path": "technica/finance/digital-finance/multi-token-blockchain.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Multi-token Blockchain**, value and ownership across several tokens — the value and ownership readings, smart contracts and token standards, ownership transfer, the cross-token view, security and trust, with the worked scenario. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/how-visa-works.md",
+  "file_path": "technica/finance/digital-finance/how-visa-works.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **How Visa Works?**, the card network decomposed — core components, the step-by-step transaction flow (authorisation, clearing, settlement), the technology stack, fees and revenue, security, and the competitor comparison. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/ownership-model.md",
+  "file_path": "technica/finance/digital-finance/ownership-model.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Ownership Model**, the UTXO, account-based and privacy-enhanced models compared by the assets that use them. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/scalability.md",
+  "file_path": "technica/finance/digital-finance/scalability.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Scalability**, the solution space by layer — layer 1 (sharding, block size, consensus optimisation), layer 2 (payment channels, rollups, sidechains, plasma, state channels), on-chain optimisations and hybrid schemes. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/transaction.md",
+  "file_path": "technica/finance/digital-finance/transaction.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Transaction**, the transaction as the unit of value transfer, with the electronic-funds-transfer reading. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/unspent-transaction-output-utxo.md",
+  "file_path": "technica/finance/digital-finance/unspent-transaction-output-utxo.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Unspent Transaction Output (UTXO)**, the stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/decentralised-application-dapp.md",
+  "file_path": "technica/finance/digital-finance/decentralised-application-dapp.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion `Finantecnica` export block: **Decentralised Application (dApp)**, the stub with its reference; left as exported. Filed in the new `technica/finantecnica/` scope; content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, the dead Notion and CSV links removed, tags rebuilt.",
     "commit": "6747645514a51e9ec0a3d4b65595f13ff5d08bb0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181211,6 +182277,13 @@
     "summary": "Add the essay comparing conventional meat agriculture with cellular biomanufacturing: the two production functions, cost structure, scale economics, techno-economic and life-cycle evidence, the classification problem, and what would have to be true for cultivated meat to reach commodity cost.",
     "commit": "5f949d427b26b54faec9f74b1754f4bf4556ac94",
     "before": "104458ba31088aa9e4870b629236124888fd1226"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -181273,7 +182346,7 @@
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/agroecosystem.md",
+  "file_path": "technica/agrotecnica/agroecosystem.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -181298,6 +182371,19 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -181389,6 +182475,20 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -181714,7 +182814,7 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/dam-system.md",
+  "file_path": "technica/construction/dam-system.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -181728,28 +182828,46 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/house-system.md",
+  "file_path": "technica/construction/house-system.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/interior-environment.md",
+  "file_path": "technica/construction/interior-environment.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
    }
   ]
  },
@@ -182131,13 +183249,19 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/quantitative-finance.md",
+  "file_path": "technica/finance/quantitative-finance/quantitative-finance.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182153,24 +183277,36 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/price.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/price.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Price.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-price.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-price.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Stock Price.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182186,24 +183322,36 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/bond-market.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/bond-market.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Bond Market.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/stock-market.md",
+  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-market.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Stock Market.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182219,90 +183367,166 @@
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/computational-financial-agent.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/computational-financial-agent.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: Computational Financial Agent (CFA).",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-design.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-design.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Design.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-evolution.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-evolution.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Evolution.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-validation.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-validation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Validation.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/finantecnica/quantitative-finance/conceptual-model/cfa-implementation.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/cfa-implementation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "feat",
     "summary": "Imported from the Notion conceptual model: CFA Implementation.",
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/soil-health.md",
+  "file_path": "technica/agrotecnica/soil-health.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the soil-health note: the physical, chemical and biological indicators, the assessment problem, the management practices, and the critique of the metaphor.",
     "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note.",
+    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
+    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+   },
+   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "summary": "Retarget discipline links after the discipline-shelf reorganization.",
+    "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
+    "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/crop-rotation.md",
+  "file_path": "technica/agrotecnica/crop-rotation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the crop-rotation note: the sequence as a general technique, the effects it is chosen for, the design rules and the economics of the break crop.",
     "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/functional-vegetation.md",
+  "file_path": "technica/agrotecnica/functional-vegetation.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the functional-vegetation note: the service-crop and service-plant definitions, the function typology, the design decisions, and the Kilwinger et al. (2025) definitional critique.",
     "commit": "fe50a43b152bb5a811577866a4693dcf9a04cc11"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -182351,13 +183575,26 @@
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/pasture.md",
+  "file_path": "technica/agrotecnica/pasture.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "docs",
     "summary": "Add the pasture note: the grazed grassland as a production system, sown versus native pasture, the sward, stocking rate and grazing methods, the yield trade-offs and the degradation mechanism.",
     "commit": "701d0fc15e3e8ade59f2e5fcaa83f5e84097ccde"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -182384,7 +183621,7 @@
   ]
  },
  {
-  "file_path": "technica/general/agrotecnica/organomineral-fertilization.md",
+  "file_path": "technica/agrotecnica/organomineral-fertilization.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -182396,73 +183633,19 @@
     "kind": "docs",
     "summary": "Link ITAGRA.CT and its GO BIOCHAR4SOIL project as a current biochar field-validation case.",
     "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd"
-   }
-  ]
- },
- {
-  "file_path": "technica/general/agrotecnica/agrotecnica.md",
-  "logs": [
-   {
-    "date": "2026-12-03",
-    "kind": "docs",
-    "summary": "Add the organomineral fertilization input to the agrotecnica input table."
    },
    {
-    "date": "2026-12-03",
-    "kind": "docs",
-    "summary": "Add ITAGRA.CT to the research-organisations table and name the private technology-centre model.",
-    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
-    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
    },
    {
-    "date": "2026-12-05",
-    "kind": "docs",
-    "summary": "Retarget discipline links after the discipline-shelf reorganization.",
-    "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
-    "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
-   }
-  ]
- },
- {
-  "file_path": "technica/production/industry/chemical/fertilizer.md",
-  "logs": [
-   {
-    "date": "2026-12-03",
-    "kind": "docs",
-    "summary": "Link the organic input row to the organomineral fertilization practice note.",
-    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
-    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
-   }
-  ]
- },
- {
-  "file_path": "technica/general/agrotecnica/soil-health.md",
-  "logs": [
-   {
-    "date": "2026-12-03",
-    "kind": "docs",
-    "summary": "Link the organic-amendments bullet to the organomineral fertilization practice note.",
-    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
-    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
-   },
-   {
-    "date": "2026-12-05",
-    "kind": "docs",
-    "summary": "Retarget discipline links after the discipline-shelf reorganization.",
-    "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
-    "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
-   }
-  ]
- },
- {
-  "file_path": "technica/production/industry/chemical/biofertiliser.md",
-  "logs": [
-   {
-    "date": "2026-12-03",
-    "kind": "docs",
-    "summary": "Add the organomineral fertilization note to See also, distinguishing the combined product from a living inoculant.",
-    "commit": "0dd9d31fe18d07acfa38714795ff6c13754fd4bd",
-    "before": "6304d916e7ab62d846078b611220f4ccaefa421a"
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -182481,6 +183664,13 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -182678,6 +183868,13 @@
     "kind": "feat",
     "summary": "Add the Balinese People note: customary villages, subaks, water temples and irrigation coordination.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -182689,6 +183886,13 @@
     "kind": "feat",
     "summary": "Add the Ifugao People note: bilateral kindreds, terrace households, labour cooperation and customary law.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -183025,6 +184229,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/chemical-engineering.md to miscellanea/discipline/chemical/chemical-engineering.md into the chemical shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -183091,6 +184302,20 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/agricultural-science.md to miscellanea/discipline/engineering/agricultural-science.md into the engineering shelf as part of the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
+    "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
    }
   ]
  },
@@ -183157,6 +184382,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/geotechnical-engineering.md to miscellanea/discipline/engineering/geotechnical-engineering.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -183168,6 +184400,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/hydraulics.md to miscellanea/discipline/engineering/hydraulics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -183190,6 +184429,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/structural-mechanics.md to miscellanea/discipline/engineering/structural-mechanics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
    }
   ]
  },
@@ -183399,6 +184645,13 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/nanomedicine.md to miscellanea/discipline/life/nanomedicine.md into the life shelf as part of the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
+    "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
    }
   ]
  },
@@ -183903,24 +185156,50 @@
   ]
  },
  {
-  "file_path": "technica/general/biotecnica/synthetic-biology/synthetic-biology.md",
+  "file_path": "technica/biotecnica/synthetic-biology/synthetic-biology.md",
   "logs": [
    {
     "date": "2026-12-06",
     "kind": "feat",
     "summary": "Add the Synthetic Biology Technical Domain note: design-build-test-learn, parts and circuits, chassis and genome engineering, synthetic cells, metrology, biosafety and governance.",
     "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
  {
-  "file_path": "technica/general/biotecnica/synthetic-biology/synthetic-cell.md",
+  "file_path": "technica/biotecnica/synthetic-biology/synthetic-cell.md",
   "logs": [
    {
     "date": "2026-12-06",
     "kind": "feat",
     "summary": "Add the Synthetic Cell note: top-down, bottom-up and semi-synthetic routes, minimal genomes, protocells, containment and open questions.",
     "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
    }
   ]
  },
@@ -183984,7 +185263,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/financial-discounting.md",
+  "file_path": "technica/finance/investment/financial-discounting.md",
   "logs": [
    {
     "date": "2026-12-07",
@@ -183996,28 +185275,46 @@
     "kind": "docs",
     "summary": "Add the explicit type-ambiguity answer and link the discount rate and discount factor to their dedicated parameter notes.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/discount-rate.md",
+  "file_path": "technica/finance/investment/discount-rate.md",
   "logs": [
    {
     "date": "2026-12-07",
     "kind": "feat",
     "summary": "Add the canonical Discount Rate note: the five-question formulation, the parameter, its components, rate families, constraints, common errors and evaluation.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/discount-factor.md",
+  "file_path": "technica/finance/investment/discount-factor.md",
   "logs": [
    {
     "date": "2026-12-07",
     "kind": "feat",
     "summary": "Add the canonical Discount Factor note: the five-question formulation, the derived multiplier, its properties, conventions, constraints, errors and evaluation.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184029,6 +185326,13 @@
     "kind": "feat",
     "summary": "Add the Marginal Efficiency of Capital note: Keynes’s expected-return criterion, the MEC schedule, its relation to the interest rate, IRR, MPK and modern investment theory.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -184225,7 +185529,7 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/barbell-strategy.md",
+  "file_path": "technica/finance/investment/barbell-strategy.md",
   "logs": [
    {
     "date": "2026-12-07",
@@ -184239,6 +185543,11 @@
     "summary": "Correct the convexity sentence: the barbell gains more when rates fall and loses less when rates rise, not the reverse.",
     "commit": "283db02d072584907b14d3c3ac003792bf337937",
     "before": "350128e28a1e2cb7a17c36050dcb77a36dbf1d71"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved discounting, averaging and fixed-income notes."
    }
   ]
  },
@@ -184265,13 +185574,628 @@
   ]
  },
  {
-  "file_path": "technica/negotenica/toolkit/investment/momentum-investing.md",
+  "file_path": "technica/finance/investment/momentum-investing.md",
   "logs": [
    {
     "date": "2026-12-07",
     "kind": "feat",
     "summary": "Add the momentum-investing note: cross-sectional and time-series momentum, construction and parameters, evidence, explanations, crash risk, moving-average implementations and evaluation.",
     "commit": "a69d8098ef46c70a1c8164896edd572b352eaae9"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved investment, averaging and quantitative-finance notes."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/risk/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica.",
+    "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and state the boundary against the insurance and industry readings.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/valuation/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-20",
+    "kind": "move",
+    "summary": "Flatten the firm toolkit into the business root.",
+    "commit": "2f08f3fafeb07ec4302a6125d65b2f7a4973b0a0"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "move",
+    "summary": "Rename the business shelf to negotenica.",
+    "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf and link the models it applies.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/house/readme.md",
+  "logs": [
+   {
+    "date": "2026-10-24",
+    "kind": "refactor",
+    "summary": "Move to technica/general/.",
+    "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/materiotecnia/polymer.md",
+  "logs": [
+   {
+    "date": "2026-11-18",
+    "kind": "edit",
+    "summary": "Adds the Related pointer to the thermoplastic class note."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Materiotecnia shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/urbantecnica/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-20",
+    "kind": "feat",
+    "summary": "Add the Urbanism technical shelf master and link the nine moved objects.",
+    "commit": "8736e75e5e1f197bf6292c0527c652cf9aa4aae6"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "refactor",
+    "summary": "Retarget links to the koinomia -> collective shelf rename.",
+    "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
+    "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/genome-wide-phylogenetics.md",
+  "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from the nature corpus; Genome Wide Phylogenetics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: an inference method is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/metabolomics.md",
+  "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from the nature corpus; Metabolomics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/transcriptomics-proteomics.md",
+  "logs": [
+   {
+    "date": "2026-11-19",
+    "kind": "move",
+    "summary": "Move from the nature corpus; Transcriptomics Proteomics is a discipline, not a natural element. Retag as a discipline note and replace the imported natural template.",
+    "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move out of the discipline shelf: a method set is a technique, not a discipline profile. Retarget inbound links to technica/general/.",
+    "commit": "25334bdb63cb3ed47eef43c1302f45c50415edaf"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/agrotecnica/readme.md",
+  "logs": [
+   {
+    "date": "2026-11-18",
+    "kind": "feat",
+    "summary": "New domain entry note: agro as the technical set that turns land, water, nutrients, organisms and labour into a harvested biological yield. States the boundaries against agricultural science (the discipline), agriculture (the industry sector), the agricultural product space (the goods) and the individual practices; answers the decomposition question with a routing table to cultivation, plant health, plant genetic improvement, animal husbandry and health, livestock breeding, fertilizer, glyphosate, crop productivity, the sector, the goods and the discipline; adds the reading order, the input table and the conceptuum evaluation of a hub that routes instead of duplicating."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "remove",
+    "summary": "Moved to technica/general/agrotecnica/agrotecnica.md; the readme path no longer exists."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "remove",
+    "summary": "Moved to technica/general/agro/agro.md; the readme path no longer exists."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/fisicatecnica/electromagnetic/ammeter.md",
+  "logs": [
+   {
+    "date": "2026-11-18",
+    "kind": "feat",
+    "summary": "New instrument note: the ammeter as the electrical case of measurement disturbance - the moving-coil movement and the shunt, series insertion against the voltmeter's parallel connection, burden voltage and loading error as the electrical form of the disturbance problem, the clamp meter as the non-invasive escape (field instead of insertion), and the multimeter as the same movement with switched series resistance. Linked from the Organon entry."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Fisicatecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/fisicatecnica/electromagnetic/telescope.md",
+  "logs": [
+   {
+    "date": "2026-11-18",
+    "kind": "edit",
+    "summary": "Now links the Observation Technology and Method Catalog."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "edit",
+    "summary": "Link now points at the Organon atlas (organon.json rendered by organon.html) after the old data-collection.md was replaced."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "edit",
+    "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Fisicatecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/construction-technology.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "move",
+    "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
+    "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/quantitative-finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-03",
+    "kind": "docs",
+    "summary": "Add the quantitative-finance shelf index: the main working note and the conceptual-model set.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move to the finance technique shelf; update the CFA and fixed-income links and drop the duplicate bond note.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/synthetic-biology/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "feat",
+    "summary": "Add the synthetic-biology sub-shelf master.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-06",
+    "kind": "docs",
+    "summary": "Link the biotecnica notes and the new synthetic-biology sub-shelf.",
+    "commit": "4bc4bbca5e06f96fcf51aafae2b5d98919cfab59",
+    "before": "48d56e86c3f9f87668701f5a70e513da9d858815"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
+    "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rebuild the Biotecnica shelf index around the moved notes.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/finance.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance Technique master: the technique space of the finance industry, the sub-shelf map, and the boundary against the industry, firm and social readings.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance Technique catalog over the moved finance sub-shelves.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital-finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Digital Finance catalog over the moved fintech notes.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/finance-tecnoscience.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/agrotecnica/animal-health-technical-set.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/agrotecnica/livestock-breeding-and-genetics.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
+    "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/house.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/masonry.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/hvac-system.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/interior.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/ffe.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/construction.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge into technica/construction/construction-technology.md and remove the duplicate note; the core areas, technical-object taxonomy, process and trends are kept there.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Construction master: the shelf scope, building kinds, practice and systems, boundaries and reading order.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Building note: the edifice as a technical object, the building-kind taxonomy, construction systems and the life cycle.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/agricultural-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Agricultural Building note: the farm edifice families and their ventilation, biosecurity, span, moisture and effluent constraints.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/industrial-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Industrial Building note: production halls, process plants, warehouses, data centres and their design drivers.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/commercial-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Commercial Building note: offices, retail, hospitality and mixed use, with their fit-out and envelope drivers.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/institutional-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Institutional Building note: education, health, government, culture, worship and research buildings.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/transport-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Transport Building note: stations, terminals, hangars, logistics hubs and parking structures.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/civil-works.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Civil Works note: dams, bridges, tunnels, roads, retaining and marine works as construction without a habitable interior.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/urbanism/urbanismo.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf.",
+    "commit": "a0821e7d04893134ff8cee1fa1909452237af7dc",
+    "before": "f5d0606eeabc315f86c51ba8b8135c1bd92c787c"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/medtech.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Biotecnica shelf and give the stub a scope, sub-fields and cross-links.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/bioeconomy.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move the Biotech Production Ecosystem note into the Biotecnica shelf as the Bioeconomy sector reading, distinct from the industry note and its canonical decomposition.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/biotecnica/biosensing.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge the empty biosensing stub into biosensor.md and remove the file.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
+   }
+  ]
+ },
+ {
+  "file_path": "nature/life/organism/living-system.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
+    "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
+    "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/snap.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the snap note: Canonical package format, snapd, confinement and interfaces, channels and the host-dependency repair question in the QA.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4"
    }
   ]
  }
