@@ -132,7 +132,7 @@ The correct comparison is not "momentum versus doing nothing" in a backtest. It 
 ## In the corpus
 
 - [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this strategy belongs to.
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md) — the statistical and modelling reading of momentum as a market regularity.
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the statistical and modelling reading of momentum as a market regularity.
 - [Moving Average](/view.html?p=notes/epistemica/observational/filter/moving-average.md) — the filter behind moving-average trend signals.
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — a contribution technique, not a return signal.
 - [Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) — a different allocation rule built around tail risk.

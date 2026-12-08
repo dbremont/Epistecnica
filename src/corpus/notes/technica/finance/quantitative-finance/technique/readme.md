@@ -86,7 +86,7 @@ The space is the set of available techniques and the mapping from a market probl
 
 ## Quantitative Methods
 
-> The methods below are technique families, not a separate domain. They are the vocabulary with which the [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md) problem space is solved.
+> The methods below are technique families, not a separate domain. They are the vocabulary with which the [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) problem space is solved.
 
 ### Methodological Families
 
@@ -378,6 +378,6 @@ The choice of filter follows the objective:
 ## References
 
 - [Factor Model](/view.html?p=notes/technica/finance/quantitative-finance/technique/factor-model.md)
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md)
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md)
 - [Financial Market](/view.html?p=notes/technica/finance/quantitative-finance/financial-market.md)
 - [Bibliography](/view.html?p=notes/technica/finance/quantitative-finance/readme.md#sec-bibliography)

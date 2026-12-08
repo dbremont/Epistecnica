@@ -110,6 +110,6 @@ Factor failures are not random; they follow regimes of macro, valuation and vola
 ## References
 
 - [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md)
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md)
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md)
 - [Bibliography](/view.html?p=notes/technica/finance/quantitative-finance/readme.md#sec-bibliography)
 - [Fama–French factor models](https://www.sciencedirect.com/science/article/pii/0304405X93900235)

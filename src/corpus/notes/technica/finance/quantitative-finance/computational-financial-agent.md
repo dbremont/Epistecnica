@@ -320,6 +320,6 @@ Market conditions shift and invalidate the investment pattern.
 ## References
 
 - https://en.wikipedia.org/wiki/Provenance
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md)
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md)
 - [Financial Market](/view.html?p=notes/technica/finance/quantitative-finance/financial-market.md)
 - [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md)

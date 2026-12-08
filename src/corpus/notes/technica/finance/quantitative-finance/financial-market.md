@@ -196,6 +196,6 @@ Observed Reality
 - [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) — the social-instance reading.
 - [Stock Market](/view.html?p=notes/technica/finance/quantitative-finance/stock-market.md) — the equity market.
 - [Bond Market](/view.html?p=notes/technica/finance/quantitative-finance/bond-market.md) — the fixed-income market.
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md) — the core domain note.
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the core domain note.
 - [Technique](/view.html?p=notes/technica/finance/quantitative-finance/technique/readme.md) — the technique catalogue.
 - [Form 13F](https://en.wikipedia.org/wiki/Form_13F) — the filing behind the actor snapshot.

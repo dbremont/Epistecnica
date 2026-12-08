@@ -183278,37 +183278,6 @@
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/quantitative-finance.md",
-  "logs": [
-   {
-    "date": "2026-12-03",
-    "kind": "feat",
-    "summary": "Import the Quantitative Finance working note from the Notion export: what a price encodes, valuation and the empirical tests of the discounting definition, market and actor models, spectral methods, and the computational-financial-agent design questions.",
-    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split.",
-    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "docs",
-    "summary": "Retarget the CFA links to the consolidated note and its design, evolution, validation and implementation sections.",
-    "commit": "b99c33272f6ed971a0e1b89fea0349e900c67d25",
-    "before": "a97847f8f260de89c82abbb6198dde8303f6859f"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "refactor",
-    "summary": "Split the market ontology, technique catalogue, agent material, research agenda and bibliography into dedicated notes; keep the core formulation, environment, problem-space meta-structure, finance-area table, QA and child-note index.",
-    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
-    "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
-   }
-  ]
- },
- {
   "file_path": "technica/finantecnica/quantitative-finance/readme.md",
   "logs": [
    {
@@ -183484,6 +183453,11 @@
     "summary": "Absorb the agent principles, overview, system layers, world model, evaluation and pitfalls from quantitative-finance.md; fill the empty Validation and Implementation sections.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
     "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  },
@@ -185334,6 +185308,11 @@
     "kind": "refactor",
     "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  },
@@ -185624,6 +185603,11 @@
     "kind": "move",
     "summary": "Move with the investment shelf to technica/finance/investment and retarget its links to the moved investment, averaging and quantitative-finance notes.",
     "commit": "b2b5bd29c72560f6019d67c30a30354bf6a878e8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  },
@@ -185916,6 +185900,11 @@
     "summary": "Rewrite the shelf overview around the split notes and move the Forrest paper table, book list and reference list into the readme bibliography.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
     "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge the core quantitative-finance note into the shelf master: carry the formulation, environment, problem-space meta-structure, finance areas and QA, unify the child catalog, and keep the bibliography."
    }
   ]
  },
@@ -186266,6 +186255,11 @@
     "kind": "feat",
     "summary": "Create the financial-market ontology note from the market-space, investment-mechanism, 13F actor, process, cycle, phenomenon and documented-regularity material split out of quantitative-finance.md; cross-link the social Financial Market instance note.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  },
@@ -186288,6 +186282,11 @@
     "kind": "feat",
     "summary": "Create the technique catalogue; carry the technique-space terminology and classes plus the quantitative-method families split out of quantitative-finance.md, and keep the methods as technique sections rather than a separate note.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  },
@@ -186299,6 +186298,11 @@
     "kind": "feat",
     "summary": "Create the factor-model note; carry the factor-model family table, the period/event evidence table and the factor-model failure analysis split out of quantitative-finance.md.",
     "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Quantitative Finance link to the merged shelf master after the core note was folded into readme.md."
    }
   ]
  }

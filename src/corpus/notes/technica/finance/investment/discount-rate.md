@@ -215,7 +215,7 @@ The concept under evaluation is **Discount Rate**, defined above as *the per-per
 - [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation the rate feeds
 - [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the rate produces
 - [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this parameter belongs to
-- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/quantitative-finance.md) — the wider finance reading
+- [Quantitative Finance](/view.html?p=notes/technica/finance/quantitative-finance/readme.md) — the wider finance reading
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/quantitative-finance/fixed-income-modelling.md) — spot, forward and yield-curve rates
 - Brealey, R. A., Myers, S. C., & Allen, F. (2020). *Principles of corporate finance* (13th ed.). McGraw-Hill.
 - Damodaran, A. (2012). *Investment valuation* (3rd ed.). Wiley.
