@@ -158631,7 +158631,7 @@
   ]
  },
  {
-  "file_path": "technica/robotics/computer-numerical-control-cnc.md",
+  "file_path": "technica/robotecnica/computer-numerical-control-cnc.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158650,11 +158650,16 @@
     "kind": "move",
     "summary": "Move from technica/robotics/automatum-conceptual-model/computer-numerical-control-cnc.md: the automatum-conceptual-model wrapper is dissolved — technica/robotics already names the subject, so the note sits beside that dir entry page and the extra level, which repeated the same word, is gone.",
     "commit": "b0ae10bcec8e65d6fad5b38633892fc3fa86e2c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica."
    }
   ]
  },
  {
-  "file_path": "technica/robotics/robotic-system.md",
+  "file_path": "technica/robotecnica/robotic-system.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158688,11 +158693,16 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica."
    }
   ]
  },
  {
-  "file_path": "technica/robotics/topic.md",
+  "file_path": "technica/robotecnica/topic.md",
   "logs": [
    {
     "date": "2026-10-23",
@@ -158711,6 +158721,11 @@
     "kind": "move",
     "summary": "Move from technica/robotics/automatum-conceptual-model/topic.md: the automatum-conceptual-model wrapper is dissolved — technica/robotics already names the subject, so the note sits beside that dir entry page and the extra level, which repeated the same word, is gone.",
     "commit": "b0ae10bcec8e65d6fad5b38633892fc3fa86e2c0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Rename the robotics shelf to robotecnica."
    }
   ]
  },
