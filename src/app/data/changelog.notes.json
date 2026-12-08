@@ -152074,7 +152074,9 @@
    {
     "date": "2026-12-08",
     "kind": "edit",
-    "summary": "Reference the snap note in the package-manager cluster."
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -152425,7 +152427,9 @@
    {
     "date": "2026-12-08",
     "kind": "edit",
-    "summary": "Reference the snap note in the package-manager cluster."
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -152707,7 +152711,9 @@
    {
     "date": "2026-12-08",
     "kind": "edit",
-    "summary": "Reference the snap note in the package-manager cluster."
+    "summary": "Reference the snap note in the package-manager cluster.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4",
+    "before": "5d582dd0a1cfa8330e55ece4c8c53221db18d9a5"
    }
   ]
  },
@@ -185618,7 +185624,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the snap note: Canonical package format, snapd, confinement and interfaces, channels and the host-dependency repair question in the QA."
+    "summary": "Add the snap note: Canonical package format, snapd, confinement and interfaces, channels and the host-dependency repair question in the QA.",
+    "commit": "f9ecdd2669405516257693acdbda1900c21c2ed4"
    }
   ]
  }
