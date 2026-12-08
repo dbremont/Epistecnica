@@ -108783,7 +108783,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -108935,7 +108937,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -109176,7 +109180,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -109534,7 +109540,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -109676,7 +109684,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -158790,7 +158800,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -182107,7 +182119,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -185676,7 +185690,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -185704,7 +185720,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -185962,7 +185980,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -186027,7 +186047,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Merge the Finance Technique scope note into the shelf readme: carry the scope, boundary, shelf list and merged references, and make the readme the single shelf master."
+    "summary": "Merge the Finance Technique scope note into the shelf readme: carry the scope, boundary, shelf list and merged references, and make the readme the single shelf master.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -186043,7 +186065,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
@@ -186059,7 +186083,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it."
+    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
+    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
+    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
    }
   ]
  },
