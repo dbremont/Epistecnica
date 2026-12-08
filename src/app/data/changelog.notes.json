@@ -108944,7 +108944,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -109192,7 +109194,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -109701,7 +109705,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -158620,7 +158626,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -158827,7 +158835,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185371,7 +185381,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185400,7 +185412,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185422,7 +185436,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185661,7 +185677,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185712,7 +185730,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -185777,7 +185797,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -186109,7 +186131,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Add the Activities section mapping activities to techniques and directories, and link the Modelling master note."
+    "summary": "Add the Activities section mapping activities to techniques and directories, and link the Modelling master note.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -186150,7 +186174,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed."
+    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258",
+    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
    }
   ]
  },
@@ -186471,7 +186497,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes."
+    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186481,7 +186508,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186491,7 +186519,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186501,7 +186530,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186511,7 +186541,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes."
+    "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186521,7 +186552,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186531,7 +186563,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186541,7 +186574,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186551,7 +186585,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186561,7 +186596,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  },
@@ -186571,7 +186607,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired."
+    "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
+    "commit": "71447a75b030dd99f627479570d2989cd6124258"
    }
   ]
  }
