@@ -183291,6 +183291,11 @@
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the CFA links to the consolidated note and its design, evolution, validation and implementation sections."
    }
   ]
  },
@@ -183306,7 +183311,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/conceptual-model/price.md",
+  "file_path": "technica/finance/quantitative-finance/price.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -183319,11 +183324,16 @@
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move out of conceptual-model/ to the quantitative-finance shelf root; the conceptual-model grouping is retired."
    }
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-price.md",
+  "file_path": "technica/finance/quantitative-finance/stock-price.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -183336,6 +183346,11 @@
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move out of conceptual-model/ to the quantitative-finance shelf root; the conceptual-model grouping is retired."
    }
   ]
  },
@@ -183351,7 +183366,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/conceptual-model/bond-market.md",
+  "file_path": "technica/finance/quantitative-finance/bond-market.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -183364,11 +183379,16 @@
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move out of conceptual-model/ to the quantitative-finance shelf root; the conceptual-model grouping is retired."
    }
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/conceptual-model/stock-market.md",
+  "file_path": "technica/finance/quantitative-finance/stock-market.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -183381,6 +183401,11 @@
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move out of conceptual-model/ to the quantitative-finance shelf root; the conceptual-model grouping is retired."
    }
   ]
  },
@@ -183396,7 +183421,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/quantitative-finance/computational-financial-agent/computational-financial-agent.md",
+  "file_path": "technica/finance/quantitative-finance/computational-financial-agent.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -183405,10 +183430,39 @@
     "commit": "b190cc3140d60acbc7503414c604866b6889391a"
    },
    {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Design.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Evolution.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Validation.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "feat",
+    "summary": "Imported from the Notion conceptual model: CFA Implementation.",
+    "commit": "b190cc3140d60acbc7503414c604866b6889391a"
+   },
+   {
     "date": "2026-12-08",
     "kind": "refactor",
     "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Consolidate the CFA design, evolution, validation and implementation notes into this single note and remove the computational-financial-agent/ directory."
    }
   ]
  },
@@ -185895,6 +185949,11 @@
     "kind": "refactor",
     "summary": "Move to the finance technique shelf; update the CFA and fixed-income links and drop the duplicate bond note.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Flatten the quantitative-finance shelf: list the conceptual-model notes at the shelf root and replace the CFA subnotes with the consolidated computational-financial-agent note."
    }
   ]
  },

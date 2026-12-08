@@ -922,7 +922,7 @@ We have x options; pick the one to invest?
 > What is the structure of a CFA?
 > 
 
-> See more in [CFA: Design](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-design.md).
+> See more in [CFA: Design](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md#sec-design).
 > 
 
 ### Validation
@@ -930,7 +930,7 @@ We have x options; pick the one to invest?
 > How to validate my CFA? How to make sure that I am not being fool by randomness?
 > 
 
-> See more in [CFA: Validation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-validation.md).
+> See more in [CFA: Validation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md#sec-validation).
 > 
 - Robustness Validation
 - Statistical Reliability
@@ -942,7 +942,7 @@ We have x options; pick the one to invest?
 > How to evaluate the  CFA?
 > 
 
-> See more in [CFA: Implementation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-implementation.md).
+> See more in [CFA: Implementation](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md#sec-implementation).
 > 
 
 ### Evaluation
@@ -990,7 +990,7 @@ We have x options; pick the one to invest?
 > When Should I Deprecated the CFA?
 > 
 
-> See more in [CFA: Evolution](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent/cfa-evolution.md).
+> See more in [CFA: Evolution](/view.html?p=notes/technica/finance/quantitative-finance/computational-financial-agent.md#sec-evolution).
 > 
 
 ### Pitfalls
