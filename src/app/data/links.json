@@ -553,51 +553,15 @@
    "kind": "related"
   },
   {
-   "from": "technica/",
-   "to": "technica/autoregia/",
-   "label": "Autoregia",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/argumentation/",
-   "label": "Argumentation",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/electrotenica/",
-   "label": "Electrotenica",
-   "kind": "related"
-  },
-  {
    "from": "technica/general/fisicatecnica/",
    "to": "technica/electrotenica/",
    "label": "Electrotenica",
    "kind": "related"
   },
   {
-   "from": "technica/",
-   "to": "technica/communication/",
-   "label": "Communication",
-   "kind": "related"
-  },
-  {
    "from": "technica/communication/",
    "to": "technica/negotenica/toolkit/governance/",
    "label": "Governance Shell",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/negotiation/",
-   "label": "Negotiation",
-   "kind": "related"
-  },
-  {
-   "from": "technica/",
-   "to": "technica/color/",
-   "label": "Color",
    "kind": "related"
   },
   {
