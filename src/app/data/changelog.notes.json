@@ -158583,6 +158583,11 @@
     "kind": "refactor",
     "summary": "The goods shelf now also carries the agricultural, semiconductor, software and telecom product spaces moved off the social good shelf.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Mention the product-or-service ranking and the automotive finance and vehicle-services branch in the Product Taxonomy link."
    }
   ]
  },

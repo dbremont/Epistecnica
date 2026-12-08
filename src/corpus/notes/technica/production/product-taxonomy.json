@@ -321,7 +321,900 @@
     "social": "good-string-trimmer"
   },
   {
-    "desc": "Boundary grouping: the generic product, the firm portfolio position, and the adjacent production process — closes the 17-node population.",
+    "desc": "The automotive finance, servicing, recovery, remarketing, auction and supporting-services chain.",
+    "id": "cat-auto-services",
+    "label": "Automotive Finance & Vehicle Services",
+    "level": "category",
+    "parent": null
+  },
+  {
+    "desc": "Financing the acquisition and use of vehicles, from retail and dealer inventory to fleets and subprime borrowers.",
+    "id": "sub-auto-financing",
+    "label": "Automotive Financing",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Financing new and used vehicle purchases for retail buyers.",
+    "id": "cls-retail-auto-finance",
+    "label": "Retail Auto Finance",
+    "level": "class",
+    "parent": "sub-auto-financing"
+  },
+  {
+    "customers": [
+      "Consumers",
+      "dealerships"
+    ],
+    "desc": "Financing the purchase of new and used vehicles.",
+    "id": "svc-001",
+    "label": "Vehicle Purchase Financing",
+    "level": "service",
+    "num": 1,
+    "parent": "cls-retail-auto-finance",
+    "segment": "Retail Auto Finance"
+  },
+  {
+    "customers": [
+      "Consumers"
+    ],
+    "desc": "Provision of secured loans for vehicle acquisition.",
+    "id": "svc-002",
+    "label": "Auto Loans",
+    "level": "service",
+    "num": 2,
+    "parent": "cls-retail-auto-finance",
+    "segment": "Retail Auto Finance"
+  },
+  {
+    "customers": [
+      "Consumers",
+      "businesses"
+    ],
+    "desc": "Financing vehicle use through leasing agreements.",
+    "id": "svc-003",
+    "label": "Vehicle Leasing",
+    "level": "service",
+    "num": 3,
+    "parent": "cls-retail-auto-finance",
+    "segment": "Retail Auto Finance"
+  },
+  {
+    "desc": "Financing dealership inventory and wholesale vehicle stocking.",
+    "id": "cls-dealer-finance",
+    "label": "Dealer Finance",
+    "level": "class",
+    "parent": "sub-auto-financing"
+  },
+  {
+    "customers": [
+      "Vehicle dealerships"
+    ],
+    "desc": "Financing dealership inventory.",
+    "id": "svc-004",
+    "label": "Dealer Floorplan Financing",
+    "level": "service",
+    "num": 4,
+    "parent": "cls-dealer-finance",
+    "segment": "Dealer Finance"
+  },
+  {
+    "desc": "Financing and leasing vehicles for business fleets and commercial operators.",
+    "id": "cls-commercial-auto-finance",
+    "label": "Commercial Auto Finance",
+    "level": "class",
+    "parent": "sub-auto-financing"
+  },
+  {
+    "customers": [
+      "Businesses",
+      "fleet operators"
+    ],
+    "desc": "Financing commercial vehicle fleets.",
+    "id": "svc-005",
+    "label": "Fleet Financing",
+    "level": "service",
+    "num": 5,
+    "parent": "cls-commercial-auto-finance",
+    "segment": "Commercial Auto Finance"
+  },
+  {
+    "customers": [
+      "Businesses"
+    ],
+    "desc": "Leasing trucks, buses, and other commercial vehicles.",
+    "id": "svc-006",
+    "label": "Commercial Vehicle Leasing",
+    "level": "service",
+    "num": 6,
+    "parent": "cls-commercial-auto-finance",
+    "segment": "Commercial Auto Finance"
+  },
+  {
+    "desc": "Lending to borrowers with limited or impaired credit histories.",
+    "id": "cls-subprime-auto-finance",
+    "label": "Subprime Auto Finance",
+    "level": "class",
+    "parent": "sub-auto-financing"
+  },
+  {
+    "customers": [
+      "Subprime borrowers",
+      "dealerships"
+    ],
+    "desc": "Financing borrowers with limited or impaired credit histories.",
+    "id": "svc-007",
+    "label": "High-Risk Auto Lending",
+    "level": "service",
+    "num": 7,
+    "parent": "cls-subprime-auto-finance",
+    "segment": "Subprime Auto Finance"
+  },
+  {
+    "desc": "Replacing existing vehicle loans with new financing arrangements.",
+    "id": "cls-auto-refinancing",
+    "label": "Refinancing",
+    "level": "class",
+    "parent": "sub-auto-financing"
+  },
+  {
+    "customers": [
+      "Vehicle owners"
+    ],
+    "desc": "Replacing existing vehicle loans with new financing arrangements.",
+    "id": "svc-008",
+    "label": "Auto Loan Refinancing",
+    "level": "service",
+    "num": 8,
+    "parent": "cls-auto-refinancing",
+    "segment": "Refinancing"
+  },
+  {
+    "desc": "Administering loans and leases after origination: payments, accounts, delinquency, collections, credit and portfolio management.",
+    "id": "sub-loan-admin-servicing",
+    "label": "Loan Administration and Servicing",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Administering payments, accounts and contractual obligations after origination.",
+    "id": "cls-loan-servicing",
+    "label": "Loan Servicing",
+    "level": "class",
+    "parent": "sub-loan-admin-servicing"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "borrowers"
+    ],
+    "desc": "Processing periodic loan and lease payments.",
+    "id": "svc-009",
+    "label": "Payment Processing",
+    "level": "service",
+    "num": 9,
+    "parent": "cls-loan-servicing",
+    "segment": "Loan Servicing"
+  },
+  {
+    "customers": [
+      "Financial institutions"
+    ],
+    "desc": "Managing loan accounts, balances, and contractual obligations.",
+    "id": "svc-010",
+    "label": "Account Administration",
+    "level": "service",
+    "num": 10,
+    "parent": "cls-loan-servicing",
+    "segment": "Loan Servicing"
+  },
+  {
+    "customers": [
+      "Lenders"
+    ],
+    "desc": "Identifying and managing overdue accounts.",
+    "id": "svc-011",
+    "label": "Delinquency Management",
+    "level": "service",
+    "num": 11,
+    "parent": "cls-loan-servicing",
+    "segment": "Loan Servicing"
+  },
+  {
+    "desc": "Recovering overdue payments from delinquent borrowers.",
+    "id": "cls-debt-collection",
+    "label": "Debt Collection",
+    "level": "class",
+    "parent": "sub-loan-admin-servicing"
+  },
+  {
+    "customers": [
+      "Banks",
+      "lenders"
+    ],
+    "desc": "Recovering outstanding payments from delinquent borrowers.",
+    "id": "svc-012",
+    "label": "Collection Services",
+    "level": "service",
+    "num": 12,
+    "parent": "cls-debt-collection",
+    "segment": "Debt Collection"
+  },
+  {
+    "desc": "Assessing borrower creditworthiness and default probability.",
+    "id": "cls-credit-management",
+    "label": "Credit Management",
+    "level": "class",
+    "parent": "sub-loan-admin-servicing"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "finance companies"
+    ],
+    "desc": "Evaluating borrower creditworthiness and default probability.",
+    "id": "svc-013",
+    "label": "Credit Risk Assessment",
+    "level": "service",
+    "num": 13,
+    "parent": "cls-credit-management",
+    "segment": "Credit Management"
+  },
+  {
+    "desc": "Monitoring and managing automotive loan portfolios.",
+    "id": "cls-loan-management",
+    "label": "Loan Management",
+    "level": "class",
+    "parent": "sub-loan-admin-servicing"
+  },
+  {
+    "customers": [
+      "Banks",
+      "investors"
+    ],
+    "desc": "Monitoring and managing automotive loan portfolios.",
+    "id": "svc-014",
+    "label": "Portfolio Management",
+    "level": "service",
+    "num": 14,
+    "parent": "cls-loan-management",
+    "segment": "Loan Management"
+  },
+  {
+    "desc": "Recovering vehicles and resolving defaulted collateral, from voluntary surrender to skip tracing, transport and storage.",
+    "id": "sub-vehicle-recovery-repossession",
+    "label": "Vehicle Recovery and Repossession",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Taking possession of vehicles after voluntary surrender or contractual default.",
+    "id": "cls-repossession",
+    "label": "Repossession",
+    "level": "class",
+    "parent": "sub-vehicle-recovery-repossession"
+  },
+  {
+    "customers": [
+      "Lenders"
+    ],
+    "desc": "Processing vehicles voluntarily surrendered by borrowers.",
+    "id": "svc-015",
+    "label": "Voluntary Repossession",
+    "level": "service",
+    "num": 15,
+    "parent": "cls-repossession",
+    "segment": "Repossession"
+  },
+  {
+    "customers": [
+      "Banks",
+      "lenders"
+    ],
+    "desc": "Recovering vehicles following contractual default.",
+    "id": "svc-016",
+    "label": "Involuntary Repossession",
+    "level": "service",
+    "num": 16,
+    "parent": "cls-repossession",
+    "segment": "Repossession"
+  },
+  {
+    "desc": "Locating, transporting, storing and coordinating the recovery of vehicles and borrowers.",
+    "id": "cls-asset-recovery",
+    "label": "Asset Recovery",
+    "level": "class",
+    "parent": "sub-vehicle-recovery-repossession"
+  },
+  {
+    "customers": [
+      "Repossession agencies",
+      "lenders"
+    ],
+    "desc": "Locating vehicles and verifying their whereabouts.",
+    "id": "svc-017",
+    "label": "Vehicle Location Services",
+    "level": "service",
+    "num": 17,
+    "parent": "cls-asset-recovery",
+    "segment": "Asset Recovery"
+  },
+  {
+    "customers": [
+      "Collection agencies",
+      "lenders"
+    ],
+    "desc": "Locating borrowers who cannot be contacted.",
+    "id": "svc-018",
+    "label": "Skip Tracing",
+    "level": "service",
+    "num": 18,
+    "parent": "cls-asset-recovery",
+    "segment": "Asset Recovery"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "recovery agencies"
+    ],
+    "desc": "Transporting recovered vehicles to designated facilities.",
+    "id": "svc-019",
+    "label": "Repossession Transportation",
+    "level": "service",
+    "num": 19,
+    "parent": "cls-asset-recovery",
+    "segment": "Asset Recovery"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "recovery agencies"
+    ],
+    "desc": "Securing and storing repossessed vehicles.",
+    "id": "svc-020",
+    "label": "Vehicle Storage",
+    "level": "service",
+    "num": 20,
+    "parent": "cls-asset-recovery",
+    "segment": "Asset Recovery"
+  },
+  {
+    "customers": [
+      "Financial institutions"
+    ],
+    "desc": "Coordinating recovery assignments, agents, and vehicle disposition.",
+    "id": "svc-021",
+    "label": "Repossession Management",
+    "level": "service",
+    "num": 21,
+    "parent": "cls-asset-recovery",
+    "segment": "Asset Recovery"
+  },
+  {
+    "desc": "Inspecting and reconditioning vehicles for wholesale or retail resale.",
+    "id": "sub-vehicle-inspection-preparation",
+    "label": "Vehicle Inspection and Preparation",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Assessing mechanical condition and documenting vehicle condition.",
+    "id": "cls-vehicle-inspection",
+    "label": "Vehicle Inspection",
+    "level": "class",
+    "parent": "sub-vehicle-inspection-preparation"
+  },
+  {
+    "customers": [
+      "Auctions",
+      "dealerships",
+      "lenders"
+    ],
+    "desc": "Assessing mechanical condition and identifying defects.",
+    "id": "svc-022",
+    "label": "Mechanical Inspection",
+    "level": "service",
+    "num": 22,
+    "parent": "cls-vehicle-inspection",
+    "segment": "Vehicle Inspection"
+  },
+  {
+    "customers": [
+      "Auctions",
+      "buyers",
+      "lenders"
+    ],
+    "desc": "Documenting bodywork, interior, and exterior condition.",
+    "id": "svc-023",
+    "label": "Physical Condition Assessment",
+    "level": "service",
+    "num": 23,
+    "parent": "cls-vehicle-inspection",
+    "segment": "Vehicle Inspection"
+  },
+  {
+    "desc": "Repairing, cleaning and preparing vehicles for wholesale or retail resale.",
+    "id": "cls-vehicle-reconditioning",
+    "label": "Vehicle Reconditioning",
+    "level": "class",
+    "parent": "sub-vehicle-inspection-preparation"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "auction operators"
+    ],
+    "desc": "Repairing mechanical and operational defects.",
+    "id": "svc-024",
+    "label": "Mechanical Repairs",
+    "level": "service",
+    "num": 24,
+    "parent": "cls-vehicle-reconditioning",
+    "segment": "Vehicle Reconditioning"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "fleet operators"
+    ],
+    "desc": "Cleaning, detailing, paint correction, and minor cosmetic repairs.",
+    "id": "svc-025",
+    "label": "Cosmetic Reconditioning",
+    "level": "service",
+    "num": 25,
+    "parent": "cls-vehicle-reconditioning",
+    "segment": "Vehicle Reconditioning"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "auctions"
+    ],
+    "desc": "Preparing vehicles for wholesale or retail resale.",
+    "id": "svc-026",
+    "label": "Vehicle Preparation",
+    "level": "service",
+    "num": 26,
+    "parent": "cls-vehicle-reconditioning",
+    "segment": "Vehicle Reconditioning"
+  },
+  {
+    "desc": "Marketing and selling vehicles back into the wholesale and retail market.",
+    "id": "sub-automotive-remarketing",
+    "label": "Automotive Remarketing",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Marketing and selling repossessed, lease-end, fleet, rental and trade-in vehicles.",
+    "id": "cls-vehicle-remarketing",
+    "label": "Vehicle Remarketing",
+    "level": "class",
+    "parent": "sub-automotive-remarketing"
+  },
+  {
+    "customers": [
+      "Banks",
+      "finance companies"
+    ],
+    "desc": "Marketing and selling repossessed vehicles on behalf of lenders.",
+    "id": "svc-027",
+    "label": "Repossession Vehicle Remarketing",
+    "level": "service",
+    "num": 27,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "customers": [
+      "Leasing companies"
+    ],
+    "desc": "Reselling vehicles returned at the end of leasing agreements.",
+    "id": "svc-028",
+    "label": "Lease-End Remarketing",
+    "level": "service",
+    "num": 28,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "customers": [
+      "Corporations",
+      "fleet operators"
+    ],
+    "desc": "Reselling vehicles withdrawn from commercial fleets.",
+    "id": "svc-029",
+    "label": "Fleet Remarketing",
+    "level": "service",
+    "num": 29,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "customers": [
+      "Rental companies"
+    ],
+    "desc": "Reselling vehicles retired from rental fleets.",
+    "id": "svc-030",
+    "label": "Rental Vehicle Remarketing",
+    "level": "service",
+    "num": 30,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "customers": [
+      "Dealerships"
+    ],
+    "desc": "Reselling vehicles acquired through dealership trade-ins.",
+    "id": "svc-031",
+    "label": "Trade-In Remarketing",
+    "level": "service",
+    "num": 31,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "wholesalers"
+    ],
+    "desc": "Buying and selling vehicles between professional market participants.",
+    "id": "svc-032",
+    "label": "Wholesale Vehicle Trading",
+    "level": "service",
+    "num": 32,
+    "parent": "cls-vehicle-remarketing",
+    "segment": "Vehicle Remarketing"
+  },
+  {
+    "desc": "Auction, distribution, export and logistics services that move vehicles between market participants.",
+    "id": "sub-vehicle-auctions-distribution",
+    "label": "Vehicle Auctions and Distribution",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Organizing physical and digital wholesale vehicle auctions and their administration.",
+    "id": "cls-automotive-auctions",
+    "label": "Automotive Auctions",
+    "level": "class",
+    "parent": "sub-vehicle-auctions-distribution"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "wholesalers"
+    ],
+    "desc": "Organizing in-person wholesale vehicle auctions.",
+    "id": "svc-033",
+    "label": "Physical Vehicle Auctions",
+    "level": "service",
+    "num": 33,
+    "parent": "cls-automotive-auctions",
+    "segment": "Automotive Auctions"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "exporters",
+      "wholesalers"
+    ],
+    "desc": "Providing digital platforms for vehicle bidding and sales.",
+    "id": "svc-034",
+    "label": "Online Vehicle Auctions",
+    "level": "service",
+    "num": 34,
+    "parent": "cls-automotive-auctions",
+    "segment": "Automotive Auctions"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "dealers"
+    ],
+    "desc": "Managing vehicle consignments, bidding, payments, and transfers.",
+    "id": "svc-035",
+    "label": "Auction Management",
+    "level": "service",
+    "num": 35,
+    "parent": "cls-automotive-auctions",
+    "segment": "Automotive Auctions"
+  },
+  {
+    "desc": "Facilitating wholesale vehicle transactions between dealers.",
+    "id": "cls-vehicle-distribution",
+    "label": "Vehicle Distribution",
+    "level": "class",
+    "parent": "sub-vehicle-auctions-distribution"
+  },
+  {
+    "customers": [
+      "Dealers"
+    ],
+    "desc": "Facilitating wholesale transactions between dealerships.",
+    "id": "svc-036",
+    "label": "Dealer-to-Dealer Trading",
+    "level": "service",
+    "num": 36,
+    "parent": "cls-vehicle-distribution",
+    "segment": "Vehicle Distribution"
+  },
+  {
+    "desc": "Selling and exporting vehicles to international markets.",
+    "id": "cls-vehicle-export",
+    "label": "Vehicle Export",
+    "level": "class",
+    "parent": "sub-vehicle-auctions-distribution"
+  },
+  {
+    "customers": [
+      "Exporters",
+      "international dealers"
+    ],
+    "desc": "Selling and exporting vehicles to international markets.",
+    "id": "svc-037",
+    "label": "Wholesale Vehicle Export",
+    "level": "service",
+    "num": 37,
+    "parent": "cls-vehicle-export",
+    "segment": "Vehicle Export"
+  },
+  {
+    "desc": "Moving vehicles between lenders, storage facilities, auctions and buyers.",
+    "id": "cls-vehicle-logistics",
+    "label": "Vehicle Logistics",
+    "level": "class",
+    "parent": "sub-vehicle-auctions-distribution"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "auctions",
+      "lenders"
+    ],
+    "desc": "Moving vehicles between lenders, storage facilities, auctions, and buyers.",
+    "id": "svc-038",
+    "label": "Vehicle Transportation",
+    "level": "service",
+    "num": 38,
+    "parent": "cls-vehicle-logistics",
+    "segment": "Vehicle Logistics"
+  },
+  {
+    "desc": "Valuing vehicles and managing automotive collateral, portfolios, deficiency balances and GAP claims.",
+    "id": "sub-valuation-financial-asset-management",
+    "label": "Valuation and Financial Asset Management",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Estimating wholesale vehicle values and forecasting residual values.",
+    "id": "cls-vehicle-valuation",
+    "label": "Vehicle Valuation",
+    "level": "class",
+    "parent": "sub-valuation-financial-asset-management"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "dealers"
+    ],
+    "desc": "Estimating vehicle values in wholesale markets.",
+    "id": "svc-039",
+    "label": "Wholesale Vehicle Valuation",
+    "level": "service",
+    "num": 39,
+    "parent": "cls-vehicle-valuation",
+    "segment": "Vehicle Valuation"
+  },
+  {
+    "customers": [
+      "Leasing companies",
+      "lenders"
+    ],
+    "desc": "Forecasting the future value of financed and leased vehicles.",
+    "id": "svc-040",
+    "label": "Residual Value Forecasting",
+    "level": "service",
+    "num": 40,
+    "parent": "cls-vehicle-valuation",
+    "segment": "Vehicle Valuation"
+  },
+  {
+    "desc": "Monitoring automotive collateral and liquidating vehicle portfolios and repossessed inventory.",
+    "id": "cls-automotive-asset-management",
+    "label": "Asset Management",
+    "level": "class",
+    "parent": "sub-valuation-financial-asset-management"
+  },
+  {
+    "customers": [
+      "Banks",
+      "lenders"
+    ],
+    "desc": "Monitoring vehicles securing outstanding loans.",
+    "id": "svc-041",
+    "label": "Automotive Collateral Management",
+    "level": "service",
+    "num": 41,
+    "parent": "cls-automotive-asset-management",
+    "segment": "Asset Management"
+  },
+  {
+    "customers": [
+      "Banks",
+      "investors"
+    ],
+    "desc": "Managing the sale of vehicle portfolios and repossessed inventory.",
+    "id": "svc-042",
+    "label": "Vehicle Portfolio Liquidation",
+    "level": "service",
+    "num": 42,
+    "parent": "cls-automotive-asset-management",
+    "segment": "Asset Management"
+  },
+  {
+    "desc": "Recovering deficiency balances and administering GAP claims.",
+    "id": "cls-automotive-financial-services",
+    "label": "Financial Services",
+    "level": "class",
+    "parent": "sub-valuation-financial-asset-management"
+  },
+  {
+    "customers": [
+      "Lenders"
+    ],
+    "desc": "Recovering remaining debt when vehicle liquidation proceeds are insufficient to cover the outstanding loan.",
+    "id": "svc-043",
+    "label": "Deficiency Balance Recovery",
+    "level": "service",
+    "num": 43,
+    "parent": "cls-automotive-financial-services",
+    "segment": "Financial Services"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "insurers"
+    ],
+    "desc": "Administering claims under guaranteed asset protection agreements.",
+    "id": "svc-044",
+    "label": "GAP Claims Administration",
+    "level": "service",
+    "num": 44,
+    "parent": "cls-automotive-financial-services",
+    "segment": "Financial Services"
+  },
+  {
+    "desc": "Software, data, analytics and compliance services that support the automotive finance and recovery chain.",
+    "id": "sub-technology-supporting-services",
+    "label": "Technology and Supporting Services",
+    "level": "subcategory",
+    "parent": "cat-auto-services"
+  },
+  {
+    "desc": "Software for auto-finance loan origination, servicing and administration.",
+    "id": "cls-auto-finance-technology",
+    "label": "Financial Technology",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "dealerships"
+    ],
+    "desc": "Software for loan origination, servicing, and administration.",
+    "id": "svc-045",
+    "label": "Auto Finance Software",
+    "level": "service",
+    "num": 45,
+    "parent": "cls-auto-finance-technology",
+    "segment": "Financial Technology"
+  },
+  {
+    "desc": "Software for managing recovery assignments, agents, vehicles and compliance.",
+    "id": "cls-recovery-technology",
+    "label": "Recovery Technology",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Recovery agencies",
+      "lenders"
+    ],
+    "desc": "Managing recovery assignments, agents, vehicles, and compliance.",
+    "id": "svc-046",
+    "label": "Repossession Management Software",
+    "level": "service",
+    "num": 46,
+    "parent": "cls-recovery-technology",
+    "segment": "Recovery Technology"
+  },
+  {
+    "desc": "Digital auction platforms for bidding, inventory management and transactions.",
+    "id": "cls-auction-technology",
+    "label": "Auction Technology",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Auction operators",
+      "dealers"
+    ],
+    "desc": "Providing online bidding, inventory management, and transaction systems.",
+    "id": "svc-047",
+    "label": "Digital Auction Platforms",
+    "level": "service",
+    "num": 47,
+    "parent": "cls-auction-technology",
+    "segment": "Auction Technology"
+  },
+  {
+    "desc": "Vehicle history, title, ownership and registration data.",
+    "id": "cls-vehicle-intelligence",
+    "label": "Vehicle Intelligence",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Dealers",
+      "lenders",
+      "buyers"
+    ],
+    "desc": "Providing accident, ownership, title, and registration histories.",
+    "id": "svc-048",
+    "label": "Vehicle History Reports",
+    "level": "service",
+    "num": 48,
+    "parent": "cls-vehicle-intelligence",
+    "segment": "Vehicle Intelligence"
+  },
+  {
+    "desc": "Predicting borrower default and repossession risk.",
+    "id": "cls-auto-risk-analytics",
+    "label": "Risk Analytics",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Lenders"
+    ],
+    "desc": "Predicting borrower default and repossession risk.",
+    "id": "svc-049",
+    "label": "Default Prediction",
+    "level": "service",
+    "num": 49,
+    "parent": "cls-auto-risk-analytics",
+    "segment": "Risk Analytics"
+  },
+  {
+    "desc": "Supporting compliance with lending, collection, repossession and disposition rules.",
+    "id": "cls-auto-compliance-services",
+    "label": "Compliance Services",
+    "level": "class",
+    "parent": "sub-technology-supporting-services"
+  },
+  {
+    "customers": [
+      "Lenders",
+      "recovery agencies"
+    ],
+    "desc": "Supporting compliance with lending, collection, repossession, and vehicle-disposition regulations.",
+    "id": "svc-050",
+    "label": "Regulatory and Recovery Compliance",
+    "level": "service",
+    "num": 50,
+    "parent": "cls-auto-compliance-services",
+    "segment": "Compliance Services"
+  },
+  {
+    "desc": "Boundary grouping: the generic product, the firm portfolio position, and the adjacent production process.",
     "id": "cat-boundary",
     "label": "Portfolio & Process (boundary)",
     "level": "category",

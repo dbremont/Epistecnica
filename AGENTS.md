@@ -331,7 +331,11 @@ frontend-facing surface in the deployment; there is no database behind it
   `good.md`, `product.md`, `object.md`, `public-good.md`, the product-safety
   store and its `readme.md` catalog — and carries a `links.json` directory
   link (`social/good/` → `technica/production/`, label `Goods`) so the
-  catalog still reaches the articles.
+  catalog still reaches the articles. The product taxonomy also carries a
+  service branch — **Automotive Finance & Vehicle Services** — organized as
+  A–H subcategories → industry-segment classes → service leaves, with the
+  service's number, description, industry segment and primary customers
+  preserved on the leaf and no HS code assigned.
 
 - **Product-safety store** — `social/good/safety.{json,html}` renders the
   product-safety hazard catalogue over the goods shelf: seven hazard classes

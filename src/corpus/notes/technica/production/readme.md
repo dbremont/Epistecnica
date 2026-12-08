@@ -90,7 +90,7 @@ tags: [note, production]
 
 **The catalogs**
 
-- [Product Taxonomy](/corpus/notes/technica/production/product-taxonomy.html) — the custom category → subcategory → class → product ranking.
+- [Product Taxonomy](/corpus/notes/technica/production/product-taxonomy.html) — the custom category → subcategory → class → product-or-service ranking, including the automotive finance and vehicle-services branch.
 - [HS Explorer](/corpus/notes/technica/production/hs-explorer.html) — the Harmonized System headings.
 - [NAICS Explorer](/corpus/notes/technica/production/naics-explorer.html) — the industry classification.
 - [Good-Producing Goods](/corpus/notes/technica/production/good-producing-good.html) — the goods whose product is another good.
