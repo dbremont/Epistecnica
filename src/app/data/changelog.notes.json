@@ -157610,7 +157610,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Add a Firms section linking Whirlpool Corporation as the major-appliance manufacturer."
+    "summary": "Add a Firms section linking Whirlpool Corporation as the major-appliance manufacturer.",
+    "commit": "752a18f63bcc1029f11150d5cf4bb8b705504667",
+    "before": "a353430fa940fd97ab8f77f4d0d1b93fcf0e7b37"
    }
   ]
  },
@@ -169783,7 +169785,9 @@
    {
     "date": "2026-12-07",
     "kind": "docs",
-    "summary": "Link the Whirlpool model and reference to the Whirlpool Corporation firm note."
+    "summary": "Link the Whirlpool model and reference to the Whirlpool Corporation firm note.",
+    "commit": "752a18f63bcc1029f11150d5cf4bb8b705504667",
+    "before": "a353430fa940fd97ab8f77f4d0d1b93fcf0e7b37"
    }
   ]
  },
@@ -184209,7 +184213,8 @@
    {
     "date": "2026-12-07",
     "kind": "feat",
-    "summary": "Add the Whirlpool Corporation firm note: the appliance manufacturer's identity, brand portfolio, corporate history, manufacturing footprint, business model, product-safety record and strategic position."
+    "summary": "Add the Whirlpool Corporation firm note: the appliance manufacturer's identity, brand portfolio, corporate history, manufacturing footprint, business model, product-safety record and strategic position.",
+    "commit": "752a18f63bcc1029f11150d5cf4bb8b705504667"
    }
   ]
  }
