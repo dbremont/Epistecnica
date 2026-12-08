@@ -183302,7 +183302,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Split the market ontology, technique catalogue, agent material, research agenda and bibliography into dedicated notes; keep the core formulation, environment, problem-space meta-structure, finance-area table, QA and child-note index."
+    "summary": "Split the market ontology, technique catalogue, agent material, research agenda and bibliography into dedicated notes; keep the core formulation, environment, problem-space meta-structure, finance-area table, QA and child-note index.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
+    "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
    }
   ]
  },
@@ -183479,7 +183481,9 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Absorb the agent principles, overview, system layers, world model, evaluation and pitfalls from quantitative-finance.md; fill the empty Validation and Implementation sections."
+    "summary": "Absorb the agent principles, overview, system layers, world model, evaluation and pitfalls from quantitative-finance.md; fill the empty Validation and Implementation sections.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
+    "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
    }
   ]
  },
@@ -185909,7 +185913,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Rewrite the shelf overview around the split notes and move the Forrest paper table, book list and reference list into the readme bibliography."
+    "summary": "Rewrite the shelf overview around the split notes and move the Forrest paper table, book list and reference list into the readme bibliography.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
+    "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
    }
   ]
  },
@@ -185978,7 +185984,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Mention the quantitative-finance technique catalogue in the shelf description."
+    "summary": "Mention the quantitative-finance technique catalogue in the shelf description.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb",
+    "before": "28bc36585e341afb43ae26135e838e1febaa5ead"
    }
   ]
  },
@@ -186256,7 +186264,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Create the financial-market ontology note from the market-space, investment-mechanism, 13F actor, process, cycle, phenomenon and documented-regularity material split out of quantitative-finance.md; cross-link the social Financial Market instance note."
+    "summary": "Create the financial-market ontology note from the market-space, investment-mechanism, 13F actor, process, cycle, phenomenon and documented-regularity material split out of quantitative-finance.md; cross-link the social Financial Market instance note.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
    }
   ]
  },
@@ -186266,7 +186275,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Create the research note for the quantitative-finance agenda and raw questions split out of quantitative-finance.md; group the material into price/valuation, market structure/actors, signal research and data/infrastructure."
+    "summary": "Create the research note for the quantitative-finance agenda and raw questions split out of quantitative-finance.md; group the material into price/valuation, market structure/actors, signal research and data/infrastructure.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
    }
   ]
  },
@@ -186276,7 +186286,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Create the technique catalogue; carry the technique-space terminology and classes plus the quantitative-method families split out of quantitative-finance.md, and keep the methods as technique sections rather than a separate note."
+    "summary": "Create the technique catalogue; carry the technique-space terminology and classes plus the quantitative-method families split out of quantitative-finance.md, and keep the methods as technique sections rather than a separate note.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
    }
   ]
  },
@@ -186286,7 +186297,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Create the factor-model note; carry the factor-model family table, the period/event evidence table and the factor-model failure analysis split out of quantitative-finance.md."
+    "summary": "Create the factor-model note; carry the factor-model family table, the period/event evidence table and the factor-model failure analysis split out of quantitative-finance.md.",
+    "commit": "48f4af5810231eb0f6f07c0f04b8d921e328dddb"
    }
   ]
  }
