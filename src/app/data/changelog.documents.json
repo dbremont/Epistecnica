@@ -41957,7 +41957,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the CellGemma technical report: residual perturbation modelling, 564M single-cell profiles, 32 held-out settings and the prospective GPNMB/CAR T validation."
+    "summary": "Add the CellGemma technical report: residual perturbation modelling, 564M single-cell profiles, 32 held-out settings and the prospective GPNMB/CAR T validation.",
+    "commit": "751bfdb4edad552a94dc31a6fb17476c3cc1232f"
    }
   ]
  }
