@@ -36995,7 +36995,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance toolkit and quantitative trading links after the finance technique move."
+    "summary": "Retarget the finance toolkit and quantitative trading links after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -41543,7 +41545,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -41559,7 +41563,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -41575,7 +41581,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the fixed-income modelling link to the finance technique shelf."
+    "summary": "Retarget the fixed-income modelling link to the finance technique shelf.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  }

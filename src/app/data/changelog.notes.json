@@ -18524,7 +18524,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -108320,7 +108322,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -108466,7 +108470,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf, retitle Corporate Finance, and link the technique shelf and the industry."
+    "summary": "Move to the finance technique shelf, retitle Corporate Finance, and link the technique shelf and the industry.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -108681,7 +108686,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf; add the technique list and the boundary against quantitative finance and corporate finance."
+    "summary": "Move to the finance technique shelf; add the technique list and the boundary against quantitative finance and corporate finance.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109032,7 +109038,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -109054,7 +109062,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/risk/ to technica/finance/risk/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/risk/ to technica/finance/risk/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109076,7 +109085,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf and state the boundary against the insurance and industry readings."
+    "summary": "Move to the finance technique shelf and state the boundary against the insurance and industry readings.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109149,7 +109159,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109171,7 +109182,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf and state the boundary against investment and quantitative finance."
+    "summary": "Move to the finance technique shelf and state the boundary against investment and quantitative finance.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109193,7 +109205,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/trading/ to technica/finance/trading/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109215,7 +109228,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/trading/technique/ to technica/finance/trading/technique/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/trading/technique/ to technica/finance/trading/technique/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -109237,7 +109251,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf and link the models it applies."
+    "summary": "Move to the finance technique shelf and link the models it applies.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -157856,7 +157871,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -158014,7 +158031,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to Quantitative Finance and merge the retired conceptual-model questions into the QA block."
+    "summary": "Move to Quantitative Finance and merge the retired conceptual-model questions into the QA block.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -158048,7 +158066,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -180981,7 +181001,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Rename Finantecnica to Digital Finance as a sub-shelf of Finance Technique."
+    "summary": "Rename Finantecnica to Digital Finance as a sub-shelf of Finance Technique.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -180997,7 +181018,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181013,7 +181035,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181029,7 +181052,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181045,7 +181069,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181061,7 +181086,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181077,7 +181103,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181093,7 +181120,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181109,7 +181137,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181125,7 +181154,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181141,7 +181171,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181157,7 +181188,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181173,7 +181205,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -181189,7 +181222,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/ to technica/finance/digital-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182133,7 +182167,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/ to technica/finance/quantitative-finance/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182149,7 +182184,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move to the finance technique shelf; update the CFA and fixed-income links and drop the duplicate bond note."
+    "summary": "Move to the finance technique shelf; update the CFA and fixed-income links and drop the duplicate bond note.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182165,7 +182201,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182181,7 +182218,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182208,7 +182246,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182224,7 +182263,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/conceptual-model/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182251,7 +182291,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182267,7 +182308,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182283,7 +182325,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182299,7 +182342,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -182315,7 +182359,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split."
+    "summary": "Move from technica/finantecnica/quantitative-finance/conceptual-model/ to technica/finance/quantitative-finance/computational-financial-agent/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184046,7 +184091,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184062,7 +184108,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184078,7 +184125,8 @@
    {
     "date": "2026-12-08",
     "kind": "refactor",
-    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split."
+    "summary": "Move from technica/negotenica/toolkit/investment/ to technica/finance/investment/ as part of the finance technique/industry split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184094,7 +184142,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move."
+    "summary": "Retarget the finance links and boundary after the finance technique move.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
+    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
    }
   ]
  },
@@ -184139,7 +184189,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Finance Technique master: the technique space of the finance industry, the sub-shelf map, and the boundary against the industry, firm and social readings."
+    "summary": "Add the Finance Technique master: the technique space of the finance industry, the sub-shelf map, and the boundary against the industry, firm and social readings.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184149,7 +184200,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Finance Technique catalog over the moved finance sub-shelves."
+    "summary": "Add the Finance Technique catalog over the moved finance sub-shelves.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184159,7 +184211,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Digital Finance catalog over the moved fintech notes."
+    "summary": "Add the Digital Finance catalog over the moved fintech notes.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  },
@@ -184169,7 +184222,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split."
+    "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split.",
+    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
    }
   ]
  }
