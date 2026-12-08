@@ -30,5 +30,5 @@ tags: [note, social, actor, firm, materials, glass, manufacturing]
 
 - [Corning Incorporated — Wikipedia](https://en.wikipedia.org/wiki/Corning_Inc.)
 - [Corning — website](https://www.corning.com/)
-- [Materials Technology — readme](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the technical domain
+- [Materials Technology — readme](/view.html?p=notes/technica/materiotecnia/readme.md) — the technical domain
 - [Manufacturing](/view.html?p=notes/technica/production/industry/readme.md) — the industry shelf

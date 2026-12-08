@@ -143,4 +143,4 @@ The note does **not** type the Balinese people as a `Polity`. The living order a
 - Wikipedia, “Subak,” https://en.wikipedia.org/wiki/Subak
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md)
-- [Collective](/view.html?p=notes/social/collective/readme.md) · [Koinomia](/view.html?p=notes/social/collective/koinomia.md) · [Irrigation](/view.html?p=notes/technica/general/agrotecnica/irrigation.md) — the corpus neighbours.
+- [Collective](/view.html?p=notes/social/collective/readme.md) · [Koinomia](/view.html?p=notes/social/collective/koinomia.md) · [Irrigation](/view.html?p=notes/technica/agrotecnica/irrigation.md) — the corpus neighbours.

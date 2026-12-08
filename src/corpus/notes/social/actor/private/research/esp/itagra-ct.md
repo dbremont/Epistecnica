@@ -111,9 +111,9 @@ qa:
 - [Servicios](https://itagra.com/home/servicios/)
 - [GO BIOCHAR4SOIL](https://itagra.com/proyectos/go2025-biochar4soil/)
 - [Research Actor](/view.html?p=notes/social/actor/research.md) — the actor family this organisation belongs to
-- [Agrotecnica](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the technical domain the centre serves
-- [Organomineral Fertilization](/view.html?p=notes/technica/general/agrotecnica/organomineral-fertilization.md) — the combined organic-mineral input connected to the centre's biochar work
-- [Soil Health](/view.html?p=notes/technica/general/agrotecnica/soil-health.md) — the soil quality the biochar project is meant to improve
+- [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the technical domain the centre serves
+- [Organomineral Fertilization](/view.html?p=notes/technica/agrotecnica/organomineral-fertilization.md) — the combined organic-mineral input connected to the centre's biochar work
+- [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) — the soil quality the biochar project is meant to improve
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline that warrants the centre's applied work
 - [Eurecat](/view.html?p=notes/social/actor/private/research/esp/eurecat-centro-tecnologico-de-cataluna.md) · [Tecnalia](/view.html?p=notes/social/actor/private/research/esp/tecnalia.md) — peer Spanish technology centres
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) — the social-element schema and the actor reading

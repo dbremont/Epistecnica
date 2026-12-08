@@ -142,4 +142,4 @@ The note does **not** type the Ifugao as a `Polity` or a `Chiefdom`. There is no
 - Wikipedia, “Banaue Rice Terraces,” https://en.wikipedia.org/wiki/Banaue_Rice_Terraces
 - [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md)
 - [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md)
-- [Collective](/view.html?p=notes/social/collective/readme.md) · [Kinship](/view.html?p=notes/social/relation/kinship.md) · [Irrigation](/view.html?p=notes/technica/general/agrotecnica/irrigation.md) — the corpus neighbours.
+- [Collective](/view.html?p=notes/social/collective/readme.md) · [Kinship](/view.html?p=notes/social/relation/kinship.md) · [Irrigation](/view.html?p=notes/technica/agrotecnica/irrigation.md) — the corpus neighbours.

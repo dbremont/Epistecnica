@@ -236,7 +236,7 @@ note, the component, circuit, design and sensing notes, and the normalized
 `conceptual-model-electromagnetic-system.csv`.
 
 - The shelf consolidates the former
-  `technica/general/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
+  `technica/fisicatecnica/electromagnetic/` tree (moved 2026-12-04) and
   the *Electronic System* Notion export block imported over it.
 - The import normalized the filenames to kebab-case, lifted the CSV's `EE` /
   `Electronic Circuit` / `Semiconductor` / `Sensing` tags into front matter,
@@ -284,8 +284,8 @@ technique catalogue, checklist, pitfalls and results.
 
 ## Color corpus
 
-`/corpus/notes/technica/color/` holds the color-technology shelf: the Color
-Technology master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
+`/corpus/notes/technica/colortecnica/` holds the color-technology shelf: the
+Colortecnica master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
 `color-theory.md`.
 
 - The note was imported from the Notion *Color Science* working note

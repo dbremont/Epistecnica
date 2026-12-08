@@ -113,16 +113,16 @@ These are just a few examples of the instrumentation and data collection methods
 
 > The built objects and networks of the city are read in the technical shelf, one domain over. This note is the policy and urban-studies reading; the technica shelf holds the objects themselves.
 
-- [Urbanism (technical shelf)](/view.html?p=notes/technica/general/urbanism/readme.md)
-- [Architecture](/view.html?p=notes/technica/general/urbanism/architecture.md)
-- [Residential Building](/view.html?p=notes/technica/general/urbanism/residential-building.md)
-- [Urban Design](/view.html?p=notes/technica/general/urbanism/urban-design.md)
-- [Urban Mobility](/view.html?p=notes/technica/general/urbanism/urban-mobility.md)
-- [Urban Drainage System](/view.html?p=notes/technica/general/urbanism/urban-drainage-system.md)
-- [Waste Management & Valorisation](/view.html?p=notes/technica/general/urbanism/waste-management-valorisation.md)
-- [Microclimate Engineering](/view.html?p=notes/technica/general/urbanism/microclimate-engineering.md)
-- [Thermal Power Station](/view.html?p=notes/technica/general/urbanism/thermal-power-station.md)
-- [Cartogram](/view.html?p=notes/technica/general/urbanism/cartogram.md)
+- [Urbanism (technical shelf)](/view.html?p=notes/technica/urbantecnica/readme.md)
+- [Architecture](/view.html?p=notes/technica/urbantecnica/architecture.md)
+- [Residential Building](/view.html?p=notes/technica/urbantecnica/residential-building.md)
+- [Urban Design](/view.html?p=notes/technica/urbantecnica/urban-design.md)
+- [Urban Mobility](/view.html?p=notes/technica/urbantecnica/urban-mobility.md)
+- [Urban Drainage System](/view.html?p=notes/technica/urbantecnica/urban-drainage-system.md)
+- [Waste Management & Valorisation](/view.html?p=notes/technica/urbantecnica/waste-management-valorisation.md)
+- [Microclimate Engineering](/view.html?p=notes/technica/urbantecnica/microclimate-engineering.md)
+- [Thermal Power Station](/view.html?p=notes/technica/urbantecnica/thermal-power-station.md)
+- [Cartogram](/view.html?p=notes/technica/urbantecnica/cartogram.md)
 
 ## References
 

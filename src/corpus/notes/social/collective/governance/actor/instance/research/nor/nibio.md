@@ -104,7 +104,7 @@ Lineage: scattered agricultural experiment stations and forestry research under 
 
 ## References
 
-- [Agricultural Research Organisations](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-research-organisations) — the register of institutes, funders, universities and databases this organisation belongs to
+- [Agricultural Research Organisations](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-research-organisations) — the register of institutes, funders, universities and databases this organisation belongs to
 
 - [NIBIO — About us](https://www.nibio.no/en/about-eng/about-us) (mission, legal form, size, sites)
 - [NIBIO — Our divisions](https://www.nibio.no/en/about-eng/our-divisions) (the five subject divisions)

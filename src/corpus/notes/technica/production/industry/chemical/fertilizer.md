@@ -64,7 +64,7 @@ The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/pr
 | **Micronutrients** | Iron, manganese, zinc, copper, boron, molybdenum | Enzyme cofactors and trace functions | Chelates and salts |
 | **Organic** | Manure, compost, digestate, bone meal | Slow nutrient release and soil organic matter | Agricultural and municipal by-products |
 
-> The **Organic** row is also the input side of [Organomineral Fertilization](/view.html?p=notes/technica/general/agrotecnica/organomineral-fertilization.md): the organic matrix is co-formulated with mineral nutrients rather than sold only as a separate amendment.
+> The **Organic** row is also the input side of [Organomineral Fertilization](/view.html?p=notes/technica/agrotecnica/organomineral-fertilization.md): the organic matrix is co-formulated with mineral nutrients rather than sold only as a separate amendment.
 
 ## Production Routes
 
@@ -113,9 +113,9 @@ The concept under evaluation is **Fertilizer Industry**, defined above as *the p
 - [Nutrient management](https://en.wikipedia.org/wiki/Nutrient_management)
 - [Ammonia](/view.html?p=notes/nature/matter/ammonia.md) — the compound the nitrogen chain is built on
 - [Phosphorite](/view.html?p=notes/nature/matter/geological/phosphorite.md) — the rock the phosphorus chain dissolves
-- [Crop Productivity](/view.html?p=notes/technica/general/agrotecnica/crop-productivity.md) — the yield the product is applied to raise
+- [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) — the yield the product is applied to raise
 - [Dhakal & Lange (2021)](/view.html?p=documents/papers/dhakal-2021-crop-yield-response-functions-nutrient-application-agronomy-journal.md) — the response-function review that decides the optimal nutrient rate
 - [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the nutrient regime the product feeds
-- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain entry note
+- [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain entry note
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

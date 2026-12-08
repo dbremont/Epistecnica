@@ -314,7 +314,7 @@
   },
   {
    "from": "social/collective/governance/domain/urbanism/",
-   "to": "technica/general/urbanism/",
+   "to": "technica/urbantecnica/",
    "label": "Urbanism (technical)",
    "kind": "related"
   },
@@ -325,7 +325,7 @@
    "kind": "related"
   },
   {
-   "from": "technica/general/urbanism/",
+   "from": "technica/urbantecnica/",
    "to": "social/collective/governance/domain/urbanism/",
    "label": "Urbanismo (policy)",
    "kind": "related"
@@ -553,7 +553,7 @@
    "kind": "related"
   },
   {
-   "from": "technica/general/fisicatecnica/",
+   "from": "technica/fisicatecnica/",
    "to": "technica/electrotenica/",
    "label": "Electrotenica",
    "kind": "related"

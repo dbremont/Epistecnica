@@ -25,7 +25,7 @@ qa:
 ## See also
 
 - [Automobile System](/view.html?p=notes/technica/production/industry/transportation/automobile-system.md)
-- [Rail](/view.html?p=notes/technica/general/fisicatecnica/mechanical/rail.md)
+- [Rail](/view.html?p=notes/technica/fisicatecnica/mechanical/rail.md)
 - [Logistics](/explorer.html?dir=notes/social/dynamic/logistics)
 - [Nova Indústria Brasil](/view.html?p=notes/social/collective/governance/writing/case/case-study-nova-industria-brasil.md)
 

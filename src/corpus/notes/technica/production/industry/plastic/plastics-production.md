@@ -33,5 +33,5 @@ tags: [note, plastics]
 ## References
 
 - Produceologia `docs/Production/Industry/Plastic/README.md`
-- [Thermoplastic](/view.html?p=notes/technica/general/materiotecnia/thermoplastic.md) — the material class the extruders and moulders shape
+- [Thermoplastic](/view.html?p=notes/technica/materiotecnia/thermoplastic.md) — the material class the extruders and moulders shape
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md)

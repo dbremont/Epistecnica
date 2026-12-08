@@ -19,4 +19,4 @@ The first publication of the Rothamsted experiments: controlled plots, weighed m
 ## References
 
 - [Lawes and Gilbert Rothamsted memoirs](/view.html?p=documents/books/lawes-gilbert-rothamsted-memoirs.md)
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

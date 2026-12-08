@@ -125,7 +125,7 @@ tags: [note, discipline, engineering, hydraulics, fluid-mechanics, water]
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) — schema owner
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — evaluation criteria
 - [Hydraulic Technical Domain](/view.html?p=notes/technica/general/hydraulic-technical-domain.md) — the technical field this discipline serves
-- [Hydraulic Machine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/hydraulic-machine.md) — the machine side
+- [Hydraulic Machine](/view.html?p=notes/technica/fisicatecnica/mechanical/hydraulic-machine.md) — the machine side
 - [Physics](/view.html?p=notes/miscellanea/discipline/physical/physics.md) — the conservation laws the discipline borrows
 - [Mathematics](/view.html?p=notes/miscellanea/discipline/mathematical/mathematics.md) — the formalism
 - [Hydraulics — Wikipedia](https://en.wikipedia.org/wiki/Hydraulics)

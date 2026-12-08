@@ -20,4 +20,4 @@ Duhamel's multi-volume treatise imported Tull's horse-hoeing and the English dri
 ## References
 
 - https://en.wikipedia.org/wiki/Henri-Louis_Duhamel_du_Monceau
-- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to
+- [Agro — Top 50 Agricultural and Related Scientific Publications](/view.html?p=notes/technica/agrotecnica/agrotecnica.md#sec-top-50-agricultural-and-related-scientific-publications-1600-2026) — the list this work belongs to

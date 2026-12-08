@@ -117,7 +117,7 @@ Four judgements:
 Polhem matters to this corpus for four reasons:
 
 - **He is the modular-design case.** The mechanical alphabet is the clearest historical instance of decomposing a technical object into reusable elements and recombining them — the same operation the [technical atlas](/view.html?p=notes/technica/atlas.html) performs on machines and systems.
-- **He is the machine-element bridge.** The [mechanical system](/view.html?p=notes/technica/general/fisicatecnica/mechanical/readme.md) note treats mechanisms as assemblies of constrained bodies; Polhem's alphabet is the historical pedagogy for exactly that view.
+- **He is the machine-element bridge.** The [mechanical system](/view.html?p=notes/technica/fisicatecnica/mechanical/readme.md) note treats mechanisms as assemblies of constrained bodies; Polhem's alphabet is the historical pedagogy for exactly that view.
 - **He is the state-sponsored engineer.** The pension, the tour, the office, the ennoblement and the tax-free works are a complete case of patronage as industrial policy — the predecessor of the [Manufakturkontoret](/view.html?p=notes/social/collective/governance/actor/instance/development/manufakturkontoret.md) and the modern innovation agency.
 - **He is the counterweight to Oxenstierna.** The chancellor built the offices; the mechanic built the machines. The Swedish state's capability runs through both, and the [Swedish model](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-swedish-model-of-economic-and-technological-development-1940-1980.md) inherits the assumption that the two can be joined.
 

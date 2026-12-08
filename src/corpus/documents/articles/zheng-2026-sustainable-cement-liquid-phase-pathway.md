@@ -36,9 +36,9 @@ For the corpus, this is the technical counterpart of the cement note's decarboni
 
 ## See also
 
-- [Cement](/view.html?p=notes/technica/general/materiotecnia/cement.md) — the material, the clinker phases and the decarbonisation problem
+- [Cement](/view.html?p=notes/technica/materiotecnia/cement.md) — the material, the clinker phases and the decarbonisation problem
 - [Nonmetallic Production](/view.html?p=notes/technica/production/industry/nonmetallic/nonmetallic-production.md) — the cement kiln as a production object
-- [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) — the materials shelf
+- [Materiotecnia](/view.html?p=notes/technica/materiotecnia/readme.md) — the materials shelf
 - [Concrete Strength](/view.html?p=notes/miscellanea/concrete-strength.md) — the composite the paste goes into
 
 ## References

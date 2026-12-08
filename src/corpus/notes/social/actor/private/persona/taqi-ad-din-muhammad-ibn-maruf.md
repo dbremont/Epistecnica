@@ -43,7 +43,7 @@ The observatory was destroyed on 22 January 1580, three years after it opened. T
 
 > In 1551, in *Al-Ṭuruq al-ṣaniyya fī al-ālāt al-rūḥāniyya*, Taqi ad-Din described a device in which a jet of steam strikes vanes on a wheel and turns a roasting spit.
 
-It is the first recorded **steam-driven rotary machine**: steam is raised in a vessel, led onto the blades, and the wheel turns. Read with the later engine in view, it is a reaction turbine — but a turbine without a cylinder, without pressure containment, without a condenser and without a load other than a spit. It demonstrates the principle and produces almost no useful work, which is exactly why it belongs in the [history of the thermodynamic machine](/view.html?p=notes/technica/general/fisicatecnica/mechanical/thermodynamic-system.md) between Hero's aeolipile and Ayanz's mine pumps: the same lineage, one step further from the toy and one step short of the engine.
+It is the first recorded **steam-driven rotary machine**: steam is raised in a vessel, led onto the blades, and the wheel turns. Read with the later engine in view, it is a reaction turbine — but a turbine without a cylinder, without pressure containment, without a condenser and without a load other than a spit. It demonstrates the principle and produces almost no useful work, which is exactly why it belongs in the [history of the thermodynamic machine](/view.html?p=notes/technica/fisicatecnica/mechanical/thermodynamic-system.md) between Hero's aeolipile and Ayanz's mine pumps: the same lineage, one step further from the toy and one step short of the engine.
 
 The distinction is worth holding: the machine that impresses a court and the machine that drains a mine are separated less by the mechanism than by the **customer** — by whether anyone needs the work badly enough to pay for the pressure vessel.
 
@@ -62,7 +62,7 @@ The distinction is worth holding: the machine that impresses a court and the mac
 
 ## See also
 
-- [Thermodynamic System](/view.html?p=notes/technica/general/fisicatecnica/mechanical/thermodynamic-system.md) — the history table in which his steam jack is a row
+- [Thermodynamic System](/view.html?p=notes/technica/fisicatecnica/mechanical/thermodynamic-system.md) — the history table in which his steam jack is a row
 - [al-Jazarī](/view.html?p=notes/social/actor/private/persona/al-jazari.md) — the earlier Islamic tradition of the machine book
 - [Ottoman Empire](/view.html?p=notes/social/collective/polity/instance/oto/ottoman-empire.md) — the polity that patronised the observatory
 - [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the discipline this case feeds

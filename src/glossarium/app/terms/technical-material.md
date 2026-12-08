@@ -6,7 +6,7 @@
 
 The distinction is why materials science is a technical discipline rather than a branch of chemistry: the object of interest is not what the substance *is* but what a process can make it *do*. Steel, cement, a semiconductor wafer and a polymer grade are all materials in this sense, and each is defined as much by its processing window as by its composition.
 
-See [Materiotecnia](/view.html?p=notes/technica/general/materiotecnia/readme.md) for the shelf and [Cement](/view.html?p=notes/technica/general/materiotecnia/cement.md) for a worked material note.
+See [Materiotecnia](/view.html?p=notes/technica/materiotecnia/readme.md) for the shelf and [Cement](/view.html?p=notes/technica/materiotecnia/cement.md) for a worked material note.
 
 ## References
 

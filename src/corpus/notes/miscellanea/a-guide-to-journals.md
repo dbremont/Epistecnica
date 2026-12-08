@@ -248,4 +248,4 @@ tags: [note, bibliography, science, publishing, history-of-science]
 - [Historical Scientific Literature Review](/view.html?p=notes/miscellanea/a-guide-to-historical-scientific-literature.md) — the works these venues printed
 - [Historical Technical Literature](/view.html?p=notes/miscellanea/a-guide-to-historical-technical-literature.md) — the technical counterpart
 - [Equation](/view.html?p=notes/nature/result/equation.md) · [Integral Operator](/view.html?p=notes/epistemica/mathematical/change/integral-operator.md) — the notes whose citations send the reader to these venues
-- [Agro](/view.html?p=notes/technica/general/agrotecnica/agrotecnica.md) — the domain that reads the agricultural venues, and the note that links back here
+- [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain that reads the agricultural venues, and the note that links back here

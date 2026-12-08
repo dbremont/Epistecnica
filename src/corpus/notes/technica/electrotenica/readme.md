@@ -4,7 +4,7 @@ tags: [note, technica, electrotenica]
 
 # Electrotenica
 
-> **Electrotenica** is the technical study of electronic systems: the components, circuits, design abstractions and fabrication techniques through which electrical energy is shaped into computation, communication, measurement and control. It is the electronic shelf of the technica corpus, beside its physical foundation in [Fisicatecnica](/view.html?p=notes/technica/general/fisicatecnica/readme.md).
+> **Electrotenica** is the technical study of electronic systems: the components, circuits, design abstractions and fabrication techniques through which electrical energy is shaped into computation, communication, measurement and control. It is the electronic shelf of the technica corpus, beside its physical foundation in [Fisicatecnica](/view.html?p=notes/technica/fisicatecnica/readme.md).
 
 > An **electronic system** is a combination of interconnected electronic components and circuits that process, transmit or control electrical signals to perform a specific function.
 
@@ -41,11 +41,11 @@ An object carries every tag it belongs to, so the rows overlap and do not sum to
 
 ## Related
 
-- [Fisicatecnica](/view.html?p=notes/technica/general/fisicatecnica/readme.md) — the physical-technique shelf the electronic system rests on.
+- [Fisicatecnica](/view.html?p=notes/technica/fisicatecnica/readme.md) — the physical-technique shelf the electronic system rests on.
 - [Electronics Technology](/view.html?p=notes/technica/general/electronics.md) — the technology account: technical objects, operational techniques and products.
 - [Electronics](/view.html?p=notes/miscellanea/discipline/engineering/electronics.md) — the discipline note.
 - [Electromagnetic System](/view.html?p=notes/nature/electromagnetic-system.md) — the natural-system reading.
-- [Semiconductor](/view.html?p=notes/technica/general/materiotecnia/semiconductor.md) — the material side.
+- [Semiconductor](/view.html?p=notes/technica/materiotecnia/semiconductor.md) — the material side.
 
 ## References
 
