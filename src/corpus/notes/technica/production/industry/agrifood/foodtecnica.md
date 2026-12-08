@@ -22,18 +22,18 @@ The field is unified by the **perishability** of its object. The organism is ali
 
 | Half | What it owns | Shelf |
 | --- | --- | --- |
-| **Primary production** | Propagule, cultivation regime, husbandry, protection, breeding, harvest timing | [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) · [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
-| **Post-harvest** | Reception, primary processing, transformation, preservation, packaging, cold chain, distribution | the [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) cuts at the harvest; the post-harvest side is the food value chain |
+| **Primary production** | Propagule, cultivation regime, husbandry, protection, breeding, harvest timing | [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) · [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) · [Plant Health](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) |
+| **Post-harvest** | Reception, primary processing, transformation, preservation, packaging, cold chain, distribution | the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) cuts at the harvest; the post-harvest side is the food value chain |
 
-The corpus keeps the domain cut at the harvest deliberately: the [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) is the organism-to-harvest scope, and processing belongs to the value chain. Foodtecnica is the reading that puts the two back together for the industry that has to run both, without dissolving the cut.
+The corpus keeps the domain cut at the harvest deliberately: the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) is the organism-to-harvest scope, and processing belongs to the value chain. Foodtecnica is the reading that puts the two back together for the industry that has to run both, without dissolving the cut.
 
 ## The Technical Space
 
 | Element | Type | Note |
 | --- | --- | --- |
 | Primary production | Technical Element Set | [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) |
-| Plant cultivation | Technical Domain | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
-| Animal husbandry | Technical Element Set | [Animal Husbandry](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) |
+| Plant cultivation | Technical Domain | [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) |
+| Animal husbandry | Technical Element Set | [Animal Husbandry](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) |
 | Meat production | Production Technical System | [Meat Production](/view.html?p=notes/technica/production/industry/agrifood/meat-production.md) |
 | Dairy production | Production Technical System | [Dairy Production](/view.html?p=notes/technica/production/industry/agrifood/dairy-production.md) |
 | Seafood production | Production Technical System | [Seafood Production](/view.html?p=notes/technica/production/industry/agrifood/seafood-production.md) |
@@ -75,7 +75,7 @@ Food is constrained by biology before economics: microbial growth rates, enzyme 
 
 - [Agrifood](/view.html?p=notes/technica/production/industry/agrifood/readme.md) — the industry.
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the primary-production technique shelf.
-- [Food Production Technical Domain](/view.html?p=notes/technica/general/food-production-technical-domain.md) — the organism-to-harvest domain.
+- [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) — the organism-to-harvest domain.
 - [Agrifood Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) — the goods.
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the science of the organism under regime.
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the technical-element schema.

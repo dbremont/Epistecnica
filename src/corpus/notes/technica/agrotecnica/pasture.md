@@ -75,7 +75,7 @@ Well-managed pasture is the opposite case: a perennial cover that protects the s
 - Vallentine, J. F. (2001). *Grazing management* (2nd ed.). Academic Press.
 - Hodgson, J. (1990). *Grazing management: Science into practice*. Longman.
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the shelf this system belongs to.
-- [Animal Husbandry](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) — the herd the pasture feeds.
+- [Animal Husbandry](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) — the herd the pasture feeds.
 - [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the animal production the pasture supports.
 - [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) — the quality grazing can build or destroy.
 - [Crop Rotation](/view.html?p=notes/technica/agrotecnica/crop-rotation.md) — the ley phase in a rotation.

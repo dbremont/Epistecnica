@@ -33,7 +33,7 @@ What the paper does not do is settle the parameter problem. More mechanism means
 
 - https://doi.org/10.1111/pce.12119
 - [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) — the yield reading this model formalises
-- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the management variables the model integrates
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) — the management variables the model integrates
 - [Crop yield response functions in nutrient application: A review](/view.html?p=documents/papers/dhakal-2021-crop-yield-response-functions-nutrient-application-agronomy-journal.md) — the empirical counterpart: the response function rather than the process model
-- [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) — the cultivar traits a mechanistic model would carry
+- [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) — the cultivar traits a mechanistic model would carry
 - [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain entry note

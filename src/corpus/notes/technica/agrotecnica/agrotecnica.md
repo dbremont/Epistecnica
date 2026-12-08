@@ -6,7 +6,7 @@ tags: [note, agrotecnica, agriculture, production, domain]
 
 > **Agrotecnica** is the technical domain that turns land, water, nutrients, organisms and labour into a harvested biological yield. It is the domain of the cultivated field and the managed herd — not the science that explains them, and not the industry that sells what they produce, but the organized work that makes a plant or an animal yield something on purpose.
 
-> This note is the entry point to the shelf, not a second decomposition. The plant-level practice is decomposed in [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md), the protection apparatus in [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md), the breeding programme in [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md), and the sector that organises them in [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md). What this note adds is the map and the reading order.
+> This note is the entry point to the shelf, not a second decomposition. The plant-level practice is decomposed in [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md), the protection apparatus in [Plant Health](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md), the breeding programme in [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md), and the sector that organises them in [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md). What this note adds is the map and the reading order.
 
 ## Formulation
 
@@ -28,13 +28,13 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 
 | Branch | Note | What it owns |
 | --- | --- | --- |
-| **Plant cultivation** | [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
-| **Plant health** | [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) | Diagnosis, surveillance, forecasting, control measures, clean stock, quarantine |
-| **Genetic improvement** | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) | Selection, crossing, phenotyping, genomic selection, variety release |
-| **Animal husbandry** | [Animal Husbandry Technical Set](/view.html?p=notes/technica/general/animal-husbandry-technical-set.md) | Feeding, housing, reproduction and daily management of the herd |
-| **Animal health** | [Animal Health Technical Set](/view.html?p=notes/technica/general/animal-health-technical-set.md) | Disease surveillance, biosecurity, vaccination and treatment in the herd |
+| **Plant cultivation** | [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
+| **Plant health** | [Plant Health Technical Set](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) | Diagnosis, surveillance, forecasting, control measures, clean stock, quarantine |
+| **Genetic improvement** | [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) | Selection, crossing, phenotyping, genomic selection, variety release |
+| **Animal husbandry** | [Animal Husbandry Technical Set](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) | Feeding, housing, reproduction and daily management of the herd |
+| **Animal health** | [Animal Health Technical Set](/view.html?p=notes/technica/agrotecnica/animal-health-technical-set.md) | Disease surveillance, biosecurity, vaccination and treatment in the herd |
 | **Cattle production** | [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) | The cow herd: reproduction, feeding, outputs and production systems |
-| **Livestock breeding** | [Livestock Breeding and Genetics](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) | Breeding objectives, selection indices, genetic evaluation |
+| **Livestock breeding** | [Livestock Breeding and Genetics](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) | Breeding objectives, selection indices, genetic evaluation |
 | **Fertilizer** | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) | The nitrogen, phosphorus and potassium supply, and the grades it delivers |
 | **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/agrotecnica/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
 | **The yield** | [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) | The measured output per unit land, and the levers that move it |
@@ -59,9 +59,9 @@ The boundaries are worth stating. **Agricultural science** is the epistemic disc
 | --- | --- | --- |
 | **Nitrogen, phosphorus, potassium** | The macronutrients that limit yield most often | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) |
 | **Organomineral fertilizer** | Organic matter and mineral nutrients in one formulated input | [Organomineral Fertilization](/view.html?p=notes/technica/agrotecnica/organomineral-fertilization.md) |
-| **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/agrotecnica/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) |
-| **Seed and propagules** | The genetic potential and the starting health of the crop | [Plant Genetic Improvement](/view.html?p=notes/technica/general/plant-genetic-improvement.md) · [Graminor](/view.html?p=notes/social/actor/private/firm/graminor.md) |
-| **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) |
+| **Herbicides, insecticides, fungicides** | Control of the organisms that compete with or attack the crop | [Glyphosate](/view.html?p=notes/technica/agrotecnica/glyphosate.md) · [Plant Health](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) |
+| **Seed and propagules** | The genetic potential and the starting health of the crop | [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) · [Graminor](/view.html?p=notes/social/actor/private/firm/graminor.md) |
+| **Water** | The transport medium and the largest single yield lever in dry climates | [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) |
 | **Machinery and energy** | Power for tillage, sowing, spraying and harvest | [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) |
 
 ## What is a critical conceptual evaluation of this technical element instance?

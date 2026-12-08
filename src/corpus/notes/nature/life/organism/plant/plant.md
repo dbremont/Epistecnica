@@ -119,7 +119,7 @@ tags: [note, nature, natural-system, biology, system]
 | **Disease** | What pathological condition results? |
 | **Yield effect** | How does this affect production? |
 
-> Read as a system: plant requirements + environmental conditions + biological interactions produce a physiological state, which produces growth and development, which produces yield. Disturbances enter through several pathways at once — abiotic stress, pathogens, herbivory, competition, human-induced injury — and each degrades the physiological state before it reaches the yield. The technical apparatus that diagnoses and controls these disturbances is decomposed in [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md), and the pathogen role itself in [Pathogen](/view.html?p=notes/nature/life/organism/pathogen.md).
+> Read as a system: plant requirements + environmental conditions + biological interactions produce a physiological state, which produces growth and development, which produces yield. Disturbances enter through several pathways at once — abiotic stress, pathogens, herbivory, competition, human-induced injury — and each degrades the physiological state before it reaches the yield. The technical apparatus that diagnoses and controls these disturbances is decomposed in [Plant Health Technical Set](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md), and the pathogen role itself in [Pathogen](/view.html?p=notes/nature/life/organism/pathogen.md).
 
 ## References
 

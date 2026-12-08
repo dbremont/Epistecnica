@@ -79,6 +79,6 @@ The boundary against a **species** is that Brangus interbreeds freely with Angus
 - [Composite breed](https://en.wikipedia.org/wiki/Composite_breed) · [Zebu](https://en.wikipedia.org/wiki/Zebu)
 - [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) — the production system the breed serves
 - [Beef Cattle Production](/view.html?p=notes/technica/production/industry/agrifood/animal/beef-cattle-production.md) — the beef stages
-- [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/general/livestock-breeding-and-genetics.md) — the breeding practice behind a composite
+- [Livestock Breeding And Genetics Set](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) — the breeding practice behind a composite
 - [How to decompose any natural instance?](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the tabular and recursive views, the level gate and the Limitation checklist
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the schema and the table contract

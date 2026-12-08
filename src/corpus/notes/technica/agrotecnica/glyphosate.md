@@ -112,7 +112,7 @@ The concept under evaluation is **Glyphosate**, defined above as *the broad-spec
 - [Glyphosate-based herbicides](https://en.wikipedia.org/wiki/Glyphosate-based_herbicides) · [Roundup](https://en.wikipedia.org/wiki/Roundup_(herbicide))
 - [Herbicide resistance](https://en.wikipedia.org/wiki/Herbicide_resistance)
 - [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) — the yield the weed control protects
-- [Plant Health Technical Set](/view.html?p=notes/technica/general/plant-health-technical-set.md) — the protection apparatus the molecule belongs to
+- [Plant Health Technical Set](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) — the protection apparatus the molecule belongs to
 - [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) — the other great input, with the opposite failure mode
 - [Agro](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain entry note
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms

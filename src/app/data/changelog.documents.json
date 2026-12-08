@@ -35429,6 +35429,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -36303,6 +36308,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },

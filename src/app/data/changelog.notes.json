@@ -47672,6 +47672,11 @@
     "summary": "New natural note: Brangus as a composite beef breed, 3/8 Brahman and 5/8 Angus. Types it as an organism population held to a breeding standard rather than a natural kind; decomposes the ancestry contributions, colour, heat and parasite tolerance, carcass and maternal performance, frame and production uses, with the subtropical environment as the bound. Adds the ancestry-fraction, composite-family and cow-production sections and the conceptuum evaluation of a breed that is a standard, not a species.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2",
     "before": "429dc47716f7cec96ae6650866c9d680f99d6a8b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -51689,6 +51694,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -51734,6 +51744,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Removed the pointer to the folded Disease Processes note: the causal chain now lives in this note's Plant Health section, and the boundary text says so."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -73746,6 +73761,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -89396,6 +89416,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -103348,6 +103373,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -156641,7 +156671,7 @@
   ]
  },
  {
-  "file_path": "technica/general/plant-genetic-improvement.md",
+  "file_path": "technica/agrotecnica/plant-genetic-improvement.md",
   "logs": [
    {
     "date": "2026-11-18",
@@ -156663,11 +156693,16 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
  {
-  "file_path": "technica/general/plant-health-technical-set.md",
+  "file_path": "technica/agrotecnica/plant-health-technical-set.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -156689,6 +156724,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
@@ -156911,6 +156951,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -158090,6 +158135,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -167971,7 +168021,7 @@
   ]
  },
  {
-  "file_path": "technica/general/animal-husbandry-technical-set.md",
+  "file_path": "technica/agrotecnica/animal-husbandry-technical-set.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167979,11 +168029,16 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
  {
-  "file_path": "technica/general/dairy-husbandry.md",
+  "file_path": "technica/agrotecnica/dairy-husbandry.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -167991,11 +168046,16 @@
     "summary": "Correct the technical-domain naming: a bounded field aggregate is a `Technical Domain`, never a `Domain Set`; retarget the renamed note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
  {
-  "file_path": "technica/general/food-production-technical-domain.md",
+  "file_path": "technica/agrotecnica/food-production-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -168010,6 +168070,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
@@ -168044,7 +168109,7 @@
   ]
  },
  {
-  "file_path": "technica/general/plant-cultivation-technical-domain.md",
+  "file_path": "technica/agrotecnica/plant-cultivation-technical-domain.md",
   "logs": [
    {
     "date": "2026-11-28",
@@ -168065,6 +168130,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  },
@@ -179180,6 +179250,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -179231,6 +179306,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -179258,6 +179338,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -180324,6 +180409,11 @@
     "kind": "move",
     "summary": "Move into the merged agrifood industry family (agriculture + food); the inbound links are retargeted.",
     "commit": "d49424ae405ad65a7c99fee0c2274fb44ef51ea2"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -180354,6 +180444,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -180427,6 +180522,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -181823,6 +181923,11 @@
     "summary": "Add the essay comparing conventional meat agriculture with cellular biomanufacturing: the two production functions, cost structure, scale economics, techno-economic and life-cycle evidence, the classification problem, and what would have to be true for cultivated meat to reach commodity cost.",
     "commit": "5f949d427b26b54faec9f74b1754f4bf4556ac94",
     "before": "104458ba31088aa9e4870b629236124888fd1226"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -181916,6 +182021,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -182014,6 +182124,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -182995,6 +183110,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -183012,6 +183132,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -183073,6 +183198,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -183117,6 +183247,11 @@
     "kind": "refactor",
     "summary": "Move the Agrotecnica shelf from technica/general/ to technica/ as part of the domain-shelf promotion.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -183873,6 +184008,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf."
    }
   ]
  },
@@ -184953,6 +185093,26 @@
     "kind": "feat",
     "summary": "Add the Finance — Tecnoscience note: the technical field, technical space, sciences, chain, constraints and the technique split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/agrotecnica/animal-health-technical-set.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/agrotecnica/livestock-breeding-and-genetics.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd."
    }
   ]
  }

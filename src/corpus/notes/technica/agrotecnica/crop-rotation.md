@@ -66,7 +66,7 @@ The counterweight is the long-run yield and input saving: less pesticide, less f
 ## References
 
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the shelf this technique belongs to.
-- [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) — the protection apparatus the rotation serves.
+- [Plant Health](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) — the protection apparatus the rotation serves.
 - [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) — the quality the rotation helps maintain.
 - [Functional Vegetation](/view.html?p=notes/technica/agrotecnica/functional-vegetation.md) — the covers and service plants that extend the sequence.
 - [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) — the yield the sequence is judged on.

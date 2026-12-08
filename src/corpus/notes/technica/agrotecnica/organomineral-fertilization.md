@@ -143,6 +143,6 @@ The concept under evaluation is **Organomineral Fertilization**, defined above a
 - [Biofertiliser](/view.html?p=notes/technica/production/industry/chemical/biofertiliser.md) — the living-microbe alternative, distinct from the organomineral product
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the domain entry note
 - [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) — the yield the practice is meant to raise
-- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/general/plant-cultivation-technical-domain.md) — the nutrient regime the product feeds
+- [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) — the nutrient regime the product feeds
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 - [Technica Atlas](/corpus/notes/technica/atlas.html) — the forest this decomposition feeds

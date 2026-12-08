@@ -71,5 +71,5 @@ The scale problem runs through all four. A cover crop that captures nitrogen at 
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the shelf this set belongs to.
 - [Crop Rotation](/view.html?p=notes/technica/agrotecnica/crop-rotation.md) — the sequence the set extends.
 - [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) — the quality covers help maintain.
-- [Plant Health](/view.html?p=notes/technica/general/plant-health-technical-set.md) — the protection apparatus.
+- [Plant Health](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) — the protection apparatus.
 - [Agroecosystem](/view.html?p=notes/technica/agrotecnica/agroecosystem.md) — the field model the set is designed in.
