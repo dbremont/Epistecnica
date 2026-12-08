@@ -69352,13 +69352,18 @@
   ]
  },
  {
-  "file_path": "production/finance/dr/readme.md",
+  "file_path": "social/collective/governance/writing/informe/dominican-republic-financial-sector.md",
   "logs": [
    {
     "date": "2026-11-15",
     "kind": "feat",
     "summary": "Import from the Produciologia (Laboratorium Productivum et Mercatorum) export: the export's uuid suffixes and capitals dropped from every path, README.md renamed to readme.md, the section tag added to front matter, relative links retargeted to the corpus viewer and the five images moved to the shared asset store.",
     "commit": "19aead3fd6708c70899d5ffa9d8736f273b85a1d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move the Dominican Republic financial-sector report from the finance industry shelf to the informe shelf; it is a country report, not a shelf readme."
    }
   ]
  },
@@ -100791,6 +100796,11 @@
     "summary": "Shadow-banking and structured-finance references added: Gorton, Coval et al., Adrian & Shin, Brunnermeier et al.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Link the Dominican Republic Financial Sector report as a country instance."
    }
   ]
  },
@@ -162914,6 +162924,11 @@
     "kind": "docs",
     "summary": "Retitle the country-profile guide link to A Collective Overview: A Template to Study a Country.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "List the Dominican Republic Financial Sector report under country and development studies."
    }
   ]
  },

@@ -181,3 +181,4 @@ Through fit against external registries and perimeters (statistical classificati
 - [Coval, Jurek & Stafford (2009)](/view.html?p=documents/papers/coval-2009-economics-structured-finance.md) — how the structured-finance instruments were built and why the ratings failed.
 - [Adrian & Shin (2009)](/view.html?p=documents/papers/adrian-shin-2009-shadow-banking-system.md) — the balance-sheet mechanics of the non-bank sector.
 - [Brunnermeier, Gorton & Krishnamurthy (2012)](/view.html?p=documents/papers/brunnermeier-2012-risk-topography.md) — measuring the exposures the sector creates.
+- [Dominican Republic Financial Sector](/view.html?p=notes/social/collective/governance/writing/informe/dominican-republic-financial-sector.md) — a country instance: the government and central-bank instrument inventory and the institutions that issue them.

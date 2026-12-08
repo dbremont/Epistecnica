@@ -1,5 +1,5 @@
 ---
-tags: [note, finance]
+tags: [note, social, finance]
 ---
 
 # Dominican Republic Financial Sector

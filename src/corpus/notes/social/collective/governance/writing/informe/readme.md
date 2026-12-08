@@ -31,6 +31,7 @@ The governance machinery — public administration, the civil service, the gover
 - [Dominican Development Thinking](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-dominican-of-a-development-thinking.md)
 - [Case Study: An Analysis of the Dominican Republic's…](/view.html?p=notes/social/collective/governance/writing/informe/case-study-an-analysis-of-the-dominican-republics.md)
 - [Dominican Macroeconomic Stability](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-dominican-macroeconomics-stability.md)
+- [Dominican Republic Financial Sector](/view.html?p=notes/social/collective/governance/writing/informe/dominican-republic-financial-sector.md) — the government and central-bank instrument inventory, the issuing institutions and the reference sources for the country's financial sector.
 - [The Defense Industry as Catalyst of General Technical Progress](/view.html?p=notes/social/collective/governance/writing/informe/the-defense-industry-as-catalyst-of-general-technical-progress.md)
 - [Cross-Sectoral Technical-Production Synergies: Technical Overlap over the Product Space](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-cross-sectoral-technical-production-synergies.md)
 
