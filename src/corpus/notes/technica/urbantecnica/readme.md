@@ -11,7 +11,6 @@ This shelf is the technical reading of urbanism. The social and policy reading l
 ## Technical objects and practices
 
 - [Architecture](/view.html?p=notes/technica/urbantecnica/architecture.md) — architectural style models and the building scale.
-- [Residential Building](/view.html?p=notes/technica/urbantecnica/residential-building.md) — the housing typology and its construction solutions.
 - [Urban Design](/view.html?p=notes/technica/urbantecnica/urban-design.md) — the design of built form and public space.
 - [Urban Mobility](/view.html?p=notes/technica/urbantecnica/urban-mobility.md) — the movement system of the settlement.
 - [Urban Drainage System](/view.html?p=notes/technica/urbantecnica/urban-drainage-system.md) — stormwater management as a technical network.
@@ -23,8 +22,9 @@ This shelf is the technical reading of urbanism. The social and policy reading l
 ## Read it with
 
 - [Urbanismo](/view.html?p=notes/social/collective/governance/domain/urbanism/urbanismo.md) — the social and policy reading of the same city.
-- [Construction](/view.html?p=notes/technica/general/construction.md) — the building practice beneath the objects.
-- [House](/view.html?p=notes/technica/general/house.md) — the dwelling and its systems.
+- [Construction](/view.html?p=notes/technica/construction/readme.md) — the building-technique shelf beneath the objects: kinds, systems, materials and civil works.
+- [Residential Building](/view.html?p=notes/technica/construction/residential-building.md) — the housing typology and its construction solutions.
+- [House](/view.html?p=notes/technica/construction/house.md) — the dwelling and its systems.
 - [Real Estate](/view.html?p=notes/technica/production/industry/realstate/readme.md) — the sector that produces the built stock.
 - [Waste Management](/view.html?p=notes/technica/production/industry/unclassified/waste-management.md) — the wider waste domain.
 - [Wastewater Treatment](/view.html?p=notes/technica/production/industry/unclassified/wastewater-treatment.md) — the treatment side of drainage.

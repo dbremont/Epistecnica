@@ -99,7 +99,7 @@ tags: [note, technica, color, color-theory]
 - [Color Technology](/view.html?p=notes/technica/colortecnica/readme.md) — the shelf master.
 - [Colorimetry](/view.html?p=notes/technica/colortecnica/colorimetry.md) — the measurement side: ΔE and appearance.
 - [Color Reproduction](/view.html?p=notes/technica/colortecnica/color-reproduction.md) — the device side: models, gamut, profiles.
-- [Interior](/view.html?p=notes/technica/general/design/interior.md) — color and material theory in spatial design.
+- [Interior](/view.html?p=notes/technica/construction/interior.md) — color and material theory in spatial design.
 - [Perception](/view.html?p=notes/nature/life/organism/human/perception.md) — the perceptual context.
 
 ## References

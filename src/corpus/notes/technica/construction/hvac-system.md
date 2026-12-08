@@ -1,13 +1,12 @@
 ---
-tags: [note, production]
+tags: [note, technica, construction, hvac, building-services]
 ---
 
 # HVAC System
 
-: 11
+> **HVAC** is the building service that conditions indoor air: heating, ventilation and air conditioning, with the distribution, control and heat-rejection equipment that keep a space inside its required temperature, humidity and air-quality range.
 
-> …
-> 
+It is a service system of the [House System](/view.html?p=notes/technica/construction/house-system.md) and of every [Building](/view.html?p=notes/technica/construction/building.md) kind whose programme needs a controlled climate — from housing to hospitals and agricultural stores.
 
 ## Heat Removal Methods
 

@@ -331,6 +331,24 @@
    "kind": "related"
   },
   {
+   "from": "technica/urbantecnica/",
+   "to": "technica/construction/",
+   "label": "Construction",
+   "kind": "related"
+  },
+  {
+   "from": "technica/construction/",
+   "to": "technica/urbantecnica/",
+   "label": "Urbantecnica",
+   "kind": "related"
+  },
+  {
+   "from": "technica/construction/",
+   "to": "technica/production/industry/construction/",
+   "label": "Construction Industry",
+   "kind": "related"
+  },
+  {
    "from": "nature/life/organism/human/",
    "to": "social/dynamic/behavior/",
    "label": "Behavior",

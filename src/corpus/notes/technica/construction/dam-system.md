@@ -1,10 +1,10 @@
 ---
-tags: [note, dam, water, civil-engineering, construction]
+tags: [note, technica, construction, dam, water, civil-engineering]
 ---
 
 # Dam System
 
-> A **dam** is a barrier built across a watercourse to raise its level, hold its flow, or divert it. The barrier is only the visible part: the **dam system** is the barrier together with the spillway that releases flood, the outlet works that release service flow, the intake that diverts water or drives turbines, the abutments that tie the barrier into the valley sides, and the cutoff that seals it against the foundation. A dam is read here as a water works — an object whose good is stored, raised or delivered water — even when what it delivers is electricity.
+> The water-retaining member of [Civil Works](/view.html?p=notes/technica/construction/civil-works.md). A **dam** is a barrier built across a watercourse to raise its level, hold its flow, or divert it. The barrier is only the visible part: the **dam system** is the barrier together with the spillway that releases flood, the outlet works that release service flow, the intake that diverts water or drives turbines, the abutments that tie the barrier into the valley sides, and the cutoff that seals it against the foundation. A dam is read here as a water works — an object whose good is stored, raised or delivered water — even when what it delivers is electricity.
 
 ## Formulation
 

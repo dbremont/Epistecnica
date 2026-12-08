@@ -49,7 +49,7 @@ tags: [note, technica, color]
 - [Visiotecnica](/view.html?p=notes/technica/general/visiotecnica.md) — visualization and vision systems.
 - [Computer Vision](/view.html?p=notes/technica/computation/miscelanea/computer-vision.md) — color-space conversion in machine vision.
 - [Image Processing](/view.html?p=notes/technica/computation/miscelanea/image-procesing.md) — color-space conversion in image pipelines.
-- [Interior](/view.html?p=notes/technica/general/design/interior.md) — color and material theory in spatial design.
+- [Interior](/view.html?p=notes/technica/construction/interior.md) — color and material theory in spatial design.
 
 ## References
 

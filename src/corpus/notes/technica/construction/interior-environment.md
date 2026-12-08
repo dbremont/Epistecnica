@@ -1,10 +1,10 @@
 ---
-tags: [note, interior, ffe, design]
+tags: [note, technica, construction, interior, ffe, design]
 ---
 
 # Interior Environment
 
-> The **Interior Environment** is the interior as a space-to-organized-environment transformation with FF&E subsystems. Source: Produceologia `docs/Production/Technique/Design/Interior.md` and `docs/Production/Technique/Design/FFE.md` (read-only import; the originals are untouched).
+> The **Interior Environment** is the interior as a space-to-organized-environment transformation with FF&E subsystems. It is the system behind [Interior Design](/view.html?p=notes/technica/construction/interior.md) and [FF&E](/view.html?p=notes/technica/construction/ffe.md), and the fit-out layer of [Building](/view.html?p=notes/technica/construction/building.md). Source: Produceologia `docs/Production/Technique/Design/Interior.md` and `docs/Production/Technique/Design/FFE.md` (read-only import; the originals are untouched).
 
 ## Formulation
 

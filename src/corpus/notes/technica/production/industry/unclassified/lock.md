@@ -78,7 +78,7 @@ The aftermarket matters as much as the first sale: **key duplication**, rekeying
 
 > Read as a technical object, the lock is a **`Constitutive Technical Object`**: a component of a larger access system. The system has four elements — the credential (key, card, code, biometric), the verifier (the tumbler set or reader), the actuator (the bolt or motor), and the protected asset — and its security is the weakest of the four.
 
-- [House System](/view.html?p=notes/technica/production/industry/construction/house-system.md) — the door and envelope the lock is fitted to.
+- [House System](/view.html?p=notes/technica/construction/house-system.md) — the door and envelope the lock is fitted to.
 - [Mechanical System](/view.html?p=notes/technica/production/industry/imachinary/mechanical-system.md) — the mechanism family the lock belongs to.
 - [Technical Object Taxonomy](/corpus/notes/technica/technical-object-taxonomy.html) — the classification of the technical object and its good reading.
 
@@ -100,7 +100,7 @@ The lock is a good that sells **security**, not metal. Four things follow:
 - [Good](/view.html?p=notes/social/good/good.md) — the good taxonomy this note is classified under.
 - [Product](/view.html?p=notes/social/good/product.md) — the product reading of a good.
 - [Products](/view.html?p=notes/technica/production/readme.md) — the product shelf this note is filed on.
-- [House System](/view.html?p=notes/technica/production/industry/construction/house-system.md) · [Mechanical System](/view.html?p=notes/technica/production/industry/imachinary/mechanical-system.md) — the technical-object context.
+- [House System](/view.html?p=notes/technica/construction/house-system.md) · [Mechanical System](/view.html?p=notes/technica/production/industry/imachinary/mechanical-system.md) — the technical-object context.
 - [Technical Object Taxonomy](/corpus/notes/technica/technical-object-taxonomy.html) — the classification of the technical object.
 - [Certification](/view.html?p=notes/social/collective/governance/domain/regulation/certification.md) — the standards and conformity reading.
 - [Lock and Key Model](/view.html?p=notes/nature/result/lock-and-key-model.md) — the biochemical namesake, a different object.

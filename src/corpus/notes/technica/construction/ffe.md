@@ -1,10 +1,12 @@
 ---
-tags: [note, production]
+tags: [note, technica, construction, ffe, interior, design]
 ---
 
 # Furniture, Fixtures, and Equipment (FF&E)
 
 > **FF&E** refers to the movable and non-structural items—such as furniture, removable fixtures, and operational equipment—required to make an interior space functional, usable, and complete, without being part of the building’s permanent construction.
+>
+> It is a component set of the [Interior Environment](/view.html?p=notes/technica/construction/interior-environment.md), specified by [Interior Design](/view.html?p=notes/technica/construction/interior.md).
 
 ## Formulation
 

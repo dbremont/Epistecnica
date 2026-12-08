@@ -298,6 +298,49 @@ Colortecnica master (`readme.md`), `colorimetry.md`, `color-reproduction.md` and
   cross-links them and does not duplicate them.
 - Run `make notes-index` afterwards, as for any corpus edit.
 
+## Agrotecnica corpus
+
+`/corpus/notes/technica/agrotecnica/` holds the cultivated-yield shelf. The
+master is `agrotecnica.md` (the routing map and reading order), and the shelf
+owns the plant and animal technique sets beside the crop, soil, water and
+pasture notes.
+
+- The plant sets are `plant-cultivation-technical-domain.md`,
+  `plant-health-technical-set.md` and `plant-genetic-improvement.md`; the animal
+  sets are `animal-husbandry-technical-set.md`, `animal-health-technical-set.md`,
+  `dairy-husbandry.md` and `livestock-breeding-and-genetics.md`;
+  `food-production-technical-domain.md` is the super-domain over both sides.
+- The notes were moved out of `technica/general/` (2026-12-08) where they had
+  been left behind when the agrotecnica shelf was seeded. The science reading
+  stays in `miscellanea/discipline/engineering/agricultural-science.md`, the
+  sector and post-harvest chain in
+  `technica/production/industry/agrifood/`, and the farm buildings in
+  `technica/construction/`.
+- They carry canonical instance-decomposition tables, so regenerate the atlas
+  (`make atlas-index`) after editing one.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
+## Construction corpus
+
+`/corpus/notes/technica/construction/` holds the building-technique shelf: the
+Construction master (`readme.md`), the building-kind notes, the practice and
+systems, the dwelling and interior cluster and the civil works.
+
+- The building kinds are `building.md` (the taxonomy),
+  `residential-building.md`, `agricultural-building.md`,
+  `industrial-building.md`, `commercial-building.md`,
+  `institutional-building.md`, `transport-building.md` and `civil-works.md`.
+- The practice and systems are `construction-technology.md`, `masonry.md` and
+  `hvac-system.md`; the dwelling cluster is `house.md`, `house-system.md` and
+  `house/`; the interior cluster is `interior.md`, `interior-environment.md` and
+  `ffe.md`; the civil work is `dam-system.md`.
+- The shelf was gathered out of `technica/general/`,
+  `technica/urbantecnica/` (housing) and the construction industry directory
+  (2026-12-08). The **industry** reading stays in
+  `technica/production/industry/construction/`, the settlement in
+  `technica/urbantecnica/`, and the materials in `technica/materiotecnia/`.
+- Run `make notes-index` afterwards, as for any corpus edit.
+
 ## Literature corpus
 
 `/corpus/notes/miscellanea/literature/` holds the literary-studies shelf: the

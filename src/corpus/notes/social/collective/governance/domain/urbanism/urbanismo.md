@@ -115,7 +115,7 @@ These are just a few examples of the instrumentation and data collection methods
 
 - [Urbanism (technical shelf)](/view.html?p=notes/technica/urbantecnica/readme.md)
 - [Architecture](/view.html?p=notes/technica/urbantecnica/architecture.md)
-- [Residential Building](/view.html?p=notes/technica/urbantecnica/residential-building.md)
+- [Residential Building](/view.html?p=notes/technica/construction/residential-building.md)
 - [Urban Design](/view.html?p=notes/technica/urbantecnica/urban-design.md)
 - [Urban Mobility](/view.html?p=notes/technica/urbantecnica/urban-mobility.md)
 - [Urban Drainage System](/view.html?p=notes/technica/urbantecnica/urban-drainage-system.md)

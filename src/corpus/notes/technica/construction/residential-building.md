@@ -1,8 +1,12 @@
 ---
-tags: [note, technica, urbanism]
+tags: [note, technica, construction, residential]
 ---
 
 # Residential Building
+
+> The housing typology: the forms a dwelling takes — detached, attached, stacked, shared, temporary or specialised — and the construction solutions each form implies.
+
+The typology is the residential member of the [Building](/view.html?p=notes/technica/construction/building.md) taxonomy. The technical systems of a single dwelling are in [House System](/view.html?p=notes/technica/construction/house-system.md); the household reading is in [House](/view.html?p=notes/technica/construction/house.md).
 
 ## 🏠Taxonomy of Housing Solutions
 
@@ -60,6 +64,13 @@ tags: [note, technica, urbanism]
 |                                         | Informal Rental Housing              | Unregulated rental units within informal settlements.                                    | Low-income tenants                                |
 | **10. Commercial & Mixed-Use Housing**  | Serviced Apartments                  | Fully furnished apartments with hotel-like amenities.                                    | Business travelers, temporary residents           |
 |                                         | Mixed-Use Developments               | Buildings or complexes with combined residential, commercial, and retail spaces.         | Urban dwellers, businesses                        |
+
+## Read it with
+
+- [Building](/view.html?p=notes/technica/construction/building.md) — the building taxonomy.
+- [House System](/view.html?p=notes/technica/construction/house-system.md) — the dwelling as a serviced technical system.
+- [Agricultural Building](/view.html?p=notes/technica/construction/agricultural-building.md) — the farm edifice the rural house is paired with.
+- [Urbantecnica](/view.html?p=notes/technica/urbantecnica/readme.md) — the settlement the housing stock forms.
 
 ## References
 

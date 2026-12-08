@@ -214,8 +214,8 @@ Three frames act on the same object at different scales, and the corpus files ea
 - [Microclimate Engineering](/view.html?p=notes/technica/urbantecnica/microclimate-engineering.md) — the urban climate the fabric produces
 - [Waste Management & Valorisation](/view.html?p=notes/technica/urbantecnica/waste-management-valorisation.md) — the waste system of the settlement
 - [Architecture](/view.html?p=notes/technica/urbantecnica/architecture.md) — the building scale the city aggregates
-- [Residential Building](/view.html?p=notes/technica/urbantecnica/residential-building.md) — the dwelling stock's building type
-- [Construction Technology](/view.html?p=notes/technica/production/industry/construction/construction-technology.md) — how the fabric is built
+- [Residential Building](/view.html?p=notes/technica/construction/residential-building.md) — the dwelling stock's building type
+- [Construction Technology](/view.html?p=notes/technica/construction/construction-technology.md) — how the fabric is built
 - [Construction Project System](/view.html?p=notes/technica/production/industry/construction/construction-project-system.md) — the project form that delivers it
 - [Logistics System](/view.html?p=notes/technica/production/industry/logistic/logistics-system.md) — the goods flow the city depends on
 - [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the energy systems the city hosts

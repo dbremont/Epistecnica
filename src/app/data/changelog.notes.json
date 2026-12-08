@@ -100453,6 +100453,11 @@
     "summary": "Retarget the moved domain-shelf links after the promotion of Agrotecnica, Biotecnica, Fisicatecnica, Materiotecnia, Urbantecnica and Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584",
     "before": "5f2dcccdc2539d0a1fbcd2fb5f61730ae98841fc"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -152741,6 +152746,11 @@
     "summary": "Add see-also links to the Nuclear Technical Domain and Nuclear Industry.",
     "commit": "17006429196e46b2916ac73cfe2e88a3e808f862",
     "before": "6555688ad2b41f8b9291a10bd884391eed04a2f3"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -154666,35 +154676,50 @@
   ]
  },
  {
-  "file_path": "technica/general/house/cleaning/readme.md",
+  "file_path": "technica/construction/house/cleaning/readme.md",
   "logs": [
    {
     "date": "2026-10-24",
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
  {
-  "file_path": "technica/general/house/nutrition/readme.md",
+  "file_path": "technica/construction/house/nutrition/readme.md",
   "logs": [
    {
     "date": "2026-10-24",
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
  {
-  "file_path": "technica/general/house/readme.md",
+  "file_path": "technica/construction/house/readme.md",
   "logs": [
    {
     "date": "2026-10-24",
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
@@ -157286,11 +157311,16 @@
     "kind": "refactor",
     "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
  {
-  "file_path": "technica/urbantecnica/residential-building.md",
+  "file_path": "technica/construction/residential-building.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -157327,6 +157357,11 @@
     "kind": "refactor",
     "summary": "Rename the Urbanism shelf to Urbantecnica and move it from technica/general/ to technica/.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
@@ -170346,6 +170381,11 @@
     "kind": "move",
     "summary": "Move from miscellanea/personal/house/readme.md: consolidate the personal corpus under the Autoregia shelf.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -171863,6 +171903,11 @@
     "kind": "refactor",
     "summary": "Rename the Color shelf to Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -171921,6 +171966,11 @@
     "kind": "refactor",
     "summary": "Rename the Color shelf to Colortecnica.",
     "commit": "e75f2af1026007d3721b39b33b7338b4ef5b1584"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -181343,6 +181393,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -181411,6 +181466,11 @@
     "kind": "move",
     "summary": "Move the good note into the industry that makes it (unclassified/good/). The catalog stays at the production root; the inbound links are retargeted.",
     "commit": "9b8190485a982bfd6d57d0e41885f1383b94b4ca"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -182483,18 +182543,23 @@
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/construction-technology.md",
+  "file_path": "technica/construction/construction-technology.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/dam-system.md",
+  "file_path": "technica/construction/dam-system.md",
   "logs": [
    {
     "date": "2026-12-03",
@@ -182508,28 +182573,43 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/house-system.md",
+  "file_path": "technica/construction/house-system.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
  {
-  "file_path": "technica/production/industry/construction/interior-environment.md",
+  "file_path": "technica/construction/interior-environment.md",
   "logs": [
    {
     "date": "2026-12-03",
     "kind": "move",
     "summary": "Move the technical element into its industry directory (construction/); the industry root keeps only the sector readme and the tecnoscience note.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
    }
   ]
  },
@@ -184129,6 +184209,11 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/geotechnical-engineering.md to miscellanea/discipline/engineering/geotechnical-engineering.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -184169,6 +184254,11 @@
     "kind": "move",
     "summary": "Move from miscellanea/discipline/structural-mechanics.md to miscellanea/discipline/engineering/structural-mechanics.md into the engineering shelf as part of the discipline-shelf reorganization. Retarget links after the move.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  },
@@ -185165,6 +185255,156 @@
     "kind": "refactor",
     "summary": "Move into the Agrotecnica shelf: the plant and animal technique sets belong with the cultivated field and herd.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/house.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/masonry.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/hvac-system.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/interior.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/ffe.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Move into the Construction shelf: the building kind, system and civil-work notes belong with the construction technique."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/general/construction.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Merge into technica/construction/construction-technology.md and remove the duplicate note; the core areas, technical-object taxonomy, process and trends are kept there."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Construction master: the shelf scope, building kinds, practice and systems, boundaries and reading order."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Building note: the edifice as a technical object, the building-kind taxonomy, construction systems and the life cycle."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/agricultural-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Agricultural Building note: the farm edifice families and their ventilation, biosecurity, span, moisture and effluent constraints."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/industrial-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Industrial Building note: production halls, process plants, warehouses, data centres and their design drivers."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/commercial-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Commercial Building note: offices, retail, hospitality and mixed use, with their fit-out and envelope drivers."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/institutional-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Institutional Building note: education, health, government, culture, worship and research buildings."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/transport-building.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Transport Building note: stations, terminals, hangars, logistics hubs and parking structures."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/construction/civil-works.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Add the Civil Works note: dams, bridges, tunnels, roads, retaining and marine works as construction without a habitable interior."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/urbanism/urbanismo.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Retarget links after the building notes moved into the Construction shelf."
    }
   ]
  }

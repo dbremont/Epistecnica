@@ -1,13 +1,12 @@
 ---
-tags: [note, production]
+tags: [note, technica, construction, masonry]
 ---
 
 # Masonry
 
-: 7
+> **Masonry** is construction in units — stone, brick, block — laid with a binder and relied on mainly in compression. It is the oldest structural tradition in the built environment and still the material logic of low-rise walls, piers, arches and historic fabric.
 
-> …
-> 
+The construction-rock and binder tables below are the material side; the practice that assembles them is [Construction Technology](/view.html?p=notes/technica/construction/construction-technology.md), and the resulting wall is part of the [Building](/view.html?p=notes/technica/construction/building.md) envelope and structure.
 
 ## Construction Rock
 

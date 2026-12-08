@@ -1,14 +1,14 @@
 ---
-tags: [note, production]
+tags: [note, technica, construction, house]
 ---
 
 # House
 
-: 5
+> The dwelling read as a set of systems: the structure that carries it, the envelope that protects it, the services that keep it habitable, and the interior, security and grounds that make it a home.
 
-# **House**
+It is the household reading of the [House System](/view.html?p=notes/technica/construction/house-system.md) and the residential case of the [Building](/view.html?p=notes/technica/construction/building.md) taxonomy. The systems table is the checklist a dweller, buyer or inspector uses; the technical decomposition of the same object is in the House System note.
 
-## **Systems**
+## Systems
 
 > …
 > 
@@ -48,7 +48,14 @@ tags: [note, production]
 | **Smart and Security Features** | Presence and functionality of smart home devices (thermostats, lights) and security systems (cameras, alarms). | 1-10 | 5% | Adds modern convenience and safety. |
 | **Sustainability** | Energy efficiency (solar panels, insulation, windows), water-saving features, and eco-friendly materials. | 1-10 | 5% | Consider long-term cost savings. |
 
-## **References**
+## Read it with
+
+- [House System](/view.html?p=notes/technica/construction/house-system.md) — the dwelling decomposed as a production technical system.
+- [Residential Building](/view.html?p=notes/technica/construction/residential-building.md) — the housing typology.
+- [HVAC System](/view.html?p=notes/technica/construction/hvac-system.md) — the indoor climate service.
+- [Building](/view.html?p=notes/technica/construction/building.md) — the building taxonomy.
+
+## References
 
 - [https://en.wikipedia.org/wiki/House](https://en.wikipedia.org/wiki/House)
 - [https://en.wikipedia.org/wiki/Plumbing](https://en.wikipedia.org/wiki/Plumbing)

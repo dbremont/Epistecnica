@@ -660,6 +660,29 @@ the store.
   decision-making, the social interaction unit, the communication shelf and the
   Autoregia personal negotiation guide.
 
+- **Agrotecnica is the cultivated-yield shelf** (`technica/agrotecnica/`): the
+  Agrotecnica master (`agrotecnica.md`) maps the domain, and the shelf owns the
+  plant and animal technique sets — `plant-cultivation-technical-domain.md`,
+  `plant-health-technical-set.md`, `plant-genetic-improvement.md`,
+  `animal-husbandry-technical-set.md`, `animal-health-technical-set.md`,
+  `dairy-husbandry.md`, `livestock-breeding-and-genetics.md` and the
+  super-domain `food-production-technical-domain.md` — beside the crop, soil,
+  water and pasture notes. The science stays in
+  `miscellanea/discipline/engineering/agricultural-science.md` and the sector
+  in `technica/production/industry/agrifood/`.
+
+- **Construction is the building-technique shelf** (`technica/construction/`):
+  the Construction master (`readme.md`) routes the technical domain. It owns
+  the building-kind taxonomy (`building.md`, `residential-building.md`,
+  `agricultural-building.md`, `industrial-building.md`, `commercial-building.md`,
+  `institutional-building.md`, `transport-building.md`, `civil-works.md`), the
+  practice and systems (`construction-technology.md`, `masonry.md`,
+  `hvac-system.md`), the dwelling and interior cluster (`house.md`,
+  `house-system.md`, `house/`, `interior.md`, `interior-environment.md`,
+  `ffe.md`) and the civil work (`dam-system.md`). The construction **industry**
+  stays in `technica/production/industry/construction/`; the settlement the
+  works compose stays in `technica/urbantecnica/`.
+
 - **Colortecnica is the color-technology shelf** (`technica/colortecnica/`): the
   Colortecnica master (`readme.md`) routes the technical domains; `colorimetry.md`
   carries the stimulus, observer, tristimulus, color spaces, difference metrics
@@ -671,11 +694,14 @@ the store.
 
 - **The domain shelves are top-level** (`technica/agrotecnica/`,
   `technica/biotecnica/`, `technica/fisicatecnica/`, `technica/materiotecnia/`,
-  `technica/urbantecnica/`, `technica/colortecnica/`): the five former
-  `technica/general/` domain directories were promoted out of `general/`, and
-  `urbanism` was renamed `urbantecnica`. `general/` keeps the cross-industry
-  toolkit and the loose technique notes; a domain shelf lives beside the other
-  technica shelves, not inside `general/`.
+  `technica/urbantecnica/`, `technica/colortecnica/`,
+  `technica/construction/`): the five former `technica/general/` domain
+  directories were promoted out of `general/`, and `urbanism` was renamed
+  `urbantecnica`. `construction` was added as a top-level shelf when the
+  building notes were gathered out of `general/` and the construction industry
+  shelf. `general/` keeps the cross-industry toolkit and the loose technique
+  notes; a domain shelf lives beside the other technica shelves, not inside
+  `general/`.
 
 - **Literature is the literary-studies shelf** (`miscellanea/literature/`): the
   Literatura master (`readme.md`), the genre notes, the rhetorical-figure notes,

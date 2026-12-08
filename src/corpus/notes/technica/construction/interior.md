@@ -1,10 +1,12 @@
 ---
-tags: [note, production]
+tags: [note, technica, construction, interior, design]
 ---
 
 # Interior Design
 
 > The discipline concerned with shaping interior spaces into coherent, functional, and expressive environments that support human activity and perception.
+>
+> It is the practice whose system is [Interior Environment](/view.html?p=notes/technica/construction/interior-environment.md) and whose components are [FF&E](/view.html?p=notes/technica/construction/ffe.md). The building shell it inhabits is read in [Building](/view.html?p=notes/technica/construction/building.md).
 
 ## Formulation
 

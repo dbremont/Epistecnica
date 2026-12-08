@@ -1,10 +1,10 @@
 ---
-tags: [note, house, habitat]
+tags: [note, technica, construction, house, habitat]
 ---
 
 # House System
 
-> The **House System** is the house as a micro-environment technical system with a habitat schema, structure, functions, and object taxonomy. Source: Produceologia `docs/Production/Technique/Breviarium/House/` (read-only import; the original is untouched).
+> The **House System** is the house as a micro-environment technical system with a habitat schema, structure, functions, and object taxonomy. It is the technical decomposition behind [House](/view.html?p=notes/technica/construction/house.md) and the residential member of [Building](/view.html?p=notes/technica/construction/building.md). Source: Produceologia `docs/Production/Technique/Breviarium/House/` (read-only import; the original is untouched).
 
 ## Formulation
 
