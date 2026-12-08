@@ -142,8 +142,8 @@ Every filter involves trade-offs.
 | **Filter** | **Description** | **Typical Usage** |
 | --- | --- | --- |
 | Identity Filter | Returns the input unchanged | Baseline/reference |
-| Moving Average (SMA) | Local averaging operator | Noise reduction, trend estimation |
-| Exponential Moving Average (EMA) | Recursive weighted average | Online smoothing, finance |
+| [Moving Average (SMA)](/view.html?p=notes/epistemica/observational/filter/moving-average.md) | Local averaging operator | Noise reduction, trend estimation |
+| [Exponential Moving Average (EMA)](/view.html?p=notes/epistemica/observational/filter/moving-average.md) | Recursive weighted average | Online smoothing, finance |
 | Gaussian Filter | Convolution with a Gaussian kernel | Image processing, signal denoising |
 | Median Filter | Replaces each sample with the neighborhood median | Removing impulsive (salt-and-pepper) noise |
 | Wiener Filter | Minimum mean-square-error linear estimator | Signal restoration under Gaussian noise |

@@ -39,7 +39,7 @@ tags: [note, framework]
 | Covariance Intersection (CI) |  |  |  |  |
 | Moving Horizon Estimation (MHE) |  |  |  |  |
 | Ensemble Kalman Filter (EnKF) |  |  |  |  |
-| Moving Average Filter |  |  |  |  |
+| [Moving Average Filter](/view.html?p=notes/epistemica/observational/filter/moving-average.md) | A simple linear smoother that replaces each value with a local average; a low-pass filter with lag. | Linear, Time-invariant | Fixed window, causal trailing or non-causal centered form | Noise reduction, trend estimation, signal smoothing |
 | Luenberger Observer |  |  |  |  |
 
 ## References

@@ -19379,6 +19379,11 @@
     "summary": "Repoint a link after the mapping-scope rename.",
     "commit": "80b06d2c8f53289f91b85b30a970487fd7e964f6",
     "before": "5188787ce5aaf5749f7a9b3f5afc554ff7e1d7e7"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Link the Moving Average (SMA) and Exponential Moving Average (EMA) rows to the new moving-average note."
    }
   ]
  },
@@ -25266,6 +25271,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/smoothing.md to epistemica/singular/smoothing.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Add a definition and link the smoothing stub to the moving-average note."
    }
   ]
  },
@@ -25367,6 +25377,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "summary": "Fill the Moving Average Filter row and link it to the moving-average note."
    }
   ]
  },
@@ -184222,6 +184237,16 @@
     "kind": "feat",
     "summary": "Add the Whirlpool Corporation firm note: the appliance manufacturer's identity, brand portfolio, corporate history, manufacturing footprint, business model, product-safety record and strategic position.",
     "commit": "752a18f63bcc1029f11150d5cf4bb8b705504667"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observational/filter/moving-average.md",
+  "logs": [
+   {
+    "date": "2026-12-07",
+    "kind": "feat",
+    "summary": "Add the moving-average note: definition, SMA/centered/WMA/EMA variants, boxcar low-pass reading, lag, endpoint effects, window choice, limits, and the distinction from the MA(q) model."
    }
   ]
  }
