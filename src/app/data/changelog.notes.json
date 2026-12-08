@@ -184187,7 +184187,9 @@
    {
     "date": "2026-12-07",
     "kind": "fix",
-    "summary": "Correct the convexity sentence: the barbell gains more when rates fall and loses less when rates rise, not the reverse."
+    "summary": "Correct the convexity sentence: the barbell gains more when rates fall and loses less when rates rise, not the reverse.",
+    "commit": "283db02d072584907b14d3c3ac003792bf337937",
+    "before": "350128e28a1e2cb7a17c36050dcb77a36dbf1d71"
    }
   ]
  }
