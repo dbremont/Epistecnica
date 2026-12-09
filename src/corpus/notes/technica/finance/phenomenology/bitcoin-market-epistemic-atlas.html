@@ -112,6 +112,9 @@
     .lede { margin: 0 0 1.4rem; max-width: 76ch; color: var(--text-secondary); font-size: 0.98rem; }
     .lede strong { color: var(--text-primary); font-weight: 600; }
 
+    .intro-quote { margin: 0 0 1rem; padding: 0.15rem 0 0.15rem 1rem; border-left: 2px solid var(--accent-gold); color: var(--text-secondary); font-size: 0.95rem; max-width: 80ch; }
+    .intro-quote strong { color: var(--text-primary); font-weight: 600; }
+
     .stat-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.1rem; }
     .stat { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border-subtle); background: var(--card-bg); border-radius: 7px; padding: 0.4rem 0.7rem; }
     .stat b { color: var(--text-primary); font-weight: 500; }
@@ -192,6 +195,31 @@
     td.lvl { font-family: var(--font-mono); font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c); }
     td.ver-cell { font-family: var(--font-mono); font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--vc); }
 
+    /* ---------- detail dialog ---------- */
+    .mchip { background: none; border: 0; padding: 0.1rem 0; text-align: left; cursor: pointer; font-family: inherit; }
+    dialog.detail { border: 1px solid color-mix(in srgb, var(--accent-gold) 35%, var(--border-subtle)); border-radius: 14px; background: var(--bg-card); color: var(--text-primary); width: min(640px, calc(100vw - 2rem)); max-height: 86vh; padding: 0; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8); }
+    dialog.detail::backdrop { background: rgba(0,0,0,.55); backdrop-filter: blur(3px); }
+    .detail-head { display: flex; align-items: flex-start; gap: 1rem; padding: 1rem 1.1rem 0.8rem; border-bottom: 1px solid var(--border-subtle); }
+    .detail-head .code { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em; color: var(--text-muted); }
+    .detail-head h2 { margin: 0.15rem 0 0; font-size: 1.15rem; font-weight: 650; }
+    .detail-close { margin-left: auto; background: transparent; border: 1px solid var(--border-subtle); color: var(--text-muted); border-radius: 7px; width: 30px; height: 30px; cursor: pointer; font-size: 1rem; line-height: 1; }
+    .detail-close:hover { color: var(--text-primary); border-color: var(--accent-gold); }
+    .detail-body { padding: 0.9rem 1.1rem 1rem; overflow-y: auto; max-height: calc(86vh - 9rem); }
+    .detail-body p { margin: 0 0 0.7rem; font-size: 0.86rem; color: var(--text-secondary); }
+    .detail-body .form { display: block; font-family: var(--font-mono); font-size: 0.64rem; color: var(--accent-gold); margin-bottom: 0.7rem; }
+    .detail-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0 0 0.7rem; }
+    .detail-chips .src { font-size: 0.5rem; }
+    .detail-move { border-top: 1px dashed var(--border-subtle); padding-top: 0.6rem; margin-top: 0.2rem; font-size: 0.76rem; color: var(--text-muted); font-style: italic; }
+    .detail-foot { display: flex; align-items: center; gap: 0.6rem; padding: 0.7rem 1.1rem; border-top: 1px solid var(--border-subtle); }
+    .detail-foot button { background: transparent; border: 1px solid var(--border-subtle); color: var(--text-secondary); border-radius: 7px; font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.35rem 0.6rem; cursor: pointer; }
+    .detail-foot button:hover { color: var(--accent-gold); border-color: var(--accent-gold); }
+    .detail-foot .pos { margin-left: auto; font-family: var(--font-mono); font-size: 0.55rem; color: var(--text-muted); }
+    tr[data-code] { cursor: pointer; }
+    tr[data-code]:hover td { background: color-mix(in srgb, var(--accent-gold) 5%, transparent); }
+    tr[data-code]:focus-visible { outline: 2px solid var(--accent-gold); outline-offset: -2px; }
+    .leaf[data-code] { cursor: pointer; }
+    .leaf[data-code]:focus-visible { outline: 2px solid var(--c); outline-offset: -2px; }
+
     .empty { display: none; text-align: center; color: var(--text-muted); padding: 2.6rem 1rem; border: 1px dashed var(--border-subtle); border-radius: 12px; font-size: 0.85rem; }
     .empty.show { display: block; }
     .foot { max-width: 1280px; margin: 2.4rem auto 0; padding: 1.2rem 2rem 0; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; justify-content: space-between; font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
@@ -232,7 +260,8 @@
       <span class="here">bitcoin-market-epistemic-atlas</span>
     </div>
 
-    <h1 class="note-title">Bitcoin Market Epistemic Atlas</h1>
+    <div class="kicker">Atlas</div>
+    <h1 class="note-title">Phenomenology (Bitcoin Market) → Epistemic Access → Representation</h1>
     <div class="note-meta">
       <span class="chip gold">atlas</span>
       <span class="chip">live note</span>
@@ -241,11 +270,13 @@
       <span class="chip">#phenomenology</span>
     </div>
 
-    <p class="lede">
-      The complete map of the instruments through which an observer reaches the Bitcoin market.
-      <strong>Five epistemic levels — observe, measure, analyse, infer, construct — crossed with the nine access interfaces that produce the data, and a veracity verdict on every construction.</strong>
-      A price print is observed from the tape; a market cap is measured; an MVRV ratio is analysed; a causal claim is inferred; and a construction — stock-to-flow, say — is the result the inquiry leaves behind, with a level of veracity attached.
-    </p>
+    <blockquote class="intro-quote">
+      <p>Your structure describes an epistemic transformation: <strong>Reality → Epistemic Access → Representation</strong></p>
+    </blockquote>
+
+    <blockquote class="intro-quote">
+      <p>The distinction between under-determination and over-determination concerns how much of reality is selected, constrained, or specified through that process.</p>
+    </blockquote>
 
     <div class="stat-row">
       <span class="stat"><b id="total-count">0</b> elements</span>
@@ -307,6 +338,25 @@
       <span>observe → measure → analyse → infer → construct</span>
     </footer>
   </div>
+
+  <dialog class="detail" id="detail" aria-labelledby="detail-title">
+    <div class="detail-head">
+      <div><div class="code" id="detail-code"></div><h2 id="detail-title"></h2></div>
+      <button type="button" class="detail-close" id="detail-close" aria-label="Close">×</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-chips" id="detail-chips"></div>
+      <p id="detail-desc"></p>
+      <span class="form" id="detail-form"></span>
+      <div class="detail-chips" id="detail-srcs"></div>
+      <div class="detail-move" id="detail-move"></div>
+    </div>
+    <div class="detail-foot">
+      <button type="button" id="detail-prev">← Prev</button>
+      <button type="button" id="detail-next">Next →</button>
+      <span class="pos" id="detail-pos"></span>
+    </div>
+  </dialog>
 
   <script>
   (function () {
@@ -449,7 +499,7 @@
     function lvColor(id) { return 'var(--lv-' + id + ')'; }
     function verColor(v) { return 'var(--ver-' + v + ')'; }
 
-    var state = { q: '', level: '', source: '', veracity: '', view: 'map' };
+    var state = { q: '', level: '', source: '', veracity: '', view: 'map', element: '' };
 
     function filtered() {
       var q = state.q.toLowerCase();
@@ -479,7 +529,7 @@
             html += '<span class="n">' + cell.length + '</span>';
             cell.forEach(function (e) {
               var vc = e.veracity ? ' style="--vc:' + verColor(e.veracity) + '" data-ver="' + e.veracity + '"' : '';
-              html += '<a class="mchip"' + vc + ' href="#' + e.code + '" title="' + esc(e.name) + '"><span class="c">' + e.code + '</span>' + esc(e.name) + '</a>';
+              html += '<button type="button" class="mchip"' + vc + ' data-code="' + e.code + '" title="' + esc(e.name) + '"><span class="c">' + e.code + '</span>' + esc(e.name) + '</button>';
             });
           } else {
             html += '<span class="emptycell">—</span>';
@@ -504,7 +554,7 @@
           '<p>' + esc(l.desc) + '</p></div><span class="chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>' +
           '<div class="leaves">';
         items.forEach(function (e) {
-          html += '<article class="leaf" id="' + e.code + '">' +
+          html += '<article class="leaf" id="' + e.code + '" data-code="' + e.code + '" tabindex="0" role="button">' +
             '<div class="leaf-code">' + e.code + '</div><h4>' + esc(e.name) + '</h4>' +
             '<p>' + esc(e.desc) + '</p>' +
             (e.form ? '<span class="form">' + esc(e.form) + '</span>' : '') +
@@ -525,7 +575,7 @@
     function renderTable(list) {
       var host = $('#view-table');
       var rows = list.map(function (e) {
-        return '<tr><td class="code">' + e.code + '</td><td>' + esc(e.name) + '</td>' +
+        return '<tr data-code="' + e.code + '" tabindex="0" role="button"><td class="code">' + e.code + '</td><td>' + esc(e.name) + '</td>' +
           '<td class="lvl" style="--c:' + lvColor(e.level) + '">' + esc(byLevel[e.level].name) + '</td>' +
           '<td>' + e.sources.map(function (s) { return esc(byId[s] ? byId[s].name : s); }).join(', ') + '</td>' +
           '<td>' + (e.veracity ? '<span class="ver" style="--vc:' + verColor(e.veracity) + '">' + esc(VERACITY[e.veracity].label) + '</span>' : '—') + '</td>' +
@@ -558,6 +608,7 @@
       if (state.source) p.set('source', state.source);
       if (state.veracity) p.set('veracity', state.veracity);
       if (state.q) p.set('q', state.q);
+      if (state.element) p.set('element', state.element);
       var qs = p.toString();
       history.replaceState(null, '', qs ? ('?' + qs) : location.pathname);
     }
@@ -569,6 +620,7 @@
       state.source = p.get('source') || '';
       state.veracity = p.get('veracity') || '';
       state.q = p.get('q') || '';
+      state.element = p.get('element') || '';
     }
 
     /* ============ 5. CONTROLS ============ */
@@ -589,12 +641,86 @@
       });
     }
 
-    /* ============ 6. BOOT ============ */
+    /* ============ 6. DETAIL DIALOG ============ */
+    var detail = document.getElementById('detail');
+    var lastTrigger = null;
+
+    function byCode(code) {
+      for (var i = 0; i < ELEMENTS.length; i++) if (ELEMENTS[i].code === code) return ELEMENTS[i];
+      return null;
+    }
+
+    function openDetail(code, trigger) {
+      var e = byCode(code);
+      if (!e) return;
+      lastTrigger = trigger || lastTrigger;
+      state.element = code;
+      $('#detail-code').textContent = e.code + ' · ' + byLevel[e.level].name;
+      $('#detail-title').textContent = e.name;
+      var chips = '<span class="ver" style="--vc:' + lvColor(e.level) + ';color:' + lvColor(e.level) + ';border-color:color-mix(in srgb,' + lvColor(e.level) + ' 45%, transparent);background:color-mix(in srgb,' + lvColor(e.level) + ' 10%, transparent)">' + esc(byLevel[e.level].name) + '</span>';
+      if (e.veracity) {
+        chips += '<span class="ver" style="--vc:' + verColor(e.veracity) + '" title="' + esc(VERACITY[e.veracity].desc) + '">' + esc(VERACITY[e.veracity].label) + '</span>';
+      }
+      $('#detail-chips').innerHTML = chips;
+      $('#detail-desc').textContent = e.desc;
+      $('#detail-form').textContent = e.form || '';
+      $('#detail-form').style.display = e.form ? '' : 'none';
+      $('#detail-srcs').innerHTML = e.sources.map(function (s) { return '<span class="src">' + esc(byId[s] ? byId[s].name : s) + '</span>'; }).join('');
+      var move = $('#detail-move');
+      move.textContent = e.move ? ('What would move it: ' + e.move) : '';
+      move.style.display = e.move ? '' : 'none';
+
+      var list = filtered();
+      var idx = list.map(function (x) { return x.code; }).indexOf(code);
+      var pos = $('#detail-pos');
+      pos.textContent = idx >= 0 ? ((idx + 1) + ' of ' + list.length) : '';
+      $('#detail-prev').disabled = idx <= 0;
+      $('#detail-next').disabled = idx < 0 || idx >= list.length - 1;
+      $('#detail-prev').dataset.code = idx > 0 ? list[idx - 1].code : '';
+      $('#detail-next').dataset.code = idx >= 0 && idx < list.length - 1 ? list[idx + 1].code : '';
+      $('#detail-prev').style.opacity = idx <= 0 ? '0.4' : '1';
+      $('#detail-next').style.opacity = (idx < 0 || idx >= list.length - 1) ? '0.4' : '1';
+
+      if (!detail.open) detail.showModal();
+      syncURL();
+    }
+
+    function closeDetail() {
+      if (detail.open) detail.close();
+    }
+
+    detail.addEventListener('close', function () {
+      state.element = '';
+      syncURL();
+      if (lastTrigger && lastTrigger.focus) { try { lastTrigger.focus(); } catch (e) {} }
+    });
+
+    document.getElementById('detail-close').addEventListener('click', closeDetail);
+    document.getElementById('detail-prev').addEventListener('click', function () {
+      var code = this.dataset.code; if (code) openDetail(code, this);
+    });
+    document.getElementById('detail-next').addEventListener('click', function () {
+      var code = this.dataset.code; if (code) openDetail(code, this);
+    });
+
+    document.addEventListener('click', function (ev) {
+      var el = ev.target.closest('[data-code]');
+      if (el && !el.closest('dialog')) { ev.preventDefault(); openDetail(el.dataset.code, el); }
+    });
+
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Enter' && ev.key !== ' ') return;
+      var el = ev.target.closest('[data-code]');
+      if (el && !el.closest('dialog') && ev.target === el) { ev.preventDefault(); openDetail(el.dataset.code, el); }
+    });
+
+    /* ============ 7. BOOT ============ */
     readURL();
     $('#total-count').textContent = ELEMENTS.length;
     $('#construct-count').textContent = ELEMENTS.filter(function (e) { return e.level === 'construct'; }).length;
     initControls();
     render();
+    if (state.element) openDetail(state.element, null);
   })();
   </script>
 
