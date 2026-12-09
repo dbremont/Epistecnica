@@ -111250,7 +111250,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Decompose the practice as a technical element: the Technical Practice typing and its ambiguity readings, the instance narrative, the canonical 167-row decomposition table (purposes, problems, market model and parameters, constraints, resources, requirements, standards, principles, frameworks, strategies, tasks and the execution algorithm chain to its acts, constitutive techniques, interfaces, agents, institutions, evaluations, feedback, mechanisms, capabilities, dependencies, trade-offs, hazards, risks, failures, evolution, lifecycle), and the conceptuum evaluation; the role taxonomy and technique list stay as supporting sections."
+    "summary": "Decompose the practice as a technical element: the Technical Practice typing and its ambiguity readings, the instance narrative, the canonical 167-row decomposition table (purposes, problems, market model and parameters, constraints, resources, requirements, standards, principles, frameworks, strategies, tasks and the execution algorithm chain to its acts, constitutive techniques, interfaces, agents, institutions, evaluations, feedback, mechanisms, capabilities, dependencies, trade-offs, hazards, risks, failures, evolution, lifecycle), and the conceptuum evaluation; the role taxonomy and technique list stay as supporting sections.",
+    "commit": "d568068eda13b7551bde01edb7572674e86b3ac8",
+    "before": "eb57ab32ae7999f4cd5a6b5dee7210494174e1ec"
    }
   ]
  },
