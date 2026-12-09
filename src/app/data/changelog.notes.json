@@ -16912,66 +16912,46 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/attention.md",
+  "file_path": "epistemica/observational/attention.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Attention from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/attention.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/bayes-estimator.md",
+  "file_path": "epistemica/observational/bayes-estimator.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Bayes Estimator from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/bayes-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/bayes-theorem.md",
+  "file_path": "epistemica/observational/bayes-theorem.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Bayes’ Theorem from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/bayes-theorem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/betting.md",
+  "file_path": "epistemica/observational/betting.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Betting from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/betting.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -16993,18 +16973,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/characteristic-function.md",
+  "file_path": "epistemica/observational/characteristic-function.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Characteristic Function from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/characteristic-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -18748,7 +18723,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/central-limit-theorem-clt.md",
+  "file_path": "epistemica/observational/construction/central-limit-theorem-clt.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18761,16 +18736,11 @@
     "kind": "refactor",
     "summary": "move into the observational/construction scope",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/central-limit-theorem-clt.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/cramerrao-lower-bound-crlb.md",
+  "file_path": "epistemica/observational/construction/cramerrao-lower-bound-crlb.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18790,16 +18760,11 @@
     "summary": "move into the observational/construction scope",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7",
     "before": "3cb08f96e06148f391d53d87e5998ac30e633372"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/cramerrao-lower-bound-crlb.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/glivenkocantelli-theorem.md",
+  "file_path": "epistemica/observational/construction/glivenkocantelli-theorem.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18812,16 +18777,11 @@
     "kind": "refactor",
     "summary": "move into the observational/construction scope",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/glivenkocantelli-theorem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/law-of-large-number.md",
+  "file_path": "epistemica/observational/construction/law-of-large-number.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18834,16 +18794,11 @@
     "kind": "refactor",
     "summary": "move into the observational/construction scope",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/law-of-large-number.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/law-of-the-iterated-logarithm.md",
+  "file_path": "epistemica/observational/construction/law-of-the-iterated-logarithm.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18856,16 +18811,11 @@
     "kind": "refactor",
     "summary": "move into the observational/construction scope",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/law-of-the-iterated-logarithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/statistical-function.md",
+  "file_path": "epistemica/observational/construction/statistical-function.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18899,16 +18849,11 @@
     "summary": "Repoint a link after the mapping-scope rename.",
     "commit": "80b06d2c8f53289f91b85b30a970487fd7e964f6",
     "before": "5188787ce5aaf5749f7a9b3f5afc554ff7e1d7e7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/statistical-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/construction/theory-of-statistics.md",
+  "file_path": "epistemica/observational/construction/theory-of-statistics.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -18921,11 +18866,6 @@
     "kind": "refactor",
     "summary": "move into the observational/construction scope as the scope note of the construction folder",
     "commit": "e9d1049344d80aa156f080b3ded34e0718a25fa7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/construction/theory-of-statistics.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -19012,18 +18952,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/de-finetti-interpretation.md",
+  "file_path": "epistemica/observational/de-finetti-interpretation.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import de Finetti Interpretation from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/de-finetti-interpretation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -19071,7 +19006,9 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/decision/decision-making.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/decision/decision-making.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    },
    {
     "date": "2026-12-09",
@@ -19936,23 +19873,18 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/dutch-book.md",
+  "file_path": "epistemica/observational/dutch-book.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Dutch Book from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/dutch-book.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/ensemble-method.md",
+  "file_path": "epistemica/observational/ensemble-method.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -19966,16 +19898,11 @@
     "summary": "Merge the observational Ensemble Method note into technica/ais/system/ensemble-learning.md and retire it from the corpus.",
     "commit": "31117f5478e4743cd038f7b8d2c2cdffce025ea5",
     "before": "b10a76b6c8307876dc8c2fe9994af7a435bdc087"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/ensemble-method.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/error-correcting-code-2.md",
+  "file_path": "epistemica/observational/error-correcting-code-2.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -19989,11 +19916,6 @@
     "summary": "Fold into error-correcting-code.md and retire this file.",
     "commit": "d7dbde604c3d27557f4e2126d1b9576fde9e4fa9",
     "before": "6f0e9467b7080236a65c8233dc0b2be9e3c12a2f"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/error-correcting-code-2.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20219,18 +20141,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/expected-value.md",
+  "file_path": "epistemica/observational/expected-value.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Expected Value from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/expected-value.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20369,7 +20286,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/filter/savitzkygolay-sg-filter.md",
+  "file_path": "epistemica/observational/filter/savitzkygolay-sg-filter.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -20382,16 +20299,11 @@
     "kind": "refactor",
     "summary": "move into the observational/filter scope",
     "commit": "393ab04bc95f63bd7eb437bf2f9baad917bf0cd7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/filter/savitzkygolay-sg-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/filter/wiener-filter.md",
+  "file_path": "epistemica/observational/filter/wiener-filter.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -20404,11 +20316,6 @@
     "kind": "refactor",
     "summary": "move into the observational/filter scope",
     "commit": "393ab04bc95f63bd7eb437bf2f9baad917bf0cd7"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/filter/wiener-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20430,18 +20337,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/free-probability-theory.md",
+  "file_path": "epistemica/observational/free-probability-theory.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Free Probability Theory from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/free-probability-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20469,34 +20371,24 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/hierarchical-linear-models.md",
+  "file_path": "epistemica/observational/hierarchical-linear-models.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Hierarchical Linear Models from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/hierarchical-linear-models.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/high-dimensional-probability.md",
+  "file_path": "epistemica/observational/high-dimensional-probability.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import High Dimensional Probability from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/high-dimensional-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20518,23 +20410,18 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/imprecise-probability.md",
+  "file_path": "epistemica/observational/imprecise-probability.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Imprecise Probability from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/imprecise-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/independence.md",
+  "file_path": "epistemica/observational/independence.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -20548,11 +20435,6 @@
     "summary": "Move images to the shared /assets/ store and update the references.",
     "commit": "feed6a551203b75b1968e5a2925bbf8a8e890e72",
     "before": "f22da359e0b9733c86bad2a1c3e8310f2f8db3b3"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/independence.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -20967,18 +20849,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/kelly-criterion.md",
+  "file_path": "epistemica/observational/kelly-criterion.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Kelly Criterion from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/kelly-criterion.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -21000,18 +20877,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/laplaces-rule-of-succession.md",
+  "file_path": "epistemica/observational/laplaces-rule-of-succession.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Laplace’s Rule of Succession from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/laplaces-rule-of-succession.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -21033,18 +20905,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/law-of-total-probability.md",
+  "file_path": "epistemica/observational/law-of-total-probability.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Law of Total Probability from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/law-of-total-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -21083,18 +20950,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/moment-generating-function-mgf.md",
+  "file_path": "epistemica/observational/moment-generating-function-mgf.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Moment-Generating Function (MGF) from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/moment-generating-function-mgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -21298,52 +21160,37 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/playground/approximation-playground.html",
+  "file_path": "epistemica/observational/playground/approximation-playground.html",
   "logs": [
    {
     "date": "2026-11-12",
     "kind": "feat",
     "summary": "New Approximation Playground: a topic-driven estimation and mental-arithmetic runner over 21 single-concept topics and 77 problem schemes, judged by stated tolerances (exponent, factor, percent, exact, choice)."
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/playground/approximation-playground.html: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/playground/approximation-problems.json",
+  "file_path": "epistemica/observational/playground/approximation-problems.json",
   "logs": [
    {
     "date": "2026-11-12",
     "kind": "feat",
     "summary": "New problem bank for the Approximation Playground: 21 topics with 77 scheme specs, split from the page so a topic can be added as data."
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/playground/approximation-problems.json: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/playground/index.html",
+  "file_path": "epistemica/observational/playground/index.html",
   "logs": [
    {
     "date": "2026-11-12",
     "kind": "feat",
     "summary": "Add the Approximation Playground card to the observational notebook index."
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/playground/index.html: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/possibility.md",
+  "file_path": "epistemica/observational/possibility.md",
   "logs": [
    {
     "date": "2026-10-18",
@@ -21383,11 +21230,6 @@
     "summary": "Retarget the Probability link after its move to discipline/.",
     "commit": "715c12bb9f89eebc766b057fb9f9bebea2c8e949",
     "before": "36b08d70f0df8ca37c140ae71ad4451f709dbeb0"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/possibility.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -21503,82 +21345,57 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/principle-of-maximum-entropy.md",
+  "file_path": "epistemica/observational/principle-of-maximum-entropy.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Principle of Maximum Entropy from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/principle-of-maximum-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/probability-density-function-pdf.md",
+  "file_path": "epistemica/observational/probability-density-function-pdf.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Probability Density Function (PDF) from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/probability-density-function-pdf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/probability-generating-function-pgf.md",
+  "file_path": "epistemica/observational/probability-generating-function-pgf.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Probability-Generating Function (PGF) from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/probability-generating-function-pgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/probability-mass-function-pmf.md",
+  "file_path": "epistemica/observational/probability-mass-function-pmf.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Probability Mass Function (PMF) from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/probability-mass-function-pmf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/probability-representation-regime.md",
+  "file_path": "epistemica/observational/probability-representation-regime.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Probability Representation Regime from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/probability-representation-regime.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -22776,7 +22593,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/random-object.md",
+  "file_path": "epistemica/observational/random-object.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -22802,16 +22619,11 @@
     "summary": "Retarget the two Probability links after its move to discipline/.",
     "commit": "715c12bb9f89eebc766b057fb9f9bebea2c8e949",
     "before": "36b08d70f0df8ca37c140ae71ad4451f709dbeb0"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/random-object.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/random-variable.md",
+  "file_path": "epistemica/observational/random-variable.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -22837,27 +22649,17 @@
     "summary": "Retarget the Probability link after its move to discipline/.",
     "commit": "715c12bb9f89eebc766b057fb9f9bebea2c8e949",
     "before": "36b08d70f0df8ca37c140ae71ad4451f709dbeb0"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/random-variable.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/randomness-extractor.md",
+  "file_path": "epistemica/observational/randomness-extractor.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Randomness Extractor from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/randomness-extractor.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -23073,7 +22875,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/statistics.md",
+  "file_path": "epistemica/observational/statistics.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23101,11 +22903,6 @@
     "summary": "Retire; content folded into epistemica/discipline/statistics.md.",
     "commit": "1850a604a573854d75a8b9871d00767cb456dc32",
     "before": "2e002e6c4b7de69835ac058d5b61fa3e9f2b1d70"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/statistics.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -23178,18 +22975,13 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/theory-of-probability.md",
+  "file_path": "epistemica/observational/theory-of-probability.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Theory of Probability from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/theory-of-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -23211,7 +23003,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/topic-2.md",
+  "file_path": "epistemica/observational/topic-2.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23225,16 +23017,11 @@
     "summary": "Delete the stale topic-2 note.",
     "commit": "878887d38bc4e8c76469d6caf700959f4fad1b4a",
     "before": "c78bb1d7b6caa13e266a6a2aead4b51d9192b596"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/topic-2.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/topic.md",
+  "file_path": "epistemica/observational/topic.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23248,27 +23035,17 @@
     "summary": "Delete the stale topic note.",
     "commit": "878887d38bc4e8c76469d6caf700959f4fad1b4a",
     "before": "c78bb1d7b6caa13e266a6a2aead4b51d9192b596"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/topic.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/transformer.md",
+  "file_path": "epistemica/observational/transformer.md",
   "logs": [
    {
     "date": "2026-10-17",
     "kind": "feat",
     "summary": "Import Transformer from the Modelado Notion export.",
     "commit": "25e20b2d4d87e45937b17af16a2816e9eaab4ca1"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/transformer.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -23290,7 +23067,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/variability.md",
+  "file_path": "epistemica/observational/variability.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23304,11 +23081,6 @@
     "summary": "Delete the stale variability note.",
     "commit": "878887d38bc4e8c76469d6caf700959f4fad1b4a",
     "before": "c78bb1d7b6caa13e266a6a2aead4b51d9192b596"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/variability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
@@ -23352,7 +23124,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/world-model.md",
+  "file_path": "epistemica/observational/world-model.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23366,16 +23138,11 @@
     "summary": "Merge the observational World Model note into technica/ais/system/world-model.md and retire it from the corpus.",
     "commit": "31117f5478e4743cd038f7b8d2c2cdffce025ea5",
     "before": "b10a76b6c8307876dc8c2fe9994af7a435bdc087"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/world-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
  {
-  "file_path": "epistemica/inference/yolo-you-only-look-once.md",
+  "file_path": "epistemica/observational/yolo-you-only-look-once.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -23389,11 +23156,6 @@
     "summary": "Merge the observational YOLO note into technica/ais/system/yolo-real-time-object-detection.md and retire it from the corpus.",
     "commit": "31117f5478e4743cd038f7b8d2c2cdffce025ea5",
     "before": "b10a76b6c8307876dc8c2fe9994af7a435bdc087"
-   },
-   {
-    "date": "2026-12-09",
-    "kind": "move",
-    "summary": "Move from epistemica/observational/yolo-you-only-look-once.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
    }
   ]
  },
