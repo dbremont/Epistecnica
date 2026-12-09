@@ -111257,7 +111257,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the Observation link to observation/readme.md."
+    "summary": "Retarget the Observation link to observation/readme.md.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
+    "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
    }
   ]
  },
@@ -187848,7 +187850,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the Observation shelf link to observation/readme.md."
+    "summary": "Retarget the Observation shelf link to observation/readme.md.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
+    "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
    }
   ]
  },
@@ -188260,7 +188264,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the Observation link to observation/readme.md."
+    "summary": "Retarget the Observation link to observation/readme.md.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
+    "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
    }
   ]
  },
@@ -188838,7 +188844,8 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Name the note the shelf master and add the shelf list pointing at relational observation."
+    "summary": "Name the note the shelf master and add the shelf list pointing at relational observation.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b"
    }
   ]
  },
@@ -188860,7 +188867,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the Observation links to observation/readme.md."
+    "summary": "Retarget the Observation links to observation/readme.md.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
+    "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
    }
   ]
  },
@@ -188870,7 +188879,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the relational-observation technique: reading a construct without an instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the finance relation families, the relational versus inferential grounds and the four levels of knowledge, the underdetermination, the six-step procedure and the failure modes, with the boundary against measurement, inference, causality and phenomenology."
+    "summary": "Create the relational-observation technique: reading a construct without an instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the finance relation families, the relational versus inferential grounds and the four levels of knowledge, the underdetermination, the six-step procedure and the failure modes, with the boundary against measurement, inference, causality and phenomenology.",
+    "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b"
    }
   ]
  }
