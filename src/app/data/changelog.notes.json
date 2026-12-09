@@ -166812,7 +166812,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Add the Instances column to the money-schemes table with historical examples, complete the truncated Complementary Currency row, add the Token Money scheme (Surrey trade tokens, Jiangsu bamboo tallies, coal scrip, company-store tokens), and add the Thierry (2022) and Burnett (2022) references on token money."
+    "summary": "Add the Instances column to the money-schemes table with historical examples, complete the truncated Complementary Currency row, add the Token Money scheme (Surrey trade tokens, Jiangsu bamboo tallies, coal scrip, company-store tokens), and add the Thierry (2022) and Burnett (2022) references on token money.",
+    "commit": "2d4b7148c0d9be5c58b37f194d7a3369ea004004",
+    "before": "81a337bf63b00cf8c7f5b4a8fd5db0b1534128bb"
    }
   ]
  },
