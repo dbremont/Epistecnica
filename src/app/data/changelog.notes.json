@@ -188215,7 +188215,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Group the market and price notes under the new Phenomenology shelf, and keep the Bond instrument as the industry-shelf link."
+    "summary": "Group the market and price notes under the new Phenomenology shelf, and keep the Bond instrument as the industry-shelf link.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
+    "before": "257cc9913e1c94a551497470e78d071af79aada0"
    }
   ]
  },
@@ -188231,7 +188233,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  },
@@ -188247,7 +188250,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the financial-market link to the new phenomenology shelf."
+    "summary": "Retarget the financial-market link to the new phenomenology shelf.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
+    "before": "257cc9913e1c94a551497470e78d071af79aada0"
    }
   ]
  },
@@ -188268,7 +188273,8 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the stock-market and bond-market links to the new sibling paths."
+    "summary": "Retarget the stock-market and bond-market links to the new sibling paths.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  },
@@ -188302,7 +188308,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  },
@@ -188318,7 +188325,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the financial-market link to the new phenomenology shelf."
+    "summary": "Retarget the financial-market link to the new phenomenology shelf.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
+    "before": "257cc9913e1c94a551497470e78d071af79aada0"
    }
   ]
  },
@@ -188334,7 +188343,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  },
@@ -188350,7 +188360,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  },
@@ -188366,7 +188377,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the financial-market link to the new phenomenology shelf."
+    "summary": "Retarget the financial-market link to the new phenomenology shelf.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
+    "before": "257cc9913e1c94a551497470e78d071af79aada0"
    }
   ]
  },
@@ -188733,7 +188746,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the price and stock-price links to the new phenomenology shelf."
+    "summary": "Retarget the price and stock-price links to the new phenomenology shelf.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
+    "before": "257cc9913e1c94a551497470e78d071af79aada0"
    }
   ]
  },
@@ -188743,7 +188758,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the phenomenology shelf master: the phenomena the models are about — the market, its equity and fixed-income instances, the price and its equity case — with the documented regularities a model must reproduce, the boundary against the models, and the ontology and epistemology notes it reads with."
+    "summary": "Create the phenomenology shelf master: the phenomena the models are about — the market, its equity and fixed-income instances, the price and its equity case — with the documented regularities a model must reproduce, the boundary against the models, and the ontology and epistemology notes it reads with.",
+    "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
    }
   ]
  }
