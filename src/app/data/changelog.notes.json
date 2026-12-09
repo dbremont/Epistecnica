@@ -188942,7 +188942,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Replace the reference bullets with the APA literature the note parses the market with: 26 papers on price formation, liquidity, structure, flows, leverage, expectations, scarcity and anchoring, and dependencies, with the corpus links moved below them."
+    "summary": "Replace the reference bullets with the APA literature the note parses the market with: 26 papers on price formation, liquidity, structure, flows, leverage, expectations, scarcity and anchoring, and dependencies, with the corpus links moved below them.",
+    "commit": "7492c3744b81f8e9f95bba4a3abc68504706dce0",
+    "before": "78dd5c2d7c7c63df5d4ab72e7ce4d8f0f06d297a"
    }
   ]
  }
