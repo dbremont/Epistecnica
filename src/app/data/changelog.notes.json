@@ -166808,6 +166808,11 @@
     "summary": "Consolidate the full Money note at the coordinator root and link the monetary sub-shelf.",
     "commit": "889685c1450a57654353927d09dc5b80e38faa9b",
     "before": "7d82194274fc11eb5678e6be842789ea74db13eb"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the Instances column to the money-schemes table with historical examples, complete the truncated Complementary Currency row, add the Token Money scheme (Surrey trade tokens, Jiangsu bamboo tallies, coal scrip, company-store tokens), and add the Thierry (2022) and Burnett (2022) references on token money."
    }
   ]
  },

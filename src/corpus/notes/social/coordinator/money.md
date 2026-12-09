@@ -106,18 +106,19 @@ A Principle account:
 
 > How are the elements that constitute and enable claims over economic value instantiated, grounded, and operationalized in reality?
 
-| Money Scheme | Representation of Claims | Grounding (Creation Principle) | Issuance Mechanism | Validation | Settlement Mechanism |
-|---|---|---|---|---|---|
-| Commodity Money | Claims represented by valuable commodities | Commodity utility, scarcity, and social acceptance | Extraction, production, or circulation of commodities | Material properties, quality, and scarcity | Physical transfer |
-| Metallic Money | Claims represented by standardized metal units | Precious-metal content, scarcity, and standardized units of account | Mining, refining, and minting | Weight, purity, and standardization | Physical transfer |
-| Representative Money | Claims represented by redeemable certificates | A fiduciary relationship between the issuer and holders, backed by redeemable assets | Issuance against deposited assets | Issuer's obligations and redemption guarantees | Redemption or transfer |
-| Fiat Money | Claims denominated in a monetary unit | State monetary authority, legal institutions, and monetary conventions | Central-bank issuance | Monetary institutions and legal framework | Payment and clearing systems |
-| Bank Deposit Money | Claims represented by account balances | Banking relationships, debt obligations, and institutional trust | Bank lending and deposit creation | Banking institutions, accounting records, and regulation | Book-entry transfer |
-| Central Bank Reserves | Claims represented by reserve balances | Central-bank monetary authority and institutional liabilities | Central-bank operations | Central-bank accounting and authorization | Interbank settlement |
-| Cryptocurrency | Units represented through cryptographic protocols | Cryptographic rules, distributed consensus, and network participation | Protocol-defined issuance, mining, or staking rewards | Distributed consensus and cryptographic verification | On-chain transactions |
-| Stablecoin | Claims represented by tokens targeting a stable reference value | Pegging arrangement, collateral, reserves, or algorithmic stabilization | Issuance against reserves, collateral, or protocol rules | Reserve attestations, collateral verification, or protocol rules | Blockchain transfer and redemption |
-| Mutual Credit | Claims represented by reciprocal account balances | Reciprocal credit relationships and shared accounting conventions | Credit creation through exchange | Network rules and accounting records | Reciprocal balance adjustment |
-| Complementary Currency | Claims denominated in a locally or functionally defined monetary unit | Community agreement and ins
+| Money Scheme | Instances | Representation of Claims | Grounding (Creation Principle) | Issuance Mechanism | Validation | Settlement Mechanism |
+|---|---|---|---|---|---|---|
+| Commodity Money | Salt bars (Ethiopia), cattle, cowrie shells, cacao beans (Aztec), tobacco (colonial Virginia) | Claims represented by valuable commodities | Commodity utility, scarcity, and social acceptance | Extraction, production, or circulation of commodities | Material properties, quality, and scarcity | Physical transfer |
+| Metallic Money | Lydian electrum staters, Roman denarius, Spanish real de ocho, Qing silver sycee | Claims represented by standardized metal units | Precious-metal content, scarcity, and standardized units of account | Mining, refining, and minting | Weight, purity, and standardization | Physical transfer |
+| Representative Money | Song jiaozi (11th c.), London goldsmith notes, warehouse receipts, silver certificates | Claims represented by redeemable certificates | A fiduciary relationship between the issuer and holders, backed by redeemable assets | Issuance against deposited assets | Issuer's obligations and redemption guarantees | Redemption or transfer |
+| Fiat Money | US dollar, euro, yen, renminbi | Claims denominated in a monetary unit | State monetary authority, legal institutions, and monetary conventions | Central-bank issuance | Monetary institutions and legal framework | Payment and clearing systems |
+| Bank Deposit Money | Venetian giro deposits, modern demand deposits, NOW accounts | Claims represented by account balances | Banking relationships, debt obligations, and institutional trust | Bank lending and deposit creation | Banking institutions, accounting records, and regulation | Book-entry transfer |
+| Central Bank Reserves | Federal Reserve balances, TARGET2 balances | Claims represented by reserve balances | Central-bank monetary authority and institutional liabilities | Central-bank operations | Central-bank accounting and authorization | Interbank settlement |
+| Cryptocurrency | Bitcoin, Ether, Monero | Units represented through cryptographic protocols | Cryptographic rules, distributed consensus, and network participation | Protocol-defined issuance, mining, or staking rewards | Distributed consensus and cryptographic verification | On-chain transactions |
+| Stablecoin | USDT, USDC, DAI | Claims represented by tokens targeting a stable reference value | Pegging arrangement, collateral, reserves, or algorithmic stabilization | Issuance against reserves, collateral, or protocol rules | Reserve attestations, collateral verification, or protocol rules | Blockchain transfer and redemption |
+| Mutual Credit | WIR (Switzerland, 1934–), Sardex (Sardinia), Bartercard | Claims represented by reciprocal account balances | Reciprocal credit relationships and shared accounting conventions | Credit creation through exchange | Network rules and accounting records | Reciprocal balance adjustment |
+| Token Money | 17th-century Surrey trade tokens; Jiangsu bamboo tallies (Tongcheng Company, 1884–1894); coal scrip; company-store tokens | Claims represented by a privately issued token, redeemable in goods or services | The issuer's credit and the local acceptance of the token | Private issue by a company, merchant or tradesman | Local recognition, redemption and the issuer's solvency | Hand-to-hand transfer and redemption at the issuer |
+| Complementary Currency | Bristol Pound (2012–2021), Ithaca Hours, time banks, Berkshares | Claims denominated in a locally or functionally defined monetary unit | Community agreement and institutional support within a defined circuit | Community or cooperative issuance, often against local currency or goods | Participant recognition and acceptance within the circuit | Local transfer, often paper or digital scrip |
 
 ## References
 
@@ -140,3 +141,7 @@ A Principle account:
 - [International](/view.html?p=notes/social/coordinator/money/international.md) — money across monetary areas.
 - [ICC](/view.html?p=notes/social/coordinator/money/icc.md) — the international currency certificate.
 
+### Money schemes and token money
+
+- Thierry, F. (2022). The circulation and use of bamboo tallies in Jiangsu Province with particular reference to the Tongcheng Company issues. *Journal of the Oriental Numismatic Society*, 50th Anniversary Issue (250), 17–21. [Academia.edu](https://www.academia.edu/92709032/The_Circulation_and_Use_of_Bamboo_Tallies_in_Jiangsu_Province_with_Particular_Reference_to_the_Tongcheng_Company_Issues_Journal_of_the_Oriental_numismatic_Society_50th_Anniversary_Issue_n_250_Winter_2022_pp_17_21)
+- Burnett, L. (2022). The circulation of 17th century trade tokens in Surrey. In *Back in the Bag: Essays in Honor of David Wyn Williams*. [Academia.edu](https://academia.edu/73844599/The_circulation_of_17th_century_trade_tokens_in_Surrey)
