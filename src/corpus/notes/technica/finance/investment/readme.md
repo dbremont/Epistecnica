@@ -187,7 +187,7 @@ This balance creates a portfolio that's designed to perform in any economic envi
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this actor-side technique belongs to.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry and the instruments the investor buys.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the modelling reading of the same assets.
-- [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the firm-side financing reading.
+- [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing reading.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the social/economic reading of investment.
 - [Investment](https://en.wikipedia.org/wiki/Investment)
 - [Martin Shkreli Shows How To Do Research On A Company](https://www.youtube.com/watch?v=o8ZFeriXBVA)

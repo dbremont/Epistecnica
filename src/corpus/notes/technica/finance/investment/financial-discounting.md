@@ -245,7 +245,7 @@ The concept under evaluation is **Financial Discounting**, defined above as *the
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — discounting at a yield or curve
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the bank-discount convention
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment
-- [Firm Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) — the finance shelf
+- [Firm Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the finance shelf
 - Brealey, R. A., Myers, S. C., & Allen, F. (2020). *Principles of corporate finance* (13th ed.). McGraw-Hill.
 - Damodaran, A. (2012). *Investment valuation* (3rd ed.). Wiley.
 - Fisher, I. (1930). *The theory of interest*. Macmillan.

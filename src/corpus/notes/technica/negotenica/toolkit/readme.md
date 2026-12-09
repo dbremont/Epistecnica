@@ -21,7 +21,7 @@ QA:
 - [Quantitative Management](/view.html?p=notes/technica/negotenica/toolkit/quantitative-management/readme.md) — operations research, demand, scheduling, survey and diagnosis.
 - [Pricing](/view.html?p=notes/technica/negotenica/toolkit/pricing/readme.md) — price-setting methods and price psychology.
 - [Inventory](/view.html?p=notes/technica/negotenica/toolkit/inventory/readme.md) — inventory models and classification.
-- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the finance techniques the firm applies, on the finance shelf: [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) and [Risk](/view.html?p=notes/technica/finance/risk/readme.md).
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the finance techniques the firm applies, on the finance shelf: [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) and [Risk](/view.html?p=notes/technica/finance/risk/readme.md).
 
 ## Task
 

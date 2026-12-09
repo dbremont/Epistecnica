@@ -109197,6 +109197,11 @@
     "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -109557,6 +109562,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -185384,6 +185394,11 @@
     "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -186134,6 +186149,11 @@
     "summary": "Add the Activities section mapping activities to techniques and directories, and link the Modelling master note.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -186177,6 +186197,11 @@
     "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -186543,6 +186568,11 @@
     "kind": "move",
     "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
    }
   ]
  },
@@ -186609,6 +186639,166 @@
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/corporate/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from corporate-finance/ to corporate/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/bitcoin-lightning-network.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/bitcoin.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/blockchain.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/cryptocurrency.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/decentralised-application-dapp.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/digital-finance.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/distributed-ledger.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/ethereum.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/how-visa-works.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/multi-token-blockchain.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/ownership-model.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/scalability.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/transaction.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/digital/unspent-transaction-output-utxo.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
    }
   ]
  }

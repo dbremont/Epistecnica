@@ -644,7 +644,7 @@
   },
   {
    "from": "technica/negotenica/toolkit/",
-   "to": "technica/finance/corporate-finance/",
+   "to": "technica/finance/corporate/",
    "label": "Corporate Finance",
    "kind": "related"
   },

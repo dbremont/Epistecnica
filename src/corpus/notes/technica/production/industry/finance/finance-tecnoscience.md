@@ -31,10 +31,10 @@ The field is layered, and the layers are different sciences. The bottom is the c
 | Fixed-income modelling | The practice that prices, measures and stresses a debt position | [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) |
 | Quantitative finance | The models of price, market and the computational agent | [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) |
 | Investment | The allocation of capital across instruments | [Investment](/view.html?p=notes/technica/finance/investment/readme.md) |
-| Corporate finance | The firm-side raising and structuring of capital | [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md) |
+| Corporate finance | The firm-side raising and structuring of capital | [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) |
 | Trading | The execution of positions in the market | [Trading](/view.html?p=notes/technica/finance/trading/readme.md) |
 | Risk | The measurement and transfer of exposure | [Risk](/view.html?p=notes/technica/finance/risk/readme.md) |
-| Digital finance | The digital representation and settlement of money and claims | [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md) |
+| Digital finance | The digital representation and settlement of money and claims | [Digital Finance](/view.html?p=notes/technica/finance/digital/readme.md) |
 
 ## The Science
 
@@ -72,7 +72,7 @@ Two constraints are distinctive. **Information asymmetry** is structural — the
 
 ## The Technique Split
 
-The techniques are not the industry. They sit on the [Finance Technique](/view.html?p=notes/technica/finance/readme.md) shelf: [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md), [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate-finance/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md), [Risk](/view.html?p=notes/technica/finance/risk/readme.md) and [Digital Finance](/view.html?p=notes/technica/finance/digital-finance/readme.md). The industry shelf keeps the institutions, markets, actors and instruments; the technique shelf keeps the methods.
+The techniques are not the industry. They sit on the [Finance Technique](/view.html?p=notes/technica/finance/readme.md) shelf: [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md), [Investment](/view.html?p=notes/technica/finance/investment/readme.md), [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md), [Trading](/view.html?p=notes/technica/finance/trading/readme.md), [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md), [Risk](/view.html?p=notes/technica/finance/risk/readme.md) and [Digital Finance](/view.html?p=notes/technica/finance/digital/readme.md). The industry shelf keeps the institutions, markets, actors and instruments; the technique shelf keeps the methods.
 
 ## References
 
