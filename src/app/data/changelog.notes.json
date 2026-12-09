@@ -187822,7 +187822,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "List Phenomenology as a finance shelf in its own right, between Observation and Modelling."
+    "summary": "List Phenomenology as a finance shelf in its own right, between Observation and Modelling.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
+    "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
    }
   ]
  },
@@ -188227,7 +188229,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Collapse the phenomenology block to a pointer: the phenomena have their own shelf beside modelling, not under it."
+    "summary": "Collapse the phenomenology block to a pointer: the phenomena have their own shelf beside modelling, not under it.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
+    "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
    }
   ]
  },
@@ -188249,7 +188253,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  },
@@ -188294,7 +188299,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  },
@@ -188334,7 +188340,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  },
@@ -188374,7 +188381,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  },
@@ -188396,7 +188404,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  },
@@ -188788,7 +188797,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the price links to the phenomenology shelf at the finance root."
+    "summary": "Retarget the price links to the phenomenology shelf at the finance root.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
+    "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
    }
   ]
  },
@@ -188804,7 +188815,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
+    "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
    }
   ]
  }
