@@ -32,8 +32,8 @@
   },
   {
    "from": "technica/cybernetic/",
-   "to": "epistemica/observational/",
-   "label": "Observational",
+   "to": "epistemica/inference/",
+   "label": "Inference",
    "kind": "related"
   },
   {
@@ -145,13 +145,13 @@
    "kind": "related"
   },
   {
-   "from": "epistemica/observational/computational/",
+   "from": "epistemica/inference/computational/",
    "to": "technica/cybernetic/architecture/transformer/transformer.md",
    "label": "Transformer",
    "kind": "related"
   },
   {
-   "from": "epistemica/observational/computational/",
+   "from": "epistemica/inference/computational/",
    "to": "technica/cybernetic/",
    "label": "Active Inference System",
    "kind": "related"

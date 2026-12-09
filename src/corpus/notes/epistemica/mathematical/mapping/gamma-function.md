@@ -54,4 +54,4 @@ $$\Gamma(z) = \int_0^\infty t^{z-1} e^{-t}\,dt, \qquad \Re(z) > 0.$$
 - [Beta Function](/view.html?p=notes/epistemica/mathematical/mapping/beta-function.md) — the ratio of gamma values
 - [Bessel Function](/view.html?p=notes/epistemica/mathematical/mapping/bessel-function.md) — the sibling special function
 - [Lambert W Function](/view.html?p=notes/epistemica/mathematical/mapping/lambert-w-function.md) — the other inverse-flavoured special function
-- [Gamma Distribution](/view.html?p=notes/epistemica/observational/distribution/gamma-distribution.md) — the probabilistic reading of the normalising constant
+- [Gamma Distribution](/view.html?p=notes/epistemica/inference/distribution/gamma-distribution.md) — the probabilistic reading of the normalising constant

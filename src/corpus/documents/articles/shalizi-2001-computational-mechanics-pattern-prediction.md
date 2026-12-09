@@ -30,7 +30,7 @@ tags: [document, physical]
 - Santa Fe Institute Working Paper 99-07-044.
 - https://bactra.org/research/cmppss.pdf
 - [Vafa et al. — Evaluating the World Model Implicit in a Generative Model](/view.html?p=documents/papers/vafa-2024-evaluating-world-model-implicit-generative.md)
-- [Generative Model](/view.html?p=notes/epistemica/observational/computational/generative-model.md)
-- [Computational Learning](/view.html?p=notes/epistemica/observational/computational/computational-learning.md)
+- [Generative Model](/view.html?p=notes/epistemica/inference/computational/generative-model.md)
+- [Computational Learning](/view.html?p=notes/epistemica/inference/computational/computational-learning.md)
 - [Probability Model Validation](/view.html?p=notes/epistemica/validation/probability-model-validation.md)
 

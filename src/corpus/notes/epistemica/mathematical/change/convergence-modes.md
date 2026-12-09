@@ -33,4 +33,4 @@ tags: [note, mathematics, analytical, dynamical-system]
 ## References
 
 - https://en.wikipedia.org/wiki/Convergence_of_random_variables
-- [Limit](limit.md) · [Convergent](convergent.md) · [Weak Convergence](../space/weak-convergence.md) · [Random Variable](../../observational/probability/random-variable.md)
+- [Limit](limit.md) · [Convergent](convergent.md) · [Weak Convergence](../space/weak-convergence.md) · [Random Variable](../../inference/probability/random-variable.md)

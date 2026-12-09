@@ -23,7 +23,7 @@ order: 0
 | Flow through a network | Sources and sinks on a graph | An edge flow | Capacities, conservation at nodes | Network flows — [Flows in Networks](/view.html?p=notes/epistemica/singular/transportation-system.md) |
 | Density or concentration | Initial and boundary data | A velocity field | Conservation law, continuity equation | Diffusion and continuity — [Diffusion](/view.html?p=notes/nature/diffusion.md) |
 | Probability | Two distributions | A coupling or a kernel | Marginal consistency | [Probability](/view.html?p=notes/miscellanea/discipline/mathematical/probability.md) |
-| Information | An input alphabet | A channel | Capacity, noise | [Information](/view.html?p=notes/epistemica/observational/information/information.md) |
+| Information | An input alphabet | A channel | Capacity, noise | [Information](/view.html?p=notes/epistemica/inference/information/information.md) |
 | Units, not mass | Workers, jobs, schools | A matching | One-to-one, preferences | [Combinatorial Optimization](/view.html?p=notes/epistemica/optimization/combinatorial-optimization.md) |
 
 > The four slots are the diagnostic. A transfer problem that seems unfamiliar is usually one of these with the source, carrier or cost changed — indivisible units instead of a continuous mass, capacities instead of a per-unit cost, a velocity field instead of a plan, a kernel instead of a map.
@@ -66,7 +66,7 @@ order: 0
 - [Diffusion](/view.html?p=notes/nature/diffusion.md) — the equations that describe transport in matter
 - [Combinatorial Optimization](/view.html?p=notes/epistemica/optimization/combinatorial-optimization.md) · [Calculus of Variations](/view.html?p=notes/epistemica/optimization/calculus-of-variations.md) — the two optimization families the theory sits between
 - [Probability](/view.html?p=notes/miscellanea/discipline/mathematical/probability.md) · [Measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md) — the objects a coupling is built from
-- [Information Geometry](/view.html?p=notes/epistemica/observational/information/information-geometry.md) — where optimal transport meets statistical inference
+- [Information Geometry](/view.html?p=notes/epistemica/inference/information/information-geometry.md) — where optimal transport meets statistical inference
 - [Leonid Vitaliyevich Kantorovich](/view.html?p=notes/social/actor/private/persona/leonid-vitaliyevich-kantorovich.md) — the mathematician who made the problem a linear program
 
 ## References

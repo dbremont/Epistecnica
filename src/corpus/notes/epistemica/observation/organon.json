@@ -105,7 +105,7 @@
       "name": "Observation",
       "type": "activity",
       "description": "The registered attention to a system without necessarily intervening: the act that turns a state of the world into a record.",
-      "note": "notes/epistemica/observation.md"
+      "note": "notes/epistemica/observation/readme.md"
     },
     {
       "id": "measurement",
@@ -224,7 +224,7 @@
       "type": "method",
       "lane": "stimulation",
       "description": "The stimulation routine that makes a cell type responsive to light by expressing an opsin, so that one population can be driven while the others are silent.",
-      "note": "notes/epistemica/observation/optogenetics.md"
+      "note": "notes/epistemica/observation/technique/optogenetics.md"
     },
     {
       "id": "combustion-analysis",

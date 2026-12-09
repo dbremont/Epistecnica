@@ -11071,6 +11071,11 @@
     "summary": "retarget the generative-model link after the computational model move",
     "commit": "d80e97695a85d4e0a37863c5a58a6382498721cb",
     "before": "14ffe2e962f328e67dfebe5933334249c774cf3f"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -28151,6 +28156,11 @@
     "summary": "New book entry: Parzen's 1962 Holden-Day text on stochastic processes, with the Internet Archive scan of the Digital Library of India copy and the note that cites it.",
     "commit": "7b11565e995da012fc7a2562910721b707afc3a9",
     "before": "7b11565e995da012fc7a2562910721b707afc3a9"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -36642,6 +36652,11 @@
     "kind": "feat",
     "summary": "Entry for Fisher 1922 (Philosophical Transactions A 222, 309-368): consistency, efficiency, sufficiency and maximum likelihood, and the information bound that founded theoretical statistics.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -37821,6 +37836,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -40799,6 +40819,11 @@
     "kind": "create",
     "summary": "Library entry for Taleb (2018), \"Election predictions as martingales\", Quantitative Finance 18(1), 1-5, with the arXiv preprint recorded as the open copy. The note states the paper's central identity: pricing a binary outcome by arbitrage yields the valuation that minimises the Brier score, so the proper scoring rule used to judge probability assessors and the no-arbitrage price are the same object. It carries the dual martingale Y in [L,H] read as votes needed, the two consequences with teeth (a high-uncertainty estimate migrates toward 50% and should not swing on poll noise), the arbitrage relations among binary value, estimate and volatility, and the 2016 finding that the forecasting groups violated them by scoring only the final assessment.",
     "commit": "7902a585596d5a4ac0c4164f4ce2e4b85e467b60"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -41094,6 +41119,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },
@@ -41832,6 +41862,11 @@
     "kind": "create",
     "summary": "Add the Maciejowski (1979) paper on model discrimination by an algorithmic information criterion: the small-sample problem, the \"badly defined\" systems target, and the criterion's place between system identification and MDL.",
     "commit": "61354619871213821815f0750c58f29a8822f68b"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
    }
   ]
  },

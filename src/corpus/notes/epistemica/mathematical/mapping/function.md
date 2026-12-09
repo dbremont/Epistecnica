@@ -119,7 +119,7 @@ tags: [note, mathematics, analytical]
 
 ### Activation Function
 
-> See more here ([Activation Function](../../observational/computational/activation/activation-function.md)).
+> See more here ([Activation Function](../../inference/computational/activation/activation-function.md)).
 > 
 
 ## Representation

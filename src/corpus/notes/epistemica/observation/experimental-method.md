@@ -1,6 +1,6 @@
 ---
 tags: [note, experiment, method]
-order: 0
+order: 1
 ---
 
 # Experimental Method
@@ -15,7 +15,7 @@ order: 0
 
 > The method scope of experimental science: the routines by which a system is made to yield observations, gathered as one catalogue and filed by **what the routine does to the system** — impose a state, remove a part, read a state without imposing one, or prepare the system so that any of the three can be done at all.
 
-> The corpus divides the work along this boundary. The material side stays in [data collection](/corpus/notes/epistemica/observation/organon.html): the inventory of collection techniques, the [allocation of conditions](/view.html?p=notes/epistemica/observation/experimental-design.md), and the [dated cases](/corpus/notes/epistemica/observation/experiment/). The identification reading — what an intervention licenses you to conclude — stays in the [causality scope](/view.html?p=notes/epistemica/causality/randomized-controlled-trial-rct.md), with the randomized trial and the do-calculus. What is left, and what this scope holds, is the routine itself: the means by which a condition is made to hold, independently of who runs it and on what.
+> The [shelf readme](/view.html?p=notes/epistemica/observation/readme.md) states the practice this scope serves. The shelf divides the work along the same boundary: the material side stays in [data collection](/corpus/notes/epistemica/observation/organon.html): the inventory of collection techniques, the [allocation of conditions](/view.html?p=notes/epistemica/observation/experimental-design.md), and the [dated cases](/corpus/notes/epistemica/observation/experiment/). The identification reading — what an intervention licenses you to conclude — stays in the [causality scope](/view.html?p=notes/epistemica/causality/randomized-controlled-trial-rct.md), with the randomized trial and the do-calculus. What is left, and what this scope holds, is the routine itself: the means by which a condition is made to hold, independently of who runs it and on what.
 
 > A method prescribes acts and never contains them. The bearer of a method is an activity — one run, one session, one campaign — and the acts are recorded on the activity's node, not on the method's. That is why one method appears under many activities, and why an experiment is not a method: the *Michelson–Morley experiment* is a dated activity, *interferometry* is the routine it applied.
 
@@ -56,7 +56,7 @@ order: 0
 | `Aggregate` → Experimental Method Set | The catalogue of the routines by which a system is made to yield observations on purpose. |
 | `Aggregate` → Experimental Method Set → `Epistemic Method` | Grouping: the routines themselves, filed by what each does to the system under study. |
 | `Aggregate` → Experimental Method Set → `Epistemic Method` → Perturbation Method | Grouping: routines that impose a state on a defined part of the system. |
-| `Aggregate` → Experimental Method Set → `Epistemic Method` → Perturbation Method → [Optogenetics](/view.html?p=notes/epistemica/observation/optogenetics.md) | Drive or silence a genetically named cell population with light; the perturbation is specific in cell type and precise in time. |
+| `Aggregate` → Experimental Method Set → `Epistemic Method` → Perturbation Method → [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) | Drive or silence a genetically named cell population with light; the perturbation is specific in cell type and precise in time. |
 | `Aggregate` → Experimental Method Set → `Epistemic Method` → Perturbation Method → Chemogenetic Method | Impose a state by a designer receptor activated by an inert ligand; slower and more diffuse than light, but durable and less invasive. |
 | `Aggregate` → Experimental Method Set → `Epistemic Method` → Perturbation Method → Genetic Perturbation Screen | Remove or force the expression of genes across a library of targets and read which ones change the phenotype. |
 | `Aggregate` → Experimental Method Set → `Epistemic Method` → Stimulation Method | Grouping: routines that excite tissue without naming which cells inside it are driven. |
@@ -131,7 +131,8 @@ order: 0
 
 ## Related
 
-- [Optogenetics](/view.html?p=notes/epistemica/observation/optogenetics.md) — the perturbation exemplar: the first method note in this scope.
+- [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) — the perturbation exemplar: the first concrete technique note in the shelf.
+- [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) — the shelf master that states the practice these routines serve.
 - [Mathematical Method](/view.html?p=notes/epistemica/mathematical/method/method.md) — the sibling scope note, filed by what the routine does to the problem.
 - [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) — the design side of the same boundary.
 - [Calibration](/view.html?p=notes/epistemica/validation/calibration.md) — instrument calibration, which readies a method's implements without being one.

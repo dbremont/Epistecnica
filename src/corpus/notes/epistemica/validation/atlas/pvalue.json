@@ -60,7 +60,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/statistical-hypothesis-testing.md",
-        "epistemica/observational/distribution/gaussian-distribution.md"
+        "epistemica/inference/distribution/gaussian-distribution.md"
       ],
       "sources": [
         {
@@ -168,7 +168,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/probability-model-validation.md",
-        "epistemica/observational/distribution/chi-squared-distribution.md"
+        "epistemica/inference/distribution/chi-squared-distribution.md"
       ],
       "sources": [
         {
@@ -231,7 +231,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/statistical-hypothesis-testing.md",
-        "epistemica/observational/distribution/f-distribution.md"
+        "epistemica/inference/distribution/f-distribution.md"
       ],
       "sources": [
         {
@@ -292,7 +292,7 @@
       ],
       "notes": [
         "epistemica/validation/p-value.md",
-        "epistemica/observational/distribution/gamma-distribution.md"
+        "epistemica/inference/distribution/gamma-distribution.md"
       ],
       "sources": [
         {
@@ -345,7 +345,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/calibration.md",
-        "epistemica/observational/distribution/exponential-distribution.md"
+        "epistemica/inference/distribution/exponential-distribution.md"
       ],
       "sources": [
         {
@@ -524,7 +524,7 @@
       ],
       "notes": [
         "epistemica/validation/p-value.md",
-        "epistemica/observational/distribution/distribution.md"
+        "epistemica/inference/distribution/distribution.md"
       ],
       "sources": [
         {
@@ -696,7 +696,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/calibration.md",
-        "epistemica/observational/distribution/poisson-distribution.md"
+        "epistemica/inference/distribution/poisson-distribution.md"
       ],
       "sources": [
         {
@@ -935,7 +935,7 @@
       "notes": [
         "epistemica/validation/p-value.md",
         "epistemica/validation/probability-model-validation.md",
-        "epistemica/observational/distribution/multinomial-distribution.md"
+        "epistemica/inference/distribution/multinomial-distribution.md"
       ],
       "sources": [
         {

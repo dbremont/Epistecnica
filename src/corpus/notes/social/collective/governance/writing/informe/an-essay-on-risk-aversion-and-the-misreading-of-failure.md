@@ -130,7 +130,7 @@ The final test is simple. When a programme fails, does the organisation ask what
 - Perrow, C. (1984). *Normal Accidents: Living with High-Risk Technologies*. Basic Books.
 - Sitkin, S. B. (1992). Learning through failure: The strategy of small losses. *Research in Organizational Behavior*, 14, 231–266.
 - Weick, K. E., & Sutcliffe, K. M. (2007). *Managing the Unexpected: Resilient Performance in an Age of Uncertainty* (2nd ed.). Jossey-Bass.
-- [Decision Theory](/view.html?p=notes/epistemica/observational/decision/theory.md) — the rational-actor baseline this essay qualifies
+- [Decision Theory](/view.html?p=notes/epistemica/inference/decision/theory.md) — the rational-actor baseline this essay qualifies
 - [A Report on MITI: Surplus Talent, Sectionalism and the Loss of Capacity](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-miti.md)
 - [A Report on the Japanese Catch-Up System and Its Disaggregation](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-the-japanese-catch-up-system-and-its-disaggregation.md)
 - [A Report on Collective Action and the Strategic Use of Discourse and Paradigms to Conceal Underlying Objectives](/view.html?p=notes/social/collective/governance/writing/informe/a-report-on-discourse-and-paradigms-in-collective-action.md)

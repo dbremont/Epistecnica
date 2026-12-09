@@ -79,7 +79,7 @@ order: 1
 - [Combinatorial Optimization](/view.html?p=notes/epistemica/optimization/combinatorial-optimization.md) — the discrete, indivisible case
 - [Calculus of Variations](/view.html?p=notes/epistemica/optimization/calculus-of-variations.md) — the continuous optimization family the dynamic formulation belongs to
 - [Probability](/view.html?p=notes/miscellanea/discipline/mathematical/probability.md) · [Measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md) — the objects coupled by a plan
-- [Information Geometry](/view.html?p=notes/epistemica/observational/information/information-geometry.md) — where Wasserstein geometry meets statistical inference
+- [Information Geometry](/view.html?p=notes/epistemica/inference/information/information-geometry.md) — where Wasserstein geometry meets statistical inference
 - [Diffusion](/view.html?p=notes/nature/diffusion.md) — the physical equations of transport
 - [Leonid Vitaliyevich Kantorovich](/view.html?p=notes/social/actor/private/persona/leonid-vitaliyevich-kantorovich.md) — the mathematician behind the relaxation
 

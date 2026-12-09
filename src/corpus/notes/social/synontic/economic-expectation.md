@@ -189,7 +189,7 @@ The policy implication is not that expectations can be managed by rhetoric. Cred
 - [Consumer Confidence](/view.html?p=notes/social/observation/indicator/consumer-confidence.md), [Consumer Confidence Index](/view.html?p=notes/social/observation/indicator/consumer-confidence-index.md), [Consumer Price Index](/view.html?p=notes/social/coordinator/price/indicator/consumer-price-index.md).
 - [Money](/view.html?p=notes/social/coordinator/money.md), [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md), [Capital](/view.html?p=notes/social/coordinator/capital.md), [Price](/view.html?p=notes/social/coordinator/price/price.md).
 - [Monetary Instruments](/view.html?p=notes/social/collective/governance/domain/monetary/instrument.md), [Monetary System](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md), [Monetary Authority](/view.html?p=notes/social/collective/governance/domain/finance/monetary-authority.md), [State Finance](/view.html?p=notes/social/collective/governance/domain/finance/state-finance.md).
-- [Keynes](/view.html?p=notes/social/actor/private/persona/john-maynard-keynes-1st-baron-keynes.md), [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md), [Trust](/view.html?p=notes/social/synontic/trust.md), [Wealth](/view.html?p=notes/social/observation/state/wealth.md).
+- [Keynes](/view.html?p=notes/social/actor/private/persona/john-maynard-keynes-1st-baron-keynes.md), [Risk](/view.html?p=notes/epistemica/inference/decision/risk.md), [Trust](/view.html?p=notes/social/synontic/trust.md), [Wealth](/view.html?p=notes/social/observation/state/wealth.md).
 
 ## References
 

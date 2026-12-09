@@ -133,10 +133,10 @@ The correct comparison is not "momentum versus doing nothing" in a backtest. It 
 
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the statistical and modelling reading of momentum as a market regularity.
-- [Moving Average](/view.html?p=notes/epistemica/observational/filter/moving-average.md) — the filter behind moving-average trend signals.
+- [Moving Average](/view.html?p=notes/epistemica/inference/filter/moving-average.md) — the filter behind moving-average trend signals.
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — a contribution technique, not a return signal.
 - [Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) — a different allocation rule built around tail risk.
-- [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md) — the risk and uncertainty vocabulary the crash discussion assumes.
+- [Risk](/view.html?p=notes/epistemica/inference/decision/risk.md) — the risk and uncertainty vocabulary the crash discussion assumes.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment as capital formation, distinct from portfolio allocation.
 
 ## References

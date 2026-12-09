@@ -356,7 +356,7 @@ Where $x(t)$ is the state of the system at the time $t$.
 - [Bifurcation Theory](bifurcation-theory.md)
 - [Subshift of Finite Type](subshift-of-finite-type.md)
 - [Self-Organized Criticality](../../complexity/self-organized-criticality.md)
-- [(HMM) Hidden Markov Model](../../observational/computational/hmm-hidden-markov-model.md)
+- [(HMM) Hidden Markov Model](../../inference/computational/hmm-hidden-markov-model.md)
 - [Complex Adaptative Systems (CAS)](../../complexity/complex-adaptative-systems-cas.md)
 - [Stochastic Differential Equation  **(SDE)**](stochastic-differential-equation-sde.md)
 - [Hamiltonian System](https://en.wikipedia.org/wiki/Hamiltonian_system)

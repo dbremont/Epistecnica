@@ -33,12 +33,12 @@ type: person
 | “The use of multiple measurements in taxonomic problems” (*Annals of Eugenics*, 7, 179–188) | 1936 | Linear discriminant analysis |
 | *Contributions to Mathematical Statistics* (Wiley) | 1950 | The collected papers, with Fisher's own retrospective framing |
 
-> The 1922 paper is the hinge of the set, and the [Uusipaikka (2008)](/view.html?p=documents/papers/uusipaikka-2008-what-did-fisher-mean-estimate.md) reading is the corpus's guide to what Fisher meant by “estimate” in it: not a point value, but the construction of likelihood intervals from the likelihood function. The [Fisher information](/view.html?p=notes/epistemica/observational/information/fisher-information.md) note carries the concept into the corpus's own vocabulary.
+> The 1922 paper is the hinge of the set, and the [Uusipaikka (2008)](/view.html?p=documents/papers/uusipaikka-2008-what-did-fisher-mean-estimate.md) reading is the corpus's guide to what Fisher meant by “estimate” in it: not a point value, but the construction of likelihood intervals from the likelihood function. The [Fisher information](/view.html?p=notes/epistemica/inference/information/fisher-information.md) note carries the concept into the corpus's own vocabulary.
 
 ## References
 
 - [Ronald Fisher — Wikipedia](https://en.wikipedia.org/wiki/Ronald_Fisher)
 - [Fisher (1922)](/view.html?p=documents/papers/fisher-1922-mathematical-foundations-theoretical-statistics.md) — the foundational paper
 - [Uusipaikka (2008)](/view.html?p=documents/papers/uusipaikka-2008-what-did-fisher-mean-estimate.md) — what Fisher meant by an estimate
-- [Fisher information](/view.html?p=notes/epistemica/observational/information/fisher-information.md)
+- [Fisher information](/view.html?p=notes/epistemica/inference/information/fisher-information.md)
 - [R. A. Fisher — MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/)

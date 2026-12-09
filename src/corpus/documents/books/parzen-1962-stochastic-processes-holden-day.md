@@ -23,4 +23,4 @@ The order of the book is its argument. It starts with the notion of a stochastic
 ## References
 
 - [Internet Archive — Stochastic processes (1962)](https://archive.org/details/in.ernet.dli.2015.134174)
-- [Stochastic Process](/view.html?p=notes/epistemica/observational/process/stochastic-process.md) — the note that cites it
+- [Stochastic Process](/view.html?p=notes/epistemica/inference/process/stochastic-process.md) — the note that cites it

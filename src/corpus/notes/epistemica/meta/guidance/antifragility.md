@@ -11,8 +11,8 @@ tags: [note]
 ## In the corpus
 
 - [Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md) — the allocation heuristic that pairs a protected core with a convex sleeve.
-- [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md) — the distinction between measurable risk and Knightian uncertainty that makes the payoff structure matter.
-- [Decision Making](/view.html?p=notes/epistemica/observational/decision/decision-making.md) — the setting in which the exposure is chosen.
+- [Risk](/view.html?p=notes/epistemica/inference/decision/risk.md) — the distinction between measurable risk and Knightian uncertainty that makes the payoff structure matter.
+- [Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md) — the setting in which the exposure is chosen.
 
 ## References
 

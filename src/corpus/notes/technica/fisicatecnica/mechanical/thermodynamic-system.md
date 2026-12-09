@@ -101,7 +101,7 @@ The measured quantities — thermal efficiency, coefficient of performance, the 
 - [Steam Engine](/view.html?p=notes/technica/fisicatecnica/mechanical/steam-engine.md) · [Turbine](/view.html?p=notes/technica/fisicatecnica/mechanical/turbine.md) · [Thermomechanical Jet Engine System](/view.html?p=notes/technica/fisicatecnica/mechanical/thermomechanical-jet-engine-system.md) — the machine instances
 - [Statistical Mechanics](/view.html?p=notes/epistemica/singular/statistical-mechanics.md) — the microscopic derivation of the laws
 - [Entropy](/view.html?p=notes/nature/property/entropy.md) — the state function that fixes the arrow
-- [Shannon Entropy](/view.html?p=notes/epistemica/observational/information/shannon-entropy.md) · [Principle of Maximum Entropy](/view.html?p=notes/epistemica/observational/probability/principle-of-maximum-entropy.md) — the information-theoretic reading
+- [Shannon Entropy](/view.html?p=notes/epistemica/inference/information/shannon-entropy.md) · [Principle of Maximum Entropy](/view.html?p=notes/epistemica/inference/probability/principle-of-maximum-entropy.md) — the information-theoretic reading
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the technica schema this note follows
 - [Thermodynamic system](https://en.wikipedia.org/wiki/Thermodynamic_system) · [Heat engine](https://en.wikipedia.org/wiki/Heat_engine)
 - Ewing, J. A. *The Steam-Engine and Other Heat-Engines* (4th ed., revised and enlarged). Cambridge University Press. [Excerpt](https://assets.cambridge.org/97811076/15632/excerpt/9781107615632_excerpt.pdf) — the historical account the lineage follows.

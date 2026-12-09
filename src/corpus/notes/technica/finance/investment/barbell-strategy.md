@@ -129,9 +129,9 @@ A **Sharpe ratio** is a poor summary of a barbell. It penalizes upside volatilit
 - [Fixed Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — the modelling stack for duration, curves and credit.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment and the financial/real distinction.
 - [Allocation](/view.html?p=notes/social/dynamic/finance/allocation.md) — the general allocation problem the barbell answers.
-- [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md) — risk, uncertainty and the tail.
+- [Risk](/view.html?p=notes/epistemica/inference/decision/risk.md) — risk, uncertainty and the tail.
 - [Antifragility](/view.html?p=notes/epistemica/meta/guidance/antifragility.md) — the property the general barbell tries to obtain.
-- [Decision Making](/view.html?p=notes/epistemica/observational/decision/decision-making.md) — the setting in which the allocation is chosen.
+- [Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md) — the setting in which the allocation is chosen.
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — a neighbouring investment technique.
 - [Financial Conditions](/view.html?p=notes/social/observation/indicator/financial-conditions.md) — the price and availability of finance that shape the trade.
 

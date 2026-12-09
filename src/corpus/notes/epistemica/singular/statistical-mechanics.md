@@ -510,9 +510,9 @@ Conceptual Model: Statistical Mechanics
 - [Phase Space](/view.html?p=notes/epistemica/singular/phase-space.md)
 - [Statistical Mechanics](https://en.wikipedia.org/wiki/Statistical_mechanics)
 - [Boltzmann Machine](/view.html?p=notes/technica/cybernetic/architecture/boltzmann-machine.md)
-- [Monte Carlo Toolbox](/view.html?p=notes/epistemica/observational/computational/monte-carlo-toolbox.md)
-- [Mean Field Theory](/view.html?p=notes/epistemica/observational/computational/mean-field-theory.md)
-- [Renormalization Group](/view.html?p=notes/epistemica/observational/renormalization-group.md)
+- [Monte Carlo Toolbox](/view.html?p=notes/epistemica/inference/computational/monte-carlo-toolbox.md)
+- [Mean Field Theory](/view.html?p=notes/epistemica/inference/computational/mean-field-theory.md)
+- [Renormalization Group](/view.html?p=notes/epistemica/inference/renormalization-group.md)
 - https://en.wikipedia.org/wiki/Canonical_ensemble
 - https://en.wikipedia.org/wiki/Ensemble_(mathematical_physics)
 - Li, Qianyi, and Haim Sompolinsky. "Statistical mechanics of deep linear neural networks: The backpropagating kernel renormalization." Physical Review X 11.3 (2021): 031059.

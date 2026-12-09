@@ -430,8 +430,8 @@ Aphorisms:
 [Simulation](/view.html?p=notes/epistemica/simulation/simulation.md)
 [Optimization](/view.html?p=notes/epistemica/optimization/optimization.md)
 [Mathematical](/explorer.html?dir=epistemica/mathematical)
-[Observational](/view.html?p=notes/epistemica/observational/observational.md)
-[Decision Making](/view.html?p=notes/epistemica/observational/decision/decision-making.md)
+[Inference](/view.html?p=notes/epistemica/inference/inference.md)
+[Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md)
 [Signal Processing](/view.html?p=notes/epistemica/signal/signal-processing.md)
 [Complexity Science](/view.html?p=notes/epistemica/complexity/complexity-science.md)
 [**Statistical Mechanics**](/view.html?p=notes/epistemica/singular/statistical-mechanics.md)
@@ -439,7 +439,7 @@ Aphorisms:
 [Computational Science](/view.html?p=notes/epistemica/singular/science.md)
 [Formal Concept Analysis (FCA)](/view.html?p=notes/epistemica/singular/formal-concept-analysis-fca.md)
 [**System of Units of Measurement**](/view.html?p=notes/epistemica/quantification/isu.md)
-[Exploratory Data Analysis (EDA)](/view.html?p=notes/epistemica/observational/exploratory-data-analysis-eda.md)
+[Exploratory Data Analysis (EDA)](/view.html?p=notes/epistemica/inference/exploratory-data-analysis-eda.md)
 
 #### Relations among connectors
 

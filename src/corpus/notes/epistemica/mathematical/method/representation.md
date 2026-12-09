@@ -159,4 +159,4 @@ The Padé representation — ratios of polynomials, with the coefficients fixed 
 - [Representation](https://app.notion.com/p/Representation-4afbffa763ec46eeb10d8c87c248edf1?pvs=21)
 - https://en.wikipedia.org/wiki/Representation
 - https://en.wikipedia.org/wiki/Representation_(mathematics)
-- [**Dimensionality Reduction**](../../observational/dimensionality-reduction.md)
+- [**Dimensionality Reduction**](../../inference/dimensionality-reduction.md)

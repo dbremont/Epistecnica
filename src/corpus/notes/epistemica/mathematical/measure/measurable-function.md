@@ -18,7 +18,7 @@ tags: [note, mathematics, measure-theory, function]
 
 - **Approximation.** Every non-negative measurable function is a monotone limit of simple (finite-valued, measurable) functions — the construction that defines the integral.
 - **Closure.** Sums, products, limits and compositions of measurable functions are measurable; the class is stable under everything an analyst needs.
-- **Pushforward.** A measurable map transports a measure to its codomain, which is exactly how a [random variable](../../observational/probability/random-variable.md) induces a distribution.
+- **Pushforward.** A measurable map transports a measure to its codomain, which is exactly how a [random variable](../../inference/probability/random-variable.md) induces a distribution.
 - **Lusin.** A measurable function is continuous off a set of arbitrarily small measure — measurability is "continuity almost everywhere" in disguise.
 
 ## References

@@ -15,6 +15,6 @@ tags: [note]
 
 ## Related
 
-- [Optogenetics](/view.html?p=notes/epistemica/observation/optogenetics.md) — the perturbation exemplar.
+- [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) — the perturbation exemplar.
 - [Data Collection](/corpus/notes/epistemica/observation/organon.html) — the collection techniques.
 - [Randomized Controlled Trial (RCT)](/view.html?p=notes/epistemica/causality/randomized-controlled-trial-rct.md) — the design whose intervention is randomised.

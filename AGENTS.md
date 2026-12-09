@@ -251,8 +251,8 @@ frontend-facing surface in the deployment; there is no database behind it
   the science scope — `epistemica/singular/`, beside the physical theories,
   systems and methods it belongs with. A note that is *about* a construction
   rather than one of them — a framework overview such as
-  `observational/theory-of-statistics.md`, an operator family such as
-  `observational/statistical-function.md`, a principle such as
+  `inference/theory-of-statistics.md`, an operator family such as
+  `inference/statistical-function.md`, a principle such as
   `meta/guidance/principle/compositionality.md` — stays out and sits at
   the domain root or in the scope that owns its type.
 - `epistemica/meta/nature/` holds the natural-ontology theory scope: the
@@ -970,17 +970,35 @@ instance-decomposition table:
   `goodness-of-fit.md`, and `confidence-interval.md` (procedure-coverage
   reporting, moved out of the observational domain); calibration is a distinct
   practice, not a synonym for validation.
-- The **experimental-method scope** lives in `epistemica/experimental-method/`:
-  `experimental-method.md` is the scope master (`order: 0`) — the routines by
-  which a system is made to yield observations, filed by what the routine does
-  to the system (perturbation, stimulation, ablation, recording, imaging,
-  preparation) with the access / infrastructure / evaluation lanes and one
-  shared controls spine — and `optogenetics.md` is the first routine note.
-  Method notes decompose the routine into sub-methods only; tools and standards
-  are carried by the scope's lanes. The material side stays in `epistemica/data/`
-  (collection, design, the dated cases) and the identification reading in
-  `epistemica/causality/`; the same routine read as production is a technica
-  `Technique`, never a second epistemica note.
+- The **observation shelf** lives in `epistemica/observation/`: `readme.md`
+  (`order: 0`) is its master, *Observation & Data Representation* — the practice
+  that turns a state of the world into data a model can use, stated as five
+  determinations (what to observe, what to collect, how to measure, how to
+  transform, how to represent) and organised in two components, **Observation
+  Design** and **Data Representation**, which are *sections of the readme*,
+  never sub-directories. The readme carries the rule that separates the two
+  sides: an observation is what the instrument registers, and everything
+  computed from observations (log returns, ratios, indices, deflations,
+  aggregates) is a **derived measurement** — it inherits its sources' errors,
+  adds its own, and must carry its provenance chain. `experimental-method.md`
+  (`order: 1`) is the method-family scope — the routines by which a system is
+  made to yield observations, filed by what the routine does to the system
+  (perturbation, stimulation, ablation, recording, imaging, preparation) with
+  the access / infrastructure / evaluation lanes and one shared controls spine —
+  and `technique/` holds the concrete techniques, `optogenetics.md` first. The
+  other members are `experimental-design.md` (the allocation of conditions),
+  `organon.{html,json}` (the observation-technology catalogue and its store),
+  `experiment/` (the dated cases), `dataset/` (the sources) and the
+  `data-based-modeling-dbm.md` stub. Method notes decompose the routine into
+  sub-methods only; tools and standards are carried by the scope's lanes. The
+  identification reading stays in `epistemica/causality/`; the same routine
+  read as production is a technica `Technique`, never a second epistemica note.
+- The **inference shelf** lives in `epistemica/inference/` (the former
+  `observational/`); `inference.md` is its master (`order: 0`) and covers
+  estimation, modelling and testing over the data the observation shelf
+  produces. Material belongs there when it fits a model, and on the observation
+  shelf when it defines a variable, collects it, measures it, derives a
+  quantity or fixes a form.
 - The **singular scope** lives in `epistemica/singular/`: the former
   `science/` notes together with the notes that bind one particular
   epistemic-element instance rather than a domain — `firm-clustering`,
@@ -1032,7 +1050,8 @@ instance-decomposition table:
   notebook, grouped under *Estimation & statistics* and *Geometry*, the book
   icon opening the corpus note and `▶ play` opening the notebook), and each
   notebook is a live page beside it. The former per-domain surfaces
-  (`epistemica/observational/playground/`, `epistemica/mathematical/playground/`)
+  (`epistemica/observational/playground/`, named for the shelf that was renamed
+  `inference/`, and `epistemica/mathematical/playground/`)
   were consolidated here. The
   playground's `principal-component-analysis.html` is a six-act narrative — the
   shadow problem, projection, the variance/reconstruction-error duality, the

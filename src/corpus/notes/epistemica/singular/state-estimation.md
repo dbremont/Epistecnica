@@ -39,7 +39,7 @@ tags: [note, framework]
 | Covariance Intersection (CI) |  |  |  |  |
 | Moving Horizon Estimation (MHE) |  |  |  |  |
 | Ensemble Kalman Filter (EnKF) |  |  |  |  |
-| [Moving Average Filter](/view.html?p=notes/epistemica/observational/filter/moving-average.md) | A simple linear smoother that replaces each value with a local average; a low-pass filter with lag. | Linear, Time-invariant | Fixed window, causal trailing or non-causal centered form | Noise reduction, trend estimation, signal smoothing |
+| [Moving Average Filter](/view.html?p=notes/epistemica/inference/filter/moving-average.md) | A simple linear smoother that replaces each value with a local average; a low-pass filter with lag. | Linear, Time-invariant | Fixed window, causal trailing or non-causal centered form | Noise reduction, trend estimation, signal smoothing |
 | Luenberger Observer |  |  |  |  |
 
 ## References
@@ -51,11 +51,11 @@ tags: [note, framework]
 - https://en.wikipedia.org/wiki/Filtering_problem_(stochastic_processes)
 - https://en.wikipedia.org/wiki/Zakai_equation
 
-[**Kalman Filter**](../observational/filter/kalman-filter.md)
+[**Kalman Filter**](../inference/filter/kalman-filter.md)
 
-[**Wiener Filter**](../observational/filter/wiener-filter.md)
+[**Wiener Filter**](../inference/filter/wiener-filter.md)
 
-[**Particle Filter**](../observational/filter/particle-filter.md)
+[**Particle Filter**](../inference/filter/particle-filter.md)
 
 [Adaptative](/view.html?p=notes/technica/cybernetic/adaptative.md) 
 

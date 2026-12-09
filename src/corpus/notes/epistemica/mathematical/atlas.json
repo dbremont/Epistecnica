@@ -1709,11 +1709,11 @@
         },
         {
           "label": "Probability Density Function",
-          "path": "epistemica/observational/probability/probability-density-function-pdf.md"
+          "path": "epistemica/inference/probability/probability-density-function-pdf.md"
         },
         {
           "label": "Probability Mass Function",
-          "path": "epistemica/observational/probability/probability-mass-function-pmf.md"
+          "path": "epistemica/inference/probability/probability-mass-function-pmf.md"
         }
       ],
       "related": [
@@ -1811,7 +1811,7 @@
         },
         {
           "label": "Entropy",
-          "path": "epistemica/observational/information/entropy.md"
+          "path": "epistemica/inference/information/entropy.md"
         }
       ],
       "related": [

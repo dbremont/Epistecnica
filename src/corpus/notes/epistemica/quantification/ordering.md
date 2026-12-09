@@ -64,7 +64,7 @@ qa:
 | **ordering** | assigns a rank under a declared preorder | — |
 | **ranking** | the result of an ordering | the product, not the scheme |
 | **sorting** | places items into ordered bins | a coarser case whose bins are classes first and ranks second; sorting alone preserves no fine order (see [categorization](/view.html?p=notes/epistemica/quantification/categorization.md)) |
-| **preference** | records a stated choice | a preference can be intransitive or incomplete, in which case it is not a warrant for an ordering of the observable (see [decision making](/view.html?p=notes/epistemica/observational/decision/decision-making.md)) |
+| **preference** | records a stated choice | a preference can be intransitive or incomplete, in which case it is not a warrant for an ordering of the observable (see [decision making](/view.html?p=notes/epistemica/inference/decision/decision-making.md)) |
 | **voting rule** | aggregates preferences into an order | the aggregate order is constructed by a rule, not registered from the observable; what it measures is the rule's output |
 | **rating scale** | a labelled ladder a judge uses | the ladder supplies ranks; whether it supplies more is the empirical question the class settles (see [ordering versus quantification](#how-does-an-ordinal-scale-become-an-interval-scale-1)) |
 | **quantification** | binds a magnitude to a numeral in a unit | order plus differences plus a unit, which the ordinal class lacks (see [quantification](/view.html?p=notes/epistemica/quantification/quantification.md)) |
@@ -187,7 +187,7 @@ qa:
 - [Categorization](/view.html?p=notes/epistemica/quantification/categorization.md)
 - [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md)
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)
-- [Decision Making](/view.html?p=notes/epistemica/observational/decision/decision-making.md)
+- [Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md)
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md)
 - stevens, s. s. (1946). on the theory of scales of measurement. *science*, 103(2684), 677–680.

@@ -28,6 +28,6 @@ The paper belongs to the system-identification side of model selection, and it i
 
 - https://doi.org/10.1016/0005-1098(79)90006-2
 - https://www.sciencedirect.com/science/article/abs/pii/0005109879900062
-- [Algorithmic Information Theory](/view.html?p=notes/epistemica/observational/information/algorithmic-information-theory-ait.md)
+- [Algorithmic Information Theory](/view.html?p=notes/epistemica/inference/information/algorithmic-information-theory-ait.md)
 - [Minimum Description Length](/view.html?p=notes/epistemica/meta/guidance/principle/minimum-description-length-mdl.md)
 - [Occam's Razor](/view.html?p=notes/epistemica/meta/guidance/principle/occam-razor.md)

@@ -58,7 +58,7 @@ Each named family below is the general notion restricted — a smaller class of 
 | **Zero root** | `a = 0`: constant term vanishes, `f = x^k g` | [Polynomial](/view.html?p=notes/epistemica/mathematical/cossical/polynomial.md) |
 | **n-th root / radical** | `x^n = a`: the inverse of the power map, principal versus all roots | [Exponentiation](/view.html?p=notes/epistemica/mathematical/number/exponentiation.md) — no dedicated note yet |
 | **Root of unity** | `z^n = 1`: primitive roots, cyclotomic polynomials, the discrete Fourier transform | [Complex Numbers](/view.html?p=notes/epistemica/mathematical/complex/complex-numbers-c.md), [Polynomial](/view.html?p=notes/epistemica/mathematical/cossical/polynomial.md) |
-| **Unit root** | algebraic: a root with \|α\| = 1; time series: an autoregressive characteristic root on the unit circle, i.e. non-stationarity | [ARIMA](/view.html?p=notes/epistemica/observational/computational/autoregressive-integrated-moving-average-arima-model.md) |
+| **Unit root** | algebraic: a root with \|α\| = 1; time series: an autoregressive characteristic root on the unit circle, i.e. non-stationarity | [ARIMA](/view.html?p=notes/epistemica/inference/computational/autoregressive-integrated-moving-average-arima-model.md) |
 | **Algebraic number** | a root of a nonzero polynomial over ℚ | [Number](/view.html?p=notes/epistemica/mathematical/number/number.md) |
 | **Eigenvalue** | a root of the characteristic polynomial `det(A − λI)` | [Eigenvalue](/view.html?p=notes/epistemica/mathematical/structure/linear/eigenvalue.md) |
 

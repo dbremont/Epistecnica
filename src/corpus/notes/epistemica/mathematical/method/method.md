@@ -63,4 +63,4 @@ order: 0
 ## References
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
-- Domain methods that belong to their own scopes: [Newton–Raphson](/view.html?p=notes/epistemica/singular/newton-raphson-method.md), [Monte Carlo](../../observational/computational/monte-carlo-toolbox.md), [MCMC](../../observational/computational/mcmc-markov-chain-monte-carlo.md), [dynamic programming](../../optimization/dynamic-programming.md), [Lagrange multipliers](../../optimization/lagrange-multiplier.md).
+- Domain methods that belong to their own scopes: [Newton–Raphson](/view.html?p=notes/epistemica/singular/newton-raphson-method.md), [Monte Carlo](../../inference/computational/monte-carlo-toolbox.md), [MCMC](../../inference/computational/mcmc-markov-chain-monte-carlo.md), [dynamic programming](../../optimization/dynamic-programming.md), [Lagrange multipliers](../../optimization/lagrange-multiplier.md).

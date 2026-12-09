@@ -262,7 +262,7 @@ footer. Exemplar: `src/corpus/notes/epistemica/playground/burstiness-index.html`
   <nav class="site-nav"><!-- §3 --></nav>
   <div class="layout">
     <div class="note-header">
-      <div class="crumbs"><a href="/explorer.html">notes</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica">epistemica</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica/observational">observational</a><span class="sep">/</span><span class="here">SLUG</span></div>
+      <div class="crumbs"><a href="/explorer.html">notes</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica">epistemica</a><span class="sep">/</span><a href="/explorer.html?dir=notes/epistemica/inference">inference</a><span class="sep">/</span><span class="here">SLUG</span></div>
       <h1 class="note-title">Title (== <title> + catalog entry)</h1>
       <div class="note-meta">
         <span class="chip">live note</span>

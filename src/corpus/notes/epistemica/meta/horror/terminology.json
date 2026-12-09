@@ -85,7 +85,7 @@
         "maximum-likelihood-estimator"
       ],
       "notes": [
-        "epistemica/observational/computational/regression.md"
+        "epistemica/inference/computational/regression.md"
       ],
       "sources": [
         {
@@ -301,7 +301,7 @@
         "expectation"
       ],
       "notes": [
-        "epistemica/observational/process/stochastic-process.md"
+        "epistemica/inference/process/stochastic-process.md"
       ],
       "sources": [
         {
@@ -723,7 +723,7 @@
         "regression"
       ],
       "notes": [
-        "epistemica/observational/correlation.md"
+        "epistemica/inference/correlation.md"
       ],
       "sources": [
         {
@@ -758,7 +758,7 @@
         "regression"
       ],
       "notes": [
-        "epistemica/observational/computational/regression.md",
+        "epistemica/inference/computational/regression.md",
         "miscellanea/discipline/mathematical/statistics.md"
       ],
       "sources": [
@@ -789,7 +789,7 @@
       "related": [],
       "notes": [
         "epistemica/validation/validation.md",
-        "epistemica/observational/data.md"
+        "epistemica/inference/data.md"
       ],
       "sources": [
         {
@@ -817,7 +817,7 @@
       "use_instead": "Distribution-free / infinite-dimensional model — name the tuning parameters.",
       "related": [],
       "notes": [
-        "epistemica/observational/non-parametric-tests.md"
+        "epistemica/inference/non-parametric-tests.md"
       ],
       "sources": [
         {
@@ -981,7 +981,7 @@
         "stationary-process"
       ],
       "notes": [
-        "epistemica/observational/process/stochastic-process.md"
+        "epistemica/inference/process/stochastic-process.md"
       ],
       "sources": [
         {
@@ -1257,7 +1257,7 @@
         "stationary-process"
       ],
       "notes": [
-        "epistemica/observational/process/stochastic-process.md"
+        "epistemica/inference/process/stochastic-process.md"
       ],
       "sources": [
         {

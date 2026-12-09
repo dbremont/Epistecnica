@@ -12,7 +12,7 @@ tags: [note, mathematics, method, technique, discrete]
 >
 > **Type.** An `Epistemic Method` — a generalized routine — not a rule. The algebra it runs on is the [algebraic representational system](../../structure/algebra/algebra.md); the objects it counts live in the [discrete scope](../../discrete/combinatorics.md).
 >
-> **Boundary.** It is not the probability-side [moment-generating](../../../observational/probability/moment-generating-function-mgf.md) or [probability-generating](../../../observational/probability/probability-generating-function-pgf.md) function: those are analytic objects used for distributions. This is the combinatorial technique, and it works in a formal ring where convergence is irrelevant.
+> **Boundary.** It is not the probability-side [moment-generating](../../../inference/probability/moment-generating-function-mgf.md) or [probability-generating](../../../inference/probability/probability-generating-function-pgf.md) function: those are analytic objects used for distributions. This is the combinatorial technique, and it works in a formal ring where convergence is irrelevant.
 
 ## Key results
 

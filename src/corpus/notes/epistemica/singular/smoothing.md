@@ -8,7 +8,7 @@ tags: [note]
 
 ## See also
 
-- [Moving average](/view.html?p=notes/epistemica/observational/filter/moving-average.md) — a linear local smoother and low-pass filter.
+- [Moving average](/view.html?p=notes/epistemica/inference/filter/moving-average.md) — a linear local smoother and low-pass filter.
 
 ## References
 

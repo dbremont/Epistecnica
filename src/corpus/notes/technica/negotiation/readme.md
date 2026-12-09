@@ -142,7 +142,7 @@ tags: [note, technica, negotiation]
 ## Related
 
 - [Game Theory](/view.html?p=notes/epistemica/singular/game.md) — the formal analysis of sequential moves and strategic interaction.
-- [Decision-Making](/view.html?p=notes/epistemica/observational/decision/decision-making.md) — the decision process the negotiation carries.
+- [Decision-Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md) — the decision process the negotiation carries.
 - [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md) — the social unit of the exchange.
 - [Communication](/view.html?p=notes/technica/communication/readme.md) — the information pathways, feedback loops and channels the negotiation runs on.
 - [A Guide to Negotiation](/view.html?p=notes/technica/autoregia/personal/a-guide-to-negotiation.md) — the personal guide and its reading list.

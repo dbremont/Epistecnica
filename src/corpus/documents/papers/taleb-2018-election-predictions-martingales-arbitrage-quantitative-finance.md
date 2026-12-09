@@ -37,4 +37,4 @@ The empirical half is the 2016 US presidential cycle, where the forecasting grou
 
 - [Taylor & Francis — the article](https://doi.org/10.1080/14697688.2017.1395230)
 - [arXiv — 1703.06351](https://arxiv.org/abs/1703.06351)
-- [Martingale](/view.html?p=notes/epistemica/observational/process/martingale.md) — the note that cites it
+- [Martingale](/view.html?p=notes/epistemica/inference/process/martingale.md) — the note that cites it

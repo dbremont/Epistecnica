@@ -143,7 +143,7 @@ This is the analytical frame the corpus uses for the Soviet case, and it is why 
 - [Berry, M. J. (1988). *Science and technology in the USSR*](/view.html?p=documents/books/science-technology-ussr-1988-longman.md)
 
 **Related**
-- [Risk](/view.html?p=notes/epistemica/observational/decision/risk.md) — the soft budget constraint as an institutional transfer of risk
+- [Risk](/view.html?p=notes/epistemica/inference/decision/risk.md) — the soft budget constraint as an institutional transfer of risk
 - [Country Risk](/view.html?p=notes/social/observation/state/country-risk.md) — the sovereign reading of the system's external face
 - [COMECON](/view.html?p=notes/social/history/soviet-union/comecon-council-for-mutual-economic-assistance.md) — the system's international extension
 - [Gulag](/view.html?p=notes/social/history/soviet-union/gulag.md) — the coercive institution the economy's labour mobilisation relied on
