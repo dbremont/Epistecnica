@@ -188211,17 +188211,27 @@
     "summary": "Add the Data section pointing at the Observation note.",
     "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20",
     "before": "0078adf320fe102374b923e46074e055f5175b97"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Group the market and price notes under the new Phenomenology shelf, and keep the Bond instrument as the industry-shelf link."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/bond-market.md",
+  "file_path": "technica/finance/modelling/phenomenology/bond-market.md",
   "logs": [
    {
     "date": "2026-12-08",
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
    }
   ]
  },
@@ -188233,17 +188243,32 @@
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the financial-market link to the new phenomenology shelf."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/financial-market.md",
+  "file_path": "technica/finance/modelling/phenomenology/financial-market.md",
   "logs": [
    {
     "date": "2026-12-08",
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the stock-market and bond-market links to the new sibling paths."
    }
   ]
  },
@@ -188266,13 +188291,18 @@
   ]
  },
  {
-  "file_path": "technica/finance/modelling/price.md",
+  "file_path": "technica/finance/modelling/phenomenology/price.md",
   "logs": [
    {
     "date": "2026-12-08",
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
    }
   ]
  },
@@ -188284,28 +188314,43 @@
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the financial-market link to the new phenomenology shelf."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/stock-market.md",
+  "file_path": "technica/finance/modelling/phenomenology/stock-market.md",
   "logs": [
    {
     "date": "2026-12-08",
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/stock-price.md",
+  "file_path": "technica/finance/modelling/phenomenology/stock-price.md",
   "logs": [
    {
     "date": "2026-12-08",
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model."
    }
   ]
  },
@@ -188317,6 +188362,11 @@
     "kind": "move",
     "summary": "Move into the modelling/ directory beside the Finance Technique readme; the quantitative-finance grouping is retired.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the financial-market link to the new phenomenology shelf."
    }
   ]
  },
@@ -188679,6 +188729,21 @@
     "kind": "create",
     "summary": "Create the finance observation note: the record families the field observes, the price-to-return step, why log returns (time additivity, symmetry, continuous compounding, the Ito correction), when to use them and when not (the portfolio Jensen counter-case, rates and spreads), the rest of the representation (total vs price return, split adjustment, indices, nominal vs real, ratios, excess return, sqrt-t scaling, drawdown, currency), the representation as the model's premise, and the failure modes.",
     "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the price and stock-price links to the new phenomenology shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/modelling/phenomenology/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the phenomenology shelf master: the phenomena the models are about — the market, its equity and fixed-income instances, the price and its equity case — with the documented regularities a model must reproduce, the boundary against the models, and the ontology and epistemology notes it reads with."
    }
   ]
  }

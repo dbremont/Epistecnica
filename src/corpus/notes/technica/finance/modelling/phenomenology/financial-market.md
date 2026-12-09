@@ -194,8 +194,8 @@ Observed Reality
 ## References
 
 - [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) — the social-instance reading.
-- [Stock Market](/view.html?p=notes/technica/finance/modelling/stock-market.md) — the equity market.
-- [Bond Market](/view.html?p=notes/technica/finance/modelling/bond-market.md) — the fixed-income market.
+- [Stock Market](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-market.md) — the equity market.
+- [Bond Market](/view.html?p=notes/technica/finance/modelling/phenomenology/bond-market.md) — the fixed-income market.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the core domain note.
 - [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md) — the technique catalogue.
 - [Form 13F](https://en.wikipedia.org/wiki/Form_13F) — the filing behind the actor snapshot.

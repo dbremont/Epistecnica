@@ -321,5 +321,5 @@ Market conditions shift and invalidate the investment pattern.
 
 - https://en.wikipedia.org/wiki/Provenance
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md)
-- [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md)
+- [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md)
 - [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md)

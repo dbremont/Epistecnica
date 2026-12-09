@@ -16,9 +16,18 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 - [Observation](/view.html?p=notes/technica/finance/observation.md) — what the tape records, what is derived from it, and why each representation is chosen.
 
-### Market
+### Phenomenology
 
-- [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.
+- [Phenomenology](/view.html?p=notes/technica/finance/modelling/phenomenology/readme.md) — the shelf of the phenomena these models are about: the market, its instances and the price, with the documented regularities a model must reproduce.
+- [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.
+- [Stock Market](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-market.md) — the equity market: index, alpha generation, ontological decomposition and representation.
+- [Bond Market](/view.html?p=notes/technica/finance/modelling/phenomenology/bond-market.md) — the market where the fixed-income instrument trades: state, dynamics, events, process and phenomena.
+- [Price](/view.html?p=notes/technica/finance/modelling/phenomenology/price.md) — the observable the whole field is about.
+- [Stock Price](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-price.md) — the equity case.
+
+### Instrument
+
+- [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the fixed-income instrument itself, on the industry shelf.
 
 ### Technique
 
@@ -32,14 +41,6 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 ### Research
 
 - [Research](/view.html?p=notes/technica/finance/modelling/research.md) — the open questions and raw agenda.
-
-### Conceptual model
-
-- [Price](/view.html?p=notes/technica/finance/modelling/price.md) — the observable the whole field is about.
-- [Stock Price](/view.html?p=notes/technica/finance/modelling/stock-price.md) — the equity case.
-- [Bond Market](/view.html?p=notes/technica/finance/modelling/bond-market.md) — the market where the fixed-income instrument trades.
-- [Stock Market](/view.html?p=notes/technica/finance/modelling/stock-market.md) — the equity market.
-- [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) — the fixed-income instrument itself, on the industry shelf.
 
 ### Practice
 
