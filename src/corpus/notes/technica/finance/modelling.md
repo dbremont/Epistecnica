@@ -14,7 +14,7 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 ### Data
 
-- [Observation](/view.html?p=notes/technica/finance/observation.md) — what the tape records, what is derived from it, and why each representation is chosen.
+- [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — what the tape records, what is derived from it, and why each representation is chosen.
 
 ### Phenomenology
 

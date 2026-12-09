@@ -8,6 +8,8 @@ tags: [note, finance, quantitative-finance, observation]
 
 > The practice itself is the [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) shelf: an observation is what the instrument registers, and everything computed from observations is a derived measurement that inherits its sources' errors, adds its own, and must carry its provenance chain. This note is that rule read in finance.
 
+> This is the shelf master: it fixes what is observed and how it is represented, and it indexes the techniques filed below it.
+
 > The price the field models is [Price](/view.html?p=notes/technica/finance/phenomenology/price.md); the models that consume the representation are on the [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) shelf; the institutions that produce the tape are on the [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) shelf.
 
 ## What Is Observed
@@ -145,6 +147,12 @@ $$\mathbb{E}[r] = \ln\!\left(1 + \mathbb{E}[R]\right) - \tfrac{\sigma^2}{2}$$
 - **Why do risk models use log returns while portfolios use simple returns?** Because they aggregate along different axes. The model aggregates over time (logs add); the portfolio aggregates across assets (simple returns weight). The two are correct for their own axis and wrong for the other.
 - **When is the level the right object?** When the question is about the price itself — a limit order, a strike, a threshold, a valuation multiple — and when the unit is the point. Then the level is the datum, and the return is the derived quantity.
 - **What breaks first at tick frequency?** The trade price as a price. Bid–ask bounce, asynchronous quotes and venue fragmentation make tick returns mostly microstructure noise; the observation has to step back to a coarser grain, or move to a model of the microstructure itself.
+
+## The Shelf
+
+| Member | What it carries |
+| --- | --- |
+| [Relational Observation](/view.html?p=notes/technica/finance/observation/relational-observation.md) | Reading a construct that has no instrument of its own through its relations with observable phenomena — risk appetite, liquidity, stress, expectations, positioning — and the assumptions that make the reading valid. |
 
 ## References
 

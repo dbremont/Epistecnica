@@ -7,7 +7,7 @@ order: 0
 
 > **Phenomenology** is the shelf of the phenomena the finance models are about: the market as an object — its space, actors, mechanisms and cycles — its two instances read here (equity and fixed income), and the price they quote. It states what is, and what has been observed to recur; it does not state the models.
 
-> The split is deliberate. [Observation & Data Representation](/view.html?p=notes/technica/finance/observation.md) says what is recorded and how it is represented; this shelf says what the record shows; [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) says which model is fitted to it, and for which problem; [Technique](/view.html?p=notes/technica/finance/technique/readme.md) says how the work is done. A model is only as good as the phenomenon it claims to describe, so the phenomenon — and the regularities already documented about it — are stated before the model, not inside it.
+> The split is deliberate. [Observation & Data Representation](/view.html?p=notes/technica/finance/observation/readme.md) says what is recorded and how it is represented; this shelf says what the record shows; [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) says which model is fitted to it, and for which problem; [Technique](/view.html?p=notes/technica/finance/technique/readme.md) says how the work is done. A model is only as good as the phenomenon it claims to describe, so the phenomenon — and the regularities already documented about it — are stated before the model, not inside it.
 
 ## Members
 
@@ -37,7 +37,7 @@ order: 0
 
 > **Models are not here.** [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) holds the models, the problem space and the practices. A note that starts describing a market instead of modelling it belongs on this shelf.
 
-> **Data are not here.** [Observation](/view.html?p=notes/technica/finance/observation.md) holds the record and its representation — the tape, the filings, the returns and why each is chosen.
+> **Data are not here.** [Observation](/view.html?p=notes/technica/finance/observation/readme.md) holds the record and its representation — the tape, the filings, the returns and why each is chosen.
 
 > **Institutions are not here.** The exchanges, the actors and the instruments are on the [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) shelf; this shelf reads the market as a phenomenon, not as an organisation.
 
@@ -47,7 +47,7 @@ order: 0
 
 | Step | Shelf |
 | --- | --- |
-| What is recorded, and how it is represented | [Observation](/view.html?p=notes/technica/finance/observation.md) |
+| What is recorded, and how it is represented | [Observation](/view.html?p=notes/technica/finance/observation/readme.md) |
 | What the record shows — the phenomena and their regularities | this shelf |
 | Which model is fitted, and for which problem | [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) |
 | How the work is done | [Technique](/view.html?p=notes/technica/finance/technique/readme.md) |
@@ -81,7 +81,7 @@ order: 0
 
 ## References
 
-- [Observation](/view.html?p=notes/technica/finance/observation.md) — the record and its representation, the step before this shelf.
+- [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — the record and its representation, the step before this shelf.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the models this shelf is the premise for.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the institutions and instruments of the same markets.
 - [Finance](/view.html?p=notes/social/dynamic/finance/readme.md) — the social reading.

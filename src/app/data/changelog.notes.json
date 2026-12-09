@@ -111253,6 +111253,11 @@
     "summary": "Decompose the practice as a technical element: the Technical Practice typing and its ambiguity readings, the instance narrative, the canonical 167-row decomposition table (purposes, problems, market model and parameters, constraints, resources, requirements, standards, principles, frameworks, strategies, tasks and the execution algorithm chain to its acts, constitutive techniques, interfaces, agents, institutions, evaluations, feedback, mechanisms, capabilities, dependencies, trade-offs, hazards, risks, failures, evolution, lifecycle), and the conceptuum evaluation; the role taxonomy and technique list stay as supporting sections.",
     "commit": "d568068eda13b7551bde01edb7572674e86b3ac8",
     "before": "eb57ab32ae7999f4cd5a6b5dee7210494174e1ec"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the Observation link to observation/readme.md."
    }
   ]
  },
@@ -187839,6 +187844,11 @@
     "summary": "List Phenomenology as a finance shelf in its own right, between Observation and Modelling.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
     "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the Observation shelf link to observation/readme.md."
    }
   ]
  },
@@ -188246,6 +188256,11 @@
     "summary": "Collapse the phenomenology block to a pointer: the phenomena have their own shelf beside modelling, not under it.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
     "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the Observation link to observation/readme.md."
    }
   ]
  },
@@ -188793,7 +188808,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/observation.md",
+  "file_path": "technica/finance/observation/readme.md",
   "logs": [
    {
     "date": "2026-12-09",
@@ -188814,6 +188829,16 @@
     "summary": "Retarget the price links to the phenomenology shelf at the finance root.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce",
     "before": "bac05040f6ee38bd2f652454f9c71d9ff4fb24e0"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move to observation/readme.md: the record and its representation become a shelf with room for technique notes, with the readme as its master."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Name the note the shelf master and add the shelf list pointing at relational observation."
    }
   ]
  },
@@ -188831,6 +188856,21 @@
     "kind": "move",
     "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the Observation links to observation/readme.md."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/observation/relational-observation.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the relational-observation technique: reading a construct without an instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the finance relation families, the relational versus inferential grounds and the four levels of knowledge, the underdetermination, the six-step procedure and the failure modes, with the boundary against measurement, inference, causality and phenomenology."
    }
   ]
  }

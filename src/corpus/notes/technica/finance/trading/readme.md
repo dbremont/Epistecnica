@@ -287,7 +287,7 @@ It is not ambiguous with **investment**: the two share instruments and venues, a
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the evaluation criteria used above.
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this execution practice belongs to.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique catalogue.
-- [Observation](/view.html?p=notes/technica/finance/observation.md) — the record and the representations the practice reads.
+- [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — the record and the representations the practice reads.
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the market as the phenomenon the practice acts on.
 - [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — the contracts traded.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the holding decision the trader executes.
