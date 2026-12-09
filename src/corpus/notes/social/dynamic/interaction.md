@@ -44,6 +44,7 @@ That is the reason the dynamic shelf keeps a process note at its root: the struc
 - [Linkage](/view.html?p=notes/social/collective/governance/domain/production/linkage.md) — the economic connection
 - [Synergy](/view.html?p=notes/social/collective/governance/domain/production/cluster/synergy.md) — the cluster effect
 - [Conflict](/view.html?p=notes/social/dynamic/conflict/readme.md) — the adversarial form
+- [Parasocial Interaction](/view.html?p=notes/social/dynamic/parasocial-interaction.md) — the one-sided form: the audience relates, the figure performs
 - [Competition](/view.html?p=notes/social/collective/governance/domain/competition/competition.md) — the rivalrous form
 
 ## References

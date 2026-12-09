@@ -168653,6 +168653,13 @@
     "kind": "docs",
     "summary": "Retarget the interaction and collaboration links after the directory move into production.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "List parasocial interaction among the forms of interaction: the one-sided relation the audience holds and the figure performs.",
+    "commit": "60f9c73ee0aad1f3d4dd461d3fe659540a87ebe5",
+    "before": "cb9a34edf444d3c97880e420a1630dc022e9e961"
    }
   ]
  },
@@ -188991,6 +188998,17 @@
     "summary": "Link the Bitcoin Market Epistemic Atlas: the complete map of the five epistemic levels crossed with the nine access interfaces, with the constructions and their veracity, added to the epistemic section and the corpus references.",
     "commit": "e20f534fa0d44aa06fc41ac06097334ab1eaff90",
     "before": "532ab9d6312730a42c1ab0a3af226c0b5ee06dc7"
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/parasocial-interaction.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the parasocial-interaction note: the one-sided relation between audience and media figure, its structure against reciprocal interaction, why it works (imagined intimacy, identification, performance labour), its industrial form (the relation as the product, agencies, ghost-chatters, synthetic chatters, the whale economics), the critique and its limits (the deficit model), the boundary against interaction, relation, fandom and friendship, and the Horton-Wohl/Rubin/Giles/Dibble references with the OnlyFans discussion.",
+    "commit": "60f9c73ee0aad1f3d4dd461d3fe659540a87ebe5"
    }
   ]
  }
