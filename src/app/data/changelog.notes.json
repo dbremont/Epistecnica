@@ -109201,7 +109201,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -109566,7 +109568,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -185398,7 +185402,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -186153,7 +186159,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -186201,7 +186209,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -186572,7 +186582,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories."
+    "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
+    "before": "3cced927833a70927328f042b148565dc235e0b1"
    }
   ]
  },
@@ -186648,7 +186660,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from corporate-finance/ to corporate/; the finance suffix is dropped from the directory name."
+    "summary": "Move from corporate-finance/ to corporate/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186658,7 +186671,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186668,7 +186682,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186678,7 +186693,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186688,7 +186704,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186698,7 +186715,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186708,7 +186726,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186718,7 +186737,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186728,7 +186748,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186738,7 +186759,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186748,7 +186770,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186758,7 +186781,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186768,7 +186792,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186778,7 +186803,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186788,7 +186814,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  },
@@ -186798,7 +186825,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name."
+    "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
+    "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
    }
   ]
  }
