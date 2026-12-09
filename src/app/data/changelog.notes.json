@@ -187815,7 +187815,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "List the Observation note as the shelf that precedes modelling: what the field observes and how it is represented."
+    "summary": "List the Observation note as the shelf that precedes modelling: what the field observes and how it is represented.",
+    "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20",
+    "before": "0078adf320fe102374b923e46074e055f5175b97"
    }
   ]
  },
@@ -188206,7 +188208,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Add the Data section pointing at the Observation note."
+    "summary": "Add the Data section pointing at the Observation note.",
+    "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20",
+    "before": "0078adf320fe102374b923e46074e055f5175b97"
    }
   ]
  },
@@ -188673,7 +188677,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the finance observation note: the record families the field observes, the price-to-return step, why log returns (time additivity, symmetry, continuous compounding, the Ito correction), when to use them and when not (the portfolio Jensen counter-case, rates and spreads), the rest of the representation (total vs price return, split adjustment, indices, nominal vs real, ratios, excess return, sqrt-t scaling, drawdown, currency), the representation as the model's premise, and the failure modes."
+    "summary": "Create the finance observation note: the record families the field observes, the price-to-return step, why log returns (time additivity, symmetry, continuous compounding, the Ito correction), when to use them and when not (the portfolio Jensen counter-case, rates and spreads), the rest of the representation (total vs price return, split adjustment, indices, nominal vs real, ratios, excess return, sqrt-t scaling, drawdown, currency), the representation as the model's premise, and the failure modes.",
+    "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20"
    }
   ]
  }
