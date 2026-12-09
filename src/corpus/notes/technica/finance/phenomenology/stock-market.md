@@ -41,8 +41,6 @@ Statistical Regularities
     - [ ]  Piece of Reality N → Evolution Operator → Piece of Reality N+1.
     - [ ]  But in the market this the set o evoution of oepartor an dth emixture operating - are stochastic.
 
-## Index
-
 ## Working On
 
 - [ ]  In the Market Interaction Field, if the fundamental element of dynamics is the interaction, does this fundamental concept give rise to new derived dynamic elements (rather than merely properties or regularities)?
@@ -441,6 +439,72 @@ Environmental Field ────┘              │
 | Participant | Retail Investor | Individual investing personal capital. | Agent + Portfolio + Ownership + Institution |
 | Participant | Institutional Investor | Organization investing on behalf of others or itself. | Organization + Portfolio + Institution |
 | ... | ... | ... | … |
+
+### Epistemic Decomposition
+
+> The ontic decomposition above says what the market **is**; this one says how it is **reached**. It follows the epistemic grammar's decomposition of a practice, and it is deliberately weighted toward `Epistemic Access` — the interfaces, encodings and records through which the market is registered — because the access regime is what decides which observables the inquiry can have at all.
+>
+> Boundary: the segment is the stock market; the practice is the inquiry that establishes knowledge of it. The market's ontic constitution is not grown here (see the sections above), and the constructions the inquiry leaves behind (theories, models) are named as the framework and representation lanes, not decomposed.
+>
+> Stopping rule: a row is terminal when it names an interface, an encoding, a record, an observable, an agent, a lens or an evaluation. No branch is grown into the technica or naturalis grammars.
+>
+> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+| Instance Tree Path | Description |
+| --- | --- |
+| `Epistemic Element` | The root: inquiry parsed as epistemic elements. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` | Grouping: the coherent ensemble of elements that carry the inquiry. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` | Grouping: the practice the ensemble is organized as. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry | The organized inquiry that establishes knowledge of the stock market: its observers, its data, its lenses and its checks. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Addresses) `Segment of Reality` | Grouping: the cut the inquiry works on. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Addresses) `Segment of Reality` (→ Instance) Stock Market | The segment itself: the secondary market in listed claims and the institutions that run it. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` | Grouping: the features of the segment the inquiry can register. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` (→ Instance) Price | The traded price of a claim at a time and a venue. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` (→ Instance) Volume | The quantity traded in a period, by venue and by instrument. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` (→ Instance) Spread and Depth | The quoted bid–ask difference and the quantity resting at and near the best prices. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` (→ Instance) Ownership | Who holds which claim, as recorded by filings and registers. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Observable` (→ Instance) Filing Content | What the issuer discloses: financial statements, guidance, events. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` | Grouping: the access regime through which the market is registered — the lane that decides which observables the inquiry can have. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` | Grouping: the boundary mechanisms coupling the market to registration. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Consolidated Tape | The regulated consolidated feed (SIP) that reports the last trade of every venue for a listed instrument. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Exchange Data Feed | The venue's own order-by-order feed: the full book, its depth and its cancellations. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Order Book Interface | The venue's book presented for reading: levels, priority and the queue at each price. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) EDGAR Filing Interface | The regulator's filing system: the periodic and event disclosures the tape cannot register. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Index Calculation Interface | The index provider's calculation: a derived basket level standing for the market, not a traded price. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Analyst and News Interface | Third-party interpretation: research, ratings and news, which register claims about the segment rather than the segment. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Interface` (→ Instance) Ownership Filing Interface | The holdings disclosures — 13F, 13D/G — and short-interest reports that make ownership observable. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` | Grouping: the formats in which the registered observations are carried. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Trade Record | Price, size, side, venue and time of one execution. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Quote Record | The best bid and ask with size, as of a time and a venue. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Financial Statement Encoding | The 10-K and 10-Q as filed: balance sheet, income statement and cash flow, with their notes. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Earnings Transcript Encoding | The recorded call and its prepared remarks and questions. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Index Level Encoding | The index value at a time, with its divisor and constituent weights. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Encoding` (→ Instance) Corporate Action Encoding | Splits, dividends and mergers, as an adjustment to the record. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` | Grouping: the registered representations the inquiry keeps. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Tape Archive | The stored trade and quote history, by venue and symbol. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Filing Store | The issuer's filed statements and events, kept by date and accession. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Price Series | The consolidated series of adjusted prices, and the returns derived from it. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Ownership Record | The holdings and short-interest history. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Price Series (→ Represents) `Observable` | Grouping: the observable the price series stands for. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Price Series (→ Represents) `Observable` (→ Instance) Price | The series represents the traded price; the return is a derived quantity, not the observable. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Filing Store (→ Represents) `Observable` | Grouping: the observable the filing store stands for. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Access` (→ Has) `Observation Record` (→ Instance) Filing Store (→ Represents) `Observable` (→ Instance) Filing Content | The store represents what the issuer disclosed, point-in-time. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Representation` | Grouping: the notations the inquiry reads and writes. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Representation` (→ Has) `Representational System` | Grouping: the sign systems the inquiry works in. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Representation` (→ Has) `Representational System` (→ Instance) Return Series | Returns as the notation of price change: scale-free and comparable across instruments. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Representation` (→ Has) `Representational System` (→ Instance) Financial Statement Set | The statement line items as the notation of the firm's economics. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Framework` | Grouping: the lens systems the inquiry reasons with. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Framework` (→ Instance) Fundamental Lens | Read the market through cash flows, earnings and discount rates. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Framework` (→ Instance) Factor Lens | Read the market through common exposures and their premia. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Agency` | Grouping: the agents and roles that carry the inquiry. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Agency` (→ Has) `Epistemic Agent` | Grouping: the entities that inquire. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Agency` (→ Has) `Epistemic Agent` (→ Instance) Analyst | Reads the filings and the tape to form a claim about the instrument. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Agency` (→ Has) `Epistemic Agent` (→ Instance) Trader | Reads the book and the flows to act on a price. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Agency` (→ Has) `Epistemic Agent` (→ Instance) Regulator | Reads the market through the disclosures and the surveillance record. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Evaluation` | Grouping: how the inquiry judges its claims. |
+| `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Stock Market Inquiry (→ Has) `Epistemic Evaluation` (→ Instance) Market-Claim Evaluation | Tests the claim against the out-of-sample record: does the relation, signal or valuation hold on data the inquiry did not see? |
+
+> The access branch is the load-bearing one. The consolidated tape and the exchange depth feed register different observables of the same market — last trade against full book — and the choice between them is an epistemic choice before it is a technical one. EDGAR registers what no tape can (the issuer's disclosure), the index registers a derived basket rather than a traded price, and the ownership filings register positions that the tape only shows as flow. Each interface fixes which `Observable` the inquiry can have, and the encodings and records carry those observables forward.
 
 ## Affirmation Space
 

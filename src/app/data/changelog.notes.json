@@ -188418,6 +188418,13 @@
     "kind": "move",
     "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the epistemic decomposition after the ontic one, weighted toward Epistemic Access: the resolution of the stock market as an epistemic practice, its observables, the interfaces that register them (consolidated tape, exchange depth feed, order book, EDGAR, index calculation, analyst and news, ownership filings), the encodings and records that carry them, the representational systems, lenses, agents and evaluation.",
+    "commit": "51bece680cf278f5744789ecc0066eb967fa7bf6",
+    "before": "5c21868726c2b43678b5be65f1fdef43fb779144"
    }
   ]
  },
