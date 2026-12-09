@@ -188938,6 +188938,11 @@
     "kind": "create",
     "summary": "Create the Bitcoin Market note: the ontic decomposition per the naturalis grammar (the market as a complex system — parts and substrate, mechanisms, processes with their events, states and phenomena, the tape as event stream and mixture event stream, agents and intentions, properties, constraints, environment, time and space), the QA on autonomy (autonomous in constitution, dependent in operation, a subsystem in dynamics), the seven phenomenon sections — price formation, liquidity, structure, capital flows, leverage and derivatives, expectations, external dependencies — and the observation, modelling, relational-observation and philosophy readings.",
     "commit": "a25e756a8658d911370cb94056d0441ccad228c2"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Replace the reference bullets with the APA literature the note parses the market with: 26 papers on price formation, liquidity, structure, flows, leverage, expectations, scarcity and anchoring, and dependencies, with the corpus links moved below them."
    }
   ]
  }

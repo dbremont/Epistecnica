@@ -230,6 +230,37 @@ tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
 
 ## References
 
+> The literature the note parses the market with: price formation, liquidity, structure, flows, leverage, expectations, scarcity and anchoring, dependencies.
+
+- Alexander, C., Choi, J., Park, H., & Sohn, S. (2020). BitMEX bitcoin derivatives: Price discovery, informational efficiency, and hedging effectiveness. *Journal of Futures Markets*, *40*(1), 23–43.
+- Barbon, A., & Ranaldo, A. (2023). *On the quality of cryptocurrency markets: Centralized versus decentralized exchanges* [Working paper]. SSRN.
+- Biais, B., Bisière, C., Bouvard, M., Casamatta, C., & Menkveld, A. J. (2023). Equilibrium bitcoin pricing. *Journal of Finance*, *78*(2), 967–1014.
+- Bianchi, D., Babiak, M., & Dickerson, A. (2022). Trading volume and liquidity provision in cryptocurrency markets. *Journal of Banking & Finance*, *142*, Article 106547.
+- Bolt, W., & van Oordt, M. R. C. (2020). On the value of virtual currencies. *Journal of Money, Credit and Banking*, *52*(4), 835–862.
+- Brauneis, A., Mestel, R., Riordan, R., & Theissen, E. (2021). How to measure the liquidity of cryptocurrency markets? *Journal of Banking & Finance*, *124*, Article 106041.
+- Ciaian, P., Rajcaniova, M., & Kancs, d'A. (2016). The economics of BitCoin price formation. *Applied Economics*, *48*(19), 1799–1815.
+- Cong, L. W., Li, X., Tang, K., & Yang, Y. (2023). Crypto wash trading. *Management Science*, *69*(11), 6427–6454.
+- Cont, R. (2001). Empirical properties of asset returns: Stylized facts and statistical issues. *Quantitative Finance*, *1*(2), 223–236.
+- Corbet, S., Lucey, B., Urquhart, A., & Yarovaya, L. (2019). Cryptocurrencies as a financial asset: A systematic analysis. *International Review of Financial Analysis*, *62*, 182–199.
+- Daian, P., Goldfeder, S., Kell, T., Li, Y., Zhao, X., Bentov, I., Breidenbach, L., & Juels, A. (2020). Flash Boys 2.0: Frontrunning in decentralized exchanges, miner extractable value, and consensus instability. In *2020 IEEE Symposium on Security and Privacy (SP)* (pp. 910–927). IEEE.
+- Detzel, A., Liu, H., Orden, B. R., Zhou, G., & Zhu, Y. (2021). Learning and predictability via technical analysis: Evidence from bitcoin and stocks with hard-to-value fundamentals. *Financial Management*, *50*(1), 107–137.
+- Easley, D., O'Hara, M., & Basu, S. (2019). From mining to markets: The evolution of bitcoin transaction fees. *Journal of Financial Economics*, *134*(1), 91–109.
+- Foley, S., Karlsen, J. R., & Putniņš, T. J. (2019). Sex, drugs, and bitcoin: How much illegal activity is financed through cryptocurrencies? *Review of Financial Studies*, *32*(5), 1798–1853.
+- Griffin, J. M., & Shams, A. (2020). Is bitcoin really untethered? *Journal of Finance*, *75*(4), 1913–1964.
+- Grobys, K., & Sapkota, N. (2019). Cryptocurrencies and momentum. *Economics Letters*, *180*, 6–10.
+- Huberman, G., Leshno, J. D., & Moallemi, C. (2021). Monopoly without a monopolist: An economic analysis of the bitcoin payment system. *Review of Economic Studies*, *88*(6), 3011–3040.
+- Kristoufek, L. (2015). What are the main drivers of the Bitcoin price? Evidence from wavelet coherence analysis. *PLoS ONE*, *10*(4), e0123923.
+- Liu, Y., & Tsyvinski, A. (2021). Risks and returns of cryptocurrency. *Review of Financial Studies*, *34*(6), 2689–2727.
+- Liu, Y., Tsyvinski, A., & Wu, X. (2022). Common risk factors in cryptocurrency. *Journal of Finance*, *77*(2), 1133–1177.
+- Makarov, I., & Schoar, A. (2020). Trading and arbitrage in cryptocurrency markets. *Journal of Financial Economics*, *135*(2), 293–319.
+- Makarov, I., & Schoar, A. (2021). *Blockchain analysis of the Bitcoin market* (NBER Working Paper No. 29396). National Bureau of Economic Research.
+- Pagnotta, E. S. (2022). Decentralizing money: Bitcoin prices and blockchain security. *Review of Financial Studies*, *35*(2), 866–907.
+- Schilling, L., & Uhlig, H. (2019). Some simple bitcoin economics. *Journal of Monetary Economics*, *106*, 16–26.
+- Sockin, M., & Xiong, W. (2023). A model of cryptocurrencies. *Management Science*. Advance online publication.
+- Urquhart, A. (2016). The inefficiency of Bitcoin. *Economics Letters*, *148*, 80–82.
+
+### Corpus
+
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the shelf of market phenomena this note belongs to.
 - [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md) — the market ontology and the documented regularities.
 - [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — what is recorded and how it is represented.
@@ -237,9 +268,4 @@ tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
 - [Relational Observation in finance](/view.html?p=notes/technica/finance/observation/relational-observation.md) — the finance application.
 - [Modelling](/view.html?p=notes/epistemica/meta/theory/modelling.md) — identifiability, observational equivalence and equifinality.
 - [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md) — the ontic grammar this decomposition follows.
-- Cont, R. (2001). Empirical properties of asset returns: Stylized facts and statistical issues. *Quantitative Finance*, 1(2), 223–236.
-- Makarov, I., & Schoar, A. (2020). Trading and arbitrage in cryptocurrency markets. *Journal of Financial Economics*, 135(2), 293–319.
-- Griffin, J. M., & Shams, A. (2020). Is Bitcoin really untethered? *Journal of Finance*, 75(4), 1913–1964.
-- Bianchi, D., Babiak, M., & Dickerson, A. (2022). Trading volume and liquidity provision in cryptocurrency markets. *Journal of Banking & Finance*, 142, 106547.
-- Liu, Y., Tsyvinski, A., & Wu, X. (2022). Common risk factors in cryptocurrency. *Journal of Finance*, 77(2), 1133–1177.
 - [Bitcoin — Wikipedia](https://en.wikipedia.org/wiki/Bitcoin).
