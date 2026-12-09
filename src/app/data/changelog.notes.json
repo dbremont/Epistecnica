@@ -108940,7 +108940,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Add the QA on the epistemic underdetermination of social reality: complexity, phenomenological extensiveness, partial access and selective assembly permit multiple incompatible representations, with the determination note as the general form and the observation/inference/element notes as the remedy chain."
+    "summary": "Add the QA on the epistemic underdetermination of social reality: complexity, phenomenological extensiveness, partial access and selective assembly permit multiple incompatible representations, with the determination note as the general form and the observation/inference/element notes as the remedy chain.",
+    "commit": "ac8c7d099ae1a3d72c2058a0e935d2f410e0b92d",
+    "before": "ff6149d96308096fbbcb0d953adaafdc30eed644"
    }
   ]
  },
