@@ -109215,7 +109215,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Add short selling to the shared techniques list."
+    "summary": "Add short selling to the shared techniques list.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
+    "before": "3f75c263885ca907738193d3034255d57819578b"
    }
   ]
  },
@@ -109745,7 +109747,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Add short selling to the trading technique list."
+    "summary": "Add short selling to the trading technique list.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
+    "before": "3f75c263885ca907738193d3034255d57819578b"
    }
   ]
  },
@@ -186218,7 +186222,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Add short selling to the activities technique links."
+    "summary": "Add short selling to the activities technique links.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
+    "before": "3f75c263885ca907738193d3034255d57819578b"
    }
   ]
  },
@@ -186920,7 +186926,9 @@
    {
     "date": "2026-12-08",
     "kind": "edit",
-    "summary": "Add short selling to the shared technique catalogue."
+    "summary": "Add short selling to the shared technique catalogue.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
+    "before": "3f75c263885ca907738193d3034255d57819578b"
    }
   ]
  },
@@ -186947,7 +186955,9 @@
    {
     "date": "2026-12-08",
     "kind": "edit",
-    "summary": "Retitle the note from Quantitative Investment (QI) to Quantitative Trading (QT) now that it sits in the shared technique shelf."
+    "summary": "Retitle the note from Quantitative Investment (QI) to Quantitative Trading (QT) now that it sits in the shared technique shelf.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
+    "before": "3f75c263885ca907738193d3034255d57819578b"
    }
   ]
  },
@@ -187001,7 +187011,8 @@
    {
     "date": "2026-12-08",
     "kind": "move",
-    "summary": "Move from trading/technique/ to the shared technique/ shelf; short selling is used by both trading and investment."
+    "summary": "Move from trading/technique/ to the shared technique/ shelf; short selling is used by both trading and investment.",
+    "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50"
    }
   ]
  }
