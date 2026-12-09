@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin Market Epistemic Atlas</title>
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/usearch.css">
+  <style>
+    :root {
+      --bg-void: #04050A;
+      --bg-surface: #0B0D14;
+      --bg-card: #11141D;
+      --text-primary: #E2E4EB;
+      --text-secondary: #8A8FA6;
+      --text-muted: #737891;
+      --accent-gold: #F7931A;
+      --accent-gold-dim: rgba(247, 147, 26, 0.14);
+      --accent-cyan: #3FB6F5;
+      --accent-cyan-dim: rgba(63, 182, 245, 0.12);
+      --border-subtle: rgba(255, 255, 255, 0.07);
+      --card-bg: rgba(11, 13, 20, 0.72);
+      --nav-bg: rgba(4, 5, 10, 0.82);
+      --font-display: 'Cormorant Garamond', serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --lv-observe: #3FB6F5;
+      --lv-measure: #35D39A;
+      --lv-analyse: #A78BFA;
+      --lv-infer: #F472B6;
+      --lv-construct: #F7931A;
+
+      --ver-established: #35D39A;
+      --ver-supported: #3FB6F5;
+      --ver-contested: #F5B942;
+      --ver-speculative: #A78BFA;
+      --ver-refuted: #F05C6B;
+    }
+
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0;
+      --bg-surface: #F1EEE7;
+      --bg-card: #FFFFFF;
+      --text-primary: #1A1D24;
+      --text-secondary: #4A4F5E;
+      --text-muted: #7A7F8E;
+      --accent-gold: #B4680B;
+      --accent-gold-dim: rgba(180, 104, 11, 0.12);
+      --accent-cyan: #0B6E9E;
+      --accent-cyan-dim: rgba(11, 110, 158, 0.1);
+      --border-subtle: rgba(0, 0, 0, 0.1);
+      --card-bg: rgba(255, 255, 255, 0.86);
+      --nav-bg: rgba(247, 245, 240, 0.85);
+
+      --lv-observe: #0B6E9E;
+      --lv-measure: #12805C;
+      --lv-analyse: #6B4FC4;
+      --lv-infer: #B5326C;
+      --lv-construct: #B4680B;
+
+      --ver-established: #12805C;
+      --ver-supported: #0B6E9E;
+      --ver-contested: #9A6B00;
+      --ver-speculative: #6B4FC4;
+      --ver-refuted: #B02A38;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 520px at 12% -8%, var(--accent-gold-dim), transparent 60%),
+        radial-gradient(760px 520px at 96% 4%, var(--accent-cyan-dim), transparent 60%),
+        var(--bg-void);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: var(--font-mono); }
+
+    #ambientCanvas { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+
+    /* ---------- nav ---------- */
+    .site-nav { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid var(--border-subtle); background: var(--nav-bg); backdrop-filter: blur(14px); }
+    .site-nav .nav-inner { max-width: 1280px; margin: 0 auto; padding: 0.7rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .site-nav .nav-brand { display: flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.32rem; color: var(--text-primary); text-decoration: none; letter-spacing: 0.01em; }
+    .site-nav .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .site-nav .nav-mark { height: 26px; width: auto; }
+    .site-nav .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-secondary); background: transparent; border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.4rem 0.65rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--text-primary); border-color: var(--accent-gold); }
+    html.theme-fading body { opacity: 0.55; transition: opacity 0.18s ease; }
+
+    /* ---------- layout ---------- */
+    .layout { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.1rem; }
+    .crumbs a { color: var(--text-muted); text-decoration: none; }
+    .crumbs a:hover { color: var(--accent-gold); }
+    .crumbs .sep { margin: 0 0.4rem; opacity: 0.55; }
+    .crumbs .here { color: var(--accent-gold); }
+
+    h1.note-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.1rem, 4.4vw, 3.3rem); line-height: 1.05; margin: 0 0 0.9rem; letter-spacing: -0.01em; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.3rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-secondary); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0.24rem 0.6rem; }
+    .chip.gold { color: var(--accent-gold); border-color: var(--accent-gold); }
+    .lede { margin: 0 0 1.4rem; max-width: 76ch; color: var(--text-secondary); font-size: 0.98rem; }
+    .lede strong { color: var(--text-primary); font-weight: 600; }
+
+    .stat-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.1rem; }
+    .stat { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border-subtle); background: var(--card-bg); border-radius: 7px; padding: 0.4rem 0.7rem; }
+    .stat b { color: var(--text-primary); font-weight: 500; }
+
+    .ladder { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1.1rem; }
+    .step { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); background: color-mix(in srgb, var(--c) 10%, transparent); padding: 0.32rem 0.7rem; border-radius: 6px; }
+    .arrow { color: var(--text-muted); font-size: 0.75rem; }
+
+    /* ---------- legend ---------- */
+    .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-bottom: 1.4rem; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+    .legend .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 0.4rem; vertical-align: 0; }
+
+    /* ---------- toolbar ---------- */
+    .toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 1.6rem; }
+    .search-wrap { position: relative; flex: 1 1 250px; }
+    .search-wrap svg { position: absolute; left: 0.8rem; top: 50%; transform: translateY(-50%); width: 14px; height: 14px; stroke: var(--text-muted); fill: none; stroke-width: 2; pointer-events: none; }
+    #q { width: 100%; background: var(--card-bg); border: 1px solid var(--border-subtle); color: var(--text-primary); border-radius: 8px; padding: 0.62rem 0.8rem 0.62rem 2.2rem; font-family: var(--font-body); font-size: 0.85rem; outline: none; }
+    #q:focus { border-color: var(--accent-gold); box-shadow: 0 0 0 3px var(--accent-gold-dim); }
+    select { background: var(--card-bg); border: 1px solid var(--border-subtle); color: var(--text-secondary); border-radius: 8px; padding: 0.6rem 0.7rem; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    select:focus { outline: none; border-color: var(--accent-gold); }
+    .switch { display: inline-flex; border: 1px solid var(--border-subtle); border-radius: 8px; overflow: hidden; }
+    .switch button { background: transparent; border: 0; color: var(--text-muted); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.62rem 0.8rem; cursor: pointer; }
+    .switch button + button { border-left: 1px solid var(--border-subtle); }
+    .switch button[aria-pressed="true"] { background: var(--accent-gold-dim); color: var(--accent-gold); }
+
+    /* ---------- map ---------- */
+    .map-scroll { overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--card-bg); }
+    .map { display: grid; min-width: 1080px; }
+    .map .cell { border-right: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); padding: 0.5rem; min-height: 74px; }
+    .map .cell.head { background: color-mix(in srgb, var(--bg-surface) 70%, transparent); position: sticky; top: 0; z-index: 2; }
+    .map .rowhead { background: color-mix(in srgb, var(--bg-surface) 70%, transparent); border-right: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); padding: 0.6rem 0.7rem; position: sticky; left: 0; z-index: 3; }
+    .map .rowhead b { display: block; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--c); }
+    .map .rowhead span { display: block; font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem; }
+    .map .colhead { font-family: var(--font-mono); font-size: 0.53rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); line-height: 1.35; }
+    .map .colhead em { font-style: normal; display: block; color: var(--text-secondary); }
+    .map .cell .n { font-family: var(--font-mono); font-size: 0.5rem; color: var(--text-muted); float: right; }
+    .mchip { display: block; font-size: 0.66rem; line-height: 1.3; color: var(--text-secondary); text-decoration: none; padding: 0.1rem 0; border-bottom: 1px dotted transparent; }
+    .mchip:hover { color: var(--text-primary); border-bottom-color: var(--border-subtle); }
+    .mchip .c { font-family: var(--font-mono); font-size: 0.5rem; color: var(--text-muted); margin-right: 0.3rem; }
+    .mchip[data-ver] .c { color: var(--vc); }
+    .mchip[data-ver]::after { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--vc); margin-left: 0.35rem; vertical-align: 1px; }
+    .map .emptycell { color: var(--text-muted); font-size: 0.6rem; opacity: 0.5; }
+
+    /* ---------- catalog ---------- */
+    .branch { --c: var(--lv-observe); margin-bottom: 1.6rem; }
+    .branch-card { background: linear-gradient(180deg, color-mix(in srgb, var(--c) 4%, var(--bg-card)), var(--bg-surface)); border: 1px solid var(--border-subtle); border-radius: 12px; overflow: hidden; }
+    .branch-head { display: flex; align-items: flex-start; gap: 0.8rem; padding: 0.9rem 1rem; cursor: pointer; user-select: none; }
+    .branch-head:focus-visible { outline: 2px solid var(--c); outline-offset: -2px; }
+    .idx { font-family: var(--font-mono); font-size: 0.58rem; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); background: color-mix(in srgb, var(--c) 10%, transparent); border-radius: 6px; padding: 0.2rem 0.45rem; }
+    .branch-title { flex: 1; min-width: 0; }
+    .branch-title h3 { margin: 0 0 0.15rem; font-size: 1rem; font-weight: 600; }
+    .branch-title h3 .tag { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c); margin-left: 0.5rem; }
+    .branch-title h3 .count { font-family: var(--font-mono); font-size: 0.55rem; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 30%, transparent); border-radius: 999px; padding: 0 0.4rem; margin-left: 0.45rem; }
+    .branch-title p { margin: 0; font-size: 0.8rem; color: var(--text-muted); }
+    .chev { width: 20px; height: 20px; border-radius: 5px; border: 1px solid var(--border-subtle); display: grid; place-items: center; transition: transform 0.2s; }
+    .chev svg { width: 10px; height: 10px; stroke: var(--text-muted); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .branch.collapsed .chev { transform: rotate(-90deg); }
+    .leaves { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.7rem; padding: 0 1rem 1rem; }
+    .branch.collapsed .leaves { display: none; }
+    .leaf { position: relative; background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.75rem 0.85rem 0.85rem; }
+    .leaf::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--c); opacity: 0.7; }
+    .leaf-code { font-family: var(--font-mono); font-size: 0.5rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c); }
+    .leaf h4 { margin: 0.25rem 0 0.3rem; font-size: 0.92rem; font-weight: 600; }
+    .leaf p { margin: 0; font-size: 0.76rem; line-height: 1.45; color: var(--text-secondary); }
+    .leaf .form { display: block; margin-top: 0.4rem; font-family: var(--font-mono); font-size: 0.58rem; color: var(--c); opacity: 0.85; }
+    .leaf .srcs { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.45rem; }
+    .src { font-family: var(--font-mono); font-size: 0.47rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border-subtle); border-radius: 4px; padding: 0.08rem 0.3rem; }
+    .ver { display: inline-flex; align-items: center; gap: 0.3rem; margin-top: 0.45rem; font-family: var(--font-mono); font-size: 0.5rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--vc); border: 1px solid color-mix(in srgb, var(--vc) 45%, transparent); background: color-mix(in srgb, var(--vc) 10%, transparent); border-radius: 999px; padding: 0.1rem 0.45rem; }
+    .ver::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--vc); }
+    .move { display: block; margin-top: 0.35rem; font-size: 0.66rem; color: var(--text-muted); font-style: italic; }
+
+    /* ---------- table ---------- */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--card-bg); }
+    table { width: 100%; border-collapse: collapse; min-width: 860px; }
+    th, td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--border-subtle); font-size: 0.76rem; vertical-align: top; }
+    th { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); position: sticky; top: 0; background: var(--bg-surface); z-index: 2; }
+    td.code { font-family: var(--font-mono); font-size: 0.58rem; color: var(--text-muted); white-space: nowrap; }
+    td.lvl { font-family: var(--font-mono); font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--c); }
+    td.ver-cell { font-family: var(--font-mono); font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--vc); }
+
+    .empty { display: none; text-align: center; color: var(--text-muted); padding: 2.6rem 1rem; border: 1px dashed var(--border-subtle); border-radius: 12px; font-size: 0.85rem; }
+    .empty.show { display: block; }
+    .foot { max-width: 1280px; margin: 2.4rem auto 0; padding: 1.2rem 2rem 0; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; justify-content: space-between; font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+
+    @media (max-width: 720px) {
+      .layout { padding: 1.8rem 1.1rem 2.6rem; }
+      .site-nav .nav-inner { padding: 0.7rem 1.1rem; }
+      .site-nav .nav-brand { font-size: 1.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+  </style>
+</head>
+<body>
+
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+      <div class="nav-right">
+        <div class="usearch-wrap">
+          <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+          <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+          <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <div class="crumbs">
+      <a href="/explorer.html">notes</a><span class="sep">/</span>
+      <a href="/explorer.html?dir=notes/technica">technica</a><span class="sep">/</span>
+      <a href="/explorer.html?dir=notes/technica/finance">finance</a><span class="sep">/</span>
+      <a href="/explorer.html?dir=notes/technica/finance/phenomenology">phenomenology</a><span class="sep">/</span>
+      <span class="here">bitcoin-market-epistemic-atlas</span>
+    </div>
+
+    <h1 class="note-title">Bitcoin Market Epistemic Atlas</h1>
+    <div class="note-meta">
+      <span class="chip gold">atlas</span>
+      <span class="chip">live note</span>
+      <span class="chip">#bitcoin</span>
+      <span class="chip">#epistemic-access</span>
+      <span class="chip">#phenomenology</span>
+    </div>
+
+    <p class="lede">
+      The complete map of the instruments through which an observer reaches the Bitcoin market.
+      <strong>Five epistemic levels — observe, measure, analyse, infer, construct — crossed with the nine access interfaces that produce the data, and a veracity verdict on every construction.</strong>
+      A price print is observed from the tape; a market cap is measured; an MVRV ratio is analysed; a causal claim is inferred; and a construction — stock-to-flow, say — is the result the inquiry leaves behind, with a level of veracity attached.
+    </p>
+
+    <div class="stat-row">
+      <span class="stat"><b id="total-count">0</b> elements</span>
+      <span class="stat"><b id="levels-count">5</b> levels</span>
+      <span class="stat"><b id="sources-count">9</b> access interfaces</span>
+      <span class="stat"><b id="construct-count">0</b> constructions</span>
+      <span class="stat"><b id="shown-count">0</b> shown</span>
+    </div>
+
+    <div class="ladder">
+      <span class="step" style="--c:var(--lv-observe)">Observe</span>
+      <span class="arrow">→</span>
+      <span class="step" style="--c:var(--lv-measure)">Measure</span>
+      <span class="arrow">→</span>
+      <span class="step" style="--c:var(--lv-analyse)">Analyse</span>
+      <span class="arrow">→</span>
+      <span class="step" style="--c:var(--lv-infer)">Infer</span>
+      <span class="arrow">→</span>
+      <span class="step" style="--c:var(--lv-construct)">Construct</span>
+    </div>
+
+    <div class="legend" id="legend">
+      <span><i class="dot" style="background:var(--ver-established)"></i>Established</span>
+      <span><i class="dot" style="background:var(--ver-supported)"></i>Supported</span>
+      <span><i class="dot" style="background:var(--ver-contested)"></i>Contested</span>
+      <span><i class="dot" style="background:var(--ver-speculative)"></i>Speculative</span>
+      <span><i class="dot" style="background:var(--ver-refuted)"></i>Refuted</span>
+      <span style="opacity:.75">veracity applies to constructions</span>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+        <input id="q" type="search" placeholder="Filter elements — MVRV, funding, cointegration, ETF…" autocomplete="off" aria-label="Filter elements">
+      </div>
+      <select id="f-level" aria-label="Filter by level">
+        <option value="">All levels</option>
+      </select>
+      <select id="f-source" aria-label="Filter by access interface">
+        <option value="">All interfaces</option>
+      </select>
+      <select id="f-veracity" aria-label="Filter by veracity">
+        <option value="">All veracities</option>
+      </select>
+      <div class="switch" role="group" aria-label="View">
+        <button type="button" data-view="map" aria-pressed="true">Map</button>
+        <button type="button" data-view="catalog" aria-pressed="false">Catalog</button>
+        <button type="button" data-view="table" aria-pressed="false">Table</button>
+      </div>
+    </div>
+
+    <div id="view-map" class="view"></div>
+    <div id="view-catalog" class="view" hidden></div>
+    <div id="view-table" class="view" hidden></div>
+    <div class="empty" id="empty">No elements match that filter.</div>
+
+    <footer class="foot">
+      <span>Bitcoin Market Epistemic Atlas · complete access map</span>
+      <span>observe → measure → analyse → infer → construct</span>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    /* ============ 1. THE DATA ============ */
+    /* One record per element. Add a record and every view, counter and filter picks it up. */
+    var LEVELS = [
+      { id: 'observe',   n: '01', name: 'Observational', tag: 'direct access', desc: 'Raw recordings of market activity, before any theory is imposed — the tape, the book, the ledger, the derivative venues.' },
+      { id: 'measure',   n: '02', name: 'Measurement',   tag: 'aggregation',   desc: 'Observations transformed into quantities with a defined unit, scope and construction rule.' },
+      { id: 'analyse',   n: '03', name: 'Analytical',    tag: 'transformation', desc: 'Constructed ratios, oscillators and benchmarks that reframe measurements into a readable signal.' },
+      { id: 'infer',     n: '04', name: 'Inferential',   tag: 'beyond the data', desc: 'Claims that reach past what was observed — association, estimation, structure and cause.' },
+      { id: 'construct', n: '05', name: 'Construction',  tag: 'the result',      desc: 'The results the inquiry leaves behind about the phenomenon, each with a level of veracity and the evidence that would move it.' }
+    ];
+
+    var SOURCES = [
+      { id: 'tape',        name: 'Exchange Tape' },
+      { id: 'depth',       name: 'Depth Feed' },
+      { id: 'ledger',      name: 'Ledger Node' },
+      { id: 'mempool',     name: 'Mempool' },
+      { id: 'derivatives', name: 'Derivatives Venue' },
+      { id: 'etf',         name: 'ETF Issuer' },
+      { id: 'stablecoin',  name: 'Stablecoin Issuer' },
+      { id: 'index',       name: 'Index Provider' },
+      { id: 'social',      name: 'Social & News' }
+    ];
+
+    var VERACITY = {
+      established: { label: 'Established', desc: 'Replicated across samples and venues, or a robust invariance.' },
+      supported:   { label: 'Supported',   desc: 'Consistent evidence with boundary conditions.' },
+      contested:   { label: 'Contested',   desc: 'Evidence both ways, or regime-dependent.' },
+      speculative: { label: 'Speculative', desc: 'Plausible, not identifiable with the available data.' },
+      refuted:     { label: 'Refuted',     desc: 'Tested and failed on the outturn.' }
+    };
+
+    /* [code, name, level, sources, description, formula/claim, veracity, what would move it] */
+    var E = [
+      ['OBS-01','Price','observe',['tape','index'],'The last traded price of BTC against a quote currency on a given venue, and the index price built from a basket of venues.','price'],
+      ['OBS-02','Volume','observe',['tape'],'Quantity of BTC exchanged over an interval, by venue and by instrument.','Σ size'],
+      ['OBS-03','Transaction','observe',['ledger'],'On-chain transfers and UTXO movements — settlement activity independent of any order book.'],
+      ['OBS-04','Trade / Tick Data','observe',['tape'],'Every individual fill with timestamp, size, side and venue — the finest-grained tape.'],
+      ['OBS-05','Order Book Depth','observe',['depth'],'Resting bids and asks at each price level: intent and liquidity, not only executions.'],
+      ['OBS-06','Bid–Ask Spread','observe',['depth'],'The gap between best bid and best ask — instantaneous transaction cost.','ask − bid'],
+      ['OBS-07','Open Interest','observe',['derivatives'],'Total outstanding derivative contracts — the live leveraged exposure.'],
+      ['OBS-08','Funding Rate','observe',['derivatives'],'The periodic payment between longs and shorts in perpetual futures.'],
+      ['OBS-09','Liquidation','observe',['derivatives'],'Forced closes of leveraged positions, with size and side.'],
+      ['OBS-10','Block / Height','observe',['ledger'],'The canonical record of confirmed blocks and their contents.'],
+      ['OBS-11','Hash Rate','observe',['ledger'],'Estimated hashes per second securing the network.'],
+      ['OBS-12','Mempool & Fees','observe',['mempool'],'Unconfirmed transactions and the fee required for inclusion.'],
+      ['OBS-13','Active Addresses','observe',['ledger'],'Distinct addresses transacting in a window — a noisy observation of network use.'],
+      ['OBS-14','Exchange Inflow / Outflow','observe',['ledger'],'BTC moving to or from exchange-controlled addresses.'],
+      ['OBS-15','Whale / Large Transfers','observe',['ledger'],'Single transfers above a size threshold, before interpretation.'],
+      ['OBS-16','Miner Revenue','observe',['ledger'],'Block subsidy plus fees earned by miners.'],
+      ['OBS-17','Futures Basis','observe',['derivatives'],'The quoted difference between a futures price and spot.','F − S'],
+      ['OBS-18','Options Implied Volatility','observe',['derivatives'],'Market-quoted volatility per strike and expiry.'],
+
+      ['MEA-01','Market Capitalization','measure',['tape','index'],'Price × circulating supply — a stock measure of aggregate market value.','P × supply'],
+      ['MEA-02','Realized Capitalization','measure',['ledger'],'Every UTXO valued at the price at which it last moved, then summed.','Σ (UTXO × price at move)'],
+      ['MEA-03','Fully Diluted Valuation','measure',['tape','index'],'Price × maximum supply.','P × max supply'],
+      ['MEA-04','Circulating Supply','measure',['ledger','index'],'Coins in circulation, excluding burned or provably locked supply.'],
+      ['MEA-05','Realized Price','measure',['ledger'],'Realized cap ÷ circulating supply — the aggregate cost basis per coin.','RC ÷ supply'],
+      ['MEA-06','Delta (Realized P/L)','measure',['ledger'],'Change in realized cap over a window — net realized profit or loss in dollars.','ΔRC'],
+      ['MEA-07','SOPR','measure',['ledger'],'Spent Output Profit Ratio — value at spend ÷ value at creation.','realized ÷ created'],
+      ['MEA-08','Coin Days Destroyed','measure',['ledger'],'Coins moved × days held, summed over the window.','Σ (coins × days)'],
+      ['MEA-09','NVT Ratio','measure',['ledger','index'],'Market cap ÷ daily on-chain settlement volume.','MC ÷ on-chain volume'],
+      ['MEA-10','Mayer Multiple','measure',['tape'],'Price ÷ 200-day moving average.','P ÷ 200D MA'],
+      ['MEA-11','Puell Multiple','measure',['ledger'],'Daily miner issuance value ÷ its 365-day moving average.','issuance ÷ 365D MA'],
+      ['MEA-12','Stock-to-Flow','measure',['ledger'],'Existing stock ÷ new annual flow — a scarcity measurement.','stock ÷ flow'],
+      ['MEA-13','HODL Waves','measure',['ledger'],'Supply decomposed into age bands by last movement.'],
+      ['MEA-14','Exchange Net Flow','measure',['ledger'],'Inflows minus outflows over a window.','in − out'],
+      ['MEA-15','Stablecoin Supply','measure',['stablecoin'],'Total outstanding stablecoin units — dollar-denominated dry powder inside crypto.'],
+      ['MEA-16','Dormancy','measure',['ledger'],'Coin days destroyed ÷ coins transacted — the average age of spent coins.','CDD ÷ volume'],
+
+      ['ANA-01','MVRV','analyse',['ledger','index'],'Market value ÷ realized value — aggregate market cap against aggregate cost basis.','MC ÷ RC'],
+      ['ANA-02','MVRV Z-Score','analyse',['ledger','index'],'MVRV standardized against its own history.','(MV − RV) ÷ σ(MV)'],
+      ['ANA-03','RSI','analyse',['tape'],'Bounded 0–100 momentum oscillator comparing average gains to average losses.','100 − 100 ÷ (1 + gain/loss)'],
+      ['ANA-04','VWAP','analyse',['tape'],'Volume-weighted average price — the execution benchmark.','Σ(P × V) ÷ ΣV'],
+      ['ANA-05','MACD','analyse',['tape'],'Difference between two EMAs and its signal line.','EMA12 − EMA26'],
+      ['ANA-06','Bollinger Bands','analyse',['tape'],'Moving average ± k standard deviations — a volatility-normalized channel.'],
+      ['ANA-07','Fibonacci Retracement','analyse',['tape'],'Levels at fixed fractions of a prior move.'],
+      ['ANA-08','NUPL','analyse',['ledger','index'],'Net unrealized profit/loss as a fraction of market cap.','(MV − RV) ÷ MV'],
+      ['ANA-09','Fear & Greed Index','analyse',['social','tape','derivatives'],'Composite 0–100 sentiment gauge blending volatility, momentum, volume and social signals.'],
+      ['ANA-10','Annualized Funding Rate','analyse',['derivatives'],'Perpetual funding expressed as a yearly carry.','funding × periods'],
+      ['ANA-11','Futures Basis (Annualized)','analyse',['derivatives'],'Basis scaled to a year, comparable across expiries.','(F − S) ÷ S × 365/d'],
+      ['ANA-12','Open Interest / Market Cap','analyse',['derivatives','index'],'Leverage intensity: derivative open interest relative to spot cap.','OI ÷ MC'],
+      ['ANA-13','Reserve Risk','analyse',['ledger','tape'],'Price ÷ HODL bank — price against long-term holder conviction.'],
+      ['ANA-14','Pi Cycle Top','analyse',['tape'],'Crossover of a short and a long moving average — a cycle-timing signal.'],
+      ['ANA-15','RVT Ratio','analyse',['ledger'],'Realized cap ÷ on-chain volume — the NVT analogue on realized cap.','RC ÷ volume'],
+      ['ANA-16','Dormancy Flow','analyse',['ledger'],'Market cap ÷ (dormancy × volume).'],
+      ['ANA-17','CVDD','analyse',['ledger'],'Cumulative value days destroyed, reframed as a price floor band.'],
+      ['ANA-18','Terminal Price','analyse',['ledger','index'],'Long-horizon valuation transform from transaction volume and supply.'],
+
+      ['INF-01','Correlation','infer',['tape','index','social'],'Co-movement between BTC returns and another series — equities, gold, DXY. Association, not cause.'],
+      ['INF-02','Regression','infer',['tape','derivatives'],'Price or returns fitted against covariates, with uncertainty.'],
+      ['INF-03','Causal Model','infer',['derivatives','etf','ledger'],'A structural claim — DAG, instrument or natural experiment — that licenses intervention-style inference.'],
+      ['INF-04','Cointegration','infer',['tape','index'],'Tests whether two non-stationary series share a stable long-run equilibrium.'],
+      ['INF-05','Granger Causality','infer',['tape','derivatives'],'Tests whether past values of one series improve prediction of another — predictive, not mechanistic.'],
+      ['INF-06','GARCH / Volatility Models','infer',['tape'],'Models conditional variance clustering and infers volatility regimes.'],
+      ['INF-07','Vector Autoregression (VAR)','infer',['tape','derivatives'],'Multi-series dynamic model with lags of all variables; supports impulse responses.'],
+      ['INF-08','Factor Decomposition','infer',['tape','index'],'Attributes BTC returns to common factors — market, size, momentum, macro.'],
+      ['INF-09','Machine-Learning Predictors','infer',['tape','ledger','social'],'Non-parametric models trained on observed features — inference from pattern, not structure.'],
+      ['INF-10','Monte Carlo Simulation','infer',['tape'],'Samples from assumed distributions to infer possible paths and tails.'],
+      ['INF-11','Bayesian Inference','infer',['tape','derivatives'],'Updates priors with observed data into posteriors over parameters or regimes.'],
+      ['INF-12','Halving Cycle Models','infer',['ledger','tape'],'Claims that supply-shock timing structurally drives multi-year cycles.'],
+      ['INF-13','Regime-Switching (HMM)','infer',['tape','derivatives'],'Infers latent regimes — accumulation, expansion, contraction.'],
+      ['INF-14','Scenario Analysis','infer',['etf','social','derivatives'],'Conditional projections under explicit assumptions, used to bound outcomes.'],
+      ['INF-15','Stress Testing','infer',['tape','derivatives'],'Replays or simulates extreme conditions to infer fragility beyond the normal range.'],
+      ['INF-16','Structural Break Detection','infer',['tape','etf','social'],'Infers when the data-generating process changed — ETF approval, halving, macro shock.'],
+
+      ['CON-01','Digital gold / store of value','construct',['tape','index','social'],'BTC behaves as a monetary store of value, decoupled from risk assets.','The claim, not the measurement.', 'contested','A sustained regime in which BTC holds value through a dollar liquidity shock and an equity drawdown would support it; the 2022 co-move weakened it.'],
+      ['CON-02','Stock-to-flow price model','construct',['ledger'],'Scarcity — stock over flow — determines the price level by a power law.','Price ∝ (S/F)^n.', 'refuted','The 2021–22 outturn broke the fit; a revised model would need a new out-of-sample pass.'],
+      ['CON-03','Four-year halving cycle','construct',['ledger','tape'],'A fixed supply-shock calendar drives a four-year boom-bust cycle.','Cycle period = 4 years.', 'contested','More halvings without the pattern, or a cycle visible in a different asset, would move it.'],
+      ['CON-04','MVRV as a cycle-top indicator','construct',['ledger','index'],'Extreme MVRV marks cycle tops.','MVRV > historical threshold.', 'supported','Replication on the post-2024 regime, with ETF flows in the model.'],
+      ['CON-05','Realized-cap cost basis','construct',['ledger'],'Aggregate cost basis is a meaningful support/resistance level.','RC as a level.', 'established','A measurement construct; it is established as a measurement, not as a law.'],
+      ['CON-06','ETF flows drive price','construct',['etf','tape'],'Net creations and redemptions are a first-order price driver since 2024.','ΔETF holdings → returns.', 'supported','A period of large flows without price response, or the reverse.'],
+      ['CON-07','Stablecoin issuance drives price','construct',['stablecoin','tape'],'New stablecoin supply is dollar liquidity that lifts BTC.','Δ stablecoin supply → returns.', 'contested','Identification of the direction: issuance may follow demand rather than lead it.'],
+      ['CON-08','Wash-trading share of volume','construct',['tape'],'A material share of reported volume is wash trading.','Reported volume − genuine volume.', 'established','Venue-level audits; it is established for the venues studied, not for all.'],
+      ['CON-09','Inflation hedge','construct',['tape','index','social'],'BTC hedges inflation.','Returns vs CPI surprise.', 'refuted','The 2022 outturn failed the claim; a long-horizon test with a monetary shock would reopen it.'],
+      ['CON-10','Risk-asset beta since 2020','construct',['tape','index'],'BTC has traded with a positive beta to equities since 2020.','β(Nasdaq) > 0.', 'established','A structural break back to a low-beta regime.'],
+      ['CON-11','Self-custody vs exchange risk','construct',['ledger','social'],'Exchange balances carry counterparty risk that self-custody removes.','Custody choice → tail risk.', 'established','The post-FTX evidence is the replication; a change in insolvency regimes would bound it.'],
+      ['CON-12','Miner capitulation floor','construct',['ledger'],'Miner capitulation marks a price floor.','Puell/hash ribbon extremes.', 'speculative','A mechanism story and out-of-sample replication.'],
+      ['CON-13','Power-law long-run price','construct',['tape','index'],'Log price is a power law of time.','log P = a + b log t.', 'speculative','A causal account of why time should enter the law; otherwise it is curve fitting.'],
+      ['CON-14','On-chain valuation floor','construct',['ledger'],'CVDD or terminal price gives a floor that holds.','Price ≥ floor.', 'speculative','Replication across cycles and a mechanism.'],
+      ['CON-15','Single-actor market manipulation','construct',['tape','stablecoin','social'],'A single actor manipulated the 2017–18 price with stablecoin issuance.','Tether issuance → price.', 'contested','Better identification of the issuance direction and the actor.'],
+      ['CON-16','Halving supply shock','construct',['ledger','tape'],'The halving supply cut mechanically lifts the price.','Δsupply → Δprice.', 'contested','The supply cut is small relative to flow; a clean event study would move it.']
+    ];
+
+    var ELEMENTS = E.map(function (r) {
+      return {
+        code: r[0], name: r[1], level: r[2], sources: r[3], desc: r[4],
+        form: r[5] || '', veracity: r[6] || '', move: r[7] || ''
+      };
+    });
+
+    /* ============ 2. HELPERS ============ */
+    var $ = function (s) { return document.querySelector(s); };
+    var byLevel = {}, byId = {};
+    LEVELS.forEach(function (l) { byLevel[l.id] = l; });
+    SOURCES.forEach(function (s) { byId[s.id] = s; });
+
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function lvColor(id) { return 'var(--lv-' + id + ')'; }
+    function verColor(v) { return 'var(--ver-' + v + ')'; }
+
+    var state = { q: '', level: '', source: '', veracity: '', view: 'map' };
+
+    function filtered() {
+      var q = state.q.toLowerCase();
+      return ELEMENTS.filter(function (e) {
+        if (state.level && e.level !== state.level) return false;
+        if (state.source && e.sources.indexOf(state.source) < 0) return false;
+        if (state.veracity && e.veracity !== state.veracity) return false;
+        if (q && (e.code + ' ' + e.name + ' ' + e.desc + ' ' + e.form + ' ' + e.veracity).toLowerCase().indexOf(q) < 0) return false;
+        return true;
+      });
+    }
+
+    /* ============ 3. RENDER ============ */
+    function renderMap(list) {
+      var host = $('#view-map');
+      var html = '<div class="map-scroll"><div class="map" style="grid-template-columns: 160px repeat(' + SOURCES.length + ', minmax(0,1fr));">';
+      html += '<div class="cell head rowhead" style="--c:var(--accent-gold)"><b>level</b><span>access interface →</span></div>';
+      SOURCES.forEach(function (s) {
+        html += '<div class="cell head colhead"><em>' + esc(s.name) + '</em></div>';
+      });
+      LEVELS.forEach(function (l) {
+        html += '<div class="rowhead" style="--c:' + lvColor(l.id) + '"><b>' + l.n + ' ' + esc(l.name) + '</b><span>' + esc(l.tag) + '</span></div>';
+        SOURCES.forEach(function (s) {
+          var cell = list.filter(function (e) { return e.level === l.id && e.sources.indexOf(s.id) >= 0; });
+          html += '<div class="cell">';
+          if (cell.length) {
+            html += '<span class="n">' + cell.length + '</span>';
+            cell.forEach(function (e) {
+              var vc = e.veracity ? ' style="--vc:' + verColor(e.veracity) + '" data-ver="' + e.veracity + '"' : '';
+              html += '<a class="mchip"' + vc + ' href="#' + e.code + '" title="' + esc(e.name) + '"><span class="c">' + e.code + '</span>' + esc(e.name) + '</a>';
+            });
+          } else {
+            html += '<span class="emptycell">—</span>';
+          }
+          html += '</div>';
+        });
+      });
+      html += '</div></div>';
+      host.innerHTML = html;
+    }
+
+    function renderCatalog(list) {
+      var host = $('#view-catalog');
+      var html = '';
+      LEVELS.forEach(function (l) {
+        var items = list.filter(function (e) { return e.level === l.id; });
+        if (!items.length) return;
+        html += '<section class="branch" style="--c:' + lvColor(l.id) + '" data-level="' + l.id + '">' +
+          '<div class="branch-card"><div class="branch-head" role="button" tabindex="0" aria-expanded="true">' +
+          '<span class="idx">' + l.n + '</span><div class="branch-title"><h3>' + esc(l.name) +
+          ' <span class="tag">' + esc(l.tag) + '</span><span class="count">' + items.length + '</span></h3>' +
+          '<p>' + esc(l.desc) + '</p></div><span class="chev"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>' +
+          '<div class="leaves">';
+        items.forEach(function (e) {
+          html += '<article class="leaf" id="' + e.code + '">' +
+            '<div class="leaf-code">' + e.code + '</div><h4>' + esc(e.name) + '</h4>' +
+            '<p>' + esc(e.desc) + '</p>' +
+            (e.form ? '<span class="form">' + esc(e.form) + '</span>' : '') +
+            '<div class="srcs">' + e.sources.map(function (s) { return '<span class="src">' + esc(byId[s] ? byId[s].name : s) + '</span>'; }).join('') + '</div>' +
+            (e.veracity ? '<span class="ver" style="--vc:' + verColor(e.veracity) + '" title="' + esc(VERACITY[e.veracity].desc) + '">' + esc(VERACITY[e.veracity].label) + '</span>' : '') +
+            (e.move ? '<span class="move">' + esc(e.move) + '</span>' : '') +
+            '</article>';
+        });
+        html += '</div></div></section>';
+      });
+      host.innerHTML = html || '<div class="empty show">No elements match that filter.</div>';
+      host.querySelectorAll('.branch-head').forEach(function (head) {
+        head.addEventListener('click', function () { head.closest('.branch').classList.toggle('collapsed'); head.setAttribute('aria-expanded', String(!head.closest('.branch').classList.contains('collapsed'))); });
+        head.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); head.click(); } });
+      });
+    }
+
+    function renderTable(list) {
+      var host = $('#view-table');
+      var rows = list.map(function (e) {
+        return '<tr><td class="code">' + e.code + '</td><td>' + esc(e.name) + '</td>' +
+          '<td class="lvl" style="--c:' + lvColor(e.level) + '">' + esc(byLevel[e.level].name) + '</td>' +
+          '<td>' + e.sources.map(function (s) { return esc(byId[s] ? byId[s].name : s); }).join(', ') + '</td>' +
+          '<td>' + (e.veracity ? '<span class="ver" style="--vc:' + verColor(e.veracity) + '">' + esc(VERACITY[e.veracity].label) + '</span>' : '—') + '</td>' +
+          '<td>' + esc(e.desc) + (e.move ? '<br><span class="move">' + esc(e.move) + '</span>' : '') + '</td></tr>';
+      }).join('');
+      host.innerHTML = '<div class="table-wrap"><table><thead><tr><th>Code</th><th>Element</th><th>Level</th><th>Access interface</th><th>Veracity</th><th>What it is / what would move it</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+
+    function render() {
+      var list = filtered();
+      $('#shown-count').textContent = list.length;
+      $('#empty').classList.toggle('show', list.length === 0);
+      $('#view-map').hidden = state.view !== 'map';
+      $('#view-catalog').hidden = state.view !== 'catalog';
+      $('#view-table').hidden = state.view !== 'table';
+      if (state.view === 'map') renderMap(list);
+      if (state.view === 'catalog') renderCatalog(list);
+      if (state.view === 'table') renderTable(list);
+      document.querySelectorAll('.switch button').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.view === state.view));
+      });
+      syncURL();
+    }
+
+    /* ============ 4. URL STATE ============ */
+    function syncURL() {
+      var p = new URLSearchParams();
+      if (state.view !== 'map') p.set('view', state.view);
+      if (state.level) p.set('level', state.level);
+      if (state.source) p.set('source', state.source);
+      if (state.veracity) p.set('veracity', state.veracity);
+      if (state.q) p.set('q', state.q);
+      var qs = p.toString();
+      history.replaceState(null, '', qs ? ('?' + qs) : location.pathname);
+    }
+
+    function readURL() {
+      var p = new URLSearchParams(location.search);
+      state.view = p.get('view') || 'map';
+      state.level = p.get('level') || '';
+      state.source = p.get('source') || '';
+      state.veracity = p.get('veracity') || '';
+      state.q = p.get('q') || '';
+    }
+
+    /* ============ 5. CONTROLS ============ */
+    function initControls() {
+      var fl = $('#f-level'), fs = $('#f-source'), fv = $('#f-veracity');
+      LEVELS.forEach(function (l) { fl.innerHTML += '<option value="' + l.id + '">' + l.name + '</option>'; });
+      SOURCES.forEach(function (s) { fs.innerHTML += '<option value="' + s.id + '">' + s.name + '</option>'; });
+      Object.keys(VERACITY).forEach(function (v) { fv.innerHTML += '<option value="' + v + '">' + VERACITY[v].label + '</option>'; });
+
+      fl.value = state.level; fs.value = state.source; fv.value = state.veracity; $('#q').value = state.q;
+
+      $('#q').addEventListener('input', function (e) { state.q = e.target.value.trim(); render(); });
+      fl.addEventListener('change', function (e) { state.level = e.target.value; render(); });
+      fs.addEventListener('change', function (e) { state.source = e.target.value; render(); });
+      fv.addEventListener('change', function (e) { state.veracity = e.target.value; render(); });
+      document.querySelectorAll('.switch button').forEach(function (b) {
+        b.addEventListener('click', function () { state.view = b.dataset.view; render(); });
+      });
+    }
+
+    /* ============ 6. BOOT ============ */
+    readURL();
+    $('#total-count').textContent = ELEMENTS.length;
+    $('#construct-count').textContent = ELEMENTS.filter(function (e) { return e.level === 'construct'; }).length;
+    initControls();
+    render();
+  })();
+  </script>
+
+  <script>
+  (function () {
+    var toggle = document.getElementById('themeToggle');
+    var label = document.getElementById('themeLabel');
+    var fading = false;
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      if (fading) return;
+      fading = true;
+      var root = document.documentElement;
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var swap = function () {
+        root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+        try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) { /* private mode */ }
+        apply();
+        root.classList.remove('theme-fading');
+        fading = false;
+        window.dispatchEvent(new CustomEvent('epistecnica-theme'));
+      };
+      if (reduced) { swap(); return; }
+      root.classList.add('theme-fading');
+      setTimeout(swap, 190);
+    });
+    apply();
+  })();
+  </script>
+
+  <script>
+  (function () {
+    var c = document.getElementById('ambientCanvas');
+    if (!c) return;
+    var ctx = c.getContext('2d'), pts = [];
+    function resize() {
+      c.width = window.innerWidth; c.height = window.innerHeight;
+      pts = [];
+      for (var i = 0; i < 60; i++) {
+        pts.push({ x: Math.random() * c.width, y: Math.random() * c.height, r: Math.random() * 1.1 + 0.2, a: Math.random() * 0.3 + 0.06 });
+      }
+    }
+    function draw() {
+      var col = getComputedStyle(document.documentElement).getPropertyValue('--text-muted').trim();
+      ctx.clearRect(0, 0, c.width, c.height);
+      pts.forEach(function (p) {
+        ctx.globalAlpha = p.a; ctx.fillStyle = col;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+    }
+    window.addEventListener('resize', function () { resize(); draw(); });
+    window.addEventListener('epistecnica-theme', draw);
+    resize(); draw();
+  })();
+  </script>
+
+  <script src="/shared/usearch.js" data-root="../../../../../"></script>
+</body>
+</html>

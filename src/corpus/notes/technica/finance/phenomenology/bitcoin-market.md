@@ -196,6 +196,8 @@ tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
 | `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Bitcoin Market Inquiry (→ Has) `Epistemic Evaluation` | Grouping: how the inquiry judges its claims. |
 | `Epistemic Element` (→ Kind) `Epistemic Element Set` (→ Kind) `Epistemic Practice` (→ Instance) Bitcoin Market Inquiry (→ Has) `Epistemic Evaluation` (→ Instance) Market-Claim Evaluation | Tests the claim against the out-of-sample record on data the inquiry did not see. |
 
+> The complete access map — every element of the five levels, the nine interfaces that produce them, and the constructions with their veracity — is the [Bitcoin Market Epistemic Atlas](/corpus/notes/technica/finance/phenomenology/bitcoin-market-epistemic-atlas.html).
+
 > The access branch is the load-bearing one, and it is the opposite of the stock market's. There, a regulated consolidated tape exists and the inquiry chooses among feeds; here, the tape must be *assembled* from the venues, so the venue set is itself an epistemic choice and a study that does not state it is not reproducible. The ledger supplies the one consolidated, public record — but it registers transfers, not exchange balances, so the two access layers register two different observables of the same ownership. Index providers, ETF issuers and stablecoin issuers each add a record the tape cannot produce, and each brings its own convention into the observable.
 
 ## Price Formation
@@ -340,6 +342,7 @@ tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
 
 ### Corpus
 
+- [Bitcoin Market Epistemic Atlas](/corpus/notes/technica/finance/phenomenology/bitcoin-market-epistemic-atlas.html) — the complete map: five levels, nine access interfaces, and the constructions with their veracity.
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the shelf of market phenomena this note belongs to.
 - [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md) — the market ontology and the documented regularities.
 - [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — what is recorded and how it is represented.

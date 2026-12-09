@@ -188959,6 +188959,11 @@
     "summary": "Add the epistemic decomposition after the ontic one and its QA, weighted toward Epistemic Access: the Bitcoin Market Inquiry as an epistemic practice, its observables, the interfaces that register them (per-venue trade and depth feeds, the ledger node and mempool, derivatives venues, ETF and stablecoin reporting, index providers, social), the encodings and records that carry them, and the representation, framework, agency and evaluation lanes.",
     "commit": "069ec4558084a91e63d41c477366b8ab9deb0e1f",
     "before": "fdd45e5df12b250b3315f3740f0ea7aaa1d4230d"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Link the Bitcoin Market Epistemic Atlas: the complete map of the five epistemic levels crossed with the nine access interfaces, with the constructions and their veracity, added to the epistemic section and the corpus references."
    }
   ]
  }
