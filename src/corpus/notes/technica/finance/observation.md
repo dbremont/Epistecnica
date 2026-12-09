@@ -8,7 +8,7 @@ tags: [note, finance, quantitative-finance, observation]
 
 > The practice itself is the [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) shelf: an observation is what the instrument registers, and everything computed from observations is a derived measurement that inherits its sources' errors, adds its own, and must carry its provenance chain. This note is that rule read in finance.
 
-> The price the field models is [Price](/view.html?p=notes/technica/finance/modelling/phenomenology/price.md); the models that consume the representation are on the [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) shelf; the institutions that produce the tape are on the [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) shelf.
+> The price the field models is [Price](/view.html?p=notes/technica/finance/phenomenology/price.md); the models that consume the representation are on the [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) shelf; the institutions that produce the tape are on the [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) shelf.
 
 ## What Is Observed
 
@@ -150,8 +150,8 @@ $$\mathbb{E}[r] = \ln\!\left(1 + \mathbb{E}[R]\right) - \tfrac{\sigma^2}{2}$$
 
 - [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) — the practice this note applies, and the derived-measurement rule.
 - [Time Series](/view.html?p=notes/epistemica/inference/practice/time-series.md) — the inference side: the models fitted to the represented series.
-- [Price](/view.html?p=notes/technica/finance/modelling/phenomenology/price.md) — the observable the field is about.
-- [Stock Price](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-price.md) — the equity case.
+- [Price](/view.html?p=notes/technica/finance/phenomenology/price.md) — the observable the field is about.
+- [Stock Price](/view.html?p=notes/technica/finance/phenomenology/stock-price.md) — the equity case.
 - [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the practice that consumes the signals derived from these representations.
 - [SEC Filings](/view.html?p=notes/epistemica/observation/dataset/sec/readme.md) — the filing side of the record.
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — why a representation is a commitment about admissible operations.

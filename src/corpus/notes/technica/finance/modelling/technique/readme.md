@@ -379,5 +379,5 @@ The choice of filter follows the objective:
 
 - [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md)
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md)
-- [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md)
+- [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md)
 - [Bibliography](/view.html?p=notes/technica/finance/modelling.md#sec-bibliography)

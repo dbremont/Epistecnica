@@ -187818,6 +187818,11 @@
     "summary": "List the Observation note as the shelf that precedes modelling: what the field observes and how it is represented.",
     "commit": "8a96c7770cc85d2cc24eefcffd292654bc25fc20",
     "before": "0078adf320fe102374b923e46074e055f5175b97"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "List Phenomenology as a finance shelf in its own right, between Observation and Modelling."
    }
   ]
  },
@@ -188218,11 +188223,16 @@
     "summary": "Group the market and price notes under the new Phenomenology shelf, and keep the Bond instrument as the industry-shelf link.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
     "before": "257cc9913e1c94a551497470e78d071af79aada0"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Collapse the phenomenology block to a pointer: the phenomena have their own shelf beside modelling, not under it."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/bond-market.md",
+  "file_path": "technica/finance/phenomenology/bond-market.md",
   "logs": [
    {
     "date": "2026-12-08",
@@ -188235,6 +188245,11 @@
     "kind": "move",
     "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  },
@@ -188257,7 +188272,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/financial-market.md",
+  "file_path": "technica/finance/phenomenology/financial-market.md",
   "logs": [
    {
     "date": "2026-12-08",
@@ -188275,6 +188290,11 @@
     "kind": "edit",
     "summary": "Retarget the stock-market and bond-market links to the new sibling paths.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  },
@@ -188297,7 +188317,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/price.md",
+  "file_path": "technica/finance/phenomenology/price.md",
   "logs": [
    {
     "date": "2026-12-08",
@@ -188310,6 +188330,11 @@
     "kind": "move",
     "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  },
@@ -188332,7 +188357,7 @@
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/stock-market.md",
+  "file_path": "technica/finance/phenomenology/stock-market.md",
   "logs": [
    {
     "date": "2026-12-08",
@@ -188345,11 +188370,16 @@
     "kind": "move",
     "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/stock-price.md",
+  "file_path": "technica/finance/phenomenology/stock-price.md",
   "logs": [
    {
     "date": "2026-12-08",
@@ -188362,6 +188392,11 @@
     "kind": "move",
     "summary": "Move under modelling/phenomenology/: the note describes one of the phenomena the models are about — a market, or the price they quote — not a model.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  },
@@ -188749,17 +188784,27 @@
     "summary": "Retarget the price and stock-price links to the new phenomenology shelf.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
     "before": "257cc9913e1c94a551497470e78d071af79aada0"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the price links to the phenomenology shelf at the finance root."
    }
   ]
  },
  {
-  "file_path": "technica/finance/modelling/phenomenology/readme.md",
+  "file_path": "technica/finance/phenomenology/readme.md",
   "logs": [
    {
     "date": "2026-12-09",
     "kind": "create",
     "summary": "Create the phenomenology shelf master: the phenomena the models are about — the market, its equity and fixed-income instances, the price and its equity case — with the documented regularities a model must reproduce, the boundary against the models, and the ontology and epistemology notes it reads with.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for."
    }
   ]
  }

@@ -385,4 +385,4 @@ Buy U.S. stocks (NYSE/NASDAQ)
 
 ## Status
 
-The settled tables and taxonomies were split into [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md), [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md), [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) and the [Computational Financial Agent](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md). What remains here is the research agenda: questions, hypotheses, data sources and loose mechanisms.
+The settled tables and taxonomies were split into [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md), [Technique](/view.html?p=notes/technica/finance/modelling/technique/readme.md), [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) and the [Computational Financial Agent](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md). What remains here is the research agenda: questions, hypotheses, data sources and loose mechanisms.

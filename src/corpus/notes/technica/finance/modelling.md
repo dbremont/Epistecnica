@@ -18,12 +18,7 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 ### Phenomenology
 
-- [Phenomenology](/view.html?p=notes/technica/finance/modelling/phenomenology/readme.md) — the shelf of the phenomena these models are about: the market, its instances and the price, with the documented regularities a model must reproduce.
-- [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.
-- [Stock Market](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-market.md) — the equity market: index, alpha generation, ontological decomposition and representation.
-- [Bond Market](/view.html?p=notes/technica/finance/modelling/phenomenology/bond-market.md) — the market where the fixed-income instrument trades: state, dynamics, events, process and phenomena.
-- [Price](/view.html?p=notes/technica/finance/modelling/phenomenology/price.md) — the observable the whole field is about.
-- [Stock Price](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-price.md) — the equity case.
+- [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the phenomena these models are about — the market, its instances and the price — have their own shelf beside this one.
 
 ### Instrument
 

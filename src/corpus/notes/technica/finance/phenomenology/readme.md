@@ -13,15 +13,15 @@ order: 0
 
 | Note | What it carries |
 | --- | --- |
-| [Price](/view.html?p=notes/technica/finance/modelling/phenomenology/price.md) | The observable the whole field is about: what a price is, its relation to value, its dynamics and information content, its function as a signal, and the limits of measuring it. |
-| [Stock Price](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-price.md) | The equity case of the same observable. |
-| [Financial Market](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md) | The market ontology: the market space, the investment mechanisms, the actors whose positions are observable, the process catalogue, cycles, phenomena, the documented regularities and the observed reality. |
-| [Stock Market](/view.html?p=notes/technica/finance/modelling/phenomenology/stock-market.md) | The equity instance: the index, alpha generation, the ontological decomposition into primitives and derived concepts, and the representation. |
-| [Bond Market](/view.html?p=notes/technica/finance/modelling/phenomenology/bond-market.md) | The fixed-income instance: the market's state, its dynamics — events, process, phenomena. |
+| [Price](/view.html?p=notes/technica/finance/phenomenology/price.md) | The observable the whole field is about: what a price is, its relation to value, its dynamics and information content, its function as a signal, and the limits of measuring it. |
+| [Stock Price](/view.html?p=notes/technica/finance/phenomenology/stock-price.md) | The equity case of the same observable. |
+| [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md) | The market ontology: the market space, the investment mechanisms, the actors whose positions are observable, the process catalogue, cycles, phenomena, the documented regularities and the observed reality. |
+| [Stock Market](/view.html?p=notes/technica/finance/phenomenology/stock-market.md) | The equity instance: the index, alpha generation, the ontological decomposition into primitives and derived concepts, and the representation. |
+| [Bond Market](/view.html?p=notes/technica/finance/phenomenology/bond-market.md) | The fixed-income instance: the market's state, its dynamics — events, process, phenomena. |
 
 ## The Documented Regularities
 
-> The shelf records what the market has been shown to do, and how strongly, because that is what a model must reproduce or explain. The full table — each pattern with its representative paper and its current status — is in [Financial Market → Documented Market Regularities](/view.html?p=notes/technica/finance/modelling/phenomenology/financial-market.md#sec-documented-market-regularities).
+> The shelf records what the market has been shown to do, and how strongly, because that is what a model must reproduce or explain. The full table — each pattern with its representative paper and its current status — is in [Financial Market → Documented Market Regularities](/view.html?p=notes/technica/finance/phenomenology/financial-market.md#sec-documented-market-regularities).
 
 - **Cross-sectional.** Value, momentum, long-term reversal, size, profitability, conservative investment, the low-volatility and low-beta anomalies.
 - **Event-driven.** Post-earnings announcement drift, analyst revisions, accruals, net equity issuance, buybacks, insider purchases, short interest.
