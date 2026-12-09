@@ -188963,7 +188963,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Link the Bitcoin Market Epistemic Atlas: the complete map of the five epistemic levels crossed with the nine access interfaces, with the constructions and their veracity, added to the epistemic section and the corpus references."
+    "summary": "Link the Bitcoin Market Epistemic Atlas: the complete map of the five epistemic levels crossed with the nine access interfaces, with the constructions and their veracity, added to the epistemic section and the corpus references.",
+    "commit": "e20f534fa0d44aa06fc41ac06097334ab1eaff90",
+    "before": "532ab9d6312730a42c1ab0a3af226c0b5ee06dc7"
    }
   ]
  }
