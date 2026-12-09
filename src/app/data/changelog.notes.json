@@ -15440,6 +15440,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the underdetermination link to the determination note."
    }
   ]
  },
@@ -16279,13 +16284,23 @@
   ]
  },
  {
-  "file_path": "epistemica/meta/theory/underdetermination.md",
+  "file_path": "epistemica/meta/theory/determination.md",
   "logs": [
    {
     "date": "2026-11-19",
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "move",
+    "summary": "Rename to determination: the broader concept names how far the access fixes the representation, with under-determination (insufficiency) and over-determination (excess) as its two failures, and generalization as the same question read on unseen cases."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Rewrite around determination: the Reality → Epistemic Access → Representation transformation, under-determination as epistemic insufficiency, over-determination as epistemic excess, the determination problem with its comparison table and three questions, the qualification (insufficient versus unwarranted), determination read as generalization (under/over-generalization against under/over-fitting), and a documents section with the corpus sources."
    }
   ]
  },
@@ -30625,6 +30640,11 @@
     "summary": "New QA block, Is reproducibility validation?: no - reproducibility is a property of the record, validation of the inference; the failure cases (p-values compared across studies, AIC licensing a causal claim) and the separation of verification from validation. McElreath article linked.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a",
     "before": "73a5695a2f9f93066c551e1eb334be8e02b5b2f6"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retarget the underdetermination link to the determination note."
    }
   ]
  },

@@ -35031,6 +35031,11 @@
     "summary": "Entry created for Anstett-Collin, Denis-Vidal and Millerioux's 2020 overview of a priori identifiability, with citation and bibtex. Read for the terminological work (global vs local, structural vs practical, parameters vs functions of them) and the mapping of approaches to model classes (differential algebra, generating series, linearisation); closes on the fibre consequence - a calibrated value is a representative of a set, not a measurement, and the gauge convention is part of the report.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a",
     "before": "73a5695a2f9f93066c551e1eb334be8e02b5b2f6"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "summary": "Retarget the underdetermination link to the determination note."
    }
   ]
  },

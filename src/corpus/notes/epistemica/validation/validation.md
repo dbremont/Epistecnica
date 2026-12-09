@@ -38,4 +38,4 @@ Related: [Evaluation](/view.html?p=notes/epistemica/meta/theory/evaluation.md), 
 - https://tjfisher19.github.io/introStatModeling/model-validation.html
 - https://www.kaggle.com/code/dansbecker/model-validation
 - [McElreath, R. (2025). Which Kind of Science Reform](https://elevanth.org/blog/2025/07/09/which-kind-of-science-reform/) — a reproducible pipeline can still be invalid, and why justification is not the same as availability
-- [Underdetermination](/view.html?p=notes/epistemica/meta/theory/underdetermination.md) — why passing validation does not select the theory: the rivals may agree on the evidence
+- [Determination](/view.html?p=notes/epistemica/meta/theory/determination.md) — why passing validation does not select the theory: the rivals may agree on the evidence
