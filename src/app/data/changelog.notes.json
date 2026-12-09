@@ -40893,18 +40893,6 @@
   ]
  },
  {
-  "file_path": "nature/defense-and-immunity.md",
-  "logs": [
-   {
-    "date": "2026-11-08",
-    "kind": "docs",
-    "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
-    "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
-    "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
-   }
-  ]
- },
- {
   "file_path": "nature/defensive-proteins.md",
   "logs": [
    {
@@ -63366,18 +63354,6 @@
  },
  {
   "file_path": "nature/statistical-tools.md",
-  "logs": [
-   {
-    "date": "2026-11-08",
-    "kind": "docs",
-    "summary": "Retarget the guide link after the meta shelf was dissolved (notes/meta/ → notes/).",
-    "commit": "85cdd4d6c91e5012e9bdc7474468f9e2fc5f7b7e",
-    "before": "8b7a9560d7191639b3e1561e565e194b73cef2c4"
-   }
-  ]
- },
- {
-  "file_path": "nature/steady-current-in-a-conductor-dc-or-ac.md",
   "logs": [
    {
     "date": "2026-11-08",
