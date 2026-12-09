@@ -1414,7 +1414,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Point the domain catalogue at the renamed inference shelf."
+    "summary": "Point the domain catalogue at the renamed inference shelf.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -2164,7 +2166,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -2392,7 +2396,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -5076,7 +5082,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -5760,7 +5768,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -5817,7 +5827,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6206,7 +6218,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6290,7 +6304,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6507,7 +6523,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6715,7 +6733,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6951,7 +6971,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -6992,7 +7014,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -7049,7 +7073,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -9603,7 +9629,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -10356,7 +10384,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -11142,7 +11172,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -11166,7 +11198,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -12952,7 +12986,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -15770,7 +15806,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Rename the linked shelf label from Observational to Inference."
+    "summary": "Rename the linked shelf label from Observational to Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -16334,7 +16372,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -16692,7 +16732,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the optogenetics link to the shelf's technique/ directory."
+    "summary": "Retarget the optogenetics link to the shelf's technique/ directory.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -16737,7 +16779,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Demote to order 1 under the new shelf readme and retarget the optogenetics links to technique/."
+    "summary": "Demote to order 1 under the new shelf readme and retarget the optogenetics links to technique/.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -16775,7 +16819,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move under the shelf's technique/ directory: the concrete technique sits beside the method-family scope it belongs to."
+    "summary": "Move under the shelf's technique/ directory: the concrete technique sits beside the method-family scope it belongs to.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -16844,7 +16889,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/aixi.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/aixi.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -16860,7 +16906,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/anova-analysis-of-variance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/anova-analysis-of-variance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -16940,7 +16987,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/burstiness-index.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/burstiness-index.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -16972,7 +17020,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/chi-squared-test.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/chi-squared-test.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -16988,7 +17037,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/comparison.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/comparison.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17023,7 +17073,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/activation/activation-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/activation/activation-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17051,7 +17102,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/activation/ridge-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/activation/ridge-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17073,7 +17125,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/approximate-bayesian-computation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/approximate-bayesian-computation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17095,7 +17148,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/automatic-differentiation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/automatic-differentiation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17117,7 +17171,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/autoregressive-conditional-heteroscedasticity-arch-models.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/autoregressive-conditional-heteroscedasticity-arch-models.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17139,7 +17194,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/autoregressive-integrated-moving-average-arima-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/autoregressive-integrated-moving-average-arima-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17161,7 +17217,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/autoregressive-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/autoregressive-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17183,7 +17240,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/autoregressivemoving-average-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/autoregressivemoving-average-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17205,7 +17263,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/bayesian-network.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/bayesian-network.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17227,7 +17286,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/bayesian-structural-time-series.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/bayesian-structural-time-series.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17249,7 +17309,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/bootstrapping.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/bootstrapping.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17285,7 +17346,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/computation-graph.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/computation-graph.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17391,7 +17453,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/computational-learning.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/computational-learning.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17413,7 +17476,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/cox-regression-proportional-hazards-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/cox-regression-proportional-hazards-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17435,7 +17499,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/discriminative-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/discriminative-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17457,7 +17522,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/elastic-net-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/elastic-net-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17479,7 +17545,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/embedding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/embedding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17501,7 +17568,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/expectation-maximization-em-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/expectation-maximization-em-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17523,7 +17591,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/expectation-propagation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/expectation-propagation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17545,7 +17614,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/expectationmaximization-em-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/expectationmaximization-em-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17567,7 +17637,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/exponential-random-graph-model-ergm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/exponential-random-graph-model-ergm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17589,7 +17660,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/exponential-smoothing-ets.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/exponential-smoothing-ets.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17611,7 +17683,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/factor-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/factor-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17647,7 +17720,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/flow-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/flow-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17669,7 +17743,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/generalized-additive-models-gam.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/generalized-additive-models-gam.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17691,7 +17766,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/generalized-linear-models-glm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/generalized-linear-models-glm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17713,7 +17789,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/generative-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/generative-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17735,7 +17812,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/gillespie-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/gillespie-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17757,7 +17835,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/hidden-variable.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/hidden-variable.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17793,7 +17872,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/hmm-hidden-markov-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/hmm-hidden-markov-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17815,7 +17895,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/indirect-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/indirect-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17837,7 +17918,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/input-representation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/input-representation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17873,7 +17955,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/kernel-method.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/kernel-method.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17895,7 +17978,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/laplace-s-approximation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/laplace-s-approximation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17917,7 +18001,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/latent-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/latent-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17953,7 +18038,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/linear-discriminant-analysis-lda.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/linear-discriminant-analysis-lda.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -17989,7 +18075,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/logistic-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/logistic-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18011,7 +18098,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/markov-logic-network.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/markov-logic-network.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18033,7 +18121,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/mcmc-markov-chain-monte-carlo.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/mcmc-markov-chain-monte-carlo.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18061,7 +18150,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/mean-field-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/mean-field-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18083,7 +18173,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/metropolis-hastings-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/metropolis-hastings-algorithm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18105,7 +18196,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/mixture-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/mixture-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18148,7 +18240,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/monte-carlo-toolbox.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/monte-carlo-toolbox.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18170,7 +18263,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/multilinear-subspace-learning-msl.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/multilinear-subspace-learning-msl.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18192,7 +18286,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/multivariate-adaptive-regression-splines-mars.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/multivariate-adaptive-regression-splines-mars.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18214,7 +18309,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/neurosymbolic.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/neurosymbolic.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18236,7 +18332,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/partial-least-squares-regression-pls.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/partial-least-squares-regression-pls.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18258,7 +18355,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/poisson-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/poisson-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18280,7 +18378,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/polynomial-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/polynomial-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18302,7 +18401,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/probabilistic-graphical-model-pgm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/probabilistic-graphical-model-pgm.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18324,7 +18424,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18346,7 +18447,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/representation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/representation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18368,7 +18470,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/resampling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/resampling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18390,7 +18493,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/sampling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/sampling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18447,7 +18551,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/simple-linear-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/simple-linear-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18469,7 +18574,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/symbolic-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/symbolic-regression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18491,7 +18597,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/token.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/token.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18595,7 +18702,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/variational-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/variational-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18617,7 +18725,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/computational/vector-autoregression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/computational/vector-autoregression.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18633,7 +18742,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/conformal-prediction-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/conformal-prediction-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18845,7 +18955,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/correlation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/correlation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18861,7 +18972,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/covariance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/covariance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18877,7 +18989,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/data-envelopment-analysis-dea.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/data-envelopment-analysis-dea.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18893,7 +19006,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/data.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/data.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18962,7 +19076,8 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Rename the linked shelf label from Observational to Inference."
+    "summary": "Rename the linked shelf label from Observational to Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -18998,7 +19113,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/decision/decision-problem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/decision/decision-problem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19024,7 +19140,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/decision/opportunity-cost.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/decision/opportunity-cost.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19104,7 +19221,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/decision/risk.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/decision/risk.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19241,7 +19359,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/decision/theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/decision/theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19257,7 +19376,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/dimensionality-reduction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/dimensionality-reduction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19279,7 +19399,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/bernoulli-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/bernoulli-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19301,7 +19422,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/beta-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/beta-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19323,7 +19445,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/binomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/binomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19345,7 +19468,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/cauchy-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/cauchy-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19367,7 +19491,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/chi-squared-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/chi-squared-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19389,7 +19514,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/dirichlet-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/dirichlet-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19445,7 +19571,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19467,7 +19594,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/exponential-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/exponential-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19489,7 +19617,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/f-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/f-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19511,7 +19640,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/gamma-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/gamma-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19533,7 +19663,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/gaussian-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/gaussian-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19569,7 +19700,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/geometric-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/geometric-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19591,7 +19723,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/gumbel-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/gumbel-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19613,7 +19746,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/log-normal-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/log-normal-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19635,7 +19769,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/multinomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/multinomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19657,7 +19792,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/multivariate-normal-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/multivariate-normal-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19679,7 +19815,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/negative-binomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/negative-binomial-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19701,7 +19838,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/pareto-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/pareto-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19723,7 +19861,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/poisson-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/poisson-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19745,7 +19884,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/t-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/t-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19767,7 +19907,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/uniform-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/uniform-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19789,7 +19930,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/distribution/weibull-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/distribution/weibull-distribution.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19873,7 +20015,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/bayes-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/bayes-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19895,7 +20038,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/jamesstein-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/jamesstein-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19917,7 +20061,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/maximum-a-posteriori-estimation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/maximum-a-posteriori-estimation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19939,7 +20084,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/maximum-likelihood-estimation-mle.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/maximum-likelihood-estimation-mle.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19961,7 +20107,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/method-of-moments-mom.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/method-of-moments-mom.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -19983,7 +20130,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/minimum-mean-square-error-mmse.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/minimum-mean-square-error-mmse.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20005,7 +20153,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/ordinary-least-squares-ols-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/ordinary-least-squares-ols-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20027,7 +20176,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/relative-efficiency.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/relative-efficiency.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20063,7 +20213,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/estimator/statistic-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/estimator/statistic-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20108,7 +20259,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/exploratory-data-analysis-eda.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/exploratory-data-analysis-eda.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20151,7 +20303,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/filter/filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/filter/filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20187,7 +20340,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/filter/kalman-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/filter/kalman-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20209,7 +20363,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/filter/particle-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/filter/particle-filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20269,7 +20424,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/forecast/forecast.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/forecast/forecast.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20307,7 +20463,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/godel-machine.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/godel-machine.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20355,7 +20512,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/homoscedasticity.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/homoscedasticity.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20410,7 +20568,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/indicator-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/indicator-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20426,7 +20585,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/inductive-bias.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/inductive-bias.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20448,7 +20608,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/algorithmic-information-theory-ait.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/algorithmic-information-theory-ait.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20470,7 +20631,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/coding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/coding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20513,7 +20675,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20535,7 +20698,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/error-correcting-code.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/error-correcting-code.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20557,7 +20721,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/fisher-information.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/fisher-information.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20579,7 +20744,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/huffman-coding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/huffman-coding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20620,7 +20786,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/information-geometry.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/information-geometry.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20656,7 +20823,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/information.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/information.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20678,7 +20846,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/markov-blanket.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/markov-blanket.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20700,7 +20869,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/shannon-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/shannon-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20791,7 +20961,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/information/shannon-information-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/information/shannon-information-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20823,7 +20994,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/kullbackleibler-divergence.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/kullbackleibler-divergence.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20855,7 +21027,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/latent-semantic-analysis-lsa.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/latent-semantic-analysis-lsa.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20887,7 +21060,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/mean.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/mean.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20903,7 +21077,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/model-order-reduction-mor-dimensionality-reduction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/model-order-reduction-mor-dimensionality-reduction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20935,7 +21110,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/multicollinearity.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/multicollinearity.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20951,7 +21127,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/non-parametric-tests.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/non-parametric-tests.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -20995,7 +21172,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/observational.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/observational.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21011,7 +21189,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/one-hot-encoding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/one-hot-encoding.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21041,7 +21220,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/operator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/operator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21057,7 +21237,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/pearson-correlation-coefficient.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/pearson-correlation-coefficient.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21073,7 +21254,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/percentile.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/percentile.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21088,7 +21270,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/persistence-module.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/persistence-module.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21109,7 +21292,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/persistent-homology.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/persistent-homology.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21225,7 +21409,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/practice/rare-events-modelling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/practice/rare-events-modelling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21274,7 +21459,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/practice/time-series.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/practice/time-series.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21311,7 +21497,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/principal-component-analysis-pca.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/principal-component-analysis-pca.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21407,7 +21594,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/bayes-theorem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/bayes-theorem.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21423,7 +21611,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/betting.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/betting.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21439,7 +21628,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/characteristic-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/characteristic-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21455,7 +21645,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/de-finetti-interpretation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/de-finetti-interpretation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21471,7 +21662,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/dutch-book.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/dutch-book.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21487,7 +21679,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/expected-value.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/expected-value.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21503,7 +21696,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/free-probability-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/free-probability-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21519,7 +21713,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/high-dimensional-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/high-dimensional-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21535,7 +21730,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/imprecise-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/imprecise-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21558,7 +21754,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/independence.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/independence.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21574,7 +21771,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/kelly-criterion.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/kelly-criterion.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21590,7 +21788,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/laplaces-rule-of-succession.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/laplaces-rule-of-succession.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21613,7 +21812,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/law-of-total-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/law-of-total-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21629,7 +21829,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/moment-generating-function-mgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/moment-generating-function-mgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21673,7 +21874,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/possibility.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/possibility.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21689,7 +21891,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/principle-of-maximum-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/principle-of-maximum-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21705,7 +21908,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/probability-density-function-pdf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/probability-density-function-pdf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21721,7 +21925,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/probability-generating-function-pgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/probability-generating-function-pgf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21737,7 +21942,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/probability-mass-function-pmf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/probability-mass-function-pmf.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21753,7 +21959,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/probability-representation-regime.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/probability-representation-regime.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21797,7 +22004,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/random-object.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/random-object.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21834,7 +22042,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/random-variable.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/random-variable.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21850,7 +22059,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/randomness-extractor.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/randomness-extractor.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21894,7 +22104,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/probability/theory-of-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/probability/theory-of-probability.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21916,7 +22127,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/brownian-motion.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/brownian-motion.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21938,7 +22150,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/ctmc-continuous-time-markov-chain.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/ctmc-continuous-time-markov-chain.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21960,7 +22173,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/diffusion-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/diffusion-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -21982,7 +22196,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/dirichlet-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/dirichlet-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22011,7 +22226,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/filtration.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/filtration.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22033,7 +22249,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/fokker-planck-equation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/fokker-planck-equation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22055,7 +22272,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/galtonwatson-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/galtonwatson-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22077,7 +22295,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/gaussian-process-2.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/gaussian-process-2.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22099,7 +22318,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/gaussian-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/gaussian-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22121,7 +22341,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/hawkes-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/hawkes-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22143,7 +22364,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/ito-calculus.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/ito-calculus.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22165,7 +22387,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/levy-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/levy-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22187,7 +22410,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/marked-point-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/marked-point-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22222,7 +22446,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/markov-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/markov-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22253,7 +22478,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/markov-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/markov-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22289,7 +22515,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/martingale.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/martingale.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22311,7 +22538,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/point-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/point-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22333,7 +22561,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/poisson-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/poisson-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22355,7 +22584,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/random-walk-drunkard-s-walk.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/random-walk-drunkard-s-walk.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22377,7 +22607,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/renewal-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/renewal-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22399,7 +22630,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/stationary-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/stationary-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22470,7 +22702,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/process/stochastic-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/process/stochastic-process.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22486,7 +22719,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/quantile.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/quantile.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22502,7 +22736,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/radial-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/radial-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22518,7 +22753,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/radial-rasis-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/radial-rasis-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22534,7 +22770,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/random-matrix-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/random-matrix-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22662,7 +22899,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/regularization.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/regularization.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22684,7 +22922,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/renormalization-group.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/renormalization-group.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22706,7 +22945,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/representation/bag-of-words-bow.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/representation/bag-of-words-bow.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22728,7 +22968,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/representation/document-term-matrix.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/representation/document-term-matrix.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22744,7 +22985,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/singularity-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/singularity-theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22760,7 +23002,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/solomonoff-induction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/solomonoff-induction.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22790,7 +23033,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/standard-deviation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/standard-deviation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22806,7 +23050,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/state-estimation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/state-estimation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22822,7 +23067,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/statistical-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/statistical-function.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22875,7 +23121,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/stochastic-petri-nets.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/stochastic-petri-nets.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22891,7 +23138,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/structural-equation-modeling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/structural-equation-modeling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22907,7 +23155,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/survival-analysis.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/survival-analysis.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22923,7 +23172,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/tendency.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/tendency.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -22955,7 +23205,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/theory-of-statistics.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/theory-of-statistics.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -23033,7 +23284,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/umap-uniform-manifold-approximation-and-projection.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/umap-uniform-manifold-approximation-and-projection.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -23072,7 +23324,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/variance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/variance.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -23093,7 +23346,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/visualization.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/visualization.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -23155,7 +23409,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/z-score.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/z-score.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -23641,7 +23896,9 @@
    {
     "date": "2026-11-12",
     "kind": "move",
-    "summary": "Move from the per-domain playground surface into the centralised epistemica/playground/."
+    "summary": "Move from the per-domain playground surface into the centralised epistemica/playground/.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -23926,7 +24183,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -24615,7 +24874,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -25106,7 +25367,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -26730,7 +26993,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -26843,7 +27108,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -26966,7 +27233,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -30273,7 +30542,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -62765,7 +63036,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -78470,7 +78743,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -108396,7 +108671,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -108862,7 +109139,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retarget the External Observer link to the observer note's section."
+    "summary": "Retarget the External Observer link to the observer note's section.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -148109,7 +148388,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -148175,7 +148456,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -148281,7 +148564,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -164799,7 +165084,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -167763,7 +168050,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -170451,7 +170740,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -170598,7 +170889,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -173742,7 +174035,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -186392,7 +186687,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -186408,7 +186705,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -187238,7 +187537,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -187265,7 +187566,8 @@
    {
     "date": "2026-12-09",
     "kind": "move",
-    "summary": "Move from epistemica/observational/filter/moving-average.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference."
+    "summary": "Move from epistemica/observational/filter/moving-average.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -188502,7 +188804,9 @@
    {
     "date": "2026-12-09",
     "kind": "docs",
-    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/)."
+    "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  },
@@ -188567,7 +188871,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the shelf master, Observation & Data Representation: the practice's five determinations, Observation Design and Data Representation as sections, and the observation/derived-measurement rule with the log return as its worked case."
+    "summary": "Create the shelf master, Observation & Data Representation: the practice's five determinations, Observation Design and Data Representation as sections, and the observation/derived-measurement rule with the log return as its worked case.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087"
    }
   ]
  },
@@ -188577,7 +188882,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Fold the removed External Observer note in as a section, and record the fold in References."
+    "summary": "Fold the removed External Observer note in as a section, and record the fold in References.",
+    "commit": "44f84754255f6dcf99de19093897bef31b66f087",
+    "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
    }
   ]
  }
