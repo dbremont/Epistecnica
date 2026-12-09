@@ -109211,6 +109211,11 @@
     "summary": "Add the Shared Techniques section, link the strategy rows to the shared notes, and point the models table at Modelling.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add short selling to the shared techniques list."
    }
   ]
  },
@@ -109736,6 +109741,11 @@
     "summary": "Add the Techniques section linking to the shared technique catalogue.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add short selling to the trading technique list."
    }
   ]
  },
@@ -186204,6 +186214,11 @@
     "summary": "Add the Technique shelf and retarget the Activities technique links to the shared technique catalogue.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add short selling to the activities technique links."
    }
   ]
  },
@@ -186901,6 +186916,11 @@
     "kind": "feat",
     "summary": "Create the shared-finance-technique catalogue; move the cross-shelf techniques out of investment and trading and map each technique to the shelves that use it.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Add short selling to the shared technique catalogue."
    }
   ]
  },
@@ -186923,6 +186943,11 @@
     "kind": "move",
     "summary": "Move from trading/ to the shared technique/ shelf, retitle Quantitative Investment (QI) to Quantitative Trading (QT), and point the note at the technique catalogue.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "edit",
+    "summary": "Retitle the note from Quantitative Investment (QI) to Quantitative Trading (QT) now that it sits in the shared technique shelf."
    }
   ]
  },
@@ -186967,6 +186992,16 @@
     "kind": "move",
     "summary": "Move from investment/ to the shared technique/ shelf; discounting is shared with valuation and corporate finance.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/short.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from trading/technique/ to the shared technique/ shelf; short selling is used by both trading and investment."
    }
   ]
  }

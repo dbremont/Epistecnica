@@ -185,6 +185,7 @@ The techniques shared with trading and valuation are catalogued in [Technique](/
 - [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the opportunity-cost parameter the technique uses.
 - [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the rate produces for a date.
 - [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following strategy shared with trading.
+- [Short Selling](/view.html?p=notes/technica/finance/technique/short.md) — the decline-profit technique shared with trading.
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — the fixed-amount purchase technique owned by this shelf.
 
 ## References

@@ -2,7 +2,7 @@
 tags: [note, finance, technique, trading]
 ---
 
-# Quantitative Investment (QI)
+# Quantitative Trading (QT)
 
 <!-- ![quant-trading-iceberg](../assets/note/production/img-quant-trading-iceberg.png) -->
 

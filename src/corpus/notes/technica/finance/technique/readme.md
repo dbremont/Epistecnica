@@ -13,6 +13,7 @@ tags: [note, finance, technique, catalog]
 | **Technical Analysis** | Reads price, volume and chart patterns to time entries and exits. | Trading, Investment | [Technical Analysis](/view.html?p=notes/technica/finance/technique/technical-analysis.md) |
 | **Quantitative Trading** | Builds systematic, data-driven strategies from signals, portfolios and execution rules. | Trading, Investment | [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) |
 | **Momentum** | Buys recent winners and sells recent losers, assuming continuation. | Investment, Trading | [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) |
+| **Short Selling** | Profits from a price decline by borrowing, selling and later repurchasing the asset. | Trading, Investment | [Short](/view.html?p=notes/technica/finance/technique/short.md) |
 | **Financial Discounting** | Converts future cash flows into present value at a chosen rate. | Investment, Valuation, Corporate Finance | [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) |
 | **Discount Rate** | The opportunity cost used by discounting. | Investment, Valuation, Corporate Finance | [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) |
 | **Discount Factor** | The multiplier a discount rate produces for a date. | Investment, Valuation | [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) |

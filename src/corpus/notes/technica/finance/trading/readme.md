@@ -44,6 +44,7 @@ tags: [note, finance, firm, trading]
 - [Technical Analysis](/view.html?p=notes/technica/finance/technique/technical-analysis.md) — the price-and-volume timing technique.
 - [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the systematic, data-driven strategy workflow.
 - [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following signal shared with investment.
+- [Short Selling](/view.html?p=notes/technica/finance/technique/short.md) — profiting from a decline, shared with investment.
 - [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the factor reading of returns.
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 
