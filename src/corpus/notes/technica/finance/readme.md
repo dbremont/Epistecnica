@@ -10,6 +10,7 @@ tags: [note, finance, technique, catalog]
 
 ## Shelves
 
+- [Observation](/view.html?p=notes/technica/finance/observation.md) — what the field observes and how it is represented, before any model: the tape, the filings, the returns and why each representation is chosen.
 - [Modelling](/view.html?p=notes/technica/finance/modelling.md) — quantitative finance: price and market models, the technique catalogue, fixed-income modelling, the computational financial agent.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves: technical analysis, quantitative trading, momentum, discounting and factor models.
 - [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — options, futures, forwards and swaps: pricing, hedging, structuring and clearing.

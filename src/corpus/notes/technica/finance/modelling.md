@@ -12,6 +12,10 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 ## Notes
 
+### Data
+
+- [Observation](/view.html?p=notes/technica/finance/observation.md) — what the tape records, what is derived from it, and why each representation is chosen.
+
 ### Market
 
 - [Financial Market](/view.html?p=notes/technica/finance/modelling/financial-market.md) — market space, investment mechanisms, actors, processes, cycles, phenomena and documented regularities.

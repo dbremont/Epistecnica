@@ -187811,6 +187811,11 @@
     "summary": "Add the Derivative shelf and the Derivatives & Hedging activity row.",
     "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
     "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "List the Observation note as the shelf that precedes modelling: what the field observes and how it is represented."
    }
   ]
  },
@@ -188197,6 +188202,11 @@
     "summary": "Link the derivative shelf from the related shelves.",
     "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
     "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the Data section pointing at the Observation note."
    }
   ]
  },
@@ -188654,6 +188664,16 @@
     "summary": "Fold the removed External Observer note in as a section, and record the fold in References.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/observation.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the finance observation note: the record families the field observes, the price-to-return step, why log returns (time additivity, symmetry, continuous compounding, the Ito correction), when to use them and when not (the portfolio Jensen counter-case, rates and spreads), the rest of the representation (total vs price return, split adjustment, indices, nominal vs real, ratios, excess return, sqrt-t scaling, drawdown, currency), the representation as the model's premise, and the failure modes."
    }
   ]
  }

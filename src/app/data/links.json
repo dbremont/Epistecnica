@@ -613,6 +613,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/finance/",
+   "to": "epistemica/observation/",
+   "label": "Observation",
+   "kind": "related"
+  },
+  {
    "from": "technica/communication/",
    "to": "technica/negotenica/toolkit/governance/",
    "label": "Governance Shell",
