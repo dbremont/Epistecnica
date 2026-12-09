@@ -188798,6 +188798,11 @@
     "summary": "Link the practice to the Quantification shelf and to Measurement Theory: the measurement determination cites the shelf that owns quantities, scales and units, and the theory behind every scale, as a neighbour rather than a member.",
     "commit": "48d039d67797f83ba8388902c9f14272321c3a31",
     "before": "00198e8d92317b831cde9c58b97a6520e486c1e9"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the QA on how a discipline establishes knowledge of a phenomenon: the four grounds (ontological, relational, causal, inferential), relational versus inferential kept distinct, the traditions behind them, the levels of knowledge with the asset-liquidity case, and the underdetermination limit; the references gain Bhaskar, Bunge and Pearl."
    }
   ]
  },

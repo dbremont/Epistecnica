@@ -81,6 +81,42 @@ order: 0
 | `dataset/` | The sources: [data sources](/view.html?p=notes/epistemica/observation/dataset/data-sources.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [SEC filings](/view.html?p=notes/epistemica/observation/dataset/sec/readme.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
 | [Data-Based Modeling (DBM)](/view.html?p=notes/epistemica/observation/data-based-modeling-dbm.md) | A stub: the modelling reading of data-driven practice, to be developed or moved to the inference shelf. |
 
+## QA
+
+### How can a scientific discipline establish knowledge about a phenomenon?
+
+> How can a scientific discipline establish knowledge about a phenomenon? Must it investigate the phenomenon through its constitutive nature and intrinsic mechanisms, or can it also establish knowledge indirectly through its observable manifestations, statistical correlations, and structural relationships with other phenomena? What are the distinct epistemological grounds of these approaches, and how can they be systematically classified?
+
+> Both routes are legitimate, and they are not alternatives at the same level: one answers *what the phenomenon is*, the other *how it is known*. A discipline's reach is set by what its instruments can register and what its designs can vary — which is why every indirect route is an inference from the observable to the unobservable, and is only as good as its assumptions.
+
+**Scientific grounding** is the establishment of knowledge about a phenomenon through its constitution, its relations, the mechanisms that produce it, and its observable manifestations. Four grounds are distinguished; the first two differ in *what is investigated*, the last two in *how knowledge is obtained*.
+
+| Ground | Object of investigation | Method | Warrant | What it cannot establish alone |
+| --- | --- | --- | --- | --- |
+| **Ontological grounding** | The constitutive nature: the entities, parts, properties and conditions that make the phenomenon what it is. | Ontological and mechanistic analysis; decomposition; first principles. | The phenomenon is specified by its constitution; its parts and conditions are identified. | Whether that constitution produces the observed behaviour. |
+| **Relational grounding** | The phenomenon's structure of relationships with other phenomena. | Correlational and structural analysis; network analysis; structural equation modelling. | The relations are stable, and the embedding constrains the phenomenon. | Whether a relation is causal, and whether it is a feature of the world or of the sample. |
+| **Causal grounding** | The mechanisms that produce the observed outcome. | Intervention, experiment, causal inference. | The effect survives intervention and the mechanism is named. | The full constitution of the phenomenon; a mechanism may have other realizations. |
+| **Inferential grounding** | An unobservable property inferred through observable manifestations. | Indirect measurement; indicators; abductive inference. | The indicator tracks the construct under stated conditions. | Direct access; the inference is only as valid as the indicator's validity. |
+
+**Relational is not inferential.** Relational grounding investigates *what* is related; inferential grounding describes *how* knowledge is obtained through something other than direct observation. A discipline can measure a construct through an indicator without studying its relations, and study relations without measuring anything indirectly.
+
+**The traditions behind the grounds.** Structural realism (knowledge of the relational structure of reality even where the intrinsic nature of the entities is unknown), systems science (interaction, dependence and system behaviour), econometrics (statistical relations among variables), causal inference (effects rather than correlations), abductive inference (the most plausible explanation from the evidence), indirect measurement (a construct reached through observable indicators), phenomenological analysis (how a phenomenon manifests and is experienced).
+
+**The levels of knowledge.** A worked case — an asset appreciates when global liquidity expands:
+
+| Operation | What it establishes |
+| --- | --- |
+| **Observation** | The asset and liquidity co-move; the correlation is registered. |
+| **Relational inference** | The asset's behaviour is associated with monetary conditions. |
+| **Causal investigation** | Monetary expansion affects it through identifiable transmission channels. |
+| **Ontological interpretation** | An account of the asset's nature as a financial asset within a monetary system. |
+
+These are different levels of knowledge, not interchangeable explanations. The lower levels constrain the higher, and none substitutes for another: a correlation does not name a mechanism, and a mechanism does not by itself fix the constitution.
+
+**The limit.** Every indirect ground is an inference from the observable to the unobservable, and it is underdetermined without assumptions: different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The [modelling note](/view.html?p=notes/epistemica/meta/theory/modelling.md) states the identifiability problem in its general form; the [causality scope](/view.html?p=notes/epistemica/causality/causality.md) states the intervention that licenses the causal ground; [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) states what a valid indicator requires.
+
+> The classification is a proposed organising taxonomy — the four grounds are useful distinctions, not an established universal classification of the sciences. Its value is that it separates *what is investigated* (constitution, relations, mechanisms) from *how knowledge is established* (direct access, indirect inference), a distinction the phrase "understanding a phenomenon" usually conflates.
+
 ## References
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
@@ -91,3 +127,6 @@ order: 0
 - Tukey, J. W. (1977). *Exploratory Data Analysis*. Addison-Wesley.
 - Cleveland, W. S. (1993). *Visualizing Data*. Hobart Press.
 - Hand, D. J. (2008). *Statistics: A Very Short Introduction*. Oxford University Press.
+- Bhaskar, R. (1975). *A Realist Theory of Science*. Leeds Books.
+- Bunge, M. (1979). *Causality and Modern Science* (3rd ed.). Dover.
+- Pearl, J. (2009). *Causality: Models, Reasoning, and Inference* (2nd ed.). Cambridge University Press.
