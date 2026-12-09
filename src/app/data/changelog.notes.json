@@ -109754,7 +109754,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Link the derivative shelf from the trading references."
+    "summary": "Link the derivative shelf from the trading references.",
+    "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
+    "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
    }
   ]
  },
@@ -185835,7 +185837,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Link the derivative shelf from the risk references."
+    "summary": "Link the derivative shelf from the risk references.",
+    "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
+    "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
    }
   ]
  },
@@ -186239,7 +186243,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Add the Derivative shelf and the Derivatives & Hedging activity row."
+    "summary": "Add the Derivative shelf and the Derivatives & Hedging activity row.",
+    "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
+    "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
    }
   ]
  },
@@ -186623,7 +186629,9 @@
    {
     "date": "2026-12-08",
     "kind": "docs",
-    "summary": "Link the derivative shelf from the related shelves."
+    "summary": "Link the derivative shelf from the related shelves.",
+    "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
+    "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
    }
   ]
  },
@@ -187042,7 +187050,8 @@
    {
     "date": "2026-12-08",
     "kind": "feat",
-    "summary": "Create the derivative activity shelf: contract families, pricing, hedging, structuring and clearing, with links to the industry asset notes and the modelling, risk and trading shelves."
+    "summary": "Create the derivative activity shelf: contract families, pricing, hedging, structuring and clearing, with links to the industry asset notes and the modelling, risk and trading shelves.",
+    "commit": "049be39a71748ab7557c0752c46d147a245fd8cc"
    }
   ]
  }
