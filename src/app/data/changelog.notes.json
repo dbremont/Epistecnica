@@ -188802,7 +188802,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Add the QA on how a discipline establishes knowledge of a phenomenon: the four grounds (ontological, relational, causal, inferential), relational versus inferential kept distinct, the traditions behind them, the levels of knowledge with the asset-liquidity case, and the underdetermination limit; the references gain Bhaskar, Bunge and Pearl."
+    "summary": "Add the QA on how a discipline establishes knowledge of a phenomenon: the four grounds (ontological, relational, causal, inferential), relational versus inferential kept distinct, the traditions behind them, the levels of knowledge with the asset-liquidity case, and the underdetermination limit; the references gain Bhaskar, Bunge and Pearl.",
+    "commit": "655cae31e7ae5556187655f22e8e715266a8bedf",
+    "before": "cb079519e8c24c63e131d247bca89bade48dca73"
    }
   ]
  },
