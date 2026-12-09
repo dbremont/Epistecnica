@@ -5,7 +5,7 @@ order: 0
 
 # Phenomenology
 
-> **Phenomenology** is the shelf of the phenomena the finance models are about: the market as an object — its space, actors, mechanisms and cycles — its two instances read here (equity and fixed income), and the price they quote. It states what is, and what has been observed to recur; it does not state the models.
+> **Phenomenology** is the shelf of the phenomena the finance models are about: the market as an object — its space, actors, mechanisms and cycles — its instances read here (equity, fixed income and crypto), and the price they quote. It states what is, and what has been observed to recur; it does not state the models.
 
 > The split is deliberate. [Observation & Data Representation](/view.html?p=notes/technica/finance/observation/readme.md) says what is recorded and how it is represented; this shelf says what the record shows; [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) says which model is fitted to it, and for which problem; [Technique](/view.html?p=notes/technica/finance/technique/readme.md) says how the work is done. A model is only as good as the phenomenon it claims to describe, so the phenomenon — and the regularities already documented about it — are stated before the model, not inside it.
 
@@ -18,6 +18,7 @@ order: 0
 | [Financial Market](/view.html?p=notes/technica/finance/phenomenology/financial-market.md) | The market ontology: the market space, the investment mechanisms, the actors whose positions are observable, the process catalogue, cycles, phenomena, the documented regularities and the observed reality. |
 | [Stock Market](/view.html?p=notes/technica/finance/phenomenology/stock-market.md) | The equity instance: the index, alpha generation, the ontological decomposition into primitives and derived concepts, and the representation. |
 | [Bond Market](/view.html?p=notes/technica/finance/phenomenology/bond-market.md) | The fixed-income instance: the market's state, its dynamics — events, process, phenomena. |
+| [Bitcoin Market](/view.html?p=notes/technica/finance/phenomenology/bitcoin-market.md) | The crypto instance: the ontic decomposition of a 24/7, venue-fragmented, ledger-settled market, the seven phenomena that organise it, and the observation, modelling, relational and philosophical readings. |
 
 ## The Documented Regularities
 

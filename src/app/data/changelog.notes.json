@@ -188884,6 +188884,11 @@
     "summary": "Retarget the Observation links to observation/readme.md.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
     "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "List the Bitcoin Market as the crypto instance of the market phenomenology."
    }
   ]
  },
@@ -188913,6 +188918,16 @@
     "kind": "create",
     "summary": "Create the general technique note: relational observation as reading a construct with no instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the four grounds of scientific knowledge, the traditions, the levels of knowledge, the underdetermination limit, the six-step procedure and the failure modes, with the finance application linked.",
     "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/phenomenology/bitcoin-market.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the Bitcoin Market note: the ontic decomposition per the naturalis grammar (the market as a complex system — parts and substrate, mechanisms, processes with their events, states and phenomena, the tape as event stream and mixture event stream, agents and intentions, properties, constraints, environment, time and space), the QA on autonomy (autonomous in constitution, dependent in operation, a subsystem in dynamics), the seven phenomenon sections — price formation, liquidity, structure, capital flows, leverage and derivatives, expectations, external dependencies — and the observation, modelling, relational-observation and philosophy readings."
    }
   ]
  }
