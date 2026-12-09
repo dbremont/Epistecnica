@@ -87859,7 +87859,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Fill the note: the 1913 settlement and structure (Board, 12 Reserve Banks, FOMC), the mandate and instruments, lender of last resort, supervision, payments and the statistical function, the Public Agency / Statutory Corporation type reading against the corpus taxonomy, the 1913–2023 history, and the independence–accountability tension."
+    "summary": "Fill the note: the 1913 settlement and structure (Board, 12 Reserve Banks, FOMC), the mandate and instruments, lender of last resort, supervision, payments and the statistical function, the Public Agency / Statutory Corporation type reading against the corpus taxonomy, the 1913–2023 history, and the independence–accountability tension.",
+    "commit": "2046b218268a762a248a1798faf4842121f176af",
+    "before": "a978c20cc200407df051d171095d26470420d9c0"
    }
   ]
  },
