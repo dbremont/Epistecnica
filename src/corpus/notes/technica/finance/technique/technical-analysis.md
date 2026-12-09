@@ -1,5 +1,5 @@
 ---
-tags: [note, firm]
+tags: [note, finance, technique, trading]
 ---
 
 # Technical Analysis (TA)
@@ -77,4 +77,6 @@ tags: [note, firm]
 
 ## References
 
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique serves.
 - [Technical Analysis (TA)](https://en.wikipedia.org/wiki/Technical_analysis)

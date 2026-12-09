@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-parameter, technica]
+tags: [note, firm, finance, investment, discounting, technical-parameter, technique, technica]
 qa:
  - Why is the discount factor not a probability?
  - Why does a discount factor fall as time increases?
@@ -26,7 +26,7 @@ Technical Element
 
 It is a parameter, not a `General Technique`: discounting is the procedure, and the factor is the multiplier the procedure applies. It is not a `Technical Principle`: a principle states a rule, while the factor is a quantity computed from the rate and the date. It is derived from two inputs — the discount rate and the time to payment — and it is not itself a rate.
 
-Boundaries: **discount rate** is the input; **growth factor** is the inverse multiplier that carries value forward; **annuity factor** is the sum of discount factors over a stream; **probability** is a measure of likelihood, not a price of time; **spot rate** and **forward rate** are rates, not factors, although they imply factors. See [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) for the operation and [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) for the input.
+Boundaries: **discount rate** is the input; **growth factor** is the inverse multiplier that carries value forward; **annuity factor** is the sum of discount factors over a stream; **probability** is a measure of likelihood, not a price of time; **spot rate** and **forward rate** are rates, not factors, although they imply factors. See [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) for the operation and [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) for the input.
 
 ### Is the type of this `technical element instance` ambiguous?
 
@@ -101,7 +101,7 @@ The convention is part of the factor. A factor computed on the wrong day count o
 
 #### Related parameters
 
-- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the input rate.
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the input rate.
 - **Time to Payment** — the exponent that converts the rate into a factor.
 - **Compounding Period** — the period over which the rate is quoted.
 - **Day-Count Convention** — the rule that turns dates into year fractions.
@@ -213,9 +213,9 @@ The concept under evaluation is **Discount Factor**, defined above as *the multi
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation the factor serves
-- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the rate that produces the factor
-- [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this parameter belongs to
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the operation the factor serves
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the rate that produces the factor
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this parameter belongs to
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — curve-based factors
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the bank-discount convention
 - Brealey, R. A., Myers, S. C., & Allen, F. (2020). *Principles of corporate finance* (13th ed.). McGraw-Hill.

@@ -109204,6 +109204,11 @@
     "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
     "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
     "before": "3cced927833a70927328f042b148565dc235e0b1"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Add the Shared Techniques section, link the strategy rows to the shared notes, and point the models table at Modelling."
    }
   ]
  },
@@ -109722,6 +109727,11 @@
     "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Add the Techniques section linking to the shared technique catalogue."
    }
   ]
  },
@@ -185478,6 +185488,11 @@
     "summary": "Retarget the finance links and boundary after the finance technique move.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
     "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the discounting links to the shared finance-technique catalogue."
    }
   ]
  },
@@ -185784,6 +185799,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add the shared technique catalogue reference."
    }
   ]
  },
@@ -185821,6 +185841,11 @@
     "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258",
     "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Retarget the discounting links to the shared technique catalogue and add the rate and factor notes."
    }
   ]
  },
@@ -186162,6 +186187,11 @@
     "summary": "Retarget the Corporate Finance and Digital Finance links to the corporate/ and digital/ directories.",
     "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0",
     "before": "3cced927833a70927328f042b148565dc235e0b1"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "refactor",
+    "summary": "Add the Technique shelf and retarget the Activities technique links to the shared technique catalogue."
    }
   ]
  },
@@ -186534,6 +186564,11 @@
     "kind": "move",
     "summary": "Move the Quantitative Finance shelf master to finance/modelling.md and keep the modelling/ directory as its notes.",
     "commit": "71447a75b030dd99f627479570d2989cd6124258"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add the shared technique catalogue to the related shelves."
    }
   ]
  },
@@ -186662,6 +186697,11 @@
     "kind": "move",
     "summary": "Move from corporate-finance/ to corporate/; the finance suffix is dropped from the directory name.",
     "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add the shared technique catalogue and the discounting technique references."
    }
   ]
  },
@@ -186794,6 +186834,11 @@
     "kind": "move",
     "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
     "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add the shared technique catalogue reference."
    }
   ]
  },
@@ -186827,6 +186872,76 @@
     "kind": "move",
     "summary": "Move from digital-finance/ to digital/; the finance suffix is dropped from the directory name.",
     "commit": "c8eefe96d7349eddfc290210ec254c37a6ab8ef0"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Create the shared-finance-technique catalogue; move the cross-shelf techniques out of investment and trading and map each technique to the shelves that use it."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/technical-analysis.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from trading/ to the shared technique/ shelf and point the note at the technique catalogue."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/quantitative-trading.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from trading/ to the shared technique/ shelf, retitle Quantitative Investment (QI) to Quantitative Trading (QT), and point the note at the technique catalogue."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/momentum-investing.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from investment/ to the shared technique/ shelf; the momentum strategy is shared with trading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/financial-discounting.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from investment/ to the shared technique/ shelf; discounting is shared with valuation and corporate finance."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/discount-rate.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from investment/ to the shared technique/ shelf; discounting is shared with valuation and corporate finance."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/discount-factor.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "move",
+    "summary": "Move from investment/ to the shared technique/ shelf; discounting is shared with valuation and corporate finance."
    }
   ]
  }

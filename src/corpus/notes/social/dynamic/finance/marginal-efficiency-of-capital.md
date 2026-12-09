@@ -88,8 +88,8 @@ Modern investment theory keeps the core intuition but expresses it differently. 
 ## In the corpus
 
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the flow the MEC governs.
-- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the present-value operation behind the MEC calculation.
-- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) and [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the rate and multiplier the MEC solves for.
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the present-value operation behind the MEC calculation.
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) and [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the rate and multiplier the MEC solves for.
 - [Economic Expectation](/view.html?p=notes/social/synontic/economic-expectation.md) — the expectations that shift the MEC schedule.
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the stock that investment accumulates.
 - [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) — the cost of finance the MEC is compared with.

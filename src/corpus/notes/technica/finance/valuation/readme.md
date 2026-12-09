@@ -11,5 +11,8 @@ tags: [note, finance, firm, valuation]
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique belongs to.
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the allocation decision the valuation feeds.
-- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation valuation is built on.
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the operation valuation is built on.
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the rate the valuation chooses.
+- [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the rate produces.

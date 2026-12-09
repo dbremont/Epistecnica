@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-parameter, technica]
+tags: [note, firm, finance, investment, discounting, technical-parameter, technique, technica]
 qa:
  - Why is the discount rate not a property of the cash flow?
  - When is the weighted average cost of capital the wrong rate for a project?
@@ -26,7 +26,7 @@ Technical Element
 
 It is a parameter, not a `General Technique`: discounting is the procedure, and the rate is one of its inputs. It is not a `Technical Principle`: a principle states a rule, while the rate is a quantity chosen for a valuation. It becomes a `Constitutive Technique` only through the model that uses it — a DCF, a bond pricer, a regulatory cost-of-capital determination — and even there it is the parameter, not the model.
 
-Boundaries: **discount factor** is the derived multiplier; **growth rate** is a different parameter; **IRR** is a rate solved from the cash flows, not chosen; **coupon rate** is a contractual payment rate, not a discount rate; **yield** is a market rate that can serve as a discount rate but is not synonymous with it; **social discount rate** is a normative welfare parameter, not a market opportunity cost. See [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) for the operation these parameters feed.
+Boundaries: **discount factor** is the derived multiplier; **growth rate** is a different parameter; **IRR** is a rate solved from the cash flows, not chosen; **coupon rate** is a contractual payment rate, not a discount rate; **yield** is a market rate that can serve as a discount rate but is not synonymous with it; **social discount rate** is a normative welfare parameter, not a market opportunity cost. See [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) for the operation these parameters feed.
 
 ### Is the type of this `technical element instance` ambiguous?
 
@@ -101,7 +101,7 @@ The weighted average cost of capital combines the after-tax cost of debt and the
 
 #### Related parameters
 
-- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the factor the rate produces for a date.
+- [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the factor the rate produces for a date.
 - [Inflation](/view.html?p=notes/social/coordinator/price/phenomena/inflation.md) — the price-basis change that separates nominal and real rates.
 - **Growth Rate** — the rate at which cash flows grow, not the rate at which they are discounted.
 - **Risk Premium** — the component of the rate that compensates for risk.
@@ -212,9 +212,9 @@ The concept under evaluation is **Discount Rate**, defined above as *the per-per
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the operation the rate feeds
-- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the rate produces
-- [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this parameter belongs to
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the operation the rate feeds
+- [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the rate produces
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this parameter belongs to
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the wider finance reading
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — spot, forward and yield-curve rates
 - Brealey, R. A., Myers, S. C., & Allen, F. (2020). *Principles of corporate finance* (13th ed.). McGraw-Hill.

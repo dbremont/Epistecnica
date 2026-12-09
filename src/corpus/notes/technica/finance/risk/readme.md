@@ -15,5 +15,6 @@ tags: [note, finance, firm, risk]
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique belongs to.
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 - [Insurance](/view.html?p=notes/technica/finance/risk/insurance.md) — the risk-transfer reading.
 - [Financial Risk Modeling](https://en.wikipedia.org/wiki/Financial_risk_modeling)

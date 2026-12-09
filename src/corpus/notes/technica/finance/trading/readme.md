@@ -39,8 +39,17 @@ tags: [note, finance, firm, trading]
 | **By Regulatory Role** | Compliance Trader        | Ensures adherence to trading regulations.                                    | N/A                    |
 |                      | Execution-Only Trader     | No discretion; follows client/firm orders.                                   | N/A                    |
 
+## Techniques
+
+- [Technical Analysis](/view.html?p=notes/technica/finance/technique/technical-analysis.md) — the price-and-volume timing technique.
+- [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the systematic, data-driven strategy workflow.
+- [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following signal shared with investment.
+- [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the factor reading of returns.
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
+
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this execution technique belongs to.
+- [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique catalogue.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the holding decision the trader executes.
 - [Trader](https://es.wikipedia.org/wiki/Trading)

@@ -27,4 +27,5 @@ tags: [note, finance, digital-finance, catalog]
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this family belongs to.
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry the techniques serve.

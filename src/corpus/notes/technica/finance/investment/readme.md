@@ -75,11 +75,11 @@ tags: [note, finance, firm, investment]
 | **Growth Investing** | Targets high-growth companies | Prioritizes revenue growth, often in technology sectors | Capital appreciation, high-risk tolerance |
 | **Income Investing** | Seeks regular income | Emphasizes dividend-paying stocks, bonds, and REITs | Stable income, retirement planning |
 | **Index Investing** | Tracks a market index | Low-cost, passive strategy, broadly diversified | Broad market exposure, cost-efficient |
-| **Quantitative Investing** | Uses data-driven analysis | Algorithm-based, leverages statistical models | High-frequency trading, systematic investing |
-| **[Momentum Investing](/view.html?p=notes/technica/finance/investment/momentum-investing.md)** | Follows market trends | Buys trending assets, assumes continuation of price movement | Short-term returns, often used in volatile markets |
+| **[Quantitative Investing](/view.html?p=notes/technica/finance/technique/quantitative-trading.md)** | Uses data-driven analysis | Algorithm-based, leverages statistical models | High-frequency trading, systematic investing |
+| **[Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md)** | Follows market trends | Buys trending assets, assumes continuation of price movement | Short-term returns, often used in volatile markets |
 | **Contrarian Investing** | Opposes market sentiment | Buys assets during downturns, expects market reversal | Long-term value capture, high risk tolerance |
 | **Fundamental Analysis** | Analyzes company fundamentals | Evaluates financial statements, management quality | Stock selection, long-term investing |
-| **Technical Analysis** | Studies price patterns and indicators | Uses charts and historical price data for trade timing | Short-term trading, market timing |
+| **[Technical Analysis](/view.html?p=notes/technica/finance/technique/technical-analysis.md)** | Studies price patterns and indicators | Uses charts and historical price data for trade timing | Short-term trading, market timing |
 | **Environmental, Social, and Governance (ESG) Investing** | Focuses on sustainable and ethical criteria | Invests in companies with positive ESG metrics | Ethical investing, sustainability-oriented portfolios |
 | **Risk Parity** | Balances risk across asset classes | Allocates based on risk, not capital weight | Diversified portfolio, institutional investors |
 | **[Barbell Strategy](/view.html?p=notes/technica/finance/investment/barbell-strategy.md)** | Puts capital at the safe and speculative extremes, avoiding the middle | Protected core plus a small convex sleeve; gives up the middle's carry | Tail-risk-aware portfolios, personal capital allocation |
@@ -94,6 +94,8 @@ tags: [note, finance, firm, investment]
 | **Lifecycle (Target Date) Funds** | Adjusts allocations based on investor age | Shifts from equities to bonds as retirement nears | Retirement planning, automated reallocation |
 
 ## Models for Investments
+
+> The modelling catalogue lives in [Modelling](/view.html?p=notes/technica/finance/modelling.md). This table is the investor's reading of those models, not a second catalogue.
 
 > Here’s a table summarizing various computational and mathematical models commonly used in investment analysis and portfolio management:
 > 
@@ -175,16 +177,20 @@ This balance creates a portfolio that's designed to perform in any economic envi
 | **Cash**   | You keep it — lowers net cost   |
 | **Equity** | You pay it — part of cost       |
 
-## Techniques
+## Shared Techniques
 
-- [Financial Discounting](/view.html?p=notes/technica/finance/investment/financial-discounting.md) — the general technique that converts future cash flows to present value.
-- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the opportunity-cost parameter the technique uses.
-- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the rate produces for a date.
-- [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — the fixed-amount purchase technique.
+The techniques shared with trading and valuation are catalogued in [Technique](/view.html?p=notes/technica/finance/technique/readme.md):
+
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the general technique that converts future cash flows to present value.
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the opportunity-cost parameter the technique uses.
+- [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the rate produces for a date.
+- [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following strategy shared with trading.
+- [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — the fixed-amount purchase technique owned by this shelf.
 
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this actor-side technique belongs to.
+- [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry and the instruments the investor buys.
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the modelling reading of the same assets.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing reading.

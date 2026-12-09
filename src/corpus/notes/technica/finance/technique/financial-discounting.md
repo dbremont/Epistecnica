@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-technique, technica]
+tags: [note, firm, finance, investment, discounting, technical-technique, technique, technica]
 qa:
  - Why is the discount rate not a property of the cash flow?
  - When is discounting a risky cash flow at the risk-free rate a category error?
@@ -49,7 +49,7 @@ PV   = CF_t / (1 + r)^t
 DF_t = 1 / (1 + r)^t
 ```
 
-The **discount factor** `DF_t` is the present value of one unit of currency at `t`. It is not a probability; it is the market or opportunity-cost price of time, and of risk when the rate is risk-adjusted. See [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md).
+The **discount factor** `DF_t` is the present value of one unit of currency at `t`. It is not a probability; it is the market or opportunity-cost price of time, and of risk when the rate is risk-adjusted. See [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md).
 
 For a stream:
 
@@ -63,7 +63,7 @@ NPV = -C_0 + Σ CF_t / (1 + r)^t
 
 #### The discount rate
 
-The discount rate is the opportunity cost of capital: the return available on an alternative investment of equivalent risk, currency and maturity. It is not a universal constant, and it is not a property of the cash flow alone. The same cash-flow stream has a different present value under a different rate, and the rate is the part of the operation that carries the economic judgment. See [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md).
+The discount rate is the opportunity cost of capital: the return available on an alternative investment of equivalent risk, currency and maturity. It is not a universal constant, and it is not a property of the cash flow alone. The same cash-flow stream has a different present value under a different rate, and the rate is the part of the operation that carries the economic judgment. See [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md).
 
 Three consistencies govern it:
 
@@ -238,10 +238,10 @@ The concept under evaluation is **Financial Discounting**, defined above as *the
 
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) (schema owner)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) (evaluation criteria)
-- [Investment toolkit](/view.html?p=notes/technica/finance/investment/readme.md) — the shelf this technique belongs to
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — a sibling investment technique
-- [Discount Rate](/view.html?p=notes/technica/finance/investment/discount-rate.md) — the parameter the technique uses
-- [Discount Factor](/view.html?p=notes/technica/finance/investment/discount-factor.md) — the multiplier the technique applies
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the parameter the technique uses
+- [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the technique applies
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — discounting at a yield or curve
 - [Money-Market Instrument](/view.html?p=notes/technica/production/industry/finance/asset/money-market-instrument.md) — the bank-discount convention
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the economic reading of investment

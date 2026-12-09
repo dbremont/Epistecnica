@@ -1,5 +1,5 @@
 ---
-tags: [note, firm]
+tags: [note, finance, technique, trading]
 ---
 
 # Quantitative Investment (QI)
@@ -151,6 +151,10 @@ Links quant systems to business strategy and external constraints.
 
 ## References
 
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.
+- [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique serves.
+- [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the allocation activity that uses the same strategies.
+- [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing reading.
 - [Quantitative Analysis (QA)](https://en.wikipedia.org/wiki/Quantitative_analysis_(finance))
 - [Algorithmic Trading](https://en.wikipedia.org/wiki/Algorithmic_trading)
 - https://sungwookle.github.io/research/2105121010/img/AI+for+Trading+Learning+Nanodegree+Program+Syllabus.pdf

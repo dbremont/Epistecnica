@@ -56,6 +56,9 @@ Structure:
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this firm-side technique belongs to.
+- [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
+- [Financial Discounting](/view.html?p=notes/technica/finance/technique/financial-discounting.md) — the discounting the cost of capital feeds.
+- [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the cost-of-capital parameter.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry that supplies the capital.
 - [Fixed-Income Modelling](/view.html?p=notes/technica/finance/modelling/fixed-income-modelling.md) — the modelling stack for the debt assets: cash flows, pricing, curves, dynamics, credit and risk
 
