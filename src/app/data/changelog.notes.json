@@ -188945,6 +188945,11 @@
     "summary": "Replace the reference bullets with the APA literature the note parses the market with: 26 papers on price formation, liquidity, structure, flows, leverage, expectations, scarcity and anchoring, and dependencies, with the corpus links moved below them.",
     "commit": "7492c3744b81f8e9f95bba4a3abc68504706dce0",
     "before": "78dd5c2d7c7c63df5d4ab72e7ce4d8f0f06d297a"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the epistemic decomposition after the ontic one and its QA, weighted toward Epistemic Access: the Bitcoin Market Inquiry as an epistemic practice, its observables, the interfaces that register them (per-venue trade and depth feeds, the ledger node and mempool, derivatives venues, ETF and stablecoin reporting, index providers, social), the encodings and records that carry them, and the representation, framework, agency and evaluation lanes."
    }
   ]
  }
