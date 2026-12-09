@@ -111246,6 +111246,11 @@
     "summary": "Link the derivative shelf from the trading references.",
     "commit": "049be39a71748ab7557c0752c46d147a245fd8cc",
     "before": "2fe84f081c0f9dc0c93fba1719bede7750d4d644"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Decompose the practice as a technical element: the Technical Practice typing and its ambiguity readings, the instance narrative, the canonical 167-row decomposition table (purposes, problems, market model and parameters, constraints, resources, requirements, standards, principles, frameworks, strategies, tasks and the execution algorithm chain to its acts, constitutive techniques, interfaces, agents, institutions, evaluations, feedback, mechanisms, capabilities, dependencies, trade-offs, hazards, risks, failures, evolution, lifecycle), and the conceptuum evaluation; the role taxonomy and technique list stay as supporting sections."
    }
   ]
  },
