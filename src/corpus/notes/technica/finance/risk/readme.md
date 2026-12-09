@@ -16,5 +16,6 @@ tags: [note, finance, firm, risk]
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique belongs to.
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
+- [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — the contracts whose exposure the shelf measures and hedges.
 - [Insurance](/view.html?p=notes/technica/finance/risk/insurance.md) — the risk-transfer reading.
 - [Financial Risk Modeling](https://en.wikipedia.org/wiki/Financial_risk_modeling)

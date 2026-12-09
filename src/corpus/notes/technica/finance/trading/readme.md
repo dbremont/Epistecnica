@@ -52,5 +52,6 @@ tags: [note, finance, firm, trading]
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this execution technique belongs to.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique catalogue.
+- [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — the contracts traded.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the holding decision the trader executes.
 - [Trader](https://es.wikipedia.org/wiki/Trading)

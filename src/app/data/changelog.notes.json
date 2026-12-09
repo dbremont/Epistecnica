@@ -109750,6 +109750,11 @@
     "summary": "Add short selling to the trading technique list.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
     "before": "3f75c263885ca907738193d3034255d57819578b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Link the derivative shelf from the trading references."
    }
   ]
  },
@@ -185826,6 +185831,11 @@
     "summary": "Add the shared technique catalogue reference.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Link the derivative shelf from the risk references."
    }
   ]
  },
@@ -186225,6 +186235,11 @@
     "summary": "Add short selling to the activities technique links.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
     "before": "3f75c263885ca907738193d3034255d57819578b"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Add the Derivative shelf and the Derivatives & Hedging activity row."
    }
   ]
  },
@@ -186604,6 +186619,11 @@
     "summary": "Add the shared technique catalogue to the related shelves.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "summary": "Link the derivative shelf from the related shelves."
    }
   ]
  },
@@ -187013,6 +187033,16 @@
     "kind": "move",
     "summary": "Move from trading/technique/ to the shared technique/ shelf; short selling is used by both trading and investment.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/derivative/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-08",
+    "kind": "feat",
+    "summary": "Create the derivative activity shelf: contract families, pricing, hedging, structuring and clearing, with links to the industry asset notes and the modelling, risk and trading shelves."
    }
   ]
  }

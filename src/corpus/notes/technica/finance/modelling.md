@@ -278,6 +278,7 @@ The primary role of humans should not be to act as financial agents themselves, 
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the technique shelf this note belongs to.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
+- [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — the contracts the models price.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the instruments and mechanisms the note assumes.
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry whose objects the models describe.
 - [Financial Economics](/view.html?p=notes/miscellanea/discipline/economy/financial.md) — the discipline behind the modelling.
