@@ -101912,7 +101912,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Ground the collective in the existence, frequency and temporal recurrence of interactions rather than the positive character of relationships — antagonistic interactions can sustain a collective — and add the QA on whether a collective presupposes some degree of organization."
+    "summary": "Ground the collective in the existence, frequency and temporal recurrence of interactions rather than the positive character of relationships — antagonistic interactions can sustain a collective — and add the QA on whether a collective presupposes some degree of organization.",
+    "commit": "75cbb1457542fe42b611e32e5b86e2e053ccbf20",
+    "before": "175555cef6af5bf7c13b4f3b3881788e142c432f"
    }
   ]
  },
@@ -166856,7 +166858,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Retitle the schemes section to the abstract-to-concrete question, keeping 'which are the different types of money schemes?' as its lead-in."
+    "summary": "Retitle the schemes section to the abstract-to-concrete question, keeping 'which are the different types of money schemes?' as its lead-in.",
+    "commit": "75cbb1457542fe42b611e32e5b86e2e053ccbf20",
+    "before": "175555cef6af5bf7c13b4f3b3881788e142c432f"
    }
   ]
  },
@@ -188745,7 +188749,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Point the catalogue at the fin-research repository as the research toolbox behind the shared techniques."
+    "summary": "Point the catalogue at the fin-research repository as the research toolbox behind the shared techniques.",
+    "commit": "75cbb1457542fe42b611e32e5b86e2e053ccbf20",
+    "before": "175555cef6af5bf7c13b4f3b3881788e142c432f"
    }
   ]
  },
