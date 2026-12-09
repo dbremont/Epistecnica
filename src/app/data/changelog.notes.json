@@ -188809,7 +188809,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "List relational observation in the shelf and point the scientific-grounding QA at it."
+    "summary": "List relational observation in the shelf and point the scientific-grounding QA at it.",
+    "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a",
+    "before": "1ea4d66e2e30c50356bf47299ad651d2a08b37d6"
    }
   ]
  },
@@ -188897,7 +188899,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "Point the finance application at the general relational-observation note."
+    "summary": "Point the finance application at the general relational-observation note.",
+    "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a",
+    "before": "1ea4d66e2e30c50356bf47299ad651d2a08b37d6"
    }
   ]
  },
@@ -188907,7 +188911,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the general technique note: relational observation as reading a construct with no instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the four grounds of scientific knowledge, the traditions, the levels of knowledge, the underdetermination limit, the six-step procedure and the failure modes, with the finance application linked."
+    "summary": "Create the general technique note: relational observation as reading a construct with no instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the four grounds of scientific knowledge, the traditions, the levels of knowledge, the underdetermination limit, the six-step procedure and the failure modes, with the finance application linked.",
+    "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a"
    }
   ]
  }
