@@ -108936,6 +108936,11 @@
     "summary": "Retarget the External Observer link to the observer note's section.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Add the QA on the epistemic underdetermination of social reality: complexity, phenomenological extensiveness, partial access and selective assembly permit multiple incompatible representations, with the determination note as the general form and the observation/inference/element notes as the remedy chain."
    }
   ]
  },

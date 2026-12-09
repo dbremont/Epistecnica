@@ -358,6 +358,23 @@ Classification of Elements of Social Reality:
 | **Lack of Interdisciplinary Insight** | Modeling from a narrow disciplinary lens                                                        | Missing important factors from economics, sociology, psychology, etc. | Integrate cross-disciplinary knowledge                      |
 | **Ignoring Model Purpose**            | Using models without clarifying their scope or intended use                                     | Misapplication of results; loss of trust                              | Define clear objectives and limitations upfront             |
 
+## QA
+
+### Is social reality epistemically underdetermined?
+
+> **The Epistemic Underdetermination of Social Reality:** the complexity and phenomenological extensiveness of social reality, combined with the partiality of epistemic access, permit the construction of multiple, potentially incompatible representations from selectively assembled observations.
+
+> The claim is structural, not sceptical. Four conditions produce it, and none of them is a failure of method:
+
+- **Complexity.** Many interacting elements, several levels of organization and feedback loops, so no representation can hold the whole at once.
+- **Phenomenological extensiveness.** The segment is larger than any observer's reach — in time, in scope and in the number of positions from which it could be seen.
+- **Partiality of epistemic access.** Every instrument, archive and observer registers a slice of it; what is registered depends on where the access was placed.
+- **Selective assembly.** The observer chooses which observables, at which grain and under which frame, and those choices are not forced by the segment.
+
+> The consequence is that each representation can be internally consistent and still incompatible with another, because the two were assembled from different selections. It is the general problem stated in [Determination](/view.html?p=notes/epistemica/meta/theory/determination.md): insufficient access to fix the representation uniquely. Its mirror is over-determination — the representation asserting more than the access carries, which is the more common failure in social modelling.
+
+> The remedy is not a single total representation. It is the discipline of stating the selection — observables, grain, frame, period — and testing rival representations on cases they did not select. The [observation practice](/view.html?p=notes/epistemica/observation/readme.md) supplies the access and its record, [inference](/view.html?p=notes/epistemica/inference/inference.md) builds the representation, and the [social element](/view.html?p=notes/social/meta/social-element.md) states what the segment is.
+
 ## References
 
 * Locus -Instrumentorum/External Observer
