@@ -188635,6 +188635,11 @@
     "kind": "create",
     "summary": "Create the shelf master, Observation & Data Representation: the practice's five determinations, Observation Design and Data Representation as sections, and the observation/derived-measurement rule with the log return as its worked case.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Link the practice to the Quantification shelf and to Measurement Theory: the measurement determination cites the shelf that owns quantities, scales and units, and the theory behind every scale, as a neighbour rather than a member."
    }
   ]
  },

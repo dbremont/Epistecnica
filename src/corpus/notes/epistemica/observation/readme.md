@@ -21,6 +21,8 @@ order: 0
 | **How to transform** | The calculations, derivations and aggregations that turn observations into the quantity the model needs. | This note, below — and the canonical case is the log return. |
 | **How to represent** | The form the data is carried in: table, time series, distribution, indicator, matrix, text. | This note, below — and the forms themselves in the [inference shelf](/view.html?p=notes/epistemica/inference/inference.md) and the [Signal](/view.html?p=notes/epistemica/signal/signal-processing.md) tools beside it. |
 
+> The measurement apparatus these determinations rely on is the whole [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification) — quantities, scales, units and their system — with [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) as the formal warrant behind every scale it licenses.
+
 > Two components organise the practice: **Observation Design** for the first three questions, **Data Representation** for the last two.
 
 | Component | Scope |
@@ -61,7 +63,7 @@ order: 0
 
 > **Inference.** This shelf produces and represents the data; the [inference shelf](/view.html?p=notes/epistemica/inference/inference.md) estimates, models and tests with it. A note that fits a model belongs there; a note that defines a variable, collects it, measures it, derives a quantity or fixes a form belongs here.
 
-> **Quantification.** Units, scales, measurement theory and the system of units are owned by [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md), which this shelf cites rather than repeats.
+> **Quantification.** Units, scales, measurement theory and the system of units are owned by the [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification), whose master is [quantification](/view.html?p=notes/epistemica/quantification/quantification.md); this shelf cites it rather than repeats it.
 
 > **Technica.** The same routine read as a way of producing an effect rather than of learning one is a technica **Technique**, not a second epistemica note. [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) is the clean case: a biotechnical technique there, an epistemic method here.
 

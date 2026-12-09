@@ -199,6 +199,18 @@
    "kind": "related"
   },
   {
+   "from": "epistemica/observation/",
+   "to": "epistemica/quantification/",
+   "label": "Quantification",
+   "kind": "related"
+  },
+  {
+   "from": "epistemica/observation/",
+   "to": "epistemica/quantification/measurement-theory.md",
+   "label": "Measurement Theory",
+   "kind": "related"
+  },
+  {
    "from": "social/collective/polity/instance/chn/",
    "to": "social/actor/scholar-official.md",
    "label": "Scholar-Official",
