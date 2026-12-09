@@ -188805,6 +188805,11 @@
     "summary": "Add the QA on how a discipline establishes knowledge of a phenomenon: the four grounds (ontological, relational, causal, inferential), relational versus inferential kept distinct, the traditions behind them, the levels of knowledge with the asset-liquidity case, and the underdetermination limit; the references gain Bhaskar, Bunge and Pearl.",
     "commit": "655cae31e7ae5556187655f22e8e715266a8bedf",
     "before": "cb079519e8c24c63e131d247bca89bade48dca73"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "List relational observation in the shelf and point the scientific-grounding QA at it."
    }
   ]
  },
@@ -188888,6 +188893,21 @@
     "kind": "create",
     "summary": "Create the relational-observation technique: reading a construct without an instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the finance relation families, the relational versus inferential grounds and the four levels of knowledge, the underdetermination, the six-step procedure and the failure modes, with the boundary against measurement, inference, causality and phenomenology.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Point the finance application at the general relational-observation note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observation/relational-observation.md",
+  "logs": [
+   {
+    "date": "2026-12-09",
+    "kind": "create",
+    "summary": "Create the general technique note: relational observation as reading a construct with no instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the four grounds of scientific knowledge, the traditions, the levels of knowledge, the underdetermination limit, the six-step procedure and the failure modes, with the finance application linked."
    }
   ]
  }

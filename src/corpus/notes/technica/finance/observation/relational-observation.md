@@ -6,7 +6,7 @@ tags: [note, finance, quantitative-finance, observation, relational]
 
 > **Relational observation** establishes a fact about a phenomenon from its relations with other observable phenomena rather than from a direct measurement of the phenomenon itself. What cannot be registered directly is read through what co-moves with it, bounds it, or is structurally connected to it: risk appetite through the VIX and credit spreads, liquidity through repo and cross-currency basis, stress through the correlation structure, private-asset value through comparables and marks.
 
-> It is a technique of the [observation shelf](/view.html?p=notes/technica/finance/observation/readme.md), not a model of the relation. The relation it observes is a *reading*; the model that explains the relation belongs to [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md), the estimation to [Inference](/view.html?p=notes/epistemica/inference/inference.md), and the mechanism to the [causality scope](/view.html?p=notes/epistemica/causality/causality.md).
+> The general account of the technique is [Relational Observation](/view.html?p=notes/epistemica/observation/relational-observation.md). It is a technique of the [observation shelf](/view.html?p=notes/technica/finance/observation/readme.md), not a model of the relation. The relation it observes is a *reading*; the model that explains the relation belongs to [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md), the estimation to [Inference](/view.html?p=notes/epistemica/inference/inference.md), and the mechanism to the [causality scope](/view.html?p=notes/epistemica/causality/causality.md).
 
 ## What It Is
 

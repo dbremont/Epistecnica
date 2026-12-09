@@ -76,6 +76,7 @@ order: 0
 | `technique/` | The concrete techniques of the practice, one note per technique — [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) first. The method *families* they belong to are in the [Experimental Method](/view.html?p=notes/epistemica/observation/experimental-method.md) scope. |
 | [Experimental Method](/view.html?p=notes/epistemica/observation/experimental-method.md) | The catalogue of routines by which a system is made to yield observations, filed by what the routine does to the system — perturbation, stimulation, ablation, recording, imaging, preparation. |
 | [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) | The allocation of conditions: which condition goes to which unit, in what order, how many times. |
+| [Relational Observation](/view.html?p=notes/epistemica/observation/relational-observation.md) | The technique that reads a construct with no instrument of its own through its relations with observable phenomena, the four grounds of scientific knowledge and the assumptions that make the reading valid. |
 | [Organon](/corpus/notes/epistemica/observation/organon.html) | The observation-technology catalogue — techniques, instruments, sensors, standards, records, theories, designs, activities and methods — with the store in `organon.json` behind it. |
 | `experiment/` | The dated cases: the runs the routines recur across, from the double slit to the marshmallow test. |
 | `dataset/` | The sources: [data sources](/view.html?p=notes/epistemica/observation/dataset/data-sources.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [SEC filings](/view.html?p=notes/epistemica/observation/dataset/sec/readme.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
@@ -116,6 +117,8 @@ These are different levels of knowledge, not interchangeable explanations. The l
 **The limit.** Every indirect ground is an inference from the observable to the unobservable, and it is underdetermined without assumptions: different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The [modelling note](/view.html?p=notes/epistemica/meta/theory/modelling.md) states the identifiability problem in its general form; the [causality scope](/view.html?p=notes/epistemica/causality/causality.md) states the intervention that licenses the causal ground; [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) states what a valid indicator requires.
 
 > The classification is a proposed organising taxonomy — the four grounds are useful distinctions, not an established universal classification of the sciences. Its value is that it separates *what is investigated* (constitution, relations, mechanisms) from *how knowledge is established* (direct access, indirect inference), a distinction the phrase "understanding a phenomenon" usually conflates.
+
+> The technique these grounds name is the subject of [Relational Observation](/view.html?p=notes/epistemica/observation/relational-observation.md): the construct-indicator-relation chain, the procedure and the failure modes that keep a relational reading from being a coincidence.
 
 ## References
 
