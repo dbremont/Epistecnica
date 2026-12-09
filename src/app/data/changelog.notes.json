@@ -188888,7 +188888,9 @@
    {
     "date": "2026-12-09",
     "kind": "edit",
-    "summary": "List the Bitcoin Market as the crypto instance of the market phenomenology."
+    "summary": "List the Bitcoin Market as the crypto instance of the market phenomenology.",
+    "commit": "a25e756a8658d911370cb94056d0441ccad228c2",
+    "before": "0d2f245f628cb165a37d87abc0b0f9fd3f79277e"
    }
   ]
  },
@@ -188927,7 +188929,8 @@
    {
     "date": "2026-12-09",
     "kind": "create",
-    "summary": "Create the Bitcoin Market note: the ontic decomposition per the naturalis grammar (the market as a complex system — parts and substrate, mechanisms, processes with their events, states and phenomena, the tape as event stream and mixture event stream, agents and intentions, properties, constraints, environment, time and space), the QA on autonomy (autonomous in constitution, dependent in operation, a subsystem in dynamics), the seven phenomenon sections — price formation, liquidity, structure, capital flows, leverage and derivatives, expectations, external dependencies — and the observation, modelling, relational-observation and philosophy readings."
+    "summary": "Create the Bitcoin Market note: the ontic decomposition per the naturalis grammar (the market as a complex system — parts and substrate, mechanisms, processes with their events, states and phenomena, the tape as event stream and mixture event stream, agents and intentions, properties, constraints, environment, time and space), the QA on autonomy (autonomous in constitution, dependent in operation, a subsystem in dynamics), the seven phenomenon sections — price formation, liquidity, structure, capital flows, leverage and derivatives, expectations, external dependencies — and the observation, modelling, relational-observation and philosophy readings.",
+    "commit": "a25e756a8658d911370cb94056d0441ccad228c2"
    }
   ]
  }
