@@ -101908,6 +101908,11 @@
     "summary": "Retarget the peoples link to the new Peoples branch master.",
     "commit": "37afaf165b0bbaf019dd82079db4011375dba9a3",
     "before": "eb746d4f7ad154014caaaa2a8694762b751e9a78"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Ground the collective in the existence, frequency and temporal recurrence of interactions rather than the positive character of relationships — antagonistic interactions can sustain a collective — and add the QA on whether a collective presupposes some degree of organization."
    }
   ]
  },
@@ -166847,6 +166852,11 @@
     "summary": "Add the Instances column to the money-schemes table with historical examples, complete the truncated Complementary Currency row, add the Token Money scheme (Surrey trade tokens, Jiangsu bamboo tallies, coal scrip, company-store tokens), and add the Thierry (2022) and Burnett (2022) references on token money.",
     "commit": "2d4b7148c0d9be5c58b37f194d7a3369ea004004",
     "before": "81a337bf63b00cf8c7f5b4a8fd5db0b1534128bb"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Retitle the schemes section to the abstract-to-concrete question, keeping 'which are the different types of money schemes?' as its lead-in."
    }
   ]
  },
@@ -188731,6 +188741,11 @@
     "summary": "Add short selling to the shared technique catalogue.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
     "before": "3f75c263885ca907738193d3034255d57819578b"
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "edit",
+    "summary": "Point the catalogue at the fin-research repository as the research toolbox behind the shared techniques."
    }
   ]
  },

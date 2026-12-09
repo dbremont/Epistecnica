@@ -327,6 +327,8 @@ On terms: **Collective** is the genus and instance term. **Organization** names 
 
 > A collective is grounded by whatever makes a plurality of social participants constitute one social entity rather than an arbitrary set. The grounds of collectivity vary according to the kind of collective.
 
+> The notion of a social collective may need to be grounded in the existence, frequency, and temporal recurrence of interactions among individuals, rather than in the presumed positive character of their relationships; even antagonistic interactions, such as those between rival gangs in a Salvadoran barrio, can constitute persistent patterns of social interaction sufficient to sustain a recognizable collective structure.
+
 | Category         | Mechanism                       | Description                                                                                                                                                                |
 | ---------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Relational       | Social Relationships            | Participants are connected through relationships that constitute them as a social unit.                                                                                    |
@@ -347,6 +349,23 @@ On terms: **Collective** is the genus and instance term. **Organization** names 
 | Coercive         | Imposed Association             | Participants are constituted as a collective through externally imposed arrangements, subordination, or control.                                                           |
 | Ascriptive       | External Classification         | Participants are classified as one collective by external observers or institutions, regardless of whether they recognize themselves as such.                              |
 | Aggregative      | Common Membership Criterion     | Participants constitute a defined collection because they satisfy a specified criterion, without necessarily maintaining meaningful social relationships with one another. |
+
+### Does the Concept of a `Collective` Presuppose Some Degree of Organization? Can a Collective Exist Without Organization?
+
+> A collective might emerge from recurrent interactions without organization, but its persistence is a different problem. Interactions are not necessarily cooperative, compatible, or conducive to the continuity of the collective. Individuals can act in ways that undermine shared expectations, disrupt coordination, generate conflicts, or progressively dissolve the relationships that constitute the collective.
+
+> Any collective that is to persist over time necessarily requires some degree of organization. The way its bring to reality; its form; etc; its a different question.
+
+### How to Investigate the Phenomenon of the `State`?
+
+- Collective
+- Collective Action
+- Self Sustain Collective
+- Collective Action Organization
+
+> **Note:** The `State` is arguably not a concept describing a distinct form of collective organization, but rather an abstract classificatory label attributed to collectives based primarily on their scale and organizational complexity. In this sense, it is not necessarily defined by organizational properties intrinsic to the collective itself, but by the degree and configuration of those properties as interpreted through a broader classificatory framework.
+
+> Consider, for example, a theocracy and a democracy: both qualify as States despite exhibiting fundamentally different organizational principles. Conversely, a small city-state comprising, say, 100 individuals might not ordinarily be classified as a State, despite potentially exhibiting many of the same organizational characteristics. This suggests that the classification depends not exclusively on the intrinsic organizational properties of a collective, but also on external criteria concerning its scale and historical or institutional significance.
 
 ## References
 

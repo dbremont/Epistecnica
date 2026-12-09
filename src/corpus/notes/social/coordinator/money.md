@@ -102,9 +102,11 @@ A Principle account:
 
 > This puts a limit - on the claims that can be made on the other economy.
 
-### Which are the different types of money schemes?
+### How the 'abstract technical' element of money can be bring to reality?
 
 > How are the elements that constitute and enable claims over economic value instantiated, grounded, and operationalized in reality?
+
+> Which are the different types of money schemes?
 
 | Money Scheme | Instances | Representation of Claims | Grounding (Creation Principle) | Issuance Mechanism | Validation | Settlement Mechanism |
 |---|---|---|---|---|---|---|

@@ -31,3 +31,4 @@ tags: [note, finance, technique, catalog]
 - [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) — the valuation activity.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing activity.
 - [Modelling](/view.html?p=notes/technica/finance/modelling.md) — the modelling shelf.
+- [Finance Research](https://github.com/dbremont/fin-research) — the research toolbox behind these techniques: notebooks, backtests and signal studies.
