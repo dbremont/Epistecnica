@@ -189039,5 +189039,35 @@
     "commit": "60f9c73ee0aad1f3d4dd461d3fe659540a87ebe5"
    }
   ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/asset/bill-of-exchange.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "create",
+    "summary": "Create the Bill of Exchange note: the written order to pay (drawer, drawee, payee, acceptance, sight and usance bills), the negotiable chain (endorsement, discounting, aval, protest), the instrument family against the cheque, promissory note, banker's acceptance and treasury bill, its use in documentary collection and under a letter of credit, and the two codifications (Bills of Exchange Act 1882, Geneva Uniform Law 1930–31, UCC Article 3) with its decline."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "edit",
+    "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/asset/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "edit",
+    "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row."
+   }
+  ]
  }
 ]
