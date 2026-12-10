@@ -189081,7 +189081,8 @@
    {
     "date": "2026-12-10",
     "kind": "create",
-    "summary": "Create the essay on the critiques of the Critique of Pure Reason: the core tension between legislating the conditions of appearance and claiming the structure of reality, the eight objections read as one fault line — Jacobi's affection problem, Hegel's instrument metaphor, Maimon's application gap, Schopenhauer's economy of the categories, Nietzsche's genealogy of the a priori, Heidegger's temporality of the subject and Strawson's limits of transcendental argument — the five structural vulnerabilities, the comparative table, and the three forms of the determination question."
+    "summary": "Create the essay on the critiques of the Critique of Pure Reason: the core tension between legislating the conditions of appearance and claiming the structure of reality, the eight objections read as one fault line — Jacobi's affection problem, Hegel's instrument metaphor, Maimon's application gap, Schopenhauer's economy of the categories, Nietzsche's genealogy of the a priori, Heidegger's temporality of the subject and Strawson's limits of transcendental argument — the five structural vulnerabilities, the comparative table, and the three forms of the determination question.",
+    "commit": "9d8d7d3d6ebf28a9d4d9fe9140c9a6fa0cf9837b"
    }
   ]
  }
