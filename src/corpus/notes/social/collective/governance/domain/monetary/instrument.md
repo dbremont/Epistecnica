@@ -4,7 +4,7 @@ tags: [note, social, governance, domain, monetary, instrument, catalog]
 
 # Monetary Instruments
 
-> The instrument index of the [Monetary System](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md) domain: the means through which a course of action defines, issues, stabilises and coordinates the use of the unit of account.
+> The instrument index of the [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) domain: the means through which a course of action defines, issues, stabilises and coordinates the use of the unit of account.
 
 ## Instrument notes
 
@@ -13,7 +13,7 @@ tags: [note, social, governance, domain, monetary, instrument, catalog]
 ## Instrument families
 
 - **The monetary authority** — issuer, policy-rate setter, payment supervisor and lender of last resort; cross-filed under [Finance Instruments](/view.html?p=notes/social/collective/governance/domain/finance/instrument.md).
-- **The policy rate and reserve regime** — carried as rules inside the [Monetary System](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md) note, not as a separate instrument note.
+- **The policy rate and reserve regime** — carried as rules inside the [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) note, not as a separate instrument note.
 - **Payments and settlement** — the infrastructure layer; it has no dedicated instrument note.
 
 ## The gap
@@ -22,11 +22,11 @@ tags: [note, social, governance, domain, monetary, instrument, catalog]
 
 ## Not instruments
 
-- [Monetary System](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md) — the domain target: the rule-governed subsystem itself.
+- [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) — the domain target: the rule-governed subsystem itself.
 
 ## References
 
-- [Monetary System](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md)
+- [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md)
 - [Monetary Authority](/view.html?p=notes/social/collective/governance/domain/finance/monetary-authority.md)
 - [Instrument](/view.html?p=notes/social/collective/governance/domain/instrument.md) — the master index
 - [Instrument Representation](/corpus/notes/social/representation/collective-action-instruments.html)

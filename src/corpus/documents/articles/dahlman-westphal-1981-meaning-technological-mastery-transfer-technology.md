@@ -36,7 +36,7 @@ The argument sits behind the later literature on technological capability and la
 
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md) — the transfer side, and why it is not the same as mastery
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the production-capability side, including technology-transfer programmes
-- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md) — the market through which technology is exchanged
+- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) — the market through which technology is exchanged
 - [South Korea](/view.html?p=notes/social/collective/polity/instance/kor/south-korea.md) — the case behind Westphal's work
 - [Choi & Levchenko (2021)](/view.html?p=documents/papers/choi-levchenko-2021-long-term-effects-industrial-policy.md) — the long-run evaluation of Korea's HCI Drive
 - [Korea: export-led industrialisation](/corpus/notes/social/representation/economic-epistemic-element-set.html?idea=koreaexport) — the atlas entry

@@ -70,7 +70,7 @@ Policy instruments include:
 - [Battery Technology Domain](/view.html?p=notes/technica/general/battery-technical-domain.md)
 - [Stationary Energy Storage](/view.html?p=notes/technica/production/industry/energy/stationary-energy-storage.md)
 - [Lithium](/view.html?p=notes/nature/matter/chemical/lithium.md)
-- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)
+- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md)
 
 ## References
 

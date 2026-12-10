@@ -20,6 +20,7 @@ tags: [note, domain]
 - **Compressed Sequence Representations**: In some cases, especially when dealing with repetitive or large datasets, compressed sequence representations can save memory and improve processing efficiency.
 - **Distributed Queues**: Distributed queues allow multiple distributed nodes to exchange messages or tasks efficiently, enabling load balancing and task distribution in real-time scenarios.
 - **Vector**: A "Vector" data structure is a resizable array-like container that can dynamically store elements, allowing for efficient random access, insertion, and deletion of elements at its end.
+- **De Bruijn Graph**: A graph representation of the overlap structure of a sequence set — k-mers as arcs over (k − 1)-mer vertices, so a path spells a sequence; the standard structure for short-read assembly. See [De Bruijn Graph](/view.html?p=notes/epistemica/mathematical/discrete/de-bruijn-graph.md).
 - Infinite Sequence
 
 ## Reference

@@ -84,4 +84,4 @@ Those conditions are part of the industry's cost and schedule, not an external a
 * [Nuclear Technical Domain](/view.html?p=notes/technica/general/nuclear-technical-domain.md) — the civil technical field this industry operates.
 * [An Essay on Industry — Nuclear Technology Emergence](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-industry-nuclear-technology-emergence.md) — country paths through transfer, indigenization and dependency.
 * [Energy Technology](/view.html?p=notes/technica/general/energy-technology.md) — the cross-carrier energy domain.
-* [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md) — licensing, know-how and the limits of nuclear technology transfer.
+* [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) — licensing, know-how and the limits of nuclear technology transfer.

@@ -261,7 +261,7 @@ The ownership structure is therefore **dispersed but anchored**:
 ## Related Notes
 
 - [Firm](/view.html?p=notes/social/actor/firm.md)
-- [Stock Market](/view.html?p=notes/social/coordinator/market/stock-market.md)
+- [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md)
 - [Exchange](/view.html?p=notes/social/dynamic/trade/exchange.md)
 - [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md)
 

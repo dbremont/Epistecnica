@@ -5,6 +5,8 @@ tags: [note, finance, quantitative-finance]
 # Stock Market
 
 > In this note, we analyze one of the most fascinating and enigmatic domains of reality: **the stock market**.
+
+> This is the finance reading of the market. The social-element reading of the same market is the [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) instance, and the claim it trades is the [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md).
 > 
 
 > NOTE:  Evaluate in a critical way every concept - used by the Finance World. - See Concept.
@@ -521,6 +523,57 @@ Environmental Field ────┘              │
 
 - Which are the differential equations used to model stock prices?
 
+## Exchanges
+
+> Where the market clears: the venues that list, match and price equity claims. The instrument they trade is the [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md); the social-element reading of the same market is the [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) instance.
+
+| Stock Exchange | Country / Region | Currency | Major Index / Board | Notable features |
+| --- | --- | --- | --- | --- |
+| **New York Stock Exchange (NYSE)** | United States | USD | DJIA, S&P 500 | Largest by market cap |
+| **NASDAQ** | United States | USD | NASDAQ Composite, NASDAQ-100 | Tech-centric |
+| **NYSE American (AMEX)** | United States | USD | Small and mid-cap equities | Formerly AMEX |
+| **OTC Markets (OTCQX, etc.)** | United States | USD | — | Unlisted equities, foreign firms |
+| **CBOE (Chicago Board Options Exchange)** | United States | USD | VIX, options | Largest options market |
+| **IEX Exchange** | United States | USD | — | Fairness and transparency focused |
+| **Toronto Stock Exchange (TSX)** | Canada | CAD | S&P/TSX Composite | Resource-focused |
+| **Mexican Stock Exchange (BMV)** | Mexico | MXN | IPC | Largest in Latin America after B3 |
+| **BM&F Bovespa (B3)** | Brazil | BRL | Ibovespa | Leading South American exchange |
+| **Buenos Aires Stock Exchange (BCBA)** | Argentina | ARS | MERVAL | Inflation-sensitive |
+| **Santiago Stock Exchange** | Chile | CLP | IPSA | Resource and finance |
+| **Australian Securities Exchange (ASX)** | Australia | AUD | ASX 200 | Mining and banking |
+| **Chi-X Australia** | Australia | AUD | — | Alternative exchange to ASX |
+| **New Zealand Stock Exchange (NZX)** | New Zealand | NZD | NZX 50 | Agriculture and renewable energy |
+| **Tokyo Stock Exchange (TSE)** | Japan | JPY | Nikkei 225 | Industrial and consumer firms |
+| **Osaka Exchange** | Japan | JPY | Derivatives-focused | Part of JPX Group |
+| **Shanghai Stock Exchange (SSE)** | China (Mainland) | CNY | SSE Composite | Blue-chip firms |
+| **Shanghai STAR Market** | China (Mainland) | CNY | STAR 50 | Science and technology board of the SSE |
+| **Shenzhen Stock Exchange (SZSE)** | China (Mainland) | CNY | ChiNext | Growth and tech-oriented |
+| **Beijing Stock Exchange (BSE)** | China (Mainland) | CNY | — | SME-focused |
+| **NEEQ (New Third Board)** | China (Mainland) | CNY | — | OTC for small firms |
+| **Hong Kong Stock Exchange (HKEX)** | Hong Kong SAR, China | HKD | Hang Seng | International listings |
+| **Taiwan Stock Exchange (TWSE)** | Taiwan | TWD | TAIEX | Semiconductor leader |
+| **Korea Exchange (KRX)** | South Korea | KRW | KOSPI | Global electronics |
+| **Indonesia Stock Exchange (IDX)** | Indonesia | IDR | IDX Composite | Emerging market potential |
+| **Stock Exchange of Thailand (SET)** | Thailand | THB | SET Index | Regional logistics and tourism |
+| **Philippine Stock Exchange (PSE)** | Philippines | PHP | PSEi | Growing middle-class market |
+| **Vietnam Stock Exchange (VNX)** | Vietnam | VND | VN-Index | Fast-growing frontier market |
+| **Singapore Exchange (SGX)** | Singapore | SGD | STI | Regional financial hub |
+| **Malaysia Stock Exchange (Bursa Malaysia)** | Malaysia | MYR | KLCI | Mixed economy exposure |
+| **London Stock Exchange (LSE)** | United Kingdom | GBP | FTSE 100 | Global companies listed |
+| **Euronext** | Eurozone (Paris, Amsterdam…) | EUR | Euronext 100 | Pan-European |
+| **Deutsche Börse (Frankfurt)** | Germany | EUR | DAX | Industrial leaders |
+| **Swiss Exchange (SIX)** | Switzerland | CHF | SMI | Global pharma and finance |
+| **Warsaw Stock Exchange (WSE)** | Poland | PLN | WIG20 | Largest in Eastern Europe |
+| **Moscow Exchange (MOEX)** | Russia | RUB | MOEX Index | Energy and finance focus |
+| **Tel Aviv Stock Exchange (TASE)** | Israel | ILS | TA-125 | Strong tech and defense sector |
+| **Saudi Stock Exchange (Tadawul)** | Saudi Arabia | SAR | TASI | Largest in MENA |
+| **Dubai Financial Market (DFM)** | UAE | AED | DFM Index | Real estate and logistics |
+| **Qatar Stock Exchange (QSE)** | Qatar | QAR | QE Index | Energy-centric |
+| **Johannesburg Stock Exchange (JSE)** | South Africa | ZAR | FTSE/JSE Top 40 | Largest in Africa |
+| **Nairobi Securities Exchange (NSE)** | Kenya | KES | NSE 20 | Key East African market |
+| **Nigeria Exchange Group (NGX)** | Nigeria | NGN | NGX All-Share Index | Largest in West Africa |
+| **Egyptian Exchange (EGX)** | Egypt | EGP | EGX 30 | Key North African market |
+
 ## QA
 
 ### Are Market Regimes - like new `Levels of Organization (Reality)`?
@@ -565,6 +618,8 @@ Event Stream Dynamical  Mixture: …
 
 ## References
 
+- [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md) — the equity claim the market trades.
+- [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) — the social-element reading of the same market.
 - https://en.wikipedia.org/wiki/Market_trend
 - https://en.wikipedia.org/wiki/Stock_market
 - https://en.wikipedia.org/wiki/Financial_market

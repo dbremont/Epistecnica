@@ -93,6 +93,7 @@ The **venture capital (VC) industry ecosystem** is a dynamic and interconnected 
 
 - A startup goes public to raise capital.
 - Offers significant returns to VC investors.
+- The mechanism — pricing, underpricing, lock-ups, costs — is covered in [IPO](/view.html?p=notes/technica/finance/corporate/ipo.md).
 
 ### b. **Mergers and Acquisitions (M&A)**
 

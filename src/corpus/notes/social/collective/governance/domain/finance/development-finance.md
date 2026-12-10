@@ -12,7 +12,7 @@ tags: [note, social]
 
 **Mechanism.** Direct lending, wholesale funds, and policy-based finance.
 
-**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Suboptimal Firm Size](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-firm-minimum-viable-size.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md)
+**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Suboptimal Firm Size](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-firm-minimum-viable-size.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/coordinator/money/monetary-system.md)
 
 **Atlas.** [Development Financial Institution · #25](/corpus/notes/social/representation/collective-action-instruments.html#instrument/25)
 

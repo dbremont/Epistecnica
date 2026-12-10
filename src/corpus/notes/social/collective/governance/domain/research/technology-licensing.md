@@ -119,7 +119,7 @@ TRIPS Article 31 allows a state to authorise use of a patented medicine without 
 - [Technology Transfer Requirement](/view.html?p=notes/social/collective/governance/domain/research/technology-transfer-requirement.md) — the condition that turns a licence into a transfer obligation
 - [Technology Indigenization](/view.html?p=notes/social/collective/governance/domain/research/technology-indigenization.md) — what comes after the licence
 - [IP Licensing Reform](/view.html?p=notes/social/collective/governance/domain/legal/ip-licensing-reform.md) — the compulsory and flexibility side
-- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md) — where licences are bought and sold
+- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) — where licences are bought and sold
 - [An Essay on the Patent System](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-patent-system.md) — what a patent is and is not
 - [Semiconductor Fabrication](/view.html?p=notes/technica/production/industry/electronics/semiconductor-fabrication.md) — the process the licence does not carry
 - [Samsung Group](/view.html?p=notes/social/actor/private/firm/samsung-group.md) · [Micron Technology](/view.html?p=notes/social/actor/private/firm/micron-technology.md) — the firms in the YMTC case

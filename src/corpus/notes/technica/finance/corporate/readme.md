@@ -39,7 +39,7 @@ Structure:
 | **Instrument**                    | **Type**          | **Description**                                                                     | **Typical Use Cases**                                |
 | --------------------------------- | ----------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------- |
 | **Retained Earnings**             | Internal Equity   | Profits reinvested into the firm instead of paid out as dividends.                  | Organic growth, low external dependence.             |
-| **Common Equity (Shares)**        | External Equity   | Ownership stakes sold to investors (e.g., IPO, secondary offering).                 | Long-term capital, expansion, R\&D.                  |
+| **Common Equity (Shares)**        | External Equity   | Ownership stakes sold to investors (e.g., [IPO](/view.html?p=notes/technica/finance/corporate/ipo.md), secondary offering).                 | Long-term capital, expansion, R\&D.                  |
 | **Preferred Equity**              | Hybrid            | Shares with fixed dividends, priority over common stock.                            | Bridge between debt and equity, less dilution.       |
 | **Bank Loans**                    | Debt              | Loans from commercial banks, often with collateral.                                 | Working capital, short- to medium-term needs.        |
 | **Bonds (Corporate Debt)**        | Debt              | Tradable debt instruments issued to investors.                                      | Large, long-term investments (e.g., infrastructure). |

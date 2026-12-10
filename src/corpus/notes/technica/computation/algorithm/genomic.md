@@ -12,6 +12,7 @@ tags: [note, problem]
 > 
 
 - Given a set of short DNA sequences (reads), assemble them into a complete genome.
+- Assemble short reads by walking a [de Bruijn graph](/view.html?p=notes/epistemica/mathematical/discrete/de-bruijn-graph.md) of the observed k-mers.
 - Identify single nucleotide polymorphisms (SNPs) in a given genome sequence.
 - Annotate a bacterial genome using online tools.
 - Analyze the functional roles of genes in a specific pathway.
@@ -22,6 +23,7 @@ tags: [note, problem]
 
 ## References
 
+- [De Bruijn Graph](/view.html?p=notes/epistemica/mathematical/discrete/de-bruijn-graph.md) — the k-mer graph the assembly problem is stated on.
 - https://en.wikipedia.org/wiki/Molecular_biology
 - https://en.wikipedia.org/wiki/Genomics
 - https://en.wikipedia.org/wiki/Genetics

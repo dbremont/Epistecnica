@@ -47,7 +47,7 @@ The risk argument has to be read with the same care. Concentration at the asset-
 - [DOI 10.1017/bap.2017.6](https://doi.org/10.1017/bap.2017.6)
 - [BlackRock](/view.html?p=notes/social/actor/private/firm/blackrock.md) — the largest of the Big Three
 - [The Vanguard Group](/view.html?p=notes/social/actor/private/firm/the-vanguard-group-inc.md) — the index-fund pioneer and second of the Big Three
-- [Stock Market](/view.html?p=notes/social/coordinator/market/stock-market.md) — the equity coordinator the ownership positions sit in
+- [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) — the equity coordinator the ownership positions sit in
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the ownership claim as capital
 - Davis, G. F. (2008). A new finance capitalism? Mutual funds and ownership re-concentration in the United States. *European Management Review, 5*(1), 11–21.
 - Berle, A. A., & Means, G. C. (1932). *The Modern Corporation and Private Property*. Macmillan.

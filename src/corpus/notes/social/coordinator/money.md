@@ -1,30 +1,18 @@
 ---
 tags: [note, social, social-element, money, synontic, coordinator]
+qa:
+ - What is the relation of a currency to assets?
 ---
 
 # Money
 
-> Universal Subroggate that can take the “form” of any good / service between agents in an economy, allowing a seamless flow of goods and services in an economy.
+> **Money** is a socially instituted, transferable claim on the productive output of an economy — a claim that is general rather than tied to a specific good, recognized by the participants, and accepted in settlement. It is not a thing but a relation: a tagged, recordable claim maintained by a monetary system of issuance, accounting, norms and institutions, and it coordinates production, exchange and claims across time.
 
-> Money is a medium of exchange that is widely accepted in transactions for goods and services, as well as for payment of debts. It is a standardized unit of value that is used to measure and compare the worth of different goods and services.
+> Readable as an `abstract techne` — the scheme for representing, quantifying, storing and transferring socially recognized claims. A **money scheme** is that technique instantiated in a particular system of units, forms, institutions and rules: commodity, metallic, representative, fiat, bank deposit, central-bank reserve, cryptocurrency, stablecoin, mutual credit and their variants (see *Money schemes* below).
 
-> Money can take many forms, such as coins, banknotes, electronic transfers, and digital currencies.
+> Its forms are many — coins, banknotes, account entries, digital tokens — and the form changes how money is stored, transferred, verified and perceived without changing the underlying monetary function.
 
-> Money is a **relational dynamic system** of tagged value units mediated by interacting agents, operating under regulatory constraints, maintained through stateful accounting, and embedded in a broader environment of norms, platforms, and institutions.
-
-> **Money** is a socially instituted, transferable, and universally, non ligaly binding accepted abstract claim—non-specific - on the output state of an economy (product and services) or on the futures ones.
-
-> **Money** is fundamentally an **intertemporal coordinating medium** that links production, exchange, and claims across time, enabling the **continuous reproduction of an economy (products)**.
-
-> **Money** is a `abstract techne` for representing, quantifying, storing, and transferring socially recognized claims over resources, goods, services, productive capacities, and the future economic activity of others.
-
-> The instantiation of a money scheme is the concrete grounding and realization of its abstract monetary principles through a particular system of units, representations, instruments, material substrates, institutions, social conventions, and operational rules that make monetary claims recognizable, enforceable, and exchangeable within a given economic order.
-
-QA:
-
-- What the relation of a currency and assets?
-
-Functions:
+## Functions
 
 - **Medium of exchange**: Money is used as a medium of exchange to facilitate transactions between buyers and sellers. It allows people to buy goods and services without having to trade one good for another, which makes trade more efficient and enables specialization in production.
 - **Unit of account**: Money serves as a standard unit of measurement for the value of goods and services. This allows people to compare the value of different goods and services and make informed economic decisions.

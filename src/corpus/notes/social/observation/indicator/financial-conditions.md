@@ -84,7 +84,7 @@ The indices differ in weights, components and country coverage. A single number 
 - [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) — the price of money.
 - [Money](/view.html?p=notes/social/coordinator/money.md) — the medium and the credit system.
 - [Capital](/view.html?p=notes/social/coordinator/capital.md) — the stock that finance allocates.
-- [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) — the equity market component.
+- [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) — the equity market component.
 - [Central Bank](/view.html?p=notes/social/normative/institution/central-bank.md) — the policy institution.
 - [Business Confidence](/view.html?p=notes/social/observation/indicator/business-confidence.md) — the expectations channel.
 - [Purchasing Managers' Index](/view.html?p=notes/social/observation/indicator/purchasing-managers-index.md) — the activity signal.

@@ -87,5 +87,5 @@ The TSX is best read as a **resource exchange with a bank anchor and a junior pi
 - [Ontario Securities Commission](https://www.osc.ca/en) · [CIRO](https://www.ciro.ca/).
 - [The MiG Report — January 2024](https://www.tsx.com/resource/en/3143) — TSX/TSXV listing and market-cap statistics.
 - [Financial Post — Timeline: 160 years of the Toronto Stock Exchange](https://financialpost.com/investing/timeline-160-years-of-the-toronto-stock-exchange/).
-- [Stock Market](/view.html?p=notes/technica/production/industry/finance/capital/stock.md) — the instrument and market reading.
+- [Stock Market](/view.html?p=notes/technica/finance/phenomenology/stock-market.md) — the finance reading, with the global exchange table.
 - [Canada](/view.html?p=notes/social/collective/polity/instance/can/canada.md) — the country context, including the financial-services sector.

@@ -3,7 +3,7 @@ tags: [note, social, problematization, problem, policy, intention, framing]
 order: 1
 ---
 
-# Problematization
+# Collective Problematization
 
 > **Problematization** is the art of turning conditions into a problem worth acting on: deciding what the problem is, whose it is, at which boundary, and against which norm. It is not the discovery of a fact but the construction of a question — and it is where most policy fails before any instrument is chosen.
 

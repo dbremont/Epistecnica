@@ -1,7 +1,7 @@
 ---
 tags: [note, social, market, market-instance]
 qa:
- - Is "the stock market" one instance or a family of exchanges? The shelf files both a Stock Market and a Stock Market System, and the answer decides whether an instance is a product relation or a venue.
+ - Is "the stock market" one instance or a family of exchanges? The shelf files it as one note; whether that is a product relation or a venue is still the open question.
  - Two exchanges trading the same product — one market with two venues, or two markets? The product fixes the market here, but clearing, regulation and arbitrage keep the venues apart.
 ---
 
@@ -32,19 +32,18 @@ The product fixes the identity; the venue only locates it. The wheat market is o
 
 ### How does the instance level decompose?
 
-By **product family**, the way the shelf files it. The root holds the forms and the cross-family markets; each subfolder holds one family.
+By **product family**, the way the shelf files it. The `market/` root holds the market type notes and the auction mechanism; the `instance/` root holds the cross-family instances; each subfolder holds one family.
 
 | Instance | Product traded | Filed under |
 | --- | --- | --- |
 | [Auction](/view.html?p=notes/social/coordinator/market/auction.md) | any good or contract, allocated by competitive bidding (a mechanism, not a product) | `market/` |
-| [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md) | technology licences, know-how, technical services, capital goods, investment and joint ventures | `market/` |
-| [Stock Market](/view.html?p=notes/social/coordinator/market/stock-market.md) | equity securities: issuance and exchange | `market/` |
+| [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) | technology licences, know-how, technical services, capital goods, investment and joint ventures | `market/instance/` |
 | [Commodity Trading System](/view.html?p=notes/social/coordinator/market/instance/commodity/commodity-trading-system.md) | commodities — energy, metals, agricultural — on exchanges | `market/instance/commodity/` |
 | [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) | financial assets and claims | `market/instance/finantial/` |
 | [Consumer Credit Market](/view.html?p=notes/social/coordinator/market/instance/finantial/consumer.md) | consumer loans and revolving credit | `market/instance/finantial/` |
 | [International Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/international.md) | cross-border borrowing, lending and currency mismatch | `market/instance/finantial/` |
 | [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) | short-term liquidity instruments | `market/instance/finantial/` |
-| [Stock Market System](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) | equities, read as a family of exchanges | `market/instance/finantial/` |
+| [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) | equity securities: issuance and exchange, read as a family of exchanges | `market/instance/finantial/` |
 | [Forex](/view.html?p=notes/social/coordinator/market/instance/forex/forex.md) | currencies | `market/instance/forex/` |
 | [Housing Market](/view.html?p=notes/social/coordinator/market/instance/housing/housing.md) | housing | `market/instance/housing/` |
 | [Labor Market](/view.html?p=notes/social/coordinator/market/instance/labor/labor-market.md) | labor | `market/instance/labor/` |
@@ -83,7 +82,7 @@ The corpus describes the markets above and leaves the rest for later. The missin
 - **Platform and matching markets** — two-sided platforms, ride-hailing, matching markets for schools, organs and residency.
 - **Second-hand and wholesale** — flea, vintage, wholesale, farmers' markets.
 
-Two shelf issues are recorded rather than fixed here: the equity market is filed twice ([Stock Market](/view.html?p=notes/social/coordinator/market/stock-market.md) at the root, [Stock Market System](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) in `finantial/`), a consolidation candidate; and the two H1 typos in `international.md` ("Internatioal") and `real-state-market.md` ("Real State") belong to those notes.
+One shelf issue is recorded rather than fixed here: the two H1 typos in `international.md` ("Internatioal") and `real-state-market.md` ("Real State") belong to those notes.
 
 ## References
 

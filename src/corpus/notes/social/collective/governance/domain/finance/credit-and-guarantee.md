@@ -12,7 +12,7 @@ tags: [note, social]
 
 **Mechanism.** Wholesale funds from a development financial institution to retail banks for on-lending to priority sectors.
 
-**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md)
+**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/coordinator/money/monetary-system.md)
 
 **Atlas.** [Two-Step Loan · #4](/corpus/notes/social/representation/collective-action-instruments.html#instrument/4)
 
@@ -142,7 +142,7 @@ tags: [note, social]
 
 **Mechanism.** Risk-sharing between government and banks, often combined with enterprise evaluation.
 
-**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/collective/governance/domain/monetary/monetary-system.md)
+**Problems addressed.** [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Industrial Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Financial Domain](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [Monetary Domain](/view.html?p=notes/social/coordinator/money/monetary-system.md)
 
 **Atlas.** [Credit Guarantee System · #3](/corpus/notes/social/representation/collective-action-instruments.html#instrument/3)
 

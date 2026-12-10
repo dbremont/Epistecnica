@@ -36619,6 +36619,11 @@
     "kind": "content",
     "summary": "Add the Fichtner-Heemskerk-Garcia-Bernardo paper on passive index funds, the Big Three and the re-concentration of corporate ownership, with the ownership and proxy-voting findings, the hidden-power channels and the new-risk argument.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to its merged instance note."
    }
   ]
  },
@@ -41928,6 +41933,11 @@
     "kind": "create",
     "summary": "Add the Dahlman and Westphal (1981) article on technological mastery: transfer as a substitute for local mastery, the distinction between access and capability, and the Korean learning case.",
     "commit": "d9e069695d4a1199833d943ceda0364aa121ada2"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },

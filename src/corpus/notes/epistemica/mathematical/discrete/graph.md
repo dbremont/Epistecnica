@@ -171,11 +171,13 @@ QA:
 | **Hypergraph** | Edges can connect more than two nodes. | Database Relationships, Set Systems |
 | **Multigraph** | Can have multiple edges between the same pair of nodes. | Transport Networks (multiple roads between cities) |
 | **Expander Graph** | Highly connected but sparse, used for efficient communication. | Error Correction, Network Design |
+| **[De Bruijn Graph](/view.html?p=notes/epistemica/mathematical/discrete/de-bruijn-graph.md)** | Directed graph whose vertices are length-n sequences over an alphabet, with shift arcs between overlapping sequences. | Genome Assembly, DHT Routing, de Bruijn Sequences |
 
 ## Problem Space
 
 - Finding a Eulerian Path
 - Finding a Hamiltonian Path
+- Traversing a [De Bruijn Graph](/view.html?p=notes/epistemica/mathematical/discrete/de-bruijn-graph.md) to spell a sequence (Eulerian path over k-mers)
 
 ## Algorithm
 

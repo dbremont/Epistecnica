@@ -65,7 +65,7 @@ The conflict is not a technicalit. The state selling a spectrum licence is not s
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena; an auction is one of the procedures by which a market clears |
 | [Market System](/view.html?p=notes/social/coordinator/market/market-system.md) | The structure of markets; the auction is the procedural counterpart to it |
 | [Price](/view.html?p=notes/social/coordinator/price/price.md) | What the auction exists to discover — its clearing price |
-| [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) | A market that clears by continuous double auction |
+| [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) | A market that clears by continuous double auction |
 | [Procurement](/view.html?p=notes/social/collective/governance/system/procurement.md) | The reverse auction: the state as buyer rather than seller |
 
 ## References

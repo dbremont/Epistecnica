@@ -57,7 +57,7 @@ The market is primarily **OTC**: deals are negotiated bilaterally rather than on
 | **Concept** | **Relation** |
 | --- | --- |
 | [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) | The parent instance family: capital markets hold long claims, this one holds short ones |
-| [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock.md) | The equity counterpart, priced by continuous auction rather than by a rate |
+| [Stock](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) | The equity counterpart, priced by continuous auction rather than by a rate |
 | [Market](/view.html?p=notes/social/coordinator/market/market.md) | The arena; this is the short-term debt instance |
 | [Interest Rate](/view.html?p=notes/social/coordinator/money/interest-rate.md) | The price by which everything here is quoted |
 | [Monetary System](/view.html?p=notes/social/coordinator/money/monetary-system.md) | The system whose policy rate this market transmits |

@@ -1,42 +1,69 @@
 ---
-tags: [note, finance]
+tags: [note, finance, share, equity]
 ---
 
 # Share
 
-> A **share** or **stock** represents ownership in a company, entitling the shareholder to a portion of the company's assets, profits, and voting rights.
+> A **share** (or **stock**) is a fungible financial instrument representing a proportional ownership claim — a **residual claim** — on the net assets and earnings of a corporation, as defined in its corporate charter.
 
-Stocks represent company ownership and can be classified into various types based on different criteria. Here are some common types of stocks:
+> It is issued in discrete units, held in dematerialized form in custodial systems, and classified into classes that carry different governance and economic rights. Holders are entitled, subject to class and contractual terms, to some combination of voting rights, dividends, a residual claim in liquidation, transferability and pre-emptive rights. Source: Produceologia `docs/Finance/Capital/Stock.md` (read-only import; the original is untouched).
 
-1. **Common Stock:** Represents ownership in a company and provides shareholders with voting rights at annual meetings.
-2. **Preferred Stock:** Grants shareholders priority over common stockholders regarding dividends and assets in the event of liquidation, but usually does not carry voting rights.
-3. **Blue-Chip Stocks:** Shares of well-established, financially stable, and reputable companies with a consistent performance history.
-4. **Dividend Stocks:** Stocks that regularly pay dividends to shareholders, providing a steady income stream.
-5. **Growth Stocks:** Issued by companies expected to grow at an above-average rate, often reinvesting earnings into expansion rather than paying dividends.
-6. **Value Stocks:** Stocks considered undervalued based on fundamental analysis, making them potentially attractive investments.
-7. **Cyclical Stocks:** Tied to economic cycles, their performance is influenced by the economy's overall health.
-8. **Defensive Stocks:** They tend to remain stable during economic downturns, as their products or services are essential.
-9. **Small-Cap, Mid-Cap, and Large-Cap Stocks:** Categorizes stocks based on the company's market capitalization (size), with small-cap being smaller companies and large-cap being larger, more established companies.
-10. **Micro-Cap and Nano-Cap Stocks:** Refers to stocks of companies with very small market capitalizations, often considered more speculative and riskier.
-11. **Penny Stocks:** Low-priced stocks, typically trading below a certain threshold, often associated with higher risk and volatility.
-12. **Tech Stocks:** Shares of technology companies, which may include software, hardware, or other tech-related industries.
-13. **Healthcare Stocks:** Shares of companies in the healthcare sector, including pharmaceuticals, biotechnology, and medical equipment.
-14. **Financial Stocks:** Stocks of companies in the financial sector, such as banks, insurance companies, and investment firms.
-15. **Consumer Discretionary Stocks:** Shares of companies providing non-essential goods and services, often influenced by consumer spending trends.
-16. **Consumer Staples Stocks:** Shares of companies producing essential consumer goods, less susceptible to economic downturns.
-17. **Energy Stocks:** Stocks of companies in the energy sector, including oil and gas exploration, production, and services.
-18. **Utility Stocks:** Shares of companies providing essential services like water, electricity, and gas, known for stability and consistent dividends.
-19. **Cuotas de Participación**: A través de la Bolsa de Valores podemos comprar “Cuotas de Participación” que son pedacitos de los fondos.
+## Types
+
+Shares are classified by **rights**, **share class** and **market behaviour**; the categories overlap, and a single share belongs to several at once.
+
+### By class of rights
+
+- **Common stock** (ordinary shares) — usually one vote per share, variable and unguaranteed dividends, last in line in liquidation. Most publicly traded shares are common stock.
+- **Preferred stock** — no or limited voting rights, fixed dividends (like a bond), priority over common stock in liquidation; may be convertible, callable or participating.
+
+### By share class
+
+Companies may issue several classes with different rights (the A/B/C naming is arbitrary):
+
+- **Class A / B / C** — differing in voting power (e.g. 1 vote against 10 votes), dividend structure or transferability, and used by founders to retain control while going public. Alphabet: Class A (GOOGL, 1 vote), Class B (10 votes, insiders), Class C (GOOG, no votes).
+
+### By market behaviour
+
+- **Growth stocks** — reinvest profits, little or no dividend, high earnings-growth expectation; often expensive on traditional metrics.
+- **Value stocks** — priced below fundamentals on low P/E or P/B; often pay dividends.
+- **Income stocks** — high dividend payout, low growth; utilities are the standard case.
+- **Cyclical stocks** — performance tied to the economic cycle (automotive, travel): strong in booms, weak in recessions.
+- **Defensive stocks** — stable earnings in all conditions, in essential industries (healthcare, food); less volatile.
+
+### By capitalisation
+
+- **Small-cap, mid-cap, large-cap** — bands defined by market capitalisation.
+- **Micro-cap and nano-cap** — very small capitalisations, more speculative and less liquid.
+
+### By sector
+
+- **Tech, healthcare, financial, consumer discretionary, consumer staples, energy, utilities** — sector membership, which groups shares by what the issuer produces rather than by the claim's structure.
+
+### Specialised forms
+
+- **Blue-chip stocks** — large, established, financially stable issuers with a consistent record.
+- **Dividend stocks** — shares that pay a regular dividend, held for income.
+- **Penny stocks** — low-priced shares (conventionally below $5), small-cap and highly speculative.
+- **ESOP shares** — allocated to employees as compensation, usually under a vesting schedule.
+- **ADR (American Depositary Receipt)** — a receipt for foreign shares traded on a US exchange.
+- **Tracking stocks** — tied to a division or business unit of a parent, not to the whole firm.
+- **Cuotas de participación** — units of a pooled fund bought through a stock exchange.
+
+## Ownership and control
+
+Ownership of a public company is divided into **claims** and **control rights**, and the answer to "who owns it" depends on which is meant.
+
+- **Common shareholders are the residual owners.** They hold the equity, have a claim on what is left after debts, wages, taxes and preferred stock are paid, and elect the board of directors.
+- **They do not own the company's assets directly.** They cannot direct daily operations, and their rights are defined by the charter and by law.
+- **Control is executed** by the board of directors (strategic oversight), executive management (day-to-day), creditors (indirectly, through covenants and bankruptcy) and regulators (the legal boundary of permitted action).
+- **The corporation is a separate legal entity**, so nobody owns it the way private property is owned; shareholders own shares, which give defined legal rights over that entity.
 
 ## Valuation
 
 > Stock valuation is the process of determining the intrinsic value of a company's stock to assess whether it is overvalued, undervalued, or fairly priced. Investors use various methods to estimate a stock's true worth, helping them make informed investment decisions.
 
-> What stock x is valut at y at time t?
-
-> What drives the prices of a  stock?
-
-> What is the problems that stock pricing solves? Does it impact society in a possitive way or is kind of a finantial game or financial resources chaing hands? Specially When I Company Has Done It's IPO and Sell All Shares
+> What stock x is worth at y at time t? What drives the price of a stock?
 
 | **Valuation Method**       | **Description**                                                                 | **When to Use**                              | **Pros & Cons**                              |
 |---------------------------|-------------------------------------------------------------------------------|--------------------------------------------|--------------------------------------------|
@@ -49,71 +76,34 @@ Stocks represent company ownership and can be classified into various types base
 | **EV/EBITDA** | Compares enterprise value to earnings before interest, taxes, depreciation, and amortization. | Used for capital-intensive industries. | ✅ Accounts for debt. ❌ Excludes capex impact. |
 | **Asset-Based Valuation** | Values a company based on its net assets (assets - liabilities). | Best for liquidation or real estate firms. | ✅ Simple for tangible assets. ❌ Ignores earnings potential. |
 
-## Stock Pricing After an IPO: Economic Function vs. "Financial Game"
+## Stock pricing after an IPO
 
-Once a company completes its **IPO (Initial Public Offering)** and sells all its shares to the public, the stock market takes over price discovery. But what real-world problems does this solve, and does it benefit society—or is it just money changing hands among investors?  
+Once a company completes its [IPO](/view.html?p=notes/technica/finance/corporate/ipo.md) and sells its shares to the public, the stock market takes over price discovery. What does that solve, and is it a benefit or a financial game?
 
-### **Key Problems Stock Pricing Solves After an IPO**  
+### What post-IPO pricing solves
 
-#### **1. Provides Liquidity for Early Investors & Employees**  
-   - Founders, venture capitalists, and employees with stock options can **cash out** without waiting for a private sale.  
-   - Helps reward risk-takers who built the company.  
+1. **Liquidity for early investors and employees** — founders, venture capitalists and employees with options can cash out without a private sale, which rewards the risk-takers who built the company.
+2. **Capital allocation** — a rising price lowers the cost of capital for later fundraising; a falling price signals that capital should flow elsewhere.
+3. **Market-based valuation** — public shares are priced continuously by many trades rather than by occasional private rounds, which disciplines overfunding.
+4. **Mergers and acquisitions** — public stock is a currency for acquisitions (e.g. Tesla using shares to buy SolarCity).
+5. **Access** — retail investors can hold shares, and index funds and retirement accounts depend on the market.
 
-#### **2. Enables Efficient Capital Allocation**  
-   - If the company performs well, its stock price rises, **lowering its cost of capital** for future fundraising (e.g., secondary offerings).  
-   - If it performs poorly, the stock falls, signaling **capital should flow elsewhere**.  
+### Criticisms
 
-#### **3. Allows Market-Based Valuation**  
-   - Unlike private companies (valued by occasional funding rounds), public stocks get **real-time pricing** based on millions of trades.  
-   - Helps prevent misallocation (e.g., overfunding failing businesses).  
+1. **The company already has the money** — after the IPO the firm does not benefit directly from price swings unless it issues again; trading is mostly between investors.
+2. **Short-termism** — quarterly earnings pressure can push buybacks and cost-cutting ahead of long-term investment.
+3. **Speculation** — meme stocks, SPACs and hype-driven trading detach prices from fundamentals.
+4. **Wealth inequality** — stock ownership is concentrated at the top, so price gains do too.
+5. **Crashes reach the real economy** — falling prices are followed by job cuts and slower spending.
 
-#### **4. Facilitates Mergers & Acquisitions (M&A)**  
-   - Public stock acts as **currency** for acquisitions (e.g., Tesla using its shares to buy SolarCity).  
-   - Makes it easier for companies to grow strategically.  
-
-#### **5. Democratizes Investment (In Theory)**  
-   - Retail investors can buy shares, not just wealthy insiders.  
-   - Index funds & retirement accounts rely on public markets.  
-
-### **Criticisms: Is It Just a "Financial Game"?**  
-
-#### **1. The Company Already Got Its Money—Now It’s Just Trading**  
-   - After the IPO, **the company doesn’t directly benefit** from stock price swings (unless it issues more shares).  
-   - Trading is mostly between investors, like a **secondary casino**.  
-
-#### **2. Short-Termism & Wall Street Pressure**  
-   - CEOs often focus on **quarterly earnings** to please shareholders, sometimes at the expense of long-term R&D or workers.  
-   - Example: Companies doing **stock buybacks** instead of investing in growth.  
-
-#### **3. Speculation Over Fundamentals**  
-   - Meme stocks (e.g., GameStop), SPACs, and hype-driven trading can **detach prices from reality**.  
-   - Benefits traders, not necessarily the real economy.  
-
-#### **4. Wealth Inequality Amplification**  
-   - Most stocks are owned by the **top 10%**, so price gains mostly enrich the wealthy.  
-   - Workers without stock holdings don’t benefit.  
-
-#### **5. Market Crashes Hurt the Real Economy**  
-   - When stocks plunge (e.g., 2008, 2020), companies **cut jobs**, reduce spending, and slow growth.  
-
-### **Does It Help Society? A Mixed Bag**  
-
-✅ **Positive Impact**  
-   - Rewards innovation (Amazon, Tesla, Nvidia grew via public markets).  
-   - Funds pensions & retirement accounts (many people’s savings depend on stocks).  
-   - Makes the economy more dynamic (weak firms shrink, strong ones expand).  
-
-❌ **Negative Impact**  
-   - Can encourage **financialization** (smart people go into trading instead of engineering).  
-   - **Volatility hurts stability** (e.g., crypto-like swings in some stocks).  
-   - **Corporate focus shifts** from products to stock price manipulation.  
-
-### **Conclusion: Necessary, But Flawed**  
-Stock pricing **after an IPO** is crucial for liquidity, capital allocation, and economic growth—but it also enables speculation, short-term thinking, and wealth inequality.
-
-**Best-case scenario:** Efficient markets fund innovation and retirement.
-**Worst-case scenario:** A casino where the house (Wall Street) usually wins.
+The balance is mixed: public markets fund innovation and pensions and let weak firms shrink, but they also encourage financialisation, volatility and a corporate focus on the share price.
 
 ## References
 
-- []()
+- Produceologia `docs/Finance/Capital/Stock.md`
+- [IPO](/view.html?p=notes/technica/finance/corporate/ipo.md) — the issuance this note's post-IPO section follows
+- [Stock Market](/view.html?p=notes/technica/finance/phenomenology/stock-market.md) — the market the shares trade in
+- [Arbitriologia/Stock Market System](https://github.com/csiglab/Arbitriologia/blob/main/docs/Economy/Stock%20Market%20System.md)
+- [Share (finance)](https://en.wikipedia.org/wiki/Share_(finance))
+- [Stock](https://en.wikipedia.org/wiki/Stock)
+- [List of major stock exchanges](https://en.wikipedia.org/wiki/List_of_major_stock_exchanges)

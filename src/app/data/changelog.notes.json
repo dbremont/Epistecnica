@@ -4143,6 +4143,11 @@
     "kind": "refactor",
     "summary": "Move into the mathematical branch scope after the branch reorganisation; repoint outbound links.",
     "commit": "eeb83a100560acfaf52c472c5bd9adde563e507a"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Add the de Bruijn graph to the taxonomy and the Eulerian-traversal problem space."
    }
   ]
  },
@@ -102256,6 +102261,11 @@
     "summary": "Repair the stale price-asset link to the price note.",
     "commit": "b6410e215de4fde226d5f82f2caacdf1ad9d29ef",
     "before": "c979570b5c317acef26499549071ed9972694280"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
    }
   ]
  },
@@ -102336,6 +102346,11 @@
     "summary": "Add the OTC, wholesale and institutional character of the market, and indirect retail access through money-market funds, from the retired finance-shelf duplicate.",
     "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
    }
   ]
  },
@@ -102389,11 +102404,16 @@
     "summary": "Reference the Fichtner et al. paper on the Big Three and the re-concentration of corporate ownership.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Merged into instance/finantial/stock-market.md and removed; the equity market is filed once, on the instance shelf."
    }
   ]
  },
  {
-  "file_path": "social/coordinator/market/technology-transfer-market.md",
+  "file_path": "social/coordinator/market/instance/technology-transfer-market.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -102429,6 +102449,11 @@
     "summary": "Retarget the absorptive-capacity link to the production domain.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Move to the instance shelf and add the Socialium formulation: Market as the element type, the instance statement, and the decomposition by parties, exchange contract, know-how and channels."
    }
   ]
  },
@@ -102518,6 +102543,11 @@
     "summary": "Clearing-union and monetary-union literature added: Keynes (1943), Eichengreen (1993), Debrun/Masson/Pattillo (2010), Oyadeyi (2024), Pettifor (2024), Van Riet (2023), Whyman (2015), Johnson (2023), Mazier & Valdecantos (2019), UNECA (n.d.).",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Merge the governance Monetary System note: add the component-structure table, electronic funds transfer and electronic money infrastructure sections, and link money and the instrument index."
    }
   ]
  },
@@ -105255,6 +105285,11 @@
     "kind": "refactor",
     "summary": "Move from social/dynamic/research/ to the research domain.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -105325,6 +105360,11 @@
     "summary": "Retarget links after the economic-relation shelf cleanup.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -111875,6 +111915,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/algorithm/conceptual-model-algorithm/ into technica/computation/algorithm/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Link the de Bruijn graph from the assembly problem and the references."
    }
   ]
  },
@@ -136154,6 +136199,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/representation/conceptual-model-computational-representation/ into technica/computation/representation/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Add the de Bruijn graph as a sequence representation."
    }
   ]
  },
@@ -154041,6 +154091,11 @@
     "kind": "move",
     "summary": "Move from technica/breviarium/a-guide-to-ipo.md into technica/general/breviarium/: the Breviarium guides and essays sit under the general technique shelf.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Retired: the one-line guide is subsumed by the IPO study on the corporate-finance shelf."
    }
   ]
  },
@@ -158410,6 +158465,11 @@
     "summary": "Retype as a `Technical Domain`: the note is the aggregate of its technical field, not a `Technical Element Set`; rows re-rooted under `Technical Domain` and the domain/model distinction added.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -159992,6 +160052,11 @@
     "summary": "Add the Battery Industry Supply Chain note: materials, refining, components, cell and pack manufacturing, geography, policy and recycling.",
     "commit": "ee040a46231f2efa9d11ed5b7c533632770bf224",
     "before": "d87382a9f186f9d808696c2849cdea91cb84cdae"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -160728,6 +160793,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -165652,6 +165722,11 @@
     "kind": "update",
     "summary": "Add the cross-cutting instrument section and the filing rule for instruments that act on several domains.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary System link to the coordinator note."
    }
   ]
  },
@@ -165807,6 +165882,11 @@
     "kind": "create",
     "summary": "Create the monetary instrument index: the instrument notes filed in the domain, their atlas entries, the families they form, and the notes kept out of the index.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary System links to the coordinator note after the governance duplicate was retired."
    }
   ]
  },
@@ -165908,6 +165988,11 @@
     "summary": "Add the cross-domain interaction section and link the Government–Private Sector Interaction top note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary System link to the coordinator note."
    }
   ]
  },
@@ -166034,6 +166119,11 @@
     "summary": "Fill the TSX note: profile, history, market structure, role in the Canadian financial system, reading and references; add the TSX and TSXV tiers, the Big Five and resource listings, the 2011 LSE/Maple episode and the current listing statistics.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3",
     "before": "371a80626ddd86f9ca6e3d964aee0367ffc0de28"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to the finance study after the industry duplicate was retired."
    }
   ]
  },
@@ -166189,6 +166279,11 @@
     "summary": "Retarget the technological-transfer link after the research-domain move.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -166214,6 +166309,11 @@
     "summary": "Link the firm-to-firm collaboration essay.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -166383,6 +166483,11 @@
     "summary": "Add the technical-assistance-agreement note to the see-also list.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08",
     "before": "67a095ffefc7301a1541623354f35e8d72316d83"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Technology Transfer Market link after the note moved to the instance shelf."
    }
   ]
  },
@@ -166861,6 +166966,11 @@
     "summary": "Retitle the schemes section to the abstract-to-concrete question, keeping 'which are the different types of money schemes?' as its lead-in.",
     "commit": "75cbb1457542fe42b611e32e5b86e2e053ccbf20",
     "before": "175555cef6af5bf7c13b4f3b3881788e142c432f"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Rewrite the opening into one definition: money as a socially instituted claim, the abstract-technique reading, the money scheme and its forms; functions become a section and the currency question moves to the qa block."
    }
   ]
  },
@@ -167372,6 +167482,11 @@
     "date": "2026-11-26",
     "kind": "docs",
     "summary": "Fill the market instance index: what a market instance is, the type/instance/system/state distinction, the corpus's 15 instances by product family, the forms (auction, prediction, technology transfer), the notes filed beside them, and the gaps."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Catalogue one Stock Market and the moved Technology Transfer Market on the instance shelf; drop the double-filing gap."
    }
   ]
  },
@@ -168129,6 +168244,11 @@
     "summary": "Cross-link the loan family to the success-conditional loan.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary Domain link to the coordinator Monetary System note."
    }
   ]
  },
@@ -170735,6 +170855,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary System links to the coordinator note."
    }
   ]
  },
@@ -187315,6 +187440,11 @@
     "summary": "Replace the retired Federal Reserve yield-curve table link with the H.15 release.",
     "commit": "618b788ed274c11cd9e9022b497f9042649af985",
     "before": "5a3fd52da6372274a0e41f7a701f131f2dd6951a"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
    }
   ]
  },
@@ -188485,6 +188615,11 @@
     "summary": "Add the epistemic decomposition after the ontic one, weighted toward Epistemic Access: the resolution of the stock market as an epistemic practice, its observables, the interfaces that register them (consolidated tape, exchange depth feed, order book, EDGAR, index calculation, analyst and news, ownership filings), the encodings and records that carry them, the representational systems, lenses, agents and evaluation.",
     "commit": "51bece680cf278f5744789ecc0066eb967fa7bf6",
     "before": "5c21868726c2b43678b5be65f1fdef43fb779144"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Add the global exchange table and cross-link the share note and the social-element instance: the equity study is now the single stock-market study on the finance shelf."
    }
   ]
  },
@@ -188555,6 +188690,11 @@
     "summary": "Add the shared technique catalogue and the discounting technique references.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b",
     "before": "2f045c792821832f7afb69a147103974e257078d"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Link the IPO study from the financing-methods table."
    }
   ]
  },
@@ -189083,6 +189223,111 @@
     "kind": "create",
     "summary": "Create the essay on the critiques of the Critique of Pure Reason: the core tension between legislating the conditions of appearance and claiming the structure of reality, the eight objections read as one fault line — Jacobi's affection problem, Hegel's instrument metaphor, Maimon's application gap, Schopenhauer's economy of the categories, Nietzsche's genealogy of the a priori, Heidegger's temporality of the subject and Strawson's limits of transcendental argument — the five structural vulnerabilities, the comparative table, and the three forms of the determination question.",
     "commit": "9d8d7d3d6ebf28a9d4d9fe9140c9a6fa0cf9837b"
+   }
+  ]
+ },
+ {
+  "file_path": "social/coordinator/market/instance/finantial/stock-market.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Merge the Stock Market notes into one instance note: a Socialium formulation over the equity instance (type, instance, decomposition of units, claim, session, contract and institutions), the structure, state, phenomena and role tables, and the Stock definition; the open questions move into the qa block."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Cross-link the share note and the finance stock-market study."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/euronext.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/asset/share.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Merge the stock classification and the ownership/control section from the retired capital/stock note; restructure the types, keep valuation and post-IPO pricing, and link the IPO study."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/capital/stock.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Retired: the stock types and ownership sections moved to the share note and the exchange table to the stock-market study."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/corporate/ipo.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Add the IPO study: why a firm lists, the issuance process, underpricing, costs, alternatives and the evidence."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/stock/ipo.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Retired: folded into the IPO study on the corporate-finance shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/venture/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Link the IPO study from the exit section."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/monetary/monetary-system.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Retired: merged into social/coordinator/money/monetary-system.md; the monetary system is filed once, on the coordinator shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/development-finance.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "fix",
+    "summary": "Retarget the Monetary Domain link to the coordinator Monetary System note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/discrete/de-bruijn-graph.md",
+  "logs": [
+   {
+    "date": "2026-12-10",
+    "kind": "content",
+    "summary": "Add the de Bruijn graph: definition and arc rule, properties (regularity, line digraph, Eulerian/Hamiltonian, embeddings), de Bruijn sequences, the k-mer graph of assemblers, the Bernoulli-map reading, uses and references."
    }
   ]
  }

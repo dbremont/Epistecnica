@@ -27,7 +27,7 @@ tags: [note, social, production, dynamic, technology-acquisition]
 
 **Selection** evaluates technologies against the domestic requirement, not against a global ranking. The relevant question is not "what is the most advanced?" but "what can be operated, maintained, adapted and improved here?"
 
-**Acquisition** is the transaction: a licence, a purchase, a recruitment, a contract, a joint venture or an in-house development. It is the stage most easily mistaken for the whole. The market for technology — its licences, know-how, services and embedded capital goods — is treated in [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md).
+**Acquisition** is the transaction: a licence, a purchase, a recruitment, a contract, a joint venture or an in-house development. It is the stage most easily mistaken for the whole. The market for technology — its licences, know-how, services and embedded capital goods — is treated in [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md).
 
 **Absorption** is the engineering work that turns access into competence: understanding the principle, operating the process, diagnosing failure, maintaining the equipment and training the people who will do it without the seller.
 
@@ -48,7 +48,7 @@ The sequence is also not strictly linear. A firm may reproduce before it fully a
 ## See also
 
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
-- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)
+- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md)
 - [An Essay on Industry — Nuclear Technology Emergence](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-industry-nuclear-technology-emergence.md) — country paths through acquisition and indigenization
 - [Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md)
 - [Spillover](/view.html?p=notes/social/dynamic/phenomena/spillover.md)
@@ -75,4 +75,4 @@ The sequence is also not strictly linear. A firm may reproduce before it fully a
 - Kim, L. (1997). *Imitation to Innovation: The Dynamics of Korea's Technological Learning*. Harvard Business School Press.
 - Cohen, W. M., & Levinthal, D. A. (1990). Absorptive capacity: A new perspective on learning and innovation. *Administrative Science Quarterly*, 35(1), 128–152.
 - [Technological Transfer](/view.html?p=notes/social/collective/governance/domain/research/technological-transfer.md)
-- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/technology-transfer-market.md)
+- [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md)
