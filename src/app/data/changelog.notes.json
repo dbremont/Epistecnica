@@ -189046,7 +189046,8 @@
    {
     "date": "2026-12-10",
     "kind": "create",
-    "summary": "Create the Bill of Exchange note: the written order to pay (drawer, drawee, payee, acceptance, sight and usance bills), the negotiable chain (endorsement, discounting, aval, protest), the instrument family against the cheque, promissory note, banker's acceptance and treasury bill, its use in documentary collection and under a letter of credit, and the two codifications (Bills of Exchange Act 1882, Geneva Uniform Law 1930–31, UCC Article 3) with its decline."
+    "summary": "Create the Bill of Exchange note: the written order to pay (drawer, drawee, payee, acceptance, sight and usance bills), the negotiable chain (endorsement, discounting, aval, protest), the instrument family against the cheque, promissory note, banker's acceptance and treasury bill, its use in documentary collection and under a letter of credit, and the two codifications (Bills of Exchange Act 1882, Geneva Uniform Law 1930–31, UCC Article 3) with its decline.",
+    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8"
    }
   ]
  },
@@ -189056,7 +189057,9 @@
    {
     "date": "2026-12-10",
     "kind": "edit",
-    "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note."
+    "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note.",
+    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
+    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
    }
   ]
  },
@@ -189066,7 +189069,9 @@
    {
     "date": "2026-12-10",
     "kind": "edit",
-    "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row."
+    "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row.",
+    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
+    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
    }
   ]
  }
