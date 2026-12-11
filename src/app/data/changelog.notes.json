@@ -19321,6 +19321,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/decision/theory.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "docs",
+    "summary": "Add seven QA reflection questions on the Monty Hall problem (its deep structure, problem equivalence and isomorphism as a key to problem solving, the conceptual blocks on its optimal representation, its ontic ground in the game-show institutional activity, the value of information, partially observable decision processes, and the analytic-deductive-inductive versus simulation-evolution approaches) and a Monty Hall reference."
    }
   ]
  },

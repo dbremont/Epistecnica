@@ -1,5 +1,13 @@
 ---
 tags: [note, decision-making]
+qa:
+- What is the deep structure of the monty-hall problem?
+- What is a problem equivalence,  isomorphism? Is this one of the keys to problem solving?
+- Which are the conceptuals blocks that blocks monty hall optimal problem representation?
+- What is the ontic ground of the monty-hall problem?  (Institutional Activity) (Game Show)
+- What is the meaning of the notion of 'value of information'?
+- Partially Observable Decision Processes (POMDPs).
+- Which are the approaches to represent and solve this problem? Analytico-Deductive-Inductive; Simulation-Evolution (World Generation - And Dynamic Laws Identification  - Aka Rerulgarity Extraction).
 ---
 
 # Decision Theory
@@ -157,3 +165,5 @@ Each branch of the decomposition is developed in the corpus by the notes below.
 - Kahneman, D. & Tversky, A. (1979). Prospect Theory. *Econometrica*.
 - Puterman, M. L. (1994). *Markov Decision Processes*.
 - [Decision Theory](https://bactra.org/notebooks/decision-theory.html)
+- [Monty Hall Problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
+
