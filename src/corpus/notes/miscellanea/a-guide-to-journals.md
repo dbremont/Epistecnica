@@ -188,6 +188,7 @@ tags: [note, bibliography, science, publishing, history-of-science]
 | Journal of the ACM | 1954 | Association for Computing Machinery | Computer science as a mathematical discipline |
 | Communications of the ACM | 1958 | ACM | The profession's magazine, and the bridge from research to practice |
 | SIAM Journal on Computing | 1972 | SIAM | Algorithms and complexity as a field with a journal of its own |
+| [Strategic Study of CAE](https://www.engineering.org.cn/sscae/EN) | 1999 | Chinese Academy of Engineering | The Chinese academy's strategic-consulting journal: forward-looking studies across engineering fields, and the venue where national engineering strategy is argued in public |
 
 ## Logia Oeconomiae
 
