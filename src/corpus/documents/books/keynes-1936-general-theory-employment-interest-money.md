@@ -287,6 +287,16 @@ Other Expedinture Capacity is Hold:
 
 ### The State of Long-Term Expectation
 
+> Scale of invesment depends on the relation between the rate of interest and the schedule of the marginal efficiency of capital corresponding to different scales of curernt investment; whilst the marginal efficency of capital depdns o nteh relation between the suply price  of a capital-asset and its prospective yield.  ???
+
+> How expectations are form?  Is there change - dynamics regular? What its the nature of the change dynamics?  Does 'expectations' even are the right representatioal tools? Which are the feedck baks loops? Which are the positive feedbacks?
+
+> 'Confidense'
+
+> Which is the degree of understanding underlying the expectations?
+
+> ...
+
 ### The General Theory of the Rate of Interest
 
 ### The Classical Theory of the Rate of Interest

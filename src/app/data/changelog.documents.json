@@ -23696,6 +23696,11 @@
     "summary": "Expand the consumption and multiplier sections: subjective factors, income and wage units, the Kahn multiplier and open questions.",
     "commit": "bb6e1a30c25d51b69e824e41303578df73ba3fd4",
     "before": "76b1eb1bd0db2f96511ccae51fe746821e62fbb6"
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "docs",
+    "summary": "Add the long-term-expectation questions: marginal efficiency of capital against the rate of interest, how expectations are formed, the dynamics and feedback loops of expectation change, confidence, and the degree of understanding behind expectations."
    }
   ]
  },
