@@ -19325,7 +19325,9 @@
    {
     "date": "2026-12-11",
     "kind": "docs",
-    "summary": "Add seven QA reflection questions on the Monty Hall problem (its deep structure, problem equivalence and isomorphism as a key to problem solving, the conceptual blocks on its optimal representation, its ontic ground in the game-show institutional activity, the value of information, partially observable decision processes, and the analytic-deductive-inductive versus simulation-evolution approaches) and a Monty Hall reference."
+    "summary": "Add seven QA reflection questions on the Monty Hall problem (its deep structure, problem equivalence and isomorphism as a key to problem solving, the conceptual blocks on its optimal representation, its ontic ground in the game-show institutional activity, the value of information, partially observable decision processes, and the analytic-deductive-inductive versus simulation-evolution approaches) and a Monty Hall reference.",
+    "commit": "94cb1b91104be90b3b36433235f1b608b0591a6f",
+    "before": "0b4dd2ce7c30260c748b6a3b6d2b5da29f7031b2"
    }
   ]
  },
