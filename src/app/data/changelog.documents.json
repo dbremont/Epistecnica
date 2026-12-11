@@ -23700,7 +23700,9 @@
    {
     "date": "2026-12-11",
     "kind": "docs",
-    "summary": "Add the long-term-expectation questions: marginal efficiency of capital against the rate of interest, how expectations are formed, the dynamics and feedback loops of expectation change, confidence, and the degree of understanding behind expectations."
+    "summary": "Add the long-term-expectation questions: marginal efficiency of capital against the rate of interest, how expectations are formed, the dynamics and feedback loops of expectation change, confidence, and the degree of understanding behind expectations.",
+    "commit": "d6d90637fec03b3c044526d83cff27e05a80ff77",
+    "before": "1e5593ec41b1bd1bed4e2c682b9c3786ffb1d148"
    }
   ]
  },
