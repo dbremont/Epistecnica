@@ -19332,7 +19332,9 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Link the information-value neighbour and References to the Information Value Score (IVS)."
+    "summary": "Link the information-value neighbour and References to the Information Value Score (IVS).",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -20746,7 +20748,9 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Add the quantity-versus-value distinction pointing to the Information Value Score (IVS)."
+    "summary": "Add the quantity-versus-value distinction pointing to the Information Value Score (IVS).",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -23854,7 +23858,9 @@
    {
     "date": "2026-12-12",
     "kind": "fix",
-    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf."
+    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -24088,7 +24094,9 @@
    {
     "date": "2026-12-12",
     "kind": "fix",
-    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf."
+    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -186036,7 +186044,9 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Add the Symbol Atlas to the miscellanea reference instruments."
+    "summary": "Add the Symbol Atlas to the miscellanea reference instruments.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -188946,7 +188956,9 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Add a See Also link to the essay On the Rational Use of Technical Analysis."
+    "summary": "Add a See Also link to the essay On the Rational Use of Technical Analysis.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
+    "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
    }
   ]
  },
@@ -189381,7 +189393,8 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Add the Information Value Score (IVS): a criterion-based, purpose-relative, cost-aware instrument for scoring the value of an information artifact (news, commentary, report), with a gated default model, a multiplicative variant, bands, procedure, worked examples, and limits."
+    "summary": "Add the Information Value Score (IVS): a criterion-based, purpose-relative, cost-aware instrument for scoring the value of an information artifact (news, commentary, report), with a gated default model, a multiplicative variant, bands, procedure, worked examples, and limits.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6"
    }
   ]
  },
@@ -189391,7 +189404,8 @@
    {
     "date": "2026-12-12",
     "kind": "content",
-    "summary": "Add the essay On the Rational Use of Technical Analysis: the astrology charge, what a chart actually records, the anatomy of the astrologer's error, the conditions of rational use, the legitimate jobs of TA, the astrology test, and a rational workflow."
+    "summary": "Add the essay On the Rational Use of Technical Analysis: the astrology charge, what a chart actually records, the anatomy of the astrologer's error, the conditions of rational use, the legitimate jobs of TA, the astrology test, and a rational workflow.",
+    "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6"
    }
   ]
  }
