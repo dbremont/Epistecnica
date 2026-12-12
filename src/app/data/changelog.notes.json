@@ -15306,7 +15306,9 @@
    {
     "date": "2026-12-12",
     "kind": "docs",
-    "summary": "Cross-link Regularity from the section on what \"regularity\" means."
+    "summary": "Cross-link Regularity from the section on what \"regularity\" means.",
+    "commit": "be1ac95d6e707574a010745c6c473b74290b9a61",
+    "before": "b984e0317386713b980fe89a6a3f3c7bf5f8d206"
    }
   ]
  },
@@ -15978,7 +15980,9 @@
    {
     "date": "2026-12-12",
     "kind": "docs",
-    "summary": "Add a cross-link to the new Regularity note: a pattern is the representable, exploitable form of a regularity."
+    "summary": "Add a cross-link to the new Regularity note: a pattern is the representable, exploitable form of a regularity.",
+    "commit": "be1ac95d6e707574a010745c6c473b74290b9a61",
+    "before": "b984e0317386713b980fe89a6a3f3c7bf5f8d206"
    }
   ]
  },
@@ -16100,7 +16104,9 @@
    {
     "date": "2026-12-12",
     "kind": "docs",
-    "summary": "Cross-link Regularity from the Phenomenon and Law rows of the explanatory-model table."
+    "summary": "Cross-link Regularity from the Phenomenon and Law rows of the explanatory-model table.",
+    "commit": "be1ac95d6e707574a010745c6c473b74290b9a61",
+    "before": "b984e0317386713b980fe89a6a3f3c7bf5f8d206"
    }
   ]
  },
@@ -172099,7 +172105,8 @@
    {
     "date": "2026-12-12",
     "kind": "move",
-    "summary": "Move from technica/autoregia/personal/: the pattern/prediction/randomness essay belongs with the miscellanea root essays, not the Autoregia personal shelf."
+    "summary": "Move from technica/autoregia/personal/: the pattern/prediction/randomness essay belongs with the miscellanea root essays, not the Autoregia personal shelf.",
+    "commit": "be1ac95d6e707574a010745c6c473b74290b9a61"
    }
   ]
  },
@@ -189435,7 +189442,8 @@
    {
     "date": "2026-12-12",
     "kind": "feat",
-    "summary": "Add Regularity: regularity as the organizing principle of epistemic practice (detect, describe, represent, validate, explain, transport), its kinds, validation tests, failure modes, relation to pattern/explanation/determination/identification, and references."
+    "summary": "Add Regularity: regularity as the organizing principle of epistemic practice (detect, describe, represent, validate, explain, transport), its kinds, validation tests, failure modes, relation to pattern/explanation/determination/identification, and references.",
+    "commit": "be1ac95d6e707574a010745c6c473b74290b9a61"
    }
   ]
  }
