@@ -107,11 +107,11 @@ tags: [note]
 
 | **Component** | **Description** | **Function** |
 | --- | --- | --- |
-| **Phenomenon** | Observable regularity or event that provokes inquiry. | Starting point of explanation; what needs to be understood. |
+| **Phenomenon** | Observable [regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md) or event that provokes inquiry. | Starting point of explanation; what needs to be understood. |
 | **Observation Statement** | Empirical description of the phenomenon under controlled or natural conditions. | Provides the data basis for reasoning. |
 | **Hypothesis** | Tentative proposition explaining the observed pattern or mechanism. | Guides experimentation and defines testable claims. |
 | **Model** | Abstract representation capturing relevant relationships, structures, or processes of the phenomenon. | Provides a mediating structure between theory and observation. |
-| **Law** | General statement expressing regularity, often formalized mathematically. | Establishes predictive and explanatory stability. |
+| **Law** | General statement expressing [regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md), often formalized mathematically. | Establishes predictive and explanatory stability. |
 | **Mechanism** | Sequence of causal or functional steps connecting cause and effect within a system. | Provides depth of explanation beyond correlation. |
 | **Theory** | Integrative framework uniting multiple models and laws into a coherent worldview. | Provides unifying principles and deep coherence. |
 | **Explanation** | The logical and causal structure linking observed phenomena to underlying principles or mechanisms. | Produces understanding and predictability. |

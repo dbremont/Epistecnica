@@ -304,7 +304,7 @@ Case:
 
 ### What do we mean by ‘regularity’ and connection?
 
-> **Regularity** refers to the invariant patterns—whether deterministic, stochastic, or structural—that persist across a class of phenomena. It does not imply a single, forced outcome (determinism), but rather a constrained "behavioral space" (e.g., a probability distribution or an attracter in a complex system).
+> **Regularity** refers to the invariant patterns—whether deterministic, stochastic, or structural—that persist across a class of phenomena. It does not imply a single, forced outcome (determinism), but rather a constrained "behavioral space" (e.g., a probability distribution or an attracter in a complex system). See [Regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md).
 > 
 
 > **Connection** is the epistemic  link from  observations  to the  underlying **ontological substrate ground in the regularities.** An explanation uses the regularity as a filter to **"strip away" the magic and incidental noise**, reducing the substrate to its functional core—the essential states and dynamics that make the phenomenon intelligible.

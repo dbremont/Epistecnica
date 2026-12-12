@@ -19,6 +19,8 @@ tags: [note]
 > The notion of a pattern is one of the most fundamental concepts in the toolbox of a modeler.
 > 
 
+Related: [Regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md) — a pattern is the representable, exploitable form of an invariance that holds across cases.
+
 ## Pattern
 
 > **The ontological nature of a pattern** is that it is a **non-ontic element**: it is **not an entity in itself**, but a **relational property** of a system, a dataset, or a model that constrains how partial descriptions may be completed.

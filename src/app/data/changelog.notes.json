@@ -15302,6 +15302,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "docs",
+    "summary": "Cross-link Regularity from the section on what \"regularity\" means."
    }
   ]
  },
@@ -15969,6 +15974,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "docs",
+    "summary": "Add a cross-link to the new Regularity note: a pattern is the representable, exploitable form of a regularity."
    }
   ]
  },
@@ -16086,6 +16096,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/theory/science.md to epistemica/epistemic/theory/science.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "docs",
+    "summary": "Cross-link Regularity from the Phenomenon and Law rows of the explanatory-model table."
    }
   ]
  },
@@ -172073,13 +172088,18 @@
   ]
  },
  {
-  "file_path": "technica/autoregia/personal/an-essay-on-pattern-prediction-randomness-and-ex.md",
+  "file_path": "miscellanea/an-essay-on-pattern-prediction-randomness-and-ex.md",
   "logs": [
    {
     "date": "2026-12-04",
     "kind": "move",
     "summary": "Move from miscellanea/personal/an-essay-on-pattern-prediction-randomness-and-ex.md: consolidate the personal corpus under the Autoregia shelf.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "move",
+    "summary": "Move from technica/autoregia/personal/: the pattern/prediction/randomness essay belongs with the miscellanea root essays, not the Autoregia personal shelf."
    }
   ]
  },
@@ -189406,6 +189426,16 @@
     "kind": "content",
     "summary": "Add the essay On the Rational Use of Technical Analysis: the astrology charge, what a chart actually records, the anatomy of the astrologer's error, the conditions of rational use, the legitimate jobs of TA, the astrology test, and a rational workflow.",
     "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/meta/theory/regularity.md",
+  "logs": [
+   {
+    "date": "2026-12-12",
+    "kind": "feat",
+    "summary": "Add Regularity: regularity as the organizing principle of epistemic practice (detect, describe, represent, validate, explain, transport), its kinds, validation tests, failure modes, relation to pattern/explanation/determination/identification, and references."
    }
   ]
  }
