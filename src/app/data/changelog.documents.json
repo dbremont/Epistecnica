@@ -42034,5 +42034,15 @@
     "commit": "751bfdb4edad552a94dc31a6fb17476c3cc1232f"
    }
   ]
+ },
+ {
+  "file_path": "papers/maucourant-2013-montchrestien-1615-beginnings-political-economy.md",
+  "logs": [
+   {
+    "date": "2026-12-12",
+    "kind": "feat",
+    "summary": "Add Maucourant's paper on Montchrestien's 1615 Traicté: the economy as an instituted process, protectionism and labour education, non-zero-sum trade under a well-managed state, three modes of transaction and the place of money in mercantilist thought."
+   }
+  ]
  }
 ]
