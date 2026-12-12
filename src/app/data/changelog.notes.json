@@ -19328,6 +19328,11 @@
     "summary": "Add seven QA reflection questions on the Monty Hall problem (its deep structure, problem equivalence and isomorphism as a key to problem solving, the conceptual blocks on its optimal representation, its ontic ground in the game-show institutional activity, the value of information, partially observable decision processes, and the analytic-deductive-inductive versus simulation-evolution approaches) and a Monty Hall reference.",
     "commit": "94cb1b91104be90b3b36433235f1b608b0591a6f",
     "before": "0b4dd2ce7c30260c748b6a3b6d2b5da29f7031b2"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Link the information-value neighbour and References to the Information Value Score (IVS)."
    }
   ]
  },
@@ -20737,6 +20742,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/information/information.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Add the quantity-versus-value distinction pointing to the Information Value Score (IVS)."
    }
   ]
  },
@@ -23840,6 +23850,11 @@
     "kind": "move",
     "summary": "Move from epistemica/measurement/isu.md: the scope is renamed quantification — the class the corpus develops furthest — while measurement.md keeps the genus.",
     "commit": "33736ab249e582af06bc36e77fb61e9e253c44bb"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "fix",
+    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf."
    }
   ]
  },
@@ -24069,6 +24084,11 @@
     "kind": "move",
     "summary": "Move from epistemica/measurement/system.md: the scope is renamed quantification — the class the corpus develops furthest — while measurement.md keeps the genus.",
     "commit": "33736ab249e582af06bc36e77fb61e9e253c44bb"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "fix",
+    "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf."
    }
   ]
  },
@@ -186012,6 +186032,11 @@
     "summary": "Re-point the study-of-technique link to its new miscellanea-root path.",
     "commit": "66e602c0f149f95f2136e5f2e6510e3840444c3c",
     "before": "925567d96c96dcda21077d9569536d6874552f6a"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Add the Symbol Atlas to the miscellanea reference instruments."
    }
   ]
  },
@@ -188917,6 +188942,11 @@
     "kind": "move",
     "summary": "Move from trading/ to the shared technique/ shelf and point the note at the technique catalogue.",
     "commit": "7ff6d0d943d215224a6e34cc04829fd077b03d3b"
+   },
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Add a See Also link to the essay On the Rational Use of Technical Analysis."
    }
   ]
  },
@@ -189342,6 +189372,26 @@
     "date": "2026-12-10",
     "kind": "content",
     "summary": "Add the de Bruijn graph: definition and arc rule, properties (regularity, line digraph, Eulerian/Hamiltonian, embeddings), de Bruijn sequences, the k-mer graph of assemblers, the Bernoulli-map reading, uses and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/decision/information-value-score.md",
+  "logs": [
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Add the Information Value Score (IVS): a criterion-based, purpose-relative, cost-aware instrument for scoring the value of an information artifact (news, commentary, report), with a gated default model, a multiplicative variant, bands, procedure, worked examples, and limits."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/an-essay-on-the-rational-use-of-technical-analysis.md",
+  "logs": [
+   {
+    "date": "2026-12-12",
+    "kind": "content",
+    "summary": "Add the essay On the Rational Use of Technical Analysis: the astrology charge, what a chart actually records, the anatomy of the astrologer's error, the conditions of rational use, the legitimate jobs of TA, the astrology test, and a rational workflow."
    }
   ]
  }

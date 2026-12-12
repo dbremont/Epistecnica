@@ -39,6 +39,8 @@ tags: [note, framework]
 | **Relational** | Interconnections between pieces of information | Semantic Web, Relational Databases |
 | **Ethical & Privacy** | Ethical use, privacy, security | Information Ethics, Privacy, Surveillance |
 
+> **Quantity is not value.** Shannon, Fisher, and Kolmogorov measure how much information a signal carries, never whether it is worth consuming. The *value* reading — a credibility-bounded, purpose-relative, cost-aware judgment of an information artifact — is developed in the [Information Value Score (IVS)](/view.html?p=notes/epistemica/inference/decision/information-value-score.md).
+
 
 ## Space of Information Theory
 

@@ -18,6 +18,10 @@ tags: [note, miscellanea]
 
 - [The Study of Technique](/view.html?p=notes/miscellanea/study-of-technique.md) — the historical and philosophical study of technique, cited across the polity, history and technica corpora.
 
+## Reference instruments
+
+- [Symbol Atlas](/corpus/notes/miscellanea/symbols.html) — the notation the corpus leans on, from the turnstile to the option Greeks.
+
 ## References
 
 - [Technica](/explorer.html?dir=notes/technica) — the technical corpus the essays read against.

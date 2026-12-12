@@ -141,7 +141,7 @@ Each branch of the decomposition is developed in the corpus by the notes below.
 | Control | [Control Theory](/view.html?p=notes/technica/cybernetic/control-theory.md), [Optimal Control Theory](/view.html?p=notes/technica/cybernetic/optimal-control-theory.md), [Model Predictive Control (MPC)](/view.html?p=notes/technica/cybernetic/model-predictive-control-mpc.md) | Regulating a dynamical system, with and without an explicit objective. |
 | Computational decisions | [Combinatorial Optimization](/view.html?p=notes/epistemica/optimization/combinatorial-optimization.md), [Dynamic Programming](/view.html?p=notes/epistemica/optimization/dynamic-programming.md), [Knapsack Problem](/view.html?p=notes/epistemica/optimization/knapsack-problem.md) | Decision problems in the computer-science sense. |
 | Decision trees | [Decision Tree](/view.html?p=notes/technica/cybernetic/synthesis/learning-method/decision-tree.md) | The trainable ML model — distinct from the decision-analysis tree. |
-| Information value | [Shannon Information Content](/view.html?p=notes/epistemica/inference/information/shannon-information-theory.md&toc-item=shannon-information-content) | The surprisal that information reduces; the atom of value-of-information reasoning. |
+| Information value | [Shannon Information Content](/view.html?p=notes/epistemica/inference/information/shannon-information-theory.md&toc-item=shannon-information-content), [Information Value Score (IVS)](/view.html?p=notes/epistemica/inference/decision/information-value-score.md) | The surprisal that information reduces, and the scored value of consuming an artifact under a stated purpose and cost. |
 
 ## QA
 
@@ -156,6 +156,7 @@ Each branch of the decomposition is developed in the corpus by the notes below.
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)
 - [Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md)
 - [Decision Problem](/view.html?p=notes/epistemica/inference/decision/decision-problem.md)
+- [Information Value Score (IVS)](/view.html?p=notes/epistemica/inference/decision/information-value-score.md)
 - von Neumann, J. & Morgenstern, O. (1944). *Theory of Games and Economic Behavior*.
 - Savage, L. J. (1954). *The Foundations of Statistics*.
 - Simon, H. A. (1955). A Behavioral Model of Rational Choice. *Quarterly Journal of Economics*.

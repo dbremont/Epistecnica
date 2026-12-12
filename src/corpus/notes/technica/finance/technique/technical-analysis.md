@@ -75,6 +75,10 @@ tags: [note, finance, technique, trading]
 - **Past performance ≠ future results** (unexpected news can disrupt trends).  
 - **Lagging indicators** (some tools react late to price changes).  
 
+## See Also
+
+- [On the Rational Use of Technical Analysis](/view.html?p=notes/technica/finance/technique/an-essay-on-the-rational-use-of-technical-analysis.md) — how to use the chart as an instrument rather than an oracle.
+
 ## References
 
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.

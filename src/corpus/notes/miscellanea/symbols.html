@@ -198,12 +198,17 @@
     }
     .result-line strong { color: var(--text-primary); font-weight: 500; }
 
-    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.85rem; }
     .symbol-card {
+      display: flex; gap: 0.9rem; align-items: flex-start; text-align: left; width: 100%;
       background: var(--card-bg); border: 1px solid var(--border-subtle);
-      border-radius: 12px; padding: 1.15rem 1.2rem 1rem; position: relative;
-      scroll-margin-top: 150px;
+      border-radius: 12px; padding: 0.9rem 1rem; position: relative; cursor: pointer;
+      color: inherit; font-family: var(--font-body); scroll-margin-top: 150px;
+      transition: border-color 120ms ease;
     }
+    .symbol-card:hover { border-color: var(--accent-cyan); }
+    .symbol-card:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .symbol-card[aria-expanded="true"] { border-color: var(--accent-cyan); box-shadow: 0 0 0 2px var(--accent-cyan-dim); }
     .symbol-card::before {
       content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
       border-radius: 12px 0 0 12px; background: var(--border-subtle);
@@ -214,22 +219,35 @@
     .symbol-card[data-cat="algebra"]::before { background: var(--accent-cyan); }
     .symbol-card[data-cat="analysis"]::before,
     .symbol-card[data-cat="order"]::before { background: var(--accent-violet); }
+    .symbol-card[data-cat="finance"]::before { background: var(--accent-gold); }
     .symbol-card.flash { border-color: var(--accent-cyan); box-shadow: 0 0 0 2px var(--accent-cyan-dim); }
 
-    .card-top { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 0.9rem; }
+    .card-top { display: flex; gap: 1rem; align-items: flex-start; }
     .glyph {
-      flex: 0 0 auto; width: 66px; height: 66px; border-radius: 12px;
+      flex: 0 0 auto; width: 52px; height: 52px; border-radius: 10px;
       display: grid; place-items: center; overflow: hidden;
       background: var(--bg-surface); border: 1px solid var(--border-subtle);
-      font-family: var(--font-mono); font-size: 1.9rem; line-height: 1;
+      font-family: var(--font-mono); font-size: 1.5rem; line-height: 1;
       color: var(--accent-gold); user-select: none;
     }
-    .card-head { min-width: 0; flex: 1; }
-    .card-head h2 {
-      font-family: var(--font-display); font-weight: 400; font-size: 1.5rem;
-      line-height: 1.15; margin: 0;
+    .card-body { min-width: 0; flex: 1; }
+    .card-body h2 {
+      font-family: var(--font-display); font-weight: 400; font-size: 1.18rem;
+      line-height: 1.2; margin: 0;
     }
-    .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: flex-end; }
+    .summary {
+      margin: 0.2rem 0 0.4rem; color: var(--text-secondary); font-size: 0.78rem;
+      line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .card-foot { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+    .details-hint {
+      margin-left: auto; font-family: var(--font-mono); font-size: 0.52rem;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .symbol-card:hover .details-hint { color: var(--accent-cyan); }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: flex-start; }
     .badge {
       font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.08em;
       text-transform: uppercase; padding: 0.2rem 0.45rem; border-radius: 4px;
@@ -261,17 +279,73 @@
     .field.usage p { color: var(--accent-cyan); }
     .related { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.7rem; }
     .related .label { width: 100%; margin-bottom: 0.1rem; }
-    .related a, .related span.rel {
+    .related a, .related span.rel, .rel-link {
       font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.04em;
       color: var(--accent-cyan); border: 1px solid var(--accent-cyan-dim);
       border-radius: 999px; padding: 0.18rem 0.5rem; cursor: pointer;
-      text-transform: uppercase;
+      text-transform: uppercase; background: transparent;
     }
     .related a.note { color: var(--text-secondary); border-color: var(--border-subtle); }
+    .pop-sources { list-style: none; margin: 0; padding: 0; }
+    .pop-sources li { font-size: 0.74rem; color: var(--text-muted); margin: 0.15rem 0; }
+    .pop-sources a { color: var(--text-secondary); }
     .sources { border-top: 1px solid var(--border-subtle); padding-top: 0.6rem; }
     .sources ul { list-style: none; margin: 0; padding: 0; }
     .sources li { font-size: 0.74rem; color: var(--text-muted); margin: 0.1rem 0; }
     .sources a { color: var(--text-secondary); }
+
+    .symbol-popover {
+      position: fixed; z-index: 120; width: min(420px, calc(100vw - 2rem));
+      max-height: min(72vh, 640px); overflow: auto;
+      background: color-mix(in srgb, var(--bg-surface) 97%, transparent);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--accent-cyan); border-radius: 12px;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.5); padding: 1.1rem 1.15rem 1rem;
+    }
+    html[data-theme="light"] .symbol-popover { box-shadow: 0 22px 60px rgba(20, 22, 30, 0.22); }
+    .symbol-popover[hidden] { display: none; }
+    .pop-close {
+      position: absolute; top: 0.35rem; right: 0.45rem; width: 2rem; height: 2rem;
+      background: transparent; border: 0; border-radius: 6px; cursor: pointer;
+      color: var(--text-muted); font-size: 1.3rem; line-height: 1;
+    }
+    .pop-close:hover { color: var(--accent-gold); background: var(--accent-gold-dim); }
+    .pop-head { display: flex; gap: 0.85rem; align-items: flex-start; padding-right: 1.7rem; }
+    .pop-glyph {
+      flex: 0 0 auto; width: 58px; height: 58px; border-radius: 10px;
+      display: grid; place-items: center; background: var(--bg-card);
+      border: 1px solid var(--border-subtle); color: var(--accent-gold);
+      font-family: var(--font-mono); font-size: 1.7rem; line-height: 1;
+    }
+    .pop-head h2 {
+      font-family: var(--font-display); font-weight: 400; font-size: 1.45rem;
+      line-height: 1.15; margin: 0 0 0.15rem;
+    }
+    .pop-aliases { color: var(--text-muted); font-size: 0.76rem; margin: 0 0 0.45rem; }
+    .pop-section { margin-top: 0.85rem; }
+    .pop-section .label { margin-bottom: 0.2rem; }
+    .pop-section p { margin: 0; font-size: 0.82rem; color: var(--text-secondary); }
+    .pop-section p.desc { color: var(--text-primary); }
+    .pop-section.origins { border-left: 2px solid var(--accent-violet); padding-left: 0.7rem; }
+    .pop-section.usage { border-left: 2px solid var(--accent-cyan); padding-left: 0.7rem; }
+    .pop-section.usage p { color: var(--accent-cyan); }
+    .pop-meta { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.7rem; }
+    .copy-btn {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      background: transparent; border: 1px solid var(--border-subtle); border-radius: 6px;
+      color: var(--text-secondary); cursor: pointer; padding: 0.25rem 0.5rem;
+      font-family: var(--font-mono); font-size: 0.68rem;
+    }
+    .copy-btn:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    .copy-btn.copied { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    .toast {
+      position: fixed; left: 50%; bottom: 1.4rem; transform: translateX(-50%);
+      z-index: 140; background: var(--bg-surface); border: 1px solid var(--accent-cyan);
+      border-radius: 999px; padding: 0.45rem 0.9rem; color: var(--text-primary);
+      font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.06em;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .toast[hidden] { display: none; }
 
     .table-wrap { overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: 10px; background: var(--card-bg); }
     table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
@@ -289,6 +363,9 @@
     td.name-cell { font-weight: 500; color: var(--text-primary); min-width: 11rem; }
     td.name-cell a { color: inherit; }
     td.desc-cell { color: var(--text-secondary); }
+    .row-open { cursor: pointer; }
+    .row-open:hover td { background: var(--accent-cyan-dim); }
+    .row-open:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: -2px; }
     .empty {
       text-align: center; padding: 3rem 1rem; color: var(--text-muted);
       font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
@@ -314,7 +391,7 @@
       .stats { grid-template-columns: repeat(2, 1fr); }
       .controls { position: static; }
       .cards { grid-template-columns: 1fr; }
-      .glyph { width: 54px; height: 54px; font-size: 1.5rem; }
+      .glyph { width: 46px; height: 46px; font-size: 1.35rem; }
     }
   </style>
   <link rel="stylesheet" href="/shared/usearch.css">
@@ -341,7 +418,7 @@
   <div class="layout">
     <div class="crumbs">
       <a href="/explorer.html">notes</a><span class="sep">/</span>
-      <a href="/explorer.html?dir=notes/epistemica">epistemica</a><span class="sep">/</span>
+      <a href="/explorer.html?dir=notes/miscellanea">miscellanea</a><span class="sep">/</span>
       <span class="here">symbols</span>
     </div>
 
@@ -349,12 +426,12 @@
     <div class="note-meta">
       <span class="chip gold">atlas</span>
       <span class="chip">live note</span>
-      <span class="chip">#logic</span>
-      <span class="chip">#set-theory</span>
-      <span class="chip">#algebra</span>
+      <span class="chip">#mathematics</span>
+      <span class="chip">#finance</span>
+      <span class="chip">#notation</span>
     </div>
 
-    <p class="lede" id="lede">The signs the corpus leans on, each with <strong>what it means, where it came from, and what it does in the notes</strong> — from the turnstile to the circled dot.</p>
+    <p class="lede" id="lede">The signs the corpus leans on, each with <strong>what it means, where it came from, and what it does in the notes</strong> — from the turnstile to the option Greeks.</p>
 
     <div class="stats" id="stats"></div>
 
@@ -373,12 +450,18 @@
       <div class="filter-row" id="categoryFilters"></div>
     </div>
 
-    <div class="result-line"><span id="resultCount"></span><span id="resultHint">click a related chip to jump</span></div>
+    <div class="result-line"><span id="resultCount"></span><span id="resultHint">click a card for the full record</span></div>
 
     <div id="results"></div>
     <div id="empty" class="empty" hidden>no symbol matches the current filters</div>
     <div id="error" class="error" hidden></div>
   </div>
+
+  <div id="symbolPopover" class="symbol-popover" role="dialog" aria-modal="false" aria-labelledby="popTitle" hidden>
+    <button type="button" class="pop-close" id="popClose" aria-label="Close details">&times;</button>
+    <div id="popBody"></div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <footer class="site-footer">
     <div class="foot-inner">
@@ -439,6 +522,13 @@
       search: document.getElementById('symbolSearch'),
       reset: document.getElementById('symbolReset')
     };
+    var pop = document.getElementById('symbolPopover');
+    var popBody = document.getElementById('popBody');
+    var popClose = document.getElementById('popClose');
+    var toastEl = document.getElementById('toast');
+    var popAnchor = null;
+    var popFor = null;
+    var toastTimer = null;
 
     function esc(s) {
       return String(s == null ? '' : s)
@@ -447,7 +537,9 @@
     }
 
     function titleFromNote(path) {
-      var stem = path.split('/').pop().replace(/\.md$/, '');
+      var parts = path.split('/');
+      var stem = parts.pop().replace(/\.md$/, '');
+      if (stem === 'readme' && parts.length) stem = parts.pop();
       return stem.replace(/-/g, ' ');
     }
 
@@ -489,56 +581,43 @@
       return '<span class="badge ' + (cls || '') + '">' + esc(text) + '</span>';
     }
 
+    function firstSentence(text) {
+      var m = String(text || '').match(/^(.+?[.!?])(\s|$)/);
+      return m ? m[1] : String(text || '');
+    }
+
+    function summaryOf(s) { return s.summary || firstSentence(s.description); }
+
+    function copyButton(text, label, title) {
+      return '<button type="button" class="copy-btn" data-copy="' + esc(text) + '" title="' + esc(title || ('Copy ' + text)) + '">' +
+        '<span>' + esc(label || text) + '</span></button>';
+    }
+
     function renderCard(s) {
       var cats = (s.categories || []).map(function (c) { return badge(c, 'cat'); }).join('');
       var aliases = (s.aliases || []).length ? 'aka ' + s.aliases.map(esc).join(' · ') : '';
-      var meta = '';
-      if (s.latex || s.codepoint) {
-        meta = '<div class="meta-line">' +
-          (s.latex ? '<code>' + esc(s.latex) + '</code>' : '') +
-          (s.codepoint ? '<span class="cp">' + esc(s.codepoint) + '</span>' : '') +
-          '</div>';
-      }
-      var related = (s.related || []).map(function (rid) {
-        var target = byId[rid];
-        if (!target) return '';
-        return '<a href="#' + esc(rid) + '" data-jump="' + esc(rid) + '">' + esc(target.name) + '</a>';
-      }).join('');
-      var notes = (s.notes || []).map(function (n) {
-        return '<a class="note" href="' + noteHref(n) + '">' + esc(titleFromNote(n)) + '</a>';
-      }).join('');
-      var sources = (s.sources || []).map(sourceLine).join('');
       return '' +
-        '<article class="symbol-card" id="' + esc(s.id) + '" data-cat="' + esc((s.categories || [])[0] || '') + '">' +
-          '<div class="card-top">' +
-            '<div class="glyph" aria-hidden="true">' + esc(s.symbol) + '</div>' +
-            '<div class="card-head">' +
-              '<div style="display:flex;justify-content:space-between;gap:0.8rem;align-items:flex-start;">' +
-                '<h2>' + esc(s.name) + '</h2>' +
-                '<div class="badges">' + cats + '</div>' +
-              '</div>' +
-              (aliases ? '<div class="aliases">' + aliases + '</div>' : '') +
-              meta +
-            '</div>' +
+        '<button type="button" class="symbol-card" id="' + esc(s.id) + '" data-open="' + esc(s.id) + '" data-cat="' + esc((s.categories || [])[0] || '') + '" aria-haspopup="dialog" aria-expanded="false">' +
+          '<div class="glyph" aria-hidden="true">' + esc(s.symbol) + '</div>' +
+          '<div class="card-body">' +
+            '<h2>' + esc(s.name) + '</h2>' +
+            (aliases ? '<div class="aliases">' + aliases + '</div>' : '') +
+            '<p class="summary">' + esc(summaryOf(s)) + '</p>' +
+            '<div class="card-foot">' + cats + '<span class="details-hint">Details &#8599;</span></div>' +
           '</div>' +
-          '<div class="field description"><span class="label">Description</span><p>' + esc(s.description) + '</p></div>' +
-          '<div class="field origins"><span class="label">Origins</span><p>' + esc(s.origins) + '</p></div>' +
-          '<div class="field usage"><span class="label">Usage</span><p>' + esc(s.usage) + '</p></div>' +
-          ((related || notes) ? '<div class="related"><span class="label">Related</span>' + related + notes + '</div>' : '') +
-          (sources ? '<div class="sources"><span class="label">Sources</span><ul>' + sources + '</ul></div>' : '') +
-        '</article>';
+        '</button>';
     }
 
     function renderTable(list) {
       var rows = list.map(function (s) {
-        return '<tr>' +
-          '<td class="glyph-cell"><a href="#' + esc(s.id) + '" data-jump="' + esc(s.id) + '">' + esc(s.symbol) + '</a></td>' +
-          '<td class="name-cell"><a href="#' + esc(s.id) + '" data-jump="' + esc(s.id) + '">' + esc(s.name) + '</a></td>' +
+        return '<tr class="row-open" id="' + esc(s.id) + '" data-open="' + esc(s.id) + '" tabindex="0">' +
+          '<td class="glyph-cell">' + esc(s.symbol) + '</td>' +
+          '<td class="name-cell">' + esc(s.name) + '</td>' +
           '<td>' + (s.categories || []).map(esc).join(', ') + '</td>' +
-          '<td class="desc-cell">' + esc(s.description) + '</td>' +
+          '<td class="desc-cell">' + esc(summaryOf(s)) + '</td>' +
         '</tr>';
       }).join('');
-      return '<div class="table-wrap"><table><thead><tr><th>Symbol</th><th>Name</th><th>Category</th><th>Description</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+      return '<div class="table-wrap"><table><thead><tr><th>Symbol</th><th>Name</th><th>Category</th><th>Summary</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
     }
 
     function render() {
@@ -549,10 +628,20 @@
       document.querySelectorAll('.view-toggle button').forEach(function (b) {
         b.setAttribute('aria-pressed', String(b.getAttribute('data-view') === state.view));
       });
+      var all = els.cats.querySelector('[data-all]');
+      if (all) all.setAttribute('aria-pressed', String(state.cats.size === 0));
+      els.cats.querySelectorAll('.filter-chip:not([data-all])').forEach(function (b) {
+        b.setAttribute('aria-pressed', String(state.cats.has(b.getAttribute('data-value'))));
+      });
+      if (popFor) {
+        var open = document.getElementById(popFor);
+        if (open) open.setAttribute('aria-expanded', 'true');
+      }
     }
 
     function filterGroup(host, label, values, set, counts) {
       var html = '<span class="group-label">' + esc(label) + '</span>';
+      html += '<button type="button" class="filter-chip filter-all" data-all="1" aria-pressed="' + (set.size === 0 ? 'true' : 'false') + '">all<span class="n">' + data.symbols.length + '</span></button>';
       values.forEach(function (v) {
         var n = counts[v] || 0;
         html += '<button type="button" class="filter-chip" data-value="' + esc(v) + '" aria-pressed="' + (set.has(v) ? 'true' : 'false') + '">' +
@@ -561,9 +650,13 @@
       host.innerHTML = html;
       host.querySelectorAll('.filter-chip').forEach(function (b) {
         b.addEventListener('click', function () {
-          var v = b.getAttribute('data-value');
-          if (set.has(v)) set.delete(v); else set.add(v);
-          b.setAttribute('aria-pressed', String(set.has(v)));
+          if (b.hasAttribute('data-all')) {
+            set.clear();
+          } else {
+            var v = b.getAttribute('data-value');
+            if (set.has(v)) set.delete(v); else set.add(v);
+          }
+          closePopover({ keepFocus: true });
           render();
         });
       });
@@ -595,27 +688,168 @@
       }).join('');
     }
 
-    function jump(id) {
-      var card = document.getElementById(id);
-      if (card) { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); card.classList.add('flash'); setTimeout(function () { card.classList.remove('flash'); }, 1600); return; }
+    function popMarkup(s) {
+      var cats = (s.categories || []).map(function (c) { return badge(c, 'cat'); }).join('');
+      var aliases = (s.aliases || []).length ? 'aka ' + s.aliases.map(esc).join(' · ') : '';
+      var related = (s.related || []).map(function (rid) {
+        var target = byId[rid];
+        if (!target) return '';
+        return '<button type="button" class="rel-link" data-open="' + esc(rid) + '">' + esc(target.name) + '</button>';
+      }).join('');
+      var notes = (s.notes || []).map(function (n) {
+        return '<a class="note" href="' + noteHref(n) + '">' + esc(titleFromNote(n)) + '</a>';
+      }).join('');
+      var sources = (s.sources || []).map(sourceLine).join('');
+      return '' +
+        '<div class="pop-head">' +
+          '<div class="pop-glyph" aria-hidden="true">' + esc(s.symbol) + '</div>' +
+          '<div>' +
+            '<h2 id="popTitle">' + esc(s.name) + '</h2>' +
+            (aliases ? '<div class="pop-aliases">' + aliases + '</div>' : '') +
+            '<div class="badges">' + cats + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="pop-meta">' +
+          copyButton(s.symbol, s.symbol, 'Copy glyph') +
+          (s.latex ? copyButton(s.latex, s.latex, 'Copy LaTeX') : '') +
+          (s.codepoint ? copyButton(s.codepoint, s.codepoint, 'Copy codepoint') : '') +
+        '</div>' +
+        '<div class="pop-section"><span class="label">Description</span><p class="desc">' + esc(s.description) + '</p></div>' +
+        '<div class="pop-section origins"><span class="label">Origins</span><p>' + esc(s.origins) + '</p></div>' +
+        '<div class="pop-section usage"><span class="label">Usage</span><p>' + esc(s.usage) + '</p></div>' +
+        (related ? '<div class="pop-section"><span class="label">Related</span><div class="related">' + related + '</div></div>' : '') +
+        (notes ? '<div class="pop-section"><span class="label">Notes</span><div class="related">' + notes + '</div></div>' : '') +
+        (sources ? '<div class="pop-section"><span class="label">Sources</span><ul class="pop-sources">' + sources + '</ul></div>' : '');
+    }
+
+    function positionPop(anchor) {
+      var r = anchor.getBoundingClientRect();
+      var vw = window.innerWidth, vh = window.innerHeight, m = 16;
+      if (vw <= 720) {
+        pop.style.left = '12px'; pop.style.right = '12px'; pop.style.width = 'auto';
+        pop.style.top = 'auto'; pop.style.bottom = '12px';
+        return;
+      }
+      var w = pop.offsetWidth, h = pop.offsetHeight;
+      pop.style.right = 'auto'; pop.style.bottom = 'auto'; pop.style.width = '';
+      var left = r.left + r.width / 2 - w / 2;
+      left = Math.max(m, Math.min(left, vw - w - m));
+      var top = r.bottom + 8;
+      if (top + h > vh - m && r.top - h - 8 > m) top = r.top - h - 8;
+      if (top + h > vh - m) top = Math.max(m, vh - h - m);
+      pop.style.left = left + 'px';
+      pop.style.top = top + 'px';
+    }
+
+    function openPopover(id, anchor, opts) {
       var sym = byId[id];
-      if (!sym) return;
-      state.q = sym.name.toLowerCase();
-      state.cats.clear();
-      document.querySelectorAll('.filter-chip').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-      els.search.value = state.q;
-      render();
-      var card2 = document.getElementById(id);
-      if (card2) { card2.scrollIntoView({ behavior: 'smooth', block: 'center' }); card2.classList.add('flash'); setTimeout(function () { card2.classList.remove('flash'); }, 1600); }
+      if (!sym || !anchor) return false;
+      if (popFor) {
+        var prev = document.getElementById(popFor);
+        if (prev) prev.setAttribute('aria-expanded', 'false');
+      }
+      if (!(opts && opts.keepAnchor)) popAnchor = anchor;
+      popFor = id;
+      popBody.innerHTML = popMarkup(sym);
+      pop.hidden = false;
+      pop.scrollTop = 0;
+      positionPop(anchor);
+      if (window.requestAnimationFrame) {
+        requestAnimationFrame(function () { if (!pop.hidden) positionPop(anchor); });
+      }
+      if (anchor.setAttribute) anchor.setAttribute('aria-expanded', 'true');
+      popClose.focus({ preventScroll: true });
+      try {
+        var u = new URL(location.href);
+        u.hash = id;
+        u.searchParams.delete('id');
+        history.replaceState(null, '', u);
+      } catch (e) { /* file:// or old browser */ }
+      return true;
+    }
+
+    function closePopover(opts) {
+      if (pop.hidden) return;
+      if (popFor) {
+        var open = document.getElementById(popFor);
+        if (open) open.setAttribute('aria-expanded', 'false');
+      }
+      pop.hidden = true;
+      popBody.innerHTML = '';
+      popFor = null;
+      if (popAnchor && document.contains(popAnchor) && !(opts && opts.keepFocus)) {
+        popAnchor.focus({ preventScroll: true });
+      }
+      popAnchor = null;
+      try {
+        var u = new URL(location.href);
+        u.hash = '';
+        u.searchParams.delete('id');
+        history.replaceState(null, '', u);
+      } catch (e) { /* ignore */ }
+    }
+
+    function openSymbol(id, opts) {
+      var anchor = document.getElementById(id);
+      if (!anchor) {
+        state.q = ''; state.cats.clear();
+        els.search.value = '';
+        document.querySelectorAll('.filter-chip').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        render();
+        anchor = document.getElementById(id);
+      }
+      if (!anchor) return;
+      if (!(opts && opts.keepAnchor)) {
+        var r = anchor.getBoundingClientRect();
+        if (r.top < 80 || r.bottom > window.innerHeight - 80) {
+          anchor.scrollIntoView({ behavior: 'auto', block: 'center' });
+        }
+      }
+      openPopover(id, anchor, opts);
+    }
+
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toastEl.hidden = true; }, 1700);
+    }
+
+    function copyText(text, btn) {
+      var done = function () {
+        if (btn) {
+          btn.classList.add('copied');
+          setTimeout(function () { btn.classList.remove('copied'); }, 1200);
+        }
+        showToast('Copied ' + text);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) { /* ignore */ }
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
     }
 
     els.search.addEventListener('input', function () {
       state.q = els.search.value.trim().toLowerCase();
+      closePopover({ keepFocus: true });
       render();
     });
     document.querySelectorAll('.view-toggle button').forEach(function (b) {
       b.addEventListener('click', function () {
         state.view = b.getAttribute('data-view');
+        closePopover({ keepFocus: true });
         render();
       });
     });
@@ -623,11 +857,46 @@
       state.q = ''; state.cats.clear();
       els.search.value = '';
       document.querySelectorAll('.filter-chip').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      closePopover({ keepFocus: true });
       render();
     });
+    popClose.addEventListener('click', function () { closePopover(); });
+
     document.addEventListener('click', function (e) {
-      var a = e.target.closest('[data-jump]');
-      if (a) { e.preventDefault(); jump(a.getAttribute('data-jump')); }
+      var opener = e.target.closest('[data-open]');
+      if (opener) {
+        e.preventDefault();
+        openSymbol(opener.getAttribute('data-open'), { keepAnchor: !pop.hidden && !!e.target.closest('#symbolPopover') });
+        return;
+      }
+      var copy = e.target.closest('[data-copy]');
+      if (copy) {
+        e.preventDefault();
+        copyText(copy.getAttribute('data-copy'), copy);
+        return;
+      }
+      if (!pop.hidden && !e.target.closest('#symbolPopover')) closePopover({ keepFocus: true });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !pop.hidden) { closePopover(); return; }
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('tr[data-open]')) {
+        e.preventDefault();
+        openSymbol(e.target.getAttribute('data-open'));
+      }
+    });
+
+    window.addEventListener('scroll', function () {
+      if (!pop.hidden && popFor) {
+        var anchor = document.getElementById(popFor);
+        if (anchor) positionPop(anchor);
+      }
+    }, { passive: true });
+    window.addEventListener('resize', function () {
+      if (!pop.hidden && popFor) {
+        var anchor = document.getElementById(popFor);
+        if (anchor) positionPop(anchor);
+      }
     });
 
     fetch('symbols.json').then(function (r) {
@@ -642,7 +911,8 @@
       var params = new URLSearchParams(location.search);
       if (params.get('q')) { state.q = params.get('q').trim().toLowerCase(); els.search.value = params.get('q'); }
       render();
-      if (params.get('id')) jump(params.get('id'));
+      var target = params.get('id') || (location.hash ? decodeURIComponent(location.hash.slice(1)) : '');
+      if (target && byId[target]) openSymbol(target);
     }).catch(function (err) {
       els.error.hidden = false;
       els.error.textContent = 'Could not load symbols.json: ' + err.message;

@@ -2,8 +2,8 @@
  "title": "Symbol Atlas",
  "abbr": "SY",
  "version": "2026-10-26",
- "intro": "The signs the corpus leans on, each with what it means, where it came from, and what it does in the notes \u2014 from the turnstile to the circled dot.",
- "source": "hand-authored store; epistemica/symbols/symbols.json",
+ "intro": "The signs the corpus leans on, each with what it means, where it came from, and what it does in the notes — from the turnstile to the circled dot.",
+ "source": "hand-authored store; miscellanea/symbols.json",
  "categories": {
   "logic": "Connectives, quantifiers and the entailment relations.",
   "set-theory": "Membership, containment and the operations on sets.",
@@ -12,12 +12,13 @@
   "order": "Comparison, identity and approximation.",
   "probability": "Laws, conditioning and dependence.",
   "parameters": "The Greek letters the corpus uses for parameters.",
+  "finance": "The notation of markets, returns and derivatives — the Greeks and the variables of asset pricing.",
   "notation": "Definitions, mappings and the glue between statements."
  },
  "symbols": [
   {
    "id": "turnstile",
-   "symbol": "\u22a2",
+   "symbol": "⊢",
    "latex": "\\vdash",
    "codepoint": "U+22A2",
    "name": "Turnstile",
@@ -31,7 +32,7 @@
    ],
    "description": "A sequent mark: what sits on the right is derivable from what sits on the left inside a formal system.",
    "origins": "From the logical notation of Peirce and the early-20th-century proof theory that followed Principia Mathematica; encoded as U+22A2 in the Unicode Mathematical Operators block (1993); TeX: \\vdash.",
-   "usage": "\u0393 \u22a2 \u03c6 \u2014 an inference step of a calculus; the syntactic twin of \u22a8, and the judgment behind Curry\u2013Howard in type theory.",
+   "usage": "Γ ⊢ φ — an inference step of a calculus; the syntactic twin of ⊨, and the judgment behind Curry–Howard in type theory.",
    "related": [
     "models",
     "therefore"
@@ -45,13 +46,13 @@
      "url": "https://en.wikipedia.org/wiki/Turnstile_(symbol)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "models",
-   "symbol": "\u22a8",
+   "symbol": "⊨",
    "latex": "\\models",
    "codepoint": "U+22A8",
    "name": "Double Turnstile",
@@ -65,7 +66,7 @@
    ],
    "description": "The semantic turnstile: the structure on the left makes the sentence on the right true.",
    "origins": "The double turnstile of mid-20th-century model theory, marking the syntax/semantics split it encodes; U+22A8; TeX: \\models.",
-   "usage": "M \u22a8 \u03c6 \u2014 satisfaction; \u0393 \u22a8 \u03c6 \u2014 semantic consequence, set against \u0393 \u22a2 \u03c6 \u2014 syntactic derivability.",
+   "usage": "M ⊨ φ — satisfaction; Γ ⊨ φ — semantic consequence, set against Γ ⊢ φ — syntactic derivability.",
    "related": [
     "turnstile"
    ],
@@ -78,13 +79,13 @@
      "url": "https://en.wikipedia.org/wiki/Model_theory"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "for-all",
-   "symbol": "\u2200",
+   "symbol": "∀",
    "latex": "\\forall",
    "codepoint": "U+2200",
    "name": "Universal Quantifier",
@@ -95,9 +96,9 @@
    "categories": [
     "logic"
    ],
-   "description": "Reads \u201cfor every\u201d: the predicate that follows holds across the whole domain.",
-   "origins": "The inverted A for \u201call\u201d, fixed in the quantifier notation that became standard in the 1930s logic literature; U+2200; TeX: \\forall.",
-   "usage": "\u2200x \u2208 S: P(x) \u2014 definitions, axioms and invariants throughout the corpus; always paired with \u2203.",
+   "description": "Reads “for every”: the predicate that follows holds across the whole domain.",
+   "origins": "The inverted A for “all”, fixed in the quantifier notation that became standard in the 1930s logic literature; U+2200; TeX: \\forall.",
+   "usage": "∀x ∈ S: P(x) — definitions, axioms and invariants throughout the corpus; always paired with ∃.",
    "related": [
     "there-exists",
     "element-of"
@@ -112,13 +113,13 @@
      "url": "https://en.wikipedia.org/wiki/Quantifier_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "there-exists",
-   "symbol": "\u2203",
+   "symbol": "∃",
    "latex": "\\exists",
    "codepoint": "U+2203",
    "name": "Existential Quantifier",
@@ -129,9 +130,9 @@
    "categories": [
     "logic"
    ],
-   "description": "Reads \u201cthere is at least one\u201d: a witness for the predicate must exist in the domain.",
+   "description": "Reads “there is at least one”: a witness for the predicate must exist in the domain.",
    "origins": "The rotated E descends from Peirce's existential quantifier (1880s) and settled into its modern form with Peano and the 20th-century tradition; U+2203; TeX: \\exists.",
-   "usage": "\u2203x \u2208 S: P(x) \u2014 existence claims: fixed points, witnesses, separating hyperplanes.",
+   "usage": "∃x ∈ S: P(x) — existence claims: fixed points, witnesses, separating hyperplanes.",
    "related": [
     "for-all"
    ],
@@ -145,13 +146,13 @@
      "url": "https://en.wikipedia.org/wiki/Quantifier_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "negation",
-   "symbol": "\u00ac",
+   "symbol": "¬",
    "latex": "\\neg",
    "codepoint": "U+00AC",
    "name": "Not Sign",
@@ -163,8 +164,8 @@
     "logic"
    ],
    "description": "Flips the truth of the proposition it prefixes.",
-   "origins": "The typographic \u201cnot sign\u201d of 20th-century logic, carried in ISO Latin-1 (U+00AC) before Unicode; TeX: \\neg.",
-   "usage": "\u00ac\u03c6 \u2014 negation, kept apart from the tilde ~ of informal logic and the ! of programming.",
+   "origins": "The typographic “not sign” of 20th-century logic, carried in ISO Latin-1 (U+00AC) before Unicode; TeX: \\neg.",
+   "usage": "¬φ — negation, kept apart from the tilde ~ of informal logic and the ! of programming.",
    "related": [
     "conjunction",
     "disjunction"
@@ -178,13 +179,13 @@
      "url": "https://en.wikipedia.org/wiki/Negation"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "conjunction",
-   "symbol": "\u2227",
+   "symbol": "∧",
    "latex": "\\wedge",
    "codepoint": "U+2227",
    "name": "Wedge",
@@ -197,7 +198,7 @@
    ],
    "description": "Logical AND: true only when both sides are.",
    "origins": "The wedge for conjunction, standardised in the early-20th-century logical notation; U+2227; TeX: \\wedge (\\land).",
-   "usage": "\u03c6 \u2227 \u03c8 \u2014 compound conditions; the same glyph is the meet/infimum in orders and lattices.",
+   "usage": "φ ∧ ψ — compound conditions; the same glyph is the meet/infimum in orders and lattices.",
    "related": [
     "disjunction",
     "negation"
@@ -211,13 +212,13 @@
      "url": "https://en.wikipedia.org/wiki/Logical_conjunction"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "disjunction",
-   "symbol": "\u2228",
+   "symbol": "∨",
    "latex": "\\vee",
    "codepoint": "U+2228",
    "name": "Vee",
@@ -230,7 +231,7 @@
    ],
    "description": "Logical OR: true when at least one side is.",
    "origins": "Companion of the wedge in the same logical-notation family; U+2228; TeX: \\vee (\\lor).",
-   "usage": "\u03c6 \u2228 \u03c8 \u2014 alternatives and case splits; join/supremum in lattice theory.",
+   "usage": "φ ∨ ψ — alternatives and case splits; join/supremum in lattice theory.",
    "related": [
     "conjunction",
     "union"
@@ -244,13 +245,13 @@
      "url": "https://en.wikipedia.org/wiki/Logical_disjunction"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "implication",
-   "symbol": "\u21d2",
+   "symbol": "⇒",
    "latex": "\\implies",
    "codepoint": "U+21D2",
    "name": "Right Double Arrow",
@@ -261,9 +262,9 @@
    "categories": [
     "logic"
    ],
-   "description": "The conditional: a material \u201cif\u2026then\u201d between statements.",
-   "origins": "The double arrow of 20th-century logical typography, in the same family as \u2192 and \u21d4; U+21D2; TeX: \\implies (amsmath), \\Rightarrow.",
-   "usage": "P \u21d2 Q \u2014 theorem statements; deliberately distinct from the function and limit arrow \u2192.",
+   "description": "The conditional: a material “if…then” between statements.",
+   "origins": "The double arrow of 20th-century logical typography, in the same family as → and ⇔; U+21D2; TeX: \\implies (amsmath), \\Rightarrow.",
+   "usage": "P ⇒ Q — theorem statements; deliberately distinct from the function and limit arrow →.",
    "related": [
     "biconditional",
     "arrow"
@@ -277,13 +278,13 @@
      "url": "https://en.wikipedia.org/wiki/Material_conditional"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "biconditional",
-   "symbol": "\u21d4",
+   "symbol": "⇔",
    "latex": "\\iff",
    "codepoint": "U+21D4",
    "name": "Left Right Double Arrow",
@@ -297,7 +298,7 @@
    ],
    "description": "Both directions of implication at once: the two sides stand or fall together.",
    "origins": "The double-headed arrow for logical equivalence, standard in 20th-century texts; U+21D4; TeX: \\iff (amsmath).",
-   "usage": "\u03c6 \u21d4 \u03c8 \u2014 definitional equivalences and the biconditional form of a criterion.",
+   "usage": "φ ⇔ ψ — definitional equivalences and the biconditional form of a criterion.",
    "related": [
     "implication",
     "identical"
@@ -311,13 +312,13 @@
      "url": "https://en.wikipedia.org/wiki/Biconditional"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "therefore",
-   "symbol": "\u2234",
+   "symbol": "∴",
    "latex": "\\therefore",
    "codepoint": "U+2234",
    "name": "Therefore Sign",
@@ -330,7 +331,7 @@
    ],
    "description": "Marks the concluding step: what follows has been derived.",
    "origins": "The three-dot conclusion mark of 17th-century algebraic writing, abbreviating the Latin ergo; U+2234; TeX: \\therefore (amsmath).",
-   "usage": "P, P \u21d2 Q \u2234 Q \u2014 the informal end of a derivation; its mirror is \u2235 (\u201cbecause\u201d).",
+   "usage": "P, P ⇒ Q ∴ Q — the informal end of a derivation; its mirror is ∵ (“because”).",
    "related": [
     "turnstile"
    ],
@@ -343,13 +344,13 @@
      "url": "https://en.wikipedia.org/wiki/Therefore_sign"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "element-of",
-   "symbol": "\u2208",
+   "symbol": "∈",
    "latex": "\\in",
    "codepoint": "U+2208",
    "name": "Element Of",
@@ -362,8 +363,8 @@
     "set-theory"
    ],
    "description": "The membership relation: x is a member of S.",
-   "origins": "Peano's \u2208 (1889), standing for the Italian \u00e8, \u201cis\u201d; U+2208; TeX: \\in.",
-   "usage": "x \u2208 S \u2014 membership in set theory, type signatures, and the quantifier domains \u2200x \u2208 S.",
+   "origins": "Peano's ∈ (1889), standing for the Italian è, “is”; U+2208; TeX: \\in.",
+   "usage": "x ∈ S — membership in set theory, type signatures, and the quantifier domains ∀x ∈ S.",
    "related": [
     "not-element-of",
     "subset",
@@ -384,7 +385,7 @@
   },
   {
    "id": "not-element-of",
-   "symbol": "\u2209",
+   "symbol": "∉",
    "latex": "\\notin",
    "codepoint": "U+2209",
    "name": "Not An Element Of",
@@ -396,8 +397,8 @@
     "set-theory"
    ],
    "description": "Membership negated: x lies outside S.",
-   "origins": "The negated form of Peano's \u2208; U+2209; TeX: \\notin.",
-   "usage": "x \u2209 S \u2014 exclusions in definitions and the side conditions of theorems.",
+   "origins": "The negated form of Peano's ∈; U+2209; TeX: \\notin.",
+   "usage": "x ∉ S — exclusions in definitions and the side conditions of theorems.",
    "related": [
     "element-of"
    ],
@@ -416,7 +417,7 @@
   },
   {
    "id": "subset",
-   "symbol": "\u2286",
+   "symbol": "⊆",
    "latex": "\\subseteq",
    "codepoint": "U+2286",
    "name": "Subset Of",
@@ -428,8 +429,8 @@
     "set-theory"
    ],
    "description": "Containment: every member of the left set is a member of the right.",
-   "origins": "The subset signs of early-20th-century set notation, in the Cantor\u2013Peano lineage; U+2286; TeX: \\subseteq.",
-   "usage": "A \u2286 B \u2014 containment of sets, \u03c3-algebras and information sets; the reflexive form of \u2282.",
+   "origins": "The subset signs of early-20th-century set notation, in the Cantor–Peano lineage; U+2286; TeX: \\subseteq.",
+   "usage": "A ⊆ B — containment of sets, σ-algebras and information sets; the reflexive form of ⊂.",
    "related": [
     "proper-subset",
     "element-of"
@@ -449,7 +450,7 @@
   },
   {
    "id": "proper-subset",
-   "symbol": "\u2282",
+   "symbol": "⊂",
    "latex": "\\subset",
    "codepoint": "U+2282",
    "name": "Subset Of (Proper)",
@@ -460,9 +461,9 @@
    "categories": [
     "set-theory"
    ],
-   "description": "Containment with something left over: A \u2286 B and A \u2260 B.",
-   "origins": "Same family as \u2286; U+2282; TeX: \\subset. Publishers disagree on whether \u2282 means \u2286 or the strict relation \u2014 always say which.",
-   "usage": "A \u2282 B \u2014 strict containment; check the author's convention before reading a strictness into it.",
+   "description": "Containment with something left over: A ⊆ B and A ≠ B.",
+   "origins": "Same family as ⊆; U+2282; TeX: \\subset. Publishers disagree on whether ⊂ means ⊆ or the strict relation — always say which.",
+   "usage": "A ⊂ B — strict containment; check the author's convention before reading a strictness into it.",
    "related": [
     "subset",
     "not-equal"
@@ -482,7 +483,7 @@
   },
   {
    "id": "union",
-   "symbol": "\u222a",
+   "symbol": "∪",
    "latex": "\\cup",
    "codepoint": "U+222A",
    "name": "Union",
@@ -494,8 +495,8 @@
     "set-theory"
    ],
    "description": "Everything that is in either set.",
-   "origins": "The upright cup of the set-operation notation, descended from the Cantor\u2013Peano tradition; U+222A; TeX: \\cup.",
-   "usage": "A \u222a B \u2014 pooling sets; P(A \u222a B) for events, with inclusion\u2013exclusion bridging it to \u2229.",
+   "origins": "The upright cup of the set-operation notation, descended from the Cantor–Peano tradition; U+222A; TeX: \\cup.",
+   "usage": "A ∪ B — pooling sets; P(A ∪ B) for events, with inclusion–exclusion bridging it to ∩.",
    "related": [
     "intersection",
     "disjunction"
@@ -515,7 +516,7 @@
   },
   {
    "id": "intersection",
-   "symbol": "\u2229",
+   "symbol": "∩",
    "latex": "\\cap",
    "codepoint": "U+2229",
    "name": "Intersection",
@@ -527,8 +528,8 @@
     "set-theory"
    ],
    "description": "Everything the two sets share.",
-   "origins": "The inverted cup, paired with \u222a in the same notation; U+2229; TeX: \\cap.",
-   "usage": "A \u2229 B \u2014 common elements; P(A \u2229 B) for joint events, the \u2227 of events.",
+   "origins": "The inverted cup, paired with ∪ in the same notation; U+2229; TeX: \\cap.",
+   "usage": "A ∩ B — common elements; P(A ∩ B) for joint events, the ∧ of events.",
    "related": [
     "union",
     "conjunction"
@@ -548,7 +549,7 @@
   },
   {
    "id": "empty-set",
-   "symbol": "\u2205",
+   "symbol": "∅",
    "latex": "\\emptyset",
    "codepoint": "U+2205",
    "name": "Empty Set",
@@ -559,9 +560,9 @@
    "categories": [
     "set-theory"
    ],
-   "description": "The set with no members \u2014 the unique set of cardinality zero.",
-   "origins": "The slashed zero \u2205, popularised by the Bourbaki group's \u00c9l\u00e9ments de math\u00e9matique over older forms such as \u00d8 or { }; U+2205; TeX: \\emptyset.",
-   "usage": "\u2205 \u2014 the impossible event P(\u2205) = 0, the neutral element of \u222a, and the base case of constructions.",
+   "description": "The set with no members — the unique set of cardinality zero.",
+   "origins": "The slashed zero ∅, popularised by the Bourbaki group's Éléments de mathématique over older forms such as Ø or { }; U+2205; TeX: \\emptyset.",
+   "usage": "∅ — the impossible event P(∅) = 0, the neutral element of ∪, and the base case of constructions.",
    "related": [
     "union",
     "intersection"
@@ -581,7 +582,7 @@
   },
   {
    "id": "cartesian-product",
-   "symbol": "\u00d7",
+   "symbol": "×",
    "latex": "\\times",
    "codepoint": "U+00D7",
    "name": "Multiplication Sign",
@@ -594,7 +595,7 @@
    ],
    "description": "The cross used for the ordered pairing of sets: all (a, b) with a in A and b in B.",
    "origins": "The multiplication cross of 17th-century arithmetic typography (attributed to Oughtred's Clavis Mathematicae, 1631), reused for set products; U+00D7; TeX: \\times.",
-   "usage": "A \u00d7 B \u2014 sample spaces of joint outcomes and product spaces; kept distinct from the scalar dot \u22c5 and the tensor \u2297.",
+   "usage": "A × B — sample spaces of joint outcomes and product spaces; kept distinct from the scalar dot ⋅ and the tensor ⊗.",
    "related": [
     "dot-operator",
     "tensor-product",
@@ -609,13 +610,13 @@
      "url": "https://en.wikipedia.org/wiki/Cartesian_product"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "maps-to",
-   "symbol": "\u21a6",
+   "symbol": "↦",
    "latex": "\\mapsto",
    "codepoint": "U+21A6",
    "name": "Rightwards Arrow From Bar",
@@ -628,7 +629,7 @@
    ],
    "description": "Defines a function by rule: each input is sent to its output.",
    "origins": "The maplet arrow of the Bourbaki school's function notation; U+21A6; TeX: \\mapsto.",
-   "usage": "x \u21a6 f(x) \u2014 the rule itself, against the type declaration f: A \u2192 B that names it.",
+   "usage": "x ↦ f(x) — the rule itself, against the type declaration f: A → B that names it.",
    "related": [
     "arrow",
     "element-of"
@@ -642,13 +643,13 @@
      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "circled-plus",
-   "symbol": "\u2295",
+   "symbol": "⊕",
    "latex": "\\oplus",
    "codepoint": "U+2295",
    "name": "Circled Plus",
@@ -662,7 +663,7 @@
    ],
    "description": "Addition under a ring: the direct sum of structures, or XOR on bits.",
    "origins": "The ringed binary-operator convention that separates algebraic products from ordinary ones; U+2295; TeX: \\oplus.",
-   "usage": "G \u2295 H \u2014 direct sum of groups and modules; a \u2295 b \u2014 XOR in Boolean algebra and error-correcting codes.",
+   "usage": "G ⊕ H — direct sum of groups and modules; a ⊕ b — XOR in Boolean algebra and error-correcting codes.",
    "related": [
     "tensor-product",
     "circled-dot-operator"
@@ -677,14 +678,14 @@
      "url": "https://en.wikipedia.org/wiki/Direct_sum"
     },
     {
-     "label": "Unicode: Mathematical Operators chart (U+2200\u2013U+22FF)",
+     "label": "Unicode: Mathematical Operators chart (U+2200–U+22FF)",
      "url": "https://www.unicode.org/charts/PDF/U2200.pdf"
     }
    ]
   },
   {
    "id": "tensor-product",
-   "symbol": "\u2297",
+   "symbol": "⊗",
    "latex": "\\otimes",
    "codepoint": "U+2297",
    "name": "Circled Times",
@@ -696,8 +697,8 @@
     "algebra"
    ],
    "description": "The multilinear product that combines two structures into all their pairwise interactions.",
-   "origins": "The ringed times of multilinear algebra, encoding a product \u201clarger\u201d than the ordinary one; U+2297; TeX: \\otimes.",
-   "usage": "V \u2297 W \u2014 tensor product of spaces; |\u03c8\u27e9 \u2297 |\u03c6\u27e9 \u2014 composite quantum states; A \u2297 B \u2014 Kronecker product of matrices.",
+   "origins": "The ringed times of multilinear algebra, encoding a product “larger” than the ordinary one; U+2297; TeX: \\otimes.",
+   "usage": "V ⊗ W — tensor product of spaces; |ψ⟩ ⊗ |φ⟩ — composite quantum states; A ⊗ B — Kronecker product of matrices.",
    "related": [
     "circled-plus",
     "circled-dot-operator",
@@ -713,14 +714,14 @@
      "url": "https://en.wikipedia.org/wiki/Tensor_product"
     },
     {
-     "label": "Unicode: Mathematical Operators chart (U+2200\u2013U+22FF)",
+     "label": "Unicode: Mathematical Operators chart (U+2200–U+22FF)",
      "url": "https://www.unicode.org/charts/PDF/U2200.pdf"
     }
    ]
   },
   {
    "id": "circled-dot-operator",
-   "symbol": "\u2299",
+   "symbol": "⊙",
    "latex": "\\odot",
    "codepoint": "U+2299",
    "name": "Circled Dot Operator",
@@ -734,8 +735,8 @@
     "algebra"
    ],
    "description": "A ringed binary operator that writes an element-wise (Hadamard) product: two equally shaped objects multiplied slot by slot, the circle marking that the operation acts componentwise rather than being the structural product the same glyphs would name without a ring.",
-   "origins": "Encoded as U+2299 in the Unicode Mathematical Operators block (Unicode 1.1, 1993) and exposed by TeX as \\odot; the ringed-operator convention that separates \u2295 (direct sum), \u2297 (tensor product) and \u2299 (componentwise product) comes from 19th\u201320th-century algebraic typography.",
-   "usage": "Element-wise multiplication in the backpropagation note \u2014 \u03b4\u1d38 = \u2207L \u2299 \u03c3\u2032(z\u1d38) \u2014 where \u2299 keeps the Hadamard product distinct from matrix multiplication; also the circle dot product in geometry and a modulation product in engineering.",
+   "origins": "Encoded as U+2299 in the Unicode Mathematical Operators block (Unicode 1.1, 1993) and exposed by TeX as \\odot; the ringed-operator convention that separates ⊕ (direct sum), ⊗ (tensor product) and ⊙ (componentwise product) comes from 19th–20th-century algebraic typography.",
+   "usage": "Element-wise multiplication in the backpropagation note — δᴸ = ∇L ⊙ σ′(zᴸ) — where ⊙ keeps the Hadamard product distinct from matrix multiplication; also the circle dot product in geometry and a modulation product in engineering.",
    "related": [
     "dot-operator",
     "tensor-product",
@@ -747,7 +748,7 @@
    ],
    "sources": [
     {
-     "label": "Unicode: Mathematical Operators chart (U+2200\u2013U+22FF)",
+     "label": "Unicode: Mathematical Operators chart (U+2200–U+22FF)",
      "url": "https://www.unicode.org/charts/PDF/U2200.pdf"
     },
     {
@@ -758,7 +759,7 @@
   },
   {
    "id": "dot-operator",
-   "symbol": "\u22c5",
+   "symbol": "⋅",
    "latex": "\\cdot",
    "codepoint": "U+22C5",
    "name": "Dot Operator",
@@ -770,9 +771,9 @@
    "categories": [
     "algebra"
    ],
-   "description": "The centred dot for multiplication where \u00d7 would be misread as a product of sets.",
-   "origins": "U+22C5, the dot operator that displaced the middle dot \u00b7 of older typography; TeX: \\cdot.",
-   "usage": "a \u22c5 b \u2014 scalar and dot products, field multiplication; also the \u201cper\u201d of units, written m\u22c5s\u207b\u00b9.",
+   "description": "The centred dot for multiplication where × would be misread as a product of sets.",
+   "origins": "U+22C5, the dot operator that displaced the middle dot · of older typography; TeX: \\cdot.",
+   "usage": "a ⋅ b — scalar and dot products, field multiplication; also the “per” of units, written m⋅s⁻¹.",
    "related": [
     "circled-dot-operator",
     "cartesian-product"
@@ -787,14 +788,14 @@
      "url": "https://en.wikipedia.org/wiki/Dot_product"
     },
     {
-     "label": "Unicode: Mathematical Operators chart (U+2200\u2013U+22FF)",
+     "label": "Unicode: Mathematical Operators chart (U+2200–U+22FF)",
      "url": "https://www.unicode.org/charts/PDF/U2200.pdf"
     }
    ]
   },
   {
    "id": "isomorphism",
-   "symbol": "\u2245",
+   "symbol": "≅",
    "latex": "\\cong",
    "codepoint": "U+2245",
    "name": "Congruent To",
@@ -808,7 +809,7 @@
    ],
    "description": "Same up to relabelling: a structure-preserving bijection in both directions.",
    "origins": "U+2245; TeX: \\cong; shared by algebra (isomorphism), geometry (congruence) and number theory (modular congruence).",
-   "usage": "G \u2245 H \u2014 groups, spaces or models that differ only in naming; \u2245 says the map, not the elements, is what matters.",
+   "usage": "G ≅ H — groups, spaces or models that differ only in naming; ≅ says the map, not the elements, is what matters.",
    "related": [
     "identical",
     "angle-brackets"
@@ -829,7 +830,7 @@
   },
   {
    "id": "angle-brackets",
-   "symbol": "\u27e8\u27e9",
+   "symbol": "⟨⟩",
    "latex": "\\langle, \\rangle",
    "codepoint": "U+27E8 U+27E9",
    "name": "Mathematical Angle Brackets",
@@ -842,8 +843,8 @@
     "algebra"
    ],
    "description": "Chevrons that delimit inner products, generators and tuples without the ambiguity of parentheses.",
-   "origins": "The Mathematical Angle Brackets of Unicode 3.1 (2001), fixing \u27e8\u27e9 as a pair distinct from < >; TeX: \\langle, \\rangle.",
-   "usage": "\u27e8x, y\u27e9 \u2014 inner products; \u27e8g\u27e9 \u2014 the subgroup generated by g; the bra-ket \u27e8\u03c8|\u03c6\u27e9 of quantum notation uses the same family.",
+   "origins": "The Mathematical Angle Brackets of Unicode 3.1 (2001), fixing ⟨⟩ as a pair distinct from < >; TeX: \\langle, \\rangle.",
+   "usage": "⟨x, y⟩ — inner products; ⟨g⟩ — the subgroup generated by g; the bra-ket ⟨ψ|φ⟩ of quantum notation uses the same family.",
    "related": [
     "dot-operator",
     "tensor-product"
@@ -858,14 +859,14 @@
      "url": "https://en.wikipedia.org/wiki/Inner_product_space"
     },
     {
-     "label": "Unicode: Miscellaneous Mathematical Symbols-A chart (U+27E8\u2013U+27FF)",
+     "label": "Unicode: Miscellaneous Mathematical Symbols-A chart (U+27E8–U+27FF)",
      "url": "https://www.unicode.org/charts/PDF/U27E8.pdf"
     }
    ]
   },
   {
    "id": "integral",
-   "symbol": "\u222b",
+   "symbol": "∫",
    "latex": "\\int",
    "codepoint": "U+222B",
    "name": "Integral Sign",
@@ -877,8 +878,8 @@
     "analysis"
    ],
    "description": "The elongated S for summa: accumulation of a quantity over a continuum.",
-   "origins": "Drawn by Leibniz (1675) for the integral of the calculus; U+222B; TeX: \\int; the closed variant \u222e (U+222E) adds \u201caround a contour\u201d.",
-   "usage": "\u222b f dx \u2014 areas, probabilities and expectations as integrals; \u222e for contour integrals in the theorems of vector calculus.",
+   "origins": "Drawn by Leibniz (1675) for the integral of the calculus; U+222B; TeX: \\int; the closed variant ∮ (U+222E) adds “around a contour”.",
+   "usage": "∫ f dx — areas, probabilities and expectations as integrals; ∮ for contour integrals in the theorems of vector calculus.",
    "related": [
     "partial",
     "summation"
@@ -899,7 +900,7 @@
   },
   {
    "id": "partial",
-   "symbol": "\u2202",
+   "symbol": "∂",
    "latex": "\\partial",
    "codepoint": "U+2202",
    "name": "Partial Derivative Symbol",
@@ -911,8 +912,8 @@
     "analysis"
    ],
    "description": "Differentiation with respect to one variable while the rest are held fixed.",
-   "origins": "The curly d of partial differentiation, in use among 18th\u201319th-century analysts (Legendre, Jacobi); U+2202; TeX: \\partial.",
-   "usage": "\u2202f/\u2202x \u2014 partial derivatives and PDEs; \u2202L/\u2202w \u2014 the gradients of the loss in the optimisation notes.",
+   "origins": "The curly d of partial differentiation, in use among 18th–19th-century analysts (Legendre, Jacobi); U+2202; TeX: \\partial.",
+   "usage": "∂f/∂x — partial derivatives and PDEs; ∂L/∂w — the gradients of the loss in the optimisation notes.",
    "related": [
     "nabla",
     "delta"
@@ -933,7 +934,7 @@
   },
   {
    "id": "nabla",
-   "symbol": "\u2207",
+   "symbol": "∇",
    "latex": "\\nabla",
    "codepoint": "U+2207",
    "name": "Nabla",
@@ -946,8 +947,8 @@
     "analysis"
    ],
    "description": "The differential operator that reads a field as gradient, divergence and curl depending on how it is applied.",
-   "origins": "The inverted delta used by Hamilton (1830s) for vector operations, later named \u201cnabla\u201d after the harp-shaped Greek instrument; U+2207; TeX: \\nabla.",
-   "usage": "\u2207f, \u2207\u00b7F, \u2207\u00d7F \u2014 gradient, divergence, curl; \u2207L \u2014 the gradient step of backpropagation; \u0394 = \u2207\u00b2 in physics notation.",
+   "origins": "The inverted delta used by Hamilton (1830s) for vector operations, later named “nabla” after the harp-shaped Greek instrument; U+2207; TeX: \\nabla.",
+   "usage": "∇f, ∇·F, ∇×F — gradient, divergence, curl; ∇L — the gradient step of backpropagation; Δ = ∇² in physics notation.",
    "related": [
     "partial",
     "capital-delta",
@@ -969,7 +970,7 @@
   },
   {
    "id": "infinity",
-   "symbol": "\u221e",
+   "symbol": "∞",
    "latex": "\\infty",
    "codepoint": "U+221E",
    "name": "Infinity",
@@ -982,7 +983,7 @@
    ],
    "description": "No bound: the limit that is never reached, and the size of the unbounded.",
    "origins": "The lemniscate of John Wallis (1655), from the Latin infinitas; U+221E; TeX: \\infty.",
-   "usage": "x \u2192 \u221e \u2014 limits and asymptotics; [\u2212\u221e, \u221e] \u2014 the extended reals; \u221e as the horizon of unbounded operators.",
+   "usage": "x → ∞ — limits and asymptotics; [−∞, ∞] — the extended reals; ∞ as the horizon of unbounded operators.",
    "related": [
     "much-less",
     "proportional"
@@ -1003,7 +1004,7 @@
   },
   {
    "id": "proportional",
-   "symbol": "\u221d",
+   "symbol": "∝",
    "latex": "\\propto",
    "codepoint": "U+221D",
    "name": "Proportional To",
@@ -1014,9 +1015,9 @@
    "categories": [
     "analysis"
    ],
-   "description": "Two quantities that keep a fixed ratio: f = c\u00b7g for some constant c.",
+   "description": "Two quantities that keep a fixed ratio: f = c·g for some constant c.",
    "origins": "The proportionality sign of English mathematical printing, standard in the 20th century; U+221D; TeX: \\propto.",
-   "usage": "F \u221d 1/r\u00b2 \u2014 scaling laws and rate statements: a claim about shape only, never about scale.",
+   "usage": "F ∝ 1/r² — scaling laws and rate statements: a claim about shape only, never about scale.",
    "related": [
     "much-less",
     "dot-operator"
@@ -1036,7 +1037,7 @@
   },
   {
    "id": "summation",
-   "symbol": "\u2211",
+   "symbol": "∑",
    "latex": "\\sum",
    "codepoint": "U+2211",
    "name": "N-Ary Summation",
@@ -1049,7 +1050,7 @@
    ],
    "description": "Adds a family of terms indexed over a range.",
    "origins": "Capital sigma as the summation operator, standard since Euler's century; U+2211; TeX: \\sum with limits.",
-   "usage": "\u2211\u1d62 x\u1d62 \u2014 means, variances, losses and series; the discrete twin of \u222b.",
+   "usage": "∑ᵢ xᵢ — means, variances, losses and series; the discrete twin of ∫.",
    "related": [
     "integral",
     "sigma"
@@ -1064,13 +1065,13 @@
      "url": "https://en.wikipedia.org/wiki/Summation"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "less-equal",
-   "symbol": "\u2264",
+   "symbol": "≤",
    "latex": "\\le",
    "codepoint": "U+2264",
    "name": "Less-Than Or Equal To",
@@ -1082,8 +1083,8 @@
     "order"
    ],
    "description": "Order with the boundary included: below, or exactly at.",
-   "origins": "The \u201cor equal\u201d inequality of 20th-century printing (an older cut is \u2a7d); U+2264; TeX: \\le.",
-   "usage": "a \u2264 b \u2014 bounds and constraints in optimisation, inequalities in analysis, and the \u2264 of complexity upper bounds.",
+   "origins": "The “or equal” inequality of 20th-century printing (an older cut is ⩽); U+2264; TeX: \\le.",
+   "usage": "a ≤ b — bounds and constraints in optimisation, inequalities in analysis, and the ≤ of complexity upper bounds.",
    "related": [
     "greater-equal",
     "much-less"
@@ -1097,13 +1098,13 @@
      "url": "https://en.wikipedia.org/wiki/Inequality_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "greater-equal",
-   "symbol": "\u2265",
+   "symbol": "≥",
    "latex": "\\ge",
    "codepoint": "U+2265",
    "name": "Greater-Than Or Equal To",
@@ -1115,8 +1116,8 @@
     "order"
    ],
    "description": "Order with the boundary included from above.",
-   "origins": "Companion of \u2264 in the same printing convention; U+2265; TeX: \\ge.",
-   "usage": "a \u2265 b \u2014 lower bounds, non-negativity constraints (\u03bb \u2265 0) and \u201cat least n\u201d claims.",
+   "origins": "Companion of ≤ in the same printing convention; U+2265; TeX: \\ge.",
+   "usage": "a ≥ b — lower bounds, non-negativity constraints (λ ≥ 0) and “at least n” claims.",
    "related": [
     "less-equal",
     "lambda"
@@ -1130,13 +1131,13 @@
      "url": "https://en.wikipedia.org/wiki/Inequality_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "not-equal",
-   "symbol": "\u2260",
+   "symbol": "≠",
    "latex": "\\neq",
    "codepoint": "U+2260",
    "name": "Not Equal To",
@@ -1149,7 +1150,7 @@
    ],
    "description": "The values differ.",
    "origins": "The negated equals of 20th-century typography; U+2260; TeX: \\neq.",
-   "usage": "a \u2260 b \u2014 strict difference, kept apart from \u2261 (identity) and \u2248 (approximate).",
+   "usage": "a ≠ b — strict difference, kept apart from ≡ (identity) and ≈ (approximate).",
    "related": [
     "identical",
     "approximate",
@@ -1164,13 +1165,13 @@
      "url": "https://en.wikipedia.org/wiki/Equality_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "identical",
-   "symbol": "\u2261",
+   "symbol": "≡",
    "latex": "\\equiv",
    "codepoint": "U+2261",
    "name": "Identical To",
@@ -1183,8 +1184,8 @@
     "order"
    ],
    "description": "Stronger than =: the same object, or the same remainder under a modulus.",
-   "origins": "The triple bar of identity and congruence \u2014 Gauss's congruence notation in the Disquisitiones (1801) made \u2261 standard for \u201csame remainder mod n\u201d; U+2261; TeX: \\equiv.",
-   "usage": "a \u2261 b (mod n) \u2014 congruence; f \u2261 g \u2014 identity of functions; definitional equality in type theory.",
+   "origins": "The triple bar of identity and congruence — Gauss's congruence notation in the Disquisitiones (1801) made ≡ standard for “same remainder mod n”; U+2261; TeX: \\equiv.",
+   "usage": "a ≡ b (mod n) — congruence; f ≡ g — identity of functions; definitional equality in type theory.",
    "related": [
     "not-equal",
     "isomorphism",
@@ -1199,13 +1200,13 @@
      "url": "https://en.wikipedia.org/wiki/Congruence_relation"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "approximate",
-   "symbol": "\u2248",
+   "symbol": "≈",
    "latex": "\\approx",
    "codepoint": "U+2248",
    "name": "Almost Equal To",
@@ -1218,7 +1219,7 @@
    ],
    "description": "Close enough for the purpose at hand, at a stated precision.",
    "origins": "The double-waved similarity sign; U+2248; TeX: \\approx.",
-   "usage": "\u03c0 \u2248 3.14159 \u2014 numerical values and reported estimates; distinct from \u223c (a relation between laws) and \u2261 (identity).",
+   "usage": "π ≈ 3.14159 — numerical values and reported estimates; distinct from ∼ (a relation between laws) and ≡ (identity).",
    "related": [
     "distributed-as",
     "not-equal",
@@ -1239,7 +1240,7 @@
   },
   {
    "id": "distributed-as",
-   "symbol": "\u223c",
+   "symbol": "∼",
    "latex": "\\sim",
    "codepoint": "U+223C",
    "name": "Tilde",
@@ -1253,7 +1254,7 @@
    ],
    "description": "A relation of likeness: in probability, the law a random variable follows.",
    "origins": "The tilde of similarity and distributional notation; U+223C; TeX: \\sim.",
-   "usage": "X \u223c N(0, 1) \u2014 the distribution of X; A \u223c B \u2014 similar figures; f \u223c g \u2014 asymptotic equivalence of functions.",
+   "usage": "X ∼ N(0, 1) — the distribution of X; A ∼ B — similar figures; f ∼ g — asymptotic equivalence of functions.",
    "related": [
     "approximate",
     "expectation",
@@ -1274,7 +1275,7 @@
   },
   {
    "id": "much-less",
-   "symbol": "\u226a",
+   "symbol": "≪",
    "latex": "\\ll",
    "codepoint": "U+226A",
    "name": "Much Less Than",
@@ -1285,9 +1286,9 @@
    "categories": [
     "order"
    ],
-   "description": "Not merely smaller \u2014 small enough that the leading behaviour ignores it.",
+   "description": "Not merely smaller — small enough that the leading behaviour ignores it.",
    "origins": "The doubled inequality of asymptotic comparison; U+226A; TeX: \\ll.",
-   "usage": "\u03b5 \u226a 1 \u2014 the regime where perturbation expansions hold; n \u226b 1 \u2014 the large-sample limit behind asymptotic arguments.",
+   "usage": "ε ≪ 1 — the regime where perturbation expansions hold; n ≫ 1 — the large-sample limit behind asymptotic arguments.",
    "related": [
     "much-greater",
     "proportional",
@@ -1308,7 +1309,7 @@
   },
   {
    "id": "much-greater",
-   "symbol": "\u226b",
+   "symbol": "≫",
    "latex": "\\gg",
    "codepoint": "U+226B",
    "name": "Much Greater Than",
@@ -1320,8 +1321,8 @@
     "order"
    ],
    "description": "Large enough that everything smaller is dropped at leading order.",
-   "origins": "Counterpart of \u226a in the same asymptotic family; U+226B; TeX: \\gg.",
-   "usage": "N \u226b 1 \u2014 dominance in scaling arguments and the thermodynamic limit.",
+   "origins": "Counterpart of ≪ in the same asymptotic family; U+226B; TeX: \\gg.",
+   "usage": "N ≫ 1 — dominance in scaling arguments and the thermodynamic limit.",
    "related": [
     "much-less"
    ],
@@ -1340,7 +1341,7 @@
   },
   {
    "id": "plus-minus",
-   "symbol": "\u00b1",
+   "symbol": "±",
    "latex": "\\pm",
    "codepoint": "U+00B1",
    "name": "Plus-Minus Sign",
@@ -1352,8 +1353,8 @@
     "order"
    ],
    "description": "A value together with its uncertainty, or the two outcomes of a sign choice.",
-   "origins": "The plus-over-minus of the French \u201cplus ou moins\u201d, standard for error and interval notation; U+00B1; TeX: \\pm.",
-   "usage": "x \u00b1 \u03c3 \u2014 measurement uncertainty and confidence intervals; (a \u00b1 b)\u00b2 \u2014 both signs in the expansion.",
+   "origins": "The plus-over-minus of the French “plus ou moins”, standard for error and interval notation; U+00B1; TeX: \\pm.",
+   "usage": "x ± σ — measurement uncertainty and confidence intervals; (a ± b)² — both signs in the expansion.",
    "related": [
     "approximate",
     "sigma"
@@ -1367,13 +1368,13 @@
      "url": "https://en.wikipedia.org/wiki/Plus-minus_sign"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "expectation",
-   "symbol": "\ud835\udd3c",
+   "symbol": "𝔼",
    "latex": "\\mathbb{E}",
    "codepoint": "U+1D53C",
    "name": "Double-Struck E",
@@ -1387,7 +1388,7 @@
    ],
    "description": "The operator that averages a random quantity over its law: the probability-weighted mean.",
    "origins": "The blackboard-bold E of the double-struck operator family (Mathematical Alphanumeric Symbols, Unicode 3.1, 2001); TeX: \\mathbb{E}.",
-   "usage": "\ud835\udd3c[X] \u2014 expectation behind estimators, variances and risks; \ud835\udd3c[X | Y] \u2014 conditional expectation.",
+   "usage": "𝔼[X] — expectation behind estimators, variances and risks; 𝔼[X | Y] — conditional expectation.",
    "related": [
     "mu",
     "sigma",
@@ -1409,7 +1410,7 @@
   },
   {
    "id": "independent",
-   "symbol": "\u22a5",
+   "symbol": "⊥",
    "latex": "\\perp",
    "codepoint": "U+22A5",
    "name": "Up Tack",
@@ -1422,8 +1423,8 @@
     "probability"
    ],
    "description": "No coupling: in probability the joint law factorises; in geometry the directions meet at a right angle.",
-   "origins": "The up tack \u22a5 of geometry, reused for statistical independence and orthogonality; U+22A5; TeX: \\perp.",
-   "usage": "X \u22a5 Y \u2014 independence (X \u22a5 Y | Z conditional); v \u22a5 w \u2014 perpendicular vectors; orthogonal parameters in a model.",
+   "origins": "The up tack ⊥ of geometry, reused for statistical independence and orthogonality; U+22A5; TeX: \\perp.",
+   "usage": "X ⊥ Y — independence (X ⊥ Y | Z conditional); v ⊥ w — perpendicular vectors; orthogonal parameters in a model.",
    "related": [
     "conditional-bar",
     "expectation"
@@ -1458,8 +1459,8 @@
     "probability"
    ],
    "description": "The most overloaded glyph in the corpus: conditioning in probability, comprehension in set theory, divisibility in number theory, restriction of a map.",
-   "origins": "The ASCII vertical bar (U+007C) taken over by 20th-century mathematics for \u201cgiven\u201d and \u201csuch that\u201d; TeX: | and \\mid.",
-   "usage": "P(A | B) \u2014 conditioning; {x | P(x)} \u2014 set-builder; a | b \u2014 \u201ca divides b\u201d; f|_A \u2014 restriction of a map.",
+   "origins": "The ASCII vertical bar (U+007C) taken over by 20th-century mathematics for “given” and “such that”; TeX: | and \\mid.",
+   "usage": "P(A | B) — conditioning; {x | P(x)} — set-builder; a | b — “a divides b”; f|_A — restriction of a map.",
    "related": [
     "distributed-as",
     "expectation",
@@ -1475,7 +1476,7 @@
      "url": "https://en.wikipedia.org/wiki/Conditional_probability"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
@@ -1493,9 +1494,9 @@
    "categories": [
     "probability"
    ],
-   "description": "The sample linear correlation: a Latin letter by Fisher's convention, with \u03c1 reserved for the population value.",
-   "origins": "Karl Pearson's correlation coefficient (1890s), written r for the sample statistic and \u03c1 for the parameter, under Fisher's convention that statistics take Latin letters and parameters Greek ones.",
-   "usage": "r \u2208 [\u22121, 1] \u2014 linear association in a sample; report it with the scatter it summarises, since r alone hides nonlinearity and outliers.",
+   "description": "The sample linear correlation: a Latin letter by Fisher's convention, with ρ reserved for the population value.",
+   "origins": "Karl Pearson's correlation coefficient (1890s), written r for the sample statistic and ρ for the parameter, under Fisher's convention that statistics take Latin letters and parameters Greek ones.",
+   "usage": "r ∈ [−1, 1] — linear association in a sample; report it with the scatter it summarises, since r alone hides nonlinearity and outliers.",
    "related": [
     "rho",
     "independent"
@@ -1515,7 +1516,7 @@
   },
   {
    "id": "alpha",
-   "symbol": "\u03b1",
+   "symbol": "α",
    "latex": "\\alpha",
    "codepoint": "U+03B1",
    "name": "Alpha",
@@ -1527,8 +1528,8 @@
     "parameters"
    ],
    "description": "First Greek letter: in testing, the rate of false alarms you agree to tolerate.",
-   "origins": "Greek alpha (\u0391), the first letter, adopted as the significance level of a test in Neyman\u2013Pearson theory (1930s); U+03B1; TeX: \\alpha.",
-   "usage": "\u03b1 = 0.05 \u2014 the type-I error rate; also learning rates, exponents and the fine-structure constant.",
+   "origins": "Greek alpha (Α), the first letter, adopted as the significance level of a test in Neyman–Pearson theory (1930s); U+03B1; TeX: \\alpha.",
+   "usage": "α = 0.05 — the type-I error rate; also learning rates, exponents and the fine-structure constant.",
    "related": [
     "beta",
     "theta"
@@ -1549,7 +1550,7 @@
   },
   {
    "id": "beta",
-   "symbol": "\u03b2",
+   "symbol": "β",
    "latex": "\\beta",
    "codepoint": "U+03B2",
    "name": "Beta",
@@ -1560,9 +1561,9 @@
    "categories": [
     "parameters"
    ],
-   "description": "Second Greek letter: the miss rate \u2014 failing to detect an effect that is there.",
-   "origins": "Greek beta (\u0392); the pair \u03b1/\u03b2 for the two error rates arrives with the Neyman\u2013Pearson testing framework (1930s); U+03B2; TeX: \\beta.",
-   "usage": "\u03b2 \u2014 type-II error, with power = 1 \u2212 \u03b2; \u03b2 \u2014 regression coefficients and the beta distribution.",
+   "description": "Second Greek letter: the miss rate — failing to detect an effect that is there.",
+   "origins": "Greek beta (Β); the pair α/β for the two error rates arrives with the Neyman–Pearson testing framework (1930s); U+03B2; TeX: \\beta.",
+   "usage": "β — type-II error, with power = 1 − β; β — regression coefficients and the beta distribution.",
    "related": [
     "alpha",
     "theta"
@@ -1582,7 +1583,7 @@
   },
   {
    "id": "epsilon",
-   "symbol": "\u03b5",
+   "symbol": "ε",
    "latex": "\\varepsilon",
    "codepoint": "U+03B5",
    "name": "Epsilon",
@@ -1595,8 +1596,8 @@
     "parameters"
    ],
    "description": "The stand-in for an arbitrarily small positive quantity: how close is close enough.",
-   "origins": "Greek epsilon (\u0395); the \u03b5\u2013\u03b4 pair that made limits rigorous is Weierstrass's (1870s); U+03B5; TeX: \\varepsilon (or \\epsilon).",
-   "usage": "\u03b5 > 0 \u2014 tolerances, error bounds, perturbation parameters; in numerical work, the stopping threshold.",
+   "origins": "Greek epsilon (Ε); the ε–δ pair that made limits rigorous is Weierstrass's (1870s); U+03B5; TeX: \\varepsilon (or \\epsilon).",
+   "usage": "ε > 0 — tolerances, error bounds, perturbation parameters; in numerical work, the stopping threshold.",
    "related": [
     "delta",
     "much-less",
@@ -1618,7 +1619,7 @@
   },
   {
    "id": "delta",
-   "symbol": "\u03b4",
+   "symbol": "δ",
    "latex": "\\delta",
    "codepoint": "U+03B4",
    "name": "Delta",
@@ -1631,8 +1632,8 @@
     "parameters"
    ],
    "description": "Small letter delta: an infinitesimal change, an index selector, or the error signal of a layer.",
-   "origins": "Greek delta (\u0394/\u03b4), the fourth letter, used for differences since the 18th century; U+03B4; TeX: \\delta.",
-   "usage": "\u03b4\u1d38 \u2014 the backpropagation error signal; \u03b4(x) \u2014 the Dirac delta; \u03b5\u2013\u03b4 limits \u2014 the small increment.",
+   "origins": "Greek delta (Δ/δ), the fourth letter, used for differences since the 18th century; U+03B4; TeX: \\delta.",
+   "usage": "δᴸ — the backpropagation error signal; δ(x) — the Dirac delta; ε–δ limits — the small increment.",
    "related": [
     "epsilon",
     "capital-delta",
@@ -1656,7 +1657,7 @@
   },
   {
    "id": "capital-delta",
-   "symbol": "\u0394",
+   "symbol": "Δ",
    "latex": "\\Delta",
    "codepoint": "U+0394",
    "name": "Capital Delta",
@@ -1668,9 +1669,9 @@
    "categories": [
     "parameters"
    ],
-   "description": "A finite, measurable change \u2014 the counterpart of the infinitesimal \u03b4.",
-   "origins": "Greek capital delta (\u0394), its triangular shape read as \u201cdifference\u201d; used for finite differences since the 18th century; U+0394; TeX: \\Delta.",
-   "usage": "\u0394x \u2014 a finite increment; \u0394t \u2014 a time step; \u0394 \u2014 the Laplacian in physics notation, where mathematics writes \u2207\u00b2.",
+   "description": "A finite, measurable change — the counterpart of the infinitesimal δ.",
+   "origins": "Greek capital delta (Δ), its triangular shape read as “difference”; used for finite differences since the 18th century; U+0394; TeX: \\Delta.",
+   "usage": "Δx — a finite increment; Δt — a time step; Δ — the Laplacian in physics notation, where mathematics writes ∇².",
    "related": [
     "delta",
     "nabla"
@@ -1690,7 +1691,7 @@
   },
   {
    "id": "theta",
-   "symbol": "\u03b8",
+   "symbol": "θ",
    "latex": "\\theta",
    "codepoint": "U+03B8",
    "name": "Theta",
@@ -1702,8 +1703,8 @@
     "parameters"
    ],
    "description": "The generic unknown: the parameter a model is trying to pin down.",
-   "origins": "Greek theta (\u0398); Fisher's convention fixes Greek letters for parameters and Latin letters for the statistics computed from data; U+03B8; TeX: \\theta.",
-   "usage": "\u03b8 \u2014 the true parameter, \u03b8\u0302 \u2014 its estimate, L(\u03b8) \u2014 the likelihood over it.",
+   "origins": "Greek theta (Θ); Fisher's convention fixes Greek letters for parameters and Latin letters for the statistics computed from data; U+03B8; TeX: \\theta.",
+   "usage": "θ — the true parameter, θ̂ — its estimate, L(θ) — the likelihood over it.",
    "related": [
     "mu",
     "sigma",
@@ -1724,7 +1725,7 @@
   },
   {
    "id": "mu",
-   "symbol": "\u03bc",
+   "symbol": "μ",
    "latex": "\\mu",
    "codepoint": "U+03BC",
    "name": "Mu",
@@ -1737,8 +1738,8 @@
     "parameters"
    ],
    "description": "The mean of a distribution, and more generally any measure over a space.",
-   "origins": "Greek mu (\u039c); \u03bc for the average and for the measure in Lebesgue's measure theory (1902); U+03BC; TeX: \\mu.",
-   "usage": "\u03bc = \ud835\udd3c[X] \u2014 location of a law; \u03bc(A) \u2014 the measure of a set; \u03bc in units (micrometre).",
+   "origins": "Greek mu (Μ); μ for the average and for the measure in Lebesgue's measure theory (1902); U+03BC; TeX: \\mu.",
+   "usage": "μ = 𝔼[X] — location of a law; μ(A) — the measure of a set; μ in units (micrometre).",
    "related": [
     "expectation",
     "sigma",
@@ -1760,7 +1761,7 @@
   },
   {
    "id": "sigma",
-   "symbol": "\u03c3",
+   "symbol": "σ",
    "latex": "\\sigma",
    "codepoint": "U+03C3",
    "name": "Sigma",
@@ -1772,9 +1773,9 @@
    "categories": [
     "parameters"
    ],
-   "description": "Spread of a distribution, step size of an update, and the \u03c3 that makes sets measurable.",
-   "origins": "Greek sigma (\u03a3); \u03c3 for the standard deviation of a normal law and for the \u03c3-algebra of measurable sets (Lebesgue); U+03C3; TeX: \\sigma.",
-   "usage": "\u03c3\u00b2 \u2014 variance, \u03c3 \u2014 standard deviation and SGD step size; \u03c3-algebra \u2014 the family of sets a measure is defined on.",
+   "description": "Spread of a distribution, step size of an update, and the σ that makes sets measurable.",
+   "origins": "Greek sigma (Σ); σ for the standard deviation of a normal law and for the σ-algebra of measurable sets (Lebesgue); U+03C3; TeX: \\sigma.",
+   "usage": "σ² — variance, σ — standard deviation and SGD step size; σ-algebra — the family of sets a measure is defined on.",
    "related": [
     "mu",
     "theta",
@@ -1797,7 +1798,7 @@
   },
   {
    "id": "lambda",
-   "symbol": "\u03bb",
+   "symbol": "λ",
    "latex": "\\lambda",
    "codepoint": "U+03BB",
    "name": "Lambda",
@@ -1810,8 +1811,8 @@
     "parameters"
    ],
    "description": "Whatever scales without changing direction: an eigenvalue, a multiplier, an arrival rate.",
-   "origins": "Greek lambda (\u039b), the seventh letter, adopted for eigenvalues and multipliers in 19th\u201320th-century analysis; U+03BB; TeX: \\lambda.",
-   "usage": "Av = \u03bbv \u2014 eigenvalues; \u03bb \u2265 0 \u2014 the Lagrange multiplier or the regularisation strength; \u03bb \u2014 Poisson arrival rate.",
+   "origins": "Greek lambda (Λ), the seventh letter, adopted for eigenvalues and multipliers in 19th–20th-century analysis; U+03BB; TeX: \\lambda.",
+   "usage": "Av = λv — eigenvalues; λ ≥ 0 — the Lagrange multiplier or the regularisation strength; λ — Poisson arrival rate.",
    "related": [
     "rho",
     "beta",
@@ -1834,7 +1835,7 @@
   },
   {
    "id": "rho",
-   "symbol": "\u03c1",
+   "symbol": "ρ",
    "latex": "\\rho",
    "codepoint": "U+03C1",
    "name": "Rho",
@@ -1847,8 +1848,8 @@
     "parameters"
    ],
    "description": "How tightly two things move together, or how much stuff sits at a point.",
-   "origins": "Greek rho (\u03a1); Pearson's correlation coefficient \u03c1 for the population value against r for the sample; U+03C1; TeX: \\rho.",
-   "usage": "\u03c1(X, Y) \u2014 the population correlation; \u03c1 \u2014 mass or charge density; \u03c1(A) \u2014 the spectral radius of a matrix.",
+   "origins": "Greek rho (Ρ); Pearson's correlation coefficient ρ for the population value against r for the sample; U+03C1; TeX: \\rho.",
+   "usage": "ρ(X, Y) — the population correlation; ρ — mass or charge density; ρ(A) — the spectral radius of a matrix.",
    "related": [
     "correlation-coefficient",
     "theta",
@@ -1883,8 +1884,8 @@
     "notation"
    ],
    "description": "Introduces notation: the left side is being defined, not shown to equal the right.",
-   "origins": "The := of set theory and computer science (also \u2254, U+2254); TeX writes it as :=, with \\coloneqq (mathtools) for the spaced form.",
-   "usage": "f(x) := x\u00b2 \u2014 a definition; kept distinct from = (a claim to be proved) and \u2261 (identity).",
+   "origins": "The := of set theory and computer science (also ≔, U+2254); TeX writes it as :=, with \\coloneqq (mathtools) for the spaced form.",
+   "usage": "f(x) := x² — a definition; kept distinct from = (a claim to be proved) and ≡ (identity).",
    "related": [
     "identical",
     "coloneqq",
@@ -1900,13 +1901,13 @@
      "url": "https://en.wikipedia.org/wiki/Assignment_(computer_science)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "coloneqq",
-   "symbol": "\u225c",
+   "symbol": "≜",
    "latex": "\\triangleq",
    "codepoint": "U+225C",
    "name": "Delta Equal To",
@@ -1920,7 +1921,7 @@
    ],
    "description": "Definition with a triangle: the left is shorthand for the right.",
    "origins": "U+225C, the delta-equal-to of engineering and physics typography; TeX: \\triangleq.",
-   "usage": "A \u225c B \u2014 defining a quantity inline, common in the physics-flavoured notes where := would read as an assignment.",
+   "usage": "A ≜ B — defining a quantity inline, common in the physics-flavoured notes where := would read as an assignment.",
    "related": [
     "defined-as",
     "identical"
@@ -1930,17 +1931,17 @@
    ],
    "sources": [
     {
-     "label": "Unicode: Mathematical Operators chart (U+2200\u2013U+22FF)",
+     "label": "Unicode: Mathematical Operators chart (U+2200–U+22FF)",
      "url": "https://www.unicode.org/charts/PDF/U2200.pdf"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
     }
    ]
   },
   {
    "id": "arrow",
-   "symbol": "\u2192",
+   "symbol": "→",
    "latex": "\\to",
    "codepoint": "U+2192",
    "name": "Rightwards Arrow",
@@ -1954,7 +1955,7 @@
    ],
    "description": "The workhorse arrow: a function's type, a sequence's limit, an informal implication.",
    "origins": "The right arrow of set-theoretic function notation, standard in the 20th century; U+2192; TeX: \\to.",
-   "usage": "f: A \u2192 B \u2014 the type of a function; x\u2099 \u2192 x \u2014 convergence; P \u2192 Q \u2014 informal implication, weaker in feel than \u21d2.",
+   "usage": "f: A → B — the type of a function; xₙ → x — convergence; P → Q — informal implication, weaker in feel than ⇒.",
    "related": [
     "maps-to",
     "implication",
@@ -1970,7 +1971,388 @@
      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
     },
     {
-     "label": "Cajori, F. (1928\u201329). A History of Mathematical Notations."
+     "label": "Cajori, F. (1928–29). A History of Mathematical Notations."
+    }
+   ]
+  },
+  {
+   "id": "option-delta",
+   "symbol": "Δ",
+   "latex": "\\Delta",
+   "codepoint": "U+0394",
+   "name": "Option Delta",
+   "aliases": [
+    "hedge ratio",
+    "spot sensitivity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The option Greek that measures how much the option's value moves when the underlying moves by one unit.",
+   "origins": "From the delta of the Black–Scholes model (1973) and the hedging practice that followed; the glyph is the capital delta, shared with the finite-increment Δ.",
+   "usage": "Δ = ∂V/∂S. Calls lie in [0,1], puts in [−1,0]; the delta is the hedge ratio and, under risk-neutral pricing, approximately the risk-neutral probability of finishing in the money.",
+   "related": [
+    "capital-delta",
+    "option-gamma",
+    "vega"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Greeks (finance)",
+     "url": "https://en.wikipedia.org/wiki/Greeks_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "option-gamma",
+   "symbol": "Γ",
+   "latex": "\\Gamma",
+   "codepoint": "U+0393",
+   "name": "Option Gamma",
+   "aliases": [
+    "curvature",
+    "delta sensitivity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The second derivative of option value with respect to the underlying: how fast delta itself changes.",
+   "origins": "The second-order Greek of the Black–Scholes framework; the glyph is the capital gamma of the Greek alphabet.",
+   "usage": "Γ = ∂²V/∂S² = ∂Δ/∂S. Largest near the money and near expiry; long options are long gamma, short options short gamma.",
+   "related": [
+    "option-delta",
+    "vega"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Greeks (finance)",
+     "url": "https://en.wikipedia.org/wiki/Greeks_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "vega",
+   "symbol": "ν",
+   "latex": "\\nu",
+   "codepoint": "U+03BD",
+   "name": "Vega",
+   "aliases": [
+    "kappa",
+    "tau",
+    "volatility sensitivity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The option Greek that measures sensitivity to implied volatility — not a Greek letter, despite the name.",
+   "origins": "Named by analogy with the Greek-letter Greeks of the Black–Scholes model; often written κ or τ when ν is unavailable.",
+   "usage": "ν = ∂V/∂σ. A one-point rise in implied volatility raises a long option's value by roughly vega; it is largest for at-the-money, long-dated options.",
+   "related": [
+    "option-gamma",
+    "volatility",
+    "option-theta"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Greeks (finance)",
+     "url": "https://en.wikipedia.org/wiki/Greeks_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "option-theta",
+   "symbol": "Θ",
+   "latex": "\\Theta",
+   "codepoint": "U+0398",
+   "name": "Option Theta",
+   "aliases": [
+    "time decay",
+    "time sensitivity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The option Greek that measures the change in value as time passes, holding the other inputs fixed.",
+   "origins": "The time-derivative Greek of the Black–Scholes model; the glyph is the capital theta.",
+   "usage": "Θ = ∂V/∂t, usually negative for a long option; the decay accelerates near expiry and is largest at the money.",
+   "related": [
+    "theta",
+    "option-delta",
+    "vega"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Greeks (finance)",
+     "url": "https://en.wikipedia.org/wiki/Greeks_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "option-rho",
+   "symbol": "ρ",
+   "latex": "\\rho",
+   "codepoint": "U+03C1",
+   "name": "Option Rho",
+   "aliases": [
+    "rate sensitivity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The option Greek that measures sensitivity to the risk-free interest rate.",
+   "origins": "The rate-derivative Greek of the Black–Scholes model; the glyph is the lowercase rho, shared with the correlation coefficient.",
+   "usage": "ρ = ∂V/∂r. Positive for calls, negative for puts; small for short-dated options and material for long-dated or deep in-the-money ones.",
+   "related": [
+    "rho",
+    "option-delta"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Greeks (finance)",
+     "url": "https://en.wikipedia.org/wiki/Greeks_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "capm-alpha",
+   "symbol": "α",
+   "latex": "\\alpha",
+   "codepoint": "U+03B1",
+   "name": "Jensen's Alpha",
+   "aliases": [
+    "excess return",
+    "abnormal return"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The return left after subtracting the return the CAPM predicts for the portfolio's beta.",
+   "origins": "Jensen (1968) performance evaluation; the glyph is the same alpha used for the type-I error rate, a different sense.",
+   "usage": "α = R_p − [R_f + β(R_m − R_f)]. Positive alpha is the classic claim of skill, and the object of the factor-model critique.",
+   "related": [
+    "alpha",
+    "capm-beta"
+   ],
+   "notes": [
+    "miscellanea/discipline/economy/financial.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Jensen, M. C. (1968). The performance of mutual funds in the period 1945–1964. Journal of Finance, 23(2), 389–416."
+    },
+    {
+     "label": "Wikipedia: Jensen's alpha",
+     "url": "https://en.wikipedia.org/wiki/Jensen%27s_alpha"
+    }
+   ]
+  },
+  {
+   "id": "capm-beta",
+   "symbol": "β",
+   "latex": "\\beta",
+   "codepoint": "U+03B2",
+   "name": "CAPM Beta",
+   "aliases": [
+    "market beta",
+    "systematic risk"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The sensitivity of an asset's return to the market return — the measure of non-diversifiable risk in the CAPM.",
+   "origins": "Sharpe (1964) and the capital-asset-pricing model; the glyph is the same beta used for the type-II error rate, a different sense.",
+   "usage": "β = Cov(R_i, R_m) / Var(R_m). β = 1 tracks the market, β > 1 amplifies it; the beta of a portfolio is the weighted average of its holdings' betas.",
+   "related": [
+    "beta",
+    "capm-alpha",
+    "covariance-matrix"
+   ],
+   "notes": [
+    "miscellanea/discipline/economy/financial.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Sharpe, W. F. (1964). Capital asset prices: A theory of market equilibrium under conditions of risk. Journal of Finance, 19(3), 425–442."
+    },
+    {
+     "label": "Wikipedia: Beta (finance)",
+     "url": "https://en.wikipedia.org/wiki/Beta_(finance)"
+    }
+   ]
+  },
+  {
+   "id": "volatility",
+   "symbol": "σ",
+   "latex": "\\sigma",
+   "codepoint": "U+03C3",
+   "name": "Volatility",
+   "aliases": [
+    "vol",
+    "standard deviation of returns"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The dispersion of returns — the annualized standard deviation that prices and risk models treat as the scale of uncertainty.",
+   "origins": "From the standard deviation of returns in portfolio theory; the same glyph as the generic sigma, applied to a return series.",
+   "usage": "σ = √Var(R). Implied volatility is the σ that reproduces a traded option price in the pricing model; realized versus implied is the central distinction.",
+   "related": [
+    "sigma",
+    "vega",
+    "covariance-matrix"
+   ],
+   "notes": [
+    "technica/finance/phenomenology/stock-price.md",
+    "technica/finance/technique/momentum-investing.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Volatility (finance)",
+     "url": "https://en.wikipedia.org/wiki/Volatility_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "omega",
+   "symbol": "Ω",
+   "latex": "\\Omega",
+   "codepoint": "U+03A9",
+   "name": "Omega",
+   "aliases": [
+    "elasticity",
+    "option elasticity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The elasticity of option value to the underlying: the percentage change in value per percentage change in the underlying.",
+   "origins": "The elasticity reading of the option Greeks; the glyph is the capital omega. The Omega ratio of performance measurement is a separate construct.",
+   "usage": "Ω = (Δ · S) / V. A 1% move in the underlying moves the option by roughly Ω%; the Omega ratio instead compares gains above a threshold to losses below it.",
+   "related": [
+    "option-delta",
+    "finance-lambda"
+   ],
+   "notes": [
+    "technica/finance/derivative/readme.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    },
+    {
+     "label": "Wikipedia: Omega ratio",
+     "url": "https://en.wikipedia.org/wiki/Omega_ratio"
+    }
+   ]
+  },
+  {
+   "id": "finance-lambda",
+   "symbol": "λ",
+   "latex": "\\lambda",
+   "codepoint": "U+03BB",
+   "name": "Financial Lambda",
+   "aliases": [
+    "leverage",
+    "market price of risk",
+    "option elasticity"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "A scaling coefficient with several finance readings: leverage, the market price of risk, or the elasticity of an option.",
+   "origins": "From the leverage and market-price-of-risk notation of asset pricing; the glyph is the same lambda used for eigenvalues and Poisson rates.",
+   "usage": "λ = (Δ · S) / V for option elasticity; λ = (μ − r) / σ as the continuous-time Sharpe ratio; λ as the market price of risk in the CAPM.",
+   "related": [
+    "lambda",
+    "omega"
+   ],
+   "notes": [
+    "technica/finance/modelling.md",
+    "miscellanea/discipline/economy/financial.md"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Leverage (finance)",
+     "url": "https://en.wikipedia.org/wiki/Leverage_(finance)"
+    },
+    {
+     "label": "Hull, J. C. (2022). Options, Futures, and Other Derivatives (11th ed.). Pearson."
+    }
+   ]
+  },
+  {
+   "id": "covariance-matrix",
+   "symbol": "Σ",
+   "latex": "\\Sigma",
+   "codepoint": "U+03A3",
+   "name": "Covariance Matrix",
+   "aliases": [
+    "variance-covariance matrix",
+    "Sigma"
+   ],
+   "categories": [
+    "finance"
+   ],
+   "description": "The matrix of pairwise covariances of asset returns; the input to portfolio variance and factor models.",
+   "origins": "Markowitz's portfolio theory (1952) and the multivariate statistics it built on; the glyph is the capital sigma, shared with the summation sign.",
+   "usage": "Σ_ij = Cov(R_i, R_j). Portfolio variance = wᵀΣw; factor models replace Σ with a low-rank plus diagonal approximation.",
+   "related": [
+    "sigma",
+    "capm-beta",
+    "rho"
+   ],
+   "notes": [
+    "technica/finance/modelling/technique/factor-model.md",
+    "technica/finance/modelling.md"
+   ],
+   "sources": [
+    {
+     "label": "Markowitz, H. (1952). Portfolio selection. Journal of Finance, 7(1), 77–91."
+    },
+    {
+     "label": "Wikipedia: Covariance matrix",
+     "url": "https://en.wikipedia.org/wiki/Covariance_matrix"
     }
    ]
   }

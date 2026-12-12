@@ -74,4 +74,4 @@ The system in current scientific use is the [International System of Units](/vie
 - [Dimensional analysis](https://en.wikipedia.org/wiki/Dimensional_analysis)
 - [International System of Units](/view.html?p=notes/epistemica/quantification/isu.md) — the system in current use
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — the representation the system realizes
-- [Symbol Atlas](/corpus/notes/epistemica/symbols.html) — the notation units are written in
+- [Symbol Atlas](/corpus/notes/miscellanea/symbols.html) — the notation units are written in

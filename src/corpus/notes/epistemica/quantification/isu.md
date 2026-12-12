@@ -75,4 +75,4 @@ The system does not derive everything scientists use. A short accepted list surv
 - [SI Brochure: The International System of Units](https://www.bipm.org/en/publications/si-brochure) — 9th edition, 2019
 - [Measurement System](/view.html?p=notes/epistemica/quantification/system.md) — the space of systems this one sits in
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — the representation the units realize
-- [Symbol Atlas](/corpus/notes/epistemica/symbols.html) — the notation of the unit symbols
+- [Symbol Atlas](/corpus/notes/miscellanea/symbols.html) — the notation of the unit symbols
