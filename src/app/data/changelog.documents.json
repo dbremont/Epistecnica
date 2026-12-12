@@ -42041,7 +42041,8 @@
    {
     "date": "2026-12-12",
     "kind": "feat",
-    "summary": "Add Maucourant's paper on Montchrestien's 1615 Traicté: the economy as an instituted process, protectionism and labour education, non-zero-sum trade under a well-managed state, three modes of transaction and the place of money in mercantilist thought."
+    "summary": "Add Maucourant's paper on Montchrestien's 1615 Traicté: the economy as an instituted process, protectionism and labour education, non-zero-sum trade under a well-managed state, three modes of transaction and the place of money in mercantilist thought.",
+    "commit": "89d2497cd2ac0ed1c72cb528b65f414f60747c16"
    }
   ]
  }
