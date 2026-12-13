@@ -189457,5 +189457,15 @@
     "commit": "0334fabe315e03d0465c04826d4a58afe6b94337"
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/an-essay-on-the-design-of-a-briefing-system.md",
+  "logs": [
+   {
+    "date": "2026-12-13",
+    "kind": "docs",
+    "summary": "Add the essay on the design of a briefing system: the attention-scarcity problem and the brief as a genre, the design goals (provenance, low noise, fail-safe, serendipity budget), the six-stage architecture (sources, ingestion, selection, condensation, packaging, feedback), the anatomy of a brief item, the failure modes and the evaluation signals, grounded in Simon's 1971 poverty of attention."
+   }
+  ]
  }
 ]
