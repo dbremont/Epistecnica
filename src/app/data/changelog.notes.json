@@ -189446,5 +189446,15 @@
     "commit": "be1ac95d6e707574a010745c6c473b74290b9a61"
    }
   ]
+ },
+ {
+  "file_path": "miscellanea/castellano-canario.md",
+  "logs": [
+   {
+    "date": "2026-12-12",
+    "kind": "docs",
+    "summary": "Add the Castellano Canario essay: the Canary variety and its formation, the Canary-to-Cuba emigration and the guajiro, the shared phonetic and prosodic features (Dorta's circumflex question intonation), the internal variation across islands, the shared Atlantic genealogy, a listen-list of Canary-Cuba examples and references."
+   }
+  ]
  }
 ]
