@@ -295,6 +295,16 @@ Other Expedinture Capacity is Hold:
 
 > Which is the degree of understanding underlying the expectations?
 
+> How the stock market - re evaluate investments? 
+
+> (Reader) How can the stock market be open even for small firms  to trade some financial instruments? Like Bonds, Stocks, etc. 
+
+> Expectation: Enterprise vs Investor.
+
+> Crisis of Confidence.
+
+> Keynes views on Interset Rate Policies.
+
 > ...
 
 ### The General Theory of the Rate of Interest
