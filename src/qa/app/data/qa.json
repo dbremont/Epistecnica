@@ -534,5 +534,57 @@
    "architecture"
   ],
   "status": "open"
+ },
+ {
+  "id": "qa-00033",
+  "question": "Goals of Human Epistemic Practice - Regularity identification: What is regularity identification, and why is it a goal of human epistemic practice?",
+  "answer": "**Regularity identification is the first goal of human epistemic practice: it is the detection and delimitation of an invariance across a class of cases.** A regularity is something that stays the same - a value, a relation, a distribution, a response, a form - while other things vary. It is not the same as a pattern: the regularity is the invariance in the world, while the pattern is the exploitable representation a framework gives it.\n\nIdentification fixes four things:\n\n1. **What is invariant** - the candidate value, relation, distribution, response, or form.\n2. **Across which class of cases** - the population, conditions, scales, times, and contexts over which it is claimed to hold.\n3. **Against which variation** - the things allowed to change without destroying the invariance.\n4. **Within which scope and grain** - the boundary conditions and the resolution at which the claim is made.\n\nIt is a goal because inquiry does not begin with theories, laws, or causes; it begins by noticing that something holds beyond the single case. The practice cycle is **detect -> describe -> represent -> validate -> explain -> transport**. Identification is the detect/describe step; the later steps presuppose it. A regularity that survives is what a model represents, a law modalizes, and an explanation accounts for.\n\nIdentification is fallible. The main failure modes are apophenia (seeing a pattern that is not there), selection bias, overfitting to the observed cases, confounding, under-determination, reification (turning a summary into a thing), scope drift (extending the claim beyond the cases that support it), and regularity by construction (the invariance is an artefact of the method). Validation therefore asks whether the regularity holds out of sample, under intervention, across regimes, and at a different grain; a broken regularity is informative because it locates a boundary.\n\nThe goal is not universal: mathematics proves, logic derives, and normative inquiry prescribes. Regularity identification is the empirical goal - the one that makes the world tractable before explanation, prediction, or intervention.\n\nSee [Regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md), [Pattern](/view.html?p=notes/epistemica/meta/theory/pattern.md), and [Explanation](/view.html?p=notes/epistemica/meta/theory/explanation.md).",
+  "agent": "human",
+  "run": "goals-epistemic-practice",
+  "date": "2026-12-14",
+  "source": "manual",
+  "tags": [
+   "epistemology",
+   "regularity",
+   "epistemic-practice",
+   "inquiry",
+   "goals"
+  ],
+  "status": "answered"
+ },
+ {
+  "id": "qa-00034",
+  "question": "Goals of Human Epistemic Practice - Explanation: What is explanation, and why is it a goal of human epistemic practice?",
+  "answer": "**Explanation is the goal of making a regularity intelligible by connecting an observable effect to the ontology that produces it.** It is the practice of identifying regularities in the connection between observable effects (phenomena) and the underlying ontology (states, structures, dynamics), making those connections explicit, clear, and intelligible, and thereby answering why things are the way they are and not otherwise. In the corpus's phrase, it removes the magic from the ontology by compressing it to what matters.\n\nExplanation is downstream of regularity identification and upstream of prediction and intervention. A regularity says *that* something holds; an explanation says *why* it holds - which substrate, mechanism, constraint, or dependence makes the invariance non-accidental. An explanation that does not entail the regularity it explains is not an explanation of it. It is also class-level: singular events are explained by subsumption under a regularity or by a singular causal history, not by a separate species of explanation.\n\nA useful schema is **E = <P, B, R, C>**: the phenomenon or explanandum P, the explanatory basis B, the explanatory relation R, and the context C (background knowledge, pragmatic interests, audience). The relation can be deductive-nomological, inductive-statistical, causal-mechanistic, structural-functional, or another admissible form. The form matters less than the adequacy conditions: the phenomenon must depend on the basis, the basis must be factually adequate, the relation must be relevant to the why-question, and the account must increase understanding.\n\nEvaluation asks whether the explanation is causally or mechanistically adequate, scoped, precise, internally consistent, simple, falsifiable, hard to vary, empirically adequate, and stable under new evidence. Its limits are the limits of the ontology and the evidence: observational complexity, singular events, incomplete knowledge, emergence, temporal and context dependence, stochasticity, and Knightian uncertainty.\n\nThe **wet lab** is an instrument of this goal, not the goal itself. A wet lab is a laboratory where chemicals, biological matter, and other physical materials are manipulated, measured, and tested - as opposed to a dry lab, where the work is computational or data-analytical. The bench produces controlled interventions, observations, and artefacts; the explanatory work is done by the model, mechanism, or theory that connects those observations to the regularity. The wet lab is where explanations are made testable and where a claimed mechanism can fail. See [Wet lab](https://en.wikipedia.org/wiki/Wet_lab).\n\nSee [Explanation](/view.html?p=notes/epistemica/meta/theory/explanation.md), [Regularity](/view.html?p=notes/epistemica/meta/theory/regularity.md), and [Causality](/view.html?p=notes/epistemica/meta/nature/causality.md).",
+  "agent": "human",
+  "run": "goals-epistemic-practice",
+  "date": "2026-12-14",
+  "source": "manual",
+  "tags": [
+   "epistemology",
+   "explanation",
+   "regularity",
+   "epistemic-practice",
+   "wet-lab"
+  ],
+  "status": "answered"
+ },
+ {
+  "id": "qa-00035",
+  "question": "Organizing Concept in Parsing Social Systems: Which concepts organize the parse of a social system, and what dynamics do they yield?",
+  "answer": "**The parse of a social system starts from interaction, not from the actor or the system.** Social reality is the interactional dimension of reality: patterns, structures, and norms emerging from the interactions of agents within specific social, cultural, and institutional contexts. The organizing concepts form a chain of determinations:\n\n1. **Interaction** - reciprocal or mutual action between two or more agents, each action meaningful in relation to the others.\n2. **Interaction Unit** - a bounded, recognizable entity capable of interacting with its environment and with other units; an individual, group, organization, polity, or compound.\n3. **Interaction Type** - the kind of interaction (exchange, cooperation, competition, conflict, communication, command, etc.). The type scopes what can recur and what can be regulated.\n4. **Recurrent Interaction** - interaction that repeats and stabilizes expectations; the route from interaction to norms, roles, and institutions.\n5. **Agential Interaction Unit** - an interaction unit read with agency: intention, selection, execution, feedback, goals, decision, and learning. The qualifier distinguishes an entity that acts from a mere node or position.\n6. **Interaction Regulation (Normation)** - the norms, rules, and institutional constraints that guide and shape the behavior of interaction units. Regulation is both a structural protocol (laws, policies, customs) and an emergent product of repeated interaction.\n\nThe chain yields the dynamics: **phenomena** (structured trajectories of state transformations), **epiphenomena** (effects that ride on a process without being its mechanism), **events** (bounded occurrences), **change** (a difference in state), **process** (a connected sequence of changes), **self-sustaining process** (a process that reproduces its own conditions), **regularity** (an invariance across cases), **property** (a characteristic of an element), and further derivative forms.\n\nThe ordering matters because each step adds a determination: who interacts, what kind of interaction it is, whether it recurs, who can act intentionally, how it is regulated, and what dynamics the arrangement produces. A social system is then parsed by asking which interactions constitute it, which units carry them, which types recur, which units are agential, which regulations stabilize them, and which dynamics emerge.\n\nSee [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md), [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md), [Social Action](/view.html?p=notes/social/dynamic/action/action.md), [Social Ontology](/view.html?p=notes/social/meta/social-ontology.md), [Normation](/view.html?p=notes/social/collective/governance/domain/regulation/normation/normation.md), and [Social Dynamics](/view.html?p=notes/social/dynamic/readme.md).",
+  "agent": "human",
+  "run": "social-parsing",
+  "date": "2026-12-14",
+  "source": "manual",
+  "tags": [
+   "social",
+   "social-ontology",
+   "interaction",
+   "interaction-unit",
+   "normation",
+   "dynamics"
+  ],
+  "status": "answered"
  }
 ]
