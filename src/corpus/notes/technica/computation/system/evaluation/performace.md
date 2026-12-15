@@ -396,7 +396,7 @@ Conceptual Model: Performance
 - https://www.blender.org/
 - https://www.gempy.org/
 - [`Scikit-learn`](https://app.notion.com/p/Scikit-learn-f2f49a145e7348608b5341bb902f877c?pvs=21)
-- [**Simple DirectMedia Layer** (**SDL**)](/view.html?p=notes/technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/simple-directmedia-layer-sdl.md)
+- [**Simple DirectMedia Layer** (**SDL**)](/view.html?p=notes/technica/computation/computographia/graphical-computing-system/simple-directmedia-layer-sdl.md)
 - https://github.com/csiglab/performance-labs
 - https://github.com/csiglab/cs-analyst-labs
 - https://github.com/csiglab/networking-labs

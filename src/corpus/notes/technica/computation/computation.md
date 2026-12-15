@@ -174,4 +174,4 @@ Miscelanea
 - [A General Set of Programming Tips](https://app.notion.com/p/A-General-Set-of-Programming-Tips-1c2c0f5171ec80e89de7d94c23e143b3?pvs=21)
 - [A Guide to Thinking Deeply About Software Systems — Especially Complex Ones](https://app.notion.com/p/A-Guide-to-Thinking-Deeply-About-Software-Systems-Especially-Complex-Ones-203c0f5171ec800ea048e41bf35179f3?pvs=21)
 
-[Graphical, Heterogeneous, High-Performance Computing System](/view.html?p=notes/technica/computation/graphical-heterogeneous-high-performance-computing-system.md)
+[Computographia](/view.html?p=notes/technica/computation/computographia.md)

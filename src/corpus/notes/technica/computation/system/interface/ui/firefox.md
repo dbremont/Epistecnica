@@ -135,5 +135,5 @@ Conceptual Model: Firefox
 - [**WebAssembly**](/view.html?p=notes/technica/computation/language-system/webassembly.md)
 - https://browser.engineering/
 - [X Window System (X11 Version)](/view.html?p=notes/technica/computation/operating-system/linux/x-window-system-x11-version.md)
-- [Rendering](/view.html?p=notes/technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/rendering.md)
+- [Rendering](/view.html?p=notes/technica/computation/computographia/graphical-computing-system/rendering.md)
 - https://news.ycombinator.com/item?id=49522137

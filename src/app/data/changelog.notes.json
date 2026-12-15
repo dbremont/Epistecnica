@@ -114721,6 +114721,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Servers table gains Owncast: self-hosted single-binary live streaming, RTMP in and HLS out, with chat and ActivityPub federation, as the one-stream instance."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Retarget the Computographia links after the rename of the graphical-heterogeneous-high-performance-computing-system shelf to technica/computation/computographia/."
    }
   ]
  },
@@ -115118,18 +115123,23 @@
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system.md",
+  "file_path": "technica/computation/computographia.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Graphical, Heterogeneous, High-Performance Computing System from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115143,22 +115153,32 @@
     "summary": "Retarget the Linux links after the move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f",
     "before": "098f29d6622b12217c8248f372a4dc39fca21357"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/canvas-graphics.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/canvas-graphics.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Canvas Graphics from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/cuda.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/cuda.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115170,22 +115190,32 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "New kernel case study: DeepGEMM as the GEMM layer under an LLM - FP8 with fine-grained scaling, shape-specialised JIT kernels, and what the layer below the framework actually schedules."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/directfb2.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/directfb2.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import DirectFB2 from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/gpgpu.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/gpgpu.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115199,11 +115229,16 @@
     "summary": "Retarget the links into the flattened conceptual-model folders after the tree was flattened.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470",
     "before": "99c53944f90d28af568fe7b394cab7f007e03ffa"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/intel-opencl.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/intel-opencl.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115231,22 +115266,32 @@
     "summary": "Retarget the links into the flattened conceptual-model folders after the tree was flattened.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470",
     "before": "99c53944f90d28af568fe7b394cab7f007e03ffa"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/mesa.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/mesa.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Mesa from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/opengl.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/opengl.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115260,33 +115305,48 @@
     "summary": "Retarget the Linux links after the move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f",
     "before": "098f29d6622b12217c8248f372a4dc39fca21357"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/pocl.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/pocl.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import POCL from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/polygon-mesh.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/polygon-mesh.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Polygon Mesh from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/raster-graphic.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/raster-graphic.md",
   "logs": [
    {
     "date": "2026-10-20",
@@ -115300,149 +115360,219 @@
     "summary": "Retarget the Linux links after the move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f",
     "before": "098f29d6622b12217c8248f372a4dc39fca21357"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/rasterization.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/rasterization.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Rasterization from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/ray-tracing.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/ray-tracing.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Ray Tracing from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/rendering.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/rendering.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Rendering from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/rocm.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/rocm.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import ROCm from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/shading.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/shading.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Shading from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/simple-and-fast-multimedia-library-sfml.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/simple-and-fast-multimedia-library-sfml.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Simple and Fast Multimedia Library (SFML) from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/simple-directmedia-layer-sdl.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/simple-directmedia-layer-sdl.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Simple DirectMedia Layer (SDL) from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/solid-modeling.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/solid-modeling.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Solid Modeling from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/texture.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/texture.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Texture from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/vector-graphic.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/vector-graphic.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Vector Graphic from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/graphical-computing-system/video-processing.md",
+  "file_path": "technica/computation/computographia/graphical-computing-system/video-processing.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Video Processing from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/heterogeneous-computing-system.md",
+  "file_path": "technica/computation/computographia/heterogeneous-computing-system.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import Heterogeneous Computing System from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
  {
-  "file_path": "technica/computation/graphical-heterogeneous-high-performance-computing-system/high-performance-computing.md",
+  "file_path": "technica/computation/computographia/high-performance-computing.md",
   "logs": [
    {
     "date": "2026-10-20",
     "kind": "feat",
     "summary": "Import High-Performance Computing from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Rename the graphical-heterogeneous-high-performance-computing-system shelf to computographia."
    }
   ]
  },
@@ -130210,6 +130340,11 @@
     "summary": "Retarget the links into the flattened conceptual-model folders after the tree was flattened.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470",
     "before": "99c53944f90d28af568fe7b394cab7f007e03ffa"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Retarget the Computographia links after the rename of the graphical-heterogeneous-high-performance-computing-system shelf to technica/computation/computographia/."
    }
   ]
  },
@@ -137719,6 +137854,11 @@
     "summary": "Retarget the Linux links after the move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f",
     "before": "098f29d6622b12217c8248f372a4dc39fca21357"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Retarget the Computographia links after the rename of the graphical-heterogeneous-high-performance-computing-system shelf to technica/computation/computographia/."
    }
   ]
  },
@@ -140429,6 +140569,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/system/interface/ui/conceptual-model-computing-system-interface/ into technica/computation/system/interface/ui/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Retarget the Computographia links after the rename of the graphical-heterogeneous-high-performance-computing-system shelf to technica/computation/computographia/."
    }
   ]
  },
@@ -170939,6 +171084,11 @@
     "kind": "refactor",
     "summary": "Consolidate the computation shelf into a single Computation master and retire the redundant computacion, computational-learning-system, dna-as-local-computation, computational-tools-used-by-the-brain and information-theory-computation notes.",
     "commit": "92060a1ee2eb9706c6cb850ffa0fb1375cf0eec8"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "refactor",
+    "summary": "Retarget the Computographia links after the rename of the graphical-heterogeneous-high-performance-computing-system shelf to technica/computation/computographia/."
    }
   ]
  },
