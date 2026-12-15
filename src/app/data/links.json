@@ -695,6 +695,48 @@
    "to": "technica/finance/",
    "label": "Finance Technique",
    "kind": "related"
+  },
+  {
+   "from": "technica/computation/",
+   "to": "technica/computation/platform/virtualization/",
+   "label": "Virtualization & Orchestration",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/",
+   "to": "technica/computation/system/operation/",
+   "label": "System Operation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/",
+   "to": "technica/computation/distributed-computing/",
+   "label": "Distributed Computing",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/platform/virtualization/",
+   "to": "technica/computation/system/operation/",
+   "label": "System Operation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/system/operation/",
+   "to": "technica/computation/platform/virtualization/",
+   "label": "Virtualization & Orchestration",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/distributed-computing/",
+   "to": "technica/computation/platform/virtualization/",
+   "label": "Virtualization & Orchestration",
+   "kind": "related"
+  },
+  {
+   "from": "technica/computation/platform/virtualization/",
+   "to": "technica/computation/distributed-computing/",
+   "label": "Distributed Computing",
+   "kind": "related"
   }
  ]
 }
