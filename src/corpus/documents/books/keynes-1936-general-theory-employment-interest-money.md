@@ -305,11 +305,31 @@ Other Expedinture Capacity is Hold:
 
 > Keynes views on Interset Rate Policies.
 
-> ...
-
 ### The General Theory of the Rate of Interest
 
+> There are forces causing the rate of investment to rise or fall so as keep the marginal efficiency of capital equal to the rate of interest, yet the marginal efficiency of capital is.
+
+> The Marginal Efficiency of Capital -- govern how loans are demanded, etc.
+
+> (Reader) When you have a hammer everything looks like a nail - Keynes abuses the idea of marginal effieincy of capital; interest is the cost of money;  how much money is demanded; does not only depend on productive invesment, we have houses, etc.
+
+> The Propensitity to Consume.
+
+> The Preference for Liquidy. Why the liquidy preference?
+
+> Proprensity to Hoard.
+
 ### The Classical Theory of the Rate of Interest
+
+> Which are the 'theories' of interest?
+
+> Keynes goes to the cannonical books of the 'classical era'- to find out.
+
+> Nature and Necessity of Interest (Cassel); Distribution of Wealth (Carver); Economic Principles (Flux), ...;
+
+> Why are the failures in the classical theories identified by Keynes; that needs solution?
+
+> Variable Isolation? Independent Varibles, : Propensity to Consume, Marginal Efficiency of Capital, ... ?
 
 ### The Psychological and Business Incentives to Liquidity
 
