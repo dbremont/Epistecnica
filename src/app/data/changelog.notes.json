@@ -127034,6 +127034,11 @@
     "kind": "feat",
     "summary": "Import Computational Typography from the Computacion Notion export.",
     "commit": "f4b99e39d09f7d6c7647e08b855781542b3f9187"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "docs",
+    "summary": "Add typography references to the References section."
    }
   ]
  },

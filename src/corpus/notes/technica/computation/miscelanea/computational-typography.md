@@ -203,3 +203,12 @@ Here’s a **table of text rendering methods**, categorized by their approach an
 - https://www.youtube.com/watch?v=Y1kuhXtVAc4&t=1693s
 - https://news.ycombinator.com/item?id=46349988
 - https://github.com/dbremont/rendering/tree/main
+- Bringhurst, R. (2012). *The elements of typographic style* (4th ed.). Hartley & Marks.
+- Lupton, E. (2010). *Thinking with type: A critical guide for designers, writers, editors, & students* (2nd rev. ed.). Princeton Architectural Press.
+- Butterick, M. (n.d.). *Practical typography*. https://practicaltypography.com/
+- Santa Maria, J. (2014). *On web typography*. A Book Apart.
+- Lonsdale, M. (2014). Typographic features of text: Outcomes from research and practice. *Visible Language, 48*(3), 29–67. https://eprints.whiterose.ac.uk/id/eprint/82895/
+- Rutter, R. (n.d.). *The elements of typographic style applied to the web*. https://webtypography.net/
+- Typographica. (n.d.). *Typographica*. https://typographica.org/
+- Fonts In Use. (n.d.). *Fonts In Use*. https://fontsinuse.com/
+- Typewolf. (n.d.). *Typewolf*. https://www.typewolf.com/
