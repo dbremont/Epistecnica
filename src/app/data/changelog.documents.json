@@ -23707,7 +23707,9 @@
    {
     "date": "2026-12-15",
     "kind": "docs",
-    "summary": "Add reading notes on the rate of interest: marginal efficiency of capital versus liquidity preference, and the classical theories of interest."
+    "summary": "Add reading notes on the rate of interest: marginal efficiency of capital versus liquidity preference, and the classical theories of interest.",
+    "commit": "d0675af8e89ac84e1dc6d555851dff1af4eebe96",
+    "before": "9070e87eea2f6bd24079eeb48ce6039e0813989b"
    }
   ]
  },
