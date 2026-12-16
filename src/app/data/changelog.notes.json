@@ -147142,7 +147142,9 @@
    {
     "date": "2026-12-15",
     "kind": "docs",
-    "summary": "Add references on autonomous agents and agentic systems (Franklin & Graesser 1997; Wooldridge & Jennings 1995; Yao et al. 2023; Wang et al. 2024; Sumers et al. 2024; Plaat et al. 2025; Suri 2026) and tidy the intro blockquote."
+    "summary": "Add references on autonomous agents and agentic systems (Franklin & Graesser 1997; Wooldridge & Jennings 1995; Yao et al. 2023; Wang et al. 2024; Sumers et al. 2024; Plaat et al. 2025; Suri 2026) and tidy the intro blockquote.",
+    "commit": "95a5d18269c79902c24562f8df5a6cf8fe94926c",
+    "before": "27398b5f4b9a71e61aab5fb36d8419fd2321a876"
    }
   ]
  },
