@@ -53,7 +53,6 @@ His library and papers were dispersed after his death; the French collector Jose
 
 **On sources.** The selected works list gives the primary texts; the references below cover the secondary literature and context. The biographical outline follows Roberto Moreno's study, Juan Pimentel's essay, the INAH edition of the *Descripción*, and the standard reference entries; the interpretation of his work as both antiquarian and Creole patriot follows Brading and Cañizares-Esguerra.
 
-### Studies and biographies
 
 - Moreno, Roberto. "La historia antigua de México de Antonio de León y Gama." *Estudios de Historia Novohispana* 7 (1981): 49–78. — The fundamental study of his historical work and manuscripts.
 - Pimentel, Juan. "Stars & Stones: Astronomy and Archaeology in the Works of the Mexican Polymath Antonio León y Gama, 1735–1802." *Itinerario* 33, no. 1 (2009): 61–77. DOI [10.1017/S0165115300002710](https://doi.org/10.1017/S0165115300002710). — Places his astronomy and archaeology in a single Enlightenment framework.
@@ -62,7 +61,6 @@ His library and papers were dispersed after his death; the French collector Jose
 - Torre Villar, Ernesto de la. "Antonio de León y Gama." In *Lecturas históricas mexicanas*, edited by Ernesto de la Torre Villar, 1:711–717. 2nd ed. Mexico: UNAM, 1998. ISBN 968-36-7208-6. — A biographical sketch with a selection of texts.
 - *Historia Hispánica* / Real Academia de la Historia. "Antonio de León y Gama." https://historia-hispanica.rah.es/biografias/25987-antonio-leon-y-gama. — A convenient reference entry for dates and offices.
 
-### Context
 
 - Brading, David A. *The First America: The Spanish Monarchy, Creole Patriots, and the Liberal State, 1492–1866*. Cambridge: Cambridge University Press, 1991. ISBN 0-521-39130-X. — The standard account of Creole patriotism and the uses of the indigenous past.
 - Cañizares-Esguerra, Jorge. *How to Write the History of the New World: Histories, Epistemologies, and Identities in the Eighteenth-Century Atlantic World*. Stanford: Stanford University Press, 2001. ISBN 0-8047-4693-1. — The broader epistemological context of eighteenth-century American antiquarianism.

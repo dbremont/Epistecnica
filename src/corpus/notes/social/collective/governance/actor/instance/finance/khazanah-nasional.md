@@ -28,14 +28,12 @@ It invests as an owner, not as a fund of funds: it takes positions in companies 
 
 ## References
 
-### The fund
 
 - [Khazanah Nasional](https://www.khazanah.com.my/)
 - [Khazanah Nasional — Wikipedia](https://en.wikipedia.org/wiki/Khazanah_Nasional)
 - Khazanah Nasional. *Annual Review* (annual reporting of the portfolio and performance).
 - [Khazanah Research Institute](https://www.krinstitute.org/)
 
-### Sovereign wealth fund literature
 
 - IWG (2008). *Sovereign Wealth Funds: Generally Accepted Principles and Practices* (Santiago Principles).
 - Truman, E. M. (2010). *Sovereign Wealth Funds: Threat or Salvation?* Peterson Institute for International Economics.
@@ -44,7 +42,6 @@ It invests as an owner, not as a fund of funds: it takes positions in companies 
 - Bortolotti, B., Fotak, V., & Megginson, W. L. (2015). The sovereign wealth fund discount: Evidence from public equity investments. *Review of Financial Studies*, 28(11), 2993–3035.
 - Megginson, W. L., & Fotak, V. (2015). Rise of the fiduciary state: A survey of sovereign wealth fund research. *Journal of Economic Surveys*, 29(5), 733–778.
 
-### Malaysia, GLCs and state capitalism
 
 - Jomo, K. S. (Ed.). (1995). *Privatizing Malaysia: Rents, Rhetoric, Realities*. Westview Press.
 - Gomez, E. T., & Jomo, K. S. (1997). *Malaysia's Political Economy: Politics, Patronage and Profits*. Cambridge University Press.

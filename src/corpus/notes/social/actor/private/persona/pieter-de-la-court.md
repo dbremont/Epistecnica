@@ -73,7 +73,6 @@ Religion was part of the same program. De la Court defended toleration for relig
 
 **On sources.** The table follows the De la Court corpus and the modern studies by Weststeijn and Schuurman; the biographical outline follows Wildenberg and the DBNL/Biografisch Portaal records. The notes distinguish Pieter's positions from those of his brother Johan and from the contributions of Johan de Witt.
 
-### Primary works
 
 - De la Court, Pieter. *Interest van Holland, ofte gronden van Hollands-welvaren*. Amsterdam: Joan. Cyprianus vander Gracht, 1662. — The central statement of his political economy, published anonymously.
 - De la Court, Pieter. *Consideratien van staat, ofte politike weeg-schaal*. 1660–61. — The theoretical case for republican government; parts are attributed to Johan de la Court.
@@ -82,7 +81,6 @@ Religion was part of the same program. De la Court defended toleration for relig
 - De la Court, Pieter. *The True Interest and Political Maxims of the Republic of Holland*. London, 1702; 1746. — The English translation, long misattributed to Johan de Witt.
 - *Brieven uit de correspondentie van Pieter de la Court en zijn verwanten (1667–1683)*. Edited by J. H. Kernkamp. *Bijdragen en Mededelingen van het Historisch Genootschap* 72 (1958). — Letters and family papers.
 
-### Studies
 
 - Weststeijn, Arthur. *Commercial Republicanism in the Dutch Golden Age: The Political Thought of Johan & Pieter de la Court*. Leiden: Brill, 2012. ISBN 978-90-04-22139-0. — The standard modern study of the De la Court brothers.
 - Schuurman, Paul. "The Cat's Grand Strategy: Pieter de la Court (1618–1685) on Holland and the Challenges and Prospects of Free-Riding Behaviour during the General Crisis of the Seventeenth Century." *History of European Ideas* 41, no. 3 (2015): 338–356. DOI [10.1080/01916599.2014.965783](https://doi.org/10.1080/01916599.2014.965783). — The key study of his strategic and international thought.
@@ -90,7 +88,6 @@ Religion was part of the same program. De la Court defended toleration for relig
 - Haitsma Mulier, Eco O. G. *The Myth of Venice and Dutch Republican Thought in the Seventeenth Century*. Assen: Van Gorcum, 1980. ISBN 90-232-1781-0. — The intellectual context of Dutch republicanism.
 - Fruin, Robert. "Het aandeel van den raadpensionaris de Witt aan het Interest van Holland van Pieter de la Court." *De Gids* (1865). — The classic study of De Witt's contribution to the text.
 
-### Context
 
 - Israel, Jonathan I. *The Dutch Republic: Its Rise, Greatness, and Fall, 1477–1806*. Oxford: Clarendon Press, 1995. ISBN 0-19-873072-1. — The standard modern synthesis of the Republic's politics and economy.
 - Prak, Maarten. *The Dutch Republic in the Seventeenth Century: The Golden Age*. Cambridge: Cambridge University Press, 2005. ISBN 0-521-84352-9. — A thematic account of the Republic's society and economy.

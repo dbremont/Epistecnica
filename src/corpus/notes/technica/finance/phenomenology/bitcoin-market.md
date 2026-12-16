@@ -340,7 +340,6 @@ tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
 - Sockin, M., & Xiong, W. (2023). A model of cryptocurrencies. *Management Science*. Advance online publication.
 - Urquhart, A. (2016). The inefficiency of Bitcoin. *Economics Letters*, *148*, 80–82.
 
-### Corpus
 
 - [Bitcoin Market Epistemic Atlas](/corpus/notes/technica/finance/phenomenology/bitcoin-market-epistemic-atlas.html) — the complete map: five levels, nine access interfaces, and the constructions with their veracity.
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the shelf of market phenomena this note belongs to.

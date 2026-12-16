@@ -57,7 +57,6 @@ Scholarship has moved decisively away from the Soviet portrait of Dzerzhinsky as
 
 Full bibliographic details are given for the works cited in the text. The annotations indicate what each source contributes; Soviet-era biographies are identified as such.
 
-### Primary sources
 
 - Dzerzhinsky, Feliks. *Prison Diary and Letters*. Honolulu: University Press of the Pacific, 2002. ISBN 0-89875-889-0. — Prison writings and letters; the best English-language entry into his early revolutionary formation and ascetic self-image.
 - Dzerzhinsky, F. E. *Dnevnik. Pis'ma k rodnym*. Moscow: Molodaia gvardiia, 1958. — The Russian collection of his prison diary and letters to his family; intimate material on the years before 1917.
@@ -67,7 +66,6 @@ Full bibliographic details are given for the works cited in the text. The annota
 - Pipes, Richard, ed. *The Unknown Lenin: From the Secret Archive*. New Haven: Yale University Press, 1996. ISBN 0-300-06919-7. — Documents from the former secret archive, including material on Lenin's direction of repression.
 - Savinkov, Boris. "Boris Savinkov's Letter to Felix Dzerzhinsky." *Russian Review* 29, no. 3 (1970): 325. DOI [10.2307/127540](https://doi.org/10.2307/127540). — A rare direct intervention by one of the Cheka's most famous opponents; useful for the political stakes of the Cheka's early years.
 
-### Biographies and political context
 
 - Blobaum, Robert. *Felix Dzerzhinsky and the SDKPiL: A Study of the Origins of Polish Communism*. Boulder, CO: East European Monographs, 1984. ISBN 0-88033-046-5. — The standard study of Dzerzhinsky's pre-1917 Polish revolutionary career.
 - Rayfield, Donald. *Stalin and His Hangmen: The Tyrant and Those Who Killed for Him*. New York: Random House, 2004. ISBN 0-375-50632-2. — A collective biography of the Chekist leadership, vivid and well documented.
@@ -78,7 +76,6 @@ Full bibliographic details are given for the works cited in the text. The annota
 - Montefiore, Simon Sebag. *Stalin: The Court of the Red Tsar*. London: Weidenfeld & Nicolson, 2003. ISBN 1-84212-726-8. — A vivid, often gossipy portrait of the leadership; useful for the eulogy and court politics, to be checked against more archival works.
 - *Felix Dzerzhinsky*. Moscow: Progress Publishers, 1988. ISBN 5-01-000469-0. — An official Soviet biography; hagiographic, but a useful index of the Chekist cult.
 
-### The Cheka and the Red Terror
 
 - Leggett, George. *The Cheka: Lenin's Political Police*. Oxford: Clarendon Press, 1981. ISBN 0-19-822552-1. — The essential scholarly account of the Cheka; Dzerzhinsky is at its center.
 - Pipes, Richard. *Russia Under the Bolshevik Regime*. New York: Knopf, 1993. ISBN 0-394-50242-6. — A broad account of Bolshevik rule with a detailed treatment of the Cheka and the Red Terror.
@@ -90,13 +87,11 @@ Full bibliographic details are given for the works cited in the text. The annota
 - Hagenloh, Paul. *Stalin's Police: Public Order and Mass Repression in the USSR, 1926–1941*. Baltimore: Johns Hopkins University Press, 2009. ISBN 978-0-8018-9182-3. — The institutional afterlife of the Cheka/OGPU.
 - Shearer, David R. *Policing Stalin's Socialism: Repression and Social Order in the Soviet Union, 1924–1953*. New Haven: Yale University Press, 2009. ISBN 978-0-300-14725-8. — The police state after Dzerzhinsky.
 
-### Economy, transport, and nationalities
 
 - Lewin, Moshe. *Lenin's Last Struggle*. New York: Pantheon Books, 1968. — The Georgian affair and Lenin's final political campaign; Dzerzhinsky's commission is central.
 - Smith, Jeremy. *The Bolsheviks and the National Question, 1917–1923*. Basingstoke: Macmillan, 1999. ISBN 978-0-333-72759-1. — Bolshevik nationality policy and the Georgian crisis.
 - Martin, Terry. *The Affirmative Action Empire: Nations and Nationalism in the Soviet Union, 1923–1939*. Ithaca: Cornell University Press, 2001. ISBN 0-8014-8677-0. — The longer context of Soviet nationality policy.
 
-### Polish context and the Polrewkom
 
 - Fiddick, Thomas C. "Felix Dzerzhinsky, the Polrevkom and the Tactics of Political War." In *Russia's Retreat from Poland, 1920*, 181–200. London: Palgrave Macmillan, 1990. DOI [10.1007/978-1-349-20654-4_10](https://doi.org/10.1007/978-1-349-20654-4_10). — The most direct study of Dzerzhinsky's role in the Polish-Soviet War.
 - Zamoyski, Adam. *Warsaw 1920: Lenin's Failed Conquest of Europe*. London: HarperPress, 2008. ISBN 978-0-00-722552-1. — The Polish-Soviet War and the failure of the Polrewkom project.
@@ -104,14 +99,12 @@ Full bibliographic details are given for the works cited in the text. The annota
 - Snyder, Timothy. *The Reconstruction of Nations: Poland, Ukraine, Lithuania, Belarus, 1569–1999*. New Haven: Yale University Press, 2003. ISBN 0-300-09569-4. — The borderlands where Dzerzhinsky was born and the national conflicts that shaped him.
 - Riga, Liliana. "Reconciling Nation and Class in Imperial Borderlands: The Making of Bolshevik Internationalists Karl Radek and Feliks Dzierżyński in East Central Europe." *Journal of Historical Sociology* 19, no. 4 (2006): 447–472. DOI [10.1111/j.1467-6443.2006.00292.x](https://doi.org/10.1111/j.1467-6443.2006.00292.x). — A focused study of Dzerzhinsky's national identity and Bolshevik internationalism.
 
-### Memory, cult, and historiography
 
 - Sniegon, Tomas. "Železný, nebo nerezový Felix? Felix Dzeržinskij jako symbol revolučního fanatismu, banalizace bezpráví a pochybné demokracie v sovětské éře i postsovětském Rusku." *Soudobé dějiny* 29, no. 3 (2022): 801–824. DOI [10.51134/sod.2022.036](https://doi.org/10.51134/sod.2022.036). — Dzerzhinsky as a symbol of revolutionary fanaticism and the banalization of lawlessness in Soviet and post-Soviet memory.
 - Cherepiuk, Anton. "The Monument to Felix Dzerzhinsky on Bank Square in Warsaw in Public Opinion and the Politics of Decommunization." *NaUKMA Research Papers. History* 8 (2025): 80–85. DOI [10.18523/2617-3417.2025.8.80-85](https://doi.org/10.18523/2617-3417.2025.8.80-85). — The Warsaw monument and Polish memory politics.
 - Maievskyi, Oleksandr. "Felix Dzerzhinsky the 'First Chekist' and 'Bloody Executioner' through the Prism of Poster and Caricature." *Z arhìvìv VUČK, GPU, NKVD, KGB* 1 (53) (2020): 105–133. DOI [10.15407/vuchk2020.01.105](https://doi.org/10.15407/vuchk2020.01.105). — Visual propaganda and the construction of the Dzerzhinsky image.
 - Orman, Elżbieta. "Historia biogramu Feliksa Dzierżyńskiego w Polskim Słowniku Biograficznym w latach 1939–1949." *Kwartalnik Historyczny* 132, no. 3 (2025): 481–523. DOI [10.12775/KH.2025.132.3.03](https://doi.org/10.12775/KH.2025.132.3.03). — The suppression of Dzerzhinsky's Polish biographical entry; a case study in communist censorship.
 
-### Reference works and archives
 
 - Shukman, Harold, ed. *The Blackwell Encyclopedia of the Russian Revolution*. Oxford: Blackwell, 1988. ISBN 0-631-15238-5. — Concise reference entries on the revolution and its institutions.
 - RGASPI, f. 76, op. 3 (Dzerzhinsky's personal fond), Moscow. — The core archival collection of his papers, correspondence, and drafts.

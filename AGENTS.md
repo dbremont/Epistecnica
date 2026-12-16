@@ -92,18 +92,25 @@ frontend-facing surface in the deployment; there is no database behind it
   - `/qa/<path>` → static from `src/qa/app/<path>` (the Q/A log: catalog +
     entry viewer at `?id=<qa-id>`)
   - `/api/health` → liveness probe for the service
-  - `/api/index/status` → live index-build progress (`{busy, job, builders}`);
-    served only when `EPISTECNICA_ALLOW_INDEX_API=1`
+  - `/api/index/status` → live index-build progress (`{busy, pid, job,
+    builders}`); always available (read-only), so deployments can be
+    monitored without the rebuild API being open
   - `/api/index/build` → `POST` queues a chunked background rebuild and returns
-    `202` at once (`409` when one is already running); same opt-in gate
+    `202` at once (`409` when one is already running); opt-in gate
+    `EPISTECNICA_ALLOW_INDEX_API=1`
 - **Index builds are asynchronous.** `bin/index_jobs.py` runs the builders in
-  dependency order in one background thread, each one chunked and reporting
-  `done/total/pct` into the gitignored `src/app/data/index-status.json`. No
-  surface waits for a rebuild: pages keep serving the last index and the shared
+  dependency order, each one chunked and reporting `done/total/pct` into the
+  gitignored `src/app/data/index-status.json`. No surface waits for a rebuild:
+  pages keep serving the last index and the shared
   `src/app/shared/index-status.js` chip shows progress while a job runs. The
-  route is opt-in (`EPISTECNICA_ALLOW_INDEX_API=1`, set by `make run`) so the
-  public deployment cannot be pushed into CPU-heavy rebuilds; the image still
-  ships prebuilt indexes (`Dockerfile` runs the runner).
+  image ships **no** prebuilt indexes: it builds nothing at `docker build`;
+  the server binds immediately and, on startup by default (opt out with
+  `--no-index-on-start`), spawns the index build as a detached process when
+  the status is not `done` or an output is missing. The deployment stays fast
+  and `/api/health` answers at once. `POST
+  /api/index/build` is opt-in (`EPISTECNICA_ALLOW_INDEX_API=1`, set by
+  `make run`) so the public deployment cannot be pushed into CPU-heavy
+  rebuilds.
 - Frontend pages fetch **relatively** (`api/…`, `data/…`) — that is what makes
   prefix mounting work without touching the huge HTML files. Keep it that way:
   never introduce absolute `/api/...` or `/data/...` paths in page code.
@@ -140,6 +147,9 @@ frontend-facing surface in the deployment; there is no database behind it
   naming/tags rules live in their READMEs
   (`src/corpus/README-notes.md`, `src/corpus/README-courses.md`, `src/corpus/README-documents.md`,
   `src/glossarium/README.md`, `src/qa/README.md`).
+- **A `## References` section is a flat list.** Never put `###` (or deeper)
+  subheadings inside it — group by ordering if needed, never by headings.
+  `bin/check_references.py` (part of `make check`) enforces it.
 - `data/epistemica/meta/theory/` is the flattened epistemic-theory scope:
   `theory/philosophy.md`, the identifiability note `theory/modelling.md`
   (epistemic-element schema), and the former `theory/practice/` notes.

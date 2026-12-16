@@ -8,3 +8,15 @@
 .vscode
 *.md
 !README.md
+# Generated indexes are built in-container after deploy — never bake in local ones.
+src/app/data/notes-index.json
+src/app/data/documents-index.json
+src/app/data/courses-index.json
+src/app/data/search-index.json
+src/app/data/library-index.json
+src/app/data/tree-index.json
+src/app/data/index-status.json
+src/app/data/index-build.lock
+src/corpus/notes/technica/atlas.json
+src/glossarium/app/data/index.json
+src/qa/app/data/qa-index.json

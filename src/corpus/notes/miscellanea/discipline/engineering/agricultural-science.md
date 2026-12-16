@@ -148,7 +148,6 @@ The claims the domain supports, each carrying its scope conditions: a genotype r
 - Agriculture Production (the sector in which agricultural-science results are applied; note removed, sector view lives in the social and production spaces)
 - [Remote Sensing](/view.html?p=notes/technica/electrotenica/remote-sensing.md) (the canopy readings, used technically, entering the domain here as access)
 
-### Top journals of the domain
 
 > The journals below are the venues in which this domain's DCESA accumulates. They are kept here as prose — scientific publications are `Epistemic Infrastructure`, but a journal title is a continuing venue rather than a single artifact, so titles do not take rows in the table above. Scope glosses follow the publishers' stated aims; standing follows the 2025 Journal Citation Reports bands (agriculture: *Field Crops Research* and *Agricultural Systems* top the agronomy/system lists; food: the review titles lead *Food Science & Technology*).
 

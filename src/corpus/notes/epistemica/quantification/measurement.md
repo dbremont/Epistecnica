@@ -212,7 +212,6 @@ qa:
 - mari, l., maul, a., torres irribarra, d., & wilson, m. (2017). quantities, quantification, and the necessary and sufficient conditions for measurement. *measurement*, 100, 115–121. <https://doi.org/10.1016/j.measurement.2016.12.050>
 - tal, e. (2017). measurement in science. in e. n. zalta (ed.), *the stanford encyclopedia of philosophy*. stanford university.
 
-### lectures and talks
 
 > titles, makers and channels as published; the gloss says what each is, not what it covers.
 

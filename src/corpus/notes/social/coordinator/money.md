@@ -131,7 +131,6 @@ A Principle account:
 - [International](/view.html?p=notes/social/coordinator/money/international.md) — money across monetary areas.
 - [ICC](/view.html?p=notes/social/coordinator/money/icc.md) — the international currency certificate.
 
-### Money schemes and token money
 
 - Thierry, F. (2022). The circulation and use of bamboo tallies in Jiangsu Province with particular reference to the Tongcheng Company issues. *Journal of the Oriental Numismatic Society*, 50th Anniversary Issue (250), 17–21. [Academia.edu](https://www.academia.edu/92709032/The_Circulation_and_Use_of_Bamboo_Tallies_in_Jiangsu_Province_with_Particular_Reference_to_the_Tongcheng_Company_Issues_Journal_of_the_Oriental_numismatic_Society_50th_Anniversary_Issue_n_250_Winter_2022_pp_17_21)
 - Burnett, L. (2022). The circulation of 17th century trade tokens in Surrey. In *Back in the Bag: Essays in Honor of David Wyn Williams*. [Academia.edu](https://academia.edu/73844599/The_circulation_of_17th_century_trade_tokens_in_Surrey)

@@ -302,7 +302,6 @@ If learning is private, the firm underinvests in the experiment and the state ca
 
 ## References
 
-### Scholarship
 
 - Akerlof, G. A. (1970). The market for "lemons": Quality uncertainty and the market mechanism. *Quarterly Journal of Economics*, 84(3), 488–500.
 - Anderson, J. E., & van Wincoop, E. (2003). Gravity with gravitas: A solution to the border puzzle. *American Economic Review*, 93(1), 170–192.
@@ -340,7 +339,6 @@ If learning is private, the firm underinvests in the experiment and the state ca
 - Volpe Martincus, C., & Carballo, J. (2010). Beyond the average effects: The distributional impacts of export promotion programs in developing countries. *Journal of Development Economics*, 92(2), 201–214.
 - Wagner, J. (2007). Exports and productivity: A survey of the evidence from firm-level data. *The World Economy*, 30(1), 60–82.
 
-### Institutional and web sources
 
 - Austrade. (n.d.). *Australian Trade and Investment Commission*. https://www.austrade.gov.au
 - Bundesrechnungshof. (2025). *Bericht nach § 88 Absatz 2 BHO über die Prüfung „Förderung des Netzes von Auslandshandelskammern, Delegationen und Repräsentanzen über die Deutsche Industrie- und Handelskammer“*.

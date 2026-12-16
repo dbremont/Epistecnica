@@ -56,7 +56,6 @@ Gambra's logic manuals are teaching texts designed for philosophy students, and 
 
 **On sources.** The biographical outline follows the author profiles at Guillermo Escolar Editor and EUNSA, the Dialnet and BNE authority records, the Universidad Complutense publication record, and the Spanish Wikipedia entry (used only for the 2021 resignation and current offices, and checked against the other sources). The political summary is based on *La sociedad tradicional y sus enemigos* and its reviews; it reports Gambra's positions rather than endorsing them.
 
-### Profiles and bibliographies
 
 - Guillermo Escolar Editor. "José Miguel Gambra Gutiérrez." Author page. https://www.guillermoescolareditor.com/autor/jose-miguel-gambra-gutierrez/. — Publisher profile; useful for the birth date, academic career, and his leadership of the Comunión Tradicionalista.
 - EUNSA. "José Miguel Gambra Gutiérrez." Author page. https://www.eunsa.es/autor/jose-miguel-gambra-gutierrez/. — Confirms his Complutense and UNED teaching and his traditionalist profile.
@@ -65,11 +64,9 @@ Gambra's logic manuals are teaching texts designed for philosophy students, and 
 - Universidad Complutense de Madrid. "José Miguel Gambra Gutiérrez." Producción científica. https://produccioncientifica.ucm.es/investigadores/163655/publicaciones. — Institutional publication record.
 - "José Miguel Gambra Gutiérrez." Wikipedia (Spanish). https://es.wikipedia.org/wiki/José_Miguel_Gambra_Gutiérrez. — A tertiary overview used for the 2021 resignation and current offices; checked against the profiles and primary works above.
 
-### Sources on Ramírez and analogy
 
 - Del Cura, Alejandro. "Sobre la analogía. Síntesis del pensamiento del padre Santiago Ramírez." *Estudios Filosóficos* 22, no. 59 (1973): 79–119. https://estudiosfilosoficos.dominicos.org/ojs/article/view/225 · [PDF](https://estudiosfilosoficos.dominicos.org/ojs/article/view/225/1145). — An earlier synthesis of Ramírez's doctrine of analogy, published four years before Gambra's doctoral thesis; useful for reconstructing the background of *La analogía en general*.
 
-### Reviews and reception
 
 - Berrocal, Vicente. Review of *La sociedad tradicional y sus enemigos*, by José Miguel Gambra. *Verbo* 573–574 (2019): 324–325. — A sympathetic review in the traditionalist journal where much of Gambra's political writing has appeared.
 - Álvarez Palomino, Jorge. Review of *La sociedad tradicional y sus enemigos*, by José Miguel Gambra. *Aportes* 102 (2020): 198–200. — A second review, useful for the book's reception in Carlist circles.
@@ -77,7 +74,6 @@ Gambra's logic manuals are teaching texts designed for philosophy students, and 
 - "Homenaje a José Miguel Gambra." *Verbo* 567–568 (2018): 735–738. — A tribute by friends and disciples; valuable for his reputation within the movement, to be read as a sympathetic portrait.
 - Ayuso, Miguel. "Los antimaritainianos de la Rive Droite." *Verbo* 529–530 (2014): 839–874. — Places Gambra in the Thomist critique of Maritain and the network of traditionalist Catholic intellectuals around him.
 
-### Context
 
 - Caspistegui Gorasurreta, Francisco Javier. *El naufragio de las ortodoxias: El carlismo, 1962–1977*. Pamplona: EUNSA, 1997. ISBN 978-84-313-1564-1. — The crisis of Carlism in the late Franco period and the transition; background for Gambra's political formation.
 - Blinkhorn, Martin. *Carlism and Crisis in Spain, 1931–1939*. Cambridge: Cambridge University Press, 1975. — The classic study of Carlism's political and ideological conflicts; older but still useful for the movement's self-understanding.

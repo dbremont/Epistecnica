@@ -7,9 +7,9 @@ COPY src/glossarium/ src/glossarium/
 COPY src/qa/ src/qa/
 COPY img/ img/
 ENV PYTHONUNBUFFERED=1
-# The generated corpus indexes are gitignored — build them into the image.
-# bin/index_jobs.py runs every builder chunked, in dependency order, and
-# reports done/total/pct per builder as it goes.
-RUN python bin/index_jobs.py
+# Indexes are built after the container starts (--index-on-start spawns
+# bin/index_jobs.py as a detached process), so the image build stays fast
+# and the server answers /api/health immediately. Progress is reported at
+# GET /api/index/status.
 EXPOSE 8000
-CMD ["sh", "-c", "python bin/serve.py --port \"${PORT:-8000}\""]
+CMD ["sh", "-c", "python bin/serve.py --port \"${PORT:-8000}\" --index-on-start"]

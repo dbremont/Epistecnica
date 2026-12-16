@@ -45,7 +45,6 @@ She remains a polarizing figure rather than a settled one. Her admirers see conv
 
 ## References
 
-### Biographies and memoirs
 
 - Campbell, John. *Margaret Thatcher: The Grocer's Daughter*. London: Jonathan Cape, 2000. — The first volume of the standard biography; family, Oxford, and the road to the leadership.
 - Campbell, John. *Margaret Thatcher: The Iron Lady*. London: Jonathan Cape, 2003. — The second volume; premiership, Falklands, miners' strike, and the fall.
@@ -53,7 +52,6 @@ She remains a polarizing figure rather than a settled one. Her admirers see conv
 - Young, Hugo. *One of Us*. London: Macmillan, 1989. — A critical contemporary portrait by a leading political journalist.
 - Thatcher, Margaret. *The Downing Street Years*. London: HarperCollins, 1993. — Her own account of the premiership, indispensable but partisan.
 
-### Politics and political economy
 
 - Gamble, Andrew. *The Free Economy and the Strong State: The Politics of Thatcherism*. Basingstoke: Macmillan, 1988. — The classic interpretation of Thatcherism as a project that combined market liberalization with a strong central state.
 - Kavanagh, Dennis. *Thatcherism and British Politics: The End of Consensus?* 2nd ed. Oxford: Oxford University Press, 1990. — A concise political analysis of the Thatcher governments.

@@ -224,7 +224,6 @@ The primary role of humans should not be to act as financial agents themselves, 
 
 ## References
 
-### External
 
 - https://en.wikipedia.org/wiki/Financial_economics
 - https://en.wikipedia.org/wiki/Mathematical_finance
@@ -274,7 +273,6 @@ The primary role of humans should not be to act as financial agents themselves, 
 - https://www.cevaldom.com/
 - https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model
 
-### Related shelves
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the technique shelf this note belongs to.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.

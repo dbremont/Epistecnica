@@ -23996,6 +23996,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -24070,6 +24075,11 @@
     "summary": "Add the schemes table: the mathematical elements that operationalise quantification — absolute value, norm, metric, semimetric and pseudometric, inner product, similarity and dissimilarity, measure, probability, functional, operator, variance, entropy.",
     "commit": "46808c904c7fa07af0beb8acf88d5b5856072694",
     "before": "fae3816813f4b6825d77d132e2e92dadf1eb0c1f"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -76748,6 +76758,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -77173,6 +77188,11 @@
     "summary": "expand the biography and add an annotated bibliography",
     "commit": "3852d699e42ff66a72c0ddc6b01d97c76d601583",
     "before": "6475e9577d6cc29f15f219b97d0eb901c85d3844"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -77581,6 +77601,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -77817,6 +77842,11 @@
     "summary": "Drop the dangling See also reference to Sixto Enrique de Borbón — the persona path it named does not exist.",
     "commit": "a9621dad145aa029d1c79d7ef8290c2d61f06069",
     "before": "f814983b0b6e7e860fdee959b702c772de1764d5"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -78159,6 +78189,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -78531,6 +78566,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -80192,6 +80232,11 @@
     "summary": "Retarget the Capital link to the coordinator root.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -88107,6 +88152,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -158852,6 +158902,11 @@
     "summary": "Retarget links after the biotechnology notes moved into the Biotecnica shelf.",
     "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903",
     "before": "994c24ae6afddd00c97780d2470ec5ae5f95fd3d"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -167184,6 +167239,11 @@
     "date": "2026-12-10",
     "kind": "content",
     "summary": "Rewrite the opening into one definition: money as a socially instituted claim, the abstract-technique reading, the money scheme and its forms; functions become a section and the currency question moves to the qa block."
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -167737,6 +167797,11 @@
     "summary": "Link the ecosystem's export credit agency row and add the ECA type note to See also.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -181716,6 +181781,11 @@
     "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
     "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -186443,6 +186513,11 @@
     "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
     "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -188695,6 +188770,11 @@
     "summary": "Retarget the Observation link to observation/readme.md.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
     "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -189411,6 +189491,11 @@
     "summary": "Link the Bitcoin Market Epistemic Atlas: the complete map of the five epistemic levels crossed with the nine access interfaces, with the constructions and their veracity, added to the epistemic section and the corpus references.",
     "commit": "e20f534fa0d44aa06fc41ac06097334ab1eaff90",
     "before": "532ab9d6312730a42c1ab0a3af226c0b5ee06dc7"
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list."
    }
   ]
  },
@@ -189628,6 +189713,26 @@
     "kind": "docs",
     "summary": "Add the essay on the design of a briefing system: the attention-scarcity problem and the brief as a genre, the design goals (provenance, low noise, fail-safe, serendipity budget), the six-stage architecture (sources, ingestion, selection, condensation, packaging, feedback), the anatomy of a brief item, the failure modes and the evaluation signals, grounded in Simon's 1971 poverty of attention.",
     "commit": "e18399a2d018cf32d49c27753ff927e51736de8b"
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/trading-systems-construction-and-self-evolution.md",
+  "logs": [
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Add Trading Systems Construction and Self-Evolution: title, subtitle and a flat reference list pairing the academic literature on execution, backtesting, adaptive systems and safety engineering with the corpus notes on trading, technica, cybernetics, self-organization and validation."
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Expand the References with linked corpus notes across finance phenomenology, market ontology, quantitative modelling, validation, cybernetics, reliability engineering and adaptation."
+   },
+   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "summary": "Link the ontology of segments, event streams and quasi-open interaction fields, together with event-based representation, stochastic event processes and stream-processing notes."
    }
   ]
  }

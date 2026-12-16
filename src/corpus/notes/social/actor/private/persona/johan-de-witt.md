@@ -58,20 +58,17 @@ For all its limits, De Witt's career marks the height of the Dutch Republic's co
 
 **The reference for the opening statement.** The claim that De Witt was the leading statesman of the Dutch Republic in the First Stadtholderless Period rests on Herbert H. Rowen, *John de Witt: Grand Pensionary of Holland, 1625–1672* (Princeton University Press, 1978), the standard scholarly biography, and on Jonathan I. Israel, *The Dutch Republic: Its Rise, Greatness, and Fall, 1477–1806* (Oxford: Clarendon Press, 1995), the standard modern synthesis. Rowen is the indispensable account of De Witt's career; Israel supplies the wider political and economic context. The bibliography below is grouped by function, and the annotations say what each work contributes.
 
-### Primary sources
 
 - De Witt, Johan. *Brieven van Johan de Witt*. Edited by N. Japikse. Amsterdam: Maatschappij voor goede en goedkoope lectuur, 1919. — A selected edition of his letters; useful for his political voice, his network, and the day-to-day conduct of the States of Holland.
 - De Witt, Johan. *Elementa curvarum linearum*. 2 vols. 1659–1661. English translation: Albert W. Grootendorst, *Jan de Witt's Elementa Curvarum Linearum, Liber Primus*. New York: Springer, 2000. ISBN 0-387-98748-7. — His mathematical work; evidence of his place in the van Schooten circle and the new analytic geometry.
 - De la Court, Pieter. *The True Interest and Political Maxims of the Republic of Holland*. London, 1746. — The classic statement of Holland's commercial republicanism, written in De Witt's orbit; often associated with him, but not his own work.
 
-### Biographies
 
 - Rowen, Herbert H. *John de Witt: Grand Pensionary of Holland, 1625–1672*. Princeton: Princeton University Press, 1978. ISBN 0-691-05247-6. — The standard scholarly biography; the essential reference for the opening statement and for the details of his career.
 - Rowen, Herbert H. *John de Witt: Statesman of the "True Freedom"*. Cambridge: Cambridge University Press, 1986. ISBN 0-521-30391-5. — A shorter, interpretive biography; useful for the political ideas and the "True Freedom" label.
 - Panhuysen, Luc. *De Ware Vrijheid: De levens van Johan en Cornelis de Witt*. Amsterdam: Atlas, 2005. ISBN 90-450-1422-X. — The best modern Dutch dual biography; strong on family, patronage, and the 1672 catastrophe.
 - Geyl, Pieter. *The Netherlands in the Seventeenth Century*. 2 vols. London: Ernest Benn, 1961–1964. — A classic narrative history; older, but still useful for the politics and diplomacy of the Republic.
 
-### The Republic and its political thought
 
 - Israel, Jonathan I. *The Dutch Republic: Its Rise, Greatness, and Fall, 1477–1806*. Oxford: Clarendon Press, 1995. ISBN 0-19-873072-1. — The standard modern synthesis; the essential context for the claim about the Dutch Golden Age and the Republic's power.
 - Prak, Maarten. *The Dutch Republic in the Seventeenth Century: The Golden Age*. Cambridge: Cambridge University Press, 2005. ISBN 0-521-84352-9. — A thematic synthesis of politics, economy, and society.
@@ -79,21 +76,18 @@ For all its limits, De Witt's career marks the height of the Dutch Republic's co
 - Van Gelderen, Martin. *The Political Thought of the Dutch Revolt, 1555–1590*. Cambridge: Cambridge University Press, 1992. ISBN 0-521-39204-7. — The constitutional and resistance thought that shaped the Republic's self-understanding.
 - Weststeijn, Arthur. *Commercial Republicanism in the Dutch Golden Age: The Political Thought of Johan & Pieter de la Court*. Leiden: Brill, 2012. ISBN 978-90-04-22139-0. — The De la Court brothers and the ideology of commercial republicanism; clarifies De Witt's relationship to it.
 
-### Economy, navy, and empire
 
 - Bruijn, Jaap R. *The Dutch Navy of the Seventeenth and Eighteenth Centuries*. Columbia: University of South Carolina Press, 1993. ISBN 0-87249-875-1. — The standard English-language account of the Dutch navy; essential for De Witt's naval policy.
 - Gaastra, Femme S. *The Dutch East India Company: Expansion and Decline*. Zutphen: Walburg Pers, 2003. — The VOC's structure and role in the Dutch economy.
 - De Vries, Jan, and Ad van der Woude. *The First Modern Economy: Success, Failure, and Perseverance of the Dutch Economy, 1500–1815*. Cambridge: Cambridge University Press, 1997. ISBN 0-521-57825-6. — The long-run economic history; useful for the Republic's fiscal and commercial strength.
 - Israel, Jonathan I. *Dutch Primacy in World Trade, 1585–1740*. Oxford: Clarendon Press, 1989. — The commercial context; good on the claim about Dutch trade and the limits of "free trade."
 
-### Diplomacy and war
 
 - Jones, J. R. *The Anglo-Dutch Wars of the Seventeenth Century*. London: Longman, 1996. ISBN 0-582-05630-6. — The three Anglo-Dutch wars in naval, political, and economic context.
 - Panhuysen, Luc. *Rampjaar 1672: Hoe de Republiek aan de ondergang ontsnapte*. Amsterdam: Atlas, 2009. ISBN 978-90-450-1328-2. — The disaster year; strong on the political collapse and the lynching.
 - Troost, Wout. *William III, the Stadholder-King: A Political Biography*. Aldershot: Ashgate, 2005. ISBN 0-7546-5071-5. — William III's rise and the Orangist reaction; essential for the 1672 settlement.
 - Rowen, Herbert H. *The Ambassador Prepares for War: The Dutch Embassy of Arnauld de Pomponne, 1669–1671*. The Hague: Martinus Nijhoff, 1957. — French diplomacy and the road to 1672.
 
-### Memory and legacy
 
 - Attributed to Jan de Baen. *The Bodies of the Brothers Jan and Cornelis de Witt, Hanging from the Strappado ("wip")*. 1672. Oil on canvas. Rijksmuseum, Amsterdam, inv. no. A-15. — The most famous image of the lynching and a key object in the memory of 1672.
 - Grijzenhout, Frans. "Between Memory and Amnesia: The Posthumous Portraits of Johan and Cornelis de Witt." *Journal of Historians of Netherlandish Art* 7, no. 1 (2015). DOI [10.5092/jhna.2015.7.1.4](https://doi.org/10.5092/jhna.2015.7.1.4). — The posthumous portraits, medals, and the politics of forgetting after 1672.

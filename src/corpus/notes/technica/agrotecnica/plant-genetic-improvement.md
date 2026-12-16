@@ -299,12 +299,10 @@ Lineage: domestication and farmer selection → mass, line, and pedigree selecti
 
 ## References
 
-### Framing
 
 - [Mejoramiento genético](https://es.wikipedia.org/wiki/Mejoramiento_gen%C3%A9tico) — Wikipedia (es), used as orientation only; the article carries a maintenance banner for missing published references, so it is not treated as a source of record here.
 - [Mejoramiento genético de animales](https://es.wikipedia.org/wiki/Mejoramiento_gen%C3%A9tico#V%C3%A9ase_tambi%C3%A9n) — the animal half of the same article, out of the cut of this note.
 
-### Historical works
 
 - Bateson, W., & Punnett, R. C. (1911). *Mendelism: An introduction to the study of heredity*. Macmillan.
 - Boveri, T. (1909). *Ergebnisse über die Konstitution der chromatischen Substanz des Zellkerns*. Jerold.
@@ -315,7 +313,6 @@ Lineage: domestication and farmer selection → mass, line, and pedigree selecti
 - Sutton, W. E. (1902). On the morphology of the chromosome group in *Brachystola magna*. *Biological Bulletin, 4*, 24.
 - Vavilov, N. I. (1926). Studies on the origin of cultivated plants (English translation, 1951). Chronica Botanica.
 
-### Books and manuals
 
 - Acquaah, G. (2012). *Principles of plant genetics and breeding* (2nd ed.). Wiley-Blackwell.
 - Allard, R. W. (1960). *Principles of plant breeding*. John Wiley & Sons.
@@ -324,7 +321,6 @@ Lineage: domestication and farmer selection → mass, line, and pedigree selecti
 - Kloppenburg, D. J. (2009). *Plant breeding systems* (2nd ed.). Springer. — Attribution note: taken from the framing article's bibliography, which lists Richards, A. J. (1997). *Plant breeding systems* (2nd ed., Chapman & Hall); verify the author and edition against the record before citing.
 - Tinker, N. A., & Butler, M. C. (1988). *Principles of crop improvement*. Longman.
 
-### Papers
 
 - Anzalone, A. V., Koblan, L. W., & Liu, D. R. (2019). Programmable deletion, replacement, integration and inversion of large DNA sequences with twin prime editing. *Nature, 577*, 852–856.
 - Barrangou, R., Fremaux, C., Deveau, H., Botelho, M. A., Wintermute, M. W., & Chylinski, K. (2007). CRISPR provides acquired resistance against viruses in prokaryotes. *Science, 315*, 1709–1712.
@@ -349,14 +345,12 @@ Lineage: domestication and farmer selection → mass, line, and pedigree selecti
 - Xu, X., & Crouch, J. H. (2008). Marker-assisted selection in plant breeding: From publications to practice. *Crop Science, 48*(2), 391–407.
 - Yilmaz, N., et al. (2019). Genome editing in plants and crops. *Nature Biotechnology, 37*(11), 1328–1331.
 
-### Standards and regulatory instruments
 
 - Cartagena Protocol on Biosafety. (2000). Secretariat of the Convention on Biological Diversity, Montreal.
 - International Seed Testing Association. (2021). *International rules for seed testing*. ISTA. — Edition year to be confirmed against the current ISTA publication.
 - International Union for the Protection of New Varieties of Plants. (1991). *UPOV Convention 1991*. UPOV, Geneva.
 - Codex Alimentarius Commission. (1995). *Codex maximum residue limits for pesticides* (CXC 193-1995). FAO/WHO Codex Alimentarius Commission. — Reference number to be confirmed against the current Codex list.
 
-### Encyclopedia cross-references
 
 - [Plant breeding](https://en.wikipedia.org/wiki/Plant_breeding)
 - [Selective breeding](https://en.wikipedia.org/wiki/Selective_breeding)
@@ -378,7 +372,6 @@ Lineage: domestication and farmer selection → mass, line, and pedigree selecti
 - [Plant genetic resources](https://en.wikipedia.org/wiki/Plant_genetic_resources)
 - [Gene bank](https://en.wikipedia.org/wiki/Gene_bank)
 
-### Reference hygiene
 
 Entries above are in APA style. Historical works and the well-known papers are given with the details recorded in the framing article's bibliography and in the standard literature; items marked with an attribution note (Kloppenburg/Richards) and the standards items with an edition note (ISTA, Codex) must be checked against the primary record before this note is treated as a bibliography of record.
 

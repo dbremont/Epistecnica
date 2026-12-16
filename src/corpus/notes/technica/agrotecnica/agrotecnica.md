@@ -147,11 +147,9 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 - [A Guide to Scientific Journals](/view.html?p=notes/miscellanea/a-guide-to-journals.md) — the venues where the agro sciences publish (Logia Agriculturae)
 - [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — the schema and the permitted link forms
 
-### Top 50 Agricultural and Related Scientific Publications (1600–2026)
 
 > A historically oriented selection, not a citation ranking — some entries are books or monographs rather than journal papers.
 
-### I. Early Agricultural Thought and Agricultural Revolution (1600–1800)
 
 1. [Blith, W. (1649). *The English Improver*.](/view.html?p=documents/books/blith-1649-english-improver.md)
 2. [Evelyn, J. (1664). *Sylva, or A Discourse of Forest-Trees*.](/view.html?p=documents/books/evelyn-1664-sylva.md)
@@ -161,7 +159,6 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 6. [Young, A. (1770). *A Course of Experimental Agriculture*.](/view.html?p=documents/books/young-1770-course-of-experimental-agriculture.md)
 7. [Malthus, T. R. (1798). *An Essay on the Principle of Population*.](/view.html?p=documents/books/malthus-1798-essay-principle-population.md)
 
-### II. Foundations of Modern Agricultural Science (1800–1900)
 
 8. [Thaer, A. (1809–1812). *Grundsätze der rationellen Landwirtschaft*.](/view.html?p=documents/books/thaer-1809-principles-of-agriculture.md)
 9. [von Thünen, J. H. (1826). *Der isolierte Staat*.](/view.html?p=documents/books/thunen-1826-isolierte-staat.md)
@@ -175,7 +172,6 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 17. [Dokuchaev, V. V. (1883). *Russian Chernozem*.](/view.html?p=documents/books/dokuchaev-1883-russian-chernozem.md)
 18. [Hellriegel, H., & Wilfarth, H. (1888). *Untersuchungen über die Stickstoffnahrung der Gramineen und Leguminosen*.](/view.html?p=documents/papers/hellriegel-1888-stickstoffnahrung.md)
 
-### III. Genetics and Modern Agricultural Research (1900–1950)
 
 19. [Hiltner, L. (1904). *Über neuere Erfahrungen und Probleme auf dem Gebiete der Bodenbakteriologie*.](/view.html?p=documents/papers/hiltner-1904-bodenbakteriologie.md)
 20. [Shull, G. H. (1908). *The Composition of a Field of Maize*.](/view.html?p=documents/papers/shull-1908-composition-field-maize.md)
@@ -190,7 +186,6 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 29. [Avery, O. T., MacLeod, C. M., & McCarty, M. (1944). *Studies on the Chemical Nature of the Substance Inducing Transformation*.](/view.html?p=documents/papers/avery-1944-transforming-principle.md)
 30. [Jenny, H. (1941). *Factors of Soil Formation*.](/view.html?p=documents/books/jenny-1941-factors-soil-formation.md)
 
-### IV. Agricultural Economics, Breeding and the Green Revolution (1950–2000)
 
 31. [Griliches, Z. (1957). *Hybrid Corn: An Exploration in the Economics of Technological Change*.](/view.html?p=documents/papers/griliches-1957-hybrid-corn.md)
 32. [Cochrane, W. W. (1958). *Farm Prices: Myth and Reality*.](/view.html?p=documents/books/cochrane-1958-farm-prices.md)
@@ -203,7 +198,6 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 39. [Borlaug, N. E. (1983). *Contributions of Conventional Plant Breeding to Food Production*.](/view.html?p=documents/papers/borlaug-1983-conventional-plant-breeding.md)
 40. [Khush, G. S. (1995). *Breaking the Yield Frontier of Rice*.](/view.html?p=documents/papers/khush-1995-breaking-yield-frontier-rice.md)
 
-### V. Contemporary Agricultural Science, Sustainability and Food Systems (2000–2026)
 
 41. [Cassman, K. G. (1999). *Ecological Intensification of Cereal Production Systems*.](/view.html?p=documents/papers/cassman-1999-ecological-intensification.md)
 42. [Tilman, D., et al. (2002). *Agricultural Sustainability and Intensive Production Practices*.](/view.html?p=documents/papers/tilman-2002-agricultural-sustainability.md)
@@ -216,7 +210,6 @@ The concept under evaluation is **Agro**, defined above as *the technical domain
 49. [Keating, B. A., et al. (2003). *An Overview of APSIM*.](/view.html?p=documents/papers/keating-2003-apsim.md)
 50. [IAASTD. (2009). *Agriculture at a Crossroads*.](/view.html?p=documents/books/iaastd-2009-agriculture-crossroads.md)
 
-### How to read the list
 
 | Period | What the works do | The turn |
 | --- | --- | --- |

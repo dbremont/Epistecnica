@@ -337,7 +337,6 @@ qa:
 - jcgm. (2012). *international vocabulary of metrology — basic and general concepts and associated terms (vim)*, 3rd edition.
 - hand, d. j. (2004). *measurement theory and practice: the world through quantification*. arnold.
 
-### foundations, historically ordered
 
 the representational line, oldest first. each entry supplies something the scheme above takes as given: what a quantity is, when an additive unit can exist, and which transformations leave a quantitative statement meaningful.
 
@@ -359,7 +358,6 @@ the representational line, oldest first. each entry supplies something the schem
 - michell, j. (1997). quantitative science and the definition of measurement in psychology. *british journal of psychology*, 88(3), 355–383.
 - roche, j. (1998). *the mathematics of measurement: a critical analysis*. athlone press.
 
-### the history of quantification as a practice
 
 the scheme's components were not discovered together: a scale arrives before a unit, a unit before a system, a system before a standard others will accept. these track that order.
 
@@ -370,7 +368,6 @@ the scheme's components were not discovered together: a scale arrives before a u
 - crosby, a. w. (1997). *the measure of reality: quantification and western society, 1250–1600*. cambridge university press. see [the entry](/view.html?p=documents/books/crosby-1997-measure-reality-quantification-western-europe.md).
 - chang, h. (2004). *inventing temperature: measurement and scientific progress*. oxford university press.
 
-### quantification as a social technology
 
 the numeral's authority is not derivational. these are the accounts of where it comes from, and what it costs.
 

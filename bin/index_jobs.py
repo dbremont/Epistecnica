@@ -173,6 +173,13 @@ def busy() -> bool:
     return not _lock_stale()
 
 
+def running_pid():
+    """PID of the live build process, or None when no build is running."""
+    if not busy():
+        return None
+    return _lock_pid()
+
+
 # ----------------------------------------------------------------------------
 # Running
 # ----------------------------------------------------------------------------
@@ -284,9 +291,8 @@ def start_background(names=None) -> bool:
     if busy():
         return False
     cmd = [sys.executable, str(Path(__file__).resolve()), "--only", ",".join(builders)]
-    subprocess.Popen(cmd, cwd=str(REPO),
-                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                     start_new_session=True)
+    # Inherit stdout/stderr so the build log stays visible (docker logs).
+    subprocess.Popen(cmd, cwd=str(REPO), start_new_session=True)
     return True
 
 

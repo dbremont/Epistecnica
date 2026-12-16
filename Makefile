@@ -37,6 +37,7 @@ check: ## py_compile all servers + index builders + validate the EES tree + tech
 	python3 -m py_compile bin/*.py
 	python3 bin/check_catalog_literals.py
 	python3 bin/check_corpus_tags.py
+	python3 bin/check_references.py
 	python3 bin/ees_check.py
 	python3 bin/atlas_check.py
 	python3 bin/terminology_check.py

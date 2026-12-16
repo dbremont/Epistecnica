@@ -37,8 +37,9 @@ and the service exposes these endpoints:
   POST /api/index/build  -> queue an index build (opt-in, see INDEX_API_ENV)
 
 Index builds are chunked and asynchronous: the POST returns at once, the
-build runs in a background thread, and the status endpoint reports
-done/total/pct per builder so no page has to wait for a rebuild.
+build runs in a detached child process, and the status endpoint reports
+done/total/pct per builder so no page has to wait for a rebuild. On startup
+the server also spawns a build when the indexes are not built yet.
 
 Notes-catalog pins are browser-local (localStorage); there is no pins API.
 
@@ -1053,16 +1054,15 @@ class HubHandler(SimpleHTTPRequestHandler):
         return os.environ.get(INDEX_API_ENV) == "1"
 
     def _handle_index_status(self):
-        if not self._index_api_enabled():
-            self.send_error(404, "Not Found")
-            return
         import index_jobs
         from indexlib import read_status
 
         state = read_status()
         self._send_json({
             "enabled": True,
+            "build_enabled": self._index_api_enabled(),
             "busy": index_jobs.busy(),
+            "pid": index_jobs.running_pid(),
             "job": state.get("job") or {"state": "idle"},
             "builders": state.get("builders") or {},
             "updated": state.get("updated"),
@@ -1155,6 +1155,20 @@ def main():
         help="Host/interface to bind (default: 0.0.0.0).",
     )
 
+    parser.add_argument(
+        "--index-on-start",
+        action="store_true",
+        default=True,
+        help="After binding, spawn bin/index_jobs.py as a detached process "
+             "when the indexes have not been built yet (default).",
+    )
+    parser.add_argument(
+        "--no-index-on-start",
+        dest="index_on_start",
+        action="store_false",
+        help="Do not spawn the index build at startup.",
+    )
+
     args = parser.parse_args()
 
     app_dir = REPO / "src" / "app"
@@ -1196,6 +1210,32 @@ def main():
     print("  Docs:    http://%s:%d/docs" % (display_host, args.port))
     print("══════════════════════════════════════════════")
     print()
+
+    if args.index_on_start:
+        import index_jobs
+        from indexlib import read_status
+
+        outputs = [
+            REPO / "src" / "app" / "data" / "notes-index.json",
+            REPO / "src" / "app" / "data" / "courses-index.json",
+            REPO / "src" / "app" / "data" / "documents-index.json",
+            REPO / "src" / "app" / "data" / "library-index.json",
+            REPO / "src" / "app" / "data" / "tree-index.json",
+            REPO / "src" / "glossarium" / "app" / "data" / "index.json",
+            REPO / "src" / "qa" / "app" / "data" / "qa-index.json",
+            REPO / "src" / "corpus" / "notes" / "technica" / "atlas.json",
+            REPO / "src" / "app" / "data" / "search-index.json",
+        ]
+        job = (read_status().get("job") or {})
+        ready = job.get("state") == "done" and all(p.exists() for p in outputs)
+        if ready and not index_jobs.busy():
+            print("[serve] indexes already built — skipping startup build")
+        elif index_jobs.start_background():
+            print("[serve] spawned index build process — monitor at %s"
+                  % INDEX_STATUS_ENDPOINT)
+        else:
+            print("[serve] index build already running — monitor at %s"
+                  % INDEX_STATUS_ENDPOINT)
 
     try:
         server.serve_forever()
