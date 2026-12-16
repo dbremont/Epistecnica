@@ -26,16 +26,20 @@ tags: [note]
 - Ontololy Evolution
 - Actor Space
 - Interaction
+- Contigency, Variablity, Quinitic Contigency 
+
 - Dynamic:
-   - Which are the feedbacks loops?
-   - Which are the models for demand?
-   - 
+  - Which are the feedbacks loops?
+  - Which are the models for demand?
+  - 
 - Facet Interface:
  - Which external factors influence market behavior?
  - Fiscal cycles (tax payments, government spending, tax deadlines, etc.).
 
 - Level of Reality: Market Regime, etc.
 
+- Regularity  
+- Fundamental or Meta Regularity
 - Epistemic:
   - Regularity Extraction
   - Regularity Validation
@@ -80,7 +84,11 @@ tags: [note]
 - Trading Action 
 - Trading Signal
 - Justifiation  (Grounding)
-- ... ? 
+- Trading Operation Itself: Risk Management, Positioning Sizing, How to operate with a level of uncertaintly?
+-  (Which are the regularities of the technique itself?)  Operation in a Partially Observable, Stochastic, Quasi-Open Environment:  Which are the principle of action (given a level of grounding level) needed to over the long run  generate value? See Kelly Criterion, etc.
+
+
+- Seems Justification (Grounding) is  a stochstic charactization, and potential future states; tarding is always about - given a structure of sothcasticity and its dynamics,  how does a oeprational practice allow us to make money in this alwasy moving watters.
 
 ### How do trading signals emerge? How can a market regularity be transformed into an actionable trading signal?
 
@@ -106,6 +114,12 @@ tags: [note]
 
 > Justification -> Action  
 > ...
+
+### How to build a history recording system?
+
+- How to log the justification for a trading action? Let say that i want to take a position on ATN? How to log that?
+
+### Should the performance of a trading agent be evaluated solely on the accuracy of its model in characterizing the contingent structure of market reality, or should its evaluation also account for the operational protocol through which that model is translated into trading actions?
 
 ## References
 
