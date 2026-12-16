@@ -147138,6 +147138,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/application/agentic-system.md to technica/cybernetic/application/agentic-system.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "docs",
+    "summary": "Add references on autonomous agents and agentic systems (Franklin & Graesser 1997; Wooldridge & Jennings 1995; Yao et al. 2023; Wang et al. 2024; Sumers et al. 2024; Plaat et al. 2025; Suri 2026) and tidy the intro blockquote."
    }
   ]
  },
