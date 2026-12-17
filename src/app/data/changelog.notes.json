@@ -165475,6 +165475,11 @@
     "kind": "refactor",
     "summary": "Move the incentive note from the governance incentive branch to the mechanism scope.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-17",
+    "kind": "docs",
+    "summary": "Add a caveat that feedback must be processed, since contingencies may arise even when each feedback type yields the same outcome."
    }
   ]
  },

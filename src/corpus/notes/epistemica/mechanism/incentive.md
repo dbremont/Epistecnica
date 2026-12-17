@@ -8,6 +8,8 @@ tags: [note, incentives, mechanism-design]
 
 > An **Alignment** seeks to direct human action toward outcomes that are consistent with a system’s goals, values, or desired states—without necessarily prescribing each individual behavior.
 
+> Note: Feedback must be processed. Although the outcome of each feedback type is generally the same, contingencies may arise.
+
 ## Taxonomy
 
 | **Category**                         | **Incentive**                     | **Feedback**                               | **Tags**                                 |
