@@ -25697,6 +25697,11 @@
     "kind": "move",
     "summary": "Rename data-sources.md to readme.md and rewrite it as the dataset shelf master: the observation and inference boundary, the sources table with what each supplies, the records and nomenclature members (EDGAR Database, Patent Data, Nomenclature), and the references.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Add the Berkshire Hathaway Shareholder Letters to the Sources table and References."
    }
   ]
  },
@@ -189898,6 +189903,16 @@
     "kind": "create",
     "summary": "Create the Trader–Investor Behavioral Pathology Catalog: the six families of recurring judgment and conduct failure (cognitive, emotional, decision-making, risk management, behavioral, epistemic), the reading-it guidance, and links to the behavioral, decision, bias and finance-shelf notes.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae"
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/finance/boutique-asset-manager.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Boutique Asset Manager type note: the closely held, strategy-focused asset-management firm archetype, its social-element typing as a firm, its decomposition, the boundary against adjacent firm forms, and why the form persists."
    }
   ]
  }

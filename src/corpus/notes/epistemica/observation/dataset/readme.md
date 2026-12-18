@@ -18,6 +18,7 @@ order: 0
 | [Product Hunt](https://www.producthunt.com/) | Product launches — the signal of new products reaching the market. |
 | [Equity Zen](https://equityzen.com/) | Pre-IPO equity — the secondary market for shares of late-stage private companies. |
 | [EDGAR Database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) | The U.S. SEC's public archive of the filings reporting issuers, insiders and funds submit — the primary record of what a company discloses. |
+| [Berkshire Hathaway Shareholder Letters](https://www.berkshirehathaway.com/letters/letters.html) | Warren Buffett's annual letters to Berkshire Hathaway shareholders — the primary record of the company's capital allocation, operating results and investment reasoning. |
 
 ## Records & Nomenclature
 
@@ -40,3 +41,4 @@ order: 0
 - [Product Hunt](https://www.producthunt.com/)
 - [Equity Zen](https://equityzen.com/)
 - [EDGAR Database](https://www.sec.gov/edgar/)
+- [Berkshire Hathaway Shareholder Letters](https://www.berkshirehathaway.com/letters/letters.html)
