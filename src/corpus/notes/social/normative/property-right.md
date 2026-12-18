@@ -456,7 +456,7 @@ More precisely, the variability of property-right arrangements derives from the 
 | Public Law | Public Enterprise / State-Owned Enterprise (SOE) | Enterprise owned or controlled by the state and engaged in economic activities. | Public ownership; state-appointed governance; residual claims held by the public authority; varying degrees of operational autonomy. |
 | Public Law | Public Corporation / Statutory Corporation | Entity created by legislation with a distinct legal personality and specific public mandate. | Public or statutory ownership; rights and control established by legislation; potentially restricted transferability of assets. |
 | Informal / Unincorporated | Informal Business | Economic enterprise operating without full formal registration or incorporation. | Actual ownership and control determined by individuals or groups; often weakly formalized property claims and contractual protections. |
-| Contractual / Common Law | Joint Venture (JV) | Business arrangement through which two or more parties undertake an economic activity jointly. | Shared equity or contractual participation; jointly allocated control, risks, returns and residual claims. |
+| Contractual / Common Law | [Joint Venture (JV)](/view.html?p=notes/technica/negotenica/joint-business-venture.md) | Business arrangement through which two or more parties undertake an economic activity jointly. | Shared equity or contractual participation; jointly allocated control, risks, returns and residual claims. |
 
 ### What is the relationship between property and property rights?
 

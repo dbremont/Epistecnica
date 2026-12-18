@@ -87,3 +87,4 @@ QA:
 - [Secure Multi Party Computation](https://en.wikipedia.org/wiki/Secure_multi-party_computation)
 - [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography)
 - [Comparison of cryptography libraries](https://en.wikipedia.org/wiki/Comparison_of_cryptography_libraries)
+- [Applied Cryptography — University of Tartu (course)](/view.html?p=courses/applied-cryptography-university-of-tartu/readme.md) — a hands-on course for IT engineers on cryptographic concepts and their real-world applications; [YouTube playlist](https://www.youtube.com/playlist?list=PLVv9b6bkrQuBZo7N6qQpI5zaYSCjkVxq3).

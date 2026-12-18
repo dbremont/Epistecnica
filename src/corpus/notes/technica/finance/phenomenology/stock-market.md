@@ -616,6 +616,12 @@ Event Stream Dynamical  Mixture: …
 
 …
 
+### Can the stock market be modeled as a dynamic system of capital allocation, migration, and reallocation?
+
+> Instead of studying individual stock prices in isolation, the question asks whether the stock market can be modeled through capital inflows and outflows, capital migration between stocks, sector-level allocation changes, concentration and dispersion of investment, synchronization of capital movements, persistence of capital allocation patterns, and the speed of capital reallocation.
+
+> **Capital rotation dynamics** measures not simply whether the market goes up or down, but how investment migrates through the market. The framing opens market dynamics to network analysis, time-series analysis, spectral analysis and flow models.
+
 ## References
 
 - [Share](/view.html?p=notes/technica/production/industry/finance/asset/share.md) — the equity claim the market trades.

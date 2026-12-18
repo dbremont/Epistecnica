@@ -22,7 +22,7 @@ tags: [note, security, defense, cryptographic]
 | --- | --- | --- |
 | `HS256` | HMAC with SHA-256 | Symmetric signing |
 | `RS256` | RSA SHA-256 | Asymmetric with public/private key |
-| `ES256` | ECDSA using P-256 | Compact ECC-based signature |
+| `ES256` | ECDSA using [P-256](/view.html?p=notes/technica/security/defense/p-256.md) | Compact ECC-based signature |
 | `EdDSA` | Edwards-curve Ed25519 | Modern, fast, secure |
 
 ## 📑 JWS Serialization Modes

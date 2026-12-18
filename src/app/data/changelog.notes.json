@@ -73930,6 +73930,11 @@
     "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
     "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
     "before": "5285610687d79b35606dbaf2c97f981376febad4"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Joint Business Venture note from the references."
    }
   ]
  },
@@ -90318,6 +90323,11 @@
     "kind": "move",
     "summary": "Move under the governance umbrella: public actors and public action are what governance is made of.",
     "commit": "42ad839abc5380fe1a0d57319226e8314e452442"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add the Inria article on the new Markets and Machine Learning research chair."
    }
   ]
  },
@@ -109367,6 +109377,11 @@
     "summary": "References rebuilt: twenty works on property rights, their history and the legal traditions, in chronological APA, each citing its corpus entry rather than a raw link — Locke (1690), Blackstone (1766), Proudhon (1840), Maine (1861), Hohfeld (1913, 1917), Commons (1924), Berle and Means (1932), Honore (1961), Nicholas (1962), Demsetz (1967), Merryman (1969), Alchian and Demsetz (1973), Watson (1981), Radin (1982), Berman (1983), Ostrom (1990), Rose (1994), Penner (1997), de Soto (2000), each with a clause naming what it carries in the note. The guides and the corpus links stay at the head; the Wikipedia and tokenization links stay at the end.",
     "commit": "b48e14c3c4ad187002efec0e33877597482f499c",
     "before": "682beb588df15e421ec4a816183f30c354e3c3da"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Joint Business Venture note from the Joint Venture row."
    }
   ]
  },
@@ -110514,6 +110529,11 @@
     "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
     "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
     "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add the Joint Business Venture note to the shelf list."
    }
   ]
  },
@@ -161609,6 +161629,11 @@
     "summary": "Imported from the Notion `Security` export block: **Cryptography System**, filed in the new security scope. Content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, links and images retargeted.",
     "commit": "c7232caff32f17134fba31878c6a3fc9f0684720",
     "before": "71f9906defe510afa4f158bb9cb2aefedb95aa34"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the P-256 note from the ECC row of the system table."
    }
   ]
  },
@@ -161621,6 +161646,11 @@
     "summary": "Imported from the Notion `Security` export block: **Cryptography**, filed in the new security scope. Content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, links and images retargeted.",
     "commit": "c7232caff32f17134fba31878c6a3fc9f0684720",
     "before": "71f9906defe510afa4f158bb9cb2aefedb95aa34"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Applied Cryptography course (University of Tartu YouTube playlist) from the references."
    }
   ]
  },
@@ -161681,6 +161711,11 @@
     "summary": "Imported from the Notion `Security` export block: **JSON Web Signature (JWS)**, filed in the new security scope. Content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, links and images retargeted.",
     "commit": "c7232caff32f17134fba31878c6a3fc9f0684720",
     "before": "71f9906defe510afa4f158bb9cb2aefedb95aa34"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the P-256 note from the ES256 signing-algorithm row."
    }
   ]
  },
@@ -165502,6 +165537,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add a static mechanism design concept QA table, deduplicate references, and add policy-feedback, institutional-design and evolutionary-game references."
    }
   ]
  },
@@ -166338,6 +166378,11 @@
     "date": "2026-12-10",
     "kind": "fix",
     "summary": "Retarget the Monetary System link to the coordinator note."
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Industry–State Interaction for Technical-Production Advancement note from the cross-domain interaction section."
    }
   ]
  },
@@ -170104,6 +170149,11 @@
     "kind": "docs",
     "summary": "Link the Japanese instance in the Japan case and references.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Cross-link the technical-production specialisation of the interaction family."
    }
   ]
  },
@@ -188945,6 +188995,26 @@
     "kind": "move",
     "summary": "Move from modelling/phenomenology/ to finance/phenomenology/: a phenomenon is not a modelling concern, so the phenomenology shelf sits directly under finance, beside the models it is the premise for.",
     "commit": "15abedb4b5e756fd10dfa4f5ecc54e6b4e52f5ce"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add the capital reallocation phenomena and structural drivers tables, the four reallocation categories, and the allocation-to-repricing example chain."
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Market Regularity catalog from the documented regularities table."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/phenomenology/market-regularity.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Market Regularity catalog: fifteen regularities paired with type, description, trading signal, strategy, indicator, trigger condition, expected future outcome and quality rating, with boundaries against documented evidence and trading technique."
    }
   ]
  },
@@ -189039,6 +189109,11 @@
     "date": "2026-12-10",
     "kind": "content",
     "summary": "Add the global exchange table and cross-link the share note and the social-element instance: the equity study is now the single stock-market study on the finance shelf."
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add a QA question on modelling the stock market as a dynamic system of capital allocation, migration and reallocation, including capital rotation dynamics and its observables."
    }
   ]
  },
@@ -189114,6 +189189,11 @@
     "date": "2026-12-10",
     "kind": "content",
     "summary": "Link the IPO study from the financing-methods table."
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Link the Joint Business Venture note from the references."
    }
   ]
  },
@@ -189552,6 +189632,11 @@
     "summary": "List the Bitcoin Market as the crypto instance of the market phenomenology.",
     "commit": "a25e756a8658d911370cb94056d0441ccad228c2",
     "before": "0d2f245f628cb165a37d87abc0b0f9fd3f79277e"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Add the Market Regularity catalog to the members table."
    }
   ]
  },
@@ -189916,6 +190001,46 @@
     "kind": "create",
     "summary": "Create the Boutique Asset Manager type note: the closely held, strategy-focused asset-management firm archetype, its social-element typing as a firm, its decomposition, the boundary against adjacent firm forms, and why the form persists.",
     "commit": "779e2a144ed5f1b451ac0d357091c9de946c7469"
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/industry-state-interaction-for-technical-production-advancement.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Industry–State Interaction for Technical-Production Advancement note: the relation family specialising government–private sector interaction toward technical capability and production, its forms (discussion group, advisory council, collaborative study group, research-promotion committee, cluster), the NACA and ACA cases, candidate instances awaiting source, and the distinctions from adjacent governance concepts."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/mechanism-design.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Mechanism Design (Governance) note: the governance-domain design lens (principals, agents, hidden information and action, IC/IR and administrative constraints, objective and outcome rule), the mechanism families, design sequence, failure modes, and the Cost-Based Reinforcement section backing the new instrument atlas entry."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/security/defense/p-256.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the P-256 note: the NIST/SEC prime-field elliptic curve (secp256r1, prime256v1), its parameters, ECDSA/ES256/ECDH/X.509/WebAuthn uses, implementation hazards, the contested December 2026 reported weakness, and references including the Hacker News discussion and int08h article."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/negotenica/joint-business-venture.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Joint Business Venture note: multi-participant business schemes and stakes (equity, debt, bonds, revenue sharing, co-investment), a scheme and instrument catalogue, the Fellow Funders platform example, distinctions and failure modes."
    }
   ]
  }

@@ -39,6 +39,7 @@ tags: [note, social, governance, domain, catalog]
 > The interaction family that acts on every domain below, and the top node for its notes.
 
 - [Government–Private Sector Interaction](/view.html?p=notes/social/collective/governance/domain/government-private-sector-interaction.md) — dialogue, consultative institutions, partnerships and the institutional models (deliberation councils, national and sectoral industry councils, strategic taskforces, economic and social councils, expert commissions, dialogue forums, cluster promotion arrangements).
+- [Industry–State Interaction for Technical-Production Advancement](/view.html?p=notes/social/collective/governance/domain/industry-state-interaction-for-technical-production-advancement.md) — the technical-production specialisation of the interaction family: discussion groups, advisory councils, collaborative study groups, research-promotion committees and clusters.
 
 ## How to work a domain
 

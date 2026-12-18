@@ -134,6 +134,48 @@ This is the single most important structural explanation for July's memory sello
 The fact that Citadel absorbed the entire public equity book in a single transaction is the clearing event the market needed. The largest identifiable source of forced selling pressure is now gone, which directly explains today's relief bounce. Citadel bought these positions at distressed prices, effectively transferring ownership from a forced seller to one of the most sophisticated buyers on the street. Whether that marks a durable bottom depends on what comes next in fundamentals, but the structural overhang that made every bounce fail in July has now been removed.
 ```
 
+### Capital Reallocation Phenomena
+
+> Capital reallocation is the movement of invested capital across assets, sectors, industries and asset classes, and the resulting changes in demand, valuations and market structure.
+
+| Phenomenon | Description | Market consequence |
+| --- | --- | --- |
+| **Capital Rotation** | Moving investments from one sector, industry, or asset class to another. | Changes in relative stock demand. |
+| **Portfolio Rebalancing** | Adjusting portfolio weights to maintain a target allocation. | Buying and selling pressure. |
+| **Sector Rotation** | Moving capital between economic sectors according to the economic cycle or expectations. | Relative sector appreciation and depreciation. |
+| **Flight to Quality** | Moving capital toward assets perceived as safer. | Increased demand for defensive assets. |
+| **Risk-On / Risk-Off** | Shifting between riskier and safer investments. | Broad changes in market valuations. |
+| **Asset Substitution** | Replacing one investment with another offering a more attractive risk-return profile. | Changes in relative asset valuations. |
+| **Speculative Rotation** | Moving capital toward assets with stronger expected appreciation. | Momentum and valuation changes. |
+| **Liquidity Migration** | Moving capital between markets according to liquidity conditions. | Changes in trading activity and liquidity. |
+| **Profit-Taking** | Selling appreciated assets to realize gains. | Selling pressure. |
+| **Repricing** | Adjusting asset valuations following new information or expectations. | Price movements across markets. |
+
+These phenomena fall into four related but distinct categories:
+
+- **Capital Reallocation** — where invested capital moves.
+- **Capital Formation and Destruction** — where investment is created or withdrawn.
+- **Asset Revaluation** — how expectations and market conditions change asset prices.
+- **Market Restructuring** — how these movements change the distribution of capital across companies, sectors and industries.
+
+They are interconnected but not equivalent. For example:
+
+> Technological disruption → revised expectations → sector rotation → capital reallocation → changes in stock demand → asset repricing → market restructuring.
+
+### Structural Drivers of Capital Reallocation
+
+> Structural drivers change the underlying investment landscape rather than merely moving capital within it.
+
+| Phenomenon | Description |
+| --- | --- |
+| Technological disruption | Capital migrates toward emerging technologies and away from displaced industries. |
+| Industry restructuring | Investment shifts between companies following changes in industry organization. |
+| Monetary policy transmission | Interest-rate and liquidity changes modify the relative attractiveness of investments. |
+| Economic regime change | Investors revise allocations following changes in growth, inflation, or economic conditions. |
+| Earnings expectation revision | Capital responds to changing expectations about corporate profitability. |
+| Valuation convergence | Capital moves toward assets perceived as undervalued relative to comparable assets. |
+| Financial deleveraging | Investors reduce leverage, potentially triggering widespread asset sales. |
+
 ## Documented Market Regularities
 
 | Category | Pattern | Representative Paper | Current Status (2026) |
@@ -169,6 +211,8 @@ The fact that Citadel absorbed the entire public equity book in a single transac
 | Microstructure | **Order Flow Persistence** | Hasbrouck (1991) | **Core result** in market microstructure. |
 | Behavioral | **Underreaction** | Bernard & Thomas (1989) | **Supported**, especially around earnings. |
 | Behavioral | **Overreaction** | De Bondt & Thaler (1985) | **Supported**, especially over long horizons. |
+
+The operational map — each regularity paired with its trading signal, strategy, indicator, trigger condition, expected outcome and quality rating — is [Market Regularity](/view.html?p=notes/technica/finance/phenomenology/market-regularity.md). The documented table above remains the evidence and status reference.
 
 ## Observed Reality
 

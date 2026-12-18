@@ -8914,6 +8914,20 @@
       "noteTitle": "Success-Conditional Loan",
       "section": "",
       "regime": "public"
+    },
+    {
+      "id": 370,
+      "name": "Cost-Based Reinforcement",
+      "description": "A payment or contracting rule that ties reimbursement, price or support to documented costs rather than to verified outputs or outcomes.",
+      "mechanism": "The state reimburses or subsidises documented costs; the agent's revenue rises with every admissible cost, so economising earns nothing and gold-plating becomes rational.",
+      "hue": "#A0522D",
+      "icon": "💸",
+      "caseStudies": [],
+      "references": [],
+      "note": "social/collective/governance/domain/mechanism-design.md",
+      "noteTitle": "Mechanism Design (Governance)",
+      "section": "Cost-Based Reinforcement",
+      "regime": "public"
     }
   ],
   "relationships": [
@@ -18060,6 +18074,65 @@
       "expectedOutcomes": [
         "Deepen risk finance for innovation"
       ]
+    },
+    {
+      "problem": 9,
+      "instrument": 370,
+      "role": "secondary",
+      "strength": 3,
+      "name": "Cost-based reimbursement",
+      "conditions": [
+        "Buyer cannot fully specify or verify the output in advance",
+        "Costs are not independently benchmarked"
+      ],
+      "functions": [
+        "Cover the supplier's documented cost"
+      ],
+      "actors": [
+        "Public buyer or funder",
+        "Supplier or firm",
+        "Cost auditor"
+      ],
+      "outcome": "The supplier is paid for costs incurred, whether or not they were necessary.",
+      "implementation": "A cost-plus or cost-reimbursement contract with audited cost categories and a fixed fee.",
+      "expectedOutcomes": [
+        "Reimburse eligible costs",
+        "Sustain supplier participation"
+      ],
+      "incentiveStructure": {
+        "actors": [
+          "Public buyer or funder",
+          "Supplier or firm",
+          "Cost auditor"
+        ],
+        "actions": [
+          "Report eligible costs",
+          "Incur or procure inputs",
+          "Audit and adjust claims"
+        ],
+        "payoffs": [
+          "Reimbursement of incurred costs plus a fixed fee",
+          "No reward for economising",
+          "Every admissible cost returns with a fee"
+        ],
+        "information": [
+          "The supplier knows the true cost of the work",
+          "The buyer observes only documented costs",
+          "An audit can verify whether a cost was incurred, not whether it was necessary"
+        ],
+        "enforcement": [
+          "Cost audit",
+          "Eligible-cost categories",
+          "Change-order approval",
+          "Caps on reimbursable categories"
+        ],
+        "distortions": [
+          "cost-plus-reimbursement",
+          "perverse-incentive",
+          "principal-agent-drift",
+          "rent-capture"
+        ]
+      }
     }
   ],
   "references": [

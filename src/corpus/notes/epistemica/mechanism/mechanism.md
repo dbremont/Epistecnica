@@ -315,6 +315,39 @@ Under the specified equilibrium concept and implementation criterion.
 | **Automata and State-Transition Systems** | Represents interactions as sequences of states and transitions triggered by actions or events. | Protocols, institutional procedures, sequential interactions, and rule-governed processes. |
 | **Information-Theoretic Models** | Represents information exchange, uncertainty, communication, and information transmission among agents. | Communication, coordination, information asymmetry, and information diffusion. |
 
+### Which concepts are useful for parsing static mechanism design?
+
+| Concept | Central question | Why it matters |
+| --- | --- | --- |
+| Incentive Compatibility | Will agents find it advantageous to behave as intended? | Prevents strategic deviation. |
+| Individual Rationality | Is participation preferable to not participating? | Determines whether agents will participate voluntarily. |
+| Revelation Principle | Can a mechanism be represented as one in which agents truthfully reveal private information? | Simplifies the analysis of complex mechanisms. |
+| Information Asymmetry | What does one participant know that others do not? | Creates opportunities for strategic manipulation. |
+| Screening | How can a designer distinguish between agents with different characteristics? | Enables differentiated treatment. |
+| Signaling | How can agents communicate otherwise hidden characteristics credibly? | Explains strategic demonstrations of quality or commitment. |
+| Optimal Mechanism Design | Which mechanism maximizes the designer's objective subject to constraints? | Connects institutional design to optimization. |
+| Implementation Theory | What outcomes does a mechanism actually implement given strategic behavior? | Distinguishes intended rules from equilibrium outcomes. |
+| Impossibility Results | Certain desirable properties cannot simultaneously be achieved. | Exposes structural limitations of institutional arrangements. |
+| Robust Mechanism Design | Mechanisms should perform acceptably when the designer's model is wrong. | Addresses uncertainty about preferences, information, and behavior. |
+| Multiple Equilibria | The same mechanism can produce different outcomes. | Formal compliance does not guarantee a particular result. |
+| Strategic Complements/Substitutes | The attractiveness of an action depends on what others do. | Incentives can generate cascades, coordination failures, or competitive races. |
+| Commitment Problems | A designer may be unable or unwilling to honor future promises. | Undermines long-term investment and cooperation. |
+| Incomplete Contracts | Not every future contingency can be specified or verified. | Creates room for bargaining, opportunism, and adaptation. |
+| Countervailing Incentives | Different agents may have opposing incentives to manipulate information or behavior. | Makes simple principal-agent models inadequate. |
+| Direct vs. Indirect Mechanisms | Can a mechanism be represented as agents reporting their types directly? | Underlies the Revelation Principle. |
+| Incentive Compatibility Constraints (IC) | What inequalities must the outcome rule satisfy? | Turns implementability into explicit optimization constraints. |
+| Bayesian vs. Dominant-Strategy Incentive Compatibility | At which informational level must truthfulness hold? | Sets the strength of the incentive guarantee. |
+| Quasilinear Utility and Transfers | Can utility be written as value minus payment? | Makes incentive constraints tractable. |
+| Social Choice Function, Allocation and Payment Rules | What outcome is to be implemented, and through what payments? | Names the objects the designer chooses. |
+| Envelope Theorem / Taxation Principle | How do incentive constraints determine payments? | Characterizes feasible mechanisms and revenue. |
+| Revenue Equivalence | Do mechanisms with the same allocation raise the same revenue? | Enables auction comparisons. |
+| Myerson's Lemma / Single-Parameter Domains | What characterizes implementable allocation rules with one-dimensional types? | Gives monotonicity and payment formulas. |
+| VCG Mechanisms | How can efficient outcomes be implemented truthfully? | Canonical efficient dominant-strategy mechanism. |
+| Gibbard–Satterthwaite Theorem | When must a strategy-proof rule be dictatorial? | Foundational impossibility result. |
+| Myerson–Satterthwaite Theorem | Can efficient bilateral trade be incentive-compatible, individually rational, and budget-balanced? | Core impossibility under two-sided private information. |
+| Ex-post / Interim / Ex-ante Constraints | At which information stage must incentives and participation hold? | Clarifies the timing of IC and IR requirements. |
+| Budget Balance | Can transfers net to zero? | A key feasibility constraint alongside IC and IR. |
+
 ## References
 
 - [Feedback](/view.html?p=notes/social/dynamic/phenomena/feedback.md)
@@ -328,8 +361,6 @@ Under the specified equilibrium concept and implementation criterion.
 - Hurwicz, Leonid (December 1945). "The theory of economic behavior". The American Economic Review. 35 (5). American Economic Association via JSTOR: 909–925. JSTOR 1812602. Exposition on game theory classic.
 - Hurwicz, Leonid (April 1946). "Theory of the firm and of investment". Econometrica. 14 (2). The Econometric Society via JSTOR: 109–136. doi:10.2307/1905363. JSTOR 1905363.
 - Hurwicz, Leonid; Arrow, Kenneth J. (1953). Hurwicz's optimality criterion for decision making under ignorance. Technical Report 6. Stanford University.
-- Hurwicz, Leonid; Reiter, Stanley (2008). Designing economic mechanisms. New York: Cambridge University Press. ISBN 9780521724104.
-- Hurwicz, Leonid (May 1973). "The design of mechanisms for resource allocation". The American Economic Review: Papers and Proceedings. 63 (2). American Economic Association via JSTOR: 1–30. JSTOR 1817047.
 
 - Modelling
 - Economics of Incentives
@@ -353,7 +384,6 @@ Under the specified equilibrium concept and implementation criterion.
 - Milgrom, P. (2004). *Putting auction theory to work*. Cambridge University Press.
 - Myerson, R. B. (1981). Optimal auction design. *Mathematics of Operations Research, 6*(1), 58–73.
 - Myerson, R. B. (1991). *Game theory: Analysis of conflict*. Harvard University Press.
-- Myerson, R. B., & Satterthwaite, M. A. (1983). Efficient mechanisms for bilateral trading. *Journal of Economic Theory, 29*(2), 265–281.
 - Nisan, N., Roughgarden, T., Tardos, É., & Vazirani, V. V. (Eds.). (2007). *Algorithmic game theory*. Cambridge University Press.
 - Osborne, M. J., & Rubinstein, A. (1994). *A course in game theory*. MIT Press.
 - Salanié, B. (2005). *The economics of contracts* (2nd ed.). MIT Press.
@@ -366,7 +396,6 @@ Under the specified equilibrium concept and implementation criterion.
 - Hopenhayn, H., Llobet, G., & Mitchell, M. (2006). Rewarding sequential innovators: Prizes, patents, and buyouts. Journal of Political Economy, 114(6), 1041–1068.
 - International Monetary Fund. (2024). Industrial policies for innovation: A cost-benefit framework (IMF Working Paper No. 2024/176).
 - Li, Y. (2017). Assessing public procurement of innovation as a cross-domain policy: A framework and application to the Chinese context. Review of Policy Research, 34(3), 421–446.
-- Myerson, R. B. (1981). Optimal auction design. Mathematics of Operations Research, 6(1), 58–73.
 - Uyarra, E., Zabala-Iturriagagoitia, J. M., Flanagan, K., & Magro, E. (2020). Public procurement, innovation and industrial policy: Rationales, roles, capabilities and implementation. Research Policy, 49(1), Article 103844.
 - Coase, R. H. (1960). The problem of social cost. *The Journal of Law and Economics, 3*, 1–44. https://doi.org/10.1086/466560
 - Hurwicz, L. (1973). The design of mechanisms for resource allocation. *The American Economic Review, 63*(2), 1–30.
@@ -377,4 +406,9 @@ Under the specified equilibrium concept and implementation criterion.
 - Bergemann, D., & Välimäki, J. (2019). Dynamic mechanism design: An introduction. *Journal of Economic Literature, 57*(2), 235–274. https://doi.org/10.1257/jel.20180892
 - Milgrom, P. (2000). Putting auction theory to work: The simultaneous ascending auction. *Journal of Political Economy, 108*(2), 245–272. https://doi.org/10.1086/262118
 - Segal, I., & Whinston, M. D. (2016). Property rights and the efficiency of bargaining. *Journal of the European Economic Association, 14*(6), 1287–1328.
+- Pierson, P. (1993). When effect becomes cause: Policy feedback and political change. *World Politics, 45*(4), 595–628.
+- Jacobs, A. M., & Weaver, R. K. (2015). When policies undo themselves: Self-undermining feedback as a source of policy change. *Governance, 28*(4), 441–457.
+- Moynihan, D. P., & Soss, J. (2014). Policy feedback and the politics of administration. *Public Administration Review, 74*(3), 320–332.
+- Page, S. E. (2012). A complexity perspective on institutional design. *Journal of Institutional Economics, 8*(1), 1–22.
+- Newton, J. (2018). Evolutionary game theory: A renaissance. *Games, 9*(2), Article 31.
 

@@ -58,7 +58,7 @@ tags: [note, security, defense, cryptographic]
 | --- | --- | --- |
 | **AES** (Advanced Encryption Standard) | Symmetric | Fast, secure encryption of data. |
 | **RSA** | Asymmetric | Public-key encryption and signatures. |
-| **ECC** (Elliptic Curve Cryptography) | Asymmetric | Encryption, key exchange, signatures. |
+| **ECC** (Elliptic Curve Cryptography) | Asymmetric | Encryption, key exchange, signatures — e.g. [P-256](/view.html?p=notes/technica/security/defense/p-256.md). |
 | **PGP** (Pretty Good Privacy) | Hybrid | Email encryption and authentication. |
 | One-time Pad (OTP) | … | … |
 | Threshold Cryptography |  |  |

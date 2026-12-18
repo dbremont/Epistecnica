@@ -824,5 +824,15 @@
     "commit": "3f7f4fdd3b0e7efab1d985af38c14414adbdd5b8"
    }
   ]
+ },
+ {
+  "file_path": "applied-cryptography-university-of-tartu/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Applied Cryptography course entry: the University of Tartu hands-on YouTube course for IT engineers, with channel and playlist links and links to the corpus cryptography notes."
+   }
+  ]
  }
 ]

@@ -11,6 +11,7 @@ tags: [note, business, negotenica]
 - [Firm](/view.html?p=notes/technica/negotenica/firm.md) — the firm as a productive organization: formalization, agency, organization, modelling, production, value creation and technology.
 - [Firm Template](/view.html?p=notes/technica/negotenica/firm-template.md) — the structured template for modelling a firm across its microeconomic, institutional and capability layers.
 - [Firm Ecosystem](/view.html?p=notes/technica/negotenica/firm-ecosystem.md) — the supporting systems the firm depends on but does not own.
+- [Joint Business Venture](/view.html?p=notes/technica/negotenica/joint-business-venture.md) — multi-participant business schemes: equity, debt, revenue sharing and co-investment.
 - [Firm Operation](/view.html?p=notes/technica/negotenica/toolkit/operation/firm-operation.md) — the practice framework: management, the VSM tool layers, the technical-practice set and the operation terminology.
 - [Toolkit](/view.html?p=notes/technica/negotenica/toolkit/readme.md) — the generic and special management techniques used to run a firm.
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the finance techniques the firm applies: investment, corporate finance, trading, valuation and risk, kept on the finance shelf rather than duplicated here.

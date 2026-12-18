@@ -12,7 +12,7 @@ qa:
 
 > It is not one instrument. It is the family that contains the instruments, and the family is organised by two distinctions. **Dialogue versus delivery**: public–private dialogue (PPD) deliberates — information, negotiation, policy formulation; public–private partnership (PPP) delivers — shared responsibilities, resources or risks in a project or service. **Process versus institution**: a dialogue is a process, a mechanism is an arrangement, and a consultative institution is the permanent organisation that keeps the arrangement running.
 
-> The category is cross-domain. It acts on production (industrial policy, clusters), labour (social dialogue, skills), infrastructure (PPP), finance (investment councils) and regulation (negotiated rulemaking). That is why this note sits at the root of the domain shelf as the top node for the interaction family, not inside a single domain.
+> The category is cross-domain. It acts on production (industrial policy, clusters), labour (social dialogue, skills), infrastructure (PPP), finance (investment councils) and regulation (negotiated rulemaking). That is why this note sits at the root of the domain shelf as the top node for the interaction family, not inside a single domain. Its technical-production specialisation is [Industry–State Interaction for Technical-Production Advancement](/view.html?p=notes/social/collective/governance/domain/industry-state-interaction-for-technical-production-advancement.md).
 
 ## The concept ladder
 
