@@ -25688,7 +25688,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Replace the bare SEC line with a linked EDGAR Database source entry."
+    "summary": "Replace the bare SEC line with a linked EDGAR Database source entry.",
+    "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
+    "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
    }
   ]
  },
@@ -25709,7 +25711,9 @@
    {
     "date": "2026-12-18",
     "kind": "remove",
-    "summary": "Remove the SEC note; its filing catalogue is folded into the EDGAR Database note, the source the filings are retrieved from."
+    "summary": "Remove the SEC note; its filing catalogue is folded into the EDGAR Database note, the source the filings are retrieved from.",
+    "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
+    "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
    }
   ]
  },
@@ -189418,7 +189422,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Point the dataset shelf row at the EDGAR Database note in place of the removed SEC note."
+    "summary": "Point the dataset shelf row at the EDGAR Database note in place of the removed SEC note.",
+    "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
+    "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
    }
   ]
  },
@@ -189471,7 +189477,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Retarget the filing reference from the removed SEC note to the EDGAR Database note."
+    "summary": "Retarget the filing reference from the removed SEC note to the EDGAR Database note.",
+    "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
+    "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
    }
   ]
  },
@@ -189836,7 +189844,8 @@
    {
     "date": "2026-12-18",
     "kind": "create",
-    "summary": "Create the EDGAR Database note: what EDGAR is and covers, the filing forms it carries (folding the SEC forms catalogue into it), the web and API access surfaces, access rules, the record's limits, and guidance for using it as a dataset."
+    "summary": "Create the EDGAR Database note: what EDGAR is and covers, the filing forms it carries (folding the SEC forms catalogue into it), the web and API access surfaces, access rules, the record's limits, and guidance for using it as a dataset.",
+    "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6"
    }
   ]
  }
