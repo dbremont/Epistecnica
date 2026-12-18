@@ -25701,7 +25701,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Add the Berkshire Hathaway Shareholder Letters to the Sources table and References."
+    "summary": "Add the Berkshire Hathaway Shareholder Letters to the Sources table and References.",
+    "commit": "779e2a144ed5f1b451ac0d357091c9de946c7469",
+    "before": "238ff996412d77a0ca38824e0f330212e015c5db"
    }
   ]
  },
@@ -189912,7 +189914,8 @@
    {
     "date": "2026-12-18",
     "kind": "create",
-    "summary": "Create the Boutique Asset Manager type note: the closely held, strategy-focused asset-management firm archetype, its social-element typing as a firm, its decomposition, the boundary against adjacent firm forms, and why the form persists."
+    "summary": "Create the Boutique Asset Manager type note: the closely held, strategy-focused asset-management firm archetype, its social-element typing as a firm, its decomposition, the boundary against adjacent firm forms, and why the form persists.",
+    "commit": "779e2a144ed5f1b451ac0d357091c9de946c7469"
    }
   ]
  }
