@@ -187008,6 +187008,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-17",
+    "kind": "docs",
+    "summary": "Move the raw Notion relations line into References as corpus links and link the restored Variability note."
    }
   ]
  },
@@ -189782,6 +189787,16 @@
     "summary": "Add reflection questions and operational notes on trading contingency, regularity and justification, evaluation of trading agents, and building a history recording system.",
     "commit": "c48561ecae55fa6c05366453b41e88e2228c0403",
     "before": "7a63abd8f8083fd6edfe79810ea9dc6c86dcaf11"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/variability.md",
+  "logs": [
+   {
+    "date": "2026-12-17",
+    "kind": "feat",
+    "summary": "Restore Variability as an inference-shelf note: the disposition of a system to differ across instances, time, conditions and replications; its distinction from variance, variation, randomness and uncertainty; and its dispersion readings."
    }
   ]
  }

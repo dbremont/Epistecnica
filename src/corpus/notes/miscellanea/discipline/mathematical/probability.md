@@ -4,8 +4,6 @@ tags: [note, framework, discipline]
 
 # Probability
 
- : Statistics (Statistics%20c9d6a53f36a8494eae934a1a14f969da.md), Shannon Information Theory (Shannon%20Information%20Theory%20a22d92f3a8b845698e10e8039544dad3.md), Algorithmic Information Theory (AIT) (Algorithmic%20Information%20Theory%20(AIT)%2002ef38459a5743eeb0726c479584010a.md), High Dimensional Probability (High%20Dimensional%20Probability%20265c0f5171ec80289fb2e3a647f67d14.md), Theory of Probability (Theory%20of%20Probability%20272c0f5171ec80c1bcafcd23a25b4f50.md), Probability Representation Regime (Probability%20Representation%20Regime%20347c0f5171ec8041b866c4a0f4d333aa.md), Variability (Variability%203cdc0f5171ec80939305fbc2587075e7.md)
-
 > Probability is a **formal framework** that enables the representation of systems—whether influenced by the **observer (subject)** or  **inherent stochasticity**—through (model building tools - or description building tools)  , to support, in the most **abstract sense**,  **forecasting** (What is the next state of the system likely to be?) - **prediction** (now-casting) (asociation) (relation) part (predict unknown part from known parts in the current state), **retrodiction or backcasting** (How did we get here? Why are we here?), and **simulation** (How can we generate possible new states or sequences of states?).
 > 
 
@@ -999,6 +997,13 @@ Formally, it involves:
 
 ## References
 
+- [Statistics](/view.html?p=notes/miscellanea/discipline/mathematical/statistics.md)
+- [Shannon Information Theory](/view.html?p=notes/epistemica/inference/information/shannon-information-theory.md)
+- [Algorithmic Information Theory (AIT)](/view.html?p=notes/epistemica/inference/information/algorithmic-information-theory-ait.md)
+- [High Dimensional Probability](/view.html?p=notes/epistemica/inference/probability/high-dimensional-probability.md)
+- [Theory of Probability](/view.html?p=notes/epistemica/inference/probability/theory-of-probability.md)
+- [Probability Representation Regime](/view.html?p=notes/epistemica/inference/probability/probability-representation-regime.md)
+- [Variability](/view.html?p=notes/epistemica/inference/variability.md)
 - [σ-algebra](/view.html?p=notes/epistemica/mathematical/structure/algebra/sigma-algebra.md)
 - http://bactra.org/notebooks/probability.html
 - [‣](https://app.notion.com/p/10e598edb790816293a7c8ae6bd662ff?pvs=21)
