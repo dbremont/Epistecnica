@@ -79,7 +79,7 @@ order: 0
 | [Relational Observation](/view.html?p=notes/epistemica/observation/relational-observation.md) | The technique that reads a construct with no instrument of its own through its relations with observable phenomena, the four grounds of scientific knowledge and the assumptions that make the reading valid. |
 | [Organon](/corpus/notes/epistemica/observation/organon.html) | The observation-technology catalogue — techniques, instruments, sensors, standards, records, theories, designs, activities and methods — with the store in `organon.json` behind it. |
 | `experiment/` | The dated cases: the runs the routines recur across, from the double slit to the marshmallow test. |
-| `dataset/` | The sources: [data sources](/view.html?p=notes/epistemica/observation/dataset/data-sources.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [SEC filings](/view.html?p=notes/epistemica/observation/dataset/sec/readme.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
+| `dataset/` | The sources: [data sources](/view.html?p=notes/epistemica/observation/dataset/data-sources.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [EDGAR database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
 | [Data-Based Modeling (DBM)](/view.html?p=notes/epistemica/observation/data-based-modeling-dbm.md) | A stub: the modelling reading of data-driven practice, to be developed or moved to the inference shelf. |
 
 ## QA

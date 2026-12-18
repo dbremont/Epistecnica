@@ -2,7 +2,7 @@
   "title": "Organon",
   "subtitle": "The activities, designs, methods, techniques and instruments by which reality is observed and measured",
   "version": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-12-18",
   "types": [
     "activity",
     "design",
@@ -781,6 +781,13 @@
       "type": "record",
       "description": "The corpus of patent filings treated as an observation record of invention, with the known biases of what is patented rather than invented.",
       "note": "notes/epistemica/observation/dataset/patent.md"
+    },
+    {
+      "id": "edgar-database",
+      "name": "EDGAR Database",
+      "type": "record",
+      "description": "The SEC's public archive of corporate filings \u2014 periodic reports, registration statements, ownership and proxy filings \u2014 the record of what a reporting issuer discloses.",
+      "note": "notes/epistemica/observation/dataset/edgar-database.md"
     },
     {
       "id": "measurement-theory",

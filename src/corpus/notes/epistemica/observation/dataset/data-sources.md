@@ -8,4 +8,4 @@ tags: [note, toolkit]
 - [Private Equity](https://en.wikipedia.org/wiki/Private_equity)
 - [Product Hunt](https://www.producthunt.com/)
 - [Equity Zen](https://equityzen.com/)
-- SEC
+- [EDGAR Database](https://www.sec.gov/edgar/)

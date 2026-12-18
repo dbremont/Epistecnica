@@ -161,7 +161,7 @@ $$\mathbb{E}[r] = \ln\!\left(1 + \mathbb{E}[R]\right) - \tfrac{\sigma^2}{2}$$
 - [Price](/view.html?p=notes/technica/finance/phenomenology/price.md) — the observable the field is about.
 - [Stock Price](/view.html?p=notes/technica/finance/phenomenology/stock-price.md) — the equity case.
 - [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the practice that consumes the signals derived from these representations.
-- [SEC Filings](/view.html?p=notes/epistemica/observation/dataset/sec/readme.md) — the filing side of the record.
+- [EDGAR Database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) — the filing side of the record.
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — why a representation is a commitment about admissible operations.
 - [Metrology](/view.html?p=notes/technica/general/metrology.md) — traceability and calibration, the instrument side of the same question.
 - Campbell, J. Y., Lo, A. W., & MacKinlay, A. C. (1997). *The Econometrics of Financial Markets*. Princeton University Press.

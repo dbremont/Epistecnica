@@ -25684,6 +25684,11 @@
     "kind": "update",
     "summary": "Move to the observation dataset as part of flattening singular/industry.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Replace the bare SEC line with a linked EDGAR Database source entry."
    }
   ]
  },
@@ -25700,6 +25705,11 @@
     "kind": "update",
     "summary": "Move to the observation dataset as part of flattening singular/industry.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "remove",
+    "summary": "Remove the SEC note; its filing catalogue is folded into the EDGAR Database note, the source the filings are retrieved from."
    }
   ]
  },
@@ -189404,6 +189414,11 @@
     "summary": "List relational observation in the shelf and point the scientific-grounding QA at it.",
     "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a",
     "before": "1ea4d66e2e30c50356bf47299ad651d2a08b37d6"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Point the dataset shelf row at the EDGAR Database note in place of the removed SEC note."
    }
   ]
  },
@@ -189452,6 +189467,11 @@
     "kind": "edit",
     "summary": "Name the note the shelf master and add the shelf list pointing at relational observation.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Retarget the filing reference from the removed SEC note to the EDGAR Database note."
    }
   ]
  },
@@ -189807,6 +189827,16 @@
     "kind": "feat",
     "summary": "Restore Variability as an inference-shelf note: the disposition of a system to differ across instances, time, conditions and replications; its distinction from variance, variation, randomness and uncertainty; and its dispersion readings.",
     "commit": "a246d108d462d774173891fc1ceb089cee253a44"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observation/dataset/edgar-database.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the EDGAR Database note: what EDGAR is and covers, the filing forms it carries (folding the SEC forms catalogue into it), the web and API access surfaces, access rules, the record's limits, and guidance for using it as a dataset."
    }
   ]
  }
