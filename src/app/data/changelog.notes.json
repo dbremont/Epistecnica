@@ -187012,7 +187012,9 @@
    {
     "date": "2026-12-17",
     "kind": "docs",
-    "summary": "Move the raw Notion relations line into References as corpus links and link the restored Variability note."
+    "summary": "Move the raw Notion relations line into References as corpus links and link the restored Variability note.",
+    "commit": "a246d108d462d774173891fc1ceb089cee253a44",
+    "before": "e1bf46b572b4e672e02e7e4b5d9ef1b9eb4f7cb6"
    }
   ]
  },
@@ -189796,7 +189798,8 @@
    {
     "date": "2026-12-17",
     "kind": "feat",
-    "summary": "Restore Variability as an inference-shelf note: the disposition of a system to differ across instances, time, conditions and replications; its distinction from variance, variation, randomness and uncertainty; and its dispersion readings."
+    "summary": "Restore Variability as an inference-shelf note: the disposition of a system to differ across instances, time, conditions and replications; its distinction from variance, variation, randomness and uncertainty; and its dispersion readings.",
+    "commit": "a246d108d462d774173891fc1ceb089cee253a44"
    }
   ]
  }
