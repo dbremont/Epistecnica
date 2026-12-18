@@ -47829,7 +47829,9 @@
    {
     "date": "2026-12-17",
     "kind": "remove",
-    "summary": "Remove the Individual Variability placeholder stub: a generated natural-system instance whose definition and decomposition were never worked."
+    "summary": "Remove the Individual Variability placeholder stub: a generated natural-system instance whose definition and decomposition were never worked.",
+    "commit": "ddc2f512002554000922030d95c3cd0b2ffaa1e5",
+    "before": "dc576ca6b032b34b8f985df35eff30b8a3820912"
    }
   ]
  },
