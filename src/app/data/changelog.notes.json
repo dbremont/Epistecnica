@@ -25672,7 +25672,7 @@
   ]
  },
  {
-  "file_path": "epistemica/observation/dataset/data-sources.md",
+  "file_path": "epistemica/observation/dataset/readme.md",
   "logs": [
    {
     "date": "2026-11-19",
@@ -25691,6 +25691,11 @@
     "summary": "Replace the bare SEC line with a linked EDGAR Database source entry.",
     "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
     "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "move",
+    "summary": "Rename data-sources.md to readme.md and rewrite it as the dataset shelf master: the observation and inference boundary, the sources table with what each supplies, the records and nomenclature members (EDGAR Database, Patent Data, Nomenclature), and the references."
    }
   ]
  },
@@ -110933,6 +110938,11 @@
     "summary": "Add short selling to the shared techniques list.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
     "before": "3f75c263885ca907738193d3034255d57819578b"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references."
    }
   ]
  },
@@ -111486,6 +111496,11 @@
     "summary": "Retarget the Observation link to observation/readme.md.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
     "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references."
    }
   ]
  },
@@ -188421,6 +188436,11 @@
     "summary": "Retarget the Observation shelf link to observation/readme.md.",
     "commit": "2e6ba4871ce6655525cd182f6f2e61170827876b",
     "before": "79aa8468506ebfbe8408145bb40cb36fdf307164"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "List the Trader–Investor Behavioral Pathology Catalog among the shelf members."
    }
   ]
  },
@@ -189425,6 +189445,11 @@
     "summary": "Point the dataset shelf row at the EDGAR Database note in place of the removed SEC note.",
     "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6",
     "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "edit",
+    "summary": "Retarget the dataset shelf links from data-sources.md to the dataset readme."
    }
   ]
  },
@@ -189846,6 +189871,16 @@
     "kind": "create",
     "summary": "Create the EDGAR Database note: what EDGAR is and covers, the filing forms it carries (folding the SEC forms catalogue into it), the web and API access surfaces, access rules, the record's limits, and guidance for using it as a dataset.",
     "commit": "f8f872c9bb702b9a75e0cf8bae81d11ad2b013c6"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/trader-investor-behavioral-pathology.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "create",
+    "summary": "Create the Trader–Investor Behavioral Pathology Catalog: the six families of recurring judgment and conduct failure (cognitive, emotional, decision-making, risk management, behavioral, epistemic), the reading-it guidance, and links to the behavioral, decision, bias and finance-shelf notes."
    }
   ]
  }

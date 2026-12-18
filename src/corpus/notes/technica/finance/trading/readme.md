@@ -292,4 +292,5 @@ It is not ambiguous with **investment**: the two share instruments and venues, a
 - [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — the contracts traded.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the holding decision the trader executes.
 - [Risk](/view.html?p=notes/technica/finance/risk/readme.md) — the exposure the practice keeps inside limits.
+- [Trader–Investor Behavioral Pathology Catalog](/view.html?p=notes/technica/finance/trader-investor-behavioral-pathology.md) — the recurring judgment and conduct failures the trader is exposed to.
 - [Trader](https://es.wikipedia.org/wiki/Trading)

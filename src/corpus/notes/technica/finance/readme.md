@@ -21,6 +21,7 @@ tags: [note, finance, technique, catalog]
 - [Trading](/view.html?p=notes/technica/finance/trading/readme.md) — execution, quantitative trading and technical analysis.
 - [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) — enterprise and asset valuation.
 - [Risk](/view.html?p=notes/technica/finance/risk/readme.md) — financial risk and insurance.
+- [Trader–Investor Behavioral Pathology Catalog](/view.html?p=notes/technica/finance/trader-investor-behavioral-pathology.md) — the recurring judgment and conduct failures across trading, investment and risk.
 
 ## Activities
 

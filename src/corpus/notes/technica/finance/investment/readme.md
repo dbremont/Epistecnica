@@ -196,6 +196,7 @@ The techniques shared with trading and valuation are catalogued in [Technique](/
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the modelling reading of the same assets.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing reading.
 - [Investment](/view.html?p=notes/social/dynamic/finance/investment.md) — the social/economic reading of investment.
+- [Trader–Investor Behavioral Pathology Catalog](/view.html?p=notes/technica/finance/trader-investor-behavioral-pathology.md) — the recurring judgment and conduct failures of traders and investors.
 - [Investment](https://en.wikipedia.org/wiki/Investment)
 - [Martin Shkreli Shows How To Do Research On A Company](https://www.youtube.com/watch?v=o8ZFeriXBVA)
 
