@@ -25695,7 +25695,8 @@
    {
     "date": "2026-12-18",
     "kind": "move",
-    "summary": "Rename data-sources.md to readme.md and rewrite it as the dataset shelf master: the observation and inference boundary, the sources table with what each supplies, the records and nomenclature members (EDGAR Database, Patent Data, Nomenclature), and the references."
+    "summary": "Rename data-sources.md to readme.md and rewrite it as the dataset shelf master: the observation and inference boundary, the sources table with what each supplies, the records and nomenclature members (EDGAR Database, Patent Data, Nomenclature), and the references.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008"
    }
   ]
  },
@@ -110942,7 +110943,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references."
+    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008",
+    "before": "2f4215dcd976fa1620e66288d9ada898fa1ed607"
    }
   ]
  },
@@ -111500,7 +111503,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references."
+    "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008",
+    "before": "2f4215dcd976fa1620e66288d9ada898fa1ed607"
    }
   ]
  },
@@ -188440,7 +188445,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "List the Trader–Investor Behavioral Pathology Catalog among the shelf members."
+    "summary": "List the Trader–Investor Behavioral Pathology Catalog among the shelf members.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008",
+    "before": "2f4215dcd976fa1620e66288d9ada898fa1ed607"
    }
   ]
  },
@@ -189449,7 +189456,9 @@
    {
     "date": "2026-12-18",
     "kind": "edit",
-    "summary": "Retarget the dataset shelf links from data-sources.md to the dataset readme."
+    "summary": "Retarget the dataset shelf links from data-sources.md to the dataset readme.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008",
+    "before": "2f4215dcd976fa1620e66288d9ada898fa1ed607"
    }
   ]
  },
@@ -189880,7 +189889,8 @@
    {
     "date": "2026-12-18",
     "kind": "create",
-    "summary": "Create the Trader–Investor Behavioral Pathology Catalog: the six families of recurring judgment and conduct failure (cognitive, emotional, decision-making, risk management, behavioral, epistemic), the reading-it guidance, and links to the behavioral, decision, bias and finance-shelf notes."
+    "summary": "Create the Trader–Investor Behavioral Pathology Catalog: the six families of recurring judgment and conduct failure (cognitive, emotional, decision-making, risk management, behavioral, epistemic), the reading-it guidance, and links to the behavioral, decision, bias and finance-shelf notes.",
+    "commit": "6776fa5bc5e48122360a48c30fa12b147d3b2008"
    }
   ]
  }
