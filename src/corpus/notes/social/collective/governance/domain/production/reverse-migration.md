@@ -107,6 +107,7 @@ That is the limit of reverse migration as a development strategy: the capability
 ## See also
 
 - [Cluster Bootstrapping](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster-bootstrapping.md) — the diaspora and knowledge-transfer window
+- [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) and the [Quality Migrant Admission Scheme](/view.html?p=notes/social/collective/governance/writing/case/quality-migrant-admission-scheme.md) — the governance domain and a state admission case; reverse migration is a diaspora-return mechanism, not an admission scheme
 - [Production Upgrading](/view.html?p=notes/social/collective/governance/domain/production/upgrading.md) — the climb from assembly to design
 - [Structural Transformation](/view.html?p=notes/social/collective/governance/domain/production/structural-transformation.md) — the instruments that create new sectors
 - [Cluster](/view.html?p=notes/social/collective/governance/domain/production/cluster/cluster.md) — the geographic and stack cluster the firm sits in

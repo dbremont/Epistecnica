@@ -94968,6 +94968,11 @@
     "kind": "refactor",
     "summary": "Move with the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a link from the industrial-policy history to the Quality Migrant Admission Scheme and Migration domain."
    }
   ]
  },
@@ -166383,6 +166388,11 @@
     "date": "2026-12-18",
     "kind": "docs",
     "summary": "Link the Industry–State Interaction for Technical-Production Advancement note from the cross-domain interaction section."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Migration row to the governance domain index."
    }
   ]
  },
@@ -167421,6 +167431,11 @@
     "summary": "Link the governance labor-market note to Labor Market Statistics.",
     "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
     "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked labour mobility to the Migration domain and the Quality Migrant Admission Scheme case."
    }
   ]
  },
@@ -169075,6 +169090,11 @@
     "kind": "docs",
     "summary": "Retarget the latecomer link to Cluster Bootstrapping.",
     "commit": "355b6bfa75470acdfcff35ca37c82f284d417f08"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Migration and the Quality Migrant Admission Scheme to See also while distinguishing diaspora return from admission policy."
    }
   ]
  },
@@ -170194,6 +170214,11 @@
     "summary": "Link Anchor Firm Attraction to the anchor-firm strategy note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked the Quality Migrant Admission Scheme as a case under the Talent Attraction Program instrument family."
    }
   ]
  },
@@ -190041,6 +190066,36 @@
     "date": "2026-12-18",
     "kind": "create",
     "summary": "Create the Joint Business Venture note: multi-participant business schemes and stakes (equity, debt, bonds, revenue sharing, co-investment), a scheme and instrument catalogue, the Fellow Funders platform example, distinctions and failure modes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/migration/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Migration governance domain note defining admission, residence, settlement and return, distinguishing the policy domain from natural migration and social mobility, and linking the QMAS case and Talent Attraction Program."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/quality-migrant-admission-scheme.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Quality Migrant Admission Scheme case note covering its design, eligibility and assessment routes, quota and nationality rules, prevailing statistics, extension regime and governance analysis."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/case/hong-kong-five-year-plan.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked the high-calibre talent hub discussion to the Quality Migrant Admission Scheme and Migration domain."
    }
   ]
  }

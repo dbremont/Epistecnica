@@ -139,6 +139,8 @@ The bargain — what the anchor is asked to give in return for the incentive —
 
 **Atlas.** [Talent Attraction Program · #299](/corpus/notes/social/representation/collective-action-instruments.html#instrument/299)
 
+**Case.** [Quality Migrant Admission Scheme](/view.html?p=notes/social/collective/governance/writing/case/quality-migrant-admission-scheme.md) — Hong Kong's points-based selective admission scheme, a named instance of this instrument family.
+
 
 ## FDI–Local Firm Integration Incentive
 

@@ -60,6 +60,8 @@ Hong Kong's post-war economic doctrine was **positive non-interventionism**: the
 
 Three things make the adoption legible. The national plan assigns the region a position — the Four Centres and the talent hub — and a region with an assigned position is expected to say how it will fill it. The Northern Metropolis is a land and housing programme of a scale that no annual budget cycle can carry. And the Greater Bay Area makes integration a standing commitment rather than a case-by-case negotiation. Each pulls in the same direction: a horizon longer than the fiscal year.
 
+The high-calibre talent hub also has an earlier operational instrument beside it: the [Quality Migrant Admission Scheme](/view.html?p=notes/social/collective/governance/writing/case/quality-migrant-admission-scheme.md), a points-based selective admission scheme begun in 2006 and read as a [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) domain case. The plan sets a wider positioning; the scheme is one mechanism already in place.
+
 ## What to watch
 
 The plan's own seventh part is the test. A development plan is a document until an administration is accountable for its targets, and the note therefore watches three things rather than the seven parts:

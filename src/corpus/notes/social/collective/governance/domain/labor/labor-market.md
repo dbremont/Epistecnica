@@ -13,7 +13,7 @@ tags: [note, social]
 - **Informality** — work outside the contract and the tax base, and the transition into formality.
 - **Skills** — what the workforce can do, and where education ends and the firm begins.
 - **Industrial relations** — unions, collective bargaining, and the institutions that set the terms of conflict.
-- **Labour mobility** — migration, commuting, and the matching of people to places.
+- **Labour mobility** — [migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md), commuting, and the matching of people to places.
 - **Security and protection** — unemployment insurance, severance, and the trade-off between protection and hiring.
 
 ## The growth question
@@ -23,6 +23,7 @@ Labour is the input a country cannot import at scale, so the growth question is 
 ## Read it with
 
 - [Labor](/view.html?p=notes/social/collective/governance/domain/labor/labor.md) — the factor itself; this note is the market that prices it.
+- [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) — the governance domain for cross-border labour mobility and selective admission; see the [Quality Migrant Admission Scheme](/view.html?p=notes/social/collective/governance/writing/case/quality-migrant-admission-scheme.md) case.
 - [Labor Market Statistics](/view.html?p=notes/social/observation/indicator/labor-market-statistics.md) — the surveys and indicators that measure employment, unemployment and participation.
 - [Education](/view.html?p=notes/social/collective/governance/domain/education/educational-field.md) — the supply side of skill.
 - [Employment rate](/view.html?p=notes/social/observation/indicator/employment-rate.md) — the quantity read as an indicator.

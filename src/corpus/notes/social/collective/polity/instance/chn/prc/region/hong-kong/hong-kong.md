@@ -81,6 +81,8 @@ tags: [note, social]
 | 1980s–1997   | Financial liberalization, market-driven services growth, export diversification                             |
 | 1997–Present | Innovation-driven policy: funding R&D, incubators, tech clusters, fintech promotion, smart city initiatives |
 
+The SAR also operates the [Quality Migrant Admission Scheme](/view.html?p=notes/social/collective/governance/writing/case/quality-migrant-admission-scheme.md), a points-based selective admission route for high-calibre people in the [Migration](/view.html?p=notes/social/collective/governance/domain/migration/readme.md) domain.
+
 ## 📊 Production Space
 
 **Guiding Questions:**
