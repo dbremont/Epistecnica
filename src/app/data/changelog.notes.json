@@ -94972,7 +94972,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a link from the industrial-policy history to the Quality Migrant Admission Scheme and Migration domain."
+    "summary": "Added a link from the industrial-policy history to the Quality Migrant Admission Scheme and Migration domain.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  },
@@ -166392,7 +166394,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Migration row to the governance domain index."
+    "summary": "Added the Migration row to the governance domain index.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  },
@@ -167435,7 +167439,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked labour mobility to the Migration domain and the Quality Migrant Admission Scheme case."
+    "summary": "Linked labour mobility to the Migration domain and the Quality Migrant Admission Scheme case.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  },
@@ -169094,7 +169100,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Migration and the Quality Migrant Admission Scheme to See also while distinguishing diaspora return from admission policy."
+    "summary": "Added Migration and the Quality Migrant Admission Scheme to See also while distinguishing diaspora return from admission policy.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  },
@@ -170218,7 +170226,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked the Quality Migrant Admission Scheme as a case under the Talent Attraction Program instrument family."
+    "summary": "Linked the Quality Migrant Admission Scheme as a case under the Talent Attraction Program instrument family.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  },
@@ -190075,7 +190085,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Migration governance domain note defining admission, residence, settlement and return, distinguishing the policy domain from natural migration and social mobility, and linking the QMAS case and Talent Attraction Program."
+    "summary": "Added the Migration governance domain note defining admission, residence, settlement and return, distinguishing the policy domain from natural migration and social mobility, and linking the QMAS case and Talent Attraction Program.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa"
    }
   ]
  },
@@ -190085,7 +190096,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Quality Migrant Admission Scheme case note covering its design, eligibility and assessment routes, quota and nationality rules, prevailing statistics, extension regime and governance analysis."
+    "summary": "Added the Quality Migrant Admission Scheme case note covering its design, eligibility and assessment routes, quota and nationality rules, prevailing statistics, extension regime and governance analysis.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa"
    }
   ]
  },
@@ -190095,7 +190107,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked the high-calibre talent hub discussion to the Quality Migrant Admission Scheme and Migration domain."
+    "summary": "Linked the high-calibre talent hub discussion to the Quality Migrant Admission Scheme and Migration domain.",
+    "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
+    "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
    }
   ]
  }
