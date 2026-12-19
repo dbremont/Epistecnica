@@ -6791,7 +6791,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -6865,7 +6867,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope."
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -23659,7 +23663,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a boundary note distinguishing optimization from fixed-point finding and link Fixed-Point Methods."
+    "summary": "Add a boundary note distinguishing optimization from fixed-point finding and link Fixed-Point Methods.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -26162,7 +26168,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -26481,7 +26489,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -189668,7 +189678,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a Fixed-Point Methods subsection and link the Fixed-Point Methods note as distinct from optimization."
+    "summary": "Add a Fixed-Point Methods subsection and link the Fixed-Point Methods note as distinct from optimization.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1",
+    "before": "1118724e140d447aae72ed785e22bcdb82dd8819"
    }
   ]
  },
@@ -190869,7 +190881,8 @@
    {
     "date": "2026-12-19",
     "kind": "move",
-    "summary": "Move Fixed Point out of the Change branch into its own mathematical fixed-point scope and expand it with definitions, types, key theorems and a QA on fixed points, equilibrium and stability."
+    "summary": "Move Fixed Point out of the Change branch into its own mathematical fixed-point scope and expand it with definitions, types, key theorems and a QA on fixed points, equilibrium and stability.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1"
    }
   ]
  },
@@ -190879,7 +190892,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add Fixed-Point Methods covering computation, contrast with optimization, Michael I. Jordan’s AI Frontiers 2026 argument and finance equilibrium applications."
+    "summary": "Add Fixed-Point Methods covering computation, contrast with optimization, Michael I. Jordan’s AI Frontiers 2026 argument and finance equilibrium applications.",
+    "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1"
    }
   ]
  }
