@@ -42125,7 +42125,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Doron-Arad and Mossel (2026), The Three-Body Problem is Computationally Hard (arXiv:2612.22767), with its PSPACE-hardness result, encounter-grid reduction, Lean verification and limitations."
+    "summary": "Added Doron-Arad and Mossel (2026), The Three-Body Problem is Computationally Hard (arXiv:2612.22767), with its PSPACE-hardness result, encounter-grid reduction, Lean verification and limitations.",
+    "commit": "301bed4677d265b79577f916b12dac215c2907c1"
    }
   ]
  }
