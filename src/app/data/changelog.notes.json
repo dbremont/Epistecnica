@@ -10499,7 +10499,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the simultaneous-diagonalization result for commuting normal operators with the Fourier/circulant family as the canonical example."
+    "summary": "Added the simultaneous-diagonalization result for commuting normal operators with the Fourier/circulant family as the canonical example.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -15318,7 +15320,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a QA on the relation between description and explanation, with Gerring (2012), and a reference."
+    "summary": "Added a QA on the relation between description and explanation, with Gerring (2012), and a reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -16255,7 +16259,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the unobserved rare-event and Black Swan connection to Maximum Ignorance Probability and Taleb (2026)."
+    "summary": "Added the unobserved rare-event and Black Swan connection to Maximum Ignorance Probability and Taleb (2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -18782,7 +18788,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Expanded the Conformal Prediction stub with a definition, its relation to prediction-powered inference, and references."
+    "summary": "Expanded the Conformal Prediction stub with a definition, its relation to prediction-powered inference, and references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -20219,7 +20227,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked prediction-powered estimation under Confidence Interval and added Angelopoulos et al. (2023)."
+    "summary": "Linked prediction-powered estimation under Confidence Interval and added Angelopoulos et al. (2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -21130,7 +21140,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked Prediction-Powered Inference from the Computational Learning System section and added Angelopoulos et al. (2023)."
+    "summary": "Linked Prediction-Powered Inference from the Computational Learning System section and added Angelopoulos et al. (2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -21352,7 +21364,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Maximum Ignorance Probability and the fixed-prior caveat for rare events, with Taleb (2026)."
+    "summary": "Added Maximum Ignorance Probability and the fixed-prior caveat for rare events, with Taleb (2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -21711,7 +21725,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Expanded Laplace's rule of succession and contrasted it with Maximum Ignorance Probability and Taleb (2026)."
+    "summary": "Expanded Laplace's rule of succession and contrasted it with Maximum Ignorance Probability and Taleb (2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -21819,7 +21835,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked Maximum Ignorance Probability as an entropy-maximization application to rare events and added Taleb (2026)."
+    "summary": "Linked Maximum Ignorance Probability as an entropy-maximization application to rare events and added Taleb (2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24349,7 +24367,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Fourier diagonalization section covering circular convolution, circulant matrices, the convolution theorem and translation-invariant operators."
+    "summary": "Added a Fourier diagonalization section covering circular convolution, circulant matrices, the convolution theorem and translation-invariant operators.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24376,7 +24396,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a \"Why it works\" section grounding Fourier decomposition in translation eigenvectors, circulant matrices and the convolution theorem."
+    "summary": "Added a \"Why it works\" section grounding Fourier decomposition in translation eigenvectors, circulant matrices and the convolution theorem.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24406,7 +24428,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a note on why the Fourier basis is canonical for translation-invariant operators, linking to the Fourier transform derivation."
+    "summary": "Added a note on why the Fourier basis is canonical for translation-invariant operators, linking to the Fourier transform derivation.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24422,7 +24446,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Expanded the Fourier transform note with the finite cyclic-shift derivation, circulant matrices and convolution diagonalization, the continuous limit, translation invariance, scope caveats and references to the Fasterik article."
+    "summary": "Expanded the Fourier transform note with the finite cyclic-shift derivation, circulant matrices and convolution diagonalization, the continuous limit, translation invariance, scope caveats and references to the Fasterik article.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24561,7 +24587,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the LTI-convolution explanation and a section on why the Fourier basis turns convolution into pointwise multiplication."
+    "summary": "Added the LTI-convolution explanation and a section on why the Fourier basis turns convolution into pointwise multiplication.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -24937,7 +24965,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added kinase–substrate interaction prediction as a structural machine-learning method and framework, with the Basu et al. (2026) reference."
+    "summary": "Added kinase–substrate interaction prediction as a structural machine-learning method and framework, with the Basu et al. (2026) reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -27019,7 +27049,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a \"Why spectral methods work\" subsection explaining eigenbases of symmetry/translation operators and linking to the Fourier transform and spectral theorem."
+    "summary": "Added a \"Why spectral methods work\" subsection explaining eigenbases of symmetry/translation operators and linking to the Fourier transform and spectral theorem.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -30485,7 +30517,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Distinguished prediction-powered inference from calibration and added Angelopoulos et al. (2023)."
+    "summary": "Distinguished prediction-powered inference from calibration and added Angelopoulos et al. (2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -30521,7 +30555,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added prediction-powered confidence intervals, a relation row, and the Angelopoulos et al. (2023) reference."
+    "summary": "Added prediction-powered confidence intervals, a relation row, and the Angelopoulos et al. (2023) reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -52648,7 +52684,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a note on unmapped kinase–substrate wiring and AlphaFold Kinome candidate predictions, with the Basu et al. (2026) reference."
+    "summary": "Added a note on unmapped kinase–substrate wiring and AlphaFold Kinome candidate predictions, with the Basu et al. (2026) reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -76329,7 +76367,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet."
+    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -102557,7 +102597,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the revelation principle and incentive-compatibility foundation to the theory section and cited Myerson (1979, 1981)."
+    "summary": "Added the revelation principle and incentive-compatibility foundation to the theory section and cited Myerson (1979, 1981).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -106620,7 +106662,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked the new Silver Trade note from the references."
+    "summary": "Linked the new Silver Trade note from the references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -111494,7 +111538,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added an adverse-selection and insurance-markets section on screening, cream-skimming, equilibrium failure, and regulatory responses, plus references."
+    "summary": "Added an adverse-selection and insurance-markets section on screening, cream-skimming, equilibrium failure, and regulatory responses, plus references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -113780,7 +113826,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added references to 'A better description of LSM trees', its Hacker News discussion, and the companion code."
+    "summary": "Added references to 'A better description of LSM trees', its Hacker News discussion, and the companion code.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -115917,7 +115965,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the DbgOS operating-system reading of the actor model: module metadata, message-handling rules, threadless concurrency, bounded handlers, no locks/shared writable memory, and module hot-swapping; added the two Tim Misiak references."
+    "summary": "Added the DbgOS operating-system reading of the actor model: module metadata, message-handling rules, threadless concurrency, bounded handlers, no locks/shared writable memory, and module hot-swapping; added the two Tim Misiak references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -128018,7 +128068,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added connection-scaling milestones from C10k through C1B and clarified that event-driven I/O solves thread cost, not connection-state memory cost."
+    "summary": "Added connection-scaling milestones from C10k through C1B and clarified that event-driven I/O solves thread cost, not connection-state memory cost.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -128333,7 +128385,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added per-socket kernel memory measurements and scale implications, answered the many-connections QA, and linked the C1B article."
+    "summary": "Added per-socket kernel memory measurements and scale implications, answered the many-connections QA, and linked the C1B article.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -130438,7 +130492,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Expanded the note with the C10k motivation, readiness-vs-completion notification, epoll memory cost, and references."
+    "summary": "Expanded the note with the C10k motivation, readiness-vs-completion notification, epoll memory cost, and references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -130678,7 +130734,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a section on kernel stack cost and user-space TCP/IP bypass (TUN/raw sockets, XDP/DPDK) with the C1B article references."
+    "summary": "Added a section on kernel stack cost and user-space TCP/IP bypass (TUN/raw sockets, XDP/DPDK) with the C1B article references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -130840,7 +130898,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a NAPI and interrupt-mitigation explanation and linked the C1B article."
+    "summary": "Added a NAPI and interrupt-mitigation explanation and linked the C1B article.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -136863,7 +136923,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the C1B connection-table example: packed IP/port, reversible keyed permutation, bucket-implied bits, cuckoo tags, and 101-bit records."
+    "summary": "Added the C1B connection-table example: packed IP/port, reversible keyed permutation, bucket-implied bits, cuckoo tags, and 101-bit records.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -145974,7 +146036,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a push-vs-polling and scale section covering SSE fan-out, keepalive bandwidth, per-connection state, TLS limits, and the NWS alert example."
+    "summary": "Added a push-vs-polling and scale section covering SSE fan-out, keepalive bandwidth, per-connection state, TLS limits, and the NWS alert example.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -146971,7 +147035,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the C1B article to the telecom reference list."
+    "summary": "Added the C1B article to the telecom reference list.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -147027,7 +147093,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a section on TCP connection state at extreme scale: kernel per-socket memory, minimal state, SYN cookies, stateless timers/buffers, and the C1B experiment caveats."
+    "summary": "Added a section on TCP connection state at extreme scale: kernel per-socket memory, minimal state, SYN cookies, stateless timers/buffers, and the C1B experiment caveats.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -147323,7 +147391,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the algebraic-complexity analogue VP versus VNP: arithmetic circuits, the class definitions, determinant versus permanent, and an attributed sketch of the claimed 2026 separation via graph state sums and the Balanced Cut Circuit Bound, with references."
+    "summary": "Added the algebraic-complexity analogue VP versus VNP: arithmetic circuits, the class definitions, determinant versus permanent, and an attributed sketch of the claimed 2026 separation via graph state sums and the Balanced Cut Circuit Bound, with references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -147484,7 +147554,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added MiniMax Code (2026), a Harness Efficiency section covering token, attention and leverage efficiency, and a literature entry."
+    "summary": "Added MiniMax Code (2026), a Harness Efficiency section covering token, attention and leverage efficiency, and a literature entry.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -147970,7 +148042,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Joint-Embedding Predictive Architectures and SADL representation-collapse notes with references."
+    "summary": "Added Joint-Embedding Predictive Architectures and SADL representation-collapse notes with references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -148893,7 +148967,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a JEPA representation-collapse note and SADL reference (Sun et al., 2026)."
+    "summary": "Added a JEPA representation-collapse note and SADL reference (Sun et al., 2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -149216,7 +149292,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Hybrid Sparse Attention and KV Sharing section for HySparse2 and the Wei et al. (2026) reference."
+    "summary": "Added a Hybrid Sparse Attention and KV Sharing section for HySparse2 and the Wei et al. (2026) reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -149329,7 +149407,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added looped-depth and KV-sharing QA entries plus Zeng et al. (2026) and Wei et al. (2026) references."
+    "summary": "Added looped-depth and KV-sharing QA entries plus Zeng et al. (2026) and Wei et al. (2026) references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -150962,7 +151042,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added expert-tied looping notes and references for MiMiMo and HySparse2 (Zeng et al., 2026; Wei et al., 2026)."
+    "summary": "Added expert-tied looping notes and references for MiMiMo and HySparse2 (Zeng et al., 2026; Wei et al., 2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -153765,7 +153847,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added references for looped language models (Zeng et al., 2026), HySparse2 (Wei et al., 2026), and KV Cache."
+    "summary": "Added references for looped language models (Zeng et al., 2026), HySparse2 (Wei et al., 2026), and KV Cache.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -162156,7 +162240,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a Cybersecurity Labs section with the 0day Rubbish AI-driven vulnerability-research archive."
+    "summary": "Add a Cybersecurity Labs section with the 0day Rubbish AI-driven vulnerability-research archive.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -163478,7 +163564,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -165474,7 +165562,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy, 1822–1913, with the investment-period reading and a link to its document entry."
+    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy, 1822–1913, with the investment-period reading and a link to its document entry.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -165793,7 +165883,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a revelation-principle and incentive-compatibility section grounded in Myerson (1979), covering direct mechanisms, Bayesian truthfulness, bargaining, and scope conditions."
+    "summary": "Added a revelation-principle and incentive-compatibility section grounded in Myerson (1979), covering direct mechanisms, Bayesian truthfulness, bargaining, and scope conditions.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -167722,7 +167814,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -168203,7 +168297,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Connected the mechanism-design lens to incentive compatibility and Myerson (1979), added the adverse-selection/insurance cross-links, and added the Myerson reference."
+    "summary": "Connected the mechanism-design lens to incentive compatibility and Myerson (1979), added the adverse-selection/insurance cross-links, and added the Myerson reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -169742,7 +169838,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked information economics to the Rothschild & Stiglitz insurance case and added the full citation and cross-reference."
+    "summary": "Linked information economics to the Rothschild & Stiglitz insurance case and added the full citation and cross-reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -169835,7 +169933,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Roger Myerson to the key thinkers and added Myerson (1979), Rothschild & Stiglitz (1976), and cross-references to mechanism design and market failure."
+    "summary": "Added Roger Myerson to the key thinkers and added Myerson (1979), Rothschild & Stiglitz (1976), and cross-references to mechanism design and market failure.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -170468,7 +170568,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -170811,7 +170913,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added an adverse-selection insurance-case section covering Rothschild & Stiglitz (1976), pooling, cream-skimming, separating contracts, and missing-market responses."
+    "summary": "Added an adverse-selection insurance-case section covering Rothschild & Stiglitz (1976), pooling, cream-skimming, separating contracts, and missing-market responses.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -170828,7 +170932,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked prices-and-information limits to the Rothschild & Stiglitz insurance case, added a cross-link, and added the reference."
+    "summary": "Linked prices-and-information limits to the Rothschild & Stiglitz insurance case, added a cross-link, and added the reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -171724,7 +171830,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Plain Text Accounting hub and the personal accounting note to Related."
+    "summary": "Added the Plain Text Accounting hub and the personal accounting note to Related.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -171885,7 +171993,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Plaintext Accounting section and reference to plaintextaccounting.org (Ledger, hledger, Beancount)."
+    "summary": "Added a Plaintext Accounting section and reference to plaintextaccounting.org (Ledger, hledger, Beancount).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -175918,7 +176028,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Business History Review (founded 1926, Harvard Business School / Cambridge University Press) to the economics venues in Logia Oeconomiae."
+    "summary": "Added Business History Review (founded 1926, Harvard Business School / Cambridge University Press) to the economics venues in Logia Oeconomiae.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -186813,7 +186925,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a paragraph on description as an analytic task (Gerring 2012) and a reference."
+    "summary": "Added a paragraph on description as an analytic task (Gerring 2012) and a reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -188844,7 +188958,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Listed the Computational Financial Agent at the finance root after the move."
+    "summary": "Listed the Computational Financial Agent at the finance root after the move.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -189270,7 +189386,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -189364,7 +189482,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked Market Regime Persistence to the standalone Market Regime note and added a reference."
+    "summary": "Linked Market Regime Persistence to the standalone Market Regime note and added a reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -189428,7 +189548,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -189473,7 +189595,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Linked the market dynamical configuration definition and QA to the standalone Market Regime note."
+    "summary": "Linked the market dynamical configuration definition and QA to the standalone Market Regime note.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -189773,7 +189897,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added Brock et al. (1992) and Fang et al. (2014) — the in-sample and out-of-sample technical-trading evidence — to Limitations and References."
+    "summary": "Added Brock et al. (1992) and Fang et al. (2014) — the in-sample and out-of-sample technical-trading evidence — to Limitations and References.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190006,7 +190132,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Market Regime note to the phenomenology Members table."
+    "summary": "Added the Market Regime note to the phenomenology Members table.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190331,7 +190459,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190400,7 +190530,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added governance-facing sections on incentive compatibility/direct mechanisms and screening/adverse selection, with Myerson (1979) and Rothschild & Stiglitz (1976) references."
+    "summary": "Added governance-facing sections on incentive compatibility/direct mechanisms and screening/adverse selection, with Myerson (1979) and Rothschild & Stiglitz (1976) references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190430,7 +190562,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190440,7 +190574,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190450,7 +190586,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190460,7 +190598,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy to the references."
+    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy to the references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190470,7 +190610,8 @@
    {
     "date": "2026-12-19",
     "kind": "feat",
-    "summary": "Added a small note on the global silver trade from the 16th to 19th centuries: American silver via the Atlantic fleets and the Manila galleon, Chinese silverisation, the price revolution and the colonial extraction reading."
+    "summary": "Added a small note on the global silver trade from the 16th to 19th centuries: American silver via the Atlantic fleets and the Manila galleon, Chinese silverisation, the price revolution and the colonial extraction reading.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190480,7 +190621,8 @@
    {
     "date": "2026-12-19",
     "kind": "refactor",
-    "summary": "Moved from the modelling shelf to the finance root; inbound links updated."
+    "summary": "Moved from the modelling shelf to the finance root; inbound links updated.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190495,7 +190637,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Liao et al. (2027) CWSN 2026 quadrotor tracking paper to the references."
+    "summary": "Added the Liao et al. (2027) CWSN 2026 quadrotor tracking paper to the references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190505,7 +190648,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Description section and References, linking Gerring (2012), Ethnography and Explanation."
+    "summary": "Added a Description section and References, linking Gerring (2012), Ethnography and Explanation.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190515,7 +190660,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a standalone Market Regime note: definition, object, identification/modelling, readings and references."
+    "summary": "Added a standalone Market Regime note: definition, object, identification/modelling, readings and references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190530,7 +190676,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet."
+    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190540,7 +190687,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a standalone Prediction-Powered Inference note following the canonical epistemic schema, with decomposition, evaluation, and the Angelopoulos et al. (2023) reference."
+    "summary": "Added a standalone Prediction-Powered Inference note following the canonical epistemic schema, with decomposition, evaluation, and the Angelopoulos et al. (2023) reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190550,7 +190698,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a standalone Maximum Ignorance Probability note with the prior-free rare-event estimator, its guarantees, and Taleb (2026)."
+    "summary": "Added a standalone Maximum Ignorance Probability note with the prior-free rare-event estimator, its guarantees, and Taleb (2026).",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190560,7 +190709,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a standalone Joint-Embedding Predictive Architecture (JEPA) note with canonical technical decomposition, SADL representation-collapse analysis, and references."
+    "summary": "Added a standalone Joint-Embedding Predictive Architecture (JEPA) note with canonical technical decomposition, SADL representation-collapse analysis, and references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190570,7 +190720,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a standalone KV Cache note covering prefill/decode storage, KV sharing and HySparse2, with canonical technical decomposition and references."
+    "summary": "Added a standalone KV Cache note covering prefill/decode storage, KV sharing and HySparse2, with canonical technical decomposition and references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190585,7 +190736,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added AlphaFold Kinome (AFK) to the Modelling table with the Basu et al. (2026) preprint reference."
+    "summary": "Added AlphaFold Kinome (AFK) to the Modelling table with the Basu et al. (2026) preprint reference.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190595,7 +190748,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Structure-Based Kinase–Substrate Prediction section covering AlphaFold Kinome, its performance, trust scores, cross-species transfer, data release and limitations."
+    "summary": "Added a Structure-Based Kinase–Substrate Prediction section covering AlphaFold Kinome, its performance, trust scores, cross-species transfer, data release and limitations.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
@@ -190605,7 +190760,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the canonical Benchmark note defining benchmark components, families, validity threats and the FrontierCS/FrontierCS 2 worked example, and linked the benchmark catalog."
+    "summary": "Added the canonical Benchmark note defining benchmark components, families, validity threats and the FrontierCS/FrontierCS 2 worked example, and linked the benchmark catalog.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190615,7 +190771,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added the Bank of America firm note covering its history, business segments, market position, technical role (BankAmericard, ERMA/MICR), risks and related notes."
+    "summary": "Added the Bank of America firm note covering its history, business segments, market position, technical role (BankAmericard, ERMA/MICR), risks and related notes.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190625,7 +190782,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added a Coarse-Graining note covering the formal map and fibres, closure/lumpability, modes of coarse-graining, the whole-versus-parts maps and aggregation fallacies, and links to effective theory, lumped-element models, smoothing and event-stream segmentation."
+    "summary": "Added a Coarse-Graining note covering the formal map and fibres, closure/lumpability, modes of coarse-graining, the whole-versus-parts maps and aggregation fallacies, and links to effective theory, lumped-element models, smoothing and event-stream segmentation.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb"
    }
   ]
  },
@@ -190635,7 +190793,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Added an adverse-selection and missing-insurance-markets introduction to the public risk-instrument shelf, with the Rothschild & Stiglitz citation and cross-links."
+    "summary": "Added an adverse-selection and missing-insurance-markets introduction to the public risk-instrument shelf, with the Rothschild & Stiglitz citation and cross-links.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },

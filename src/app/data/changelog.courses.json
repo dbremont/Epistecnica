@@ -786,7 +786,9 @@
    {
     "date": "2026-12-18",
     "kind": "docs",
-    "summary": "Added the Coursera Game Theory Specialization (Stanford / UBC) to the course references."
+    "summary": "Added the Coursera Game Theory Specialization (Stanford / UBC) to the course references.",
+    "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
+    "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
    }
   ]
  },
