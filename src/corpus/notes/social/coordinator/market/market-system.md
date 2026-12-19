@@ -182,6 +182,8 @@ What a market is not:
 
 This table captures the various roles that markets play in efficiently distributing information to economic agents, highlighting both market mechanisms' benefits and potential limitations.
 
+Prices aggregate information, but they do not automatically reveal private characteristics such as an insurance buyer's risk type. When one side knows more than the other before contracting, adverse selection can distort or destroy the pooling that a single price requires. Rothschild and Stiglitz (1976) show the mechanism in competitive insurance: insurers screen hidden risk types through contract menus, and the resulting separating equilibrium may leave low-risk buyers partly insured or fail to exist. See [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case).
+
 ## Market Form
 
 | **Market Form**          | **Description**                                            |
@@ -222,6 +224,7 @@ The four main types of market structures are:
 - RBC Model: The Real Business Cycle (RBC) model, developed by Finn Kydland and Edward Prescott in the 1980s, uses nonlinear dynamics to analyze fluctuations in economic activity.
 - Lux, T. (1995). Herd behavior, bubbles and crashes. The Economic Journal, 105(431), 881-896
 - Stiglitz, J. E., & Weiss, A. (1981). Credit rationing in markets with imperfect information. The American Economic Review, 71(3), 393-410.
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. Quarterly Journal of Economics, 90(4), 629–649.
 - Shiller, R.J. (1981). “Do stock prices move too much to be justified by subsequent changes in dividends?” The American Economic Review, 71(3), 421-436. In this paper, Shiller used information theory to analyze the relationship between stock prices and dividends.
 - ‣
 - “The Limits of Arbitrage” by Andrei Shleifer and Robert Vishny (1997): In this paper, Shleifer and Vishny introduced the concept of limits to arbitrage and argued that financial markets can be inefficient due to the presence of asymmetric information and investor biases.

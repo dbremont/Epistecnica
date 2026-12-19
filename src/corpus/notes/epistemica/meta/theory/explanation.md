@@ -341,6 +341,12 @@ Case:
 > This is similar to confusing the **abstract concept of number** with a **particular representation of numbers**, such as Indo-Arabic numerals.
 > 
 
+### What is the relation between description and explanation?
+
+> **Description** answers what, when, where, who and how questions about a phenomenon; **explanation** answers why. [Gerring (2012)](/view.html?p=documents/papers/gerring-2012-mere-description.md) argues that description is not merely a handmaiden of causal theory: it has its own taxonomy of descriptive arguments and its own difficulties of **descriptive inference**, and it can be pursued as an independent methodological task.
+
+> In this note's terms, describing a singular case and explaining it are different epistemic operations. An explanation is a general relation applied to the case; a description characterizes what the case is.
+
 ## References
 
 - [Epistemology](/view.html?p=notes/epistemica/meta/theory/epistemology.md)
@@ -356,3 +362,4 @@ Case:
 - Causality
 - https://www.lesswrong.com/posts/jcTsbaQ8hNc7qxwaQ/explanations-as-hard-to-vary-assertions
 - [Pattern](/view.html?p=notes/epistemica/meta/theory/pattern.md)
+- [Gerring, J. (2012). Mere Description. *British Journal of Political Science*, 42(4), 721–746.](/view.html?p=documents/papers/gerring-2012-mere-description.md)

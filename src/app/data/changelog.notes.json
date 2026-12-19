@@ -10495,6 +10495,11 @@
     "kind": "feat",
     "summary": "Add the note.",
     "commit": "12c217ca42a7cc460bacbfd21e123496bd5311af"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the simultaneous-diagonalization result for commuting normal operators with the Fourier/circulant family as the canonical example."
    }
   ]
  },
@@ -15309,6 +15314,11 @@
     "summary": "Cross-link Regularity from the section on what \"regularity\" means.",
     "commit": "be1ac95d6e707574a010745c6c473b74290b9a61",
     "before": "b984e0317386713b980fe89a6a3f3c7bf5f8d206"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a QA on the relation between description and explanation, with Gerring (2012), and a reference."
    }
   ]
  },
@@ -16241,6 +16251,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/epistemic/ to epistemica/meta/: the epistemic scope is renamed meta, its sub-scopes unchanged; links into and out of the note retargeted.",
     "commit": "8d30d4cbddef39241ce796877f1a5edc7d32b55a"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the unobserved rare-event and Black Swan connection to Maximum Ignorance Probability and Taleb (2026)."
    }
   ]
  },
@@ -18763,6 +18778,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/conformal-prediction-inference.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Expanded the Conformal Prediction stub with a definition, its relation to prediction-powered inference, and references."
    }
   ]
  },
@@ -20195,6 +20215,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/estimator/statistic-estimator.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked prediction-powered estimation under Confidence Interval and added Angelopoulos et al. (2023)."
    }
   ]
  },
@@ -21101,6 +21126,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/observational.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked Prediction-Powered Inference from the Computational Learning System section and added Angelopoulos et al. (2023)."
    }
   ]
  },
@@ -21318,6 +21348,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/practice/rare-events-modelling.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Maximum Ignorance Probability and the fixed-prior caveat for rare events, with Taleb (2026)."
    }
   ]
  },
@@ -21672,6 +21707,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/probability/laplaces-rule-of-succession.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Expanded Laplace's rule of succession and contrasted it with Maximum Ignorance Probability and Taleb (2026)."
    }
   ]
  },
@@ -21775,6 +21815,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/probability/principle-of-maximum-entropy.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked Maximum Ignorance Probability as an entropy-maximization application to rare events and added Taleb (2026)."
    }
   ]
  },
@@ -24300,6 +24345,11 @@
     "summary": "References now distinguish the general convolution operation from the operator reading this note develops.",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Fourier diagonalization section covering circular convolution, circulant matrices, the convolution theorem and translation-invariant operators."
    }
   ]
  },
@@ -24322,6 +24372,11 @@
     "kind": "move",
     "summary": "Move from epistemica/singular/fourier-decomposition-toolkit.md: the working collection of Fourier tools.",
     "commit": "e03a1a05a50addd84e409596654e448965ad4053"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a \"Why it works\" section grounding Fourier decomposition in translation eigenvectors, circulant matrices and the convolution theorem."
    }
   ]
  },
@@ -24347,6 +24402,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a note on why the Fourier basis is canonical for translation-invariant operators, linking to the Fourier transform derivation."
    }
   ]
  },
@@ -24358,6 +24418,11 @@
     "kind": "move",
     "summary": "Move from epistemica/singular/fourier-transform.md: the map from signal to spectrum.",
     "commit": "e03a1a05a50addd84e409596654e448965ad4053"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Expanded the Fourier transform note with the finite cyclic-shift derivation, circulant matrices and convolution diagonalization, the continuous limit, translation invariance, scope caveats and references to the Fasterik article."
    }
   ]
  },
@@ -24492,6 +24557,11 @@
     "summary": "Retarget the links into epistemica/signal/, where the signal-processing ideas now live.",
     "commit": "e03a1a05a50addd84e409596654e448965ad4053",
     "before": "e03a1a05a50addd84e409596654e448965ad4053"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the LTI-convolution explanation and a section on why the Fourier basis turns convolution into pointwise multiplication."
    }
   ]
  },
@@ -24858,6 +24928,16 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/computational-chemistry.md to epistemica/singular/computational-chemistry.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added biomolecular co-folding methods and the SimpleFold2 reference (Wang et al., 2026)."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added kinase–substrate interaction prediction as a structural machine-learning method and framework, with the Basu et al. (2026) reference."
    }
   ]
  },
@@ -26935,6 +27015,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/spectral-method-toolbox.md to epistemica/singular/spectral-method-toolbox.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a \"Why spectral methods work\" subsection explaining eigenbases of symmetry/translation operators and linking to the Fourier transform and spectral theorem."
    }
   ]
  },
@@ -30396,6 +30481,11 @@
     "summary": "Follow the scope rename: the measurement/ link points at quantification/.",
     "commit": "33736ab249e582af06bc36e77fb61e9e253c44bb",
     "before": "dffa56953a81a6d55ae0fe6b6a84fc01fe211bdc"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Distinguished prediction-powered inference from calibration and added Angelopoulos et al. (2023)."
    }
   ]
  },
@@ -30427,6 +30517,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added prediction-powered confidence intervals, a relation row, and the Angelopoulos et al. (2023) reference."
    }
   ]
  },
@@ -52549,6 +52644,11 @@
     "kind": "move",
     "summary": "Move from nature/life/organism/human/molecular-regulatory-networks.md: the shelf moved.",
     "commit": "a9695f2df8dd8d6ce9d0c041f621c95dd3be04b0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a note on unmapped kinase–substrate wiring and AlphaFold Kinome candidate predictions, with the Basu et al. (2026) reference."
    }
   ]
  },
@@ -76220,6 +76320,16 @@
     "summary": "Retarget the moved note's link: Technology now lives in technica/meta/.",
     "commit": "b315be0f25078c062a7b6e2383efd83484d60ed5",
     "before": "2553029461ad2e98cf40818f04471cfc5698e0bf"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Preferred Stock (STRC) section and reference; updated the financing line to include perpetual preferred stock."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet."
    }
   ]
  },
@@ -102443,6 +102553,11 @@
     "date": "2026-12-10",
     "kind": "fix",
     "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the revelation principle and incentive-compatibility foundation to the theory section and cited Myerson (1979, 1981)."
    }
   ]
  },
@@ -106501,6 +106616,11 @@
     "summary": "Add the BB–NN model to the Models list.",
     "commit": "ba1f3cde0fd824c7799f10cbb591109ff49f4f88",
     "before": "a1d38640d585beef2f68630f3d12419aa66f59ab"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked the new Silver Trade note from the references."
    }
   ]
  },
@@ -111370,6 +111490,11 @@
     "kind": "refactor",
     "summary": "Move from technica/negotenica/toolkit/risk/ to technica/finance/risk/ as part of the finance technique/industry split.",
     "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added an adverse-selection and insurance-markets section on screening, cream-skimming, equilibrium failure, and regulatory responses, plus references."
    }
   ]
  },
@@ -113651,6 +113776,11 @@
     "kind": "move",
     "summary": "Move from technica/computation/data-system/data-system-conceptual-model/lsm-tree.md: the data-system-conceptual-model wrapper is dissolved — technica/computation/data-system already names the subject, so the note sits beside that dir entry page and the extra level, which repeated the same word, is gone.",
     "commit": "b0ae10bcec8e65d6fad5b38633892fc3fa86e2c0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added references to 'A better description of LSM trees', its Hacker News discussion, and the companion code."
    }
   ]
  },
@@ -115783,6 +115913,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/language-system/conceptual-model-language-system/ into technica/computation/language-system/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the DbgOS operating-system reading of the actor model: module metadata, message-handling rules, threadless concurrency, bounded handlers, no locks/shared writable memory, and module hot-swapping; added the two Tim Misiak references."
    }
   ]
  },
@@ -127879,6 +128014,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Server Space gains tiny-nginx: the minimal instance of the event-driven architecture (epoll, accept/read/write loop), for reading rather than deploying."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added connection-scaling milestones from C10k through C1B and clarified that event-driven I/O solves thread cost, not connection-state memory cost."
    }
   ]
  },
@@ -128189,6 +128329,11 @@
     "kind": "refactor",
     "summary": "Move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added per-socket kernel memory measurements and scale implications, answered the many-connections QA, and linked the C1B article."
    }
   ]
  },
@@ -130289,6 +130434,11 @@
     "kind": "refactor",
     "summary": "Move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Expanded the note with the C10k motivation, readiness-vs-completion notification, epoll memory cost, and references."
    }
   ]
  },
@@ -130524,6 +130674,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a section on kernel stack cost and user-space TCP/IP bypass (TUN/raw sockets, XDP/DPDK) with the C1B article references."
    }
   ]
  },
@@ -130681,6 +130836,11 @@
     "kind": "refactor",
     "summary": "Move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a NAPI and interrupt-mitigation explanation and linked the C1B article."
    }
   ]
  },
@@ -136699,6 +136859,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/representation/conceptual-model-computational-representation/ into technica/computation/representation/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the C1B connection-table example: packed IP/port, reversible keyed permutation, bucket-implied bits, cuckoo tags, and 101-bit records."
    }
   ]
  },
@@ -145805,6 +145970,11 @@
     "kind": "refactor",
     "summary": "Move to technica/computation/telecom/.",
     "commit": "c02e366ffa872a0867abd55650808bf1d00e3b15"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a push-vs-polling and scale section covering SSE fan-out, keepalive bandwidth, per-connection state, TLS limits, and the NWS alert example."
    }
   ]
  },
@@ -146797,6 +146967,11 @@
     "summary": "Retarget the Linux links after the move to technica/computation/operating-system/linux/.",
     "commit": "4e63342f8340c15da7391389efbf4e8b95a3547f",
     "before": "098f29d6622b12217c8248f372a4dc39fca21357"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the C1B article to the telecom reference list."
    }
   ]
  },
@@ -146848,6 +147023,11 @@
     "kind": "refactor",
     "summary": "Move to technica/computation/telecom/ and retarget its corpus links.",
     "commit": "c02e366ffa872a0867abd55650808bf1d00e3b15"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a section on TCP connection state at extreme scale: kernel per-socket memory, minimal state, SYN cookies, stateless timers/buffers, and the C1B experiment caveats."
    }
   ]
  },
@@ -147139,6 +147319,11 @@
     "summary": "Rewrite the note cross-links as absolute viewer URLs: a relative .md target resolves against /view.html and reaches a 404, so every link now names notes/<path>.md explicitly.",
     "commit": "42196317886be47f716cda3a3e763f9f8e1420c4",
     "before": "3e1eaa93d0fece653f27b88885334058edfab733"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the algebraic-complexity analogue VP versus VNP: arithmetic circuits, the class definitions, determinant versus permanent, and an attributed sketch of the claimed 2026 separation via graph state sums and the Balanced Cut Circuit Bound, with references."
    }
   ]
  },
@@ -147290,6 +147475,16 @@
     "summary": "Add references on autonomous agents and agentic systems (Franklin & Graesser 1997; Wooldridge & Jennings 1995; Yao et al. 2023; Wang et al. 2024; Sumers et al. 2024; Plaat et al. 2025; Suri 2026) and tidy the intro blockquote.",
     "commit": "95a5d18269c79902c24562f8df5a6cf8fe94926c",
     "before": "27398b5f4b9a71e61aab5fb36d8419fd2321a876"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Types of Agent Platforms taxonomy, the full-stack Microsoft agent platform mapping, and the literature section covering agent OS, harness, serving, infrastructure, governance, observability and containment."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added MiniMax Code (2026), a Harness Efficiency section covering token, attention and leverage efficiency, and a literature entry."
    }
   ]
  },
@@ -147771,6 +147966,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/application/world-model.md to technica/cybernetic/application/world-model.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Joint-Embedding Predictive Architectures and SADL representation-collapse notes with references."
    }
   ]
  },
@@ -148689,6 +148889,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a JEPA representation-collapse note and SADL reference (Sun et al., 2026)."
    }
   ]
  },
@@ -149007,6 +149212,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/architecture/transformer/attention.md to technica/cybernetic/architecture/transformer/attention.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Hybrid Sparse Attention and KV Sharing section for HySparse2 and the Wei et al. (2026) reference."
    }
   ]
  },
@@ -149115,6 +149325,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/architecture/transformer/transformer.md to technica/cybernetic/architecture/transformer/transformer.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added looped-depth and KV-sharing QA entries plus Zeng et al. (2026) and Wei et al. (2026) references."
    }
   ]
  },
@@ -150743,6 +150958,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/inference/moe.md to technica/cybernetic/inference/moe.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added expert-tied looping notes and references for MiMiMo and HySparse2 (Zeng et al., 2026; Wei et al., 2026)."
    }
   ]
  },
@@ -153541,6 +153761,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/theory/llm-system-modelling.md to technica/cybernetic/theory/llm-system-modelling.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added references for looped language models (Zeng et al., 2026), HySparse2 (Wei et al., 2026), and KV Cache."
    }
   ]
  },
@@ -161927,6 +162152,11 @@
     "summary": "Imported from the Notion `Security` export block: the scope entry note, which states the two sides of the shelf (attack and defense), indexes the thirty notes, and points at the security notes that stay with the objects they secure (x86, Java, Linux, TLS, certificates, git, SSH). Content normalized mechanically — uuid stripped from the name, the conceptual-model wrapper dissolved, Notion property lines dropped, links and images retargeted.",
     "commit": "c7232caff32f17134fba31878c6a3fc9f0684720",
     "before": "71f9906defe510afa4f158bb9cb2aefedb95aa34"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a Cybersecurity Labs section with the 0day Rubbish AI-driven vulnerability-research archive."
    }
   ]
  },
@@ -163244,6 +163474,11 @@
     "kind": "refactor",
     "summary": "Move the governance essay from the unclassified shelf to the informe shelf.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
    }
   ]
  },
@@ -165235,6 +165470,11 @@
     "kind": "create",
     "summary": "Add the Société Générale de Belgique note: the mixed bank and holding company, its investment circuit, the phases of its industrial portfolio, the Congo extension, the 1935 separation and the Suez unwinding.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy, 1822–1913, with the investment-period reading and a link to its document entry."
    }
   ]
  },
@@ -165549,6 +165789,11 @@
     "date": "2026-12-18",
     "kind": "docs",
     "summary": "Add a static mechanism design concept QA table, deduplicate references, and add policy-feedback, institutional-design and evolutionary-game references."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a revelation-principle and incentive-compatibility section grounded in Myerson (1979), covering direct mechanisms, Bayesian truthfulness, bargaining, and scope conditions."
    }
   ]
  },
@@ -167473,6 +167718,11 @@
     "summary": "Retarget the Capital links to the coordinator root.",
     "commit": "46b997a06c06a273c7f10c04a03e1db89b6572b9",
     "before": "1468810358c42fe2232bcfea7055da27f4f48dc3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
    }
   ]
  },
@@ -167949,6 +168199,11 @@
     "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list.",
     "commit": "21f0076c160d07ee3564595974d935e373428358",
     "before": "414c51f3878150a42bb25628edfaf27bc2b1c188"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Connected the mechanism-design lens to incentive compatibility and Myerson (1979), added the adverse-selection/insurance cross-links, and added the Myerson reference."
    }
   ]
  },
@@ -169483,6 +169738,11 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/industrial.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked information economics to the Rothschild & Stiglitz insurance case and added the full citation and cross-reference."
    }
   ]
  },
@@ -169571,6 +169831,11 @@
     "kind": "refactor",
     "summary": "Moved from miscellanea/discipline/microeconomia.md into the economy discipline shelf; the old path no longer exists.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Roger Myerson to the key thinkers and added Myerson (1979), Rothschild & Stiglitz (1976), and cross-references to mechanism design and market failure."
    }
   ]
  },
@@ -170199,6 +170464,11 @@
     "summary": "Link the Tax-Kicker Bond financing instrument.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement, contract-design and PPP references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Dutch DBFM evaluation 2022; Gryglewicz & Mayer 2023)."
    }
   ]
  },
@@ -170537,6 +170807,11 @@
     "kind": "content",
     "summary": "New concept note: market failure as a failure against a welfare criterion, the standard taxonomy (public goods, externalities, market power, information asymmetry, incomplete markets, coordination failure, merit goods), the first-theorem assumptions it names, and what the diagnosis does not establish (Coase, the nirvana fallacy, the comparative question).",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added an adverse-selection insurance-case section covering Rothschild & Stiglitz (1976), pooling, cream-skimming, separating contracts, and missing-market responses."
    }
   ]
  },
@@ -170549,6 +170824,11 @@
     "summary": "Link the Market Failure component and the market-failure limit in the Function section to the new concept notes.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked prices-and-information limits to the Rothschild & Stiglitz insurance case, added a cross-link, and added the reference."
    }
   ]
  },
@@ -171440,6 +171720,11 @@
     "kind": "feat",
     "summary": "New note: the accounting shelf — financial accounting, its conceptual model, principles, formalisms, system functions and history. Imported from the Accounting Notion export.",
     "commit": "c5ad769e76b6e394227d9a786ba44d8de1fcc8f7"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Plain Text Accounting hub and the personal accounting note to Related."
    }
   ]
  },
@@ -171596,6 +171881,11 @@
     "kind": "create",
     "summary": "Import the Personal Accounting note (Personal Accounting Framework and technique table) from the Autoregia Notion export.",
     "commit": "d95ec05bf285589655aa267f1c0726f995cb02fb"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Plaintext Accounting section and reference to plaintextaccounting.org (Ledger, hledger, Beancount)."
    }
   ]
  },
@@ -175624,6 +175914,11 @@
     "summary": "Add Strategic Study of CAE to the technical venues: the Chinese Academy of Engineering's 1999 strategic-consulting journal, with its founding year, body and role.",
     "commit": "80e046c67cd5c19da1005b5c19f7feefbd54650f",
     "before": "0b4dd2ce7c30260c748b6a3b6d2b5da29f7031b2"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Business History Review (founded 1926, Harvard Business School / Cambridge University Press) to the economics venues in Logia Oeconomiae."
    }
   ]
  },
@@ -186514,6 +186809,11 @@
     "kind": "feat",
     "summary": "Add the Ethnography profile: close study of a setting, fieldwork method and genre.",
     "commit": "38a6ca538016fc6f547551beb3b6f4064f34380d"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a paragraph on description as an analytic task (Gerring 2012) and a reference."
    }
   ]
  },
@@ -188540,6 +188840,11 @@
     "summary": "List the Trader–Investor Behavioral Pathology Catalog among the shelf members.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae",
     "before": "c92a09e3c638ef107df98578740eca8b9710ed05"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Listed the Computational Financial Agent at the finance root after the move."
    }
   ]
  },
@@ -188961,6 +189266,11 @@
     "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list.",
     "commit": "21f0076c160d07ee3564595974d935e373428358",
     "before": "414c51f3878150a42bb25628edfaf27bc2b1c188"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
    }
   ]
  },
@@ -189050,6 +189360,11 @@
     "date": "2026-12-18",
     "kind": "create",
     "summary": "Create the Market Regularity catalog: fifteen regularities paired with type, description, trading signal, strategy, indicator, trigger condition, expected future outcome and quality rating, with boundaries against documented evidence and trading technique."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked Market Regime Persistence to the standalone Market Regime note and added a reference."
    }
   ]
  },
@@ -189109,6 +189424,11 @@
     "summary": "Retarget the financial-market link to the new phenomenology shelf.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
     "before": "257cc9913e1c94a551497470e78d071af79aada0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
    }
   ]
  },
@@ -189149,6 +189469,11 @@
     "date": "2026-12-18",
     "kind": "docs",
     "summary": "Add a QA question on modelling the stock market as a dynamic system of capital allocation, migration and reallocation, including capital rotation dynamics and its observables."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Linked the market dynamical configuration definition and QA to the standalone Market Regime note."
    }
   ]
  },
@@ -189444,6 +189769,11 @@
     "summary": "Add a See Also link to the essay On the Rational Use of Technical Analysis.",
     "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
     "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added Brock et al. (1992) and Fang et al. (2014) — the in-sample and out-of-sample technical-trading evidence — to Limitations and References."
    }
   ]
  },
@@ -189672,6 +190002,11 @@
     "date": "2026-12-18",
     "kind": "docs",
     "summary": "Add the Market Regularity catalog to the members table."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Market Regime note to the phenomenology Members table."
    }
   ]
  },
@@ -189992,6 +190327,11 @@
     "summary": "Extend the trading systems note with the World Possibility Representation for contingency navigation: its components (world configurations, transitions, generative mechanisms, viability conditions, agents, actions, events, trajectories, observations, evidence, feedback, evaluation, trends, transition pressure), the uses table, the computing-hardware and ANT case studies, the unknown-unknowns and known-unknowns questions, the stock demand and supply questions, and the operational protocol principles table (barbell, modest evolution, capital preservation, avoidance of ruin, margin of safety, asymmetric exposure, risk budgeting, diversification, liquidity preservation, gradual scaling, optionality, reversibility, evidence-based progression, continuous feedback, adaptive operation, contingency preparedness, operational simplicity, controlled experimentation, compounding orientation, protocol evolution); add Possibility Theory and BAYOMA references.",
     "commit": "db2b34bf4affa447fbc19dd5c9ec41c61c391c92",
     "before": "6e63a466085b2d23b5181014976b68fa971cb8f0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Updated the Computational Financial Agent link after the note moved to the finance root."
    }
   ]
  },
@@ -190056,6 +190396,11 @@
     "date": "2026-12-18",
     "kind": "create",
     "summary": "Create the Mechanism Design (Governance) note: the governance-domain design lens (principals, agents, hidden information and action, IC/IR and administrative constraints, objective and outcome rule), the mechanism families, design sequence, failure modes, and the Cost-Based Reinforcement section backing the new instrument atlas entry."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added governance-facing sections on incentive compatibility/direct mechanisms and screening/adverse selection, with Myerson (1979) and Rothschild & Stiglitz (1976) references."
    }
   ]
  },
@@ -190076,6 +190421,221 @@
     "date": "2026-12-18",
     "kind": "create",
     "summary": "Create the Joint Business Venture note: multi-participant business schemes and stakes (equity, debt, bonds, revenue sharing, co-investment), a scheme and instrument catalogue, the Fellow Funders platform example, distinctions and failure modes."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/system/procurement.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/regulation/contract.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/construction/construction.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added procurement and contract-design references (Nilsson 2012; Lewis & Bajari 2011; Iossa & Martimort 2015; Gryglewicz & Mayer 2023)."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/informe/an-essay-on-early-european-development-finance.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added Van der Wee (1982) on the Société Générale de Belgique's investment policy to the references."
+   }
+  ]
+ },
+ {
+  "file_path": "social/dynamic/trade/silver-trade.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added a small note on the global silver trade from the 16th to 19th centuries: American silver via the Atlantic fleets and the Manila galleon, Chinese silverisation, the price revolution and the colonial extraction reading."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/computational-financial-agent.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "refactor",
+    "summary": "Moved from the modelling shelf to the finance root; inbound links updated."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/computation/telecom/wireless-sensor-network.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added a short Wireless Sensor Network (WSN) note: definition and references."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Liao et al. (2027) CWSN 2026 quadrotor tracking paper to the references."
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/guide-academic-social-study.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Description section and References, linking Gerring (2012), Ethnography and Explanation."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/phenomenology/market-regime.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone Market Regime note: definition, object, identification/modelling, readings and references."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/asset/strc-strategy-perpetual-stretch-preferred-stock.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone STRC note: Strategy's Variable Rate Series A Perpetual Stretch Preferred Stock terms, role in the capital structure and references."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added two YouTube references on Strategy/MicroStrategy analysis: Mark Meldrum and Shkreli Planet."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/prediction-powered-inference.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone Prediction-Powered Inference note following the canonical epistemic schema, with decomposition, evaluation, and the Angelopoulos et al. (2023) reference."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/estimator/maximum-ignorance-probability.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone Maximum Ignorance Probability note with the prior-free rare-event estimator, its guarantees, and Taleb (2026)."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/cybernetic/architecture/joint-embedding-predictive-architecture.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone Joint-Embedding Predictive Architecture (JEPA) note with canonical technical decomposition, SADL representation-collapse analysis, and references."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/cybernetic/inference/kv-cache.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a standalone KV Cache note covering prefill/decode storage, KV sharing and HySparse2, with canonical technical decomposition and references."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/life/molecular/protein.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added SimpleFold2 to the Modelling table and references (Wang et al., 2026)."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added AlphaFold Kinome (AFK) to the Modelling table with the Basu et al. (2026) preprint reference."
+   }
+  ]
+ },
+ {
+  "file_path": "nature/signal-transduction.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Structure-Based Kinase–Substrate Prediction section covering AlphaFold Kinome, its performance, trust scores, cross-species transfer, data release and limitations."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/cybernetic/evaluation/benchmark.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the canonical Benchmark note defining benchmark components, families, validity threats and the FrontierCS/FrontierCS 2 worked example, and linked the benchmark catalog."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/private/firm/bank-of-america.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added the Bank of America firm note covering its history, business segments, market position, technical role (BankAmericard, ERMA/MICR), risks and related notes."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/meta/theory/coarse-graining.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a Coarse-Graining note covering the formal map and fibres, closure/lumpability, modes of coarse-graining, the whole-versus-parts maps and aggregation fallacies, and links to effective theory, lumped-element models, smoothing and event-stream segmentation."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/domain/finance/insurance-and-risk.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added an adverse-selection and missing-insurance-markets introduction to the public risk-instrument shelf, with the Rothschild & Stiglitz citation and cross-links."
    }
   ]
  },

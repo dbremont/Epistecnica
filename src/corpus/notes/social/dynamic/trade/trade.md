@@ -92,6 +92,7 @@ tags: [note, social]
 
 ## References
 
+- [Silver Trade](/view.html?p=notes/social/dynamic/trade/silver-trade.md) — the global silver circuit of the 16th–19th centuries
 - Stiglitz, Joseph E. "Factor price equalization in a dynamic economy." Journal of political economy 78.3 (1970): 456-488.
 - Deardorff, Alan V. "The possibility of factor price equalization, revisited." Journal of international Economics 36.1-2 (1994): 167-175.
 - Rassekh, Farhad, and Henry Thompson. "Factor price equalization: theory and evidence." Journal of Economic Integration (1993): 1-32.

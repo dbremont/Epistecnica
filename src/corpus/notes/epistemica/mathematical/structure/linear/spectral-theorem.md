@@ -19,6 +19,7 @@ tags: [note, mathematics, linear-algebra, theorem, operator]
 - **Real spectrum.** A self-adjoint operator has real eigenvalues — the reason observables in quantum mechanics are self-adjoint.
 - **Orthonormal eigenbasis.** Eigenvectors belonging to distinct eigenvalues are orthogonal, and the whole space decomposes as a direct sum of eigenspaces.
 - **Spectral decomposition.** $A = \sum_i \lambda_i P_i$ with $P_i$ orthogonal projections — the finite-dimensional shadow of the projection-valued measure in the infinite case.
+- **Simultaneous diagonalization.** A commuting family of normal operators shares an orthonormal eigenbasis. The Fourier basis is the canonical instance for the commuting family of cyclic shifts and circulant convolution operators, which is why the [Fourier transform](/view.html?p=notes/epistemica/signal/fourier-transform.md) diagonalizes every translation-invariant linear operator.
 - **Unbounded case.** On a Hilbert space the theorem extends to unbounded self-adjoint operators, where it becomes the spectral integral $A = \int \lambda \, dE_\lambda$.
 
 ## References

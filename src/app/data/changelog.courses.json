@@ -782,6 +782,11 @@
     "kind": "feat",
     "summary": "Course added from MIT OCW (Fall 2025, Ball): twenty-five lectures from individual decision-making and the representation of games through Nash equilibrium, repeated games and the folk theorem, Bayesian games, auctions and revenue equivalence, perfect Bayesian equilibrium, signaling, cheap talk and common knowledge; linked to the mechanism-design and tax-increment notes.",
     "commit": "d4555f0137ca48bd1817139ef033ac9e5ac966a3"
+   },
+   {
+    "date": "2026-12-18",
+    "kind": "docs",
+    "summary": "Added the Coursera Game Theory Specialization (Stanford / UBC) to the course references."
    }
   ]
  },

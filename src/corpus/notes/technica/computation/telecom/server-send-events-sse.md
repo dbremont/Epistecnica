@@ -73,6 +73,26 @@ Here’s an overview of the Server-Sent Events protocol:
 
 Server-sent events provide a straightforward and efficient way to send real-time updates from the server to the client without complex libraries or frameworks. They are particularly well-suited for scenarios where the server needs to push updates to web clients in a unidirectional manner.
 
+## Push, Polling, and Scale
+
+SSE is the HTTP-native answer to **polling**: instead of each client repeatedly asking whether a resource changed, the client holds one HTTP connection open and the server writes an event only when something happens. The price is that the server must now keep state for every open connection and fan events out to all of them. A shared watcher in front of a versioned artifact can centralize the polling and let many clients block on that watcher, turning any poller into a push stream without every client touching the origin.
+
+The C1B experiment applies this to National Weather Service alerts. A client subscribes to a county by opening a plain HTTP connection and leaving it open — for example `curl -N http://10.4.0.2/alerts/OKC109` — and the server responds with `Content-Type: text/event-stream`, sends `: subscribed`, and waits. When an alert lands for that county, every connection subscribed to it receives the same event:
+
+```
+event: alert
+data: Tornado Warning until 6:15 PM
+```
+
+The scale accounting is the interesting part:
+
+- **Per-connection state.** Every subscriber needs at least its packed client address, both TCP sequence numbers, the subscribed county, and a keepalive-age field — 101 bits in the demonstration, or about 13.4 bytes per slot in its hash table. This is small only because the stack is specialized; an ordinary kernel socket costs roughly 4 KB. See [Berkeley Socket](/view.html?p=notes/technica/computation/operating-system/linux/berkeley-socket.md).
+- **Keepalive bandwidth.** At one billion connections, a 1 Gb/s link is 1 bit/s per connection in each direction. One 84-byte keepalive in each direction every 30 minutes consumes about 37% of the link; the demonstration's background sweep handles keepalives without a per-connection timer.
+- **Fan-out latency.** An alert to a county with about a million subscribers must write roughly 400-byte events to all of them. The demonstration reports delivering to over a million subscribers on a real gigabit link, but alerting all billion connections would take well over an hour and a half because the link, not the CPU, is the limit.
+- **TLS is out of reach at this scale.** The keys alone would be several times the size of the entire per-connection record.
+
+For a general service, SSE's long-lived connections should be budgeted like any other persistent resource: connection counts, memory per connection, heartbeat traffic, reconnect storms, and fan-out write amplification all matter. See [Web Server](/view.html?p=notes/technica/computation/miscelanea/web-server.md) for the C10k–C1B scaling context.
+
 ## Server
 
 ```python
@@ -94,3 +114,5 @@ from flask import Flask, Responsefrom flask_cors import CORSimport timeapp = Fla
 ## References
 
 [Server Send Events (SSE)](https://en.wikipedia.org/wiki/Server-sent_events)
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
+- [vwatch](https://github.com/jolynch/vwatch)

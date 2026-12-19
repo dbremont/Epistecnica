@@ -42052,5 +42052,65 @@
     "commit": "89d2497cd2ac0ed1c72cb528b65f414f60747c16"
    }
   ]
+ },
+ {
+  "file_path": "articles/van-der-wee-1982-politique-investissement-societe-generale-de-belgique.md",
+  "logs": [
+   {
+    "date": "2026-12-18",
+    "kind": "feat",
+    "summary": "Added Van der Wee's 1982 article on the Société Générale de Belgique's investment policy, 1822–1913 (Histoire, économie & société 1(4), 603–619), from Persée."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/liao-2027-robust-quadrotor-trajectory-tracking-feedforward-adaptive-reinforcement-control.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added the CWSN 2026 paper by Liao, Hong, Wang & Wu on the Feedforward-Adaptive Reinforcement Controller for quadrotor trajectory tracking."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/fang-2014-predictability-simple-technical-trading-rules-out-of-sample-test.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added Fang, Jacobsen & Qin (2014), Predictability of the simple technical trading rules: An out-of-sample test (Review of Financial Economics)."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/brock-1992-simple-technical-trading-rules-stochastic-properties-stock-returns.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added Brock, Lakonishok & LeBaron (1992), Simple Technical Trading Rules and the Stochastic Properties of Stock Returns (Journal of Finance)."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/gerring-2012-mere-description.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "feat",
+    "summary": "Added Gerring (2012), Mere Description (British Journal of Political Science)."
+   }
+  ]
+ },
+ {
+  "file_path": "papers/dullien-2020-weird-machines-exploitability-provable-unexploitability.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Added a paper entry and structured reading notes for Dullien’s Weird Machines, Exploitability, and Provable Unexploitability: intended finite-state machines, sane/transitory/weird states, weird machines, exploitation as programming, the flat-array versus linked-list example, and consequences for CFI and mitigations."
+   }
+  ]
  }
 ]

@@ -98,6 +98,7 @@ qa:
 - **Impact**: Allows scaling models without proportional increases in computational cost, improving efficiency.
 - A conditional-computation architecture that selectively activates subsets of a model's parameters at particular computational stages, allowing the model to increase its total parameter capacity without proportionally increasing the computation required for each input.
 - https://huggingface.co/blog/moe
+- **Expert-tied looping:** In a looped MoE, the same block can be executed more than once with shared experts; the 2026 scaling study calls the expert-tied loop on HySparse2 MiMiMo, adding a second pass over a 22-layer self-decoder block, +0.74% parameters, and matching depth upcycling on three agentic benchmarks (Zeng et al., 2026). See [Transformer System](/view.html?p=notes/technica/cybernetic/architecture/transformer/transformer.md).
 
 ## References
 
@@ -126,4 +127,6 @@ qa:
 - Murphy, K. P. (2022). *Probabilistic machine learning: An introduction*. MIT Press. https://probml.github.io/pml-book/book1.html
 - Prince, S. J. D. (2023). *Understanding deep learning*. MIT Press. https://udlbook.github.io/udlbook/
 - ChatVariety Team. (2026). *Mixture of experts architecture engineering: Designing, training, and serving sparse MoE language models*. Independently Published.
+- Zeng, B., Wei, J., Yang, B., Li, Z., Cao, S., Lin, Z., & Luo, F. (2026). Scaling looped language models: Regularization and efficiency in depth. *arXiv*. https://arxiv.org/abs/2612.13385
+- Wei, J., Gao, Y., Zhang, Q., Chen, S., Tang, Z., Cheng, Y., Zhou, S., Jiang, Z., Song, Y., Zhang, H., Zhao, L., Yang, B., Wang, G., Cao, S., & Luo, F. (2026). HySparse2: Hybrid sparse attention with two-level KV sharing. *arXiv*. https://arxiv.org/abs/2609.26368
 

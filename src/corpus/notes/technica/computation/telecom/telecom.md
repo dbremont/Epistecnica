@@ -518,4 +518,5 @@ Telecom: Conceptual Model
 - [‣](https://app.notion.com/p/196598edb790809a8001e2e941372d87?pvs=21)
 - [‣](https://app.notion.com/p/10e598edb7908137bc5dcfec66e8fc29?pvs=21)
 - https://www.kegel.com/c10k.html
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
 - https://en.wikipedia.org/wiki/VNC

@@ -72,6 +72,14 @@ Absolutely — **insurance is one of the most expansive and foundational industr
 
 ---
 
+## Adverse Selection and Insurance Markets
+
+Insurance prices a pool of risks, so its central information problem is that the insured usually knows its own risk type better than the insurer. If everyone pays a pooled premium, low-risk buyers subsidise high-risk buyers; the low-risk buyers may buy less coverage or leave, raising the average cost of those who remain. This is **adverse selection**, distinct from **moral hazard**, which is a change in care or behaviour after the policy is issued.
+
+Rothschild and Stiglitz (1976) analyse the competitive market with two hidden risk types. Insurers cannot charge each type its true expected cost directly, so they offer a menu of contracts that separates types by self-selection: deductibles, co-insurance, coverage limits and exclusions make fuller coverage more attractive to higher-risk buyers and partial coverage more attractive to lower-risk buyers. A pooled contract is vulnerable to **cream-skimming**, because a rival can offer terms that only low-risk buyers will choose; the separating menu is the candidate equilibrium, and in some conditions no competitive equilibrium exists.
+
+Insurance practice and regulation respond with several instruments: risk classification and underwriting, exclusions and waiting periods, compulsory participation, community rating with risk adjustment, reinsurance and public risk pools. Each trades off the information problem against redistribution, risk selection, administrative cost and incentives to control risk. The mechanism is treated in [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case); public risk instruments are surveyed in [Insurance and Risk](/view.html?p=notes/social/collective/governance/domain/finance/insurance-and-risk.md).
+
 ### 📊 Insurance as a Systemic Industry
 
 Insurance isn't just a service — it’s a **core financial sector** that:
@@ -83,3 +91,9 @@ Insurance isn't just a service — it’s a **core financial sector** that:
 ---
 
 Would you like a breakdown of how the insurance industry is structured globally, or how to enter the space as a business or analyst?
+
+## References
+
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. *Quarterly Journal of Economics, 90*(4), 629–649.
+- [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md) — adverse selection and the insurance-market equilibrium problem
+- [Insurance and Risk](/view.html?p=notes/social/collective/governance/domain/finance/insurance-and-risk.md) — public risk-pooling and guarantee instruments

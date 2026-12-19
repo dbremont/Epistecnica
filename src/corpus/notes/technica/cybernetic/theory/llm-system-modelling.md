@@ -439,3 +439,6 @@ Resources:
 - https://arxiv.org/abs/2405.15164
 - https://arxiv.org/abs/2607.05188  (Read the cosma note on attention - the current - and current token generation - will also say something about the next token - ‘thinking’ ahead of time - that sort of obvious - but look at the cosma notes).
 - [Fu et al. (2026) — Cache-to-Cache: semantic communication between LLMs](/view.html?p=documents/papers/cache-to-cache-2025.md) — the interface as the bottleneck: KV-cache transfer instead of text
+- Zeng, B., Wei, J., Yang, B., Li, Z., Cao, S., Lin, Z., & Luo, F. (2026). Scaling looped language models: Regularization and efficiency in depth. *arXiv*. https://arxiv.org/abs/2612.13385 — looped depth and the expert-tied MiMiMo loop on HySparse2.
+- Wei, J., Gao, Y., Zhang, Q., Chen, S., Tang, Z., Cheng, Y., Zhou, S., Jiang, Z., Song, Y., Zhang, H., Zhao, L., Yang, B., Wang, G., Cao, S., & Luo, F. (2026). HySparse2: Hybrid sparse attention with two-level KV sharing. *arXiv*. https://arxiv.org/abs/2609.26368 — two-level KV sharing and sparse attention for long-context agents.
+- [KV Cache](/view.html?p=notes/technica/cybernetic/inference/kv-cache.md) — retained attention keys and values, KV sharing, and sparse-cache trade-offs.

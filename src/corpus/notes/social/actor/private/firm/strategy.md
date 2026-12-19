@@ -140,7 +140,7 @@ MicroStrategy (MSTR) has effectively transformed itself into a leveraged Bitcoin
 
 ### Capital Structure Interaction
 
-- **Financing**: Raises capital via convertible debt and equity to buy Bitcoin (>$2B debt, mostly secured against BTC).  
+- **Financing**: Raises capital via convertible debt, common equity and perpetual preferred stock (STRF, STRC, STRK, STRD, STRE) to buy Bitcoin (>$2B debt, mostly secured against BTC).  
 - **FCF Sensitivity**: Highly sensitive to BTC price (collateral value) and interest rates (debt service).  
 - **Value Capture**: Majority of “value” now tied to BTC holdings, not software operations.
 
@@ -191,8 +191,15 @@ MicroStrategy (MSTR) has effectively transformed itself into a leveraged Bitcoin
 - **Innovation Routines**: Focused on narrative (e.g., “Bitcoin as treasury standard”) over product.  
 - **Path Dependence**: Trapped in legacy architecture; Bitcoin strategy may prevent refocus.
 
+## Preferred Stock — STRC
+
+> The firm also funds its Bitcoin-acquisition cycle through **perpetual preferred stock**, most prominently **STRC** — the Variable Rate Series A Perpetual Stretch Preferred Stock. STRC has a $100 stated amount and a variable annual dividend rate adjusted monthly to encourage trading near par (12.00% in late 2026), paid in cash with cumulative dividends; it is not convertible and sits in the preferred stack beside STRF, STRK, STRD and STRE. See the standalone instrument note: [STRC — Strategy Variable Rate Series A Perpetual Stretch Preferred Stock](/view.html?p=notes/technica/production/industry/finance/asset/strc-strategy-perpetual-stretch-preferred-stock.md).
+
 ## References
 
+- [STRC — Strategy Variable Rate Series A Perpetual Stretch Preferred Stock](/view.html?p=notes/technica/production/industry/finance/asset/strc-strategy-perpetual-stretch-preferred-stock.md) — the standalone instrument note.
+- [Microstrategy's real game is gamma not delta](https://www.youtube.com/watch?v=j_6URnhtQ2U) — Mark Meldrum (YouTube).
+- [Martin Shkreli Analyzes Microstrategy (Full Analysis)](https://www.youtube.com/watch?v=7zaEJ6MutdU) — Shkreli Planet (YouTube).
 - [Firm](https://www.bremontix.xyz/lab/ar/Locus-Social-Realitatis/Unit/Type/Firm/)  
 - [Technology](/view.html?p=notes/technica/meta/tecnica.md)  
 - MicroStrategy SEC Filings (10-K, 10-Q, 8-K on Bitcoin purchases)  

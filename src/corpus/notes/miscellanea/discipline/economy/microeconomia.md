@@ -82,6 +82,7 @@ Problems:
 | **Jean Tirole**      | Industrial organization, regulation theory                   | *The Theory of Industrial Organization* (1988)                                      |
 | **Joseph Stiglitz**  | Information economics, market failures                       | Various papers and *Information and the Change in the Paradigm in Economics* (2002) |
 | **Paul Milgrom**     | Auction theory, mechanism design                             | Various papers                                                                      |
+| **Roger Myerson**    | Mechanism design, incentive compatibility, auctions          | *Incentive Compatibility and the Bargaining Problem* (1979); *Optimal Auction Design* (1981) |
 | **Eric Maskin**      | Mechanism design, game theory                                | Various papers                                                                      |
 
 ## References
@@ -89,3 +90,7 @@ Problems:
 - Elsner, W., Heinrich, T., & Schwardt, H. (2015). The Microeconomics of Complex Economies: Evolutionary, Institutional, Neoclassical, and Complexity Perspectives. Elsevier/Academic Press
 - Guiso, Luigi, Paola Sapienza, and Luigi Zingales. "Does culture affect economic outcomes?." Journal of Economic perspectives 20.2 (2006): 23-48.
 - Granovetter, Mark. "Economic action and social structure: The problem of embeddedness." American journal of sociology 91.3 (1985): 481-510.
+- Myerson, R. B. (1979). Incentive compatibility and the bargaining problem. *Econometrica*, 47(1), 61–73.
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. *Quarterly Journal of Economics*, 90(4), 629–649.
+- [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md) — adverse selection and the insurance case
+- [Static Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md) — revelation principle and incentive compatibility

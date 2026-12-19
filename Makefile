@@ -25,7 +25,7 @@ ifneq (,$(wildcard .env))
 ENV_MOUNT := -v $(CURDIR)/.env:/srv/.env:ro
 endif
 
-.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check social-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-local deploy-server logs stop
+.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check benchmarks-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check social-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-local deploy-server logs stop
 
 help: ## list targets
 	@grep -E '^[a-zA-Z_-]+:.*## ' Makefile | awk 'BEGIN {FS = ":.*## "}; {printf "  %-15s %s\n", $$1, $$2}'
@@ -33,13 +33,14 @@ help: ## list targets
 run: ## local dev server, no docker (port DEV_PORT, default 8010; index API on)
 	EPISTECNICA_ALLOW_INDEX_API=1 python3 bin/serve.py --port $(DEV_PORT)
 
-check: ## py_compile all servers + index builders + validate the EES tree + technica atlas + terminology crimes + symbol atlas + p-value atlas + goodness-of-fit atlas + mathematical area atlas + geometric shape atlas + technical-object taxonomy + product-safety store + representation stores + temporal representations + catalog literals + corpus tags
+check: ## py_compile all servers + index builders + validate the EES tree + technica atlas + benchmark catalog + terminology crimes + symbol atlas + p-value atlas + goodness-of-fit atlas + mathematical area atlas + geometric shape atlas + technical-object taxonomy + product-safety store + representation stores + temporal representations + catalog literals + corpus tags
 	python3 -m py_compile bin/*.py
 	python3 bin/check_catalog_literals.py
 	python3 bin/check_corpus_tags.py
 	python3 bin/check_references.py
 	python3 bin/ees_check.py
 	python3 bin/atlas_check.py
+	python3 bin/benchmarks_check.py
 	python3 bin/terminology_check.py
 	python3 bin/symbols_check.py
 	python3 bin/pvalue_check.py
@@ -110,6 +111,9 @@ incentive-atlas-check: ## validate the incentive-structure layer of the collecti
 
 mechanism-playground-check: ## validate the Mechanism Design playground data
 	python3 bin/mechanism_playground_check.py
+
+benchmarks-check: ## validate the benchmark catalogue store (src/corpus/notes/technica/cybernetic/evaluation/benchmarks.json)
+	python3 bin/benchmarks_check.py
 
 terminology-check: ## validate the terminology-crimes store (src/corpus/notes/epistemica/meta/horror/terminology.json)
 	python3 bin/terminology_check.py

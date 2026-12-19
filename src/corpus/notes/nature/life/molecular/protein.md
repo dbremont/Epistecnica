@@ -157,6 +157,8 @@ QA:
 | **Molecular Dynamics Model** | Uses computer simulations to model the movement and behavior of protein molecules over time. | **Computational/Simulation** | **Computational Modeling** |
 | **Homology Modeling** | Involves predicting the 3D structure of a protein based on the known structure of a related homologous protein. | **Structural Prediction** | **Computational Modeling** |
 | **AlphaFold Model** | Uses deep learning to predict protein structures based on their amino acid sequences with remarkable accuracy. | **Computational/Prediction** | **Machine Learning/Computational Modeling** |
+| **SimpleFold2** | Flow-matching co-folding model built from general-purpose transformer blocks and protein-language-model embeddings; predicts protein–ligand and other biomolecular complexes without triangle updates, templates, recycling, or equivariant modules. | **Computational/Prediction** | **Machine Learning/Computational Modeling** |
+| **AlphaFold Kinome (AFK)** | AlphaFold 3–derived architecture that predicts kinase–substrate interactions from 3D structural representations; keeps AF3 weights fixed with LoRA trunk adapters, includes Mg²⁺ and ADP cofactors, and returns calibrated interaction probabilities and site-level ETD@10 trust tiers rather than a final complex structure. | **Computational/Prediction** | **Machine Learning/Computational Modeling** |
 | **Threading Model** | A technique used to predict the 3D structure of proteins by matching their amino acid sequence to known protein folds. | **Structural Prediction** | **Computational Modeling** |
 | **Cooperative Model** | Proposes that subunits of multi-subunit proteins interact cooperatively, altering their individual behaviors in response to environmental conditions. | **Allosteric Interaction** | **Conceptual Model** |
 
@@ -691,5 +693,10 @@ QA:
 - Watson, J. L., et al. (2023). De novo design of protein structure and function with RFdiffusion. *Nature, 620*, 1089–1100.
 - Watson, J. L., Juergens, D., Bennett, N. R., Trippe, B. L., Yim, J., Eisenach, H. E., Ahern, W., Borst, A. J., Ragotte, R. J., Milles, L. F., Wicky, B. I. M., Hanikel, N., Pellock, S. J., Courbet, A., Wang, J., Venkatesh, P., Sappington, I., Vázquez Torres, S., Lauko, A.,... Baker, D. (2023). De novo design of protein structure and function with RFdiffusion. *Nature, 620*, 1089–1100. https://doi.org/10.1038/s41586-023-06415-8
 - Abramson, J., et al. (2024). Accurate structure prediction of biomolecular interactions with AlphaFold 3. *Nature, 630*, 493–500.
+
+**2026**
+
+- Wang, Y., Dilip, R., Susskind, J. M., & Bautista, M. A. (2026). SimpleFold2: Efficient biomolecular co-folding with transformers. *arXiv*. https://arxiv.org/abs/2612.08478
+- Basu, S., Zielinski, M., Assael, Y., Curran, J., Mottram, A., Latysheva, N., Abramson, J., Taylor, C., Cowie, A., Žemgulytė, A., Willmore, L., Leung, N., Tsangalidou, Z., Nowozin, S., Jumper, J., Hassabis, D., Nurse, P., & Kohli, P. (2026). Structure-based prediction of kinase signalling across evolution. *bioRxiv*. https://doi.org/10.64898/2026.12.10.772706
 
 **Scope note**: every topic the note names now has literature in the list above. What remains open is depth, not coverage: the sections on allostery, enzyme mechanism and protein design cite their founding papers but not the modern literature that has superseded them.

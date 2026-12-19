@@ -49,3 +49,6 @@ Modes of Interaction:
 - https://dgapp.gob.do/
 - https://en.wikipedia.org/wiki/Public%E2%80%93private_partnership
 - https://www.youtube.com/watch?v=czY5_Ys2po4 [Mecanismo para alianzas publicos privadas]
+- Nilsson, J.-E. (2012). *Procurement and Contract Design in the Construction Industry*. International Transport Forum Discussion Paper, No. 2012-11. OECD Publishing.
+- Iossa, E., & Martimort, D. (2015). The simple microeconomics of public-private partnerships. *Journal of Public Economic Theory*.
+- *The Performance of Public–Private Partnerships: An Evaluation of 15 Years DBFM in Dutch Infrastructure Governance* (2022).

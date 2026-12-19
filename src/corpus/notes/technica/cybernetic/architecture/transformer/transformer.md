@@ -236,6 +236,14 @@ The guide's default for a multi-typed instance is multi-root decomposition, one 
 
 > Lineage: recurrent encoder–decoder translation (Sutskever et al., 2014) → additive attention over encoder states (Bahdanau et al., 2015) → self-attention with no recurrence at all (Vaswani et al., 2017) → pretrained encoders (BERT, 2018), decoder-only scaling (GPT, 2018–2020), text-to-text unification (T5, 2020), and vision adaptation (ViT, 2020).
 
+### How does looping a block add depth without adding parameters?
+
+> A looped language model executes a block of layers more than once with shared weights, adding computational depth without adding a full copy of the block. In the 2026 scaling study, a 700B-parameter MoE model on HySparse2 adds a second pass over a 22-layer self-decoder block; the best variant, the expert-tied loop called MiMiMo, shares only the experts between its two passes. It adds 0.74% to the parameter count, ends with lower validation and held-out loss than the unlooped model, matches depth upcycling (which adds 38% parameters) on three agentic benchmarks, and is self-regularizing and token-efficient (Zeng et al., 2026).
+
+### How does KV sharing reduce long-context inference cost?
+
+> HySparse2 uses two-level KV sharing: outer KV Bridging derives cross-decoder full-attention KV caches from self-decoder full-attention hidden states in a YOCO-style split, while inner KV Reuse applies token-level sparsity and folds a recent-token sliding window into the sparse selection. Prefill can exit after the self-decoder, reducing prefill computation and KV-cache storage (Wei et al., 2026). See [KV Cache](/view.html?p=notes/technica/cybernetic/inference/kv-cache.md).
+
 ## References
 
 - [x-transformers — GitHub](https://github.com/lucidrains/x-transformers) — a concise full-attention transformer that carries the experimental variants (attention, positional encoding, routing) one flag at a time; the reference implementation for the architecture's family of modifications
@@ -296,4 +304,7 @@ The guide's default for a multi-typed instance is multi-root decomposition, one 
 - [Transformer System: Training](/view.html?p=notes/technica/cybernetic/architecture/transformer/transformer-system-training.md) — the training half of this system.
 - [Philosophia Artium Technicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-technicarum-et-operis.md) — the schema and decomposition contract this note follows.
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md) — the evaluation criteria applied above.
+- Zeng, B., Wei, J., Yang, B., Li, Z., Cao, S., Lin, Z., & Luo, F. (2026). Scaling looped language models: Regularization and efficiency in depth. *arXiv*. https://arxiv.org/abs/2612.13385
+- Wei, J., Gao, Y., Zhang, Q., Chen, S., Tang, Z., Cheng, Y., Zhou, S., Jiang, Z., Song, Y., Zhang, H., Zhao, L., Yang, B., Wang, G., Cao, S., & Luo, F. (2026). HySparse2: Hybrid sparse attention with two-level KV sharing. *arXiv*. https://arxiv.org/abs/2609.26368
+- [KV Cache](/view.html?p=notes/technica/cybernetic/inference/kv-cache.md)
 

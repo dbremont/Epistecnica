@@ -193,6 +193,10 @@ The guide's default for a multi-typed instance is multi-root decomposition. This
 | **Memory-Augmented Attention** | Stores past keys and values to recall information later. | Meta-learning, Few-shot Learning | Attention over a stored key–value store |
 | **Hierarchical Attention** | Applies attention at different levels (word, sentence, paragraph). | Document Classification | Multi-stage aggregation of attention weights |
 
+### Hybrid Sparse Attention and KV Sharing
+
+> **HySparse2** (Wei et al., 2026) combines a YOCO-style self-decoder/cross-decoder split with two-level KV sharing. At the outer level, KV Bridging bridges only full-attention layers: self-decoder hidden states feed the cross-decoder's full-attention KV caches, while the self-decoder uses hybrid sliding-window attention and the cross-decoder uses hybrid sparse attention. At the inner level, KV Reuse replaces block-level sparsity with token-level sparsity and folds a sliding window of recent tokens into the sparse selection. Because all cross-decoder KV caches can be built from self-decoder hidden states, prefill can exit after the self-decoder. On an 80B-A3B MoE model, HySparse2 outperforms HySparse and Hybrid SWA on long-context retrieval and multi-turn agentic tasks while reducing prefill computation and KV-cache storage. See [KV Cache](/view.html?p=notes/technica/cybernetic/inference/kv-cache.md).
+
 ## QA
 
 ### How does attention produce the next token?
@@ -272,3 +276,4 @@ The guide's default for a multi-typed instance is multi-root decomposition. This
 - Vinyals, O., Fortunato, M., & Jaitly, N. (2015). Pointer networks. In *Advances in Neural Information Processing Systems* (Vol. 28).
 - Wiegreffe, S., & Pinter, Y. (2019). Attention is not not explanation. In *Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing* (pp. 11–20). Association for Computational Linguistics. https://doi.org/10.18653/v1/D19-1002
 - Xu, K., Ba, J., Kiros, R., Cho, K., Courville, A., Salakhutdinov, R., Zemel, R., & Bengio, Y. (2015). Show, attend and tell: Neural image caption generation with visual attention. In *Proceedings of the 32nd International Conference on Machine Learning* (pp. 2048–2057). PMLR. https://proceedings.mlr.press/v37/xuc15.html
+- Wei, J., Gao, Y., Zhang, Q., Chen, S., Tang, Z., Cheng, Y., Zhou, S., Jiang, Z., Song, Y., Zhang, H., Zhao, L., Yang, B., Wang, G., Cao, S., & Luo, F. (2026). HySparse2: Hybrid sparse attention with two-level KV sharing. *arXiv*. https://arxiv.org/abs/2609.26368

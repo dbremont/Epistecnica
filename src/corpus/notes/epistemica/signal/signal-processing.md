@@ -53,6 +53,8 @@ System  Properties:
 - **Causality**: Determines if a system’s output depends only on past and current inputs (not future inputs).
 - **Stability**: Whether a bounded input results in a bounded output.
 
+Linearity and time-invariance together imply that an LTI system acts as **convolution** with a fixed kernel (its impulse response). In the Fourier basis, every translation-invariant operator is diagonal, so that convolution becomes pointwise multiplication and a filter is described by its frequency response. See the [Fourier Transform](/view.html?p=notes/epistemica/signal/fourier-transform.md) derivation from cyclic shifts, circulant matrices and translation invariance.
+
 ## Signal
 
 List of examples:
@@ -143,6 +145,8 @@ Signal Processing: Conceptual Model
 ## The ideas this scope now carries
 
 > The mathematical ideas signal processing is built from live in this directory, not scattered between `mathematical/mapping/` and `singular/`: the transforms, the basis that localises, the operation that filters, and the two practical filters.
+
+**Why Fourier is ubiquitous here.** A linear, time-invariant system is a convolution, and the Fourier basis is the eigenbasis of translation: in it, every convolution becomes multiplication by the system's frequency response. This is not an accidental property of sines and cosines — it is the simultaneous diagonalization of all shift-invariant linear operators, derived in [Fourier Transform](/view.html?p=notes/epistemica/signal/fourier-transform.md).
 
 | Note | What it is in signal processing |
 | --- | --- |

@@ -203,6 +203,7 @@ tags: [note, bibliography, science, publishing, history-of-science]
 | Econometrica | 1933 | Econometric Society | Econometrics founded as a journal; where the formal apparatus was standardised |
 | The Review of Economic Studies | 1933 | Oxford | The young economists' journal, and the theory paper as its unit |
 | [Review of International Political Economy](https://www.tandfonline.com/journals/rrip20) | 1994 | Routledge (Taylor & Francis) | The international political economy journal: trade, finance, global value chains and the politics of economic governance |
+| [Business History Review](https://www.cambridge.org/core/journals/business-history-review) | 1926 | Harvard Business School · Cambridge University Press | The business-history flagship: firm, industry and entrepreneurial history from primary corporate records — Chandler's venue; founded as the *Bulletin of the Business Historical Society*, renamed in 1954 |
 
 ## Logia Electronica
 

@@ -691,6 +691,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/finance/",
+   "to": "social/coordinator/market/instance/finantial/",
+   "label": "Financial Market",
+   "kind": "related"
+  },
+  {
    "from": "technica/production/industry/finance/",
    "to": "technica/finance/",
    "label": "Finance Technique",

@@ -61,6 +61,7 @@ tags: [course, economics, game-theory]
 
 ## References
 
+- [Coursera — Game Theory Specialization (Stanford / UBC)](https://www.coursera.org/specializations/game-theory)
 - [MIT OpenCourseWare — 14.12 Economic Applications of Game Theory, Fall 2025](https://ocw.mit.edu/courses/14-12-economic-applications-of-game-theory-fall-2025/)
 - [Syllabus](https://ocw.mit.edu/courses/14-12-economic-applications-of-game-theory-fall-2025/pages/syllabus/) · [Calendar](https://ocw.mit.edu/courses/14-12-economic-applications-of-game-theory-fall-2025/pages/calendar/)
 - [Lecture notes](https://ocw.mit.edu/courses/14-12-economic-applications-of-game-theory-fall-2025/lists/lecture-notes/) · [Problem sets](https://ocw.mit.edu/courses/14-12-economic-applications-of-game-theory-fall-2025/lists/problem-sets/)

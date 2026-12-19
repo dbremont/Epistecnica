@@ -37,6 +37,16 @@ qa:
 | [Incentive Structure](/view.html?p=notes/epistemica/mechanism/incentive-structure.md) | An incentive structure is what a rule installs; mechanism design asks which rule to install and on what information and constraints. |
 | [Government–Private Sector Interaction](/view.html?p=notes/social/collective/governance/domain/government-private-sector-interaction.md) | The organisational relation through which state and firms engage; mechanism design supplies the contract and rule logic the relation carries. |
 
+## Incentive compatibility and direct mechanisms
+
+Myerson's (1979) revelation principle gives the analytical starting point: an application, bidding, auditing or reporting procedure can be represented as a **direct mechanism** in which agents report their private type or conditions, and the design question is whether truthful reporting and participation are optimal for them. If an indirect procedure can achieve an outcome in equilibrium, an incentive-compatible direct mechanism can achieve the same outcome. This does not make the direct form administratively natural; it is a way to test whether the rule's information requirements are compatible with the behaviour the rule relies on.
+
+In governance the qualification matters. The authority may have **multiple principals**, weak commitment, limited verification capacity and legal or privacy constraints, so the incentive-compatibility conditions must be checked against what the state can actually observe and enforce. A reporting requirement is not incentive-compatible merely because it is mandatory; the agent must prefer truthful reporting, honest effort and participation to the alternatives the rule leaves open.
+
+## Screening and adverse selection
+
+Screening responds to **adverse selection**: the informed agent knows its risk, cost or need, while the principal sees only the distribution of types. A menu of options can separate types through self-selection — a co-payment, coverage limit, audit probability or risk classification makes different types choose differently. Rothschild and Stiglitz (1976) show the mechanism in insurance: informed risk types select from a menu of contracts, a pooled contract is vulnerable to cream-skimming, and the resulting separating contracts may leave low-risk agents partly insured or produce no competitive equilibrium at all. In governance the same logic appears in guarantees, export credit insurance, matching grants and any programme whose applicants know more about their own likelihood of success than the agency does. See [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case) for the insurance case and [Insurance and Risk](/view.html?p=notes/social/collective/governance/domain/finance/insurance-and-risk.md) for the instrument shelf.
+
 ## Mechanism families
 
 | Family | Design logic | Governance examples |
@@ -98,6 +108,7 @@ The pathological form is [Cost-Plus Reimbursement](/corpus/notes/social/represen
 
 - Hurwicz, L. (1973). The design of mechanisms for resource allocation. *The American Economic Review, 63*(2), 1–30.
 - Myerson, R. B. (1979). Incentive compatibility and the bargaining problem. *Econometrica, 47*(1), 61–73.
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. *Quarterly Journal of Economics, 90*(4), 629–649.
 - Myerson, R. B. (1981). Optimal auction design. *Mathematics of Operations Research, 6*(1), 58–73.
 - Maskin, E. (1999). Nash equilibrium and welfare optimality. *The Review of Economic Studies, 66*(1), 23–38.
 - Myerson, R. B. (1991). *Game theory: Analysis of conflict*. Harvard University Press.

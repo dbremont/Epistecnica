@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benchmark Catalog</title>
+    <link rel="icon" href="/img/favicon.ico">
+    <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+    <link rel="stylesheet" href="/shared/usearch.css">
+    <link rel="stylesheet" href="/shared/chrome.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+            --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+            --accent-gold: #C5A467; --accent-gold-dim: rgba(197, 164, 103, 0.15);
+            --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91, 240, 231, 0.1);
+            --accent-violet: #B48EF0; --accent-violet-dim: rgba(180, 142, 240, 0.12);
+            --border-subtle: rgba(255, 255, 255, 0.07);
+            --card-bg: rgba(11, 13, 20, 0.72);
+            --nav-bg: rgba(4, 5, 10, 0.82);
+            --font-display: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+        html[data-theme="light"] {
+            --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+            --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+            --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154, 123, 63, 0.12);
+            --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14, 124, 114, 0.08);
+            --accent-violet: #6B4FA8; --accent-violet-dim: rgba(107, 79, 168, 0.1);
+            --border-subtle: rgba(20, 22, 30, 0.10);
+            --card-bg: rgba(255, 255, 255, 0.72);
+            --nav-bg: rgba(247, 245, 240, 0.85);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; background: var(--bg-void); }
+        body {
+            background: var(--bg-void); color: var(--text-primary);
+            font-family: var(--font-body); min-height: 100vh;
+            transition: opacity 180ms ease;
+        }
+        html.theme-fading body { opacity: 0; }
+        a { color: inherit; text-decoration: none; }
+        a:focus-visible, button:focus-visible, input:focus-visible {
+            outline: 1px solid var(--accent-cyan); outline-offset: 3px;
+        }
+        .wrap { max-width: 1280px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+        .crumbs {
+            font-family: var(--font-mono); font-size: .62rem; letter-spacing: .08em;
+            text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem;
+        }
+        .crumbs .sep { margin: 0 .45rem; opacity: .5; }
+        .crumbs .here { color: var(--accent-gold); }
+        h1 {
+            font-family: var(--font-display); font-weight: 300;
+            font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: .01em;
+        }
+        .lead {
+            max-width: 84ch; color: var(--text-secondary); font-size: .98rem;
+            line-height: 1.7; margin-top: 1rem;
+        }
+        .lead a { color: var(--accent-cyan); }
+        .lead a:hover { text-decoration: underline; }
+
+        .toolbar {
+            display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+            margin: 1.7rem 0 .65rem;
+        }
+        .toolbar + .toolbar { margin-top: 0; }
+        .chip-row { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+        .chip {
+            font-family: var(--font-mono); font-size: .62rem; letter-spacing: .06em;
+            text-transform: uppercase; padding: .4rem .7rem;
+            border: 1px solid var(--border-subtle); border-radius: 999px;
+            color: var(--text-secondary); background: transparent; cursor: pointer;
+        }
+        .chip:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+        .chip[aria-pressed="true"] {
+            border-color: var(--accent-gold); color: var(--accent-gold);
+            background: var(--accent-gold-dim);
+        }
+        .chip .n { color: var(--text-muted); margin-left: .35rem; }
+        .search {
+            flex: 1 1 280px; min-width: 220px; background: var(--bg-card);
+            border: 1px solid var(--border-subtle); border-radius: 8px;
+            color: var(--text-primary); font-family: var(--font-body);
+            font-size: .88rem; padding: .62rem .8rem;
+        }
+        .search::placeholder { color: var(--text-muted); }
+        .search:focus { border-color: var(--accent-cyan); outline: none; }
+        .tag {
+            font-family: var(--font-mono); font-size: .58rem; letter-spacing: .08em;
+            text-transform: uppercase; color: var(--text-muted);
+            border: 1px solid var(--border-subtle); border-radius: 999px;
+            padding: .35rem .65rem; white-space: nowrap;
+        }
+        .result-line {
+            display: flex; justify-content: space-between; align-items: baseline;
+            font-family: var(--font-mono); font-size: .58rem; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--text-muted);
+            margin: .9rem 0 1.1rem;
+        }
+        .result-line strong { color: var(--text-primary); font-weight: 500; }
+
+        .cards {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            position: relative; background: var(--card-bg);
+            border: 1px solid var(--border-subtle); border-radius: 12px;
+            padding: 1.15rem 1.2rem 1.05rem; scroll-margin-top: 100px;
+        }
+        .card::before {
+            content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+            width: 2px; border-radius: 12px 0 0 12px; background: var(--border-subtle);
+        }
+        .card[data-category="agentic-research"]::before { background: var(--accent-gold); }
+        .card[data-category="language"]::before { background: var(--accent-cyan); }
+        .card[data-category="vision"]::before { background: var(--accent-violet); }
+        .card[data-category="speech"]::before { background: var(--text-muted); }
+        .card.flash {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 0 2px var(--accent-cyan-dim);
+        }
+        .card-top { display: flex; justify-content: space-between; gap: .8rem; align-items: flex-start; }
+        .card-top h2 {
+            font-family: var(--font-display); font-weight: 400;
+            font-size: 1.65rem; line-height: 1.12;
+        }
+        .aliases {
+            display: block; margin-top: .25rem; font-family: var(--font-mono);
+            font-size: .56rem; letter-spacing: .04em; color: var(--text-muted);
+        }
+        .badges { display: flex; flex-wrap: wrap; gap: .3rem; justify-content: flex-end; }
+        .badge {
+            display: inline-block; padding: .2rem .5rem;
+            border: 1px solid var(--border-subtle); border-radius: 999px;
+            font-family: var(--font-mono); font-size: .52rem;
+            letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted);
+            white-space: nowrap;
+        }
+        .badge.cat { color: var(--accent-cyan); border-color: var(--accent-cyan-dim); }
+        .badge.status[data-status="emerging"] { color: var(--accent-gold); border-color: var(--accent-gold-dim); }
+        .badge.status[data-status="active"] { color: var(--accent-cyan); border-color: var(--accent-cyan-dim); }
+        .badge.status[data-status="established"] { color: var(--text-secondary); }
+        .badge.status[data-status="saturated"] { color: var(--text-muted); }
+        .fields { margin: 1rem 0 .75rem; display: grid; gap: .45rem; }
+        .field { display: grid; grid-template-columns: 4.5rem 1fr; gap: .65rem; align-items: baseline; }
+        .k {
+            font-family: var(--font-mono); font-size: .54rem; letter-spacing: .12em;
+            text-transform: uppercase; color: var(--text-muted);
+        }
+        .v { color: var(--text-secondary); font-size: .83rem; line-height: 1.5; }
+        .desc { color: var(--text-secondary); font-size: .88rem; line-height: 1.65; }
+        .caveat {
+            margin-top: .85rem; padding: .65rem .75rem;
+            border-left: 2px solid var(--accent-gold-dim);
+            background: color-mix(in srgb, var(--bg-surface) 65%, transparent);
+            border-radius: 0 6px 6px 0;
+            color: var(--text-secondary); font-size: .8rem; line-height: 1.55;
+        }
+        .caveat .k { margin-right: .4rem; color: var(--accent-gold); }
+        .links {
+            margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .35rem .7rem;
+            align-items: baseline; font-size: .76rem; line-height: 1.5;
+        }
+        .links .k { flex: 0 0 auto; }
+        .links a { color: var(--accent-cyan); }
+        .links a:hover { text-decoration: underline; }
+        .metric {
+            display: inline-block; margin: 0 .3rem .2rem 0;
+            border-bottom: 1px dotted var(--border-subtle);
+        }
+        .empty {
+            grid-column: 1 / -1; padding: 2rem; text-align: center;
+            color: var(--text-muted); border: 1px dashed var(--border-subtle);
+            border-radius: 10px; font-size: .9rem;
+        }
+        .error {
+            margin-top: 1rem; padding: .8rem 1rem; border-radius: 8px;
+            border: 1px solid var(--accent-gold); color: var(--accent-gold);
+            font-size: .85rem;
+        }
+        .foot {
+            margin-top: 2.5rem; color: var(--text-muted);
+            font-family: var(--font-mono); font-size: .6rem; line-height: 1.7;
+            letter-spacing: .02em;
+        }
+        .foot code { color: var(--text-secondary); }
+
+        @media (max-width: 760px) {
+            .wrap { padding: 1.8rem 1.2rem 2.6rem; }
+            .cards { grid-template-columns: 1fr; }
+            .field { grid-template-columns: 1fr; gap: .1rem; }
+            .card-top { flex-direction: column; }
+            .badges { justify-content: flex-start; }
+        }
+    </style>
+</head>
+<body>
+<nav class="nav">
+    <div class="nav-inner">
+        <a class="nav-brand" href="../../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+        <div class="nav-right">
+            <div class="usearch-wrap">
+                <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="usearch" placeholder="search the corpus…  ( / · Esc )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+                <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+                <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+            </div>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+        </div>
+    </div>
+</nav>
+
+<main class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/explorer.html">corpus</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes">notes</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes/technica">technica</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes/technica/cybernetic">cybernetic</a><span class="sep">/</span>
+        <a href="/explorer.html?view=browse&amp;dir=notes/technica/cybernetic/evaluation">evaluation</a><span class="sep">/</span>
+        <span class="here">Benchmark Catalog</span>
+    </nav>
+
+    <h1>Benchmark Catalog</h1>
+    <p class="lead" id="lead">Loading the benchmark catalogue…</p>
+
+    <div class="toolbar" id="catChips" role="group" aria-label="Filter by category"></div>
+    <div class="toolbar" id="statusChips" role="group" aria-label="Filter by status"></div>
+    <div class="toolbar">
+        <input class="search" id="benchSearch" type="search" placeholder="filter benchmarks by name, task, metric or caveat…" aria-label="Filter benchmarks">
+        <button type="button" class="chip" id="resetBtn">Reset</button>
+        <span class="tag" id="count" aria-live="polite"></span>
+    </div>
+    <div class="result-line"><span>Matching <strong id="matchCount">—</strong> of <strong id="totalCount">—</strong></span><span>source: <strong>benchmarks.json</strong></span></div>
+
+    <div class="cards" id="cards"></div>
+    <div class="error" id="error" hidden></div>
+
+    <p class="foot">
+        Data: <code>benchmarks.json</code> · version <span id="footVersion"></span> · <span id="footCount"></span> benchmarks.<br>
+        Benchmark scores are evidence about performance on the named benchmark, not by themselves proof of general capability.
+        Caveats and status labels describe the measurement instrument and its maturity, not a ranking of systems.
+    </p>
+</main>
+
+<script src="/shared/usearch.js" data-root="../../../../../"></script>
+<script src="/shared/chrome.js"></script>
+<script>
+(function () {
+    "use strict";
+
+    function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+    }
+    var $ = function (id) { return document.getElementById(id); };
+    var state = { data: null, q: "", category: "all", status: "all", focusId: null };
+    var categoryById = {};
+    var statusById = {};
+
+    function noteHref(path) {
+        var clean = String(path).replace(/^notes\//, "");
+        return "/view.html?p=notes/" + clean.split("/").map(encodeURIComponent).join("/");
+    }
+
+    function matches(b) {
+        if (state.category !== "all" && b.category !== state.category) return false;
+        if (state.status !== "all" && b.status !== state.status) return false;
+        if (!state.q) return true;
+        var cat = categoryById[b.category];
+        var st = statusById[b.status];
+        var hay = [
+            b.name, (b.aliases || []).join(" "), b.task, b.description, b.caveats,
+            (b.metrics || []).join(" "), b.year,
+            cat ? cat.label : b.category, st ? st.label : b.status
+        ].join(" ").toLowerCase();
+        return hay.indexOf(state.q) !== -1;
+    }
+
+    function countBy(key) {
+        var out = {};
+        state.data.benchmarks.forEach(function (b) {
+            out[b[key]] = (out[b[key]] || 0) + 1;
+        });
+        return out;
+    }
+
+    function renderFilterRow(el, items, key, current, counts) {
+        var html = '<button type="button" class="chip" data-key="' + esc(key) + '" data-value="all" aria-pressed="' + (current === "all") + '">all<span class="n">' + state.data.benchmarks.length + '</span></button>';
+        items.forEach(function (item) {
+            html += '<button type="button" class="chip" data-key="' + esc(key) + '" data-value="' + esc(item.id) + '" aria-pressed="' + (current === item.id) + '" title="' + esc(item.desc || "") + '">' + esc(item.label) + '<span class="n">' + (counts[item.id] || 0) + '</span></button>';
+        });
+        el.innerHTML = html;
+    }
+
+    function renderCards() {
+        var visible = state.data.benchmarks.filter(matches);
+        $("matchCount").textContent = visible.length;
+        $("totalCount").textContent = state.data.benchmarks.length;
+        $("count").textContent = visible.length + " shown";
+        if (!visible.length) {
+            $("cards").innerHTML = '<div class="empty">No benchmarks match these filters. <button type="button" class="chip" id="inlineReset">Reset filters</button></div>';
+            var ir = $("inlineReset");
+            if (ir) ir.addEventListener("click", reset);
+            return;
+        }
+        $("cards").innerHTML = visible.map(function (b) {
+            var cat = categoryById[b.category];
+            var st = statusById[b.status];
+            var aliases = (b.aliases || []).length ? '<span class="aliases">' + esc(b.aliases.join(" · ")) + '</span>' : "";
+            var metrics = (b.metrics || []).map(function (m) { return '<span class="metric">' + esc(m) + '</span>'; }).join("");
+            var sources = (b.sources || []).map(function (s) {
+                return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a>';
+            }).join(" ");
+            var notes = (b.notes || []).map(function (p) {
+                return '<a href="' + esc(noteHref(p)) + '">' + esc(p.split("/").pop().replace(/\.md$/, "")) + '</a>';
+            }).join(" ");
+            return '<article class="card" id="benchmark-' + esc(b.id) + '" data-category="' + esc(b.category) + '">' +
+                '<div class="card-top"><div><h2>' + esc(b.name) + '</h2>' + aliases + '</div>' +
+                '<div class="badges"><span class="badge cat">' + esc(cat ? cat.label : b.category) + '</span>' +
+                '<span class="badge status" data-status="' + esc(b.status) + '">' + esc(st ? st.label : b.status) + '</span>' +
+                '<span class="badge">' + esc(b.year) + '</span></div></div>' +
+                '<div class="fields">' +
+                '<div class="field"><span class="k">Task</span><span class="v">' + esc(b.task) + '</span></div>' +
+                '<div class="field"><span class="k">Metrics</span><span class="v">' + metrics + '</span></div>' +
+                '</div>' +
+                '<p class="desc">' + esc(b.description) + '</p>' +
+                '<p class="caveat"><span class="k">Caveats</span>' + esc(b.caveats) + '</p>' +
+                '<div class="links"><span class="k">Sources</span>' + sources + '</div>' +
+                (notes ? '<div class="links"><span class="k">Notes</span>' + notes + '</div>' : '') +
+                '</article>';
+        }).join("");
+    }
+
+    function reset() {
+        state.q = ""; state.category = "all"; state.status = "all";
+        $("benchSearch").value = "";
+        renderFilterRow($("catChips"), state.data.categories, "category", state.category, countBy("category"));
+        renderFilterRow($("statusChips"), state.data.statuses, "status", state.status, countBy("status"));
+        renderCards();
+    }
+
+    function focusById(id, flash) {
+        var card = $("benchmark-" + id);
+        if (!card) return;
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (flash) {
+            card.classList.add("flash");
+            window.setTimeout(function () { card.classList.remove("flash"); }, 1800);
+        }
+    }
+
+    $("benchSearch").addEventListener("input", function () {
+        state.q = $("benchSearch").value.trim().toLowerCase();
+        renderCards();
+    });
+    $("resetBtn").addEventListener("click", reset);
+    document.addEventListener("click", function (e) {
+        var b = e.target.closest(".chip[data-key]");
+        if (!b) return;
+        var key = b.getAttribute("data-key");
+        var val = b.getAttribute("data-value");
+        if (key === "category") {
+            state.category = val;
+            renderFilterRow($("catChips"), state.data.categories, "category", state.category, countBy("category"));
+        } else if (key === "status") {
+            state.status = val;
+            renderFilterRow($("statusChips"), state.data.statuses, "status", state.status, countBy("status"));
+        }
+        renderCards();
+    });
+
+    fetch("benchmarks.json").then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+    }).then(function (json) {
+        state.data = json;
+        (json.categories || []).forEach(function (c) { categoryById[c.id] = c; });
+        (json.statuses || []).forEach(function (s) { statusById[s.id] = s; });
+        $("lead").innerHTML = esc(json.intro) + ' See the <a href="' + noteHref(json.source) + '">' + esc(json.sourceLabel || "Benchmark") + ' note</a> for the definition, components and validity threats.';
+        $("footVersion").textContent = json.version || "";
+        $("footCount").textContent = json.benchmarks.length;
+        var params = new URLSearchParams(location.search);
+        if (params.get("q")) { state.q = params.get("q").trim().toLowerCase(); $("benchSearch").value = params.get("q"); }
+        if (params.get("category") && categoryById[params.get("category")]) state.category = params.get("category");
+        if (params.get("status") && statusById[params.get("status")]) state.status = params.get("status");
+        if (params.get("id")) {
+            state.focusId = params.get("id");
+            state.q = ""; state.category = "all"; state.status = "all";
+            $("benchSearch").value = "";
+        }
+        renderFilterRow($("catChips"), json.categories, "category", state.category, countBy("category"));
+        renderFilterRow($("statusChips"), json.statuses, "status", state.status, countBy("status"));
+        renderCards();
+        if (state.focusId) focusById(state.focusId, true);
+    }).catch(function (err) {
+        $("error").hidden = false;
+        $("error").textContent = "Could not load benchmarks.json: " + err.message;
+        $("count").textContent = "";
+        $("matchCount").textContent = "—";
+        $("totalCount").textContent = "—";
+    });
+})();
+</script>
+</body>
+</html>

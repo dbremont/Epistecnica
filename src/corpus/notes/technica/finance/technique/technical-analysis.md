@@ -74,6 +74,7 @@ tags: [note, finance, technique, trading]
 - **Subjective interpretation** (different traders may see different patterns).  
 - **Past performance ≠ future results** (unexpected news can disrupt trends).  
 - **Lagging indicators** (some tools react late to price changes).  
+- **In-sample rules fail out of sample** — the classic [Brock, Lakonishok & LeBaron (1992)](/view.html?p=documents/papers/brock-1992-simple-technical-trading-rules-stochastic-properties-stock-returns.md) result was re-tested by [Fang, Jacobsen & Qin (2014)](/view.html?p=documents/papers/fang-2014-predictability-simple-technical-trading-rules-out-of-sample-test.md) on fresh DJIA data and showed no predictability, pointing to data-mining and hindsight bias.  
 
 ## See Also
 
@@ -81,6 +82,8 @@ tags: [note, finance, technique, trading]
 
 ## References
 
+- [Brock, Lakonishok & LeBaron (1992), Simple Technical Trading Rules and the Stochastic Properties of Stock Returns](/view.html?p=documents/papers/brock-1992-simple-technical-trading-rules-stochastic-properties-stock-returns.md) — the in-sample study that reported rule predictability.
+- [Fang, Jacobsen & Qin (2014), Predictability of the simple technical trading rules: An out-of-sample test](/view.html?p=documents/papers/fang-2014-predictability-simple-technical-trading-rules-out-of-sample-test.md) — the out-of-sample re-test that finds no predictability.
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique serves.
 - [Technical Analysis (TA)](https://en.wikipedia.org/wiki/Technical_analysis)

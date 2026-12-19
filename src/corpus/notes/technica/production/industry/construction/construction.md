@@ -529,4 +529,5 @@ Some clients bring legal risk, payment delays, or unrealistic expectations. Have
 ## References
 
 - [Construction](https://en.wikipedia.org/wiki/Construction)
+- Nilsson, J.-E. (2012). *Procurement and Contract Design in the Construction Industry*. International Transport Forum Discussion Paper, No. 2012-11. OECD Publishing.
 - [Empresa de Construcción Factura 5.5M€/Año Pero Tiene Un Problema | Un Café Incapto con Jose #80](https://www.youtube.com/watch?v=Ud4Mf8bQP7I)

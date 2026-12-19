@@ -6,6 +6,12 @@ tags: [note, social]
 
 > Instruments that pool or transfer the risks — political, catastrophic, credit and performance — that otherwise deter productive investment.
 
+## Adverse selection and missing insurance markets
+
+A private insurance market prices a pool of risks, but the buyer usually knows its own risk type better than the insurer. Rothschild and Stiglitz (1976) show that a single pooled premium cross-subsidises high-risk from low-risk buyers; low-risk buyers may exit or select contracts with less coverage, and competitive cream-skimming can make a pooled contract unstable or leave the market without an equilibrium. The result explains why some risks are not privately insurable at a single price even when many buyers face them.
+
+Public instruments on this shelf respond to that missing-market problem together with others: credit and political risk are hard to price and correlated across buyers, catastrophe risk can exceed private capital, and long-horizon guarantees face commitment and sovereign-risk problems. Adverse selection is therefore one rationale among several, not a blanket justification for public insurance; a public guarantee or pool can also weaken incentives to control risk. See [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case) for the mechanism and [Insurance](/view.html?p=notes/technica/finance/risk/insurance.md) for the industry reading.
+
 ## Export Credit Insurance
 
 > Protects exporters and their financiers against non-payment by foreign buyers.
@@ -96,5 +102,6 @@ tags: [note, social]
 
 ## References
 
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. *Quarterly Journal of Economics, 90*(4), 629–649.
 - [Collective Action Atlas — instruments](/corpus/notes/social/representation/collective-action-instruments.html)
 - [Instrument shelf master](/view.html?p=notes/social/collective/governance/instrument.md)

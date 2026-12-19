@@ -12,7 +12,7 @@ tags: [note, finance, technique, catalog]
 
 - [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — what the field observes and how it is represented, before any model: the tape, the filings, the returns and why each representation is chosen.
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the phenomena the models are about: the market, its equity and fixed-income instances and the price, with the documented regularities a model must reproduce.
-- [Modelling](/view.html?p=notes/technica/finance/modelling.md) — quantitative finance: price and market models, the technique catalogue, fixed-income modelling, the computational financial agent.
+- [Modelling](/view.html?p=notes/technica/finance/modelling.md) — quantitative finance: price and market models, the technique catalogue and fixed-income modelling.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves: technical analysis, quantitative trading, momentum, discounting and factor models.
 - [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — options, futures, forwards and swaps: pricing, hedging, structuring and clearing.
 - [Digital Finance](/view.html?p=notes/technica/finance/digital/readme.md) — blockchain, cryptocurrencies, payments and tokenised assets.
@@ -22,6 +22,7 @@ tags: [note, finance, technique, catalog]
 - [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) — enterprise and asset valuation.
 - [Risk](/view.html?p=notes/technica/finance/risk/readme.md) — financial risk and insurance.
 - [Trader–Investor Behavioral Pathology Catalog](/view.html?p=notes/technica/finance/trader-investor-behavioral-pathology.md) — the recurring judgment and conduct failures across trading, investment and risk.
+- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/computational-financial-agent.md) — the computational-agent reading of the trading system.
 
 ## Activities
 

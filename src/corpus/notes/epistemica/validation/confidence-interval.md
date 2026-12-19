@@ -148,6 +148,10 @@ Then the **procedure** can be expressed as:
 | Transformation-Based Methods | Methods
 Parameter can be transformed to an approximately normal or unconstrained scale | Useful for positive-only parameters (e.g., variance, rates); compute CI in transformed space and back-transform to original scale |
 
+#### Prediction-Powered Confidence Intervals
+
+> **Prediction-powered confidence intervals** combine a small labeled or experimental sample with machine-learning predictions on a larger unlabeled sample. The labeled sample estimates the prediction bias, and the corrected estimator yields provably valid confidence intervals without making assumptions about the machine-learning algorithm; more accurate predictions produce narrower intervals (Angelopoulos et al., 2023). See [Prediction-Powered Inference](/view.html?p=notes/epistemica/inference/prediction-powered-inference.md).
+
 ### **Assumption**
 
 > Which are the assumptions made by the CI Procedure?
@@ -254,6 +258,7 @@ Parameter can be transformed to an approximately normal or unconstrained scale |
 | **Bootstrap Interval** (Resampling Interval) | Intervals obtained by resampling the observed data and estimating the parameter repeatedly to construct an empirical distribution. | Alternative (Related) |
 | **Prediction Interval** (Predictive Interval) | An interval predicting where a new observation will fall, accounting for both parameter uncertainty and data variability. | Related |
 | **Tolerance Interval** (Tolerance Interval) | An interval that, with a given confidence, contains a specified proportion of the population. | Related |
+| **Prediction-Powered Interval** (Prediction-Powered Confidence Interval) | A confidence interval for a population quantity that corrects machine-learning predictions using a small labeled sample and remains valid without assumptions on the predictor. | Related |
 
 ## ❓ QA
 
@@ -332,3 +337,4 @@ Case:
 - https://en.wikipedia.org/wiki/Confidence_interval
 - [**Chi-Squared Distribution**](../inference/distribution/chi-squared-distribution.md)
 - [***t-*distribution**](../inference/distribution/t-distribution.md)
+- Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., & Zrnic, T. (2023). Prediction-powered inference. *arXiv*. https://arxiv.org/abs/2301.09633

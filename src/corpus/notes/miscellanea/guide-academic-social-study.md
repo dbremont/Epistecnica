@@ -28,3 +28,13 @@ Where They Still Differ (Epistemic Style)
 | **Epistemic Attitude** | Thick description, interpretive, idiographic. | Analytical modeling, theory-driven, sometimes nomothetic. |
 | **Temporal Focus**     | Long-term, historical, or evolutionary.       | Contemporary dynamics and processes.                      |
 | **Language**           | Symbolic, semiotic, phenomenological.         | Structural, systemic, or causal.                          |
+
+## Description
+
+> **Description** is an analytic task, not merely the absence of explanation. [Gerring (2012)](/view.html?p=documents/papers/gerring-2012-mere-description.md) defines descriptive arguments as those answering what, when, where, who and how questions about a phenomenon, and argues that description has its own taxonomy of forms and its own difficulties of **descriptive inference**. Ethnographic *thick description* is one such form — an interpretive account accountable to a field, not a substitute for analysis.
+
+## References
+
+- [Gerring, J. (2012). Mere Description. *British Journal of Political Science*, 42(4), 721–746.](/view.html?p=documents/papers/gerring-2012-mere-description.md)
+- [Ethnography](/view.html?p=notes/miscellanea/discipline/social/ethnography.md) — the discipline note on ethnographic description.
+- [Explanation](/view.html?p=notes/epistemica/meta/theory/explanation.md) — the epistemic note on explanation and its relation to description.

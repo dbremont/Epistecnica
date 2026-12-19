@@ -38,6 +38,8 @@ tags: [note]
 | **Machine Learning / AI** | QSAR/QSPR Models | Maps molecular structure to activity/property. |
 |  | GNNs / Transformers | Learn directly from graphs or SMILES for prediction or generation. |
 |  | Generative Models | E.g., VAEs, GANs for de novo molecular design. |
+|  | Biomolecular Co-folding | Jointly predicts the 3D atomic structure of protein–ligand, protein–protein, and protein–nucleic-acid complexes from sequence and molecular inputs. |
+|  | Kinase–Substrate Interaction Prediction | Ranks which kinase phosphorylates a substrate site using 3D structural representations; AlphaFold Kinome (AFK) adapts AlphaFold 3 with fixed weights and LoRA adapters to return calibrated kinase–substrate probabilities and site trust tiers. |
 | **Multi-Scale Modeling** | QM/MM Hybrid Methods | Combine quantum and classical regions in one system. |
 |  | Coarse-Grained Simulations | Reduce degrees of freedom for large biomolecules. |
 | **Visualization & Tools** | PyMOL, ChimeraX | 3D molecular visualization. |
@@ -57,6 +59,8 @@ tags: [note]
 | **Thermodynamic Modeling** | Statistical thermodynamics, equations of state, phase equilibria | Prediction of macroscopic properties like phase behavior, solubility, and free energies. | Materials design, solution chemistry, process modeling |
 | **Coarse-Grained Modeling** | Grouping atoms into beads, reduced degrees of freedom | Simplified molecular models for large systems allowing longer time and length scale simulations. | Polymers, biomolecular complexes, soft matter physics |
 | **Machine Learning in Chemistry** | Neural networks, random forests, support vector machines, graph neural networks | Predictive modeling, property prediction, and generative design from chemical data using data-driven AI methods. | QSAR, property prediction, de novo molecule generation |
+| **Biomolecular Co-folding** | Flow matching, general-purpose transformer blocks, protein language models | Jointly predicts 3D structures of interacting proteins, ligands, and nucleic acids; SimpleFold2 uses general-purpose transformer blocks and pLM embeddings without triangle updates, templates, recycling, or equivariant modules. | Protein–ligand and biomolecular complex structure prediction |
+| **Kinase–Substrate Interaction Prediction** | AlphaFold 3–derived structural representations, LoRA adaptation, calibrated probability ensembles | AlphaFold Kinome (AFK) ranks kinase–substrate interactions across whole kinomes, scoring active-site complementarity and distal docking determinants and reporting ETD@10 site trust; predictions are released in the AlphaFold Protein Structure Database. | Signalling-network mapping, phosphosite kinase assignment, experimental prioritisation |
 | **Network & Systems Chemistry** | Graph theory, network analysis, systems modeling | Modeling chemical and biochemical reaction networks, pathway analysis, and system-level interactions. | Systems biology, catalysis design, reaction network analysis |
 | **Molecular Docking** | Rigid/flexible docking algorithms, scoring functions | Predicting molecular binding modes and affinities between small molecules and biological targets. | Drug design, enzyme inhibitor development= |
 
@@ -82,4 +86,6 @@ tags: [note]
 
 - https://en.wikipedia.org/wiki/Cheminformatics
 - https://en.wikipedia.org/wiki/Computational_chemistry
+- Wang, Y., Dilip, R., Susskind, J. M., & Bautista, M. A. (2026). SimpleFold2: Efficient biomolecular co-folding with transformers. *arXiv*. https://arxiv.org/abs/2612.08478
+- Basu, S., Zielinski, M., Assael, Y., Curran, J., Mottram, A., Latysheva, N., Abramson, J., Taylor, C., Cowie, A., Žemgulytė, A., Willmore, L., Leung, N., Tsangalidou, Z., Nowozin, S., Jumper, J., Hassabis, D., Nurse, P., & Kohli, P. (2026). Structure-based prediction of kinase signalling across evolution. *bioRxiv*. https://doi.org/10.64898/2026.12.10.772706
 -

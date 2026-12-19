@@ -37,7 +37,7 @@ tags: [note, discipline]
 
 - **Regulation & Antitrust Policy**:  Government interventions designed to maintain competition and prevent abuse of market power.
 
-- **Information Economics**: Effects of asymmetric information, signaling, screening, and contracts on market outcomes.
+- **Information Economics**: Effects of asymmetric information, signaling, screening, and contracts on market outcomes; adverse selection in insurance is the canonical case (Rothschild & Stiglitz, 1976). See [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case).
 
 ## Research Problems
 
@@ -104,4 +104,6 @@ tags: [note, discipline]
 
 ## References
 
+- Rothschild, M., & Stiglitz, J. (1976). Equilibrium in competitive insurance markets: An essay on the economics of imperfect information. *Quarterly Journal of Economics*, 90(4), 629–649.
+- [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md) — adverse selection and the insurance-market equilibrium problem
 - [Industrial Organization](https://en.wikipedia.org/wiki/Industrial_organization)

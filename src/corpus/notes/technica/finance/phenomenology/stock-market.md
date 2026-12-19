@@ -38,6 +38,8 @@ Organizational State ==  Market Dynamical Configuration (Market Regime):
 Event Stream
 Statistical Regularities
 
+> See the standalone note: [Market Regime](/view.html?p=notes/technica/finance/phenomenology/market-regime.md).
+
 - [ ]  Use the  the term ‘Evolution Operator’ - to reference - the elements that generates the dynamics - or change.
     - [ ]  By Evolution We Mean `Change` .
     - [ ]  Piece of Reality N → Evolution Operator → Piece of Reality N+1.
@@ -577,6 +579,8 @@ Environmental Field ────┘              │
 ## QA
 
 ### Are Market Regimes - like new `Levels of Organization (Reality)`?
+
+> See [Market Regime](/view.html?p=notes/technica/finance/phenomenology/market-regime.md) for the standalone treatment of the regime as a market state / dynamical configuration.
 
 ### Is the concept of process in the market even valid?
 

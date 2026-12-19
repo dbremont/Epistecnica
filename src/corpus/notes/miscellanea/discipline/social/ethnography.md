@@ -28,6 +28,8 @@ Participant observation, long-term fieldwork, interviews, conversations, documen
 
 Ethnography is often called a discipline, but it is better read as a **method and a genre** that several disciplines use. Anthropology made it canonical; sociology, education, nursing, management, science and technology studies, and human-computer interaction all practise it. The label names the way the inquiry is carried out, not a fixed object domain.
 
+Description is part of that genre, but it is not mere reporting. [Gerring's *Mere Description* (2012)](/view.html?p=documents/papers/gerring-2012-mere-description.md) treats description as an analytic task with its own forms and standards of **descriptive inference**, distinct from explanation. Ethnographic "thick description" is one form of that task; it is accountable to a field and a scholarly community, not a substitute for analysis.
+
 ## Boundaries
 
 - **Against ethnology** — ethnology compares cultures; ethnography studies a setting closely, and may supply the material for comparison.
@@ -47,3 +49,4 @@ Ethnography is often called a discipline, but it is better read as a **method an
 - Geertz, C. (1973). *The Interpretation of Cultures*.
 - Clifford, J., & Marcus, G. E. (Eds.). (1986). *Writing Culture: The Poetics and Politics of Ethnography*.
 - Hammersley, M., & Atkinson, P. (2019). *Ethnography: Principles in Practice* (4th ed.).
+- [Gerring, J. (2012). *Mere Description*. British Journal of Political Science, 42(4), 721–746.](/view.html?p=documents/papers/gerring-2012-mere-description.md)

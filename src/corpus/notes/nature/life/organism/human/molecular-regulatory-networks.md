@@ -30,6 +30,8 @@ Readable secondarily as a `Mechanism`, since the network is what produces regula
 >
 > Two boundary questions are worth stating. **Where does the network stop?** In a real cell it does not: the regulatory layer runs from gene expression through protein modification to metabolite feedback, and any cut is a modelling choice rather than a fact of nature. **What is the human layer?** The molecular network is shared with every organism, but in the human body it is superimposed by hormonal and neural control that reaches into it from a higher level of organisation — the point at which the regulatory network stops being self-contained and becomes one input into a larger system.
 
+> The kinase wiring of the network is still incompletely mapped: over 95% of known phosphorylation sites have no experimentally established upstream kinase. **AlphaFold Kinome (AFK)** addresses this gap by ranking kinase–substrate interactions from 3D structural representations and releasing proteome-wide predictions across human and five model organisms (Basu et al., 2026). Those predictions nominate candidate control edges rather than confirmed in vivo links: AFK estimates intrinsic biochemical compatibility, while phosphorylation in vivo also requires shared expression, localisation and cell-cycle context. See [Signal Transduction](/view.html?p=notes/nature/signal-transduction.md).
+
 ### What is the recursive instance decomposition of this natural instance?
 
 > Boundary: the control layer of one human body's molecular organisation — the relations by which molecular quantities regulate molecular rates, and the dynamics those relations produce. The pathways being regulated, the genes encoding the components and the higher-level neural and hormonal control are associated, not parts.
@@ -73,6 +75,7 @@ Readable secondarily as a `Mechanism`, since the network is what produces regula
 - Tyson, J. J., Chen, K. C., & Novák, B. (2003). Sniffers, buzzers, toggles and blinkers: Dynamics of regulatory and signaling pathways in the cell. *Current Opinion in Cell Biology, 15*(2), 221–231. https://doi.org/10.1016/S0955-0674(03)00017-6
 - Alon, U. (2007). Network motifs: Theory and experimental approaches. *Nature Reviews Genetics, 8*(6), 450–461. https://doi.org/10.1038/nrg2102
 - Varshavsky, A. (2011). The N-end rule pathway and regulation by proteolysis. *Protein Science, 20*(8), 1298–1345. https://doi.org/10.1002/pro.666
+- Basu, S., Zielinski, M., Assael, Y., Curran, J., Mottram, A., Latysheva, N., Abramson, J., Taylor, C., Cowie, A., Žemgulytė, A., Willmore, L., Leung, N., Tsangalidou, Z., Nowozin, S., Jumper, J., Hassabis, D., Nurse, P., & Kohli, P. (2026). Structure-based prediction of kinase signalling across evolution. *bioRxiv*. https://doi.org/10.64898/2026.12.10.772706
 
 ## Related
 

@@ -115,6 +115,12 @@ Category; Task; Description
 |  | Scenario Projection | Simulation of future states under assumptions. | Enables anticipatory planning. | Sensitive to assumptions; best used comparatively. |
 |  | Policy Adjustment | Revision of budgets, limits, and rules. | Closes the control loop. | Indicator of system maturity; absence implies stagnation. |
 
+## Plaintext Accounting
+
+> **Plain-text accounting** implements the double-entry (or hybrid) ledger as ordinary text files: each transaction is a dated entry posting amounts to hierarchical accounts, the file lives under version control, and reports are computed by a query tool rather than stored in a database. The note's **Double-Entry Bookkeeping** and **Balancing Checks** rows become concrete: the text file is the source of truth, edits are diffable, and the balance invariant is checked on every report.
+
+> The main implementations are **Ledger** (the original), **hledger** (a Haskell rewrite), and **Beancount** (Python, with strict file syntax and a query language). The community hub is [Plain Text Accounting](https://plaintextaccounting.org/).
+
 ## Framework Evaluation
 
 > How to evaluate a framework for personal accounting?
@@ -135,4 +141,4 @@ Category; Task; Description
 
 ## References
 
-- …
+- [Plain Text Accounting](https://plaintextaccounting.org/) — the community hub for Ledger, hledger and Beancount: plain-text double-entry ledgers, reports and ecosystem resources

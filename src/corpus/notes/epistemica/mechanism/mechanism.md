@@ -254,6 +254,14 @@ is the designer's welfare or objective function.
 
 These are related but distinct: \(f\) specifies desired outcomes, whereas \(W\) evaluates outcomes.
 
+### Revelation Principle and Incentive Compatibility
+
+The **revelation principle** says that, for a fixed environment and equilibrium concept, any outcome that can be implemented by an indirect mechanism can also be implemented by a **direct mechanism** in which each agent's message is a report of its own type and truthful reporting is an equilibrium. Formally, if an indirect mechanism \((M,g)\) has an equilibrium strategy profile \(s^*(\theta)\), define the direct mechanism with message space \(\Theta_i\) for each agent \(i\) and outcome rule \(g_D(\theta)=g(s^*(\theta))\). Truthful reporting is then Bayesian incentive-compatible: for every agent and type, reporting the true type maximises expected utility given that the others report truthfully.
+
+The result is a **representation theorem**, not a claim that every desired social choice function is implementable. It lets the designer restrict attention to direct incentive-compatible mechanisms when checking what can be implemented, because any outcome achievable through bids, applications, contracts or other indirect messages has an equivalent direct representation. The construction depends on the equilibrium concept, the information structure and the designer's commitment to the outcome rule.
+
+Myerson (1979) introduces this general form of the revelation principle and applies it to **bargaining with incomplete information**. It turns the question of what a bargaining procedure can achieve into the question of which outcomes satisfy incentive compatibility and individual rationality — the foundation later used by Myerson and Satterthwaite (1983) to prove the impossibility of efficient, budget-balanced bilateral trade under two-sided private information.
+
 ### Environment-Intervention Property Set
 
 The mechanism must satisfy the conditions necessary to achieve its objective.

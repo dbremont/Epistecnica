@@ -59,7 +59,24 @@ $$P \;\subseteq\; NP \cap coNP \;\subseteq\; PH \;\subseteq\; PSPACE \;\subseteq
 
 Every inclusion is believed strict and none is proved. P versus NP is the bottom rung, which is why it is the one asked first: the higher separations are not known to be easier, but they are known to be implied by it in one direction — if P = NP then the whole hierarchy collapses to P, and the rest of the ladder collapses with it. Non-relativising evidence for strictness at the top (the time hierarchy theorem) exists, but that theorem says nothing about P versus NP, because the hierarchy it gives is by polynomial degree and not by class.
 
-## Why no proof exists yet
+## The algebraic analogue: VP versus VNP
+
+Valiant's algebraic complexity classes are the polynomial-family analogue of P and NP. An **arithmetic circuit** over a field $k$ in variables $x_1,\dots,x_N$ is a finite directed acyclic graph whose input nodes are labelled by variables or field constants and whose internal nodes are binary addition or multiplication gates; the **size** of the circuit is its number of nodes, and the **circuit complexity** $L(f)$ of a polynomial $f$ is the minimum size of an arithmetic circuit computing it.
+
+| Class | Definition | Example |
+| --- | --- | --- |
+| **VP** | families $\{f_n\}$ whose number of variables, degree, and circuit complexity $L(f_n)$ are all polynomial in $n$ | the $n\times n$ [determinant](/view.html?p=notes/epistemica/mathematical/structure/linear/determinant.md), degree $n$ in $n^2$ variables, computed by a polynomial-size circuit |
+| **VNP** | families of the form $f_n(\mathbf{x}) = \sum_{\mathbf{e}\in\{0,1\}^{m(n)}} g_n(\mathbf{x},\mathbf{e})$ with $\{g_n\}\in\mathrm{VP}$ and $m(n)$ polynomial | the [permanent](/view.html?p=notes/epistemica/mathematical/discrete/permutation.md), the same sum as the determinant over permutations but without the sign |
+
+Clearly $\mathrm{VP}\subseteq\mathrm{VNP}$ — take $m(n)=0$ — and the permanent is the canonical VNP example (indeed VNP-complete in characteristic not 2, where it differs from the determinant), while the determinant lies in VP. The question $\mathrm{VP}\overset{?}{=}\mathrm{VNP}$ therefore asks whether every polynomial family whose coefficients can be written as a polynomial-time sum over auxiliary Boolean variables has a polynomial-size arithmetic circuit, just as P versus NP asks whether every polynomially checkable search problem has a polynomial-time decision procedure. The two are not the same statement: one is about arithmetic circuits over a field and families of polynomials, the other about Boolean machines and decision problems, and a separation in one setting does not automatically settle the other.
+
+On 29 November 2026, Daniel Wengrub published an expository account of proofs of $\mathrm{VP}\ne\mathrm{VNP}$ that, he reports, were released by Anthropic and OpenAI the previous week. The account reduces the separation to a **Balanced Cut Circuit Bound**. For a graph $G$ and positive integer $q$, the graph state sum $f_{G,q}$ is a polynomial built from edge colourings; if $\beta(G)$ is the size of $G$'s smallest balanced cut, then for every $G$ there is a constant $K_G$ depending only on $G$ such that
+
+$$\frac{1}{2}\sqrt{\beta(G)}\log q - K_G \le \log L(f_{G,q}).$$
+
+Taking $G_n$ to be the $n\times n$ grid, whose balanced cut size grows at least as $n/3$, shows that the graph state sums have super-polynomial arithmetic circuit complexity while forming a VNP family — the claimed separation. The article proves the bound through V-tensors, cut rank, and a Euclidean spectral-point theorem; it is a recent proof announcement and exposition, not yet a textbook consensus. The algebraic separation does not by itself resolve the Boolean question below.
+
+## Why no proof of P ≠ NP exists yet
 
 Not because nobody has tried, but because the obvious kinds of proof are now known not to work. A barrier is a statement about the *proof*, not about the answer, and any argument must evade all of them at once:
 
@@ -90,4 +107,6 @@ The belief rests on evidence, and the evidence is inductive: a class of problems
 - Levin, L. A. (1973). Universal sequential search problems. *Problems of Information Transmission, 9*(3), 265–266.
 - Razborov, A. A., & Rudich, S. (1997). Natural proofs. *Journal of Computer and System Sciences, 55*(1), 24–35. https://doi.org/10.1006/jcss.1997.1494
 - Sipser, M. (2013). *Introduction to the theory of computation* (3rd ed.). Cengage Learning. — the class definitions and the completeness proofs in full.
+- Valiant, L. G. (1979). Completeness classes in algebra. In *Proceedings of the 11th Annual ACM Symposium on Theory of Computing* (pp. 249–261). ACM. — the introduction of VP and VNP and the algebraic analogue of NP-completeness.
+- Wengrub, D. (2026, November 29). Understanding the VP ≠ VNP proof. *Daniel Wengrub*. https://www.daniellowengrub.com/blog/2026/11/29/vnp — expository account of the claimed 2026 separation, the Balanced Cut Circuit Bound, V-tensors, cut rank, and spectral points.
 - [Computational Complexity Theory](/view.html?p=notes/technica/computation/theory/computational-complexity-theory.md) — the taxonomy this question is asked about · [Turing Machine](/view.html?p=notes/technica/computation/theory/turing-machine.md) — the machine the classes count steps of · [Algorithm](/view.html?p=notes/technica/computation/algorithm.md) — the procedures whose cost is at stake

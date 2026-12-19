@@ -332,6 +332,8 @@ Types:
 |  | **Representation Collapse** | Representations lose diversity or collapse into low-rank spaces. |
 |  | **Phase Transitions** | Sudden capability changes appear as scale or depth increases. |
 
+> **Representation collapse in JEPAs.** In Joint-Embedding Predictive Architectures, collapse can originate from a shared component already dominant in the encoder at initialization; a batch-normalized projector removes that component, so regularization only after the projector may fail. SADL constrains the encoder directly when the representation differences demanded by the projector output exceed what the encoder can supply, with no added networks, trainable parameters, or architectural changes (Sun et al., 2026). See [Joint-Embedding Predictive Architecture (JEPA)](/view.html?p=notes/technica/cybernetic/architecture/joint-embedding-predictive-architecture.md).
+
 ### Suppose we have two intermediate layers in a deep multilayer neural network. During inference, we pause the forward pass, take the output state of the second layer, and feed it back into the first layer for additional processing. Empirically, this iterative reuse of the layers improves the model’s performance. What should this phenomenon be called?
 
 > 
@@ -565,3 +567,4 @@ In other words, a neural network generalizes because it abstracts and distills p
 - [Transformer](/view.html?p=notes/technica/cybernetic/architecture/transformer/transformer.md)
 - [An Essay on Representation in Computationally Synthesized Systems](https://app.notion.com/p/An-Essay-on-Representation-in-Computationally-Synthesized-Systems-320c0f5171ec805ab65ac0e60ba9dc06?pvs=21)
 - https://en.wikipedia.org/wiki/Weight_initialization
+- Sun, J., Feng, Y., Liu, M., Xu, H., Ye, L., Han, Z., Bai, H., Zhang, Y., Zhao, H., & Zhang, G. (2026). SADL: On the demand-supply geometry of representation collapse. *arXiv*. https://arxiv.org/abs/2611.21596

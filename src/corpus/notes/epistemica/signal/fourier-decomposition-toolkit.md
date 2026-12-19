@@ -11,6 +11,10 @@ tags: [note]
 > **Fourier analysis** is a branch of mathematics that studies how functions or signals can be represented as a combination of simple waves, specifically sine and cosine functions (or complex exponentials). It allows us to **break down complex patterns into basic frequency components**, making it easier to analyze, understand, and manipulate data or phenomena that vary over time or space.
 > 
 
+## Why it works
+
+The Fourier basis is the eigenbasis of translation. On a finite cyclic grid, the discrete Fourier transform is the change of basis to the eigenvectors of the cyclic shift matrix, and it simultaneously diagonalizes every circulant matrix — equivalently, every circular convolution. In the continuous limit the same argument gives the convolution theorem: convolution becomes pointwise multiplication in frequency. The full derivation is in [Fourier Transform](/view.html?p=notes/epistemica/signal/fourier-transform.md).
+
 ## Toolkit
 
 ### 🧱 **Mathematical Core**

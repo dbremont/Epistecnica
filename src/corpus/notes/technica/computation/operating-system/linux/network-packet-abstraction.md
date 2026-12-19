@@ -61,11 +61,15 @@ The Linux kernel processes packets in the following sequence:
 ### **Incoming Packets (RX Path)**
 
 1. **NIC (Network Interface Card) receives the packet** and places it in a ring buffer.
-2. **Interrupt Handler (NAPI)** copies the packet into an `sk_buff` and passes it to the protocol stack.
+2. **The NAPI poll path** (started by the NIC interrupt) copies the packet into an `sk_buff` and passes it to the protocol stack.
 3. **Netfilter Hooks** (e.g., firewall rules) can inspect, modify, or drop packets.
 4. **Routing Subsystem** decides whether the packet is for the local machine or should be forwarded.
 5. **Protocol Processing (TCP/IP stack)** extracts headers and hands the payload to sockets.
 6. **User-Space Socket Buffer** receives the data for applications.
+
+### NAPI and Interrupt Mitigation
+
+Under light load, the NIC raises an interrupt for each packet. Under high frame rates, an interrupt per packet would overwhelm the CPU, so Linux uses **NAPI**: when the first interrupt under load arrives and further interrupts are masked, the driver switches to polling the receive ring in batches until the ring is empty, then returns to interrupt mode. This is deliberate polling because heavy traffic guarantees there is work to do; it is a different case from an application polling a remote API on a timer, where most requests learn that nothing changed.
 
 ### **Outgoing Packets (TX Path)**
 
@@ -131,3 +135,5 @@ User-space applications can interact with packets using:
 - https://unix.stackexchange.com/questions/688065/how-do-packets-flow-through-the-kernel
 - https://dev.to/amrelhusseiny/linux-networking-part-1-kernel-net-stack-180l
 - https://wiki.linuxfoundation.org/networking/kernel_flow
+- [NAPI](https://docs.kernel.org/networking/napi.html)
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/

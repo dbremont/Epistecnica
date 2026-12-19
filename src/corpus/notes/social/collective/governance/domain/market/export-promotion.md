@@ -60,6 +60,8 @@ The firm's gain is the same in every case: it pays less than the full fixed cost
 
 > Export promotion is a principal–agent problem with three twists: the agent's type is private (is this firm ready to export?), its effort is private (will it follow through?), and the principal's own objective is contested (exports, or the firms that vote?).
 
+The mechanism-design reading makes the information problem explicit. A grant, scoring rule or insurance facility is a mechanism mapping reports and actions to allocations and payments; Myerson's (1979) revelation principle says an indirect procedure's equilibrium outcome can be represented by a direct mechanism in which truthful reporting is incentive-compatible. In export promotion that discipline forces the designer to ask whether the firm's report of readiness, the intermediary's report of local knowledge and the exporter's follow-through effort are actually in the agent's interest, not merely requested by the form.
+
 | Binding constraint | Hidden information or incentive problem | Mechanism family |
 | --- | --- | --- |
 | Fixed cost and demand uncertainty | Hidden type: readiness and prospects | Screening, risk-sharing |
@@ -75,6 +77,8 @@ The firm's gain is the same in every case: it pays less than the full fixed cost
 ## The mechanism set
 
 > The toolkit is borrowed from the theory of incentives: screening (Akerlof, 1970; Rothschild & Stiglitz, 1976), signaling (Spence, 1973), moral hazard (Holmström, 1979), auctions (Myerson, 1981), regulatory contracts (Laffont & Tirole, 1993), matching (Gale & Shapley, 1962; Roth & Sotomayor, 1990), contests (Tullock, 1980) and clubs (Buchanan, 1965; Ostrom, 1990).
+
+The screening citation is not decorative: Rothschild and Stiglitz's analysis of insurance markets is the canonical case in which a menu of contracts self-selects hidden risk types, and it explains why a pooled price can unravel through cream-skimming. The fuller treatment is in [Market Failure](/view.html?p=notes/social/coordinator/market/market-failure.md#sec-adverse-selection-the-insurance-case) and [Insurance and Risk](/view.html?p=notes/social/collective/governance/domain/finance/insurance-and-risk.md).
 
 | Mechanism | Design logic | Instrument | What goes wrong |
 | --- | --- | --- | --- |
@@ -323,6 +327,7 @@ If learning is private, the firm underinvests in the experiment and the state ca
 - Laffont, J.-J., & Tirole, J. (1993). *A theory of incentives in procurement and regulation*. MIT Press.
 - Lederman, D., Olarreaga, M., & Payton, L. (2010). Export promotion agencies: Do they work? *Journal of Development Economics*, 91(2), 257–265.
 - Melitz, M. J. (2003). The impact of trade on intra-industry reallocations and aggregate industry productivity. *Econometrica*, 71(6), 1695–1725.
+- Myerson, R. B. (1979). Incentive compatibility and the bargaining problem. *Econometrica*, 47(1), 61–73.
 - Myerson, R. B. (1981). Optimal auction design. *Mathematics of Operations Research*, 6(1), 58–73.
 - Ostrom, E. (1990). *Governing the commons: The evolution of institutions for collective action*. Cambridge University Press.
 - Portugal-Perez, A., & Wilson, J. S. (2012). Export performance and trade facilitation reform: Hard and soft infrastructure. *World Development*, 40(7), 1348–1363.

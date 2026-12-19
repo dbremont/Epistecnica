@@ -38,6 +38,7 @@ The conflict is not a technicalit. The state selling a spectrum licence is not s
 
 ## The theory that matters
 
+- **Revelation principle and incentive compatibility.** Mechanism design asks which rules make agents reveal private information or act as intended. Myerson's (1979) revelation principle says an equilibrium outcome of an indirect mechanism can be represented by a direct mechanism in which truthful reporting is incentive-compatible. It is the foundation on which the auction and bargaining literature builds; the optimal-auction result is Myerson (1981). See [Static Mechanism Design](/view.html?p=notes/epistemica/mechanism/mechanism.md).
 - **Revenue equivalence.** Under stated assumptions — risk neutrality, independent private values, symmetric bidders — first-price, second-price, English and Dutch auctions yield the *same expected revenue*. The assumptions are what fail in practice, which is why the equivalence is a benchmark rather than a prediction.
 - **Strategy-proofness.** In a second-price auction the dominant strategy is to bid your true value, which is why the format is loved in theory; in a first-price auction the bidder must shade, which is why it is loved in practice (it is more robust to collusion and to entry by the seller's friends).
 - **The winner's curse.** When the value is common and uncertain — an oil lease, a spectrum licence — the winner is the bidder who most overestimated it, so rational bidders shade and entry falls. Auction design for common-value objects is largely a defence against this.
@@ -70,6 +71,8 @@ The conflict is not a technicalit. The state selling a spectrum licence is not s
 
 ## References
 
+- Myerson, R. B. (1979). Incentive compatibility and the bargaining problem. *Econometrica, 47*(1), 61–73. — the revelation principle and incentive compatibility under private information
+- Myerson, R. B. (1981). Optimal auction design. *Mathematics of Operations Research*, 6(1), 58–73. — the canonical optimal-auction analysis
 - Vickrey, W. (1961). Counterspeculation, auctions, and competitive sealed tenders. *The Journal of Finance*, 16(1), 8–37. — the second-price idea, and the beginning of auction theory
 - McAfee, R. P., & McMillan, J. (1987). Auctions and bidding. *Journal of Economic Literature*, 25(2), 699–738. — the survey that made the field legible to economists
 - Milgrom, P. (1989). Auctions and bidding: A primer. *Journal of Economic Perspectives*, 3(3), 3–22. — the practitioner's account, including the common-value problem

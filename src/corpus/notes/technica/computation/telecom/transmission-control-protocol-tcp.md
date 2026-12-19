@@ -70,6 +70,19 @@ TCP provides:
     - Urgent pointer
     - Optional fields (e.g., SACK, timestamp)
 
+## Connection State at Extreme Scale
+
+TCP's per-connection state is what makes a conventional kernel stack expensive at very large connection counts. On Linux 6.8, an idle server-side TCP connection costs roughly **4 KB** across the kernel objects that hold it: `struct tcp_sock`, the socket inode, `struct file`, a dentry, and an epoll entry (see [Berkeley Socket](/view.html?p=notes/technica/computation/operating-system/linux/berkeley-socket.md) for the breakdown). At that rate, one billion connections would need about **4 TB** of RAM before any queued data is counted.
+
+The absolute state a minimal server push connection needs is much smaller: client IPv4 address (32 bits), client port (16 bits), the server's sequence number (32 bits), and the client's sequence number (32 bits) — 14 bytes, or 112 bits. A purpose-built user-space stack can stay close to that floor by dropping features it does not need:
+
+- **Stateless handshake with SYN cookies.** Rather than allocating a half-open connection when the SYN arrives, the server encodes the handshake state into its initial sequence number, which the client echoes back in the final ACK. [SYN cookies](https://en.wikipedia.org/wiki/SYN_cookies) remove the need for a SYN queue of half-open TCP state at the cost of some TCP option support.
+- **No per-connection timers.** Instead of a timer structure per connection, a background sweep walks the connection table and uses a record's position to schedule keepalives.
+- **No per-connection packet buffers.** If every message fits inside one packet, data can be processed without allocating a persistent send/receive buffer per connection.
+- **No TLS keys or TCP options.** The keys alone would dwarf a tiny connection record; the C1B demonstration uses plain HTTP over IPv4 only.
+
+The article's C1B stack keeps a 101-bit record per idle connection (packed client address, both sequence numbers, subscription target, and keepalive age), about 12.6 bytes, or 13.4 bytes per slot once bucket occupancy is counted. This is not a general-purpose TCP implementation: it is a specialized, single-threaded, IPv4-only server-push stack that trades away options, window scaling, TLS, and buffering. Its value is as a bound on what TCP actually requires and as a contrast with the roughly 4 KB per-socket cost of the Linux kernel stack.
+
 ## Analysis
 
 - [ ]  https://github.com/dachad/tcpgoon
@@ -105,3 +118,5 @@ TCP provides:
 - https://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/
 - https://news.ycombinator.com/item?id=10654285
 - https://doingfedtime.com/new-interactive-tcp-handshake-visualization-tool-free/
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
+- [SYN cookies](https://en.wikipedia.org/wiki/SYN_cookies)

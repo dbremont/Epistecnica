@@ -353,6 +353,9 @@ $\text{MSE}(\hat{\theta}) = \underbrace{\text{Var}(\hat{\theta})}{\text{variance
 > See more here [Confidence Interval](confidence-interval.md).
 > 
 
+> **Prediction-powered estimation** is a construction that uses a small labeled sample to debias auxiliary machine-learning predictions before forming a confidence interval; see [Prediction-Powered Inference](../prediction-powered-inference.md) (Angelopoulos et al., 2023).
+> 
+
 ## Bias-Variance Tradeoff
 
 > Note: This is a rigorous result, not a heuristic.
@@ -533,3 +536,4 @@ $\text{Err}(x) = \underbrace{\big(\mathbb{E}[\hat{f}(x)] - f(x)\big)^2}_{\textbf
 - [‣](https://app.notion.com/p/273598edb790800ebe9efdc968b59009?pvs=21)
 - https://math.stackexchange.com/questions/3327605/what-is-statistics
 - https://en.wikipedia.org/wiki/Statistic
+- Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., & Zrnic, T. (2023). Prediction-powered inference. *arXiv*. https://arxiv.org/abs/2301.09633

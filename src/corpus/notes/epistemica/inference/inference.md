@@ -77,6 +77,8 @@ order: 0
 ## Computational Learning System
 
 > See more in [Computational Learning](/view.html?p=notes/epistemica/inference/computational/computational-learning.md).
+
+> Machine-learning predictions can also serve as an auxiliary signal for statistical inference over a small labeled sample; see [Prediction-Powered Inference](/view.html?p=notes/epistemica/inference/prediction-powered-inference.md) and Angelopoulos et al. (2023).
 > 
 
 ## Concept
@@ -153,4 +155,5 @@ Conceptual Model: Inference
 - [Computational Learning System](https://app.notion.com/p/Computational-Learning-System-232c0f5171ec80a2aa9decf36e5d6466?pvs=21)
 - [**Statistical Mechanics**](/view.html?p=notes/epistemica/singular/statistical-mechanics.md)
 - [A General Guide to Representation & Estimation](https://app.notion.com/p/A-General-Guide-to-Representation-Estimation-22dc0f5171ec8099a450f1d8f419a67f?pvs=21)
+- Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., & Zrnic, T. (2023). Prediction-powered inference. *arXiv*. https://arxiv.org/abs/2301.09633
 -

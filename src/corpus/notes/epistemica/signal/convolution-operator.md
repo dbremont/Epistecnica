@@ -61,6 +61,18 @@ Observations:
 | **Machine Learning (CNNs)** | Automatically detect patterns and features in data. | Detecting edges, corners, or textures in an image via learned kernels. |
 | **Time-Series Analysis** | Smooth data or detect trends by combining nearby observations. | Moving average filter for financial trend detection. |
 
+## Fourier diagonalization
+
+Convolution is the operation that **translation-invariant linear operators** perform. On a finite cyclic grid, every such operator is a circulant matrix: its columns are repeated cyclic shifts of its first column, and applying it is circular convolution with that column as the kernel. The Fourier basis vectors $\mathbf v_k[j]=e^{i2\pi kj/n}$ are eigenvectors of every cyclic shift, so they are eigenvectors of every circulant matrix. The discrete Fourier transform therefore diagonalizes every circular convolution:
+
+$$Cx=x\circledast \mathbf c_0=\mathcal F^{-1}\big((\mathcal F\mathbf c_0)\odot(\mathcal F x)\big).$$
+
+In the continuous limit the Fourier basis functions $e^{i2\pi\xi x}$ are eigenfunctions of convolution, giving the convolution theorem
+
+$$f*g=\mathscr F^{-1}\big(\mathscr F f\cdot\mathscr F g\big).$$
+
+Convolution in the standard domain is pointwise multiplication in the Fourier domain. This is the structural reason the Fourier transform is the natural basis for filtering and linear time-invariant systems; the derivation from cyclic shifts, circulant matrices and translation invariance is in the [Fourier Transform](/view.html?p=notes/epistemica/signal/fourier-transform.md) note.
+
 ## References
 
 - [Convolution](https://en.wikipedia.org/wiki/Convolution) — the general binary operation on functions; this note develops its operator reading for linear shift-invariant systems.

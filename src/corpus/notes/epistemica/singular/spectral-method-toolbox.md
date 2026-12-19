@@ -136,6 +136,10 @@ Spectral analysis can therefore be used to answer questions such as:
 
 Spectral analysis does not necessarily mean solving a differential equation or constructing a numerical approximation. Its primary function is to **discover and characterize structure through spectral representation**.
 
+### Why spectral methods work
+
+A spectral method works when the chosen basis is an **eigenbasis of the symmetry or operator that governs the problem**. If a linear operator $L$ commutes with a symmetry group, its eigenfunctions can be chosen to transform simply under that symmetry, and $L$ becomes diagonal in the corresponding mode basis. For translation invariance the relevant modes are the complex exponentials: the [Fourier transform](/view.html?p=notes/epistemica/signal/fourier-transform.md) simultaneously diagonalizes all circular and translation-invariant convolutions, turning convolution into pointwise multiplication. The finite-dimensional statement is the [spectral theorem](/view.html?p=notes/epistemica/mathematical/structure/linear/spectral-theorem.md) for commuting normal operators; nonlinear, time-varying or symmetry-breaking operators generally do not diagonalize in the same basis.
+
 ### Spectral Method
 
 A **spectral method** is a computational or mathematical method that represents an object, function, or solution using a collection of basis functions, modes, eigenfunctions, or other spectral components and performs analysis or computation in that representation.

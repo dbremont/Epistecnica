@@ -50,6 +50,10 @@ The security notes that live with the objects they secure, rather than here — 
 - [Git Security](/view.html?p=notes/technica/computation/system/operation/git-global-information-tracker/git-security.md) — the supply chain's own history
 - [SSH (Secure Shell)](/view.html?p=notes/technica/general/ssh/ssh-secure-shell.md) — remote access, secured
 
+## Cybersecurity Labs
+
+- [0day Rubbish](https://0day-rubbish.com/blog) — autonomous, multi-LLM vulnerability-research archive publishing root-cause analyses and reproducible PoCs for 0-day RCE chains in enterprise, ICS/SCADA, ERP and NMS products; includes the open-source Plumb vulnerability-research agent.
+
 ## References
 
 - https://arxiv.org/abs/2604.20801

@@ -41,3 +41,5 @@ tags: [note, social]
 ## References
 
 - [Procurement](https://en.wikipedia.org/wiki/Procurement)
+- Nilsson, J.-E. (2012). *Procurement and Contract Design in the Construction Industry*. International Transport Forum Discussion Paper, No. 2012-11. OECD Publishing.
+- Lewis, G., & Bajari, P. (2011). Procurement contracting with time incentives: Theory and evidence. *The Quarterly Journal of Economics*, 126(3), 1173–1211.

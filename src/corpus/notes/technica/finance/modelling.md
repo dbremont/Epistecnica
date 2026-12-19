@@ -31,7 +31,7 @@ tags: [note, finance, quantitative-finance, investment, catalog]
 
 ### Agent
 
-- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md) — principles, design, validation, implementation, evaluation, evolution and pitfalls.
+- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/computational-financial-agent.md) — principles, design, validation, implementation, evaluation, evolution and pitfalls (finance root).
 
 ### Research
 

@@ -287,7 +287,7 @@ Formal Represetentatioal Systems:
 - [Quantitative Finance](/view.html?p=notes/technica/finance/modelling.md) — the modelling shelf the system's signal and pricing models draw on.
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the market as the phenomenon the system observes and acts on.
 - [Risk](/view.html?p=notes/technica/finance/risk/readme.md) — the exposure and limits the system enforces.
-- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/modelling/computational-financial-agent.md) — the computational-agent reading of a trading system.
+- [Computational Financial Agent (CFA)](/view.html?p=notes/technica/finance/computational-financial-agent.md) — the computational-agent reading of a trading system.
 - [Relational Observation](/view.html?p=notes/technica/finance/observation/relational-observation.md) — the market record the system reads and reconstructs.
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the parent finance shelf.
 - [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) — the scope, vocabulary and account of technique in the technica corpus.

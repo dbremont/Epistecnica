@@ -21,6 +21,10 @@ tags: [note, mathematics, analytical, function, representation]
 - **Convolution.** Multiplying coefficients convolves functions and vice versa — the reason Fourier analysis diagonalizes linear time-invariant operators.
 - **Smoothness.** The faster the coefficients decay, the smoother the function; a jump forces $c_n \sim 1/n$ and the Gibbs overshoot.
 
+## Why the Fourier basis
+
+The harmonics are the eigenfunctions of translation. On a finite periodic grid, the Fourier basis is the eigenbasis of every circulant, shift-invariant operator and therefore simultaneously diagonalizes convolution; the continuous [Fourier transform](/view.html?p=notes/epistemica/signal/fourier-transform.md) is its non-periodic limit. This is the structural reason the expansion is canonical for linear time-invariant problems, not merely one convenient orthogonal basis among many.
+
 ## References
 
 - [Harmonic Analysis](/view.html?p=notes/miscellanea/discipline/mathematical/harmonic-analysis.md) — the discipline this series is the oldest case of

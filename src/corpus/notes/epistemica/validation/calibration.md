@@ -32,6 +32,8 @@ tags: [note, calibration, identifiability, validation, estimation]
 
 > For probabilistic models, calibration is a property of the forecast, not of the parameters: among all events assigned probability $p$, the observed frequency should be $p$. A model can be sharp and calibrated, sharp and miscalibrated, or calibrated and useless; calibration is necessary for reliability, not sufficient for skill.
 
+> **Prediction-powered inference** is a neighbouring practice that does not require calibrated predictions: it uses a small labeled sample to estimate the bias of arbitrary machine-learning predictions and corrects a prediction-based estimator so that confidence intervals remain valid; better predictions shrink the intervals (Angelopoulos et al., 2023). See [Prediction-Powered Inference](/view.html?p=notes/epistemica/inference/prediction-powered-inference.md).
+
 ### What epistemic element type does this epistemic instance belong to?
 
 > Primary type: `Aggregate` — the **Calibration Practice Set**: the organized inquiry that binds an orientation (which free elements, against which reference), a target (segment, observable, reference record), a representation (map, parameters, scale), operations (fitting, estimation, adjustment), evaluations (discrepancy, reliability, traceability, independent validation), a context (noise and data regime), and an infrastructure (algorithms, reference data) into one coherent epistemic whole. The root type is declared once, and the branches are read as elements of inquiry.
@@ -175,3 +177,4 @@ tags: [note, calibration, identifiability, validation, estimation]
 - Raftery, A. E., Gneiting, T., Balabdaoui, F., & Polakowski, M. (2005). Using Bayesian model averaging to calibrate forecast ensembles. *Monthly Weather Review*, 133(5), 1155–1174.
 - Jolliffe, I. T., & Stephenson, D. B. (Eds.). (2012). *Forecast verification: A practitioner's guide in atmospheric science* (2nd ed.). Wiley.
 - Gneiting, T., & Katzfuss, M. (2014). Probabilistic forecasting. *Annual Review of Statistics and Its Application*, 1, 125–151.
+- Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., & Zrnic, T. (2023). Prediction-powered inference. *arXiv*. https://arxiv.org/abs/2301.09633

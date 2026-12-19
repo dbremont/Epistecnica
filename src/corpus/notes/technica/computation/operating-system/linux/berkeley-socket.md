@@ -218,6 +218,25 @@ Here’s a table summarizing common protocol values for the `socket()` function 
 | **NETLINK_FAMILY** | A protocol for managing and configuring network namespaces; allows manipulation of network namespaces in a system. |  |
 | **NETLINK_NFLOG** | Used for logging packets through the netfilter framework; allows user-space applications to receive notifications about network events. |  |
 
+## Per-Socket Memory Cost and Scale
+
+An open TCP connection is not just an integer file descriptor. On Linux 6.8, measuring 50,000 idle server-side connections gives about **4 KB of kernel memory per connection**, spread across:
+
+| Kernel object | Bytes |
+| --- | ---: |
+| TCP socket (`struct tcp_sock`) | 2,368 |
+| Socket inode | 832 |
+| Open file (`struct file`) | 256 |
+| Dentry | 192 |
+| Epoll entry | 128 |
+| **Total** | **~4,000** |
+
+The socket inode, file, and dentry exist because a socket is exposed through the virtual file system; the `tcp_sock` holds protocol state; and an epoll registration adds its own entry when the socket is watched. The first data that arrives adds packet buffers on top of this baseline.
+
+This is why connection count is a memory problem as much as a concurrency problem: one billion kernel TCP connections would need about 4 TB just for idle state. Avoiding that cost requires either fewer connections, kernel bypass and a user-space TCP/IP stack, or compacting the per-connection representation far below what the general-purpose kernel stack stores. The C1B experiment does the latter: it keeps a 101-bit logical record per connection in a bucketed, cuckoo-hashed user-space table (about 13.4 bytes per slot in practice) and uses SYN cookies so half-open handshakes allocate nothing. It achieves that by dropping TLS, TCP options and window scaling, per-connection timers, and per-connection buffers.
+
+See [Transmission Control Protocol (TCP)](/view.html?p=notes/technica/computation/telecom/transmission-control-protocol-tcp.md#sec-connection-state-at-extreme-scale) for the minimal state budget and [Linux Network Stack](/view.html?p=notes/technica/computation/operating-system/linux/linux-network-stack.md) for the kernel-versus-user-space split.
+
 ## Alternative Networking Frameworks
 
 - [STREAMS](https://en.wikipedia.org/wiki/STREAMS)
@@ -238,6 +257,8 @@ Here’s a table summarizing common protocol values for the `socket()` function 
 
 > Note: Discuss the effects on server resources, possible system limits encountered, TCP connection states, and mitigation strategies.
 > 
+
+Each accepted connection consumes a file descriptor and kernel memory (roughly 4 KB per idle TCP socket on Linux before data buffers; the breakdown includes an epoll entry when the socket is monitored). A single client that opens and holds many connections can therefore exhaust the process file-descriptor limit (`RLIMIT_NOFILE`), the system-wide file table, socket memory, and eventually the ability to accept new work. Pending handshakes can also fill the SYN queue; SYN cookies avoid allocating half-open state, while keepalive probes, idle timeouts, and per-client connection limits reclaim or cap long-lived sockets. At extreme scale, a user-space network stack with a compact connection table can reduce the per-connection footprint by orders of magnitude, but it gives up kernel TCP features such as TLS, options, and standard buffers. See [Per-Socket Memory Cost and Scale](#sec-per-socket-memory-cost-and-scale).
 
 ### What Happens When Server Closes a Connected Socket?
 
@@ -298,4 +319,5 @@ Here’s a table summarizing common protocol values for the `socket()` function 
 - Why this is bad? sudo chmod 666 /var/run/docker.sock
 - [TCP Socket Listen: A Tale of Two Queues (2022)](http://arthurchiao.art/blog/tcp-listen-a-tale-of-two-queues/)
 - [TCP Retransmission May Be Misleading (2023)](http://arthurchiao.art/blog/tcp-retransmission-may-be-misleading/)
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
 - …

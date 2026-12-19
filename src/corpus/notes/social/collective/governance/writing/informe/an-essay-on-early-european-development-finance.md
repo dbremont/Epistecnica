@@ -100,6 +100,7 @@ tags: [note, social]
 - Schumpeter, Joseph A.  The Theory of Economic Development: An Inquiry into Profits, Capital, Credit, Interest, and the Business Cycle. Translated by Redvers Opie. Cambridge, MA: Harvard University Press, 1934.
 - Sylla, Richard.  “Financial Systems and Economic Modernization.”  Journal of Economic History 62, no. 2 (2002): 277-92.
 - Tilly, Richard.  Financial Institutions and Industrialization in the Rhineland, 1815-1870. Madison: University of Wisconsin Press, 1966.
+- Van der Wee, Herman.  "La politique d'investissement de la Société Générale de Belgique, 1822-1913."  Histoire, économie & société 1, no. 4 (1982): 603-619.  https://www.persee.fr/doc/hes_0752-5702_1982_num_1_4_1308
 - Van der Wee, Herman, and Ginette Kurgan-van Hentenryk, eds.  Un siècle de financement industriel: La Société Générale de Belgique, 1822-1997. Antwerp: Mercatorfonds, 1997.
 - Wee, Herman van der.  “The Industrial Revolution in Belgium.”  In The Emergence of Industrial Societies, edited by Mikuláš Teich and Roy Porter, 2:307-30. Oxford: Blackwell, 1996.
 - Ziegler, Dieter.  “The Influence of German Banking on the Formation of Industrial Combinations before 1914.”  Financial History Review 7, no. 1 (2000): 47-62.

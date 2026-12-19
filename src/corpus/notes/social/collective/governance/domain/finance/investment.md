@@ -133,3 +133,4 @@ Four instruments of discipline, in ascending order of how rarely they are used:
 - [Yozma](https://en.wikipedia.org/wiki/Yozma) · [Sovereign wealth fund](https://en.wikipedia.org/wiki/Sovereign_wealth_fund)
 - [Finance](/view.html?p=notes/social/collective/governance/domain/finance/finance.md) · [State Finance](/view.html?p=notes/social/collective/governance/domain/finance/state-finance.md) — the instrument space and the fiscal envelope
 - [Mother Fund](/view.html?p=notes/social/collective/governance/domain/finance/instrument/mother-fund.md) · [Fund of Funds](/view.html?p=notes/social/collective/governance/domain/finance/instrument/fund-of-funds.md) — the intermediated route
+- Gryglewicz, S., & Mayer, S. (2023). Dynamic contracting with intermediation: Operational, governance, and financial engineering. *The Journal of Finance*, 78(5), 2779–2836. https://doi.org/10.1111/jofi.13265 — intermediated capital and the dynamic contract that governs it

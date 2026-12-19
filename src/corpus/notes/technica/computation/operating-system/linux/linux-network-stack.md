@@ -245,6 +245,12 @@ Here’s a table that summarizes the primary protocols within each layer of the 
 - Utilizing features like offloading (e.g., TCP offload, checksum offload) in network interface cards (NICs).
 - Using `tc` to manage traffic shaping and prioritization.
 
+## Kernel Stack Cost and User-Space Bypass
+
+The kernel stack's convenience has a per-connection price. Each open TCP socket carries a `struct tcp_sock`, a socket inode, a `struct file`, a dentry, and any epoll registration, totaling roughly 4 KB of RAM for an idle connection on Linux (the measured breakdown is in [Berkeley Socket](/view.html?p=notes/technica/computation/operating-system/linux/berkeley-socket.md)). Data buffers and protocol options add more. One billion concurrent connections therefore cannot fit in ordinary kernel socket state on a 16 GB machine; the article's C1B experiment makes the gap explicit: a 16-byte-per-connection budget versus roughly 4,000 bytes per kernel socket.
+
+To move below that floor, a user-space TCP/IP stack takes over protocol processing. The C1B implementation receives packets through a raw socket or TUN/TAP device, parses and emits TCP itself, and stores only a compact packed record per idle connection in a bucketed hash table. SYN cookies keep half-open handshakes stateless, a background sweep replaces per-connection timers, and single-packet messages avoid per-connection buffers. This is the same direction as kernel bypass, XDP, and DPDK: move packet processing out of the kernel to control memory layout, syscall overhead, and batching. The trade-off is that the application now owns TCP correctness, security, and features the kernel normally supplies; the demonstration deliberately omits TLS, TCP options, and window scaling.
+
 ## References
 
 - [Are sockets the wave of the future?](https://groups.google.com/g/comp.protocols.tcp-ip/c/mVnR2OSXHBY/m/tjdkK1OBtCEJ?pli=11) - [STREAMS](https://en.wikipedia.org/wiki/STREAMS)
@@ -293,3 +299,6 @@ Here’s a table that summarizes the primary protocols within each layer of the 
 - https://man7.org/linux/man-pages/man8/tc.8.html
 - https://friskfrysefrugt.github.io/awesome-networking/
 - https://linux.die.net/man/1/socat
+- Kyle Cascade. *Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop* (2026-11-28). https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
+- [c1bhttpd source](https://github.com/solarkennedy/c1bhttpd)
+- [XDP](https://en.wikipedia.org/wiki/Express_Data_Path) · [DPDK](https://www.dpdk.org/)

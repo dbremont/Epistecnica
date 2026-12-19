@@ -140,6 +140,8 @@ See the [Management Accounting](/view.html?p=notes/technica/negotenica/toolkit/m
 
 ## Related
 
+- [Plain Text Accounting](https://plaintextaccounting.org/) — plain-text double-entry ledgers (Ledger, hledger, Beancount)
+- [Personal Accounting](/view.html?p=notes/technica/autoregia/personal-accounting.md) — the personal-finance framework, with its plain-text accounting section
 - [Accounting conceptual model](/corpus/notes/technica/negotenica/toolkit/accounting/conceptual-model-accounting.csv) — the concept/tool/principle inventory.
 - [Management Accounting](/view.html?p=notes/technica/negotenica/toolkit/mangement/accounting.md) — the internal-decision toolkit.
 - [Firm Operation](/view.html?p=notes/technica/negotenica/toolkit/operation/firm-operation.md) — the operation framework the accounting system serves.

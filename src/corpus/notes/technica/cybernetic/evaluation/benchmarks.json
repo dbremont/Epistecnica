@@ -1,0 +1,465 @@
+{
+  "title": "Benchmarks",
+  "version": "2026-12-19",
+  "intro": "A catalogue of benchmarks used to evaluate machine learning, language, vision, speech and research agents. Each entry records what the benchmark asks for, how it is scored, its main caveats, and where to read the corpus note or the primary source. A benchmark is a measurement protocol, not a model or a dataset; see the Benchmark note for the components and validity threats.",
+  "source": "notes/technica/cybernetic/evaluation/benchmark.md",
+  "sourceLabel": "Benchmark",
+  "categories": [
+    {
+      "id": "vision",
+      "label": "Vision",
+      "desc": "Image classification, object detection, segmentation and autonomous-driving perception."
+    },
+    {
+      "id": "language",
+      "label": "Language",
+      "desc": "Natural-language understanding, question answering and language-model evaluation."
+    },
+    {
+      "id": "speech",
+      "label": "Speech",
+      "desc": "Automatic speech recognition and acoustic-phonetic evaluation."
+    },
+    {
+      "id": "agentic-research",
+      "label": "Agentic & Research",
+      "desc": "Executable problem solving, coding agents and open-ended computer-science research."
+    }
+  ],
+  "statuses": [
+    {
+      "id": "saturated",
+      "label": "Saturated",
+      "desc": "Performance is at or near the ceiling; still useful as a sanity check or teaching baseline."
+    },
+    {
+      "id": "established",
+      "label": "Established",
+      "desc": "A broad standard with substantial historical use, though its headline metric may be mature."
+    },
+    {
+      "id": "active",
+      "label": "Active",
+      "desc": "Widely used and still discriminative for current systems."
+    },
+    {
+      "id": "emerging",
+      "label": "Emerging",
+      "desc": "Recent or rapidly evolving; results and task coverage are still taking shape."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "frontiercs-2",
+      "name": "FrontierCS 2",
+      "aliases": [
+        "FrontierCS v2"
+      ],
+      "year": 2026,
+      "category": "agentic-research",
+      "status": "emerging",
+      "task": "Open-ended computer-science R&D in a working repository",
+      "metrics": [
+        "pass rate",
+        "capability score (FCI)",
+        "test-time scaling",
+        "failures, refusals and harness faults"
+      ],
+      "description": "48 tasks across 13 domains, each built by removing a published paper's key contribution from the authors' released code. The agent inherits the repository and may submit a patch; a development-suite score is visible, while the evaluator, held-out final suite and human reference stay private. A task passes only when the final implementation beats the reference on all metrics of the hidden workloads.",
+      "caveats": "A higher combined score is not the same as a pass: most runs that beat the reference on the combined score still fall short on some metric or workload. Tasks are curated and harness conditions affect agent performance; the initial evaluation of 12 agents had no pass on 16 of the 48 tasks. A private set of more than 100 tasks is reserved for future evaluation.",
+      "notes": [
+        "technica/cybernetic/application/agentic-system.md",
+        "technica/autoregia/personal/a-guide-to-computer-science-research.md",
+        "technica/cybernetic/ais.md"
+      ],
+      "sources": [
+        {
+          "label": "Mang et al. (2026), FrontierCS 2: A Benchmark for Computer Science R&D (arXiv:2610.29932)",
+          "url": "https://arxiv.org/abs/2610.29932"
+        },
+        {
+          "label": "FrontierCS 2 leaderboard and task overview",
+          "url": "https://frontier-cs.org/"
+        },
+        {
+          "label": "FrontierCS-2 GitHub repository",
+          "url": "https://github.com/FrontierCS/FrontierCS-2"
+        }
+      ]
+    },
+    {
+      "id": "frontiercs",
+      "name": "FrontierCS",
+      "aliases": [
+        "FrontierCS v1"
+      ],
+      "year": 2025,
+      "category": "agentic-research",
+      "status": "active",
+      "task": "Open-ended algorithmic and research problems in computer science",
+      "metrics": [
+        "objective partial score",
+        "pass rate",
+        "reasoning-budget scaling"
+      ],
+      "description": "156 open-ended problems across computer science, designed and reviewed by experts and split into algorithmic and research tracks. Models submit executable programs rather than direct answers; each problem carries an expert reference solution and an automatic evaluator, including NP-hard variants with objective partial scoring where the optimal solution is unknown.",
+      "caveats": "Problems are curated and partial scoring shapes which progress is rewarded. Performance still lags human experts on both tracks, and increasing reasoning budgets alone does not close the gap. Models can over-optimise for working code instead of high-quality algorithms or designs.",
+      "notes": [
+        "technica/cybernetic/application/agentic-system.md",
+        "technica/autoregia/personal/a-guide-to-computer-science-research.md",
+        "technica/cybernetic/ais.md"
+      ],
+      "sources": [
+        {
+          "label": "Mang et al. (2025), FrontierCS: Evolving Challenges for Evolving Intelligence (arXiv:2512.15699)",
+          "url": "https://arxiv.org/abs/2512.15699"
+        },
+        {
+          "label": "FrontierCS v1 task and leaderboard page",
+          "url": "https://frontier-cs.org/v1/"
+        },
+        {
+          "label": "FrontierCS GitHub repository",
+          "url": "https://github.com/FrontierCS/Frontier-CS"
+        }
+      ]
+    },
+    {
+      "id": "mnist",
+      "name": "MNIST",
+      "aliases": [
+        "Modified National Institute of Standards and Technology database"
+      ],
+      "year": 1998,
+      "category": "vision",
+      "status": "saturated",
+      "task": "Handwritten digit classification (10 classes)",
+      "metrics": [
+        "accuracy",
+        "error rate"
+      ],
+      "description": "70,000 grayscale 28×28 images of handwritten digits split into 60,000 training and 10,000 test examples. A canonical small-scale benchmark for supervised image classification and a standard sanity check for new models and training pipelines.",
+      "caveats": "Near-ceiling accuracy leaves little headroom, and the clean centred digits do not represent general visual recognition. Useful for debugging and teaching, not as evidence of broad capability.",
+      "notes": [
+        "technica/cybernetic/evaluation/mnist.md"
+      ],
+      "sources": [
+        {
+          "label": "LeCun, Y., Bottou, L., Bengio, Y., & Haffner, P. (1998), Gradient-based learning applied to document recognition",
+          "url": "https://doi.org/10.1109/5.726791"
+        },
+        {
+          "label": "MNIST handwritten digit database",
+          "url": "http://yann.lecun.com/exdb/mnist/"
+        }
+      ]
+    },
+    {
+      "id": "fashion-mnist",
+      "name": "Fashion-MNIST",
+      "aliases": [
+        "Fashion MNIST",
+        "Zalando Fashion-MNIST"
+      ],
+      "year": 2017,
+      "category": "vision",
+      "status": "saturated",
+      "task": "Zalando article image classification (10 classes)",
+      "metrics": [
+        "accuracy",
+        "error rate"
+      ],
+      "description": "70,000 grayscale 28×28 images of clothing and accessories across 10 classes, designed as a drop-in replacement for MNIST with the same image size and train/test split. Classes include T-shirt/top, trouser, pullover, dress, coat, sandal, shirt, sneaker, bag and ankle boot.",
+      "caveats": "Retains MNIST's small grayscale format and near-ceiling performance, so it is primarily a sanity check and a slightly harder teaching benchmark rather than a test of general vision.",
+      "notes": [
+        "technica/cybernetic/evaluation/fashion-mnist.md"
+      ],
+      "sources": [
+        {
+          "label": "Xiao, H., Rasul, K., & Vollgraf, R. (2017), Fashion-MNIST: A Novel Image Dataset for Benchmarking Machine Learning Algorithms (arXiv:1708.07747)",
+          "url": "https://arxiv.org/abs/1708.07747"
+        },
+        {
+          "label": "Fashion-MNIST GitHub repository",
+          "url": "https://github.com/zalandoresearch/fashion-mnist"
+        }
+      ]
+    },
+    {
+      "id": "cifar-10-100",
+      "name": "CIFAR-10/100",
+      "aliases": [
+        "CIFAR-10",
+        "CIFAR-100",
+        "Canadian Institute for Advanced Research dataset"
+      ],
+      "year": 2009,
+      "category": "vision",
+      "status": "saturated",
+      "task": "Small natural-image classification (10 or 100 classes)",
+      "metrics": [
+        "accuracy"
+      ],
+      "description": "60,000 32×32 colour images split into 50,000 training and 10,000 test examples. CIFAR-10 has 10 mutually exclusive classes; CIFAR-100 has 100 fine-grained classes that also group into 20 superclasses.",
+      "caveats": "Low resolution and a fixed clean split make it a narrow classification benchmark; modern supervised models approach or exceed human accuracy. Strong results do not establish robustness or high-resolution recognition.",
+      "notes": [
+        "technica/cybernetic/evaluation/cifar-10-100.md"
+      ],
+      "sources": [
+        {
+          "label": "Krizhevsky, A. (2009), Learning Multiple Layers of Features from Tiny Images",
+          "url": "https://www.cs.toronto.edu/~kriz/cifar.html"
+        }
+      ]
+    },
+    {
+      "id": "imagenet",
+      "name": "ImageNet",
+      "aliases": [
+        "ImageNet Large Scale Visual Recognition Challenge",
+        "ILSVRC"
+      ],
+      "year": 2009,
+      "category": "vision",
+      "status": "established",
+      "task": "Large-scale image classification (1,000 classes)",
+      "metrics": [
+        "top-1 accuracy",
+        "top-5 accuracy"
+      ],
+      "description": "A large labelled image hierarchy and its ILSVRC classification subset: roughly 1.2 million training images, 50,000 validation images and 1,000 object classes. It drove the deep-learning transition in computer vision and remains a standard pretraining and representation benchmark.",
+      "caveats": "The classification leaderboard is mature and top accuracy is near saturation; labels contain noise and validation images are widely used for model selection. Accuracy alone does not capture robustness, calibration, fairness or out-of-distribution behaviour.",
+      "notes": [
+        "technica/cybernetic/evaluation/imagenet.md"
+      ],
+      "sources": [
+        {
+          "label": "Deng, J., Dong, W., Socher, R., Li, L.-J., Li, K., & Fei-Fei, L. (2009), ImageNet: A Large-Scale Hierarchical Image Database",
+          "url": "https://doi.org/10.1109/CVPR.2009.5206848"
+        },
+        {
+          "label": "ImageNet",
+          "url": "https://www.image-net.org/"
+        }
+      ]
+    },
+    {
+      "id": "coco",
+      "name": "COCO",
+      "aliases": [
+        "Common Objects in Context",
+        "MS COCO"
+      ],
+      "year": 2014,
+      "category": "vision",
+      "status": "active",
+      "task": "Object detection, instance segmentation, keypoints, panoptic segmentation and image captioning",
+      "metrics": [
+        "AP / mAP",
+        "AR",
+        "IoU thresholds",
+        "CIDEr, BLEU, METEOR and other captioning metrics"
+      ],
+      "description": "A large-scale dataset of everyday scenes annotated with object boxes, instance masks, keypoints, panoptic segmentation and captions. It covers 80 object categories and supports several distinct task challenges with standard evaluation servers.",
+      "caveats": "AP averages over multiple IoU thresholds and recall settings, so gains can reflect scale or annotation conventions rather than better scene understanding. Test annotations are withheld and leaderboard comparisons depend on the chosen task and submission protocol.",
+      "notes": [
+        "technica/cybernetic/evaluation/coco-common-objects-in-context.md"
+      ],
+      "sources": [
+        {
+          "label": "Lin, T.-Y., Maire, M., Belongie, S., Hays, J., Perona, P., Ramanan, D., Dollár, P., & Zitnick, C. L. (2014), Microsoft COCO: Common Objects in Context (arXiv:1405.0312)",
+          "url": "https://arxiv.org/abs/1405.0312"
+        },
+        {
+          "label": "COCO dataset and evaluation server",
+          "url": "https://cocodataset.org/"
+        }
+      ]
+    },
+    {
+      "id": "pascal-voc",
+      "name": "PASCAL VOC",
+      "aliases": [
+        "PASCAL Visual Object Classes",
+        "VOC challenge"
+      ],
+      "year": 2005,
+      "category": "vision",
+      "status": "saturated",
+      "task": "Object classification, detection, segmentation and action classification (20 classes)",
+      "metrics": [
+        "mean average precision (mAP)",
+        "intersection-over-union (IoU)"
+      ],
+      "description": "A series of visual recognition challenges and annotated datasets (2005–2012) covering 20 object classes with bounding boxes, segmentation masks, pose and action annotations. It established the mAP and IoU vocabulary still used for object detection.",
+      "caveats": "Small by modern standards, with older annotation conventions and a largely saturated detection leaderboard. It remains useful as a historical baseline and for teaching detection metrics.",
+      "notes": [
+        "technica/cybernetic/evaluation/pascal-voc.md"
+      ],
+      "sources": [
+        {
+          "label": "Everingham, M., Van Gool, L., Williams, C. K. I., Winn, J., & Zisserman, A. (2010), The PASCAL Visual Object Classes (VOC) Challenge",
+          "url": "https://doi.org/10.1007/s11263-009-0275-4"
+        },
+        {
+          "label": "The PASCAL Visual Object Classes challenge",
+          "url": "http://host.robots.ox.ac.uk/pascal/VOC/"
+        }
+      ]
+    },
+    {
+      "id": "kitti",
+      "name": "KITTI",
+      "aliases": [
+        "KITTI Vision Benchmark Suite",
+        "Karlsruhe Institute of Technology and Toyota Technological Institute"
+      ],
+      "year": 2012,
+      "category": "vision",
+      "status": "active",
+      "task": "Autonomous-driving perception: stereo, optical flow, visual odometry/SLAM, 3D object detection and tracking",
+      "metrics": [
+        "average precision (AP)",
+        "average localization error",
+        "end-point error",
+        "translation and rotation error"
+      ],
+      "description": "A benchmark recorded from a car equipped with grayscale and colour cameras, a Velodyne laser scanner and GPS/IMU, with labelled scenes for stereo, flow, odometry, 3D detection and tracking. It became a standard testbed for autonomous-driving perception.",
+      "caveats": "Leaderboard scores are self-reported submission results evaluated on withheld test labels and depend on sensor setup, split and task-specific metric variants. Newer driving datasets supplement it for modern sensor suites and conditions.",
+      "notes": [
+        "technica/cybernetic/evaluation/kitti.md"
+      ],
+      "sources": [
+        {
+          "label": "Geiger, A., Lenz, P., & Urtasun, R. (2012), Are we ready for autonomous driving? The KITTI vision benchmark suite",
+          "url": "https://doi.org/10.1109/CVPR.2012.6248074"
+        },
+        {
+          "label": "KITTI Vision Benchmark Suite",
+          "url": "https://www.cvlibs.net/datasets/kitti/"
+        }
+      ]
+    },
+    {
+      "id": "librispeech",
+      "name": "LibriSpeech",
+      "aliases": [
+        "LibriSpeech ASR corpus"
+      ],
+      "year": 2015,
+      "category": "speech",
+      "status": "established",
+      "task": "English read-speech recognition",
+      "metrics": [
+        "word error rate (WER)"
+      ],
+      "description": "Approximately 1,000 hours of 16 kHz read English speech derived from LibriVox audiobooks, with aligned transcripts and standard clean and other/noisy development and test splits. It is a mainstay of automatic speech recognition research.",
+      "caveats": "Read audiobook speech is cleaner and more controlled than spontaneous conversation or noisy real-world audio. WER improvements on LibriSpeech need not transfer to accented, conversational, low-resource or far-field speech.",
+      "notes": [
+        "technica/cybernetic/evaluation/librispeech.md"
+      ],
+      "sources": [
+        {
+          "label": "Panayotov, V., Chen, G., Povey, D., & Khudanpur, S. (2015), LibriSpeech: An ASR corpus based on public domain audio books",
+          "url": "https://doi.org/10.1109/ICASSP.2015.7178964"
+        },
+        {
+          "label": "LibriSpeech on OpenSLR",
+          "url": "https://www.openslr.org/12"
+        }
+      ]
+    },
+    {
+      "id": "timit",
+      "name": "TIMIT",
+      "aliases": [
+        "TIMIT Acoustic-Phonetic Continuous Speech Corpus"
+      ],
+      "year": 1993,
+      "category": "speech",
+      "status": "saturated",
+      "task": "Acoustic-phonetic speech recognition and phone classification",
+      "metrics": [
+        "phone error rate",
+        "word error rate"
+      ],
+      "description": "A corpus of read English speech from 630 speakers across eight major dialects, recorded at 16 kHz with time-aligned orthographic, phonetic and word transcriptions. It is used for phone recognition, acoustic modelling and speech-system development.",
+      "caveats": "Small, read and carefully recorded; phone error rate is not directly comparable to end-to-end word error rate on conversational speech. Performance is mature and the corpus is best treated as a controlled diagnostic.",
+      "notes": [
+        "technica/cybernetic/evaluation/timit.md"
+      ],
+      "sources": [
+        {
+          "label": "Garofolo, J. S., Lamel, L. F., Fisher, W. M., Fiscus, J. G., Pallett, D. S., Dahlgren, N. L., & Zue, V. (1993), TIMIT Acoustic-Phonetic Continuous Speech Corpus (LDC93S1)",
+          "url": "https://catalog.ldc.upenn.edu/LDC93S1"
+        }
+      ]
+    },
+    {
+      "id": "glue",
+      "name": "GLUE",
+      "aliases": [
+        "General Language Understanding Evaluation"
+      ],
+      "year": 2018,
+      "category": "language",
+      "status": "saturated",
+      "task": "Sentence-level natural-language understanding across nine tasks",
+      "metrics": [
+        "task-specific metrics",
+        "GLUE score (macro average)"
+      ],
+      "description": "A multi-task benchmark for natural-language understanding: nine sentence-level tasks covering acceptability, sentiment, paraphrase/similarity, inference and question entailment. Each task has its own metric, and the headline GLUE score averages them.",
+      "caveats": "The aggregate hides task-level regressions and has saturated, motivating SuperGLUE and adversarial or diagnostic suites. Test labels are withheld, and leaderboard tuning can overfit the public benchmark.",
+      "notes": [
+        "technica/cybernetic/evaluation/glue-general-language-understanding-evaluation.md"
+      ],
+      "sources": [
+        {
+          "label": "Wang, A., Singh, A., Michael, J., Hill, F., Levy, O., & Bowman, S. R. (2018), GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding (arXiv:1804.07461)",
+          "url": "https://arxiv.org/abs/1804.07461"
+        },
+        {
+          "label": "GLUE benchmark",
+          "url": "https://gluebenchmark.com/"
+        }
+      ]
+    },
+    {
+      "id": "squad",
+      "name": "SQuAD",
+      "aliases": [
+        "Stanford Question Answering Dataset",
+        "SQuAD 1.1",
+        "SQuAD 2.0"
+      ],
+      "year": 2016,
+      "category": "language",
+      "status": "saturated",
+      "task": "Extractive question answering over Wikipedia paragraphs",
+      "metrics": [
+        "exact match (EM)",
+        "token-level F1"
+      ],
+      "description": "A reading-comprehension benchmark of questions posed by crowdworkers on Wikipedia articles, with answer spans in the passage. SQuAD 1.1 has over 100,000 questions; SQuAD 2.0 adds more than 50,000 unanswerable questions to test whether a model knows when no answer is supported.",
+      "caveats": "Answers are extractive spans from Wikipedia, so scores reflect span selection and annotation style as much as open-domain understanding. The benchmark is largely saturated and susceptible to annotation artifacts and leaderboard overfitting.",
+      "notes": [
+        "technica/cybernetic/evaluation/squad-stanford-question-answering-dataset.md"
+      ],
+      "sources": [
+        {
+          "label": "Rajpurkar, P., Zhang, J., Lopyrev, K., & Liang, P. (2016), SQuAD: 100,000+ Questions for Machine Comprehension of Text (arXiv:1606.05250)",
+          "url": "https://arxiv.org/abs/1606.05250"
+        },
+        {
+          "label": "Rajpurkar, P., Jia, R., & Liang, P. (2018), Know What You Don't Know: Unanswerable Questions for SQuAD (arXiv:1806.03822)",
+          "url": "https://arxiv.org/abs/1806.03822"
+        },
+        {
+          "label": "SQuAD explorer",
+          "url": "https://rajpurkar.github.io/SQuAD-explorer/"
+        }
+      ]
+    }
+  ]
+}
