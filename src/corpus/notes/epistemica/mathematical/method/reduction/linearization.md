@@ -25,4 +25,4 @@ tags: [note, mathematics, method, technique, dynamical-system]
 ## References
 
 - https://en.wikipedia.org/wiki/Linearization
-- [Dynamical System](../../change/dynamical-system.md) · [Fixed Point](../../change/fixed-point.md) · [Stability Theory](../../change/stability-theory.md) · [Eigenvalue](../../structure/linear/eigenvalue.md)
+- [Dynamical System](../../change/dynamical-system.md) · [Fixed Point](../../fixed-point/fixed-point.md) · [Stability Theory](../../change/stability-theory.md) · [Eigenvalue](../../structure/linear/eigenvalue.md)

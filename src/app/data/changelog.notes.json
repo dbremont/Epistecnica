@@ -6787,6 +6787,11 @@
     "summary": "Retarget the Iterative Method link into the singular scope, where the numerical procedures now live.",
     "commit": "6606969ade90285a706928c0bc36b3aeeff86ea6",
     "before": "6606969ade90285a706928c0bc36b3aeeff86ea6"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
    }
   ]
  },
@@ -6856,6 +6861,11 @@
     "kind": "refactor",
     "summary": "Move into the method family that names its principal move.",
     "commit": "e777c953fba2a872849d712ab95a2f9bc91c6ac0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope."
    }
   ]
  },
@@ -23645,6 +23655,11 @@
     "summary": "Link the Pareto Frontier note from the optimisation references.",
     "commit": "21c69a04efc4b5cc2eb24180a888c6cf78ce128a",
     "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a boundary note distinguishing optimization from fixed-point finding and link Fixed-Point Methods."
    }
   ]
  },
@@ -26143,6 +26158,11 @@
     "kind": "move",
     "summary": "Move from epistemica/mathematical/method/approximation/iterative-method.md: a computational procedure rather than a mathematical approximation: the answer is reached by repeated correction, and it belongs beside the other numerical methods.",
     "commit": "6606969ade90285a706928c0bc36b3aeeff86ea6"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
    }
   ]
  },
@@ -26457,6 +26477,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/science/newton-raphson-method.md to epistemica/singular/newton-raphson-method.md in the corpus reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Retarget the Fixed Point link to the new fixed-point mathematical scope and link Fixed-Point Methods."
    }
   ]
  },
@@ -189639,6 +189664,11 @@
     "summary": "Retarget the financial-market link to the new phenomenology shelf.",
     "commit": "171f14f0e2792d5166fc62587c12dbfc217f83e8",
     "before": "257cc9913e1c94a551497470e78d071af79aada0"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a Fixed-Point Methods subsection and link the Fixed-Point Methods note as distinct from optimization."
    }
   ]
  },
@@ -190830,6 +190860,26 @@
     "summary": "Linked the high-calibre talent hub discussion to the Quality Migrant Admission Scheme and Migration domain.",
     "commit": "889a39e2f4d2cc365d5b9256286855e0f84ed7fa",
     "before": "1711e6705cd22582c9cbea825972d95e81b081e2"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/fixed-point/fixed-point.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "move",
+    "summary": "Move Fixed Point out of the Change branch into its own mathematical fixed-point scope and expand it with definitions, types, key theorems and a QA on fixed points, equilibrium and stability."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/fixed-point/fixed-point-methods.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add Fixed-Point Methods covering computation, contrast with optimization, Michael I. Jordan’s AI Frontiers 2026 argument and finance equilibrium applications."
    }
   ]
  }

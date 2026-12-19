@@ -22,7 +22,7 @@ QA:
 ## References
 
 - [Zero Set](../mathematical/mapping/zero-set.md)
-- [Fixed Point](../mathematical/change/fixed-point.md)
+- [Fixed Point](../mathematical/fixed-point/fixed-point.md) · [Fixed-Point Methods](../mathematical/fixed-point/fixed-point-methods.md)
 - https://en.wikipedia.org/wiki/Newton%27s_method
 - https://patrickwalls.github.io/mathematicalpython/root-finding/newton/
 - https://en.wikipedia.org/wiki/Methods_of_computing_square_roots

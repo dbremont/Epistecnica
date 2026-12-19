@@ -13,6 +13,8 @@ order: 0
 
 ![image.png](/assets/note/epistemica/optimization/image.png)
 
+> **Boundary with fixed-point finding.** Optimization selects the best feasible element under an objective and constraints; fixed-point finding asks for a state left invariant by a specified map or correspondence. The two can sometimes be rewritten into one another, but they are distinct problem formulations. See [Fixed-Point Methods](/view.html?p=notes/epistemica/mathematical/fixed-point/fixed-point-methods.md) for equilibrium computation, decentralized methods and the contrast with optimization.
+
 ## Catalog of Optimization Problems
 
 > Here’s an updated table of **combinatorial optimization problems**, including **coin exchange problems** and similar ones, alongside their relations to other problems:

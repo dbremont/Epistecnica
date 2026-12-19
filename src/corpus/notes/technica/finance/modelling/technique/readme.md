@@ -167,6 +167,15 @@ Increasingly used for cross-sectional prediction rather than long-term forecasti
 - Multi-objective optimization
 - Bayesian optimization
 
+### Fixed-Point Methods
+
+Methods for states left invariant by a map or correspondence, distinct from minimizing an objective:
+
+- Fixed-point iteration and contraction methods
+- Extra-gradient methods
+- Equilibrium and market-clearing computation
+- [Fixed-Point Methods](/view.html?p=notes/epistemica/mathematical/fixed-point/fixed-point-methods.md) — the mathematical formulation, Michael I. Jordan's contrast with optimization, and finance applications
+
 ### Signal Extraction
 
 Methods for identifying structure in noisy financial data.

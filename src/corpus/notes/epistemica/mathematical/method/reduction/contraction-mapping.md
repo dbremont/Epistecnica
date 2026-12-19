@@ -25,4 +25,4 @@ tags: [note, mathematics, method, technique, analytical]
 ## References
 
 - https://en.wikipedia.org/wiki/Contraction_mapping
-- [Banach Fixed-Point Theorem](/view.html?p=notes/epistemica/meta/construction/mathematical/banach-fixed-point-theorem.md) · [Complete Space](../../space/complete-space.md) · [Iterative Method](../../../singular/iterative-method.md) · [Fixed Point](../../change/fixed-point.md)
+- [Banach Fixed-Point Theorem](/view.html?p=notes/epistemica/meta/construction/mathematical/banach-fixed-point-theorem.md) · [Complete Space](../../space/complete-space.md) · [Iterative Method](../../../singular/iterative-method.md) · [Fixed Point](../../fixed-point/fixed-point.md) · [Fixed-Point Methods](../../fixed-point/fixed-point-methods.md)

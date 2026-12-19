@@ -25,4 +25,4 @@ tags: [note, mathematics, method, technique, numerical]
 ## References
 
 - https://en.wikipedia.org/wiki/Iterative_method
-- [Contraction Mapping](../mathematical/method/reduction/contraction-mapping.md) · [Discretization](discretization.md) · [Newton–Raphson Method](/view.html?p=notes/epistemica/singular/newton-raphson-method.md) · [Fixed Point](../mathematical/change/fixed-point.md)
+- [Contraction Mapping](../mathematical/method/reduction/contraction-mapping.md) · [Discretization](discretization.md) · [Newton–Raphson Method](/view.html?p=notes/epistemica/singular/newton-raphson-method.md) · [Fixed Point](../mathematical/fixed-point/fixed-point.md) · [Fixed-Point Methods](../mathematical/fixed-point/fixed-point-methods.md)

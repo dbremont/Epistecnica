@@ -1599,7 +1599,7 @@
         },
         {
           "label": "Fixed Point",
-          "path": "epistemica/mathematical/change/fixed-point.md"
+          "path": "epistemica/mathematical/fixed-point/fixed-point.md"
         },
         {
           "label": "Attractor",
@@ -1955,6 +1955,10 @@
         {
           "label": "Gradient Descent Convergence",
           "path": "epistemica/meta/construction/mathematical/gradient-descent-convergence-theorem.md"
+        },
+        {
+          "label": "Fixed-Point Methods",
+          "path": "epistemica/mathematical/fixed-point/fixed-point-methods.md"
         }
       ],
       "related": [
