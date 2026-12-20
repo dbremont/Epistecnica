@@ -182527,7 +182527,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add the Alpha Sources catalogue: alpha definition, expanded origins of alpha, strategy families, mapping to sources, research priorities, multi-domain scoring and evidence discipline."
+    "summary": "Add the Alpha Sources catalogue: alpha definition, expanded origins of alpha, strategy families, mapping to sources, research priorities, multi-domain scoring and evidence discipline.",
+    "commit": "7a46827d6c151df7b5cd025169b374eca1888e58"
    }
   ]
  },
@@ -189618,7 +189619,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Link the alpha-type research question to the Alpha Sources catalogue."
+    "summary": "Link the alpha-type research question to the Alpha Sources catalogue.",
+    "commit": "7a46827d6c151df7b5cd025169b374eca1888e58",
+    "before": "203f019a64ad96a7622fae6745ae4f05515850a0"
    }
   ]
  },
@@ -189966,7 +189969,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add Alpha Sources to the technique catalogue."
+    "summary": "Add Alpha Sources to the technique catalogue.",
+    "commit": "7a46827d6c151df7b5cd025169b374eca1888e58",
+    "before": "203f019a64ad96a7622fae6745ae4f05515850a0"
    }
   ]
  },
@@ -190021,7 +190026,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a link to the Alpha Sources catalogue."
+    "summary": "Add a link to the Alpha Sources catalogue.",
+    "commit": "7a46827d6c151df7b5cd025169b374eca1888e58",
+    "before": "203f019a64ad96a7622fae6745ae4f05515850a0"
    }
   ]
  },
