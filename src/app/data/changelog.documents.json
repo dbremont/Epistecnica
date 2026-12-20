@@ -26880,7 +26880,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add John J. Murphy's Technical Analysis of the Financial Markets (1999) as the standard practitioner reference for technical analysis."
+    "summary": "Add John J. Murphy's Technical Analysis of the Financial Markets (1999) as the standard practitioner reference for technical analysis.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6"
    }
   ]
  },

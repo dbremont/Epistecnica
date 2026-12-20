@@ -111183,7 +111183,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add CAN SLIM to the investment strategies table and shared techniques links."
+    "summary": "Add CAN SLIM to the investment strategies table and shared techniques links.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
+    "before": "0f71d931b16bfbc75469de0102ad04625874c678"
    }
   ]
  },
@@ -182525,7 +182527,8 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add the CAN SLIM growth-stock strategy note covering the seven criteria, buy-point and stop-loss process, evidence and critique, and QAs."
+    "summary": "Add the CAN SLIM growth-stock strategy note covering the seven criteria, buy-point and stop-loss process, evidence and critique, and QAs.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6"
    }
   ]
  },
@@ -189941,7 +189944,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add the missing trading methodologies to the technique catalogue, mark entries without dedicated notes, and add a strategy-families map."
+    "summary": "Add the missing trading methodologies to the technique catalogue, mark entries without dedicated notes, and add a strategy-families map.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
+    "before": "0f71d931b16bfbc75469de0102ad04625874c678"
    }
   ]
  },
@@ -189971,7 +189976,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a See Also link to Murphy's Technical Analysis of the Financial Markets (1999)."
+    "summary": "Add a See Also link to Murphy's Technical Analysis of the Financial Markets (1999).",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
+    "before": "0f71d931b16bfbc75469de0102ad04625874c678"
    }
   ]
  },
@@ -190366,7 +190373,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Fill the ETF note with structure and creation/redemption mechanics, replication forms, costs and risks, comparison with mutual funds, and QAs on NAV arbitrage, classification, market dynamics and risk."
+    "summary": "Fill the ETF note with structure and creation/redemption mechanics, replication forms, costs and risks, comparison with mutual funds, and QAs on NAV arbitrage, classification, market dynamics and risk.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
+    "before": "0f71d931b16bfbc75469de0102ad04625874c678"
    }
   ]
  },
@@ -190938,7 +190947,9 @@
    {
     "date": "2026-12-19",
     "kind": "docs",
-    "summary": "Add a methods-and-guarantees table (method, description, role, history) and a QA on how fixed-point methods can be alternatives to optimization methods."
+    "summary": "Add a methods-and-guarantees table (method, description, role, history) and a QA on how fixed-point methods can be alternatives to optimization methods.",
+    "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
+    "before": "0f71d931b16bfbc75469de0102ad04625874c678"
    }
   ]
  }
