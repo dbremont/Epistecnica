@@ -111757,7 +111757,9 @@
    {
     "date": "2026-12-20",
     "kind": "docs",
-    "summary": "Link the Trader Catalogue from the trading techniques list."
+    "summary": "Link the Trader Catalogue from the trading techniques list.",
+    "commit": "4a49015d22f8c1b0a9a36a71663248146ff8524e",
+    "before": "d38f02646321a04138de8f412f35a20387e46836"
    }
   ]
  },
@@ -182559,7 +182561,8 @@
    {
     "date": "2026-12-20",
     "kind": "docs",
-    "summary": "Add more useful practitioners, a volatility and tail-risk section, and a women practitioners roster with references."
+    "summary": "Add more useful practitioners, a volatility and tail-risk section, and a women practitioners roster with references.",
+    "commit": "4a49015d22f8c1b0a9a36a71663248146ff8524e"
    }
   ]
  },
