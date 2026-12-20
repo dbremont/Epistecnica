@@ -280,6 +280,7 @@ It is not ambiguous with **investment**: the two share instruments and venues, a
 - [Short Selling](/view.html?p=notes/technica/finance/technique/short.md) — profiting from a decline, shared with investment.
 - [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the factor reading of returns.
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
+- [Trader Catalogue](trader-catalogue.md) — the practitioners to study, their claimed edges, lessons and failure cases.
 
 ## References
 

@@ -111753,6 +111753,11 @@
     "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae",
     "before": "c92a09e3c638ef107df98578740eca8b9710ed05"
+   },
+   {
+    "date": "2026-12-20",
+    "kind": "docs",
+    "summary": "Link the Trader Catalogue from the trading techniques list."
    }
   ]
  },
@@ -182540,6 +182545,21 @@
     "kind": "docs",
     "summary": "Add the CAN SLIM growth-stock strategy note covering the seven criteria, buy-point and stop-loss process, evidence and critique, and QAs.",
     "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/trading/trader-catalogue.md",
+  "logs": [
+   {
+    "date": "2026-12-20",
+    "kind": "docs",
+    "summary": "Add the Trader Catalogue: a study list of technical, fundamental, macro, systematic, short-selling and market-making practitioners, failure cases, study method and QAs."
+   },
+   {
+    "date": "2026-12-20",
+    "kind": "docs",
+    "summary": "Add more useful practitioners, a volatility and tail-risk section, and a women practitioners roster with references."
    }
   ]
  },
