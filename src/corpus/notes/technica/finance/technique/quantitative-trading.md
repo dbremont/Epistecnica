@@ -152,6 +152,7 @@ Links quant systems to business strategy and external constraints.
 ## References
 
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the shared technique shelf this note belongs to.
+- [Alpha Sources](/view.html?p=notes/technica/finance/technique/alpha-sources.md) — where alpha can originate and the strategy families that harvest it.
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this technique serves.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the allocation activity that uses the same strategies.
 - [Corporate Finance](/view.html?p=notes/technica/finance/corporate/readme.md) — the firm-side financing reading.

@@ -182522,6 +182522,16 @@
   ]
  },
  {
+  "file_path": "technica/finance/technique/alpha-sources.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add the Alpha Sources catalogue: alpha definition, expanded origins of alpha, strategy families, mapping to sources, research priorities, multi-domain scoring and evidence discipline."
+   }
+  ]
+ },
+ {
   "file_path": "technica/finance/technique/can-slim.md",
   "logs": [
    {
@@ -189604,6 +189614,11 @@
     "summary": "Updated the Computational Financial Agent link after the note moved to the finance root.",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Link the alpha-type research question to the Alpha Sources catalogue."
    }
   ]
  },
@@ -189947,6 +189962,11 @@
     "summary": "Add the missing trading methodologies to the technique catalogue, mark entries without dedicated notes, and add a strategy-families map.",
     "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
     "before": "0f71d931b16bfbc75469de0102ad04625874c678"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add Alpha Sources to the technique catalogue."
    }
   ]
  },
@@ -189997,6 +190017,11 @@
     "summary": "Retitle the note from Quantitative Investment (QI) to Quantitative Trading (QT) now that it sits in the shared technique shelf.",
     "commit": "acbaec14ff60c7989c8aaeba8f4667ffdadf4b50",
     "before": "3f75c263885ca907738193d3034255d57819578b"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a link to the Alpha Sources catalogue."
    }
   ]
  },

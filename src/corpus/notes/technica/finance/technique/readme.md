@@ -19,6 +19,7 @@ tags: [note, finance, technique, catalog]
 | **Discount Rate** | The opportunity cost used by discounting. | Investment, Valuation, Corporate Finance | [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) |
 | **Discount Factor** | The multiplier a discount rate produces for a date. | Investment, Valuation | [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) |
 | **Factor Models** | Explains returns through common factors and exposures. | Investment, Modelling | [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) |
+| **Alpha Sources** | Catalogues where alpha can originate (information, analytical, behavioural, structural, risk-bearing and more) and the strategy families that harvest it. | Investment, Trading, Modelling | [Alpha Sources](/view.html?p=notes/technica/finance/technique/alpha-sources.md) |
 | **Mean Reversion / Statistical Arbitrage** | Bets deviations from a mean or a cointegrated spread revert; pairs trading and market-neutral portfolios. | Investment, Trading | — |
 | **Value Investing** | Buys below intrinsic value with a margin of safety; fundamental, long-horizon selection. | Investment | — |
 | **Growth and Quality Investing** | Buys growing, durable, high-return businesses; GARP and quality growth. | Investment | — |

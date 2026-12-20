@@ -214,7 +214,7 @@ What is the use of this for market data?
 - (**signal horizon**) (alpha horizon)
 - https://en.wikipedia.org/wiki/Multiple_comparisons_problem
 - Many reported market patterns are conditional on researcher-defined parameters (lookback windows, thresholds, smoothing methods, etc.). As a result, the observed pattern may be an artifact of those choices rather than an intrinsic property of the market.
-- Which are the different types of alpha  (signals)?
+- Which are the different types of alpha  (signals)? See [Alpha Sources](/view.html?p=notes/technica/finance/technique/alpha-sources.md) for the catalogue of alpha origins and strategy families.
     - Trend Alpha
     - Mean Reversion Alpha
     - Value Alpha
