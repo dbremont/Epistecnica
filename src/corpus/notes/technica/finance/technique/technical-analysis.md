@@ -79,6 +79,7 @@ tags: [note, finance, technique, trading]
 ## See Also
 
 - [On the Rational Use of Technical Analysis](/view.html?p=notes/technica/finance/technique/an-essay-on-the-rational-use-of-technical-analysis.md) — how to use the chart as an instrument rather than an oracle.
+- [Murphy, Technical Analysis of the Financial Markets (1999)](/view.html?p=documents/books/murphy-1999-technical-analysis-financial-markets-comprehensive-guide-trading-methods-applications.md) — the standard practitioner manual of chart reading, indicators and trading-system design.
 
 ## References
 

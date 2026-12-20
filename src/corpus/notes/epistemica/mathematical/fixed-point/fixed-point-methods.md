@@ -15,24 +15,20 @@ order: 1
 
 > **Boundary.** Fixed-point finding is not universally the same as optimization. Optimization selects an element that minimizes or maximizes an objective under constraints; fixed-point finding requires a state to be invariant under a specified transformation. Many problems can be rewritten in either language, and some optimality conditions are fixed-point equations, but the formulations differ in what they ask, which structure they expose and which algorithms apply. Likewise, a fixed point is not automatically stable, unique or computationally accessible.
 
-## Optimization versus fixed-point finding
-
-| Question | Optimization | Fixed-point finding |
-| --- | --- | --- |
-| **Problem** | Choose $x$ to minimize or maximize an objective $J(x)$ over feasible $x$ | Find $x$ satisfying $F(x)=x$, or $x\in F(x)$ for a correspondence |
-| **Criterion** | Objective value and optimality conditions | Invariance, self-consistency or mutual compatibility |
-| **Typical methods** | Gradient descent, Newton-type methods, linear/convex programming, dynamic programming | Fixed-point iteration, contraction methods, extra-gradient methods, homotopy/simplicial methods |
-| **What can go wrong** | Local optima, infeasibility, poor conditioning | Cycles and oscillation, non-contractive maps, multiple or non-existent fixed points, non-constructive existence theorems |
-| **Relation** | A first-order condition or best-response map can be written as a fixed-point equation | An invariant state can sometimes be encoded as an objective, but not always naturally |
-
-> The distinction is a change of problem formulation, not a claim that one paradigm universally replaces the other. [Optimization](/view.html?p=notes/epistemica/optimization/optimization.md) remains the right formulation when there is a single objective to extremize; fixed-point finding becomes central when multiple agents, mutually dependent decisions or self-consistent expectations must agree.
-
 ## Methods and guarantees
 
-- **Fixed-point iteration (Picard iteration).** Start from $x_0$ and set $x_{n+1}=F(x_n)$. If $F$ is a contraction on a complete metric space, the [Banach fixed-point theorem](/view.html?p=notes/epistemica/meta/construction/mathematical/banach-fixed-point-theorem.md) gives a unique fixed point and a geometric error bound. For a merely continuous map, the sequence may diverge or converge slowly, and different starting points may reach different fixed points.
-- **Contraction and monotone methods.** [Contraction Mapping](/view.html?p=notes/epistemica/mathematical/method/reduction/contraction-mapping.md) and [Complete Space](/view.html?p=notes/epistemica/mathematical/space/complete-space.md) provide the standard existence-and-uniqueness package. Monotone iteration on a complete lattice or domain reaches least or greatest fixed points under continuity assumptions (Knaster–Tarski).
-- **Extra-gradient and operator methods.** For monotone or saddle-point problems, naive gradient steps can circulate around a fixed point instead of approaching it. Extra-gradient methods evaluate the operator at a predicted point and correct the step direction; they are associated with variational inequalities, monotone operator equations and min-max games, not just scalar minimization.
-- **Homotopy and simplicial methods.** Existence proofs such as Brouwer and Kakutani do not directly give algorithms. Constructive approaches follow a path or subdivide a domain to approximate a fixed point; Herbert Scarf's simplicial method made this concrete for economic equilibrium computation.
+A method needs a way to produce or approximate a fixed point; the theorem beside it explains when the scheme is justified.
+
+| Method | Description | Role | History |
+| --- | --- | --- | --- |
+| **Fixed-point finding** | Solve $F(x)=x$, or $x\in F(x)$ for a correspondence, by iteration or by a constructive existence proof. | General framework for finding self-consistent states. | Fixed-point theory emerged with Poincaré, Brouwer, Lefschetz, von Neumann and others in the 20th century. |
+| **Fixed-point iteration (Picard iteration)** | Start from $x_0$ and set $x_{n+1}=F(x_n)$. | Basic constructive scheme; converges under contraction, may diverge or be non-unique otherwise. | Émile Picard, 1890s. |
+| **Banach fixed-point theorem** | A contraction on a complete metric space has a unique fixed point. | Establishes existence and uniqueness, with a geometric error bound and convergence from any starting point. | Stefan Banach, 1922. |
+| **Monotone and lattice iteration** | Iterate a monotone map on a complete lattice from the bottom or top. | Finds least or greatest fixed points under continuity or monotonicity assumptions. | Knaster–Tarski, 1955. |
+| **Extra-gradient method** | Evaluate the operator at a predicted point and correct the update direction. | Finds monotone or saddle-point equilibria where naive gradient steps oscillate or spiral outward. | G. M. Korpelevich, 1976. |
+| **Homotopy and simplicial methods** | Follow a path or subdivide the domain to approximate a fixed point. | Turns non-constructive existence theorems (Brouwer, Kakutani) into computable procedures, notably for economic equilibrium. | Brouwer (1911), Kakutani (1941), Herbert Scarf (1967). |
+
+- **Contraction and completeness.** [Contraction Mapping](../method/reduction/contraction-mapping.md) and [Complete Space](../space/complete-space.md) are the standard hypotheses behind the [Banach fixed-point theorem](/view.html?p=notes/epistemica/meta/construction/mathematical/banach-fixed-point-theorem.md). For a merely continuous map, the sequence may diverge or converge slowly, and different starting points may reach different fixed points.
 - **Decentralized computation.** A fixed-point formulation can be solved by local update rules in which agents respond to local information, without a single central optimizer holding every objective and constraint. Whether convergence is guaranteed depends on the operator, step size, monotonicity or contraction properties and the information pattern.
 
 ## Fixed-point finding as a general computational paradigm
@@ -57,6 +53,24 @@ Financial systems often involve multiple interacting agents whose decisions depe
 | **Asset-pricing equilibrium** | Asset prices are consistent with agents' expectations, constraints and optimal decisions | Equilibrium asset pricing |
 
 > Brouwer and Kakutani fixed-point theorems supply existence results for many of these formulations, while Scarf's simplicial algorithm and related equilibrium methods address computation. An equilibrium need not be stable: fixed-point existence and market clearing say nothing by themselves about whether a disturbance returns the system to that state. See [General Equilibrium Theory](/view.html?p=notes/epistemica/singular/general-equilibrium-theory.md), [Game Theory](/view.html?p=notes/epistemica/singular/game.md), [Mechanism Design](/view.html?p=notes/social/collective/governance/domain/mechanism-design.md) and [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md).
+
+## QA
+
+### How can fixed-point methods be alternatives to optimization methods?
+
+> Fixed-point methods are an alternative **formulation**, not a universal replacement. Optimization asks which feasible state gives the best value of an objective $J(x)$; fixed-point finding asks which state is unchanged by a transformation $T$, or belongs to its own best response. Many problems can be written either way, but the two ask different questions and expose different structure.
+
+| Question | Optimization | Fixed-point finding |
+| --- | --- | --- |
+| **Problem** | Choose $x$ to minimize or maximize $J(x)$ over feasible $x$ | Find $x$ satisfying $F(x)=x$, or $x\in F(x)$ for a correspondence |
+| **Criterion** | Objective value and optimality conditions | Invariance, self-consistency or mutual compatibility |
+| **Typical methods** | Gradient descent, Newton-type methods, linear/convex programming, dynamic programming | Fixed-point iteration, contraction methods, extra-gradient methods, homotopy/simplicial methods |
+| **What can go wrong** | Local optima, infeasibility, poor conditioning | Cycles and oscillation, non-contractive maps, multiple or non-existent fixed points, non-constructive existence theorems |
+| **Relation** | A first-order condition or best-response map can be written as a fixed-point equation | An invariant state can sometimes be encoded as an objective, but not always naturally |
+
+- **Why use it.** Self-consistent systems — Nash or market equilibria, recursive and implicit definitions, dynamic models, and decentralized multi-agent updates — need not have a single objective to minimize. Extra-gradient methods also avoid the oscillation or outward spiralling that naive gradient steps can show around a fixed point.
+- **How optimality becomes a fixed point.** For smooth unconstrained $J$, the first-order condition is $\nabla J(x^*)=0$, which rearranges to $x^*=x^*-\alpha\nabla J(x^*)$; setting $T(x)=x-\alpha\nabla J(x)$ makes gradient descent the fixed-point iteration $x_{n+1}=T(x_n)$. Crucially, a fixed point of $T$ is only a **stationary point**, not necessarily a minimum: convexity or second-order conditions are still needed to establish optimality.
+- **What it does not settle.** A fixed point need not be optimal, unique or stable, and existence does not imply an accessible algorithm. [Optimization](/view.html?p=notes/epistemica/optimization/optimization.md) remains the right formulation when there is a single objective to extremize; fixed-point finding becomes central when multiple agents, mutually dependent decisions or self-consistent expectations must agree.
 
 ## Related
 

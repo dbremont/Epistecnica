@@ -77,6 +77,7 @@ tags: [note, finance, firm, investment]
 | **Index Investing** | Tracks a market index | Low-cost, passive strategy, broadly diversified | Broad market exposure, cost-efficient |
 | **[Quantitative Investing](/view.html?p=notes/technica/finance/technique/quantitative-trading.md)** | Uses data-driven analysis | Algorithm-based, leverages statistical models | High-frequency trading, systematic investing |
 | **[Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md)** | Follows market trends | Buys trending assets, assumes continuation of price movement | Short-term returns, often used in volatile markets |
+| **[CAN SLIM](/view.html?p=notes/technica/finance/technique/can-slim.md)** | Screens leading growth stocks on earnings and relative strength | Combines fundamental criteria (C, A, N, I), supply/demand (S) and market direction (M) with breakout entries and a 7–8% stop-loss | Growth-stock selection, active investors and traders |
 | **Contrarian Investing** | Opposes market sentiment | Buys assets during downturns, expects market reversal | Long-term value capture, high risk tolerance |
 | **Fundamental Analysis** | Analyzes company fundamentals | Evaluates financial statements, management quality | Stock selection, long-term investing |
 | **[Technical Analysis](/view.html?p=notes/technica/finance/technique/technical-analysis.md)** | Studies price patterns and indicators | Uses charts and historical price data for trade timing | Short-term trading, market timing |
@@ -185,6 +186,7 @@ The techniques shared with trading and valuation are catalogued in [Technique](/
 - [Discount Rate](/view.html?p=notes/technica/finance/technique/discount-rate.md) — the opportunity-cost parameter the technique uses.
 - [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) — the multiplier the rate produces for a date.
 - [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following strategy shared with trading.
+- [CAN SLIM](/view.html?p=notes/technica/finance/technique/can-slim.md) — the growth-stock strategy shared with trading.
 - [Short Selling](/view.html?p=notes/technica/finance/technique/short.md) — the decline-profit technique shared with trading.
 - [Dollar-Cost Averaging](/view.html?p=notes/technica/finance/investment/dollar-cost-averaging.md) — the fixed-amount purchase technique owned by this shelf.
 

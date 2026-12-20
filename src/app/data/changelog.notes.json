@@ -111179,6 +111179,11 @@
     "summary": "Link the Trader–Investor Behavioral Pathology Catalog from the references.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae",
     "before": "c92a09e3c638ef107df98578740eca8b9710ed05"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add CAN SLIM to the investment strategies table and shared techniques links."
    }
   ]
  },
@@ -182515,6 +182520,16 @@
   ]
  },
  {
+  "file_path": "technica/finance/technique/can-slim.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add the CAN SLIM growth-stock strategy note covering the seven criteria, buy-point and stop-loss process, evidence and critique, and QAs."
+   }
+  ]
+ },
+ {
   "file_path": "technica/general/agrotecnica/readme.md",
   "logs": [
    {
@@ -189917,6 +189932,16 @@
     "summary": "Point the catalogue at the fin-research repository as the research toolbox behind the shared techniques.",
     "commit": "75cbb1457542fe42b611e32e5b86e2e053ccbf20",
     "before": "175555cef6af5bf7c13b4f3b3881788e142c432f"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add CAN SLIM to the technique catalogue."
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add the missing trading methodologies to the technique catalogue, mark entries without dedicated notes, and add a strategy-families map."
    }
   ]
  },
@@ -189942,6 +189967,11 @@
     "summary": "Added Brock et al. (1992) and Fang et al. (2014) — the in-sample and out-of-sample technical-trading evidence — to Limitations and References.",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a See Also link to Murphy's Technical Analysis of the Financial Markets (1999)."
    }
   ]
  },
@@ -190327,6 +190357,16 @@
     "date": "2026-12-10",
     "kind": "fix",
     "summary": "Retarget the Stock Market link to its merged instance note after the two stock notes were consolidated."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/asset/etf.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Fill the ETF note with structure and creation/redemption mechanics, replication forms, costs and risks, comparison with mutual funds, and QAs on NAV arbitrage, classification, market dynamics and risk."
    }
   ]
  },
@@ -190894,6 +190934,11 @@
     "kind": "docs",
     "summary": "Add Fixed-Point Methods covering computation, contrast with optimization, Michael I. Jordan’s AI Frontiers 2026 argument and finance equilibrium applications.",
     "commit": "cb9bd12eb44dd3df377ccd17a93978b702c12ed1"
+   },
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add a methods-and-guarantees table (method, description, role, history) and a QA on how fixed-point methods can be alternatives to optimization methods."
    }
   ]
  }

@@ -26875,6 +26875,16 @@
   ]
  },
  {
+  "file_path": "books/murphy-1999-technical-analysis-financial-markets-comprehensive-guide-trading-methods-applications.md",
+  "logs": [
+   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "summary": "Add John J. Murphy's Technical Analysis of the Financial Markets (1999) as the standard practitioner reference for technical analysis."
+   }
+  ]
+ },
+ {
   "file_path": "books/murphy-2022-probabilistic-machine-learning-introduction-mit.md",
   "logs": [
    {
