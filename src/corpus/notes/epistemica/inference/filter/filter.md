@@ -142,8 +142,8 @@ Every filter involves trade-offs.
 | **Filter** | **Description** | **Typical Usage** |
 | --- | --- | --- |
 | Identity Filter | Returns the input unchanged | Baseline/reference |
-| [Moving Average (SMA)](/view.html?p=notes/epistemica/inference/filter/moving-average.md) | Local averaging operator | Noise reduction, trend estimation |
-| [Exponential Moving Average (EMA)](/view.html?p=notes/epistemica/inference/filter/moving-average.md) | Recursive weighted average | Online smoothing, finance |
+| [Moving Average (SMA)](/view.html?p=notes/epistemica/inference/smoothing/moving-average.md) | Local averaging operator | Noise reduction, trend estimation |
+| [Exponential Moving Average (EMA)](/view.html?p=notes/epistemica/inference/smoothing/moving-average.md) | Recursive weighted average | Online smoothing, finance |
 | Gaussian Filter | Convolution with a Gaussian kernel | Image processing, signal denoising |
 | Median Filter | Replaces each sample with the neighborhood median | Removing impulsive (salt-and-pepper) noise |
 | Wiener Filter | Minimum mean-square-error linear estimator | Signal restoration under Gaussian noise |
@@ -163,7 +163,7 @@ Every filter involves trade-offs.
 | Band-Pass Filter | Keeps only a frequency band | Spectral analysis |
 | Band-Stop (Notch) Filter | Removes a frequency band | Noise removal (e.g., 50/60 Hz) |
 | Matched Filter | Maximizes SNR for a known signal | Radar, communications |
-| Savitzky–Golay Filter | Local polynomial regression | Spectroscopy, preserving peaks |
+| [Savitzky–Golay Filter](/view.html?p=notes/epistemica/inference/smoothing/savitzky-golay.md) | Local polynomial regression | Spectroscopy, preserving peaks |
 | Bilateral Filter | Edge-preserving nonlinear smoothing | Computer vision |
 | Total Variation Filter | Optimization-based denoising | Image reconstruction |
 | Wavelet Filter | Removes wavelet coefficients at selected scales | Denoising, multiscale analysis |
@@ -171,6 +171,8 @@ Every filter involves trade-offs.
 | Morphological Filter | Uses dilation/erosion operators | Image morphology |
 | Adaptive Filter (LMS/RLS) | Parameters adapt over time | Echo cancellation, adaptive control |
 | Recursive Least Squares (RLS) Filter | Adaptive least-squares estimator | Online system identification |
+
+> The estimators whose objective is the smoothed signal itself — moving average, Savitzky–Golay and future smoothers — are gathered in the [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) family.
 
 ## QA
 

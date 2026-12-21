@@ -26,6 +26,6 @@ tags: [note, nature, observation, spectroscopy]
 ## References
 
 - [Angle-resolved photoemission spectroscopy — Wikipedia](https://en.wikipedia.org/wiki/Angle-resolved_photoemission_spectroscopy)
-- [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the catalogue this technique belongs to
+- [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the catalogue this technique belongs to
 - [Spectroscopy](/view.html?p=notes/nature/spectroscopy.md) — the family
 - [Photoelectric effect](/view.html?p=notes/nature/photoelectric-effect.md) — the effect the measurement rests on

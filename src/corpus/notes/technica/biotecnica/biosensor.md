@@ -86,4 +86,4 @@ The concept under evaluation is **Biosensor**, defined above as *an analytical i
 - https://en.wikipedia.org/wiki/Biosensor
 - https://en.wikipedia.org/wiki/Biosignal
 - [Biotecnica](/view.html?p=notes/technica/biotecnica/readme.md) — the shelf this instrument belongs to
-- [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the catalogue this technique belongs to
+- [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the catalogue this technique belongs to

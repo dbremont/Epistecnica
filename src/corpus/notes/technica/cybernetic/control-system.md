@@ -64,4 +64,4 @@ tags: [note, control, cybernetics, automation, technique]
 - [Automation Regime](/view.html?p=notes/technica/production/industry/imachinary/automation-regime.md) — the regime the control system instantiates
 - [System](/view.html?p=notes/technica/cybernetic/system/system.md) — the cybernetic reading of the plant
 - [Robotic System](/view.html?p=notes/technica/robotecnica/robotic-system.md) — the control loop with a body
-- [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the sensor side of the loop
+- [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the sensor side of the loop

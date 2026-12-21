@@ -19,7 +19,7 @@ tags: [note, nature, natural-system, observation]
 
 ## References
 
-- [Observation Technology and Method Catalog](/corpus/notes/epistemica/observation/organon.html) — the family's entry in the catalogue
+- [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the family's entry in the catalogue
 - [Microscopy — Wikipedia](https://en.wikipedia.org/wiki/Microscopy)
 - [Philosophia Naturalis et Operis](/view.html?p=notes/philosophia-naturalis-et-operis.md) — the natural-element schema
 

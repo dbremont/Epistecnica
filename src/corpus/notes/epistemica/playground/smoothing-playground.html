@@ -1,0 +1,2539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoothing Playground</title>
+  <link rel="icon" href="/img/favicon.ico">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
+      --accent-violet: #B48EF0; --accent-violet-dim: rgba(180,142,240,0.12);
+      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
+      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
+      --good: #4ec9b0; --bad: #f87171;
+      --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
+      --accent-violet: #7a4da8; --accent-violet-dim: rgba(122,77,168,0.10);
+      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
+      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
+      --good: #10796a; --bad: #b3261e;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary);
+      min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    body.no-scroll { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    [hidden] { display: none !important; }
+    #ambientCanvas { position: fixed; top: 0; left: 0; z-index: 0; opacity: 0.4; pointer-events: none; }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
+    .crumbs a { color: var(--text-muted); } .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
+    .site-nav .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .site-nav .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; color: var(--text-primary); }
+    .site-nav .nav-mark { height: 26px; width: auto; }
+    .site-nav .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .site-nav .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
+    .site-footer .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer a:hover { color: var(--accent-cyan); }
+
+    .intro { font-size: 0.9rem; line-height: 1.75; color: var(--text-secondary); margin-bottom: 2rem; max-width: 84ch; }
+    .intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .intro a:hover { border-color: var(--accent-cyan); }
+
+    button { font-family: var(--font-body); font-size: 12px; font-weight: 600; padding: 8px 13px; border-radius: 9px;
+      border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--text-primary); cursor: pointer; transition: border-color .16s ease, color .16s ease, background .16s ease; }
+    button:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    button.primary { background: var(--accent-cyan-dim); border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    button.gold { background: var(--accent-gold-dim); border-color: var(--accent-gold); color: var(--accent-gold); }
+    button.ghost { background: transparent; }
+    button.small { padding: 5px 10px; font-size: 11px; }
+    button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+
+    /* ---------- empty state ---------- */
+    .empty-state { border: 1px dashed var(--border-subtle); border-radius: 18px; padding: 4rem 1.5rem 4.2rem; text-align: center;
+      background: radial-gradient(ellipse at 50% 0%, var(--accent-gold-dim), transparent 62%), var(--card-bg); }
+    .empty-state .glyph { font-family: var(--font-display); font-size: 2.6rem; color: var(--accent-gold); line-height: 1; margin-bottom: 0.8rem; }
+    .empty-state h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.45rem; }
+    .empty-state p { color: var(--text-muted); font-size: 0.86rem; max-width: 52ch; margin: 0 auto; line-height: 1.65; }
+    .empty-actions { display: flex; gap: 0.65rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
+    .empty-actions button { padding: 9px 16px; }
+
+    /* ---------- workspace / toolbar ---------- */
+    .workspace { display: block; }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 0.9rem; }
+    .dataset-chip { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-mono); font-size: 0.58rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+    .dataset-chip .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-gold); box-shadow: 0 0 0 3px var(--accent-gold-dim); }
+    .dataset-chip b { color: var(--text-secondary); font-weight: 500; }
+    .toolbar-actions { display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: center; }
+    .toolbar-actions button.on { border-color: var(--accent-cyan); color: var(--accent-cyan); background: var(--accent-cyan-dim); }
+    .count-pill { display: inline-block; font-family: var(--font-mono); font-size: 9px; padding: 1px 5px; border-radius: 99px;
+      background: var(--accent-gold-dim); color: var(--accent-gold); margin-left: 0.35rem; }
+
+    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.05rem 1.2rem; margin-bottom: 1rem; }
+    .panel h2 { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+    .panel h2 .spacer { flex: 1; }
+    .sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); letter-spacing: 0; text-transform: none; }
+
+    .chart-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 0.35rem; }
+    .chart-head .title-row { display: flex; align-items: baseline; gap: 0.55rem; flex-wrap: wrap; }
+    .chart-head .title-row h2 { margin: 0; }
+    .chart-wrap { position: relative; width: 100%; height: 410px; min-height: 280px; }
+    #chart { display: block; width: 100%; height: 100%; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.95rem; margin-top: 0.5rem; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-secondary); }
+    .legend .li { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .legend .sw { display: inline-block; width: 16px; height: 2px; border-radius: 2px; }
+    .legend .sw.dash { background: none; border-top: 2px dashed var(--text-primary); height: 0; }
+    .legend .sw.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--text-muted); }
+    #tooltip { position: absolute; pointer-events: none; display: none; z-index: 10; background: var(--bg-card);
+      border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.45rem 0.6rem; font-family: var(--font-mono);
+      font-size: 10px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 8px 24px rgba(0,0,0,0.25); min-width: 150px; }
+    #tooltip .tt-head { color: var(--text-muted); margin-bottom: 0.2rem; }
+    #tooltip .tt-row { display: flex; justify-content: space-between; gap: 1rem; }
+    #tooltip .tt-row b { color: var(--text-primary); font-weight: 500; }
+    #tooltip .tt-name { display: inline-flex; align-items: center; gap: 0.35rem; }
+    #tooltip .tt-sw { display: inline-block; width: 8px; height: 2px; }
+
+    .lower-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1rem; }
+    .hist-wrap { width: 100%; height: 175px; }
+    #histCanvas { display: block; width: 100%; height: 100%; }
+    .hist-legend { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.2rem; font-family: var(--font-mono); font-size: 9px; color: var(--text-muted); }
+    .hist-legend .li { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .hist-legend .sw { width: 9px; height: 9px; border-radius: 2px; }
+    .kv { display: grid; grid-template-columns: minmax(95px, 0.75fr) 1.25fr; gap: 0.28rem 0.7rem; font-size: 11.5px; }
+    .kv dt { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    .kv dd { color: var(--text-secondary); overflow-wrap: anywhere; }
+
+    .table-wrap { width: 100%; overflow-x: auto; }
+    table.metrics { width: 100%; border-collapse: collapse; font-size: 11.5px; font-variant-numeric: tabular-nums; min-width: 720px; }
+    table.metrics th { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--text-muted); text-align: right; padding: 0 0.5rem 0.45rem 0; border-bottom: 1px solid var(--border-subtle); font-weight: 500; }
+    table.metrics th:first-child { text-align: left; }
+    table.metrics td { padding: 0.42rem 0.5rem 0.42rem 0; text-align: right; border-bottom: 1px solid var(--border-subtle); color: var(--text-secondary); }
+    table.metrics td:first-child { text-align: left; color: var(--text-primary); }
+    table.metrics tr:last-child td { border-bottom: 0; }
+    table.metrics td.best { color: var(--good); font-weight: 600; }
+    table.metrics .mname { display: inline-flex; align-items: center; gap: 0.4rem; }
+    table.metrics .mdot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    table.metrics .none { color: var(--text-muted); font-style: italic; }
+
+    /* ---------- modal / drawer ---------- */
+    .overlay { position: fixed; inset: 0; z-index: 120; background: rgba(4,5,10,0.70); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+      display: flex; align-items: center; justify-content: center; padding: 1rem; }
+    .modal { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; width: min(860px, 100%);
+      max-height: min(88vh, 780px); display: flex; flex-direction: column; box-shadow: 0 30px 90px rgba(0,0,0,0.45);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); animation: popIn .18s ease; }
+    @keyframes popIn { from { transform: translateY(6px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .modal-head { padding: 1rem 1.3rem 0.85rem; border-bottom: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .modal-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; line-height: 1.1; }
+    .icon-btn { width: 30px; height: 30px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; background: transparent; }
+    .tabs { display: flex; gap: 0.25rem; padding: 0.55rem 1.3rem 0; border-bottom: 1px solid var(--border-subtle); }
+    .tab { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; padding: 0.55rem 0.8rem; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; }
+    .tab:hover { color: var(--text-primary); }
+    .tab.on { color: var(--accent-cyan); border-bottom-color: var(--accent-cyan); }
+    .modal-body { padding: 1.1rem 1.3rem; overflow-y: auto; }
+    .modal-foot { padding: 0.8rem 1.3rem; border-top: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap; }
+    .modal-foot .foot-info { flex: 1; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); min-width: 140px; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+    .preset-row .pill { border-radius: 99px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.04em; padding: 5px 10px; font-weight: 500; }
+    .form-section { margin-bottom: 1rem; }
+    .form-section:last-child { margin-bottom: 0; }
+    .form-section .form-title { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.5rem; }
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 0.65rem 1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.28rem; min-width: 0; }
+    .field > label, .field > .lbl { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.11em; text-transform: uppercase; color: var(--text-muted); display: flex; justify-content: space-between; gap: 0.5rem; align-items: baseline; }
+    .field > label output { color: var(--accent-cyan); letter-spacing: 0.04em; text-transform: none; font-size: 0.6rem; }
+    input[type=range] { width: 100%; accent-color: var(--accent-cyan); height: 22px; }
+    select, input[type=number], input[type=text], textarea { width: 100%; background: var(--bg-void); color: var(--text-primary);
+      border: 1px solid var(--border-subtle); border-radius: 7px; padding: 6px 8px; font-size: 12px; font-family: var(--font-body); outline: none; }
+    select:focus, input:focus, textarea:focus { border-color: var(--accent-cyan); }
+    input[type=number], input[type=text], textarea { font-family: var(--font-mono); font-size: 11.5px; }
+    textarea { resize: vertical; min-height: 110px; line-height: 1.6; }
+    .manual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+    .manual-grid textarea { min-height: 168px; }
+    .manual-hint { font-family: var(--font-mono); font-size: 9.5px; line-height: 1.6; color: var(--text-muted); margin-top: 0.35rem; }
+    .manual-msg { font-family: var(--font-mono); font-size: 10px; margin-top: 0.55rem; min-height: 15px; color: var(--text-muted); }
+    .manual-msg.err { color: var(--bad); }
+    .check-line { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 12px; color: var(--text-secondary); cursor: pointer; }
+    .check-line input { accent-color: var(--accent-cyan); width: 14px; height: 14px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-top: 0.7rem; }
+
+    .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.65rem; }
+    .demo-card { text-align: left; padding: 0.8rem 0.9rem; border-radius: 10px; background: var(--bg-surface); border: 1px solid var(--border-subtle); }
+    .demo-card:hover { border-color: var(--accent-cyan); }
+    .demo-card .dn { font-size: 12.5px; font-weight: 600; color: var(--text-primary); margin-bottom: 0.2rem; }
+    .demo-card .dd { font-size: 11px; line-height: 1.5; color: var(--text-muted); font-weight: 400; }
+
+    .drawer-wrap { position: fixed; inset: 0; z-index: 130; }
+    .drawer-backdrop { position: absolute; inset: 0; background: rgba(4,5,10,0.55); backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); }
+    .drawer { position: absolute; top: 0; right: 0; bottom: 0; width: min(500px, 100vw); background: var(--bg-card);
+      border-left: 1px solid var(--border-subtle); box-shadow: -20px 0 70px rgba(0,0,0,0.35); display: flex; flex-direction: column;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); animation: slideIn .2s ease; }
+    @keyframes slideIn { from { transform: translateX(18px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .drawer-head { padding: 1.1rem 1.25rem 0.95rem; border-bottom: 1px solid var(--border-subtle); display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+    .drawer-title-wrap { min-width: 0; }
+    .drawer-sub { margin-top: 0.25rem; max-width: 34ch; color: var(--text-muted); font-size: 0.76rem; line-height: 1.5; }
+    .drawer-head-right { display: flex; align-items: center; gap: 0.55rem; flex-shrink: 0; }
+    .drawer-body { padding: 1rem 1.25rem 1.25rem; overflow-y: auto; flex: 1; }
+    .drawer-foot { padding: 0.85rem 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+    .drawer-foot button:disabled { opacity: 0.4; cursor: not-allowed; }
+    .method-grid { display: flex; flex-direction: column; gap: 0.55rem; }
+    .method-group { border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--bg-surface); overflow: hidden; }
+    .method-group.has-active { border-color: color-mix(in srgb, var(--method-color) 35%, var(--border-subtle)); }
+    .method-group-head { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.7rem 0.8rem; }
+    .method-group-head .method-swatch { opacity: 0.9; }
+    .method-group-head .name { font-size: 12.5px; font-weight: 600; color: var(--text-primary); line-height: 1.35; }
+    .method-add { flex-shrink: 0; padding: 4px 8px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.04em; border-radius: 7px; background: var(--bg-card); color: var(--accent-cyan); border: 1px solid var(--border-subtle); cursor: pointer; }
+    .method-add:hover { border-color: var(--accent-cyan); }
+    .version-list { display: flex; flex-direction: column; gap: 0.45rem; padding: 0 0.55rem 0.55rem; }
+    .version-empty { padding: 0 0.85rem 0.75rem; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
+    .method-card { border: 1px solid var(--border-subtle); border-radius: 9px; background: var(--bg-card); transition: border-color .16s ease, background .16s ease; }
+    .method-card.on { border-color: color-mix(in srgb, var(--method-color) 45%, var(--border-subtle));
+      background: linear-gradient(90deg, color-mix(in srgb, var(--method-color) 7%, transparent), var(--bg-card) 55%); }
+    .method-head { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.6rem 0.7rem; }
+    .version-label { flex: 1; min-width: 0; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); line-height: 1.4; overflow-wrap: anywhere; }
+    .method-card.on .version-label { color: var(--text-primary); }
+    .version-actions { display: flex; gap: 0.1rem; flex-shrink: 0; }
+    .version-action { width: 24px; height: 24px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--text-muted); font-size: 12px; line-height: 1; cursor: pointer; }
+    .version-action:hover { color: var(--accent-cyan); background: var(--accent-cyan-dim); }
+    .version-action.remove:hover { color: var(--bad); background: rgba(248,113,113,0.12); }
+    .method-switch { position: relative; width: 34px; height: 20px; flex-shrink: 0; margin-top: 1px; cursor: pointer; }
+    .method-switch input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; margin: 0; }
+    .switch-track { position: absolute; inset: 0; border-radius: 99px; background: var(--bg-void); border: 1px solid var(--border-subtle); transition: background .16s ease, border-color .16s ease; }
+    .switch-knob { position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--text-muted); transition: transform .16s ease, background .16s ease; }
+    .method-switch input:checked + .switch-track { background: var(--accent-cyan-dim); border-color: var(--accent-cyan); }
+    .method-switch input:checked + .switch-track .switch-knob { transform: translateX(14px); background: var(--accent-cyan); }
+    .method-switch input:focus-visible + .switch-track { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .method-swatch { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; opacity: 0.55; }
+    .method-card.on .method-swatch { opacity: 1; }
+    .method-info { flex: 1; min-width: 0; }
+    .method-name-row { display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+    .method-card .name { font-size: 12.5px; font-weight: 600; color: var(--text-secondary); line-height: 1.35; }
+    .method-card.on .name { color: var(--text-primary); }
+    .method-family { font-family: var(--font-mono); font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-gold); opacity: 0.85; white-space: nowrap; }
+    .method-desc { margin-top: 0.15rem; font-size: 10.5px; line-height: 1.5; color: var(--text-muted); font-weight: 300; }
+    .method-summary { font-family: var(--font-mono); font-size: 8.5px; color: var(--text-muted); white-space: nowrap; margin-top: 2px; flex-shrink: 0; }
+    .method-card.on .method-summary { display: none; }
+    .method-params { padding: 0 0.85rem 0.85rem; display: flex; flex-direction: column; gap: 0.65rem; }
+    .method-params[hidden] { display: none; }
+    .method-card.on .method-params { border-top: 1px solid var(--border-subtle); padding-top: 0.75rem; }
+    .pfield { display: flex; flex-direction: column; gap: 0.28rem; min-width: 0; }
+    .pfield .pl { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.02em; color: var(--text-secondary); }
+    .pfield .pl output { color: var(--accent-cyan); background: var(--accent-cyan-dim); border: 1px solid var(--accent-cyan-dim); border-radius: 99px; padding: 0.12rem 0.45rem; font-size: 9px; min-width: 2.4rem; text-align: center; }
+    .pfield input[type=range] { width: 100%; height: 22px; accent-color: var(--accent-cyan); margin: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .drawer { animation: none; }
+      .switch-track, .switch-knob, .method-card { transition: none; }
+    }
+
+    /* ---------- chapters / five-section layout ---------- */
+    .section-toc { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: -0.4rem 0 2.6rem; padding: 0.75rem 0; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+    .section-toc a { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--text-muted); display: inline-flex; align-items: baseline; gap: 0.4rem; }
+    .section-toc a:hover { color: var(--accent-cyan); }
+
+    .chapter { scroll-margin-top: 5rem; padding-top: 0.2rem; margin-bottom: 4.2rem; }
+    .chapter:last-child { margin-bottom: 0.5rem; }
+    .sec-head { margin-bottom: 1.4rem; }
+    .sec-head::before { content: ''; display: block; width: 34px; height: 1px; background: var(--accent-gold); opacity: 0.65; margin-bottom: 0.85rem; }
+    h2.sec-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(1.75rem, 3.2vw, 2.35rem); line-height: 1.15; color: var(--text-primary); margin: 0 0 0.55rem; }
+    h2.sec-title .sec-paren { font-family: var(--font-display); font-style: italic; font-weight: 300; font-size: 0.68em; color: var(--accent-gold); white-space: normal; }
+    .sec-lede { max-width: 82ch; color: var(--text-secondary); font-size: 0.9rem; line-height: 1.75; font-weight: 300; }
+    .sec-lede a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .sec-lede a:hover { border-color: var(--accent-cyan); }
+    .chapter.quiet { margin-bottom: 3.2rem; }
+    .chapter.quiet h2.sec-title { font-size: clamp(1.55rem, 2.6vw, 1.95rem); }
+
+    .micro-label { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.55rem; display: flex; align-items: center; gap: 0.55rem; }
+    .micro-label::after { content: ''; height: 1px; flex: 1; background: var(--border-subtle); }
+    .lab-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .start-actions { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+    .start-actions .sep { width: 1px; height: 18px; background: var(--border-subtle); margin: 0 0.15rem; }
+    .lab-panel { padding: 1.2rem 1.3rem 1.1rem; }
+
+    .placeholder-panel { position: relative; overflow: hidden; border: 1px dashed var(--border-subtle); border-radius: 16px; padding: 2.6rem 2rem; text-align: center;
+      background: radial-gradient(ellipse at 50% 0%, var(--accent-gold-dim), transparent 65%), var(--card-bg); }
+    .placeholder-panel::before { content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: repeating-linear-gradient(135deg, transparent 0 18px, rgba(255,255,255,0.018) 18px 19px); }
+    html[data-theme="light"] .placeholder-panel::before { background: repeating-linear-gradient(135deg, transparent 0 18px, rgba(20,22,30,0.025) 18px 19px); }
+    .placeholder-glyph { position: relative; font-family: var(--font-display); font-size: 2.3rem; line-height: 1; color: var(--accent-gold); margin-bottom: 0.65rem; }
+    .placeholder-panel h3 { position: relative; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.35rem, 2.6vw, 1.7rem); margin-bottom: 0.4rem; }
+    .placeholder-panel p { position: relative; max-width: 62ch; margin: 0 auto; color: var(--text-secondary); font-size: 0.86rem; line-height: 1.7; }
+    .placeholder-tags { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; margin-top: 1.1rem; }
+    .placeholder-tags span { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border-subtle); border-radius: 99px; padding: 0.3rem 0.65rem; background: var(--bg-surface); }
+
+    /* ---------- comparison workbench ---------- */
+    .cmp-empty { text-align: center; padding: 2.3rem 1.5rem; border-style: dashed; }
+    .cmp-empty-glyph { font-family: var(--font-display); font-size: 2.2rem; line-height: 1; color: var(--accent-gold); margin-bottom: 0.55rem; }
+    .cmp-empty h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.3rem, 2.4vw, 1.6rem); margin-bottom: 0.35rem; }
+    .cmp-empty p { max-width: 60ch; margin: 0 auto; color: var(--text-secondary); font-size: 0.84rem; line-height: 1.7; }
+    .cmp-top { display: grid; grid-template-columns: 1.42fr 0.78fr; gap: 1rem; margin-bottom: 1rem; }
+    .cmp-deep { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+    .cmp-panel { margin-bottom: 0; min-width: 0; }
+    .cmp-workbench > .panel { margin-bottom: 0; }
+    .cmp-plane-wrap { position: relative; width: 100%; height: 330px; }
+    #cmpPlane, #cmpSensCanvas { display: block; width: 100%; height: 100%; }
+    .cmp-sens-wrap { height: 210px; }
+    .cmp-tip { position: absolute; pointer-events: none; display: none; z-index: 12; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.45rem 0.6rem; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 8px 24px rgba(0,0,0,0.25); min-width: 165px; }
+    .cmp-tip .tt-head { color: var(--text-primary); margin-bottom: 0.2rem; }
+    .cmp-tip .tt-row { display: flex; justify-content: space-between; gap: 0.8rem; }
+    .cmp-tip .tt-row b { color: var(--text-primary); font-weight: 500; }
+    .cmp-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.85rem; margin-top: 0.45rem; font-family: var(--font-mono); font-size: 9px; color: var(--text-secondary); }
+    .cmp-legend .li { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .cmp-legend .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .cmp-legend .diamond { width: 7px; height: 7px; display: inline-block; transform: rotate(45deg); background: var(--text-muted); }
+    .cmp-legend .dash { width: 16px; height: 0; border-top: 1px dashed var(--accent-gold); display: inline-block; }
+    .cmp-read { display: flex; flex-direction: column; }
+    .cmp-copy { color: var(--text-secondary); font-size: 0.82rem; line-height: 1.7; margin: 0 0 0.85rem; }
+    .cmp-read-list { display: flex; flex-direction: column; gap: 0.6rem; }
+    .cmp-read-list > div { border-top: 1px solid var(--border-subtle); padding-top: 0.55rem; }
+    .cmp-read-list b { display: block; font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.11em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 0.15rem; font-weight: 500; }
+    .cmp-read-list span { display: block; color: var(--text-muted); font-size: 0.75rem; line-height: 1.55; }
+
+    .cmp-table { width: 100%; border-collapse: collapse; font-size: 11px; font-variant-numeric: tabular-nums; min-width: 760px; }
+    .cmp-table th { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--text-muted); text-align: right; padding: 0 0.55rem 0.45rem 0; border-bottom: 1px solid var(--border-subtle); font-weight: 500; white-space: nowrap; }
+    .cmp-table th:first-child, .cmp-table th:nth-child(2) { text-align: left; }
+    .cmp-table td { padding: 0.5rem 0.55rem 0.5rem 0; text-align: right; border-bottom: 1px solid var(--border-subtle); color: var(--text-secondary); }
+    .cmp-table td:first-child, .cmp-table td:nth-child(2) { text-align: left; }
+    .cmp-table tr[data-key] { cursor: pointer; }
+    .cmp-table tr[data-key]:hover td { background: var(--accent-cyan-dim); }
+    .cmp-table tr.sel td { background: var(--accent-gold-dim); }
+    .cmp-table tr:last-child td { border-bottom: 0; }
+    .cmp-table .mname { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--text-primary); }
+    .cmp-table .mdot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .cmp-table .frontier-chip { font-family: var(--font-mono); font-size: 7.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-gold); border: 1px solid var(--accent-gold-dim); border-radius: 99px; padding: 0.1rem 0.35rem; margin-left: 0.35rem; }
+    .cmp-table .param-cell { font-family: var(--font-mono); font-size: 9px; color: var(--text-muted); white-space: nowrap; }
+
+    .cmp-diff-grid { display: grid; grid-template-columns: minmax(150px, 0.72fr) 1.28fr; gap: 0.8rem; align-items: start; }
+    .cmp-heat-wrap { overflow-x: auto; }
+    .cmp-heat { border-collapse: separate; border-spacing: 2px; font-size: 9.5px; font-variant-numeric: tabular-nums; }
+    .cmp-heat th { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); font-weight: 500; padding: 0.2rem; text-align: center; max-width: 66px; }
+    .cmp-heat th.rowh { text-align: left; white-space: nowrap; max-width: none; }
+    .cmp-heat td { padding: 0; }
+    .cmp-heat-cell { width: 100%; min-width: 38px; height: 30px; padding: 0 0.2rem; border: 1px solid transparent; border-radius: 5px; background: var(--bg-surface); color: var(--text-secondary); font-family: var(--font-mono); font-size: 8.5px; font-weight: 400; cursor: pointer; }
+    .cmp-heat-cell:hover { border-color: var(--accent-cyan); color: var(--text-primary); }
+    .cmp-heat-cell.diag { cursor: default; color: var(--text-muted); background: transparent; border-color: var(--border-subtle); }
+    .cmp-heat-cell.sel { border-color: var(--accent-gold); color: var(--text-primary); box-shadow: 0 0 0 1px var(--accent-gold-dim); }
+    .cmp-diff-trace-wrap { position: relative; height: 165px; min-width: 0; }
+    #cmpDiffCanvas { display: block; width: 100%; height: 100%; }
+
+    .diag-grid { display: grid; grid-template-columns: 1.08fr 1.08fr 0.84fr; gap: 1rem; align-items: stretch; }
+    .diag-panel { margin-bottom: 0; display: flex; flex-direction: column; min-width: 0; }
+    .panel-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.7rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    .panel-head-row h2 { margin-bottom: 0; }
+    .diag-controls { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+    .diag-controls select { width: auto; max-width: 150px; font-size: 10.5px; padding: 4px 7px; border-radius: 6px; }
+    .residual-wrap { position: relative; width: 100%; height: 175px; }
+    #residualCanvas { display: block; width: 100%; height: 100%; }
+    .residual-empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 1rem; font-size: 11px; line-height: 1.6; color: var(--text-muted); background: var(--card-bg); border-radius: 8px; }
+    .residual-note { margin-top: 0.35rem; font-family: var(--font-mono); font-size: 9px; line-height: 1.55; color: var(--text-muted); }
+    .diag-summary { min-width: 0; }
+
+    .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.2rem; border-top: 1px solid var(--border-subtle); }
+    .ref-item { padding: 0.85rem 0 0.9rem; border-bottom: 1px solid var(--border-subtle); display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: baseline; }
+    .ref-tag { font-family: var(--font-mono); font-size: 0.48rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--accent-gold); border: 1px solid var(--accent-gold-dim); border-radius: 99px; padding: 0.2rem 0.48rem; white-space: nowrap; }
+    .ref-tag.external { color: var(--accent-cyan); border-color: var(--accent-cyan-dim); }
+    .ref-title { display: block; font-size: 0.88rem; font-weight: 500; color: var(--text-primary); margin-bottom: 0.12rem; }
+    .ref-title:hover { color: var(--accent-cyan); }
+    .ref-desc { display: block; font-size: 0.76rem; line-height: 1.6; color: var(--text-muted); font-weight: 300; }
+
+    .appendix-list { display: flex; flex-direction: column; gap: 0.55rem; }
+    details.appendix { border: 1px solid var(--border-subtle); border-radius: 11px; background: var(--card-bg); overflow: hidden; }
+    details.appendix summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 1.05rem; font-family: var(--font-display); font-size: 1.12rem; color: var(--text-primary); }
+    details.appendix summary::-webkit-details-marker { display: none; }
+    details.appendix summary::after { content: '+'; font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-gold); flex-shrink: 0; transition: transform .16s ease; }
+    details.appendix[open] summary::after { content: '−'; }
+    details.appendix summary:hover { color: var(--accent-cyan); }
+    details.appendix summary:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: -2px; }
+    .appendix-body { padding: 0.15rem 1.05rem 1.1rem; border-top: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.82rem; line-height: 1.7; font-weight: 300; }
+    .appendix-body p { margin: 0.7rem 0 0; max-width: 88ch; }
+    .appendix-body ul { margin: 0.7rem 0 0; padding-left: 1.3rem; }
+    .appendix-body li { margin-bottom: 0.3rem; }
+    .appendix-body li::marker { color: var(--accent-gold); }
+    .appendix-body code { font-family: var(--font-mono); font-size: 0.85em; color: var(--accent-cyan); }
+    .appendix-body table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.78rem; }
+    .appendix-body th { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 500; text-align: left; padding: 0 0.6rem 0.4rem 0; border-bottom: 1px solid var(--border-subtle); }
+    .appendix-body td { padding: 0.45rem 0.6rem 0.45rem 0; border-bottom: 1px solid var(--border-subtle); vertical-align: top; }
+    .appendix-body tr:last-child td { border-bottom: 0; }
+    .appendix-body td:first-child { color: var(--text-primary); white-space: nowrap; }
+
+    @media (max-width: 1000px) {
+      .diag-grid { grid-template-columns: 1fr 1fr; }
+      .diag-summary { grid-column: 1 / -1; }
+      .cmp-top, .cmp-deep { grid-template-columns: 1fr; }
+      .cmp-sens-wrap { height: 230px; }
+    }
+    @media (max-width: 760px) {
+      .layout { padding-left: 1.1rem; padding-right: 1.1rem; }
+      .lower-grid { grid-template-columns: 1fr; }
+      .manual-grid { grid-template-columns: 1fr; }
+      .chart-wrap { height: 320px; }
+      .site-nav .nav-inner { padding-left: 1.1rem; padding-right: 1.1rem; }
+      .empty-state { padding: 2.6rem 1.1rem 2.8rem; }
+      .method-head { gap: 0.5rem; }
+      .drawer-head, .drawer-body, .drawer-foot { padding-left: 1rem; padding-right: 1rem; }
+      .chapter { margin-bottom: 3.1rem; }
+      .diag-grid { grid-template-columns: 1fr; }
+      .diag-summary { grid-column: auto; }
+      .ref-grid { grid-template-columns: 1fr; }
+      .placeholder-panel { padding: 2rem 1.15rem; }
+      .lab-bar { align-items: flex-start; }
+      .lab-panel { padding: 1rem; }
+      .cmp-plane-wrap { height: 280px; }
+      .cmp-sens-wrap { height: 190px; }
+      .cmp-diff-grid { grid-template-columns: 1fr; }
+      .cmp-diff-trace-wrap { height: 150px; }
+    }
+  </style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+  <script src="/vendor/mathjax-setup.js"></script>
+  <script src="/vendor/mathjax/tex-svg-full.js"></script>
+</head>
+<body>
+
+<canvas id="ambientCanvas" aria-hidden="true"></canvas>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="layout">
+  <div class="note-header">
+    <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">smoothing</span></div>
+    <h1 class="note-title">Smoothing Playground</h1>
+    <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">#smoothing</span><span class="chip">#estimation</span></div>
+  </div>
+
+  <p class="intro">Choose or generate a series, then compare smoothing techniques using the observations alone. The <a href="/view.html?p=notes/epistemica/inference/smoothing/readme.md">Smoothing Technique Space</a> maps the methods; this playground lets you see their trade-offs live.</p>
+
+  <nav class="section-toc" aria-label="Playground sections">
+    <a href="#smoothing">Smoothing</a>
+    <a href="#comparison">Comparison</a>
+    <a href="#diagnostics">Diagnostics</a>
+    <a href="#references">References</a>
+    <a href="#appendix">Appendix</a>
+  </nav>
+
+  <!-- SMOOTHING -->
+  <section class="chapter" id="smoothing" aria-labelledby="smoothing-title">
+    <div class="sec-head">
+      <h2 class="sec-title" id="smoothing-title">Smoothing <span class="sec-paren">(Data and Computation)</span></h2>
+      <p class="sec-lede">Set the series and read the computation: the observations, and the active smoothers drawn over them. Change the data or tune a method and every section below follows.</p>
+    </div>
+
+    <div class="workspace" id="workspace">
+      <div class="micro-label">Data</div>
+      <div class="lab-bar">
+        <div class="dataset-chip"><span class="live-dot"></span><span id="datasetLabel">—</span></div>
+        <div class="toolbar-actions">
+          <button id="openDataBtn" title="Generate, paste, or load a case">Data…</button>
+          <button id="openSmoothersBtn" title="Choose smoothers and their parameters">Smoothers<span class="count-pill" id="smootherCount">0</span></button>
+        </div>
+      </div>
+
+      <div class="micro-label">Computation</div>
+      <div class="panel lab-panel">
+        <div class="chart-head">
+          <div class="title-row">
+            <h2 style="margin:0">Observations &amp; smoothers</h2>
+            <span class="sub" id="chartSub"></span>
+          </div>
+          <div class="sub" id="regimeLegend"></div>
+        </div>
+        <div class="chart-wrap"><canvas id="chart" aria-label="Observations and selected smoothers"></canvas><div id="tooltip"></div></div>
+        <div class="legend" id="legend"></div>
+      </div>
+
+      <p class="intro" style="margin-top:0.9rem;font-size:0.78rem;color:var(--text-muted)">
+        Dots are observations; coloured lines are the active smoothers, shown only once you enable them. Use <b>Data…</b> to change the simulation or paste a series, and <b>Smoothers…</b> to tune the methods.
+      </p>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="chapter" id="comparison" aria-labelledby="comparison-title">
+    <div class="sec-head">
+      <h2 class="sec-title" id="comparison-title">Comparison</h2>
+      <p class="sec-lede">Compare the active smoothers by what can be observed: how close each stays to the data, how rough its output is, where methods disagree, and how sensitive each is to its parameter. No winner is declared — only trade-offs.</p>
+    </div>
+
+    <div class="cmp-empty panel" id="cmpEmpty">
+      <div class="cmp-empty-glyph">⇄</div>
+      <h3 id="cmpEmptyTitle">Enable smoothers to compare</h3>
+      <p id="cmpEmptyText">Open <b>Smoothers…</b> above and enable at least two methods. The comparison workbench will appear here.</p>
+    </div>
+
+    <div class="cmp-workbench" id="cmpWorkbench" hidden>
+      <div class="cmp-top">
+        <div class="panel cmp-panel cmp-plane-panel">
+          <div class="panel-head-row">
+            <h2>Trade-off plane</h2>
+            <span class="sub" id="cmpPlaneSub"></span>
+          </div>
+          <div class="cmp-plane-wrap">
+            <canvas id="cmpPlane" aria-label="Trade-off plane of roughness versus departure from observations"></canvas>
+            <div class="cmp-tip" id="cmpPlaneTip"></div>
+          </div>
+          <div class="cmp-legend" id="cmpPlaneLegend"></div>
+        </div>
+        <div class="panel cmp-panel cmp-read">
+          <h2>Reading the plane</h2>
+          <p class="cmp-copy">Without a known signal, closeness to the observations is fidelity, not accuracy; smoothness is not correctness. The plane shows the trade-off, not a winner.</p>
+          <div class="cmp-read-list">
+            <div><b>→ Roughness</b><span>RMS of the smoothed series’ second differences. Lower is smoother.</span></div>
+            <div><b>↑ Departure</b><span>RMS of smoother − observations. Lower is closer to the data.</span></div>
+            <div><b>Frontier</b><span>Points not dominated on both axes. A frontier is a choice, not a verdict.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel cmp-panel">
+        <div class="panel-head-row">
+          <h2>Comparison matrix</h2>
+          <span class="sub">click a row to inspect its sensitivity</span>
+        </div>
+        <div class="table-wrap"><table class="cmp-table" id="cmpTable"></table></div>
+      </div>
+
+      <div class="cmp-deep">
+        <div class="panel cmp-panel">
+          <div class="panel-head-row">
+            <h2>Where smoothers disagree</h2>
+            <span class="sub" id="cmpDiffNote"></span>
+          </div>
+          <div class="cmp-diff-grid">
+            <div class="table-wrap cmp-heat-wrap"><table class="cmp-heat" id="cmpHeat"></table></div>
+            <div class="cmp-diff-trace-wrap"><canvas id="cmpDiffCanvas" aria-label="Difference trace between two smoothers"></canvas></div>
+          </div>
+          <div class="residual-note" id="cmpDiffCaption"></div>
+        </div>
+        <div class="panel cmp-panel">
+          <div class="panel-head-row">
+            <h2>Parameter sensitivity</h2>
+            <div class="diag-controls"><select id="cmpSensSel" aria-label="Smoother to sweep"></select></div>
+          </div>
+          <div class="cmp-plane-wrap cmp-sens-wrap"><canvas id="cmpSensCanvas" aria-label="Parameter sensitivity path in the trade-off plane"></canvas></div>
+          <div class="residual-note" id="cmpSensNote"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIAGNOSTICS -->
+  <section class="chapter" id="diagnostics" aria-labelledby="diagnostics-title">
+    <div class="sec-head">
+      <h2 class="sec-title" id="diagnostics-title">Diagnostics</h2>
+      <p class="sec-lede">Inspect the observation distribution, the residuals of a chosen smoother, and the dataset behind them. These are descriptive views, not a ranking — comparison belongs above.</p>
+    </div>
+    <div class="diag-grid" id="diagPanel">
+      <div class="panel diag-panel">
+        <h2 id="histTitle">Observation distribution</h2>
+        <div class="hist-wrap"><canvas id="histCanvas" aria-label="Observation distribution histogram"></canvas></div>
+        <div class="hist-legend" id="histLegend"></div>
+      </div>
+      <div class="panel diag-panel">
+        <div class="panel-head-row">
+          <h2>Residual trace</h2>
+          <div class="diag-controls">
+            <select id="diagMethodSel" aria-label="Smoother to diagnose"></select>
+          </div>
+        </div>
+        <div class="residual-wrap">
+          <canvas id="residualCanvas" aria-label="Residual trace for the selected smoother"></canvas>
+          <div class="residual-empty" id="residualEmpty" hidden>Enable at least one smoother above to trace its residuals.</div>
+        </div>
+        <div class="residual-note" id="residualNote"></div>
+      </div>
+      <div class="panel diag-panel diag-summary">
+        <h2>Dataset summary</h2>
+        <dl class="kv" id="dataSummary"></dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERENCES -->
+  <section class="chapter quiet" id="references" aria-labelledby="references-title">
+    <div class="sec-head">
+      <h2 class="sec-title" id="references-title">References</h2>
+      <p class="sec-lede">The corpus notes behind the methods and the broader accounts this playground sits inside.</p>
+    </div>
+    <div class="ref-grid">
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/readme.md">Smoothing</a><span class="ref-desc">The smoothing family, its evaluation criteria, and the technique space.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/moving-average.md">Moving Average</a><span class="ref-desc">SMA, centered, cumulative, weighted and exponential moving averages.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/savitzky-golay.md">Savitzky–Golay</a><span class="ref-desc">Local polynomial smoothing that preserves peak shape.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/kernel-smoother.md">Kernel Smoother</a><span class="ref-desc">Nadaraya–Watson, local linear/polynomial, LOESS and k-NN smoothers.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/spline-smoother.md">Spline Smoother</a><span class="ref-desc">Cubic smoothing splines, B-spline regression and P-splines.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/penalized-smoother.md">Penalized Smoother</a><span class="ref-desc">Whittaker, HP, L1 trend filtering and ridge/Tikhonov penalties.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/whittaker-smoother.md">Whittaker Smoother</a><span class="ref-desc">Difference-penalty smoother over the whole series.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/hodrick-prescott-filter.md">Hodrick–Prescott Filter</a><span class="ref-desc">Second-difference trend filter and its endpoint bias.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/l1-trend-filtering.md">L1 Trend Filtering</a><span class="ref-desc">Slope total-variation penalty; piecewise-linear trend.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/ridge-tikhonov-regularization.md">Ridge / Tikhonov Regularization</a><span class="ref-desc">Quadratic coefficient or derivative penalty as a linear smoother.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/exponential-smoothing-ets.md">Exponential Smoothing and ETS</a><span class="ref-desc">Recursive level, trend and seasonal state-space models.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md">Edge-Preserving Smoother</a><span class="ref-desc">Median, bilateral, guided, non-local means and anisotropic diffusion.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/median-filter.md">Median Filter</a><span class="ref-desc">Window median; removes impulses and preserves steps.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/weighted-median-filter.md">Weighted Median Filter</a><span class="ref-desc">Distance- or similarity-weighted median.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/bilateral-filter.md">Bilateral Filter</a><span class="ref-desc">Spatial and range weights for edge-aware averaging.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/guided-filter.md">Guided Filter</a><span class="ref-desc">Local linear model guided by a reference signal.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/non-local-means.md">Non-Local Means</a><span class="ref-desc">Patch-similarity averaging that preserves repeating texture.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/anisotropic-diffusion.md">Anisotropic Diffusion</a><span class="ref-desc">Edge-aware nonlinear diffusion.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/morphological-smoothing.md">Morphological Smoothing</a><span class="ref-desc">Opening and closing with a structuring element.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/total-variation-denoising.md">Total-Variation Denoising</a><span class="ref-desc">Piecewise-constant estimate with a TV penalty.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md">Kalman and Bayesian Smoother</a><span class="ref-desc">Family hub for state-space smoothing.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/rauch-tung-striebel-smoother.md">Rauch–Tung–Striebel Smoother</a><span class="ref-desc">Linear-Gaussian forward filter plus backward smoothing pass.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/extended-kalman-smoother.md">Extended Kalman Smoother</a><span class="ref-desc">Nonlinear smoothing by local linearisation.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/unscented-kalman-smoother.md">Unscented Kalman Smoother</a><span class="ref-desc">Derivative-free sigma-point smoothing.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/ensemble-kalman-smoother.md">Ensemble Kalman Smoother</a><span class="ref-desc">Monte Carlo ensemble smoothing for high-dimensional states.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/particle-smoother.md">Particle Smoother</a><span class="ref-desc">Sequential Monte Carlo smoothing for nonlinear non-Gaussian states.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/hidden-markov-smoother.md">Hidden Markov Smoother</a><span class="ref-desc">Forward–backward state probabilities for discrete latent states.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/gaussian-process-smoother.md">Gaussian Process Smoother</a><span class="ref-desc">Posterior mean and uncertainty bands; kriging.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/wavelet-denoising.md">Wavelet Denoising</a><span class="ref-desc">Thresholding wavelet coefficients to preserve transients.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/smoothing/economic-trend-filter.md">Economic Trend Filter</a><span class="ref-desc">HP, Baxter–King, Christiano–Fitzgerald, Hamilton and STL.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/filter/filter.md">Filter</a><span class="ref-desc">The general account of selective transformation operators.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/inference/state-estimation.md">State Estimation</a><span class="ref-desc">Filters and smoothers over dynamic states.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/signal/signal-processing.md">Signal Processing</a><span class="ref-desc">The transform toolkit behind smoothing filters.</span></div></div>
+      <div class="ref-item"><span class="ref-tag">note</span><div><a class="ref-title" href="/view.html?p=notes/epistemica/meta/theory/coarse-graining.md">Coarse-Graining</a><span class="ref-desc">How smoothing relates to approximation and aggregation.</span></div></div>
+      <div class="ref-item"><span class="ref-tag external">external</span><div><a class="ref-title" href="https://en.wikipedia.org/wiki/Smoothing" target="_blank" rel="noopener">Smoothing — Wikipedia</a><span class="ref-desc">A general encyclopedic entry point to data smoothing.</span></div></div>
+    </div>
+  </section>
+
+  <!-- APPENDIX -->
+  <section class="chapter quiet" id="appendix" aria-labelledby="appendix-title">
+    <div class="sec-head">
+      <h2 class="sec-title" id="appendix-title">Appendix</h2>
+      <p class="sec-lede">Implementation notes, the simulation model, and what the diagnostics do and do not claim.</p>
+    </div>
+    <div class="appendix-list">
+      <details class="appendix">
+        <summary>Implemented smoothers</summary>
+        <div class="appendix-body">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Method</th><th>Parameters</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Moving average</td><td><code>window</code></td><td>Equal-weight mean over a centered window; truncated at the edges.</td></tr>
+                <tr><td>Exponential smoothing (SES)</td><td><code>α</code></td><td>Recursive level update, causal from the first observation.</td></tr>
+                <tr><td>Savitzky–Golay</td><td><code>window</code>, <code>degree</code></td><td>Least-squares local polynomial fitted over a moving window.</td></tr>
+                <tr><td>Gaussian kernel</td><td><code>bandwidth</code></td><td>Gaussian-weighted local average, truncated at about four bandwidths.</td></tr>
+                <tr><td>Local linear</td><td><code>bandwidth</code></td><td>Gaussian-weighted local linear fit at each point.</td></tr>
+                <tr><td>Median filter</td><td><code>window</code></td><td>Window median; resists impulses and preserves steps.</td></tr>
+                <tr><td>Bilateral filter</td><td><code>spatial</code>, <code>range</code></td><td>Spatial and value-similarity weights, reducing smoothing across jumps.</td></tr>
+                <tr><td>Weighted median</td><td><code>window</code></td><td>Distance-weighted median; resists impulses.</td></tr>
+                <tr><td>Guided filter</td><td><code>radius</code>, <code>ε</code></td><td>Self-guided local linear edge-aware filter.</td></tr>
+                <tr><td>Non-local means</td><td><code>search</code>, <code>patch</code>, <code>h</code></td><td>Patch-similarity weighted average.</td></tr>
+                <tr><td>Anisotropic diffusion</td><td><code>iterations</code>, <code>κ</code></td><td>Perona–Malik edge-aware diffusion.</td></tr>
+                <tr><td>Morphological smoothing</td><td><code>window</code></td><td>Open–close with a structuring element.</td></tr>
+                <tr><td>Total-variation denoising</td><td><code>λ</code>, <code>iterations</code></td><td>ROF estimate with a total-variation penalty.</td></tr>
+                <tr><td>L1 trend filtering</td><td><code>λ</code>, <code>iterations</code></td><td>Piecewise-linear trend via slope total variation.</td></tr>
+                <tr><td>RTS smoother</td><td><code>process q</code>, <code>noise r</code></td><td>Local-level Kalman filter with RTS backward pass.</td></tr>
+                <tr><td>Whittaker / HP penalty</td><td><code>log₁₀ λ</code>, <code>order</code></td><td>Penalized least squares with a difference penalty on the whole series.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+      <details class="appendix">
+        <summary>Simulation model</summary>
+        <div class="appendix-body">
+          <p>Simulation builds observations from a latent pattern plus noise. The pattern can be a linear trend, a seasonal sine, a step change, a pair of pulses, a mixed trend + season + step, or a flat line; it is discarded after the observations are generated and is never plotted. Noise is drawn from Normal, Uniform, Laplace, Student-t (df 4), Exponential, a bimodal mixture, or Poisson(5), and can be white, AR(1) with persistence <code>φ</code>, or a random walk.</p>
+          <p>When the regime change is enabled, the noise distribution, spread, and mean shift change after a chosen index. The seed reproduces the same series; manual data carries no seed.</p>
+        </div>
+      </details>
+      <details class="appendix">
+        <summary>Diagnostic quantities</summary>
+        <div class="appendix-body">
+          <ul>
+            <li><b>Observation distribution</b> — histogram of the observed values (1–99% range shown).</li>
+            <li><b>Residual trace</b> — smoother − observation over sample index for the selected smoother, with the change point marked when present.</li>
+            <li><b>Dataset summary</b> — source, sample count, seed, pattern, noise regimes, process, and change point.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="appendix">
+        <summary>Scope and limits</summary>
+        <div class="appendix-body">
+          <ul>
+            <li>Diagnostics are in-sample and descriptive; they do not establish out-of-sample performance or causal validity.</li>
+            <li>Residuals are measured against the observations, not against a known signal; closeness to the observations is fidelity, not accuracy.</li>
+            <li>The playground reports no uncertainty bands or confidence intervals.</li>
+            <li>Comparison uses observable trade-offs: departure from observations, roughness, pairwise disagreement, and parameter sensitivity. It declares no winner.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; notes</div>
+    <a href="/explorer.html">&larr; CATALOG</a>
+  </div>
+</footer>
+
+<!-- ============ DATA MODAL ============ -->
+<div class="overlay" id="dataModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dataModalTitle">
+    <div class="modal-head">
+      <div class="modal-title" id="dataModalTitle">Data</div>
+      <button class="icon-btn" id="closeDataModal" aria-label="Close data dialog">×</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Data source">
+      <button class="tab on" data-tab="simulate" role="tab">Generate</button>
+      <button class="tab" data-tab="manual" role="tab">Paste</button>
+      <button class="tab" data-tab="cases" role="tab">Template (Cases)</button>
+    </div>
+    <div class="modal-body">
+      <!-- GENERATE -->
+      <div id="pane-simulate">
+        <div class="form-section">
+          <div class="form-title">Data-generating pattern</div>
+          <div class="controls-grid">
+            <div class="field">
+              <label for="signalSel">Pattern</label>
+              <select id="signalSel">
+                <option value="trend">linear trend + constant</option>
+                <option value="sine">seasonal sine</option>
+                <option value="step">step change</option>
+                <option value="pulse">pulse / peaks</option>
+                <option value="mixed" selected>trend + season + step</option>
+                <option value="flat">flat (noise only)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nRange">Samples <output id="nOut">260</output></label>
+              <input type="range" id="nRange" min="80" max="480" step="20" value="260">
+            </div>
+            <div class="field">
+              <label for="trendRange">Trend amplitude <output id="trendOut">1.20</output></label>
+              <input type="range" id="trendRange" min="0" max="3" step="0.1" value="1.2">
+            </div>
+            <div class="field">
+              <label for="seasonRange">Season amplitude <output id="seasonOut">0.80</output></label>
+              <input type="range" id="seasonRange" min="0" max="2.5" step="0.1" value="0.8">
+            </div>
+            <div class="field">
+              <label for="periodRange">Season period <output id="periodOut">36</output></label>
+              <input type="range" id="periodRange" min="8" max="90" step="2" value="36">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="form-title">Noise</div>
+          <div class="controls-grid">
+            <div class="field">
+              <label for="distSel">Distribution (A)</label>
+              <select id="distSel">
+                <option value="normal" selected>Normal</option>
+                <option value="uniform">Uniform</option>
+                <option value="laplace">Laplace</option>
+                <option value="t4">Student-t (df 4)</option>
+                <option value="exponential">Exponential (skewed)</option>
+                <option value="mixture">Mixture (bimodal)</option>
+                <option value="poisson">Poisson(5)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="processSel">Process</label>
+              <select id="processSel">
+                <option value="white" selected>White noise (i.i.d.)</option>
+                <option value="ar1">AR(1) autocorrelated</option>
+                <option value="rw">Random walk</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="noiseRange">Noise scale <output id="noiseOut">0.70</output></label>
+              <input type="range" id="noiseRange" min="0.1" max="2" step="0.05" value="0.7">
+            </div>
+            <div class="field">
+              <label for="phiRange">AR(1) φ <output id="phiOut">0.70</output></label>
+              <input type="range" id="phiRange" min="0" max="0.95" step="0.05" value="0.7">
+            </div>
+            <div class="field">
+              <label for="seedInput">Seed</label>
+              <input type="number" id="seedInput" value="20261221" min="0" step="1">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="form-title">Regime change</div>
+          <div class="controls-grid">
+            <div class="field" style="justify-content:flex-end">
+              <label class="check-line"><input type="checkbox" id="changeOn" checked> change distribution at a change point</label>
+            </div>
+            <div class="field">
+              <label for="distBSel">Distribution (B, after change)</label>
+              <select id="distBSel">
+                <option value="normal">Normal</option>
+                <option value="uniform">Uniform</option>
+                <option value="laplace" selected>Laplace</option>
+                <option value="t4">Student-t (df 4)</option>
+                <option value="exponential">Exponential (skewed)</option>
+                <option value="mixture">Mixture (bimodal)</option>
+                <option value="poisson">Poisson(5)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="changePosRange">Change position <output id="changePosOut">58%</output></label>
+              <input type="range" id="changePosRange" min="0.15" max="0.85" step="0.01" value="0.58">
+            </div>
+            <div class="field">
+              <label for="spreadRange">Spread multiplier (B) <output id="spreadOut">2.00×</output></label>
+              <input type="range" id="spreadRange" min="0.2" max="4" step="0.1" value="2">
+            </div>
+            <div class="field">
+              <label for="biasRange">Mean shift (B) <output id="biasOut">0.70</output></label>
+              <input type="range" id="biasRange" min="-2" max="2" step="0.1" value="0.7">
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="ghost small" id="randomizeBtn">🎲 Randomize settings</button>
+          <button class="ghost small" id="newNoiseBtn">Resample noise</button>
+          <button class="ghost small" id="resetFieldsBtn">Reset fields</button>
+        </div>
+      </div>
+
+      <!-- PASTE -->
+      <div id="pane-manual" hidden>
+        <div class="field">
+          <label for="manualObs">Observations</label>
+          <textarea id="manualObs" spellcheck="false" placeholder="12.4, 13.1, 12.8, 14.0, 13.6, 15.2 …"></textarea>
+          <div class="manual-hint">Comma-, space- or newline-separated numbers. At least three values.</div>
+        </div>
+        <div class="manual-msg" id="manualMsg"></div>
+      </div>
+
+      <!-- TEMPLATE (CASES) -->
+      <div id="pane-cases" hidden>
+        <div class="demo-grid" id="demoGrid"></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <div class="foot-info" id="modalFootInfo"></div>
+      <button class="ghost" id="cancelDataBtn">Cancel</button>
+      <button class="primary" id="applyDataBtn">Generate &amp; plot</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SMOOTHERS DRAWER ============ -->
+<div class="drawer-wrap" id="smootherDrawer" hidden>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <div class="drawer-title-wrap">
+        <div class="modal-title" id="drawerTitle">Smoothers</div>
+        <div class="drawer-sub">Enable and tune the methods drawn over the observations.</div>
+      </div>
+      <div class="drawer-head-right">
+        <span class="count-pill" id="drawerCount">0 active</span>
+        <button class="icon-btn" id="closeDrawer" aria-label="Close smoother settings">×</button>
+      </div>
+    </div>
+    <div class="drawer-body">
+      <div class="method-grid" id="methodGrid"></div>
+    </div>
+    <div class="drawer-foot">
+      <button class="ghost small" id="disableAllBtn">Disable all</button>
+      <button class="primary small" id="doneDrawerBtn">Done</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── utilities ─────────────────────────────────────────── */
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      var t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function normal(r) { var u = Math.max(1e-12, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function sample(dist, r) {
+    switch (dist) {
+      case 'uniform': return (r() * 2 - 1) * Math.sqrt(3);
+      case 'laplace': { var u = r() - 0.5; return -Math.sign(u) * Math.log(1 - 2 * Math.abs(u) + 1e-12) / Math.SQRT2; }
+      case 't4': { var z = normal(r), s = 0; for (var k = 0; k < 4; k++) { var q = normal(r); s += q * q; } return z / Math.sqrt(s / 4) / Math.SQRT2; }
+      case 'exponential': return -Math.log(1 - r() + 1e-12) - 1;
+      case 'mixture': { var c = r() < 0.5 ? -1.4 : 1.4; return c + 0.55 * normal(r); }
+      case 'poisson': { var L = Math.exp(-5), kk = 0, p = 1; do { kk++; p *= r(); } while (p > L); return (kk - 5) / Math.sqrt(5); }
+      default: return normal(r);
+    }
+  }
+  function fmt(v, d) {
+    if (!Number.isFinite(v)) return '—';
+    d = d === undefined ? 2 : d;
+    var s = v.toFixed(d);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    return s === '-0' ? '0' : s;
+  }
+  function mean(a) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i]; return a.length ? s / a.length : 0; }
+  function std(a) { var m = mean(a), s = 0; for (var i = 0; i < a.length; i++) { var d = a[i] - m; s += d * d; } return a.length ? Math.sqrt(s / a.length) : 0; }
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ── method registry ──────────────────────────────────── */
+  var METHODS = [
+    { key: 'ma', name: 'Moving average', family: 'Local window', desc: 'Equal-weight mean over a centered window.', color: '#5BF0E7', params: { w: { label: 'window', min: 3, max: 41, step: 2, val: 13 } } },
+    { key: 'ema', name: 'Exponential smoothing (SES)', family: 'Local window', desc: 'Recursive level update, causal from the first observation.', color: '#C5A467', params: { alpha: { label: 'α', min: 0.03, max: 0.8, step: 0.01, val: 0.2 } } },
+    { key: 'sg', name: 'Savitzky–Golay', family: 'Local polynomial', desc: 'Least-squares local polynomial over a moving window.', color: '#B48EF0', params: { w: { label: 'window', min: 5, max: 31, step: 2, val: 15 }, p: { label: 'degree', min: 1, max: 4, step: 1, val: 2 } } },
+    { key: 'gauss', name: 'Gaussian kernel', family: 'Kernel', desc: 'Gaussian-weighted local average.', color: '#F78C6C', params: { h: { label: 'bandwidth', min: 0.8, max: 20, step: 0.2, val: 5 } } },
+    { key: 'local', name: 'Local linear (LOESS-like)', family: 'Kernel', desc: 'Gaussian-weighted local line at each point.', color: '#A3E635', params: { h: { label: 'bandwidth', min: 0.8, max: 20, step: 0.2, val: 6 } } },
+    { key: 'median', name: 'Median filter', family: 'Edge-preserving', desc: 'Window median; resists impulses and preserves steps.', color: '#F472B6', params: { w: { label: 'window', min: 3, max: 31, step: 2, val: 7 } } },
+    { key: 'bilateral', name: 'Bilateral filter', family: 'Edge-preserving', desc: 'Spatial and value-similarity weights, reducing smoothing across jumps.', color: '#60A5FA', params: { ws: { label: 'spatial', min: 1, max: 10, step: 0.5, val: 4 }, wr: { label: 'range', min: 0.1, max: 5, step: 0.1, val: 0.8 } } },
+    { key: 'wmedian', name: 'Weighted median', family: 'Edge-preserving', desc: 'Distance-weighted window median; resists impulses.', color: '#FB7185', params: { w: { label: 'window', min: 3, max: 31, step: 2, val: 7 } } },
+    { key: 'guided', name: 'Guided filter', family: 'Edge-preserving', desc: 'Self-guided local linear edge-aware filter.', color: '#38BDF8', params: { r: { label: 'radius', min: 1, max: 12, step: 1, val: 4 }, eps: { label: 'ε', min: 0.01, max: 2, step: 0.05, val: 0.4 } } },
+    { key: 'nlm', name: 'Non-local means', family: 'Edge-preserving', desc: 'Patch-similarity weighted average.', color: '#C084FC', params: { w: { label: 'search', min: 4, max: 20, step: 2, val: 8 }, p: { label: 'patch', min: 1, max: 5, step: 2, val: 2 }, h: { label: 'h', min: 0.1, max: 2, step: 0.05, val: 0.6 } } },
+    { key: 'aniso', name: 'Anisotropic diffusion', family: 'Edge-preserving', desc: 'Perona–Malik edge-aware diffusion.', color: '#2DD4BF', params: { iter: { label: 'iterations', min: 1, max: 30, step: 1, val: 10 }, kappa: { label: 'κ', min: 0.1, max: 2, step: 0.05, val: 0.6 } } },
+    { key: 'morph', name: 'Morphological smoothing', family: 'Edge-preserving', desc: 'Open–close with a structuring element.', color: '#A78BFA', params: { w: { label: 'window', min: 3, max: 21, step: 2, val: 5 } } },
+    { key: 'tv', name: 'Total-variation denoising', family: 'Edge-preserving', desc: 'ROF estimate with a total-variation penalty.', color: '#F97316', params: { lambda: { label: 'λ', min: 0.05, max: 2, step: 0.05, val: 0.3 }, iter: { label: 'iterations', min: 20, max: 200, step: 10, val: 100 } } },
+    { key: 'l1tf', name: 'L1 trend filtering', family: 'Penalized', desc: 'Piecewise-linear trend via slope total variation.', color: '#FDE047', params: { lambda: { label: 'λ', min: 0.05, max: 2, step: 0.05, val: 0.3 }, iter: { label: 'iterations', min: 50, max: 300, step: 25, val: 150 } } },
+    { key: 'rts', name: 'RTS smoother', family: 'Kalman/Bayesian', desc: 'Local-level Kalman filter with RTS backward pass.', color: '#4ADE80', params: { q: { label: 'process q', min: 0.001, max: 1, step: 0.01, val: 0.05 }, r: { label: 'noise r', min: 0.01, max: 2, step: 0.05, val: 0.5 } } },
+    { key: 'whittaker', name: 'Whittaker / HP penalty', family: 'Penalized', desc: 'Penalized least squares with a difference penalty.', color: '#FACC15', params: { lambdaExp: { label: 'log₁₀ λ', min: 0, max: 5, step: 0.05, val: 2.4 }, order: { label: 'penalty order', min: 1, max: 3, step: 1, val: 2 } } }
+  ];
+  var DEFAULTS = {
+    seed: 20261221, n: 260, signal: 'mixed', dist: 'normal', distB: 'laplace', process: 'white',
+    noise: 0.7, trend: 1.2, season: 0.8, period: 36, phi: 0.7,
+    changeOn: true, changePos: 0.58, spread: 2, bias: 0.7,
+    instances: []
+  };
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  var state = clone(DEFAULTS);
+  var nextInstanceSeq = 1;
+  var rendered = { obs: [], x: [], cut: -1, instances: {}, layout: null, source: null };
+  var dataReady = false;
+  var activeTab = 'simulate';
+  var activeMetrics = [];
+  var cmpPlaneLayout = null, cmpSelectedKey = null, cmpPair = null, cmpSensKey = null, cmpSensPoints = [];
+  var drawerReturnFocus = null;
+
+  var names = {
+    signal: { trend: 'linear trend', sine: 'seasonal sine', step: 'step change', pulse: 'pulse / peaks', mixed: 'trend + season + step', flat: 'flat (noise only)' },
+    dist: { normal: 'Normal', uniform: 'Uniform', laplace: 'Laplace', t4: 'Student-t (df 4)', exponential: 'Exponential', mixture: 'Mixture (bimodal)', poisson: 'Poisson(5)' },
+    process: { white: 'white noise', ar1: 'AR(1)', rw: 'random walk' }
+  };
+
+  /* ── presets & demos ──────────────────────────────────── */
+  var PRESETS = {
+    trend: { signal: 'mixed', dist: 'normal', distB: 'laplace', process: 'white', n: 260, noise: 0.7, trend: 1.2, season: 0.8, period: 36, phi: 0.7, changeOn: true, changePos: 0.58, spread: 2, bias: 0.7 },
+    heavy: { signal: 'sine', dist: 't4', distB: 't4', process: 'white', n: 260, noise: 0.65, trend: 1, season: 1.1, period: 30, phi: 0.4, changeOn: false, changePos: 0.5, spread: 1.5, bias: 0 },
+    ar1: { signal: 'flat', dist: 'normal', distB: 'normal', process: 'ar1', n: 300, noise: 0.8, trend: 1, season: 0.8, period: 40, phi: 0.85, changeOn: false, changePos: 0.5, spread: 1.5, bias: 0 },
+    rw: { signal: 'flat', dist: 'normal', distB: 'normal', process: 'rw', n: 300, noise: 0.6, trend: 1, season: 0.8, period: 36, phi: 0.7, changeOn: false, changePos: 0.5, spread: 1.5, bias: 0 },
+    step: { signal: 'step', dist: 'normal', distB: 'normal', process: 'white', n: 240, noise: 0.55, trend: 1.5, season: 0.8, period: 36, phi: 0.7, changeOn: false, changePos: 0.5, spread: 1.5, bias: 0 }
+  };
+  var DEMOS = [
+    { title: 'Trend + season + change', desc: 'A mixed pattern with Laplace noise after a change point: compare two moving averages against edge-preserving smoothers.', patch: PRESETS.trend, instances: [{ method: 'ma', params: { w: 13 } }, { method: 'ma', params: { w: 27 } }, { method: 'sg', params: { w: 15, p: 2 } }, { method: 'median', params: { w: 7 } }] },
+    { title: 'Heavy-tailed noise', desc: 'Student-t noise on a seasonal wave: watch outliers pull moving averages and Savitzky–Golay.', patch: PRESETS.heavy, instances: [{ method: 'ma', params: { w: 15 } }, { method: 'sg', params: { w: 15, p: 2 } }, { method: 'median', params: { w: 9 } }, { method: 'bilateral', params: { ws: 3, wr: 0.5 } }] },
+    { title: 'AR(1) persistence', desc: 'Autocorrelated noise masquerading as structure; compare bandwidth choices.', patch: PRESETS.ar1, instances: [{ method: 'ma', params: { w: 15 } }, { method: 'gauss', params: { h: 5 } }, { method: 'local', params: { h: 6 } }] },
+    { title: 'Random walk', desc: 'A wandering series where local level and noise are hard to separate; compare local and global smoothers.', patch: PRESETS.rw, instances: [{ method: 'ma', params: { w: 15 } }, { method: 'gauss', params: { h: 5 } }, { method: 'local', params: { h: 6 } }] },
+    { title: 'Step + edge test', desc: 'A single step buried in noise: median and bilateral keep the step, linear smoothers smear it.', patch: PRESETS.step, instances: [{ method: 'ma', params: { w: 13 } }, { method: 'sg', params: { w: 15, p: 2 } }, { method: 'median', params: { w: 7 } }, { method: 'bilateral', params: { ws: 4, wr: 0.6 } }] }
+  ];
+
+  /* ── signal generation & parsing ──────────────────────── */
+  function generateSim() {
+    var n = state.n, rng = mulberry32(state.seed >>> 0);
+    var cut = state.changeOn ? Math.floor(n * state.changePos) : -1;
+    var latent = [], obs = [], x = [];
+    for (var i = 0; i < n; i++) {
+      var t = i / (n - 1) || 0, v = 0;
+      switch (state.signal) {
+        case 'trend': v = state.trend * (t - 0.5) * 3; break;
+        case 'sine': v = state.season * Math.sin(2 * Math.PI * i / state.period); break;
+        case 'step': v = (cut >= 0 && i >= cut) ? state.trend * 1.6 : 0; break;
+        case 'pulse': v = state.season * (Math.exp(-Math.pow((t - 0.28) / 0.055, 2)) + 0.85 * Math.exp(-Math.pow((t - 0.67) / 0.07, 2))) + state.trend * (t - 0.5) * 1.2; break;
+        case 'mixed': v = state.trend * (t - 0.5) * 2.6 + state.season * Math.sin(2 * Math.PI * i / state.period) + ((cut >= 0 && i >= cut) ? state.trend * 0.9 : 0); break;
+        default: v = 0;
+      }
+      latent.push(v); x.push(t);
+    }
+    var eps = 0;
+    for (var j = 0; j < n; j++) {
+      var inB = (cut >= 0 && j >= cut);
+      var dist = inB ? state.distB : state.dist;
+      var z = sample(dist, rng);
+      var e;
+      if (state.process === 'ar1') {
+        eps = state.phi * eps + Math.sqrt(Math.max(1e-9, 1 - state.phi * state.phi)) * z;
+        e = eps;
+      } else if (state.process === 'rw') {
+        eps += 0.22 * z; e = eps;
+      } else { e = z; }
+      var scale = state.noise * (inB ? state.spread : 1);
+      var bias = inB ? state.bias : 0;
+      obs.push(latent[j] + bias + scale * e);
+    }
+    rendered.obs = obs; rendered.x = x; rendered.cut = cut; rendered.source = 'simulate';
+  }
+
+  function parseSeries(text) {
+    var raw = String(text || '').trim();
+    if (!raw) return { values: null, error: 'Enter at least three numeric values.' };
+    var tokens = raw.split(/[\s,;]+/).filter(Boolean);
+    var vals = [];
+    for (var i = 0; i < tokens.length; i++) {
+      var v = Number(tokens[i]);
+      if (!Number.isFinite(v)) return { values: null, error: 'Not a number: “' + tokens[i] + '”.' };
+      vals.push(v);
+    }
+    if (vals.length < 3) return { values: null, error: 'Provide at least three values.' };
+    return { values: vals, error: null };
+  }
+
+  /* ── smoothers ────────────────────────────────────────── */
+  function solveLinear(A, b) {
+    var n = b.length, M = A.map(function (row, i) { return row.slice().concat([b[i]]); });
+    for (var col = 0; col < n; col++) {
+      var piv = col;
+      for (var r = col + 1; r < n; r++) if (Math.abs(M[r][col]) > Math.abs(M[piv][col])) piv = r;
+      if (Math.abs(M[piv][col]) < 1e-14) return null;
+      var tmp = M[col]; M[col] = M[piv]; M[piv] = tmp;
+      var div = M[col][col];
+      for (var c = col; c <= n; c++) M[col][c] /= div;
+      for (var r2 = 0; r2 < n; r2++) {
+        if (r2 === col) continue;
+        var f = M[r2][col];
+        if (!f) continue;
+        for (var c2 = col; c2 <= n; c2++) M[r2][c2] -= f * M[col][c2];
+      }
+    }
+    var out = [];
+    for (var i = 0; i < n; i++) out.push(M[i][n]);
+    return out;
+  }
+  function polyWeights(m, p) {
+    var len = 2 * m + 1, deg = Math.min(p, len - 1), M = [], b = [];
+    for (var r = 0; r <= deg; r++) {
+      M.push([]);
+      for (var c = 0; c <= deg; c++) {
+        var sum = 0;
+        for (var k = -m; k <= m; k++) sum += Math.pow(k, r + c);
+        M[r].push(sum);
+      }
+      b.push(r === 0 ? 1 : 0);
+    }
+    var u = solveLinear(M, b);
+    if (!u) return null;
+    var w = [];
+    for (var x = -m; x <= m; x++) {
+      var v = 0;
+      for (var d = 0; d <= deg; d++) v += u[d] * Math.pow(x, d);
+      w.push(v);
+    }
+    return w;
+  }
+  function convSmooth(y, w) {
+    var n = y.length, half = Math.floor(w / 2), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), s = 0;
+      for (var j = lo; j <= hi; j++) s += y[j];
+      out[i] = s / (hi - lo + 1);
+    }
+    return out;
+  }
+  function smoothMA(y, p) { var w = Math.max(1, Math.round(p.w)) | 1; return convSmooth(y, w); }
+  function smoothEMA(y, p) {
+    var a = Math.min(1, Math.max(0.001, p.alpha)), out = new Array(y.length); out[0] = y[0];
+    for (var i = 1; i < y.length; i++) out[i] = a * y[i] + (1 - a) * out[i - 1];
+    return out;
+  }
+  function smoothSG(y, p) {
+    var n = y.length, w = Math.max(3, Math.round(p.w)) | 1, m = Math.floor(w / 2), deg = Math.round(p.p);
+    var wt = polyWeights(m, deg), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      if (i >= m && i <= n - 1 - m && wt) {
+        var s = 0;
+        for (var k = -m; k <= m; k++) s += wt[k + m] * y[i + k];
+        out[i] = s;
+      } else {
+        var lo = Math.max(0, i - m), hi = Math.min(n - 1, i + m), d = Math.min(deg, hi - lo);
+        var A = [], b = [];
+        for (var r = 0; r <= d; r++) {
+          A.push([]);
+          for (var c = 0; c <= d; c++) {
+            var sum = 0;
+            for (var j = lo; j <= hi; j++) sum += Math.pow(j - i, r + c);
+            A[r].push(sum);
+          }
+          var rhs = 0;
+          for (var j2 = lo; j2 <= hi; j2++) rhs += Math.pow(j2 - i, r) * y[j2];
+          b.push(rhs);
+        }
+        var sol = solveLinear(A, b);
+        out[i] = sol ? sol[0] : y[i];
+      }
+    }
+    return out;
+  }
+  function smoothGauss(y, p) {
+    var n = y.length, h = Math.max(0.2, p.h), half = Math.min(n, Math.ceil(4 * h) + 1), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), sw = 0, sy = 0;
+      for (var j = lo; j <= hi; j++) { var dx = j - i, wt = Math.exp(-0.5 * (dx / h) * (dx / h)); sw += wt; sy += wt * y[j]; }
+      out[i] = sy / sw;
+    }
+    return out;
+  }
+  function smoothLocal(y, p) {
+    var n = y.length, h = Math.max(0.2, p.h), half = Math.min(n, Math.ceil(4 * h) + 1), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), sw = 0, sx = 0, sxx = 0, sy = 0, sxy = 0;
+      for (var j = lo; j <= hi; j++) {
+        var dx = j - i, wt = Math.exp(-0.5 * (dx / h) * (dx / h));
+        sw += wt; sx += wt * dx; sxx += wt * dx * dx; sy += wt * y[j]; sxy += wt * dx * y[j];
+      }
+      var den = sw * sxx - sx * sx;
+      out[i] = Math.abs(den) < 1e-12 ? sy / sw : (sxx * sy - sx * sxy) / den;
+    }
+    return out;
+  }
+  function smoothMedian(y, p) {
+    var n = y.length, w = Math.max(1, Math.round(p.w)) | 1, half = Math.floor(w / 2), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), arr = [];
+      for (var j = lo; j <= hi; j++) arr.push(y[j]);
+      arr.sort(function (a, b) { return a - b; });
+      var mid = Math.floor(arr.length / 2);
+      out[i] = arr.length % 2 ? arr[mid] : 0.5 * (arr[mid - 1] + arr[mid]);
+    }
+    return out;
+  }
+  function smoothBilateral(y, p) {
+    var n = y.length, ws = Math.max(0.2, p.ws), wr = Math.max(1e-3, p.wr), half = Math.min(n, Math.ceil(3 * ws) + 1), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), sw = 0, sy = 0;
+      for (var j = lo; j <= hi; j++) {
+        var dx = j - i, dy = y[j] - y[i];
+        var wt = Math.exp(-0.5 * (dx / ws) * (dx / ws) - 0.5 * (dy / wr) * (dy / wr));
+        sw += wt; sy += wt * y[j];
+      }
+      out[i] = sy / sw;
+    }
+    return out;
+  }
+  function smoothWeightedMedian(y, p) {
+    var n = y.length, w = Math.max(3, Math.round(p.w)) | 1, half = Math.floor(w / 2), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), arr = [];
+      for (var j = lo; j <= hi; j++) arr.push({ v: y[j], wt: 1 / (1 + Math.abs(j - i)) });
+      arr.sort(function (a, b) { return a.v - b.v; });
+      var total = 0, acc = 0, pick = arr[0].v;
+      for (var k = 0; k < arr.length; k++) total += arr[k].wt;
+      for (var q = 0; q < arr.length; q++) { acc += arr[q].wt; if (acc >= total / 2) { pick = arr[q].v; break; } }
+      out[i] = pick;
+    }
+    return out;
+  }
+  function boxMean(a, r) {
+    var n = a.length, out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - r), hi = Math.min(n - 1, i + r), s = 0;
+      for (var j = lo; j <= hi; j++) s += a[j];
+      out[i] = s / (hi - lo + 1);
+    }
+    return out;
+  }
+  function smoothGuided(y, p) {
+    var n = y.length, r = Math.max(1, Math.round(p.r)), eps = Math.max(1e-6, p.eps);
+    var mean = boxMean(y, r), sq = y.map(function (v) { return v * v; }), mean2 = boxMean(sq, r);
+    var aArr = new Array(n), bArr = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var v = Math.max(0, mean2[i] - mean[i] * mean[i]);
+      var a = v / (v + eps);
+      aArr[i] = a; bArr[i] = (1 - a) * mean[i];
+    }
+    var ma = boxMean(aArr, r), mb = boxMean(bArr, r), out = new Array(n);
+    for (var k = 0; k < n; k++) out[k] = ma[k] * y[k] + mb[k];
+    return out;
+  }
+  function smoothNLM(y, p) {
+    var n = y.length, sw = Math.max(1, Math.round(p.w)), patch = Math.max(0, Math.round(p.p)), h = Math.max(0.05, p.h), out = new Array(n);
+    for (var i = 0; i < n; i++) {
+      var lo = Math.max(0, i - sw), hi = Math.min(n - 1, i + sw), sy = 0, swt = 0;
+      for (var j = lo; j <= hi; j++) {
+        var dist = 0, cnt = 0;
+        for (var k = -patch; k <= patch; k++) {
+          var ii = i + k, jj = j + k;
+          if (ii >= 0 && ii < n && jj >= 0 && jj < n) { var d = y[ii] - y[jj]; dist += d * d; cnt++; }
+        }
+        if (cnt) dist /= cnt;
+        var wt = Math.exp(-dist / (h * h));
+        sy += wt * y[j]; swt += wt;
+      }
+      out[i] = swt ? sy / swt : y[i];
+    }
+    return out;
+  }
+  function smoothAniso(y, p) {
+    var n = y.length, iter = Math.max(1, Math.round(p.iter)), kappa = Math.max(0.05, p.kappa), dt = 0.2, out = y.slice();
+    for (var it = 0; it < iter; it++) {
+      var next = out.slice();
+      for (var i = 1; i < n - 1; i++) {
+        var dL = out[i] - out[i - 1], dR = out[i + 1] - out[i];
+        var gL = Math.exp(-(dL * dL) / (kappa * kappa)), gR = Math.exp(-(dR * dR) / (kappa * kappa));
+        next[i] = out[i] + dt * (gR * dR - gL * dL);
+      }
+      out = next;
+    }
+    return out;
+  }
+  function smoothMorph(y, p) {
+    var n = y.length, w = Math.max(3, Math.round(p.w)) | 1, half = Math.floor(w / 2);
+    function rank(a, wantMax) {
+      var out = new Array(n);
+      for (var i = 0; i < n; i++) {
+        var lo = Math.max(0, i - half), hi = Math.min(n - 1, i + half), v = a[lo];
+        for (var j = lo + 1; j <= hi; j++) v = wantMax ? Math.max(v, a[j]) : Math.min(v, a[j]);
+        out[i] = v;
+      }
+      return out;
+    }
+    var opened = rank(rank(y, false), true);
+    return rank(rank(opened, true), false);
+  }
+  function smoothTV(y, p) {
+    var n = y.length, lambda = Math.max(0, p.lambda), iter = Math.max(1, Math.round(p.iter)), tau = 0.2;
+    var px = new Array(Math.max(0, n - 1)).fill(0), u = y.slice();
+    function applyDT(pv) {
+      var r = new Array(n).fill(0);
+      for (var i = 0; i < n - 1; i++) { r[i] -= pv[i]; r[i + 1] += pv[i]; }
+      return r;
+    }
+    for (var it = 0; it < iter; it++) {
+      var dtp = applyDT(px); u = new Array(n);
+      for (var i = 0; i < n; i++) u[i] = y[i] - dtp[i];
+      for (var j = 0; j < n - 1; j++) {
+        var g = px[j] + tau * (u[j + 1] - u[j]);
+        px[j] = Math.max(-lambda, Math.min(lambda, g));
+      }
+    }
+    var dtp2 = applyDT(px); u = new Array(n);
+    for (var k = 0; k < n; k++) u[k] = y[k] - dtp2[k];
+    return u;
+  }
+  function smoothL1TF(y, p) {
+    var n = y.length, lambda = Math.max(0, p.lambda), iter = Math.max(1, Math.round(p.iter)), tau = 0.05;
+    var m = Math.max(0, n - 2), pz = new Array(m).fill(0), u = y.slice();
+    function applyDT2(pv) {
+      var r = new Array(n).fill(0);
+      for (var i = 0; i < m; i++) { var v = pv[i]; r[i] += v; r[i + 1] -= 2 * v; r[i + 2] += v; }
+      return r;
+    }
+    function D2(a) {
+      var r = new Array(m);
+      for (var i = 0; i < m; i++) r[i] = a[i + 2] - 2 * a[i + 1] + a[i];
+      return r;
+    }
+    for (var it = 0; it < iter; it++) {
+      var dtp = applyDT2(pz); u = new Array(n);
+      for (var i = 0; i < n; i++) u[i] = y[i] - dtp[i];
+      var du = D2(u);
+      for (var j = 0; j < m; j++) {
+        var g = pz[j] + tau * du[j];
+        pz[j] = Math.max(-lambda, Math.min(lambda, g));
+      }
+    }
+    var dtp2 = applyDT2(pz); u = new Array(n);
+    for (var k = 0; k < n; k++) u[k] = y[k] - dtp2[k];
+    return u;
+  }
+  function smoothRTS(y, p) {
+    var n = y.length, q = Math.max(1e-6, p.q), r = Math.max(1e-6, p.r);
+    var xf = new Array(n), Pf = new Array(n), xp = new Array(n), Pp = new Array(n);
+    var x = mean(y.slice(0, Math.min(10, n))), P = 1;
+    for (var t = 0; t < n; t++) {
+      var predX = x, predP = P + q;
+      xp[t] = predX; Pp[t] = predP;
+      var K = predP / (predP + r);
+      x = predX + K * (y[t] - predX);
+      P = (1 - K) * predP;
+      xf[t] = x; Pf[t] = P;
+    }
+    var xs = new Array(n), Ps = new Array(n);
+    xs[n - 1] = xf[n - 1]; Ps[n - 1] = Pf[n - 1];
+    for (var k = n - 2; k >= 0; k--) {
+      var G = Pf[k] / Pp[k + 1];
+      xs[k] = xf[k] + G * (xs[k + 1] - xp[k + 1]);
+      Ps[k] = Pf[k] + G * G * (Ps[k + 1] - Pp[k + 1]);
+    }
+    return xs;
+  }
+  function whittaker(y, lambda, order) {
+    var n = y.length;
+    function diff(v) { var r = new Array(Math.max(0, v.length - 1)); for (var i = 0; i < r.length; i++) r[i] = v[i + 1] - v[i]; return r; }
+    function diffAdj(u, len) {
+      var r = new Array(len).fill(0);
+      for (var i = 0; i < u.length; i++) { r[i] -= u[i]; r[i + 1] += u[i]; }
+      return r;
+    }
+    function applyDTD(v) {
+      var u = v;
+      for (var d = 0; d < order; d++) u = diff(u);
+      for (var d2 = 0; d2 < order; d2++) u = diffAdj(u, u.length + 1);
+      return u;
+    }
+    function matvec(v) {
+      var d2 = applyDTD(v), r = new Array(n);
+      for (var i = 0; i < n; i++) r[i] = v[i] + lambda * d2[i];
+      return r;
+    }
+    function dot(a, b) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i] * b[i]; return s; }
+    var x = y.slice(), Ax = matvec(x), r = new Array(n), p = new Array(n);
+    for (var i = 0; i < n; i++) { r[i] = y[i] - Ax[i]; p[i] = r[i]; }
+    var rs = dot(r, r), target = 1e-12 * Math.max(1, dot(y, y));
+    var iter = 0, maxIter = Math.min(2000, Math.max(200, n * 6));
+    while (rs > target && iter < maxIter) {
+      var Ap = matvec(p), den = dot(p, Ap);
+      if (Math.abs(den) < 1e-18) break;
+      var al = rs / den;
+      for (var k = 0; k < n; k++) { x[k] += al * p[k]; r[k] -= al * Ap[k]; }
+      var rsNew = dot(r, r), be = rsNew / rs;
+      for (var k2 = 0; k2 < n; k2++) p[k2] = r[k2] + be * p[k2];
+      rs = rsNew; iter++;
+    }
+    return x;
+  }
+  function smoothWhittaker(y, p) { return whittaker(y, Math.pow(10, Math.max(0, p.lambdaExp)), Math.max(1, Math.min(3, Math.round(p.order)))); }
+  function runMethod(key, y, p) {
+    switch (key) {
+      case 'ma': return smoothMA(y, p);
+      case 'ema': return smoothEMA(y, p);
+      case 'sg': return smoothSG(y, p);
+      case 'gauss': return smoothGauss(y, p);
+      case 'local': return smoothLocal(y, p);
+      case 'median': return smoothMedian(y, p);
+      case 'bilateral': return smoothBilateral(y, p);
+      case 'wmedian': return smoothWeightedMedian(y, p);
+      case 'guided': return smoothGuided(y, p);
+      case 'nlm': return smoothNLM(y, p);
+      case 'aniso': return smoothAniso(y, p);
+      case 'morph': return smoothMorph(y, p);
+      case 'tv': return smoothTV(y, p);
+      case 'l1tf': return smoothL1TF(y, p);
+      case 'rts': return smoothRTS(y, p);
+      case 'whittaker': return smoothWhittaker(y, p);
+    }
+    return y.slice();
+  }
+
+  /* ── metrics ──────────────────────────────────────────── */
+  function roughnessOf(a) {
+    var n = a.length;
+    if (n <= 2) return 0;
+    var s = 0;
+    for (var i = 1; i < n - 1; i++) { var d = a[i + 1] - 2 * a[i] + a[i - 1]; s += d * d; }
+    return Math.sqrt(s / (n - 2));
+  }
+  function computeMetrics(inst, sm, obs, obsRough) {
+    var n = obs.length, res = new Array(n), sq = 0, maxAbs = 0;
+    for (var i = 0; i < n; i++) {
+      var r = sm[i] - obs[i];
+      res[i] = r; sq += r * r;
+      if (Math.abs(r) > maxAbs) maxAbs = Math.abs(r);
+    }
+    var rough = roughnessOf(sm);
+    var edgeCount = Math.max(3, Math.min(n, Math.round(n * 0.05)));
+    var edgeSq = 0, edgeN = 0;
+    for (var a = 0; a < edgeCount; a++) { var e1 = res[a]; edgeSq += e1 * e1; edgeN++; }
+    for (var b = n - edgeCount; b < n; b++) { var e2 = res[b]; edgeSq += e2 * e2; edgeN++; }
+    return {
+      id: inst.id,
+      method: inst.method,
+      rms: Math.sqrt(sq / n),
+      bias: mean(res),
+      sd: std(res),
+      max: maxAbs,
+      rough: rough,
+      roughRed: obsRough > 1e-12 ? 1 - rough / obsRough : 0,
+      edge: edgeN ? Math.sqrt(edgeSq / edgeN) : 0
+    };
+  }
+  function methodMeta(key) { return METHODS.filter(function (m) { return m.key === key; })[0]; }
+  function instanceById(id) { return state.instances.filter(function (i) { return i.id === id; })[0]; }
+  function methodInstances(key) { return state.instances.filter(function (i) { return i.method === key; }); }
+  function hexToHsl(hex) {
+    var r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
+    var max = Math.max(r, g, b), min = Math.min(r, g, b), h = 0, s = 0, l = (max + min) / 2;
+    if (max !== min) {
+      var d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+      else if (max === g) h = (b - r) / d + 2;
+      else h = (r - g) / d + 4;
+      h /= 6;
+    }
+    return { h: h * 360, s: s, l: l };
+  }
+  function variantColor(hex, variant) {
+    if (!variant) return hex;
+    var hsl = hexToHsl(hex), shifts = [0, 13, -13, 24, -24, 33, -33];
+    var l = Math.max(0.24, Math.min(0.84, hsl.l + shifts[variant % shifts.length] / 100));
+    return 'hsl(' + Math.round(hsl.h) + ' ' + Math.round(hsl.s * 100) + '% ' + Math.round(l * 100) + '%)';
+  }
+  function instanceColor(inst) {
+    if (!inst) return '#888';
+    return variantColor(methodMeta(inst.method).color, inst.variant || 0);
+  }
+  function nextVariant(methodKey) {
+    var used = methodInstances(methodKey).map(function (i) { return i.variant; });
+    var v = 0;
+    while (used.indexOf(v) >= 0) v++;
+    return v;
+  }
+  function makeInstance(methodKey, params, on) {
+    var def = methodMeta(methodKey), p = {};
+    Object.keys(def.params).forEach(function (pk) {
+      p[pk] = params && params[pk] != null ? params[pk] : def.params[pk].val;
+    });
+    return { id: methodKey + '-' + (nextInstanceSeq++), method: methodKey, on: on !== false, params: p, variant: nextVariant(methodKey) };
+  }
+  function instanceParamText(inst) {
+    var def = methodMeta(inst.method), parts = [];
+    Object.keys(def.params).forEach(function (pk) {
+      var v = inst.params[pk] != null ? inst.params[pk] : def.params[pk].val;
+      parts.push(pk === 'lambdaExp' ? 'λ ' + fmt(Math.pow(10, v), 0) : def.params[pk].label + ' ' + paramDisplay(pk, v));
+    });
+    return parts.join(' · ');
+  }
+  function instanceVersion(inst) {
+    var same = methodInstances(inst.method);
+    return same.indexOf(inst) + 1;
+  }
+  function instanceLabel(inst) {
+    var base = methodMeta(inst.method).name + ' · ' + instanceParamText(inst);
+    var same = state.instances.filter(function (o) { return o.method === inst.method && instanceParamText(o) === instanceParamText(inst); });
+    return same.length > 1 ? base + ' · v' + (same.indexOf(inst) + 1) : base;
+  }
+  function instanceShortLabel(inst) {
+    var def = methodMeta(inst.method), pk = Object.keys(def.params)[0];
+    var v = inst.params[pk] != null ? inst.params[pk] : def.params[pk].val;
+    var base = shortName(inst.method) + ' ' + paramDisplay(pk, v);
+    var same = state.instances.filter(function (o) { return o.method === inst.method && o.params[pk] === v; });
+    return same.length > 1 ? base + '·' + (same.indexOf(inst) + 1) : base;
+  }
+  function snapParam(v, def) {
+    var step = def.step || 1;
+    var dec = step < 1 ? Math.max(2, Math.ceil(-Math.log10(step))) : 0;
+    var snapped = Math.round((v - def.min) / step) * step + def.min;
+    snapped = Math.max(def.min, Math.min(def.max, snapped));
+    return Number(snapped.toFixed(dec));
+  }
+  function nudgePrimary(methodKey, params) {
+    var def = methodMeta(methodKey), pk = Object.keys(def.params)[0], pd = def.params[pk];
+    var cur = params[pk] != null ? params[pk] : pd.val;
+    var delta = Math.max(pd.step || 1, (pd.max - pd.min) / 8);
+    var next = snapParam(cur + delta, pd);
+    if (next === cur) next = snapParam(pd.min, pd);
+    params[pk] = next;
+    return params;
+  }
+
+  /* ── controls sync / wiring ───────────────────────────── */
+  function paramDisplay(key, v) {
+    if (key === 'lambdaExp') return 'λ=' + fmt(Math.pow(10, v), 0);
+    if (key === 'order') return String(Math.round(v));
+    return String(v);
+  }
+  function syncControls() {
+    $('signalSel').value = state.signal;
+    $('distSel').value = state.dist;
+    $('distBSel').value = state.distB;
+    $('processSel').value = state.process;
+    $('nRange').value = state.n; $('nOut').textContent = state.n;
+    $('noiseRange').value = state.noise; $('noiseOut').textContent = fmt(state.noise, 2);
+    $('trendRange').value = state.trend; $('trendOut').textContent = fmt(state.trend, 2);
+    $('seasonRange').value = state.season; $('seasonOut').textContent = fmt(state.season, 2);
+    $('periodRange').value = state.period; $('periodOut').textContent = state.period;
+    $('phiRange').value = state.phi; $('phiOut').textContent = fmt(state.phi, 2);
+    $('seedInput').value = state.seed;
+    $('changeOn').checked = state.changeOn;
+    $('changePosRange').value = state.changePos; $('changePosOut').textContent = Math.round(state.changePos * 100) + '%';
+    $('spreadRange').value = state.spread; $('spreadOut').textContent = fmt(state.spread, 2) + '×';
+    $('biasRange').value = state.bias; $('biasOut').textContent = fmt(state.bias, 2);
+    syncMethodUI();
+  }
+  function wireSimControls() {
+    $('signalSel').addEventListener('change', function () { state.signal = this.value; });
+    $('distSel').addEventListener('change', function () { state.dist = this.value; });
+    $('distBSel').addEventListener('change', function () { state.distB = this.value; });
+    $('processSel').addEventListener('change', function () { state.process = this.value; });
+    function bindRange(id, outId, key, fmtFn) {
+      var el = $(id);
+      el.addEventListener('input', function () {
+        state[key] = Number(el.value);
+        $(outId).textContent = (fmtFn || function (v) { return String(v); })(Number(el.value));
+      });
+    }
+    bindRange('nRange', 'nOut', 'n');
+    bindRange('noiseRange', 'noiseOut', 'noise', function (v) { return fmt(v, 2); });
+    bindRange('trendRange', 'trendOut', 'trend', function (v) { return fmt(v, 2); });
+    bindRange('seasonRange', 'seasonOut', 'season', function (v) { return fmt(v, 2); });
+    bindRange('periodRange', 'periodOut', 'period');
+    bindRange('phiRange', 'phiOut', 'phi', function (v) { return fmt(v, 2); });
+    bindRange('changePosRange', 'changePosOut', 'changePos', function (v) { return Math.round(v * 100) + '%'; });
+    bindRange('spreadRange', 'spreadOut', 'spread', function (v) { return fmt(v, 2) + '×'; });
+    bindRange('biasRange', 'biasOut', 'bias', function (v) { return fmt(v, 2); });
+    $('changeOn').addEventListener('change', function () { state.changeOn = this.checked; });
+    $('seedInput').addEventListener('change', function () { var v = parseInt(this.value, 10); if (Number.isFinite(v)) state.seed = v; else this.value = state.seed; });
+  }
+  function randomPick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  function randomizeSettings() {
+    var signals = ['trend', 'sine', 'step', 'pulse', 'mixed', 'flat'];
+    var dists = ['normal', 'uniform', 'laplace', 't4', 'exponential', 'mixture', 'poisson'];
+    var procs = ['white', 'ar1', 'rw'];
+    state.seed = Math.floor(Math.random() * 1e9);
+    state.n = randomPick([120, 160, 200, 240, 280, 320, 360, 420]);
+    state.signal = randomPick(signals);
+    state.dist = randomPick(dists);
+    do { state.distB = randomPick(dists); } while (state.distB === state.dist && Math.random() < 0.7);
+    state.process = randomPick(procs);
+    state.noise = +(0.25 + Math.random() * 1.1).toFixed(2);
+    state.trend = +(0.3 + Math.random() * 2).toFixed(1);
+    state.season = +(0.2 + Math.random() * 1.6).toFixed(1);
+    state.period = 8 + 2 * Math.floor(Math.random() * 35);
+    state.phi = +(0.1 + Math.random() * 0.8).toFixed(2);
+    state.changeOn = Math.random() < 0.8;
+    state.changePos = +(0.3 + Math.random() * 0.4).toFixed(2);
+    state.spread = +(0.5 + Math.random() * 2.5).toFixed(1);
+    state.bias = +((Math.random() * 2 - 1) * 1.2).toFixed(1);
+    syncControls();
+  }
+
+  /* ── method cards ─────────────────────────────────────── */
+  var methodGrid = $('methodGrid');
+  function drawerVersionLabel(inst) {
+    var text = instanceParamText(inst);
+    var same = state.instances.filter(function (o) { return o.method === inst.method && instanceParamText(o) === text; });
+    return same.length > 1 ? text + ' · v' + (same.indexOf(inst) + 1) : text;
+  }
+  function buildVersionCard(inst, m) {
+    var card = document.createElement('div');
+    card.className = 'method-card ' + (inst.on ? 'on' : 'off');
+    card.dataset.id = inst.id;
+    card.style.setProperty('--method-color', instanceColor(inst));
+
+    var head = document.createElement('div');
+    head.className = 'method-head';
+
+    var sw = document.createElement('label');
+    sw.className = 'method-switch';
+    var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = !!inst.on;
+    cb.setAttribute('aria-label', 'Enable ' + instanceLabel(inst));
+    var track = document.createElement('span'); track.className = 'switch-track';
+    var knob = document.createElement('span'); knob.className = 'switch-knob';
+    track.appendChild(knob); sw.appendChild(cb); sw.appendChild(track);
+
+    var dot = document.createElement('span'); dot.className = 'method-swatch'; dot.style.background = instanceColor(inst);
+    var label = document.createElement('span'); label.className = 'version-label'; label.textContent = drawerVersionLabel(inst);
+
+    var actions = document.createElement('div'); actions.className = 'version-actions';
+    var dup = document.createElement('button'); dup.type = 'button'; dup.className = 'version-action'; dup.textContent = '⧉';
+    dup.title = 'Duplicate version'; dup.setAttribute('aria-label', 'Duplicate ' + instanceLabel(inst));
+    dup.addEventListener('click', function () { duplicateInstance(inst.id); });
+    var rm = document.createElement('button'); rm.type = 'button'; rm.className = 'version-action remove'; rm.textContent = '×';
+    rm.title = 'Remove version'; rm.setAttribute('aria-label', 'Remove ' + instanceLabel(inst));
+    rm.addEventListener('click', function () { removeInstance(inst.id); });
+    actions.appendChild(dup); actions.appendChild(rm);
+
+    head.appendChild(sw); head.appendChild(dot); head.appendChild(label); head.appendChild(actions);
+    card.appendChild(head);
+
+    var params = document.createElement('div');
+    params.className = 'method-params';
+    params.hidden = !inst.on;
+    Object.keys(m.params).forEach(function (pk) {
+      var def = m.params[pk], val = inst.params[pk] != null ? inst.params[pk] : def.val;
+      var pf = document.createElement('div'); pf.className = 'pfield';
+      var pl = document.createElement('div'); pl.className = 'pl';
+      var inputId = 'param-' + inst.id + '-' + pk;
+      var lab = document.createElement('label'); lab.textContent = def.label; lab.setAttribute('for', inputId);
+      var out = document.createElement('output'); out.textContent = paramDisplay(pk, val); out.setAttribute('for', inputId);
+      pl.appendChild(lab); pl.appendChild(out);
+      var range = document.createElement('input'); range.type = 'range'; range.id = inputId;
+      range.min = def.min; range.max = def.max; range.step = def.step; range.value = val;
+      range.disabled = !inst.on;
+      range.setAttribute('aria-label', instanceLabel(inst) + ' ' + def.label);
+      range.addEventListener('input', function () {
+        inst.params[pk] = Number(range.value);
+        out.textContent = paramDisplay(pk, Number(range.value));
+        label.textContent = drawerVersionLabel(inst);
+        recompute();
+      });
+      pf.appendChild(pl); pf.appendChild(range); params.appendChild(pf);
+    });
+    card.appendChild(params);
+
+    cb.addEventListener('change', function () {
+      inst.on = cb.checked;
+      card.classList.toggle('on', cb.checked);
+      card.classList.toggle('off', !cb.checked);
+      params.hidden = !cb.checked;
+      params.querySelectorAll('input[type=range]').forEach(function (r) { r.disabled = !cb.checked; });
+      var group = card.closest('.method-group');
+      if (group) group.classList.toggle('has-active', methodInstances(inst.method).some(function (i) { return i.on; }));
+      updateSmootherCount();
+      recompute();
+    });
+
+    return card;
+  }
+  function buildMethodCards() {
+    methodGrid.innerHTML = '';
+    METHODS.forEach(function (m) {
+      var group = document.createElement('div');
+      group.className = 'method-group';
+      group.dataset.method = m.key;
+      group.style.setProperty('--method-color', m.color);
+      var versions = methodInstances(m.key);
+      if (versions.some(function (v) { return v.on; })) group.classList.add('has-active');
+
+      var gh = document.createElement('div');
+      gh.className = 'method-group-head';
+      var dot = document.createElement('span'); dot.className = 'method-swatch'; dot.style.background = m.color;
+      var info = document.createElement('div'); info.className = 'method-info';
+      var nameRow = document.createElement('div'); nameRow.className = 'method-name-row';
+      var name = document.createElement('span'); name.className = 'name'; name.textContent = m.name;
+      nameRow.appendChild(name);
+      if (m.family) {
+        var fam = document.createElement('span'); fam.className = 'method-family'; fam.textContent = m.family;
+        nameRow.appendChild(fam);
+      }
+      var desc = document.createElement('div'); desc.className = 'method-desc'; desc.textContent = m.desc || '';
+      info.appendChild(nameRow); info.appendChild(desc);
+      var add = document.createElement('button'); add.type = 'button'; add.className = 'method-add'; add.textContent = '+ Add version';
+      add.dataset.method = m.key; add.setAttribute('aria-label', 'Add ' + m.name + ' version');
+      add.addEventListener('click', function () { addVersion(m.key); });
+      gh.appendChild(dot); gh.appendChild(info); gh.appendChild(add);
+      group.appendChild(gh);
+
+      var list = document.createElement('div'); list.className = 'version-list';
+      if (!versions.length) {
+        var empty = document.createElement('div'); empty.className = 'version-empty'; empty.textContent = 'No version yet.';
+        list.appendChild(empty);
+      }
+      versions.forEach(function (inst) { list.appendChild(buildVersionCard(inst, m)); });
+      group.appendChild(list);
+      methodGrid.appendChild(group);
+    });
+  }
+  function addVersion(methodKey) {
+    var versions = methodInstances(methodKey);
+    var def = methodMeta(methodKey), params = {};
+    Object.keys(def.params).forEach(function (pk) { params[pk] = def.params[pk].val; });
+    if (versions.length) {
+      params = clone(versions[versions.length - 1].params);
+      nudgePrimary(methodKey, params);
+    }
+    var inst = makeInstance(methodKey, params, true);
+    state.instances.push(inst);
+    buildMethodCards(); syncMethodUI(); recompute();
+    var target = methodGrid.querySelector('.method-card[data-id="' + inst.id + '"] input[type=checkbox]');
+    if (target) try { target.focus(); } catch (e) {}
+  }
+  function duplicateInstance(id) {
+    var src = instanceById(id); if (!src) return;
+    var inst = makeInstance(src.method, clone(src.params), true);
+    state.instances.push(inst);
+    buildMethodCards(); syncMethodUI(); recompute();
+    var target = methodGrid.querySelector('.method-card[data-id="' + inst.id + '"] input[type=checkbox]');
+    if (target) try { target.focus(); } catch (e) {}
+  }
+  function removeInstance(id) {
+    var inst = instanceById(id); if (!inst) return;
+    var methodKey = inst.method;
+    state.instances = state.instances.filter(function (i) { return i.id !== id; });
+    buildMethodCards(); syncMethodUI(); recompute();
+    var target = methodGrid.querySelector('.method-group[data-method="' + methodKey + '"] .method-add');
+    if (target) try { target.focus(); } catch (e) {}
+  }
+  function syncMethodUI() {
+    methodGrid.querySelectorAll('.method-card').forEach(function (card) {
+      var inst = instanceById(card.dataset.id); if (!inst) return;
+      var def = methodMeta(inst.method);
+      var cb = card.querySelector('input[type=checkbox]');
+      cb.checked = !!inst.on;
+      card.classList.toggle('on', !!inst.on);
+      card.classList.toggle('off', !inst.on);
+      var params = card.querySelector('.method-params');
+      if (params) params.hidden = !inst.on;
+      card.querySelectorAll('input[type=range]').forEach(function (range, idx) {
+        var pk = Object.keys(def.params)[idx];
+        range.value = inst.params[pk];
+        range.disabled = !inst.on;
+        var out = range.parentElement.querySelector('output');
+        if (out) out.textContent = paramDisplay(pk, inst.params[pk]);
+      });
+      var label = card.querySelector('.version-label');
+      if (label) label.textContent = drawerVersionLabel(inst);
+    });
+    methodGrid.querySelectorAll('.method-group').forEach(function (group) {
+      group.classList.toggle('has-active', methodInstances(group.dataset.method).some(function (i) { return i.on; }));
+    });
+    updateSmootherCount();
+  }
+  function updateSmootherCount() {
+    var n = state.instances.filter(function (i) { return i.on; }).length;
+    var pill = $('smootherCount');
+    if (pill) pill.textContent = n;
+    var dc = $('drawerCount');
+    if (dc) dc.textContent = n + ' active';
+    var da = $('disableAllBtn');
+    if (da) da.disabled = n === 0;
+  }
+
+  /* ── workspace / modals ───────────────────────────────── */
+  function updateScrollLock() {
+    var locked = !$('dataModal').hidden || !$('smootherDrawer').hidden;
+    document.body.classList.toggle('no-scroll', locked);
+  }
+  function showWorkspace() {
+    $('workspace').hidden = false;
+    requestAnimationFrame(function () { recompute(); });
+  }
+  function openDataModal(tab) {
+    activeTab = tab || (rendered.source === 'manual' ? 'manual' : 'simulate');
+    setTab(activeTab);
+    $('dataModal').hidden = false;
+    updateScrollLock();
+    if (activeTab === 'manual') updateManualMsg();
+    setTimeout(function () {
+      var focus = activeTab === 'manual' ? $('manualObs') : activeTab === 'simulate' ? $('signalSel') : document.querySelector('#demoGrid .demo-card');
+      if (focus) try { focus.focus(); } catch (e) {}
+    }, 30);
+  }
+  function closeDataModal() {
+    $('dataModal').hidden = true;
+    updateScrollLock();
+  }
+  function setTab(tab) {
+    activeTab = tab;
+    document.querySelectorAll('.tabs .tab').forEach(function (b) {
+      var on = b.dataset.tab === tab;
+      b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    $('pane-simulate').hidden = tab !== 'simulate';
+    $('pane-manual').hidden = tab !== 'manual';
+    $('pane-cases').hidden = tab !== 'cases';
+    var apply = $('applyDataBtn');
+    apply.hidden = tab === 'cases';
+    apply.textContent = tab === 'manual' ? 'Plot observations' : 'Generate & plot';
+    var info = $('modalFootInfo');
+    info.textContent = tab === 'manual' ? 'Pasted observations have no generator seed.' :
+      tab === 'simulate' ? 'Generate closes this dialog and plots the series.' : 'Choose a case to load it directly.';
+  }
+  function setBackgroundInert(on) {
+    ['.layout', '.site-nav', '.site-footer'].forEach(function (sel) {
+      var el = document.querySelector(sel);
+      if (el) el.inert = on;
+    });
+  }
+  function openDrawer() {
+    if (!dataReady) return;
+    drawerReturnFocus = document.activeElement;
+    $('smootherDrawer').hidden = false;
+    updateScrollLock();
+    setBackgroundInert(true);
+    setTimeout(function () {
+      var focus = $('methodGrid').querySelector('input[type=checkbox]') || $('closeDrawer');
+      if (focus) try { focus.focus(); } catch (e) {}
+    }, 30);
+  }
+  function closeDrawer() {
+    if ($('smootherDrawer').hidden) return;
+    $('smootherDrawer').hidden = true;
+    updateScrollLock();
+    setBackgroundInert(false);
+    var back = drawerReturnFocus || $('openSmoothersBtn');
+    drawerReturnFocus = null;
+    if (back && back.focus) try { back.focus(); } catch (e) {}
+  }
+
+  function updateManualMsg() {
+    var obs = parseSeries($('manualObs').value);
+    var msg = $('manualMsg');
+    msg.classList.remove('err');
+    if (!String($('manualObs').value || '').trim()) { msg.textContent = 'Enter observations as comma-, space- or newline-separated numbers.'; return; }
+    if (obs.error) { msg.textContent = obs.error; msg.classList.add('err'); return; }
+    msg.textContent = obs.values.length + ' observations';
+  }
+
+  function applySimulation() {
+    generateSim();
+    dataReady = true;
+    showWorkspace();
+    closeDataModal();
+  }
+  function applyManual() {
+    var obs = parseSeries($('manualObs').value), msg = $('manualMsg');
+    if (obs.error) { msg.textContent = obs.error; msg.classList.add('err'); return; }
+    var n = obs.values.length;
+    rendered.obs = obs.values; rendered.cut = -1;
+    rendered.x = obs.values.map(function (_, i) { return n === 1 ? 0 : i / (n - 1); });
+    rendered.source = 'manual';
+    dataReady = true;
+    showWorkspace();
+    closeDataModal();
+  }
+
+  /* ── recompute & panels ───────────────────────────────── */
+  function recompute() {
+    if (!dataReady) return;
+    var obs = rendered.obs, cut = rendered.cut;
+    var obsRough = roughnessOf(obs);
+    rendered.obsRough = obsRough;
+    rendered.instances = {};
+    activeMetrics = [];
+    state.instances.forEach(function (inst) {
+      if (!inst.on) return;
+      var sm = runMethod(inst.method, obs, inst.params);
+      rendered.instances[inst.id] = sm;
+      activeMetrics.push(computeMetrics(inst, sm, obs, obsRough));
+    });
+    updateDatasetLabel();
+    updateSummary();
+    renderLegend();
+    syncDiagControls();
+    drawChart(null);
+    drawHist();
+    drawResidual();
+    updateComparison(obsRough);
+    $('chartSub').textContent = dataSubtitle();
+  }
+  function dataSubtitle() {
+    if (rendered.source === 'manual') return 'manual · ' + rendered.obs.length + ' values';
+    return names.signal[state.signal] + ' · ' + names.dist[state.dist] + (rendered.cut >= 0 ? ' → ' + names.dist[state.distB] : '') + ' · ' + names.process[state.process];
+  }
+  function updateDatasetLabel() {
+    if (rendered.source === 'manual') {
+      $('datasetLabel').innerHTML = '<b>manual dataset</b> · ' + rendered.obs.length + ' values';
+    } else {
+      $('datasetLabel').innerHTML = '<b>simulated</b> · n=' + state.n + ' · seed ' + state.seed + (rendered.cut >= 0 ? ' · change at ' + rendered.cut : '');
+      $('regimeLegend').textContent = rendered.cut >= 0 ? 'shaded = regime B (changed distribution)' : '';
+      return;
+    }
+    $('regimeLegend').textContent = '';
+  }
+  function updateSummary() {
+    var dl = $('dataSummary'), rows = [];
+    if (rendered.source === 'manual') {
+      var obs = rendered.obs, mn = Math.min.apply(null, obs), mx = Math.max.apply(null, obs);
+      rows = [
+        ['Source', 'manual entry'],
+        ['Samples', obs.length],
+        ['Range', fmt(mn, 3) + ' … ' + fmt(mx, 3)],
+        ['Mean', fmt(mean(obs), 3)],
+        ['Std dev', fmt(std(obs), 3)]
+      ];
+    } else {
+      var cut = rendered.cut;
+      rows = [
+        ['Source', 'simulated'],
+        ['Samples', state.n],
+        ['Seed', state.seed],
+        ['Pattern', names.signal[state.signal]],
+        ['Noise A', names.dist[state.dist]],
+        ['Noise B', state.changeOn ? names.dist[state.distB] + ' · ' + fmt(state.spread, 2) + '× spread · ' + fmt(state.bias, 2) + ' mean shift' : '—'],
+        ['Process', names.process[state.process] + (state.process === 'ar1' ? ' · φ=' + fmt(state.phi, 2) : '')],
+        ['Change point', state.changeOn ? 'index ' + cut + ' (' + Math.round(state.changePos * 100) + '%)' : 'none']
+      ];
+    }
+    dl.innerHTML = rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('');
+  }
+  function renderLegend() {
+    var html = '<span class="li"><span class="sw dot"></span>observations</span>';
+    state.instances.forEach(function (inst) {
+      if (!inst.on || !rendered.instances[inst.id]) return;
+      html += '<span class="li"><span class="sw" style="background:' + instanceColor(inst) + '"></span>' + instanceLabel(inst) + '</span>';
+    });
+    $('legend').innerHTML = html;
+  }
+  /* ── canvas helpers ───────────────────────────────────── */
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function fitCanvas(cv, ctx) {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), rect = cv.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    cv.width = Math.round(rect.width * dpr); cv.height = Math.round(rect.height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { w: rect.width, h: rect.height };
+  }
+  var chart = $('chart'), chartCtx = chart.getContext('2d'), tooltip = $('tooltip');
+  var histCanvas = $('histCanvas'), histCtx = histCanvas.getContext('2d');
+  var residualCanvas = $('residualCanvas'), residualCtx = residualCanvas.getContext('2d');
+  var cmpPlaneCanvas = $('cmpPlane'), cmpPlaneCtx = cmpPlaneCanvas.getContext('2d');
+  var cmpDiffCanvas = $('cmpDiffCanvas'), cmpDiffCtx = cmpDiffCanvas.getContext('2d');
+  var cmpSensCanvas = $('cmpSensCanvas'), cmpSensCtx = cmpSensCanvas.getContext('2d');
+  var diagKey = null;
+
+  function drawChart(hoverIdx) {
+    var dims = fitCanvas(chart, chartCtx); if (!dims) return;
+    var ctx = chartCtx, W = dims.w, H = dims.h;
+    var obs = rendered.obs, n = obs.length, cut = rendered.cut;
+    if (!n) return;
+    var pad = { l: 48, r: 14, t: 16, b: 28 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var ymin = Infinity, ymax = -Infinity;
+    function take(a) { if (!a) return; for (var i = 0; i < a.length; i++) { if (a[i] < ymin) ymin = a[i]; if (a[i] > ymax) ymax = a[i]; } }
+    take(obs);
+    Object.keys(rendered.instances).forEach(function (id) { take(rendered.instances[id]); });
+    if (!Number.isFinite(ymin) || !Number.isFinite(ymax)) { ymin = -1; ymax = 1; }
+    if (ymax - ymin < 1e-9) { ymax += 1; ymin -= 1; }
+    var yr = ymax - ymin; ymin -= yr * 0.08; ymax += yr * 0.08;
+    function X(i) { return pad.l + (n === 1 ? pw / 2 : i / (n - 1) * pw); }
+    function Y(v) { return pad.t + (ymax - v) / (ymax - ymin) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var cText = css('--text-primary'), cMuted = css('--text-muted'), cBorder = css('--border-subtle'), cGold = css('--accent-gold'), cCyan = css('--accent-cyan');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    for (var g = 0; g <= 4; g++) {
+      var yy = pad.t + ph * g / 4;
+      ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'right';
+      ctx.fillText(fmt(ymax - (ymax - ymin) * g / 4, 1), pad.l - 6, yy + 3);
+    }
+    for (var gx = 0; gx <= 5; gx++) {
+      var xx = pad.l + pw * gx / 5;
+      ctx.strokeStyle = cBorder; ctx.beginPath(); ctx.moveTo(xx, pad.t); ctx.lineTo(xx, pad.t + ph); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'center';
+      ctx.fillText(String(Math.round((n - 1) * gx / 5)), xx, H - 8);
+    }
+    if (cut >= 0 && cut < n) {
+      var xc = X(cut);
+      ctx.fillStyle = css('--accent-gold-dim'); ctx.globalAlpha = 0.55;
+      ctx.fillRect(xc, pad.t, W - pad.r - xc, ph); ctx.globalAlpha = 1;
+      ctx.strokeStyle = cGold; ctx.setLineDash([3, 4]); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(xc, pad.t); ctx.lineTo(xc, pad.t + ph); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.fillStyle = cMuted;
+    for (var oi = 0; oi < n; oi++) { ctx.globalAlpha = 0.45; ctx.beginPath(); ctx.arc(X(oi), Y(obs[oi]), 1.5, 0, Math.PI * 2); ctx.fill(); }
+    ctx.globalAlpha = 1;
+    state.instances.forEach(function (inst) {
+      var sm = rendered.instances[inst.id]; if (!sm) return;
+      ctx.strokeStyle = instanceColor(inst); ctx.lineWidth = 1.8;
+      ctx.beginPath(); for (var k = 0; k < n; k++) { var qx = X(k), qy = Y(sm[k]); if (k === 0) ctx.moveTo(qx, qy); else ctx.lineTo(qx, qy); }
+      ctx.stroke();
+    });
+    if (hoverIdx != null && hoverIdx >= 0 && hoverIdx < n) {
+      var hx = X(hoverIdx);
+      ctx.strokeStyle = cCyan; ctx.lineWidth = 1; ctx.setLineDash([2, 3]);
+      ctx.beginPath(); ctx.moveTo(hx, pad.t); ctx.lineTo(hx, pad.t + ph); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    rendered.layout = { pad: pad, pw: pw, ph: ph, n: n, W: W, H: H };
+  }
+
+  function drawHist() {
+    var dims = fitCanvas(histCanvas, histCtx); if (!dims) return;
+    var ctx = histCtx, W = dims.w, H = dims.h;
+    var obs = rendered.obs, n = obs.length;
+    if (!n) return;
+    var vals = obs.slice();
+    var sorted = vals.slice().sort(function (a, b) { return a - b; });
+    var lo = sorted[Math.floor(n * 0.01)], hi = sorted[Math.ceil(n * 0.99) - 1];
+    if (!Number.isFinite(lo) || !Number.isFinite(hi) || hi - lo < 1e-9) { lo = (lo || 0) - 1; hi = (hi || 0) + 1; }
+    var pad = { l: 26, r: 10, t: 8, b: 18 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var bins = 28, counts = new Array(bins).fill(0);
+    for (var k = 0; k < n; k++) {
+      if (vals[k] < lo || vals[k] > hi) continue;
+      var b = Math.min(bins - 1, Math.floor((vals[k] - lo) / (hi - lo) * bins));
+      counts[b]++;
+    }
+    var maxC = 1;
+    for (var q = 0; q < bins; q++) maxC = Math.max(maxC, counts[q]);
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted'), col = css('--accent-cyan');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    for (var gy = 0; gy <= 3; gy++) { var yy = pad.t + ph * gy / 3; ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke(); }
+    for (var bi = 0; bi < bins; bi++) {
+      var x0 = pad.l + pw * bi / bins, bw = pw / bins;
+      var h = ph * counts[bi] / maxC;
+      if (h > 0) { ctx.fillStyle = col; ctx.globalAlpha = 0.75; ctx.fillRect(x0 + 0.5, pad.t + ph - h, Math.max(1, bw - 1), h); ctx.globalAlpha = 1; }
+    }
+    ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'center';
+    ctx.fillText(fmt(lo, 1), pad.l + 12, H - 4); ctx.fillText(fmt(hi, 1), W - pad.r - 12, H - 4);
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    $('histLegend').innerHTML = '<span class="li"><span class="sw" style="background:' + col + '"></span>observed values (1–99% range shown)</span>';
+  }
+
+  /* ── residual trace diagnostic ────────────────────────── */
+  function syncDiagControls() {
+    var sel = $('diagMethodSel');
+    var active = state.instances.filter(function (inst) { return rendered.instances[inst.id]; });
+    var ids = active.map(function (inst) { return inst.id; });
+    if (!ids.length) {
+      sel.innerHTML = '<option value="">no active smoother</option>';
+      sel.disabled = true;
+      diagKey = null;
+    } else {
+      if (!diagKey || ids.indexOf(diagKey) < 0) diagKey = ids[0];
+      sel.innerHTML = active.map(function (inst) { return '<option value="' + inst.id + '">' + instanceLabel(inst) + '</option>'; }).join('');
+      sel.value = diagKey;
+      sel.disabled = false;
+    }
+  }
+
+  function drawResidual() {
+    var empty = $('residualEmpty'), note = $('residualNote');
+    var sm = diagKey ? rendered.instances[diagKey] : null;
+    var inst = diagKey ? instanceById(diagKey) : null;
+    var dims = fitCanvas(residualCanvas, residualCtx);
+    if (!sm || !inst || !rendered.obs.length || !dims) {
+      empty.hidden = false;
+      note.textContent = '';
+      if (dims) residualCtx.clearRect(0, 0, dims.w, dims.h);
+      return;
+    }
+    empty.hidden = true;
+    var meta = methodMeta(inst.method);
+    var base = rendered.obs;
+    var n = sm.length, res = new Array(n), maxAbs = 0;
+    for (var i = 0; i < n; i++) {
+      var v = sm[i] - base[i];
+      res[i] = v;
+      if (Math.abs(v) > maxAbs) maxAbs = Math.abs(v);
+    }
+    if (!Number.isFinite(maxAbs) || maxAbs < 1e-9) maxAbs = 1;
+    maxAbs *= 1.12;
+
+    var ctx = residualCtx, W = dims.w, H = dims.h;
+    var pad = { l: 40, r: 10, t: 10, b: 20 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var mid = pad.t + ph / 2;
+    function X(k) { return pad.l + (n === 1 ? pw / 2 : k / (n - 1) * pw); }
+    function Y(v) { return mid - v / maxAbs * (ph / 2); }
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted'), cGold = css('--accent-gold');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    [0, 0.5, 1].forEach(function (g) {
+      var yy = pad.t + ph * g;
+      ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'right';
+      var label = g === 0.5 ? '0' : (g === 0 ? '+' : '−') + fmt(maxAbs, 1);
+      ctx.fillText(label, pad.l - 6, yy + 3);
+    });
+    ctx.textAlign = 'center';
+    [0, 0.5, 1].forEach(function (g) {
+      var xx = pad.l + pw * g;
+      ctx.strokeStyle = cBorder; ctx.beginPath(); ctx.moveTo(xx, pad.t); ctx.lineTo(xx, pad.t + ph); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.fillText(String(Math.round((n - 1) * g)), xx, H - 5);
+    });
+    if (rendered.cut >= 0 && rendered.cut < n) {
+      var xc = X(rendered.cut);
+      ctx.fillStyle = css('--accent-gold-dim'); ctx.globalAlpha = 0.55;
+      ctx.fillRect(xc, pad.t, W - pad.r - xc, ph); ctx.globalAlpha = 1;
+      ctx.strokeStyle = cGold; ctx.setLineDash([3, 4]); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(xc, pad.t); ctx.lineTo(xc, pad.t + ph); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.strokeStyle = cMuted; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
+    ctx.beginPath(); ctx.moveTo(pad.l, mid); ctx.lineTo(W - pad.r, mid); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = instanceColor(inst); ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    for (var j = 0; j < n; j++) { var px = X(j), py = Y(res[j]); if (j === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    note.textContent = instanceLabel(inst) + ' · smoother − observation · dashed zero = no residual';
+  }
+
+  /* ── comparison workbench ─────────────────────────────── */
+  function shortName(key) {
+    return { ma: 'MA', ema: 'SES', sg: 'SG', gauss: 'Gaussian', local: 'Local linear', median: 'Median', bilateral: 'Bilateral', wmedian: 'WMed', guided: 'Guided', nlm: 'NLM', aniso: 'Aniso', morph: 'Morph', tv: 'TV', l1tf: 'L1TF', rts: 'RTS', whittaker: 'Whittaker' }[key] || key;
+  }
+  function rmsDiff(a, b) {
+    var s = 0;
+    for (var i = 0; i < a.length; i++) { var d = a[i] - b[i]; s += d * d; }
+    return a.length ? Math.sqrt(s / a.length) : 0;
+  }
+  function renderCmpLegend() {
+    var html = '';
+    activeMetrics.forEach(function (m) {
+      var inst = instanceById(m.id);
+      html += '<span class="li"><span class="dot" style="background:' + instanceColor(inst) + '"></span>' + instanceLabel(inst) + '</span>';
+    });
+    html += '<span class="li"><span class="diamond"></span>observations</span>';
+    html += '<span class="li"><span class="dash"></span>frontier</span>';
+    $('cmpPlaneLegend').innerHTML = html;
+  }
+  function updateComparison(obsRough) {
+    var empty = $('cmpEmpty'), wb = $('cmpWorkbench'), n = activeMetrics.length;
+    if (n < 2) {
+      wb.hidden = true; empty.hidden = false;
+      if (n === 0) {
+        $('cmpEmptyTitle').textContent = 'Enable smoothers to compare';
+        $('cmpEmptyText').innerHTML = 'Open <b>Smoothers…</b> above and add or enable at least two versions. The comparison workbench will appear here.';
+      } else {
+        $('cmpEmptyTitle').textContent = 'One smoother active';
+        $('cmpEmptyText').innerHTML = 'Add or enable at least one more smoother version to compare trade-offs, disagreement, and sensitivity.';
+      }
+      cmpPlaneLayout = null; cmpSensPoints = [];
+      return;
+    }
+    empty.hidden = true; wb.hidden = false;
+    var ids = activeMetrics.map(function (m) { return m.id; });
+    if (!cmpSelectedKey || ids.indexOf(cmpSelectedKey) < 0) cmpSelectedKey = ids[0];
+    if (!cmpSensKey || ids.indexOf(cmpSensKey) < 0) cmpSensKey = cmpSelectedKey;
+    if (!cmpPair || ids.indexOf(cmpPair[0]) < 0 || ids.indexOf(cmpPair[1]) < 0 || cmpPair[0] === cmpPair[1]) cmpPair = [ids[0], ids[1]];
+    activeMetrics.forEach(function (m) {
+      m.frontier = !activeMetrics.some(function (o) {
+        if (o.id === m.id) return false;
+        return o.rough <= m.rough + 1e-12 && o.rms <= m.rms + 1e-12 &&
+          (o.rough < m.rough - 1e-12 || o.rms < m.rms - 1e-12);
+      });
+    });
+    $('cmpPlaneSub').textContent = n + ' active smoother versions · lower is smoother and closer to observations';
+    renderCmpLegend();
+    drawCmpPlane();
+    renderCmpTable();
+    renderCmpHeat();
+    drawCmpDiff();
+    syncCmpSens();
+    drawCmpSens();
+  }
+
+  function drawCmpPlane() {
+    var dims = fitCanvas(cmpPlaneCanvas, cmpPlaneCtx); if (!dims) return;
+    var ctx = cmpPlaneCtx, W = dims.w, H = dims.h;
+    var maxR = Math.max(rendered.obsRough || 0, 1e-6), maxY = 1e-6;
+    activeMetrics.forEach(function (m) { maxR = Math.max(maxR, m.rough); maxY = Math.max(maxY, m.rms); });
+    maxR *= 1.16; maxY *= 1.16;
+    var pad = { l: 48, r: 16, t: 14, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(v) { return pad.l + Math.max(0, v) / maxR * pw; }
+    function Y(v) { return pad.t + ph - Math.max(0, v) / maxY * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted'), cText = css('--text-primary'), cGold = css('--accent-gold');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    for (var g = 0; g <= 4; g++) {
+      var yy = pad.t + ph * g / 4, xx = pad.l + pw * g / 4;
+      ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(xx, pad.t); ctx.lineTo(xx, pad.t + ph); ctx.stroke();
+    }
+    ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono');
+    ctx.textAlign = 'right';
+    for (var gy = 0; gy <= 4; gy++) ctx.fillText(fmt(maxY * (1 - gy / 4), 2), pad.l - 6, pad.t + ph * gy / 4 + 3);
+    ctx.textAlign = 'center';
+    for (var gx = 0; gx <= 4; gx++) ctx.fillText(fmt(maxR * gx / 4, 2), pad.l + pw * gx / 4, H - 17);
+    ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono');
+    ctx.fillText('roughness →', pad.l + pw / 2, H - 4);
+    ctx.save(); ctx.translate(11, pad.t + ph / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center';
+    ctx.fillText('departure from observations →', 0, 0); ctx.restore();
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    var obsX = X(rendered.obsRough), obsY = Y(0);
+    ctx.save(); ctx.translate(obsX, obsY); ctx.rotate(Math.PI / 4); ctx.fillStyle = cMuted; ctx.fillRect(-3.5, -3.5, 7, 7); ctx.restore();
+    ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'left';
+    ctx.fillText('observations', Math.min(obsX + 8, W - 72), obsY - 6);
+    var frontier = activeMetrics.filter(function (m) { return m.frontier; }).sort(function (a, b) { return a.rough - b.rough; });
+    if (frontier.length > 1) {
+      ctx.strokeStyle = cGold; ctx.lineWidth = 1; ctx.setLineDash([4, 4]); ctx.globalAlpha = 0.7;
+      ctx.beginPath();
+      frontier.forEach(function (m, i) { var px = X(m.rough), py = Y(m.rms); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); });
+      ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+    }
+    cmpPlaneLayout = { points: [] };
+    activeMetrics.forEach(function (m, idx) {
+      var inst = instanceById(m.id), px = X(m.rough), py = Y(m.rms), color = instanceColor(inst);
+      ctx.beginPath(); ctx.arc(px, py, m.id === cmpSelectedKey ? 6 : 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = color; ctx.fill();
+      if (m.id === cmpSelectedKey) { ctx.strokeStyle = cText; ctx.lineWidth = 1.5; ctx.stroke(); }
+      var lx = px + 8, ly = py - 7 - (idx % 2) * 11;
+      if (lx > W - 110) { lx = px - 8; ctx.textAlign = 'right'; } else ctx.textAlign = 'left';
+      ctx.fillStyle = cText; ctx.font = '9.5px ' + css('--font-body');
+      ctx.fillText(instanceShortLabel(inst), lx, Math.max(pad.t + 10, Math.min(pad.t + ph - 4, ly)));
+      cmpPlaneLayout.points.push({ id: m.id, x: px, y: py });
+    });
+  }
+
+  function renderCmpTable() {
+    var html = '<thead><tr><th>Method</th><th>Parameters</th><th>RMS residual</th><th>Mean residual</th><th>Residual SD</th><th>Max |res|</th><th>Roughness</th><th>Rough. reduction</th><th>Edge residual</th></tr></thead><tbody>';
+    activeMetrics.forEach(function (m) {
+      var inst = instanceById(m.id), meta = methodMeta(m.method);
+      html += '<tr data-id="' + m.id + '" class="' + (m.id === cmpSelectedKey ? 'sel' : '') + '">' +
+        '<td><span class="mname"><span class="mdot" style="background:' + instanceColor(inst) + '"></span>' + meta.name + ' · v' + instanceVersion(inst) + '</span>' + (m.frontier ? '<span class="frontier-chip">frontier</span>' : '') + '</td>' +
+        '<td class="param-cell">' + instanceParamText(inst) + '</td>' +
+        '<td>' + fmt(m.rms, 3) + '</td>' +
+        '<td>' + fmt(m.bias, 3) + '</td>' +
+        '<td>' + fmt(m.sd, 3) + '</td>' +
+        '<td>' + fmt(m.max, 3) + '</td>' +
+        '<td>' + fmt(m.rough, 3) + '</td>' +
+        '<td>' + (m.roughRed * 100).toFixed(0) + '%</td>' +
+        '<td>' + fmt(m.edge, 3) + '</td>' +
+        '</tr>';
+    });
+    html += '</tbody>';
+    $('cmpTable').innerHTML = html;
+    $('cmpTable').querySelectorAll('tr[data-id]').forEach(function (row) {
+      row.addEventListener('click', function () {
+        cmpSelectedKey = row.dataset.id; cmpSensKey = cmpSelectedKey;
+        updateComparison(rendered.obsRough);
+      });
+    });
+  }
+
+  function renderCmpHeat() {
+    var ids = activeMetrics.map(function (m) { return m.id; });
+    var diffs = {}, maxD = 0;
+    ids.forEach(function (a) {
+      ids.forEach(function (b) {
+        if (a === b) { diffs[a + '|' + b] = 0; return; }
+        var d = rmsDiff(rendered.instances[a], rendered.instances[b]);
+        diffs[a + '|' + b] = d; maxD = Math.max(maxD, d);
+      });
+    });
+    var html = '<thead><tr><th></th>' + ids.map(function (id) {
+      var inst = instanceById(id);
+      return '<th title="' + instanceLabel(inst) + '">' + instanceShortLabel(inst) + '</th>';
+    }).join('') + '</tr></thead><tbody>';
+    ids.forEach(function (a) {
+      var instA = instanceById(a);
+      html += '<tr><th class="rowh" title="' + instanceLabel(instA) + '">' + instanceShortLabel(instA) + '</th>';
+      ids.forEach(function (b) {
+        if (a === b) { html += '<td><button class="cmp-heat-cell diag" disabled>—</button></td>'; return; }
+        var d = diffs[a + '|' + b], pct = maxD > 1e-12 ? Math.round(10 + 62 * d / maxD) : 0;
+        var sel = cmpPair && ((cmpPair[0] === a && cmpPair[1] === b) || (cmpPair[0] === b && cmpPair[1] === a));
+        html += '<td><button class="cmp-heat-cell' + (sel ? ' sel' : '') + '" data-a="' + a + '" data-b="' + b + '" title="RMS difference ' + fmt(d, 3) + '" style="background:color-mix(in srgb, var(--accent-cyan) ' + pct + '%, transparent)">' + fmt(d, 2) + '</button></td>';
+      });
+      html += '</tr>';
+    });
+    html += '</tbody>';
+    $('cmpHeat').innerHTML = html;
+    $('cmpHeat').querySelectorAll('.cmp-heat-cell[data-a]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        cmpPair = [btn.dataset.a, btn.dataset.b];
+        updateComparison(rendered.obsRough);
+      });
+    });
+  }
+
+  function drawCmpDiff() {
+    var dims = fitCanvas(cmpDiffCanvas, cmpDiffCtx); if (!dims) return;
+    var ctx = cmpDiffCtx, W = dims.w, H = dims.h;
+    var a = cmpPair && rendered.instances[cmpPair[0]], b = cmpPair && rendered.instances[cmpPair[1]];
+    if (!a || !b) { ctx.clearRect(0, 0, W, H); return; }
+    var n = a.length, diff = new Array(n), maxAbs = 0;
+    for (var i = 0; i < n; i++) { var v = a[i] - b[i]; diff[i] = v; if (Math.abs(v) > maxAbs) maxAbs = Math.abs(v); }
+    if (!Number.isFinite(maxAbs) || maxAbs < 1e-9) maxAbs = 1;
+    maxAbs *= 1.12;
+    var pad = { l: 40, r: 10, t: 10, b: 20 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mid = pad.t + ph / 2;
+    function X(k) { return pad.l + (n === 1 ? pw / 2 : k / (n - 1) * pw); }
+    function Y(v) { return mid - v / maxAbs * (ph / 2); }
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted'), cCyan = css('--accent-cyan'), cGold = css('--accent-gold');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    [0, 0.5, 1].forEach(function (g) {
+      var yy = pad.t + ph * g;
+      ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'right';
+      ctx.fillText(g === 0.5 ? '0' : (g === 0 ? '+' : '−') + fmt(maxAbs, 1), pad.l - 6, yy + 3);
+    });
+    ctx.textAlign = 'center';
+    [0, 0.5, 1].forEach(function (g) {
+      var xx = pad.l + pw * g;
+      ctx.beginPath(); ctx.moveTo(xx, pad.t); ctx.lineTo(xx, pad.t + ph); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.fillText(String(Math.round((n - 1) * g)), xx, H - 5);
+    });
+    if (rendered.cut >= 0 && rendered.cut < n) {
+      var xc = X(rendered.cut);
+      ctx.fillStyle = css('--accent-gold-dim'); ctx.globalAlpha = 0.55;
+      ctx.fillRect(xc, pad.t, W - pad.r - xc, ph); ctx.globalAlpha = 1;
+      ctx.strokeStyle = cGold; ctx.setLineDash([3, 4]); ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(xc, pad.t); ctx.lineTo(xc, pad.t + ph); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.strokeStyle = cMuted; ctx.setLineDash([3, 3]);
+    ctx.beginPath(); ctx.moveTo(pad.l, mid); ctx.lineTo(W - pad.r, mid); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = cCyan; ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    for (var j = 0; j < n; j++) { var px = X(j), py = Y(diff[j]); if (j === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    var ma = instanceLabel(instanceById(cmpPair[0])), mb = instanceLabel(instanceById(cmpPair[1]));
+    $('cmpDiffNote').textContent = 'pairwise RMS difference';
+    $('cmpDiffCaption').textContent = ma + ' − ' + mb + ' · RMS difference ' + fmt(rmsDiff(a, b), 3) + ' · dashed zero = agreement';
+  }
+
+  function syncCmpSens() {
+    var sel = $('cmpSensSel');
+    var active = state.instances.filter(function (inst) { return rendered.instances[inst.id]; });
+    if (!active.length) { sel.innerHTML = ''; sel.disabled = true; return; }
+    if (!cmpSensKey || !rendered.instances[cmpSensKey]) cmpSensKey = active[0].id;
+    sel.innerHTML = active.map(function (inst) { return '<option value="' + inst.id + '">' + instanceLabel(inst) + '</option>'; }).join('');
+    sel.value = cmpSensKey; sel.disabled = false;
+  }
+  function drawCmpSens() {
+    var dims = fitCanvas(cmpSensCanvas, cmpSensCtx); if (!dims) return;
+    var ctx = cmpSensCtx, W = dims.w, H = dims.h;
+    var id = cmpSensKey, inst = id ? instanceById(id) : null;
+    if (!id || !inst || !rendered.instances[id]) { ctx.clearRect(0, 0, W, H); cmpSensPoints = []; return; }
+    var def = methodMeta(inst.method), pk = Object.keys(def.params)[0], pdef = def.params[pk];
+    var cur = inst.params[pk] != null ? inst.params[pk] : pdef.val;
+    var vals = [];
+    for (var i = 0; i < 7; i++) vals.push(snapParam(pdef.min + (pdef.max - pdef.min) * i / 6, pdef));
+    vals.push(cur);
+    vals = vals.filter(function (v, idx, arr) { return arr.indexOf(v) === idx; }).sort(function (a, b) { return a - b; });
+    var pts = [], maxR = 1e-6, maxY = 1e-6;
+    vals.forEach(function (v) {
+      var params = clone(inst.params); params[pk] = v;
+      var sm = runMethod(inst.method, rendered.obs, params);
+      var mm = computeMetrics(inst, sm, rendered.obs, rendered.obsRough);
+      pts.push({ value: v, rough: mm.rough, rms: mm.rms });
+      maxR = Math.max(maxR, mm.rough); maxY = Math.max(maxY, mm.rms);
+    });
+    cmpSensPoints = pts;
+    maxR *= 1.18; maxY *= 1.18;
+    var pad = { l: 44, r: 14, t: 12, b: 28 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(v) { return pad.l + Math.max(0, v) / maxR * pw; }
+    function Y(v) { return pad.t + ph - Math.max(0, v) / maxY * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted'), cText = css('--text-primary'), color = instanceColor(inst);
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    for (var g = 0; g <= 3; g++) {
+      var yy = pad.t + ph * g / 3, xx = pad.l + pw * g / 3;
+      ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(xx, pad.t); ctx.lineTo(xx, pad.t + ph); ctx.stroke();
+    }
+    ctx.fillStyle = cMuted; ctx.font = '8.5px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var gy = 0; gy <= 3; gy++) ctx.fillText(fmt(maxY * (1 - gy / 3), 2), pad.l - 5, pad.t + ph * gy / 3 + 3);
+    ctx.textAlign = 'center';
+    for (var gx = 0; gx <= 3; gx++) ctx.fillText(fmt(maxR * gx / 3, 2), pad.l + pw * gx / 3, H - 12);
+    ctx.fillStyle = cMuted; ctx.fillText('roughness →', pad.l + pw / 2, H - 2);
+    ctx.save(); ctx.translate(10, pad.t + ph / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center';
+    ctx.fillText('departure →', 0, 0); ctx.restore();
+    ctx.strokeStyle = color; ctx.lineWidth = 1.4; ctx.globalAlpha = 0.75;
+    ctx.beginPath();
+    pts.forEach(function (pt, idx) { var px = X(pt.rough), py = Y(pt.rms); if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); });
+    ctx.stroke(); ctx.globalAlpha = 1;
+    var current = pts.reduce(function (best, pt) { return Math.abs(pt.value - cur) < Math.abs(best.value - cur) ? pt : best; }, pts[0]);
+    pts.forEach(function (pt) {
+      var px = X(pt.rough), py = Y(pt.rms), isCur = pt === current;
+      ctx.beginPath(); ctx.arc(px, py, isCur ? 5 : 2.6, 0, Math.PI * 2);
+      ctx.fillStyle = color; ctx.fill();
+      if (isCur) { ctx.strokeStyle = cText; ctx.lineWidth = 1.4; ctx.stroke(); }
+    });
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, pw, ph);
+    $('cmpSensNote').textContent = instanceLabel(inst) + ' · ' + pdef.label + ' swept ' + fmt(vals[0], 2) + ' → ' + fmt(vals[vals.length - 1], 2) +
+      ' · current ' + paramDisplay(pk, cur) + ' · other parameters fixed';
+  }
+
+  /* ── hover tooltip ────────────────────────────────────── */
+  chart.addEventListener('mousemove', function (e) {
+    if (!rendered.layout || !rendered.obs.length) return;
+    var rect = chart.getBoundingClientRect(), L = rendered.layout;
+    var x = e.clientX - rect.left;
+    if (x < L.pad.l || x > L.pad.l + L.pw) { tooltip.style.display = 'none'; drawChart(null); return; }
+    var n = L.n, idx = Math.round((x - L.pad.l) / L.pw * (n - 1));
+    idx = Math.max(0, Math.min(n - 1, idx));
+    var html = '<div class="tt-head">sample ' + idx + '</div>';
+    html += '<div class="tt-row"><span class="tt-name"><span class="tt-sw" style="background:var(--text-muted)"></span>obs</span><b>' + fmt(rendered.obs[idx], 2) + '</b></div>';
+    state.instances.forEach(function (inst) {
+      var sm = rendered.instances[inst.id]; if (!sm) return;
+      html += '<div class="tt-row"><span class="tt-name"><span class="tt-sw" style="background:' + instanceColor(inst) + '"></span>' + instanceLabel(inst) + '</span><b>' + fmt(sm[idx], 2) + '</b></div>';
+    });
+    tooltip.innerHTML = html;
+    tooltip.style.display = 'block';
+    var tw = tooltip.offsetWidth || 160, left = x + 14;
+    if (left + tw > rect.width) left = x - tw - 14;
+    tooltip.style.left = Math.max(4, left) + 'px';
+    tooltip.style.top = '14px';
+    drawChart(idx);
+  });
+  chart.addEventListener('mouseleave', function () { tooltip.style.display = 'none'; drawChart(null); });
+  window.addEventListener('resize', function () { if (dataReady) { drawChart(null); drawHist(); drawResidual(); updateComparison(rendered.obsRough); } });
+  window.addEventListener('epistecnica-theme', function () { if (dataReady) { drawChart(null); drawHist(); drawResidual(); updateComparison(rendered.obsRough); } });
+
+  /* ── event wiring ─────────────────────────────────────── */
+  $('openDataBtn').addEventListener('click', function () { openDataModal(rendered.source === 'manual' ? 'manual' : 'simulate'); });
+  $('openSmoothersBtn').addEventListener('click', openDrawer);
+  $('closeDrawer').addEventListener('click', closeDrawer);
+  $('drawerBackdrop').addEventListener('click', closeDrawer);
+  $('doneDrawerBtn').addEventListener('click', closeDrawer);
+  $('smootherDrawer').addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var items = Array.prototype.filter.call(
+      $('smootherDrawer').querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'),
+      function (el) { return el.offsetParent !== null; }
+    );
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  $('disableAllBtn').addEventListener('click', function () {
+    state.instances.forEach(function (inst) { inst.on = false; });
+    syncMethodUI(); recompute();
+    var first = $('methodGrid').querySelector('input[type=checkbox]');
+    if (first) try { first.focus(); } catch (e) {}
+  });
+  $('closeDataModal').addEventListener('click', closeDataModal);
+  $('cancelDataBtn').addEventListener('click', closeDataModal);
+  $('dataModal').addEventListener('click', function (e) { if (e.target === $('dataModal')) closeDataModal(); });
+  $('applyDataBtn').addEventListener('click', function () {
+    if (activeTab === 'manual') applyManual();
+    else if (activeTab === 'simulate') applySimulation();
+  });
+  document.querySelectorAll('.tabs .tab').forEach(function (b) {
+    b.addEventListener('click', function () { setTab(b.dataset.tab); if (b.dataset.tab === 'manual') updateManualMsg(); });
+  });
+  $('randomizeBtn').addEventListener('click', function () { randomizeSettings(); });
+  $('newNoiseBtn').addEventListener('click', function () { state.seed = Math.floor(Math.random() * 1e9); $('seedInput').value = state.seed; });
+  $('resetFieldsBtn').addEventListener('click', function () {
+    Object.keys(DEFAULTS).forEach(function (k) { if (k !== 'instances') state[k] = DEFAULTS[k]; });
+    state.instances = [];
+    buildMethodCards();
+    syncControls();
+  });
+  $('manualObs').addEventListener('input', updateManualMsg);
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!$('smootherDrawer').hidden) closeDrawer();
+    else if (!$('dataModal').hidden) closeDataModal();
+  });
+  $('diagMethodSel').addEventListener('change', function () { diagKey = this.value || null; drawResidual(); });
+  $('cmpSensSel').addEventListener('change', function () { cmpSensKey = this.value || null; drawCmpSens(); });
+  function nearestCmpPoint(e) {
+    if (!cmpPlaneLayout || !cmpPlaneLayout.points.length) return null;
+    var rect = cmpPlaneCanvas.getBoundingClientRect();
+    var mx = e.clientX - rect.left, my = e.clientY - rect.top, best = null, bestD = 16;
+    cmpPlaneLayout.points.forEach(function (pt) {
+      var d = Math.sqrt(Math.pow(pt.x - mx, 2) + Math.pow(pt.y - my, 2));
+      if (d < bestD) { bestD = d; best = pt; }
+    });
+    return best;
+  }
+  cmpPlaneCanvas.addEventListener('mousemove', function (e) {
+    var tip = $('cmpPlaneTip'), pt = nearestCmpPoint(e);
+    if (!pt) { tip.style.display = 'none'; return; }
+    var m = activeMetrics.filter(function (x) { return x.id === pt.id; })[0];
+    if (!m) { tip.style.display = 'none'; return; }
+    var inst = instanceById(m.id);
+    tip.innerHTML = '<div class="tt-head">' + instanceLabel(inst) + '</div>' +
+      '<div class="tt-row"><span>parameters</span><b>' + instanceParamText(inst) + '</b></div>' +
+      '<div class="tt-row"><span>roughness</span><b>' + fmt(m.rough, 3) + '</b></div>' +
+      '<div class="tt-row"><span>departure</span><b>' + fmt(m.rms, 3) + '</b></div>' +
+      '<div class="tt-row"><span>frontier</span><b>' + (m.frontier ? 'yes' : 'no') + '</b></div>';
+    tip.style.display = 'block';
+    var wrapRect = cmpPlaneCanvas.parentElement.getBoundingClientRect();
+    var left = e.clientX - wrapRect.left + 12, top = e.clientY - wrapRect.top - 8;
+    if (left + tip.offsetWidth > wrapRect.width - 6) left = e.clientX - wrapRect.left - tip.offsetWidth - 12;
+    tip.style.left = Math.max(4, left) + 'px';
+    tip.style.top = Math.max(4, Math.min(wrapRect.height - tip.offsetHeight - 4, top)) + 'px';
+  });
+  cmpPlaneCanvas.addEventListener('mouseleave', function () { $('cmpPlaneTip').style.display = 'none'; });
+  cmpPlaneCanvas.addEventListener('click', function (e) {
+    var pt = nearestCmpPoint(e);
+    if (!pt) return;
+    cmpSelectedKey = pt.id; cmpSensKey = pt.id;
+    updateComparison(rendered.obsRough);
+  });
+
+  /* build demo cards */
+  (function () {
+    var grid = $('demoGrid');
+    DEMOS.forEach(function (d) {
+      var b = document.createElement('button');
+      b.className = 'demo-card'; b.type = 'button';
+      b.innerHTML = '<div class="dn">' + d.title + '</div><div class="dd">' + d.desc + '</div>';
+      b.addEventListener('click', function () {
+        Object.assign(state, clone(d.patch));
+        state.instances = [];
+        (d.instances || []).forEach(function (spec) {
+          state.instances.push(makeInstance(spec.method, spec.params, spec.on !== false));
+        });
+        buildMethodCards();
+        syncControls();
+        applySimulation();
+      });
+      grid.appendChild(b);
+    });
+  })();
+
+  /* ── theme toggle & ambient ───────────────────────────── */
+  (function () {
+    var toggle = document.getElementById('themeToggle'), label = document.getElementById('themeLabel');
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      var root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {}
+      apply();
+      window.dispatchEvent(new CustomEvent('epistecnica-theme'));
+    });
+    apply();
+  })();
+  (function () {
+    var cv = document.getElementById('ambientCanvas'), ctx = cv.getContext('2d');
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), stars = [], W = 0, H = 0;
+    function colors() { var s = getComputedStyle(document.documentElement); return { gold: s.getPropertyValue('--accent-gold').trim(), cyan: s.getPropertyValue('--accent-cyan').trim() }; }
+    function resize() {
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(150, Math.round((W * H) / 26000));
+      stars = [];
+      for (var i = 0; i < n; i++) stars.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.3 + 0.3, a: Math.random() * 0.5 + 0.15, s: Math.random() * 0.00012 + 0.00004, p: Math.random() * Math.PI * 2 });
+    }
+    function frame(t) {
+      var c = colors(); ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < stars.length; i++) {
+        var st = stars[i];
+        ctx.globalAlpha = Math.max(0.04, st.a * (0.55 + 0.45 * Math.sin(t * st.s + st.p)));
+        ctx.fillStyle = i % 7 === 0 ? c.gold : c.cyan;
+        ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(frame);
+    }
+    resize(); window.addEventListener('resize', resize);
+    if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) requestAnimationFrame(frame);
+  })();
+
+  /* ── boot ─────────────────────────────────────────────── */
+  buildMethodCards();
+  syncControls();
+  wireSimControls();
+  setTab('simulate');
+  updateSmootherCount();
+  generateSim();
+  dataReady = true;
+  showWorkspace();
+  if (typeof window.renderTeX === 'function') { try { window.renderTeX(); } catch (e) {} }
+})();
+</script>
+<script src="/glossarium/js/glossarium-lookup.js" data-glossarium="/glossarium/data/index.json" defer></script>
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+</body>
+</html>

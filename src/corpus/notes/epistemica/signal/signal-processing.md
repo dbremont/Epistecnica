@@ -158,7 +158,9 @@ Signal Processing: Conceptual Model
 | [Integral Transform](/view.html?p=notes/epistemica/signal/integral-transform.md) | The general family the Fourier, Laplace and Hankel transforms belong to |
 | [Convolution Operator](/view.html?p=notes/epistemica/signal/convolution-operator.md) | Filtering, stated as an operation: the output is the signal convolved with the impulse response |
 | [Wiener Filter](/view.html?p=notes/epistemica/signal/wiener-filter.md) | The optimal linear filter for a known signal and noise spectrum |
-| [Savitzky–Golay Filter](/view.html?p=notes/epistemica/signal/savitzkygolay-sg-filter.md) | Local polynomial smoothing that keeps the shape of peaks |
+| [Savitzky–Golay Filter](/view.html?p=notes/epistemica/inference/smoothing/savitzky-golay.md) | Local polynomial smoothing that keeps the shape of peaks |
+
+The smoothing estimators built from these tools — moving average, Savitzky–Golay — live on the [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) scope in the inference shelf.
 
 ## References
 

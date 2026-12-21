@@ -67,6 +67,7 @@ tags: [note, finance, technique, catalog]
 ## References
 
 - [Finance Technique](/view.html?p=notes/technica/finance/readme.md) — the shelf this catalogue sits in.
+- [Visual Projection Catalog](/view.html?p=notes/technica/finance/visual-projection/readme.md) — the financial graph forms behind chart reading and technical analysis.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — the allocation activity.
 - [Trading](/view.html?p=notes/technica/finance/trading/readme.md) — the execution activity.
 - [Valuation](/view.html?p=notes/technica/finance/valuation/readme.md) — the valuation activity.

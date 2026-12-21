@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Data Visualization Playground</title>
+  <link rel="icon" href="/img/favicon.ico">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
+      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
+      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
+      --danger: #f87171;
+      --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
+      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
+      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
+      --danger: #b3261e;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    body.no-scroll { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    [hidden] { display: none !important; }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; }
+    .nav-mark { height: 26px; width: auto; }
+    .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
+    blockquote.intro { margin: 0 0 1.8rem; padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); max-width: 86ch; }
+    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .viz-layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+    .viz-side { position: sticky; top: 4.5rem; display: flex; flex-direction: column; max-height: calc(100vh - 5.5rem); background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; overflow: hidden; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .side-search { padding: 1rem 1rem 0.85rem; border-bottom: 1px solid var(--border-subtle); flex-shrink: 0; }
+    .side-search-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.45rem; }
+    .side-search-label { display: block; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-gold); }
+    .random-btn { padding: 3px 7px; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; border-radius: 6px; background: var(--bg-void); color: var(--accent-cyan); border: 1px solid var(--border-subtle); cursor: pointer; }
+    .random-btn:hover { border-color: var(--accent-cyan); }
+    .random-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .search-wrap { position: relative; }
+    .search-icon { position: absolute; left: 0.7rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+    .search-wrap input { width: 100%; padding: 0.6rem 2rem 0.6rem 2rem; background: var(--bg-void); border: 1px solid var(--border-subtle); border-radius: 9px; color: var(--text-primary); font-family: var(--font-body); font-size: 12px; outline: none; }
+    .search-wrap input:focus { border-color: var(--accent-cyan); }
+    .search-clear { position: absolute; right: 0.35rem; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--text-muted); font-size: 15px; line-height: 1; }
+    .search-clear:hover { color: var(--text-primary); background: var(--accent-cyan-dim); }
+    .search-count { margin-top: 0.45rem; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    .viz-list { overflow-y: auto; display: flex; flex-direction: column; gap: 0.25rem; padding: 0.55rem 0.7rem 1rem; min-height: 0; scrollbar-width: thin; scrollbar-color: var(--border-subtle) transparent; }
+    .viz-list::-webkit-scrollbar { width: 6px; }
+    .viz-list::-webkit-scrollbar-thumb { background: var(--border-subtle); border-radius: 99px; }
+    .viz-btn { text-align: left; padding: 0.55rem 0.65rem; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--text-secondary); cursor: pointer; transition: border-color .16s ease, background .16s ease, color .16s ease; flex-shrink: 0; }
+    .viz-btn:hover { background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-primary); }
+    .viz-btn.on { border-color: var(--accent-cyan); background: var(--accent-cyan-dim); color: var(--text-primary); }
+    .viz-btn .vn { display: block; font-size: 12px; font-weight: 500; line-height: 1.3; }
+    .viz-empty { padding: 1rem; border: 1px dashed var(--border-subtle); border-radius: 9px; color: var(--text-muted); font-size: 11px; line-height: 1.5; }
+    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .viz-head { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 0.55rem; }
+    .viz-head h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.7rem; line-height: 1.15; }
+    .viz-entry { margin: 0 0 0.7rem; padding: 0.15rem 0 0.15rem 1rem; border-left: 2px solid var(--accent-gold); color: var(--text-secondary); font-family: var(--font-display); font-style: italic; font-size: 1.08rem; line-height: 1.5; max-width: 84ch; }
+    .viz-entry p + p { margin-top: 0.4rem; }
+    .viz-entry .entry-line { font-family: var(--font-body); font-style: normal; font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); }
+    .viz-entry .entry-line span { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-gold); margin-right: 0.45rem; }
+    .viz-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; margin-bottom: 0.8rem; }
+    .viz-family { display: inline-flex; font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); border: 1px solid var(--accent-gold-dim); border-radius: 99px; padding: 0.2rem 0.5rem; }
+    .viz-source { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
+    .viz-source b { color: var(--accent-gold); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; font-size: 8px; margin-right: 0.4rem; }
+    .chart-wrap { position: relative; width: 100%; height: 470px; }
+    .chart-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1rem; background: var(--card-bg); color: var(--danger); font-size: 12px; line-height: 1.6; border-radius: 8px; }
+    #vizCanvas { display: block; width: 100%; height: 100%; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.35rem 0.95rem; margin-top: 0.55rem; font-family: var(--font-mono); font-size: 9px; color: var(--text-secondary); min-height: 16px; }
+    .legend .li { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .legend .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .legend .sw { width: 16px; height: 2px; display: inline-block; border-radius: 2px; }
+    button { font-family: var(--font-body); font-size: 12px; font-weight: 600; padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--text-primary); cursor: pointer; }
+    button:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    button.primary { background: var(--accent-cyan-dim); border-color: var(--accent-cyan); color: var(--accent-cyan); }
+    button.ghost { background: transparent; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .overlay { position: fixed; inset: 0; z-index: 120; background: rgba(4,5,10,0.70); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+    .modal { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; width: min(820px, 100%); max-height: min(88vh, 760px); display: flex; flex-direction: column; box-shadow: 0 30px 90px rgba(0,0,0,0.45); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .modal-head { padding: 1rem 1.3rem 0.85rem; border-bottom: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .modal-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 400; line-height: 1.1; }
+    .icon-btn { width: 30px; height: 30px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; background: transparent; }
+    .modal-body { padding: 1rem 1.3rem; overflow-y: auto; }
+    .data-label { font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); margin: 0 0 0.35rem; }
+    .data-hint { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.55; }
+    #dataInput { width: 100%; min-height: 280px; resize: vertical; background: var(--bg-void); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.7rem 0.8rem; font-family: var(--font-mono); font-size: 10.5px; line-height: 1.6; }
+    #dataInput.err { border-color: var(--danger); }
+    .data-msg { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.5rem; min-height: 14px; }
+    .data-msg.err { color: var(--danger); }
+    .modal-foot { padding: 0.8rem 1.3rem; border-top: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem; flex-wrap: wrap; }
+    .foot-spacer { flex: 1; }
+    .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
+    .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer a:hover { color: var(--accent-cyan); }
+    @media (max-width: 900px) {
+      .viz-layout { grid-template-columns: 1fr; }
+      .viz-side { position: static; max-height: none; }
+      .viz-list { max-height: 280px; }
+      .chart-wrap { height: 380px; }
+    }
+    @media (max-width: 600px) {
+      .layout { padding-left: 1rem; padding-right: 1rem; }
+      .nav-inner { padding-left: 1rem; padding-right: 1rem; }
+      .chart-wrap { height: 340px; }
+    }
+  </style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+</head>
+<body>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="layout" id="layout">
+  <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">financial visualization</span></div>
+  <h1 class="note-title">Financial Data Visualization</h1>
+  <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">#finance</span><span class="chip">#visualization</span></div>
+  <blockquote class="intro">Given a financial dataset, which graph forms can show it? Pick a graph from the <a href="/view.html?p=notes/technica/finance/visual-projection/readme.md">Financial Data Visualization Catalog</a>, inspect the default sample, then open <b>Data…</b> to edit the dataset and redraw the graph.</blockquote>
+
+  <div class="viz-layout">
+    <aside class="viz-side" aria-label="Graphs">
+      <div class="side-search">
+        <div class="side-search-head">
+          <label class="side-search-label" for="graphSearch">Find a graph</label>
+          <button type="button" class="random-btn" id="randomGraph" title="Choose a random chart from the current results">Random</button>
+        </div>
+        <div class="search-wrap">
+          <svg class="search-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="graphSearch" placeholder="Search by name, family, or data…" aria-label="Search graphs" autocomplete="off">
+          <button type="button" class="search-clear" id="clearSearch" aria-label="Clear search" hidden>×</button>
+        </div>
+        <div class="search-count" id="searchCount" role="status" aria-live="polite"></div>
+      </div>
+      <div class="viz-list" id="vizList" role="listbox" aria-label="Graph list"></div>
+    </aside>
+    <main>
+      <section class="panel">
+        <div class="viz-head">
+          <h2 id="vizTitle"></h2>
+          <button id="openDataBtn" title="Edit the graph data">Data…</button>
+        </div>
+        <blockquote class="viz-entry" id="vizDesc"></blockquote>
+        <div class="viz-meta">
+          <span class="viz-family" id="vizFamily"></span>
+          <span class="viz-source"><b>Source data</b><span id="vizSource"></span></span>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="vizCanvas" aria-label="Selected financial visualization"></canvas>
+          <div class="chart-msg" id="chartMsg" hidden></div>
+        </div>
+        <div class="legend" id="vizLegend"></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<footer class="site-footer"><div class="foot-inner"><div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; playground</div><a href="/explorer.html">&larr; CATALOG</a></div></footer>
+
+<div class="overlay" id="dataModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dataModalTitle">
+    <div class="modal-head"><div class="modal-title" id="dataModalTitle">Data</div><button class="icon-btn" id="closeDataModal" aria-label="Close data dialog">×</button></div>
+    <div class="modal-body">
+      <div class="data-label">Format</div>
+      <div class="data-hint" id="dataHint"></div>
+      <label class="data-label" for="dataInput">Dataset</label>
+      <textarea id="dataInput" spellcheck="false" aria-label="Editable graph data"></textarea>
+      <div class="data-msg" id="dataMsg"></div>
+    </div>
+    <div class="modal-foot">
+      <button class="ghost" id="resetData">Reset default</button>
+      <span class="foot-spacer"></span>
+      <button class="ghost" id="cancelData">Cancel</button>
+      <button class="primary" id="applyData">Apply data</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var DARK_COLORS = ['#5BF0E7', '#C5A467', '#B48EF0', '#F78C6C', '#A3E635', '#F472B6', '#60A5FA', '#FACC15', '#FB7185', '#38BDF8', '#C084FC', '#2DD4BF'];
+  var LIGHT_COLORS = ['#0E7C72', '#9A7B3F', '#6D4AA8', '#C2410C', '#4D7C0F', '#BE185D', '#1D4ED8', '#A16207', '#BE123C', '#0369A1', '#7E22CE', '#0F766E'];
+  var COLORS = DARK_COLORS.slice();
+  function applyPalette() { COLORS = (document.documentElement.dataset.theme === 'light' ? LIGHT_COLORS : DARK_COLORS).slice(); }
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function normal(r) { var u = Math.max(1e-12, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function fmt(v, d) { if (!Number.isFinite(v)) return '—'; d = d === undefined ? 2 : d; var s = v.toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s === '-0' ? '0' : s; }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function fitCanvas(cv, ctx) { var dpr = Math.min(window.devicePixelRatio || 1, 2), rect = cv.getBoundingClientRect(); if (!rect.width || !rect.height) return null; cv.width = Math.round(rect.width * dpr); cv.height = Math.round(rect.height * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); return { w: rect.width, h: rect.height }; }
+  function dateStr(i, weekly) { var d = new Date(Date.UTC(2024, 0, 5)); d.setUTCDate(d.getUTCDate() + i * (weekly ? 7 : 1)); return d.toISOString().slice(0, 10); }
+  function genPrices(n, seed, drift, vol, start, weekly, shock) {
+    var rng = mulberry32(seed), p = start || 100, rows = [];
+    for (var i = 0; i < n; i++) { var sh = shock && i === Math.floor(n * 0.55) ? shock : 0; p *= Math.exp(drift + vol * normal(rng) + sh); rows.push([dateStr(i, weekly), p]); }
+    return rows;
+  }
+  function csv(rows, header) { return (header ? header + '\n' : '') + rows.map(function (r) { return r.join(','); }).join('\n'); }
+  function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
+  function invNorm(p) {
+    var a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00];
+    var b = [-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02, 6.680131188771972e+01, -1.328068155288572e+01];
+    var c = [-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00, -2.549732539343734e+00, 4.374664141464968e+00, 2.938163982698783e+00];
+    var d = [7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00, 3.754408661907416e+00];
+    var pl = 0.02425, q, r;
+    if (p < pl) { q = Math.sqrt(-2 * Math.log(p)); return (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+    if (p > 1 - pl) { q = Math.sqrt(-2 * Math.log(1 - p)); return -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+    q = p - 0.5; r = q * q; return (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1);
+  }
+
+  /* ── parsers ─────────────────────────────────────────── */
+  function lines(text) { return String(text || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(function (s) { return s && s.charAt(0) !== '#'; }); }
+  function cells(line) { return line.split(/[,\t;]+/).map(function (s) { return s.trim(); }); }
+  function isHead(c) { var a = c[0].toLowerCase(); return ['date','asset','series','maturity','label','group','category','period','stage','source','year','price','step','x','strike'].indexOf(a) >= 0; }
+  function rowsParsed(text, n, names, header) {
+    var ls = lines(text), out = [], start = 0;
+    if (!ls.length) throw new Error('Enter at least one row.');
+    if (isHead(cells(ls[0]))) start = 1;
+    for (var i = start; i < ls.length; i++) {
+      var c = cells(ls[i]); if (c.length < n) throw new Error('Row ' + (i + 1) + ': expected ' + names + '.');
+      out.push(c);
+    }
+    if (!out.length) throw new Error('Enter at least one row.');
+    return out;
+  }
+  function parseDateValue(text) { return rowsParsed(text, 2, 'date,value').map(function (c, i) { var v = Number(c[1]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { date: c[0], value: v }; }); }
+  function parseLong(text) { return rowsParsed(text, 3, 'date,series,value').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { date: c[0], series: c[1], value: v }; }); }
+  function parseCategory(text) { return rowsParsed(text, 2, 'label,value').map(function (c, i) { var v = Number(c[1]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { label: c[0], value: v }; }); }
+  function parseHierarchy(text) { return rowsParsed(text, 3, 'group,label,value').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { group: c[0], label: c[1], value: v }; }); }
+  function parseFlow(text) { return rowsParsed(text, 4, 'stage,source,target,value').map(function (c, i) { var v = Number(c[3]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { stage: c[0], source: c[1], target: c[2], value: v }; }); }
+  function parseRank(text) { return rowsParsed(text, 3, 'period,asset,value').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { period: c[0], asset: c[1], value: v }; }); }
+  function parseOHLC(text) { return rowsParsed(text, 6, 'date,open,high,low,close,volume').map(function (c, i) { var nums = c.slice(1, 6).map(Number); if (nums.some(function (v) { return !Number.isFinite(v); })) throw new Error('Row ' + (i + 1) + ': OHLCV must be numeric.'); return { date: c[0], open: nums[0], high: nums[1], low: nums[2], close: nums[3], volume: nums[4] }; }); }
+  function parseGroupValue(text) { return rowsParsed(text, 2, 'group,value').map(function (c, i) { var v = Number(c[1]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { group: c[0], value: v }; }); }
+  function parseCategorySeries(text) { return rowsParsed(text, 3, 'category,series,value').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { category: c[0], series: c[1], value: v }; }); }
+  function parseLabelStartEnd(text) { return rowsParsed(text, 3, 'label,start,end').map(function (c, i) { var a = Number(c[1]), b = Number(c[2]); if (!Number.isFinite(a) || !Number.isFinite(b)) throw new Error('Row ' + (i + 1) + ': start and end must be numeric.'); return { label: c[0], start: a, end: b }; }); }
+  function parseMatrix(text) { var ls = lines(text); if (ls.length < 2) throw new Error('Enter a header row and at least one data row.'); var head = cells(ls[0]); if (head.length < 2) throw new Error('Header must name columns.'); var names = head.slice(1), rows = []; for (var i = 1; i < ls.length; i++) { var c = cells(ls[i]), vals = c.slice(1).map(Number); if (!c.length || vals.length !== names.length || vals.some(function (v) { return !Number.isFinite(v); })) throw new Error('Row ' + (i + 1) + ': expected label plus ' + names.length + ' numbers.'); rows.push({ label: c[0], values: vals }); } if (rows.length !== names.length) throw new Error('Matrix must have the same number of rows and columns.'); return { names: names, rows: rows }; }
+  function parseYield(text) { return rowsParsed(text, 2, 'maturity,yield').map(function (c, i) { var m = Number(c[0]), y = Number(c[1]); if (!Number.isFinite(m) || !Number.isFinite(y)) throw new Error('Row ' + (i + 1) + ': maturity and yield must be numeric.'); return { maturity: m, yield: y }; }).sort(function (a, b) { return a.maturity - b.maturity; }); }
+  function parseRisk(text) { return rowsParsed(text, 3, 'asset,return,volatility').map(function (c, i) { var r = Number(c[1]), v = Number(c[2]); if (!Number.isFinite(r) || !Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': return and volatility must be numeric.'); return { asset: c[0], ret: r, vol: v }; }); }
+  function parseNetwork(text) { return rowsParsed(text, 3, 'source,target,weight').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': weight must be numeric.'); return { source: c[0], target: c[1], weight: v }; }); }
+  function parseParallel(text) { return rowsParsed(text, 5, 'asset,f1,f2,f3,f4').map(function (c, i) { var vals = c.slice(1, 5).map(Number); if (vals.some(function (v) { return !Number.isFinite(v); })) throw new Error('Row ' + (i + 1) + ': factors must be numeric.'); return { asset: c[0], values: vals }; }); }
+  function parseRadar(text) { return rowsParsed(text, 3, 'asset,factor,value').map(function (c, i) { var v = Number(c[2]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { asset: c[0], factor: c[1], value: v }; }); }
+  function parseDepth(text) { return rowsParsed(text, 3, 'price,bid_size,ask_size').map(function (c, i) { var p = Number(c[0]), b = Number(c[1]), a = Number(c[2]); if (!Number.isFinite(p) || !Number.isFinite(b) || !Number.isFinite(a)) throw new Error('Row ' + (i + 1) + ': price, bid and ask must be numeric.'); return { price: p, bid: b, ask: a }; }).sort(function (a, b) { return a.price - b.price; }); }
+  function parseFan(text) { return rowsParsed(text, 4, 'date,value,lower,upper').map(function (c, i) { var v = Number(c[1]), lo = Number(c[2]), hi = Number(c[3]); if (![v,lo,hi].every(Number.isFinite)) throw new Error('Row ' + (i + 1) + ': value, lower and upper must be numeric.'); return { date: c[0], value: v, lower: lo, upper: hi }; }); }
+  function parseSurface(text) { return rowsParsed(text, 3, 'maturity,tenor,value').map(function (c, i) { var m = Number(c[0]), t = Number(c[1]), v = Number(c[2]); if (![m,t,v].every(Number.isFinite)) throw new Error('Row ' + (i + 1) + ': maturity, tenor and value must be numeric.'); return { maturity: m, tenor: t, value: v }; }); }
+  function parseStage(text) { return rowsParsed(text, 2, 'stage,value').map(function (c, i) { var v = Number(c[1]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { stage: c[0], value: v }; }); }
+  function parseStep(text) { return rowsParsed(text, 2, 'step,value').map(function (c, i) { var v = Number(c[1]); if (!Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': value must be numeric.'); return { step: c[0], value: v }; }); }
+  function parsePriceVolume(text) { return rowsParsed(text, 2, 'price,volume').map(function (c, i) { var p = Number(c[0]), v = Number(c[1]); if (!Number.isFinite(p) || !Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': price and volume must be numeric.'); return { price: p, volume: v }; }); }
+  function parseYearMonth(text) { return rowsParsed(text, 3, 'year,month,value').map(function (c, i) { var y = Number(c[0]), m = Number(c[1]), v = Number(c[2]); if (![y,m,v].every(Number.isFinite)) throw new Error('Row ' + (i + 1) + ': year, month and value must be numeric.'); return { year: y, month: m, value: v }; }); }
+  function parseVolSmile(text) { return rowsParsed(text, 2, 'strike,iv').map(function (c, i) { var s = Number(c[0]), v = Number(c[1]); if (!Number.isFinite(s) || !Number.isFinite(v)) throw new Error('Row ' + (i + 1) + ': strike and iv must be numeric.'); return { strike: s, iv: v }; }); }
+  function parseBubble(text) { return rowsParsed(text, 4, 'label,x,y,size').map(function (c, i) { var x = Number(c[1]), y = Number(c[2]), z = Number(c[3]); if (![x,y,z].every(Number.isFinite)) throw new Error('Row ' + (i + 1) + ': x, y and size must be numeric.'); return { label: c[0], x: x, y: y, size: z }; }); }
+  function parseHighLow(text) { return rowsParsed(text, 3, 'date,high,low').map(function (c, i) { var h = Number(c[1]), l = Number(c[2]); if (!Number.isFinite(h) || !Number.isFinite(l)) throw new Error('Row ' + (i + 1) + ': high and low must be numeric.'); return { date: c[0], high: h, low: l }; }); }
+
+  /* ── defaults ────────────────────────────────────────── */
+  function defaultRRG() {
+    var n = 18, specs = [['Benchmark', 0.0004, 0.006, 11], ['Technology', 0.0018, 0.011, 12], ['Energy', 0.0008, 0.013, 13], ['Financials', 0.0001, 0.010, 14], ['Utilities', -0.0006, 0.007, 15]], rows = [];
+    specs.forEach(function (s) { genPrices(n, s[3], s[1], s[2], 100, true).forEach(function (r) { rows.push([r[0], s[0], r[1].toFixed(2)]); }); });
+    rows.sort(function (a, b) { return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0; });
+    return csv(rows, 'date,series,value');
+  }
+  function defaultOHLC() {
+    var rng = mulberry32(77), p = 100, rows = [];
+    for (var i = 0; i < 48; i++) { var o = p, ch = 0.0004 + 0.014 * normal(rng); var c = o * Math.exp(ch); var hi = Math.max(o, c) * (1 + Math.abs(0.006 * normal(rng))); var lo = Math.min(o, c) * (1 - Math.abs(0.006 * normal(rng))); var vol = Math.round(1000 + 800 * Math.abs(normal(rng))); rows.push([dateStr(i, false), o.toFixed(2), hi.toFixed(2), lo.toFixed(2), c.toFixed(2), vol]); p = c; }
+    return csv(rows, 'date,open,high,low,close,volume');
+  }
+  function defaultGroupValues() {
+    var groups = [['Equities', 0.001, 0.015, 31], ['Bonds', 0.0002, 0.004, 32], ['Commodities', 0.0005, 0.018, 33]], rows = [];
+    groups.forEach(function (g) { var rng = mulberry32(g[3]); for (var i = 0; i < 60; i++) rows.push([g[0], (g[1] + g[2] * normal(rng)).toFixed(4)]); });
+    return csv(rows, 'group,value');
+  }
+  function defaultRank() {
+    var assets = ['Tech', 'Energy', 'Financials', 'Utilities', 'Health', 'Materials'], rows = [];
+    for (var p = 1; p <= 8; p++) assets.forEach(function (a, i) { var score = 50 + 12 * Math.sin(p * 0.7 + i * 1.1) + i * 3; rows.push(['P' + p, a, score.toFixed(2)]); });
+    return csv(rows, 'period,asset,value');
+  }
+  function defaultFlow() {
+    return 'stage,source,target,value\nStage 1,Equities,Technology,35\nStage 1,Equities,Energy,20\nStage 1,Bonds,Government,25\nStage 1,Cash,Reserve,20\nStage 2,Technology,US,20\nStage 2,Technology,EM,15\nStage 2,Energy,US,12\nStage 2,Energy,EM,8\nStage 2,Government,US,20\nStage 2,Government,EM,5\nStage 2,Reserve,Cash,20';
+  }
+  var DEFAULT_CORR = 'asset,A,B,C,D,E\nA,1.00,0.72,0.41,0.18,-0.12\nB,0.72,1.00,0.55,0.25,-0.05\nC,0.41,0.55,1.00,0.63,0.10\nD,0.18,0.25,0.63,1.00,0.34\nE,-0.12,-0.05,0.10,0.34,1.00';
+  var DEFAULT_YIELD = 'maturity,yield\n0.25,4.85\n0.5,4.72\n1,4.55\n2,4.30\n3,4.18\n5,4.10\n7,4.16\n10,4.25\n20,4.48\n30,4.55';
+  var DEFAULT_RISK = 'asset,return,volatility\nEquities,0.085,0.18\nBonds,0.032,0.055\nGold,0.048,0.14\nOil,0.055,0.28\nREITs,0.062,0.19\nCash,0.015,0.01\nEM Equity,0.075,0.24\nCorp Credit,0.045,0.075';
+  var DEFAULT_PIE = 'label,value\nEquities,42\nBonds,24\nCash,10\nCommodities,9\nReal Estate,8\nAlternatives,7';
+  var DEFAULT_TREE = 'group,label,value\nEquities,US,28\nEquities,Europe,9\nEquities,EM,8\nBonds,Government,14\nBonds,Corporate,9\nCash,Reserve,10\nAlternatives,Gold,7\nAlternatives,REITs,8\nAlternatives,Hedge,7';
+  var DEFAULT_STACK = 'category,series,value\n2021,Equities,55\n2021,Bonds,30\n2021,Cash,15\n2022,Equities,48\n2022,Bonds,37\n2022,Cash,15\n2023,Equities,60\n2023,Bonds,25\n2023,Cash,15\n2024,Equities,63\n2024,Bonds,22\n2024,Cash,15';
+  var DEFAULT_STACK_AREA = 'date,series,value\n2020-01,Equities,45\n2020-01,Bonds,40\n2020-01,Cash,15\n2020-07,Equities,50\n2020-07,Bonds,35\n2020-07,Cash,15\n2021-01,Equities,58\n2021-01,Bonds,27\n2021-01,Cash,15\n2021-07,Equities,55\n2021-07,Bonds,29\n2021-07,Cash,16\n2022-01,Equities,48\n2022-01,Bonds,37\n2022-01,Cash,15\n2022-07,Equities,52\n2022-07,Bonds,33\n2022-07,Cash,15';
+  var DEFAULT_WATERFALL = 'step,value\nStart,100\nEquity,12\nBonds,5\nFees,-3\nFX,-2\nTax,-4\nEnd,108';
+  var DEFAULT_SLOPE = 'label,start,end\nEquities,55,63\nBonds,30,22\nCash,15,15\nGold,6,9\nREITs,4,7';
+  var DEFAULT_DUMBBELL = 'label,start,end\nEquities,55,63\nBonds,30,22\nCash,15,15\nGold,6,9\nREITs,4,7';
+  var DEFAULT_PARALLEL = 'asset,f1,f2,f3,f4\nEquities,0.8,0.2,0.7,0.5\nBonds,0.2,0.9,0.3,0.4\nGold,0.5,0.6,0.8,0.7\nOil,0.7,0.3,0.9,0.2\nCash,0.1,0.1,0.1,0.9';
+  var DEFAULT_RADAR = 'asset,factor,value\nEquities,Value,0.4\nEquities,Momentum,0.8\nEquities,Quality,0.6\nEquities,Size,0.5\nEquities,Low Vol,0.3\nBonds,Value,0.6\nBonds,Momentum,0.3\nBonds,Quality,0.8\nBonds,Size,0.4\nBonds,Low Vol,0.9';
+  var DEFAULT_NETWORK = 'source,target,weight\nBanks,Corp,5\nBanks,Households,7\nCorp,Households,3\nCorp,Government,2\nGovernment,Households,4\nHouseholds,Real Estate,6\nReal Estate,Banks,3\nInsurers,Banks,4\nInsurers,Corp,3';
+  var DEFAULT_CHORD = 'source,target,value\nBanks,Corp,5\nBanks,Households,7\nCorp,Households,3\nCorp,Government,2\nGovernment,Households,4\nHouseholds,Real Estate,6\nReal Estate,Banks,3\nInsurers,Banks,4\nInsurers,Corp,3';
+  var DEFAULT_FUNNEL = 'stage,value\nLeads,1000\nQualified,620\nProposals,340\nNegotiation,210\nClosed,120';
+  var DEFAULT_VOL = 'strike,iv\n70,0.42\n80,0.34\n90,0.28\n100,0.24\n110,0.25\n120,0.29\n130,0.36';
+  var DEFAULT_SURFACE = 'maturity,tenor,value\n1,1,4.2\n1,2,4.4\n1,3,4.6\n1,5,4.8\n2,1,4.1\n2,2,4.3\n2,3,4.5\n2,5,4.7\n5,1,3.9\n5,2,4.1\n5,3,4.3\n5,5,4.5\n10,1,4.0\n10,2,4.2\n10,3,4.4\n10,5,4.6';
+  var DEFAULT_DEPTH = 'price,bid_size,ask_size\n96,120,0\n97,180,0\n98,260,0\n99,420,0\n100,600,0\n101,0,520\n102,0,310\n103,0,190\n104,0,110\n105,0,70';
+  var DEFAULT_VPROFILE = 'price,volume\n90,120\n92,180\n94,260\n96,420\n98,610\n100,780\n102,520\n104,340\n106,220\n108,140';
+  var DEFAULT_SEASON = 'year,month,value\n2021,1,0.02\n2021,2,-0.01\n2021,3,0.03\n2021,4,0.01\n2021,5,-0.02\n2021,6,0.04\n2022,1,-0.03\n2022,2,0.02\n2022,3,0.01\n2022,4,-0.02\n2022,5,0.03\n2022,6,0.01\n2023,1,0.04\n2023,2,0.00\n2023,3,-0.01\n2023,4,0.02\n2023,5,0.01\n2023,6,-0.02';
+  function defaultFan() {
+    var rows = [], p = 100;
+    for (var i = 0; i < 24; i++) { p *= 1.006; var h = i * 0.5; rows.push([dateStr(i, true), p.toFixed(2), (p * (1 - 0.01 * h)).toFixed(2), (p * (1 + 0.01 * h)).toFixed(2)]); }
+    return csv(rows, 'date,value,lower,upper');
+  }
+  function defaultSmallMultiples() {
+    var rows = [], specs = [['Tech', 21], ['Energy', 22], ['Financials', 23], ['Utilities', 24]];
+    specs.forEach(function (s) { genPrices(36, s[1], 0.0008, 0.012, 100, true).forEach(function (r) { rows.push([r[0], s[0], r[1].toFixed(2)]); }); });
+    return csv(rows, 'date,series,value');
+  }
+  var DEFAULT_BUBBLE = 'label,x,y,size\nEquities,18,8.5,60\nBonds,5.5,3.2,45\nGold,14,4.8,18\nOil,28,5.5,25\nREITs,19,6.2,15\nCash,1,1.5,20\nEM Equity,24,7.5,22';
+  var DEFAULT_GANTT = 'label,start,end\nRebalance,0,2\nRisk Review,2,5\nHedge Roll,4,8\nReporting,6,9\nStrategy Review,8,12';
+  var DEFAULT_LONG_SHORT = 'date,series,value\n2024-01,Long,62\n2024-01,Short,38\n2024-02,Long,65\n2024-02,Short,35\n2024-03,Long,58\n2024-03,Short,42\n2024-04,Long,70\n2024-04,Short,30\n2024-05,Long,67\n2024-05,Short,33';
+  function defaultHighLow() {
+    var rows = defaultOHLC().split('\n').slice(1).map(function (line) { var c = line.split(','); return [c[0], c[2], c[3]]; });
+    return csv(rows, 'date,high,low');
+  }
+
+  /* ── chart helpers ───────────────────────────────────── */
+  function axes(ctx, W, H, pad) {
+    var cBorder = css('--border-subtle');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    for (var g = 0; g <= 4; g++) { var yy = pad.t + (H - pad.t - pad.b) * g / 4; ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke(); }
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, W - pad.l - pad.r, H - pad.t - pad.b);
+  }
+  function setLegend(items) { $('vizLegend').innerHTML = items.map(function (it) { return '<span class="li"><span class="' + (it.shape === 'swatch' ? 'sw' : 'dot') + '" style="background:' + it.color + '"></span>' + it.label + '</span>'; }).join(''); }
+  function box(ctx, W, H, pad, vals, labels, color) {
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), span = hi - lo || 1; lo -= span * 0.1; hi += span * 0.1;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, n = vals.length;
+    function X(i) { return pad.l + (n === 1 ? pw / 2 : i / (n - 1) * pw); } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 1), pad.l - 6, pad.t + ph * g / 4 + 3);
+    ctx.textAlign = 'center'; if (labels) { ctx.fillText(labels[0] || '', pad.l + 20, H - 8); ctx.fillText(labels[labels.length - 1] || '', W - pad.r - 20, H - 8); }
+    ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.beginPath(); vals.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke();
+    return { X: X, Y: Y, lo: lo, hi: hi, pw: pw, ph: ph };
+  }
+  function multiLine(data, series, colors, fill) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 34 }, dates = [], map = {};
+    data.forEach(function (r) { if (dates.indexOf(r.date) < 0) dates.push(r.date); if (!map[r.series]) map[r.series] = {}; map[r.series][r.date] = r.value; });
+    var all = data.map(function (r) { return r.value; }), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), span = hi - lo || 1; lo -= span * 0.1; hi += span * 0.1;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + (dates.length === 1 ? pw / 2 : i / (dates.length - 1) * pw); } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 1), pad.l - 6, pad.t + ph * g / 4 + 3);
+    ctx.textAlign = 'center'; ctx.fillText(dates[0], pad.l + 28, H - 8); ctx.fillText(dates[dates.length - 1], W - pad.r - 28, H - 8);
+    series.forEach(function (s, idx) {
+      var color = colors[idx % colors.length], pts = [];
+      dates.forEach(function (d, i) { if (map[s] && map[s][d] != null) pts.push({ x: X(i), y: Y(map[s][d]) }); });
+      if (!pts.length) return;
+      if (fill) { ctx.fillStyle = color; ctx.globalAlpha = 0.18; ctx.beginPath(); ctx.moveTo(pts[0].x, Y(lo)); pts.forEach(function (p) { ctx.lineTo(p.x, p.y); }); ctx.lineTo(pts[pts.length - 1].x, Y(lo)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1; }
+      ctx.strokeStyle = color; ctx.lineWidth = 1.8; ctx.beginPath(); pts.forEach(function (p, i) { if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); }); ctx.stroke();
+    });
+    setLegend(series.map(function (s, i) { return { color: colors[i % colors.length], label: s, shape: 'swatch' }; }));
+  }
+  function renderLine(data) { multiLine(data.map(function (d) { return { date: d.date, series: 'value', value: d.value }; }), ['value'], [css('--accent-cyan')], false); }
+  function renderArea(data) { multiLine(data.map(function (d) { return { date: d.date, series: 'value', value: d.value }; }), ['value'], [css('--accent-cyan')], true); }
+
+  /* ── renderers ───────────────────────────────────────── */
+  function renderRRG(data) {
+    var byDate = {}, series = [], bench = null;
+    data.forEach(function (r) { if (!byDate[r.date]) byDate[r.date] = {}; byDate[r.date][r.series] = r.value; if (series.indexOf(r.series) < 0) series.push(r.series); });
+    bench = series.indexOf('Benchmark') >= 0 ? 'Benchmark' : series[0];
+    var dates = Object.keys(byDate).sort(), assets = series.filter(function (s) { return s !== bench; }), points = [];
+    assets.forEach(function (name, idx) {
+      var ratios = []; dates.forEach(function (d) { if (byDate[d][name] != null && byDate[d][bench] != null) ratios.push(byDate[d][name] / byDate[d][bench]); });
+      if (ratios.length < 3) return;
+      var sm = ratios.map(function (_, i) { var lo = Math.max(0, i - 3), s = 0; for (var j = lo; j <= i; j++) s += ratios[j]; return s / (i - lo + 1); });
+      var m = sum(sm) / sm.length, sd = Math.sqrt(sm.reduce(function (a, b) { return a + (b - m) * (b - m); }, 0) / sm.length) || 1e-9;
+      var rs = sm.map(function (v) { return 100 + 20 * (v - m) / sd; });
+      var diffs = rs.map(function (v, i) { return i === 0 ? 0 : v - rs[i - 1]; }), dm = sum(diffs) / diffs.length, ds = Math.sqrt(diffs.reduce(function (a, b) { return a + (b - dm) * (b - dm); }, 0) / diffs.length) || 1e-9;
+      var mom = diffs.map(function (v) { return 100 + 20 * (v - dm) / ds; }), trail = [];
+      for (var i = Math.max(0, rs.length - 6); i < rs.length; i++) trail.push({ x: rs[i], y: mom[i] });
+      points.push({ name: name, x: rs[rs.length - 1], y: mom[mom.length - 1], trail: trail, color: COLORS[idx % COLORS.length] });
+    });
+    if (!points.length) throw new Error('Include a Benchmark and at least one other series with overlapping dates.');
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 46, r: 18, t: 18, b: 36 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, vals = [100];
+    points.forEach(function (p) { vals.push(p.x, p.y); p.trail.forEach(function (t) { vals.push(t.x, t.y); }); });
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), sp = Math.max(10, mx - mn), lo = Math.floor((mn - sp * 0.15) / 5) * 5, hi = Math.ceil((mx + sp * 0.15) / 5) * 5;
+    function X(v) { return pad.l + (v - lo) / (hi - lo) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = css('--accent-gold-dim'); ctx.globalAlpha = 0.18; ctx.fillRect(X(100), pad.t, X(hi) - X(100), Y(100) - pad.t); ctx.fillRect(X(lo), Y(100), X(100) - X(lo), Y(lo) - Y(100)); ctx.globalAlpha = 1;
+    axes(ctx, W, H, pad);
+    ctx.strokeStyle = css('--accent-gold'); ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(X(100), pad.t); ctx.lineTo(X(100), H - pad.b); ctx.moveTo(pad.l, Y(100)); ctx.lineTo(W - pad.r, Y(100)); ctx.stroke(); ctx.setLineDash([]);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('RS-Ratio →', pad.l + pw / 2, H - 6);
+    ctx.save(); ctx.translate(12, pad.t + ph / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('RS-Momentum →', 0, 0); ctx.restore();
+    ctx.textAlign = 'left'; ctx.fillText('Leading', X(100) + 8, pad.t + 14); ctx.fillText('Weakening', X(100) + 8, H - pad.b - 8); ctx.textAlign = 'right'; ctx.fillText('Improving', X(100) - 8, pad.t + 14); ctx.fillText('Lagging', X(100) - 8, H - pad.b - 8);
+    points.forEach(function (p) { ctx.strokeStyle = p.color; ctx.globalAlpha = 0.55; ctx.lineWidth = 1.4; ctx.beginPath(); p.trail.forEach(function (t, i) { if (i === 0) ctx.moveTo(X(t.x), Y(t.y)); else ctx.lineTo(X(t.x), Y(t.y)); }); ctx.stroke(); ctx.globalAlpha = 1; ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 5, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(p.name, X(p.x) + 8, Y(p.y) - 6); });
+    setLegend(points.map(function (p) { return { color: p.color, label: p.name }; }));
+  }
+
+  function renderCandlestick(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 52, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var lo = Math.min.apply(null, data.map(function (d) { return d.low; })), hi = Math.max.apply(null, data.map(function (d) { return d.high; })), span = hi - lo || 1; lo -= span * 0.08; hi += span * 0.08;
+    function X(i) { return pad.l + (i + 0.5) / data.length * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cUp = css('--accent-cyan'), cDown = css('--danger'), cMuted = css('--text-muted'), bw = Math.max(2, pw / data.length * 0.6);
+    ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 1), pad.l - 6, pad.t + ph * g / 4 + 3);
+    data.forEach(function (d, i) {
+      var up = d.close >= d.open, col = up ? cUp : cDown, x = X(i);
+      ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, Y(d.high)); ctx.lineTo(x, Y(d.low)); ctx.stroke();
+      ctx.fillStyle = col; var y1 = Y(Math.max(d.open, d.close)), y2 = Y(Math.min(d.open, d.close)); ctx.fillRect(x - bw / 2, y1, bw, Math.max(1, y2 - y1));
+    });
+    ctx.fillStyle = cMuted; ctx.textAlign = 'center'; ctx.fillText(data[0].date, pad.l + 30, H - 8); ctx.fillText(data[data.length - 1].date, W - pad.r - 30, H - 8);
+    setLegend([{ color: cUp, label: 'up period', shape: 'swatch' }, { color: cDown, label: 'down period', shape: 'swatch' }]);
+  }
+  function renderVolume(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, data.map(function (d) { return d.value; })) || 1;
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cGold = css('--accent-gold');
+    data.forEach(function (d, i) { var bw = pw / data.length, h = ph * d.value / mx; ctx.fillStyle = cGold; ctx.globalAlpha = 0.75; ctx.fillRect(pad.l + i * bw + 0.5, pad.t + ph - h, Math.max(1, bw - 1), h); ctx.globalAlpha = 1; });
+    setLegend([{ color: cGold, label: 'volume / activity', shape: 'swatch' }]);
+  }
+  function renderDrawdown(data) {
+    var peak = data[0].value, dd = data.map(function (d) { peak = Math.max(peak, d.value); return d.value / peak - 1; }), minDd = Math.min.apply(null, dd), minY = Math.min(-0.05, minDd * 1.15);
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + (i / (dd.length - 1)) * pw; } function Y(v) { return pad.t + (0 - v) / (0 - minY) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cRed = css('--danger'), cMuted = css('--text-muted');
+    ctx.fillStyle = cRed; ctx.globalAlpha = 0.18; ctx.beginPath(); ctx.moveTo(X(0), Y(0)); dd.forEach(function (v, i) { ctx.lineTo(X(i), Y(v)); }); ctx.lineTo(X(dd.length - 1), Y(0)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    ctx.strokeStyle = cRed; ctx.lineWidth = 1.8; ctx.beginPath(); dd.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke();
+    ctx.strokeStyle = cMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(pad.l, Y(0)); ctx.lineTo(W - pad.r, Y(0)); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'left'; ctx.fillText('0%', pad.l + 5, Y(0) - 5); ctx.fillText((minY * 100).toFixed(0) + '%', pad.l + 5, Y(minY) - 5);
+    setLegend([{ color: cRed, label: 'drawdown from running peak', shape: 'swatch' }, { color: cMuted, label: 'max ' + (minDd * 100).toFixed(1) + '%' }]);
+  }
+  function renderVolatility(data) {
+    var rets = []; for (var i = 1; i < data.length; i++) rets.push(Math.log(data[i].value / data[i - 1].value));
+    var win = Math.min(10, Math.max(2, Math.floor(rets.length / 3))), vols = [];
+    for (var i = win - 1; i < rets.length; i++) { var s = rets.slice(i - win + 1, i + 1), m = sum(s) / win; vols.push(Math.sqrt(s.reduce(function (a, b) { return a + (b - m) * (b - m); }, 0) / win) * Math.sqrt(252)); }
+    if (!vols.length) throw new Error('Need more observations for rolling volatility.');
+    var hi = Math.max.apply(null, vols) * 1.1 || 0.1, n = vols.length, cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + (n === 1 ? pw / 2 : i / (n - 1) * pw); } function Y(v) { return pad.t + (hi - v) / hi * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cGold = css('--accent-gold'), cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText((hi * (1 - g / 4) * 100).toFixed(0) + '%', pad.l - 6, pad.t + ph * g / 4 + 3);
+    ctx.strokeStyle = cGold; ctx.lineWidth = 2; ctx.beginPath(); vols.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke();
+    setLegend([{ color: cGold, label: 'rolling volatility (annualised, window ' + win + ')', shape: 'swatch' }]);
+  }
+  function renderHistogram(data) {
+    var rets = []; for (var i = 1; i < data.length; i++) rets.push(data[i].value / data[i - 1].value - 1);
+    var lo = Math.min.apply(null, rets), hi = Math.max.apply(null, rets), bins = 24, counts = new Array(bins).fill(0);
+    rets.forEach(function (r) { counts[Math.min(bins - 1, Math.floor((r - lo) / (hi - lo || 1) * bins))]++; });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 44, r: 18, t: 18, b: 32 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, counts) || 1;
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cCyan = css('--accent-cyan'), cMuted = css('--text-muted'); counts.forEach(function (c, i) { var h = ph * c / mx; if (h > 0) { ctx.fillStyle = cCyan; ctx.globalAlpha = 0.75; ctx.fillRect(pad.l + pw * i / bins + 0.5, pad.t + ph - h, Math.max(1, pw / bins - 1), h); ctx.globalAlpha = 1; } });
+    ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText((lo * 100).toFixed(1) + '%', pad.l + 12, H - 8); ctx.fillText((hi * 100).toFixed(1) + '%', W - pad.r - 12, H - 8);
+    var m = sum(rets) / rets.length, sd = Math.sqrt(rets.reduce(function (a, b) { return a + (b - m) * (b - m); }, 0) / rets.length);
+    setLegend([{ color: cCyan, label: 'return bins', shape: 'swatch' }, { color: cMuted, label: 'mean ' + (m * 100).toFixed(2) + '% · sd ' + (sd * 100).toFixed(2) + '%' }]);
+  }
+  function quartile(a, p) { var s = a.slice().sort(function (x, y) { return x - y; }), idx = (s.length - 1) * p, lo = Math.floor(idx), hi = Math.ceil(idx); return lo === hi ? s[lo] : s[lo] + (s[hi] - s[lo]) * (idx - lo); }
+  function groupMap(data) { var m = {}; data.forEach(function (d) { (m[d.group] = m[d.group] || []).push(d.value); }); return m; }
+  function renderBox(data) {
+    var gm = groupMap(data), names = Object.keys(gm), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.map(function (d) { return d.value; });
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), span = hi - lo || 1; lo -= span * 0.1; hi += span * 0.1;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 3), pad.l - 6, pad.t + ph * g / 4 + 3);
+    names.forEach(function (name, i) {
+      var a = gm[name].slice().sort(function (x, y) { return x - y; }), q1 = quartile(a, 0.25), q2 = quartile(a, 0.5), q3 = quartile(a, 0.75), iqr = q3 - q1, mn = a[0], mx = a[a.length - 1], x = pad.l + pw * (i + 0.5) / names.length, bw = Math.min(46, pw / names.length * 0.45);
+      ctx.strokeStyle = cMuted; ctx.beginPath(); ctx.moveTo(x, Y(mn)); ctx.lineTo(x, Y(q1)); ctx.moveTo(x, Y(q3)); ctx.lineTo(x, Y(mx)); ctx.stroke();
+      ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.35; ctx.fillRect(x - bw / 2, Y(q3), bw, Y(q1) - Y(q3)); ctx.globalAlpha = 1; ctx.strokeStyle = COLORS[i % COLORS.length]; ctx.strokeRect(x - bw / 2, Y(q3), bw, Y(q1) - Y(q3));
+      ctx.strokeStyle = css('--text-primary'); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - bw / 2, Y(q2)); ctx.lineTo(x + bw / 2, Y(q2)); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(name, x, H - 8);
+    });
+    setLegend(names.map(function (n, i) { return { color: COLORS[i % COLORS.length], label: n }; }));
+  }
+  function renderViolin(data) {
+    var gm = groupMap(data), names = Object.keys(gm), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.map(function (d) { return d.value; });
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), span = hi - lo || 1; lo -= span * 0.15; hi += span * 0.15;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 3), pad.l - 6, pad.t + ph * g / 4 + 3);
+    names.forEach(function (name, i) {
+      var a = gm[name], x = pad.l + pw * (i + 0.5) / names.length, bw = Math.min(58, pw / names.length * 0.42), m = sum(a) / a.length, sd = Math.sqrt(a.reduce(function (s, v) { return s + (v - m) * (v - m); }, 0) / a.length) || 1e-6;
+      var grid = 40, left = [], right = [];
+      for (var k = 0; k <= grid; k++) { var v = lo + (hi - lo) * k / grid, d = a.reduce(function (s, x0) { return s + Math.exp(-0.5 * Math.pow((v - x0) / (sd * 0.45), 2)); }, 0) / (a.length * sd * 0.45 * Math.sqrt(2 * Math.PI)); var w = Math.min(bw, d * bw * 2.2); left.push({ x: x - w, y: Y(v) }); right.push({ x: x + w, y: Y(v) }); }
+      ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.3; ctx.beginPath(); left.forEach(function (p, j) { if (j === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); }); right.reverse().forEach(function (p) { ctx.lineTo(p.x, p.y); }); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+      ctx.strokeStyle = COLORS[i % COLORS.length]; ctx.lineWidth = 1.4; ctx.stroke();
+      ctx.strokeStyle = css('--text-primary'); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - bw * 0.25, Y(quartile(a, 0.5))); ctx.lineTo(x + bw * 0.25, Y(quartile(a, 0.5))); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(name, x, H - 8);
+    });
+    setLegend(names.map(function (n, i) { return { color: COLORS[i % COLORS.length], label: n }; }));
+  }
+  function renderQQ(data) {
+    var rets = []; for (var i = 1; i < data.length; i++) rets.push(data[i].value / data[i - 1].value - 1);
+    rets.sort(function (a, b) { return a - b; });
+    var n = rets.length, pts = rets.map(function (v, i) { return { x: invNorm((i + 0.5) / n), y: v }; });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 52, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var xlo = Math.min.apply(null, pts.map(function (p) { return p.x; })) - 0.2, xhi = Math.max.apply(null, pts.map(function (p) { return p.x; })) + 0.2, ylo = Math.min.apply(null, pts.map(function (p) { return p.y; })), yhi = Math.max.apply(null, pts.map(function (p) { return p.y; })), sp = yhi - ylo || 1; ylo -= sp * 0.1; yhi += sp * 0.1;
+    function X(v) { return pad.l + (v - xlo) / (xhi - xlo) * pw; } function Y(v) { return pad.t + (yhi - v) / (yhi - ylo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'), cCyan = css('--accent-cyan'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('normal quantile →', pad.l + pw / 2, H - 6);
+    ctx.strokeStyle = cMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(X(xlo), Y(ylo)); ctx.lineTo(X(xhi), Y(yhi)); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = cCyan; pts.forEach(function (p) { ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 2.6, 0, Math.PI * 2); ctx.fill(); });
+    setLegend([{ color: cCyan, label: 'sample quantiles' }, { color: cMuted, label: 'normal reference', shape: 'swatch' }]);
+  }
+  function renderECDF(data) {
+    var rets = []; for (var i = 1; i < data.length; i++) rets.push(data[i].value / data[i - 1].value - 1);
+    rets.sort(function (a, b) { return a - b; });
+    var n = rets.length, cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, lo = rets[0], hi = rets[n - 1], sp = hi - lo || 1; lo -= sp * 0.05; hi += sp * 0.05;
+    function X(v) { return pad.l + (v - lo) / (hi - lo) * pw; } function Y(p) { return pad.t + (1 - p) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cCyan = css('--accent-cyan'), cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('return →', pad.l + pw / 2, H - 6);
+    ctx.strokeStyle = cCyan; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.moveTo(X(lo), Y(0)); rets.forEach(function (v, i) { ctx.lineTo(X(v), Y(i / n)); ctx.lineTo(X(v), Y((i + 1) / n)); }); ctx.lineTo(X(hi), Y(1)); ctx.stroke();
+    setLegend([{ color: cCyan, label: 'empirical cumulative distribution', shape: 'swatch' }]);
+  }
+  function renderPie(data, donut) {
+    var total = sum(data.map(function (d) { return Math.max(0, d.value); })); if (total <= 0) throw new Error('Pie values must be positive.');
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cx = W / 2, cy = H / 2 + 4, r = Math.min(W, H) * 0.34, a = -Math.PI / 2;
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { var ang = Math.max(0, d.value) / total * Math.PI * 2; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, a, a + ang); ctx.closePath(); ctx.fillStyle = COLORS[i % COLORS.length]; ctx.fill(); ctx.strokeStyle = css('--bg-card'); ctx.lineWidth = 2; ctx.stroke(); a += ang; });
+    if (donut) { ctx.beginPath(); ctx.arc(cx, cy, r * 0.55, 0, Math.PI * 2); ctx.fillStyle = css('--bg-card'); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.font = '600 16px ' + css('--font-body'); ctx.textAlign = 'center'; ctx.fillText(fmt(total, 0), cx, cy + 5); }
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.label + ' · ' + (d.value / total * 100).toFixed(1) + '%' }; }));
+  }
+  function renderTreemap(data) {
+    var groups = {}, order = [];
+    data.forEach(function (d) { if (!groups[d.group]) { groups[d.group] = []; order.push(d.group); } groups[d.group].push(d); });
+    var gt = order.map(function (g) { return sum(groups[g].map(function (d) { return d.value; })); }), total = sum(gt), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = 16, x = pad, pw = W - pad * 2, ph = H - pad * 2;
+    ctx.clearRect(0, 0, W, H);
+    order.forEach(function (g, gi) {
+      var gw = pw * gt[gi] / total, y = pad, gh = ph;
+      groups[g].forEach(function (d, i) { var h = gh * d.value / gt[gi]; ctx.fillStyle = COLORS[(gi * 3 + i) % COLORS.length]; ctx.globalAlpha = 0.78; ctx.fillRect(x + 1, y + 1, Math.max(1, gw - 2), Math.max(1, h - 2)); ctx.globalAlpha = 1; ctx.strokeStyle = css('--bg-card'); ctx.strokeRect(x + 1, y + 1, Math.max(1, gw - 2), Math.max(1, h - 2)); if (gw > 48 && h > 24) { ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(d.label, x + 6, y + 15); } y += h; });
+      if (gw > 50) { ctx.save(); ctx.fillStyle = css('--text-primary'); ctx.font = '600 10px ' + css('--font-body'); ctx.translate(x + 12, pad + ph - 8); ctx.rotate(-Math.PI / 2); ctx.fillText(g, 0, 0); ctx.restore(); }
+      x += gw;
+    });
+    setLegend(order.map(function (g, i) { return { color: COLORS[(i * 3) % COLORS.length], label: g }; }));
+  }
+  function renderSunburst(data) {
+    var groups = {}, order = [];
+    data.forEach(function (d) { if (!groups[d.group]) { groups[d.group] = []; order.push(d.group); } groups[d.group].push(d); });
+    var total = sum(data.map(function (d) { return d.value; })), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cx = W / 2, cy = H / 2, r0 = Math.min(W, H) * 0.16, r1 = Math.min(W, H) * 0.29, r2 = Math.min(W, H) * 0.42, a = -Math.PI / 2;
+    ctx.clearRect(0, 0, W, H);
+    order.forEach(function (g, gi) {
+      var gt = sum(groups[g].map(function (d) { return d.value; })), ga = gt / total * Math.PI * 2, col = COLORS[gi % COLORS.length];
+      ctx.beginPath(); ctx.arc(cx, cy, r1, a, a + ga); ctx.arc(cx, cy, r0, a + ga, a, true); ctx.closePath(); ctx.fillStyle = col; ctx.globalAlpha = 0.75; ctx.fill(); ctx.globalAlpha = 1; ctx.strokeStyle = css('--bg-card'); ctx.stroke();
+      var aa = a; groups[g].forEach(function (d, di) { var ang = d.value / total * Math.PI * 2; ctx.beginPath(); ctx.arc(cx, cy, r2, aa, aa + ang); ctx.arc(cx, cy, r1, aa + ang, aa, true); ctx.closePath(); ctx.fillStyle = col; ctx.globalAlpha = 0.35 + 0.12 * (di % 3); ctx.fill(); ctx.globalAlpha = 1; ctx.strokeStyle = css('--bg-card'); ctx.stroke(); aa += ang; });
+      ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'center'; var mid = a + ga / 2; ctx.fillText(g, cx + Math.cos(mid) * (r0 + r1) / 2, cy + Math.sin(mid) * (r0 + r1) / 2 + 3); a += ga;
+    });
+    setLegend(order.map(function (g, i) { return { color: COLORS[i % COLORS.length], label: g }; }));
+  }
+  function renderStackedBar(data, percent) {
+    var cats = [], series = [], map = {};
+    data.forEach(function (d) { if (cats.indexOf(d.category) < 0) cats.push(d.category); if (series.indexOf(d.series) < 0) series.push(d.series); if (!map[d.category]) map[d.category] = {}; map[d.category][d.series] = d.value; });
+    var totals = cats.map(function (c) { return sum(series.map(function (s) { return map[c][s] || 0; })); }), maxT = percent ? 1 : Math.max.apply(null, totals) * 1.1 || 1;
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 46, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, bw = pw / cats.length * 0.6;
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(percent ? ((1 - g / 4) * 100).toFixed(0) + '%' : fmt(maxT * (1 - g / 4), 0), pad.l - 6, pad.t + ph * g / 4 + 3);
+    cats.forEach(function (c, ci) {
+      var x = pad.l + pw * (ci + 0.5) / cats.length - bw / 2, y = pad.t + ph, total = totals[ci] || 1;
+      series.forEach(function (s, si) { var v = map[c][s] || 0, h = ph * (percent ? v / total : v / maxT); y -= h; ctx.fillStyle = COLORS[si % COLORS.length]; ctx.fillRect(x, y, bw, Math.max(0, h - 1)); });
+      ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(c, pad.l + pw * (ci + 0.5) / cats.length, H - 8);
+    });
+    setLegend(series.map(function (s, i) { return { color: COLORS[i % COLORS.length], label: s }; }));
+  }
+  function renderStackedArea(data) {
+    var dates = [], series = [], map = {};
+    data.forEach(function (d) { if (dates.indexOf(d.date) < 0) dates.push(d.date); if (series.indexOf(d.series) < 0) series.push(d.series); if (!map[d.series]) map[d.series] = {}; map[d.series][d.date] = d.value; });
+    var totals = dates.map(function (dt) { return sum(series.map(function (s) { return map[s][dt] || 0; })); }), maxT = Math.max.apply(null, totals) * 1.1 || 1;
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 46, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + (dates.length === 1 ? pw / 2 : i / (dates.length - 1) * pw); } function Y(v) { return pad.t + ph - v / maxT * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var base = dates.map(function () { return 0; });
+    series.forEach(function (s, si) {
+      var top = dates.map(function (dt, i) { return base[i] + (map[s][dt] || 0); });
+      ctx.fillStyle = COLORS[si % COLORS.length]; ctx.globalAlpha = 0.7; ctx.beginPath(); dates.forEach(function (dt, i) { if (i === 0) ctx.moveTo(X(i), Y(base[i])); else ctx.lineTo(X(i), Y(base[i])); }); dates.forEach(function (dt, i) { ctx.lineTo(X(dates.length - 1 - i), Y(top[dates.length - 1 - i])); }); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+      base = top;
+    });
+    setLegend(series.map(function (s, i) { return { color: COLORS[i % COLORS.length], label: s }; }));
+  }
+  function renderWaterfall(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var cum = 0, bars = data.map(function (d, i) { var start = i === 0 || i === data.length - 1 ? 0 : cum; var end = i === 0 || i === data.length - 1 ? d.value : cum + d.value; if (i > 0 && i < data.length - 1) cum = end; return { label: d.step, start: start, end: end, delta: d.value, total: i === 0 || i === data.length - 1 }; });
+    var all = bars.reduce(function (a, b) { return a.concat([b.start, b.end]); }, [0]), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right';
+    for (var g = 0; g <= 4; g++) ctx.fillText(fmt(hi - (hi - lo) * g / 4, 0), pad.l - 6, pad.t + ph * g / 4 + 3);
+    bars.forEach(function (b, i) {
+      var x = pad.l + pw * (i + 0.5) / bars.length, bw = Math.min(46, pw / bars.length * 0.55), top = Math.max(b.start, b.end), bot = Math.min(b.start, b.end), col = b.total ? css('--accent-cyan') : b.delta >= 0 ? css('--accent-gold') : css('--danger');
+      ctx.fillStyle = col; ctx.globalAlpha = 0.75; ctx.fillRect(x - bw / 2, Y(top), bw, Math.max(1, Y(bot) - Y(top))); ctx.globalAlpha = 1;
+      ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(b.label, x, H - 8);
+    });
+    setLegend([{ color: css('--accent-cyan'), label: 'total', shape: 'swatch' }, { color: css('--accent-gold'), label: 'increase', shape: 'swatch' }, { color: css('--danger'), label: 'decrease', shape: 'swatch' }]);
+  }
+  function renderWaffle(data) {
+    var total = sum(data.map(function (d) { return Math.max(0, d.value); })) || 1, cells = 100, counts = data.map(function (d) { return Math.round(Math.max(0, d.value) / total * cells); }), diff = cells - sum(counts); if (counts.length) counts[0] += diff;
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cols = 10, rows = 10, size = Math.min(W, H) * 0.8, cell = size / cols, ox = (W - size) / 2, oy = (H - size) / 2 + 4, idx = 0;
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { for (var k = 0; k < counts[i]; k++) { var r = Math.floor(idx / cols), c = idx % cols; ctx.fillStyle = COLORS[i % COLORS.length]; ctx.fillRect(ox + c * cell + 1, oy + r * cell + 1, cell - 2, cell - 2); idx++; } });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.label + ' · ' + (d.value / total * 100).toFixed(0) + '%' }; }));
+  }
+  function renderBump(data) {
+    var periods = [], assets = [], map = {};
+    data.forEach(function (d) { if (periods.indexOf(d.period) < 0) periods.push(d.period); if (assets.indexOf(d.asset) < 0) assets.push(d.asset); if (!map[d.period]) map[d.period] = {}; map[d.period][d.asset] = d.value; });
+    var ranks = {}; periods.forEach(function (p) { var sorted = assets.slice().sort(function (a, b) { return (map[p][b] || 0) - (map[p][a] || 0); }); ranks[p] = {}; sorted.forEach(function (a, i) { ranks[p][a] = i + 1; }); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 74, r: 90, t: 22, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, n = assets.length;
+    function X(i) { return pad.l + (periods.length === 1 ? pw / 2 : i / (periods.length - 1) * pw); } function Y(rank) { return pad.t + (rank - 1) / Math.max(1, n - 1) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono');
+    periods.forEach(function (p, i) { ctx.textAlign = 'center'; ctx.fillText(p, X(i), H - 8); });
+    assets.forEach(function (a, ai) {
+      var color = COLORS[ai % COLORS.length]; ctx.strokeStyle = color; ctx.lineWidth = 1.8; ctx.beginPath(); periods.forEach(function (p, i) { var px = X(i), py = Y(ranks[p][a] || n); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }); ctx.stroke();
+      periods.forEach(function (p, i) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(X(i), Y(ranks[p][a] || n), 3, 0, Math.PI * 2); ctx.fill(); });
+      ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(a, X(periods.length - 1) + 8, Y(ranks[periods[periods.length - 1]][a] || n) + 3);
+    });
+    setLegend(assets.map(function (a, i) { return { color: COLORS[i % COLORS.length], label: a }; }));
+  }
+  function renderRankedBar(data) {
+    var sorted = data.slice().sort(function (a, b) { return b.value - a.value; }), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 100, r: 40, t: 18, b: 24 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, sorted.map(function (d) { return d.value; })) || 1, bh = ph / sorted.length;
+    ctx.clearRect(0, 0, W, H);
+    sorted.forEach(function (d, i) { var y = pad.t + i * bh, w = pw * Math.max(0, d.value) / mx; ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.75; ctx.fillRect(pad.l, y + bh * 0.18, w, bh * 0.64); ctx.globalAlpha = 1; ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'right'; ctx.fillText(d.label, pad.l - 8, y + bh / 2 + 3); ctx.textAlign = 'left'; ctx.fillText(fmt(d.value, 2), pad.l + w + 6, y + bh / 2 + 3); });
+    setLegend([{ color: css('--accent-cyan'), label: 'value, sorted', shape: 'swatch' }]);
+  }
+  function renderLollipop(data) {
+    var sorted = data.slice().sort(function (a, b) { return b.value - a.value; }), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 100, r: 40, t: 18, b: 24 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, sorted.map(function (d) { return d.value; })) || 1, bh = ph / sorted.length;
+    ctx.clearRect(0, 0, W, H);
+    sorted.forEach(function (d, i) { var y = pad.t + (i + 0.5) * bh, x = pad.l + pw * Math.max(0, d.value) / mx; ctx.strokeStyle = COLORS[i % COLORS.length]; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(x, y); ctx.stroke(); ctx.fillStyle = COLORS[i % COLORS.length]; ctx.beginPath(); ctx.arc(x, y, 4, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'right'; ctx.fillText(d.label, pad.l - 8, y + 3); });
+    setLegend([{ color: css('--accent-cyan'), label: 'dot at value', shape: 'swatch' }]);
+  }
+  function renderSlope(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 70, r: 70, t: 26, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    var all = data.reduce(function (a, d) { return a.concat([d.start, d.end]); }, []), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = css('--border-subtle'); ctx.beginPath(); ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, H - pad.b); ctx.moveTo(W - pad.r, pad.t); ctx.lineTo(W - pad.r, H - pad.b); ctx.stroke();
+    data.forEach(function (d, i) { var color = COLORS[i % COLORS.length]; ctx.strokeStyle = color; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.moveTo(pad.l, Y(d.start)); ctx.lineTo(W - pad.r, Y(d.end)); ctx.stroke(); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(pad.l, Y(d.start), 4, 0, Math.PI * 2); ctx.arc(W - pad.r, Y(d.end), 4, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'right'; ctx.fillText(d.label, pad.l - 8, Y(d.start) + 3); ctx.textAlign = 'left'; ctx.fillText(d.label, W - pad.r + 8, Y(d.end) + 3); });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.label }; }));
+  }
+  function renderDumbbell(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 100, r: 30, t: 18, b: 24 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, bh = ph / data.length;
+    var all = data.reduce(function (a, d) { return a.concat([d.start, d.end]); }, []), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function X(v) { return pad.l + (v - lo) / (hi - lo) * pw; }
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { var y = pad.t + (i + 0.5) * bh, col = COLORS[i % COLORS.length]; ctx.strokeStyle = col; ctx.globalAlpha = 0.5; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X(d.start), y); ctx.lineTo(X(d.end), y); ctx.stroke(); ctx.globalAlpha = 1; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(X(d.start), y, 4.5, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.beginPath(); ctx.arc(X(d.end), y, 4.5, 0, Math.PI * 2); ctx.fill(); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'right'; ctx.fillText(d.label, pad.l - 8, y + 3); });
+    setLegend([{ color: css('--accent-cyan'), label: 'start' }, { color: css('--text-primary'), label: 'end' }]);
+  }
+  function renderFlow(data) {
+    var stages = [], nodes = {}, flows = [];
+    data.forEach(function (d) { if (stages.indexOf(d.stage) < 0) stages.push(d.stage); });
+    var stageIndex = {}; stages.forEach(function (s, i) { stageIndex[s] = i; nodes[s] = {}; });
+    data.forEach(function (d) { var si = stageIndex[d.stage]; if (si == null) return; var src = nodes[stages[si]]; src[d.source] = (src[d.source] || 0) + d.value; var next = stages[si + 1]; if (next) { nodes[next][d.target] = (nodes[next][d.target] || 0) + d.value; } flows.push({ stage: si, source: d.source, target: d.target, value: d.value }); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 92, r: 108, t: 26, b: 36 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, maxTotal = 0;
+    stages.forEach(function (s) { maxTotal = Math.max(maxTotal, sum(Object.keys(nodes[s]).map(function (k) { return nodes[s][k]; }))); });
+    var nodePos = {}; stages.forEach(function (s, si) { var names = Object.keys(nodes[s]), total = sum(names.map(function (n) { return nodes[s][n]; })), y = pad.t + (ph - ph * total / maxTotal) / 2, x = pad.l + (stages.length === 1 ? pw / 2 : si / (stages.length - 1) * pw); nodePos[s] = {}; names.forEach(function (n) { var h = ph * nodes[s][n] / maxTotal; nodePos[s][n] = { x: x, y0: y, y1: y + h, h: h, total: nodes[s][n] }; y += h; }); });
+    ctx.clearRect(0, 0, W, H);
+    var nodeColors = {};
+    stages.forEach(function (s) { Object.keys(nodes[s]).forEach(function (n, i) { nodeColors[n] = COLORS[(i + s.length) % COLORS.length]; }); });
+    flows.forEach(function (f) {
+      var s1 = stages[f.stage], s2 = stages[f.stage + 1]; if (!s2) return; var a = nodePos[s1][f.source], b = nodePos[s2][f.target]; if (!a || !b) return;
+      var th = ph * f.value / maxTotal, y1 = a.y0 + a.h / 2, y2 = b.y0 + b.h / 2, x1 = a.x + 5, x2 = b.x - 5;
+      ctx.strokeStyle = nodeColors[f.source] || COLORS[0]; ctx.globalAlpha = 0.35; ctx.lineWidth = Math.max(2, th); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.bezierCurveTo((x1 + x2) / 2, y1, (x1 + x2) / 2, y2, x2, y2); ctx.stroke(); ctx.globalAlpha = 1;
+    });
+    stages.forEach(function (s, si) { Object.keys(nodes[s]).forEach(function (n) { var p = nodePos[s][n]; ctx.fillStyle = nodeColors[n]; ctx.fillRect(p.x - 4, p.y0, 8, p.h); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); var isFirst = si === 0, isLast = si === stages.length - 1; ctx.textAlign = isFirst ? 'right' : 'left'; var tx = isFirst ? p.x - 8 : p.x + 8; ctx.fillText(n, tx, p.y0 + p.h / 2 + 3); }); ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(s, pad.l + (stages.length === 1 ? pw / 2 : si / (stages.length - 1) * pw), H - 10); });
+    setLegend(Object.keys(nodeColors).map(function (n) { return { color: nodeColors[n], label: n }; }));
+  }
+  function renderChord(data) {
+    var names = [], totals = {}, edges = [];
+    data.forEach(function (d) { if (names.indexOf(d.source) < 0) names.push(d.source); if (names.indexOf(d.target) < 0) names.push(d.target); totals[d.source] = (totals[d.source] || 0) + d.value; totals[d.target] = (totals[d.target] || 0) + d.value; edges.push(d); });
+    var total = sum(names.map(function (n) { return totals[n]; })) || 1, cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cx = W / 2, cy = H / 2, r = Math.min(W, H) * 0.36, a = -Math.PI / 2, arcs = {};
+    ctx.clearRect(0, 0, W, H);
+    names.forEach(function (n, i) { var ang = totals[n] / total * Math.PI * 2; arcs[n] = { a0: a, a1: a + ang, color: COLORS[i % COLORS.length] }; ctx.beginPath(); ctx.arc(cx, cy, r, a, a + ang); ctx.strokeStyle = COLORS[i % COLORS.length]; ctx.lineWidth = 12; ctx.stroke(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'center'; var mid = a + ang / 2; ctx.fillText(n, cx + Math.cos(mid) * (r + 20), cy + Math.sin(mid) * (r + 20)); a += ang; });
+    edges.forEach(function (d, i) {
+      var s = arcs[d.source], t = arcs[d.target]; if (!s || !t) return; var a1 = (s.a0 + s.a1) / 2, a2 = (t.a0 + t.a1) / 2, x1 = cx + Math.cos(a1) * (r - 8), y1 = cy + Math.sin(a1) * (r - 8), x2 = cx + Math.cos(a2) * (r - 8), y2 = cy + Math.sin(a2) * (r - 8);
+      ctx.strokeStyle = s.color; ctx.globalAlpha = 0.35; ctx.lineWidth = Math.max(1, r * 0.04 * d.value / Math.max(1, totals[d.source])); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.quadraticCurveTo(cx, cy, x2, y2); ctx.stroke(); ctx.globalAlpha = 1;
+    });
+    setLegend(names.map(function (n) { return { color: arcs[n].color, label: n }; }));
+  }
+  function renderFunnel(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 60, r: 60, t: 26, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, data.map(function (d) { return d.value; })) || 1, bh = ph / data.length;
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { var w1 = pw * d.value / mx, w2 = pw * (data[i + 1] ? data[i + 1].value : d.value) / mx, y = pad.t + i * bh, cx = pad.l + pw / 2; ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.moveTo(cx - w1 / 2, y); ctx.lineTo(cx + w1 / 2, y); ctx.lineTo(cx + w2 / 2, y + bh - 4); ctx.lineTo(cx - w2 / 2, y + bh - 4); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1; ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(d.stage + ' · ' + d.value, cx + w1 / 2 + 8, y + bh / 2 + 3); });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.stage }; }));
+  }
+  function renderNetwork(data) {
+    var names = []; data.forEach(function (d) { if (names.indexOf(d.source) < 0) names.push(d.source); if (names.indexOf(d.target) < 0) names.push(d.target); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cx = W / 2, cy = H / 2, r = Math.min(W, H) * 0.34, pos = {}, maxW = Math.max.apply(null, data.map(function (d) { return d.weight; })) || 1;
+    names.forEach(function (n, i) { var a = -Math.PI / 2 + i / names.length * Math.PI * 2; pos[n] = { x: cx + Math.cos(a) * r, y: cy + Math.sin(a) * r, color: COLORS[i % COLORS.length] }; });
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d) { var a = pos[d.source], b = pos[d.target]; if (!a || !b) return; ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.35; ctx.lineWidth = 1 + 3 * d.weight / maxW; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); ctx.globalAlpha = 1; });
+    names.forEach(function (n) { var p = pos[n]; ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(p.x, p.y, 8, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'center'; ctx.fillText(n, p.x, p.y - 14); });
+    setLegend(names.map(function (n) { return { color: pos[n].color, label: n }; }));
+  }
+  function renderParallel(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 52, r: 52, t: 28, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, k = data[0].values.length, mins = [], maxs = [];
+    for (var j = 0; j < k; j++) { var col = data.map(function (d) { return d.values[j]; }); mins.push(Math.min.apply(null, col)); maxs.push(Math.max.apply(null, col)); }
+    function X(j) { return pad.l + (k === 1 ? pw / 2 : j / (k - 1) * pw); } function Y(j, v) { var sp = maxs[j] - mins[j] || 1; return pad.t + (1 - (v - mins[j]) / sp) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    for (var j = 0; j < k; j++) { ctx.strokeStyle = css('--border-subtle'); ctx.beginPath(); ctx.moveTo(X(j), pad.t); ctx.lineTo(X(j), H - pad.b); ctx.stroke(); ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('f' + (j + 1), X(j), H - 10); }
+    data.forEach(function (d, i) { ctx.strokeStyle = COLORS[i % COLORS.length]; ctx.lineWidth = 1.8; ctx.beginPath(); d.values.forEach(function (v, j) { if (j === 0) ctx.moveTo(X(j), Y(j, v)); else ctx.lineTo(X(j), Y(j, v)); }); ctx.stroke(); });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.asset }; }));
+  }
+  function renderRadar(data) {
+    var factors = [], assets = [], map = {};
+    data.forEach(function (d) { if (factors.indexOf(d.factor) < 0) factors.push(d.factor); if (assets.indexOf(d.asset) < 0) assets.push(d.asset); if (!map[d.asset]) map[d.asset] = {}; map[d.asset][d.factor] = d.value; });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, cx = W / 2, cy = H / 2, r = Math.min(W, H) * 0.34, k = factors.length, mx = Math.max.apply(null, data.map(function (d) { return d.value; })) || 1;
+    function P(i, v) { var a = -Math.PI / 2 + i / k * Math.PI * 2, rr = r * v / mx; return { x: cx + Math.cos(a) * rr, y: cy + Math.sin(a) * rr }; }
+    ctx.clearRect(0, 0, W, H);
+    for (var ring = 1; ring <= 4; ring++) { ctx.strokeStyle = css('--border-subtle'); ctx.beginPath(); for (var i = 0; i < k; i++) { var p = P(i, mx * ring / 4); if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); } ctx.closePath(); ctx.stroke(); }
+    for (var i = 0; i < k; i++) { var p = P(i, mx), a = -Math.PI / 2 + i / k * Math.PI * 2; ctx.strokeStyle = css('--border-subtle'); ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke(); ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(factors[i], cx + Math.cos(a) * (r + 18), cy + Math.sin(a) * (r + 18)); }
+    assets.forEach(function (a, ai) { ctx.strokeStyle = COLORS[ai % COLORS.length]; ctx.fillStyle = COLORS[ai % COLORS.length]; ctx.globalAlpha = 0.15; ctx.beginPath(); factors.forEach(function (f, i) { var p = P(i, map[a][f] || 0); if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); }); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1; ctx.lineWidth = 1.8; ctx.stroke(); });
+    setLegend(assets.map(function (a, i) { return { color: COLORS[i % COLORS.length], label: a }; }));
+  }
+  function renderCorrelation(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, n = data.names.length, pad = { l: 56, r: 18, t: 22, b: 34 }, size = Math.min(W - pad.l - pad.r, H - pad.t - pad.b), cell = size / n, ox = pad.l + (W - pad.l - pad.r - size) / 2, oy = pad.t + (H - pad.t - pad.b - size) / 2;
+    ctx.clearRect(0, 0, W, H);
+    var cText = css('--text-primary'), cMuted = css('--text-muted');
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) { var v = Math.max(-1, Math.min(1, data.rows[r].values[c])), hue = v >= 0 ? 176 : 8, light = v >= 0 ? 26 + 34 * v : 26 + 34 * -v; ctx.fillStyle = 'hsl(' + hue + ' 70% ' + light + '%)'; ctx.fillRect(ox + c * cell, oy + r * cell, cell - 2, cell - 2); ctx.fillStyle = Math.abs(v) > 0.55 ? '#04050A' : cText; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(v.toFixed(2), ox + (c + 0.5) * cell - 1, oy + (r + 0.5) * cell + 3); }
+    ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); data.names.forEach(function (name, i) { ctx.textAlign = 'right'; ctx.fillText(name, ox - 8, oy + (i + 0.5) * cell + 3); ctx.textAlign = 'center'; ctx.fillText(name, ox + (i + 0.5) * cell, oy - 7); });
+    setLegend([{ color: '#5BF0E7', label: 'positive correlation' }, { color: '#F87171', label: 'negative correlation' }, { color: cMuted, label: 'cells show pairwise correlation' }]);
+  }
+  function renderYield(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 32 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, maxM = Math.max.apply(null, data.map(function (d) { return d.maturity; })), yvals = data.map(function (d) { return d.yield; }), lo = Math.min.apply(null, yvals) - 0.2, hi = Math.max.apply(null, yvals) + 0.2;
+    function X(m) { return pad.l + m / maxM * pw; } function Y(y) { return pad.t + (hi - y) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cCyan = css('--accent-cyan'), cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right'; for (var g = 0; g <= 4; g++) ctx.fillText((hi - (hi - lo) * g / 4).toFixed(1) + '%', pad.l - 6, pad.t + ph * g / 4 + 3); ctx.textAlign = 'center'; ctx.fillText('maturity (years) →', pad.l + pw / 2, H - 6);
+    ctx.strokeStyle = cCyan; ctx.lineWidth = 2; ctx.beginPath(); data.forEach(function (d, i) { var px = X(d.maturity), py = Y(d.yield); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }); ctx.stroke(); ctx.fillStyle = cCyan; data.forEach(function (d) { ctx.beginPath(); ctx.arc(X(d.maturity), Y(d.yield), 3, 0, Math.PI * 2); ctx.fill(); });
+    setLegend([{ color: cCyan, label: 'yield by maturity', shape: 'swatch' }]);
+  }
+  function renderVolSmile(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, xs = data.map(function (d) { return d.strike; }), ys = data.map(function (d) { return d.iv; }), xlo = Math.min.apply(null, xs), xhi = Math.max.apply(null, xs), ylo = Math.min.apply(null, ys) * 0.9, yhi = Math.max.apply(null, ys) * 1.1;
+    function X(v) { return pad.l + (v - xlo) / (xhi - xlo || 1) * pw; } function Y(v) { return pad.t + (yhi - v) / (yhi - ylo || 1) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cGold = css('--accent-gold'), cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('strike →', pad.l + pw / 2, H - 6);
+    ctx.strokeStyle = cGold; ctx.lineWidth = 2; ctx.beginPath(); data.forEach(function (d, i) { var px = X(d.strike), py = Y(d.iv); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }); ctx.stroke(); ctx.fillStyle = cGold; data.forEach(function (d) { ctx.beginPath(); ctx.arc(X(d.strike), Y(d.iv), 3, 0, Math.PI * 2); ctx.fill(); });
+    setLegend([{ color: cGold, label: 'implied volatility by strike', shape: 'swatch' }]);
+  }
+  function renderSurface(data) {
+    var ms = [], ts = []; data.forEach(function (d) { if (ms.indexOf(d.maturity) < 0) ms.push(d.maturity); if (ts.indexOf(d.tenor) < 0) ts.push(d.tenor); }); ms.sort(function (a, b) { return a - b; }); ts.sort(function (a, b) { return a - b; });
+    var map = {}; data.forEach(function (d) { map[d.maturity + '|' + d.tenor] = d.value; });
+    var vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 64, r: 30, t: 30, b: 46 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, cw = pw / ms.length, ch = ph / ts.length;
+    ctx.clearRect(0, 0, W, H);
+    ms.forEach(function (m, i) { ts.forEach(function (t, j) { var v = map[m + '|' + t]; if (v == null) return; var p = (v - lo) / (hi - lo || 1); ctx.fillStyle = 'hsl(' + (200 - 150 * p) + ' 65% ' + (30 + 30 * p) + '%)'; ctx.fillRect(pad.l + i * cw, pad.t + j * ch, cw - 2, ch - 2); ctx.fillStyle = '#04050A'; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(fmt(v, 2), pad.l + (i + 0.5) * cw, pad.t + (j + 0.5) * ch + 3); }); });
+    ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ms.forEach(function (m, i) { ctx.textAlign = 'center'; ctx.fillText(m, pad.l + (i + 0.5) * cw, H - 18); }); ts.forEach(function (t, j) { ctx.textAlign = 'right'; ctx.fillText(t, pad.l - 8, pad.t + (j + 0.5) * ch + 3); });
+    ctx.textAlign = 'center'; ctx.fillText('maturity →', pad.l + pw / 2, H - 4);
+    setLegend([{ color: '#5BF0E7', label: 'low' }, { color: '#F97316', label: 'high' }]);
+  }
+  function renderDepth(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, prices = data.map(function (d) { return d.price; }), lo = Math.min.apply(null, prices), hi = Math.max.apply(null, prices);
+    var bids = [], asks = [], cb = 0, ca = 0; data.forEach(function (d) { cb += d.bid; ca += d.ask; bids.push({ p: d.price, v: cb }); asks.push({ p: d.price, v: ca }); }); var mx = Math.max(cb, ca) || 1;
+    function X(p) { return pad.l + (p - lo) / (hi - lo || 1) * pw; } function Y(v) { return pad.t + ph - v / mx * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cUp = css('--accent-cyan'), cDown = css('--danger'), cMuted = css('--text-muted'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText('price →', pad.l + pw / 2, H - 6);
+    ctx.strokeStyle = cUp; ctx.lineWidth = 2; ctx.beginPath(); bids.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(d.p), Y(d.v)); else ctx.lineTo(X(d.p), Y(d.v)); }); ctx.stroke();
+    ctx.strokeStyle = cDown; ctx.beginPath(); asks.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(d.p), Y(d.v)); else ctx.lineTo(X(d.p), Y(d.v)); }); ctx.stroke();
+    setLegend([{ color: cUp, label: 'cumulative bids', shape: 'swatch' }, { color: cDown, label: 'cumulative asks', shape: 'swatch' }]);
+  }
+  function renderVolumeProfile(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 60, r: 24, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, mx = Math.max.apply(null, data.map(function (d) { return d.volume; })) || 1, bh = ph / data.length;
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { var y = pad.t + (data.length - 1 - i) * bh, w = pw * d.volume / mx; ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.7; ctx.fillRect(pad.l, y + bh * 0.15, w, bh * 0.7); ctx.globalAlpha = 1; ctx.fillStyle = css('--text-primary'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right'; ctx.fillText(fmt(d.price, 1), pad.l - 8, y + bh / 2 + 3); });
+    setLegend([{ color: css('--accent-cyan'), label: 'volume by price level', shape: 'swatch' }]);
+  }
+  function renderSeasonality(data) {
+    var years = [], months = [], map = {};
+    data.forEach(function (d) { if (years.indexOf(d.year) < 0) years.push(d.year); if (months.indexOf(d.month) < 0) months.push(d.month); map[d.year + '|' + d.month] = d.value; }); years.sort(); months.sort(function (a, b) { return a - b; });
+    var vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 56, r: 24, t: 26, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, cw = pw / months.length, ch = ph / years.length;
+    ctx.clearRect(0, 0, W, H);
+    years.forEach(function (y, i) { months.forEach(function (m, j) { var v = map[y + '|' + m]; if (v == null) return; var p = (v - lo) / (hi - lo || 1); ctx.fillStyle = v >= 0 ? 'hsl(176 65% ' + (24 + 30 * p) + '%)' : 'hsl(8 65% ' + (24 + 30 * (1 - p)) + '%)'; ctx.fillRect(pad.l + j * cw, pad.t + i * ch, cw - 2, ch - 2); ctx.fillStyle = '#04050A'; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText((v * 100).toFixed(1) + '%', pad.l + (j + 0.5) * cw, pad.t + (i + 0.5) * ch + 3); }); });
+    ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); months.forEach(function (m, j) { ctx.textAlign = 'center'; ctx.fillText('M' + m, pad.l + (j + 0.5) * cw, H - 14); }); years.forEach(function (y, i) { ctx.textAlign = 'right'; ctx.fillText(y, pad.l - 8, pad.t + (i + 0.5) * ch + 3); });
+    setLegend([{ color: '#5BF0E7', label: 'positive' }, { color: '#F87171', label: 'negative' }]);
+  }
+  function renderRiskReturn(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, xs = data.map(function (d) { return d.vol; }), ys = data.map(function (d) { return d.ret; });
+    var xlo = 0, xhi = Math.max.apply(null, xs) * 1.15 || 1, ylo = Math.min(0, Math.min.apply(null, ys)) * 1.1, yhi = Math.max.apply(null, ys) * 1.15 || 0.1;
+    function X(v) { return pad.l + (v - xlo) / (xhi - xlo) * pw; } function Y(v) { return pad.t + (yhi - v) / (yhi - ylo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cMuted = css('--text-muted'), cText = css('--text-primary'); ctx.fillStyle = cMuted; ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right'; for (var g = 0; g <= 4; g++) ctx.fillText((yhi - (yhi - ylo) * g / 4).toFixed(2), pad.l - 6, pad.t + ph * g / 4 + 3); ctx.textAlign = 'center'; ctx.fillText('volatility →', pad.l + pw / 2, H - 6);
+    data.forEach(function (d, i) { var col = COLORS[i % COLORS.length], px = X(d.vol), py = Y(d.ret); ctx.fillStyle = col; ctx.beginPath(); ctx.arc(px, py, 5, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = cText; ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(d.asset, px + 8, py - 6); });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.asset }; }));
+  }
+  function renderSmallMultiples(data) {
+    var series = [], dates = [], map = {};
+    data.forEach(function (d) { if (series.indexOf(d.series) < 0) series.push(d.series); if (dates.indexOf(d.date) < 0) dates.push(d.date); if (!map[d.series]) map[d.series] = {}; map[d.series][d.date] = d.value; });
+    var cols = Math.min(2, series.length), rows = Math.ceil(series.length / cols), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, gap = 12, cw = (W - gap * (cols + 1)) / cols, ch = (H - gap * (rows + 1)) / rows;
+    ctx.clearRect(0, 0, W, H);
+    series.forEach(function (s, si) { var cx = gap + (si % cols) * (cw + gap), cy = gap + Math.floor(si / cols) * (ch + gap), vals = dates.map(function (d) { return map[s][d]; }).filter(function (v) { return v != null; }); var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; ctx.strokeStyle = css('--border-subtle'); ctx.strokeRect(cx, cy, cw, ch); ctx.strokeStyle = COLORS[si % COLORS.length]; ctx.lineWidth = 1.8; ctx.beginPath(); dates.forEach(function (d, i) { var v = map[s][d]; if (v == null) return; var px = cx + 8 + i / (dates.length - 1) * (cw - 16), py = cy + ch - 20 - (v - lo) / sp * (ch - 36); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }); ctx.stroke(); ctx.fillStyle = css('--text-primary'); ctx.font = '10.5px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.fillText(s, cx + 8, cy + 16); });
+    setLegend(series.map(function (s, i) { return { color: COLORS[i % COLORS.length], label: s }; }));
+  }
+  function renderFan(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 32 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.reduce(function (a, d) { return a.concat([d.value, d.lower, d.upper]); }, []), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.08; hi += sp * 0.08;
+    function X(i) { return pad.l + (i / (data.length - 1)) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var cCyan = css('--accent-cyan'), cMuted = css('--text-muted');
+    ctx.fillStyle = cCyan; ctx.globalAlpha = 0.16; ctx.beginPath(); data.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(i), Y(d.upper)); else ctx.lineTo(X(i), Y(d.upper)); }); for (var i = data.length - 1; i >= 0; i--) ctx.lineTo(X(i), Y(data[i].lower)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    ctx.strokeStyle = cCyan; ctx.lineWidth = 2; ctx.beginPath(); data.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(i), Y(d.value)); else ctx.lineTo(X(i), Y(d.value)); }); ctx.stroke();
+    setLegend([{ color: cCyan, label: 'forecast path', shape: 'swatch' }, { color: cMuted, label: 'interval band' }]);
+  }
+
+  function renderRenko(data) {
+    var vals = data.map(function (d) { return d.value; }), diffs = []; for (var i = 1; i < vals.length; i++) diffs.push(Math.abs(vals[i] - vals[i - 1])); var brick = Math.max(0.2, (sum(diffs) / diffs.length) * 1.5 || 1), bricks = [], level = vals[0];
+    vals.forEach(function (v) { while (v - level >= brick) { level += brick; bricks.push({ level: level, up: true }); } while (level - v >= brick) { level -= brick; bricks.push({ level: level, up: false }); } });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 20, t: 20, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, levels = bricks.map(function (b) { return b.level; }), lo = Math.min.apply(null, levels.concat([vals[0]])) - brick, hi = Math.max.apply(null, levels.concat([vals[0]])) + brick;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo || 1) * ph; } ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    var bw = Math.max(6, Math.min(28, pw / Math.max(1, bricks.length) * 0.8)); bricks.forEach(function (b, i) { ctx.fillStyle = b.up ? css('--accent-cyan') : css('--danger'); ctx.globalAlpha = 0.75; ctx.fillRect(pad.l + i * (pw / Math.max(1, bricks.length)) + 2, Y(b.level + brick), Math.max(4, pw / Math.max(1, bricks.length) - 4), Math.abs(Y(b.level) - Y(b.level + brick))); ctx.globalAlpha = 1; });
+    setLegend([{ color: css('--accent-cyan'), label: 'up brick' }, { color: css('--danger'), label: 'down brick' }]);
+  }
+  function renderPointFigure(data) {
+    var vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), box = (hi - lo) / 14 || 1, cols = [], dir = 1, cur = [];
+    vals.forEach(function (v) { var lvl = Math.floor((v - lo) / box); if (!cur.length) { cur.push(lvl); return; } var last = cur[cur.length - 1]; if (dir > 0) { if (lvl > last) cur.push(lvl); else if (lvl <= last - 2) { cols.push({ up: true, levels: cur }); cur = [lvl]; dir = -1; } } else { if (lvl < last) cur.push(lvl); else if (lvl >= last + 2) { cols.push({ up: false, levels: cur }); cur = [lvl]; dir = 1; } } }); if (cur.length) cols.push({ up: dir > 0, levels: cur });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 20, t: 20, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, rows = 16, cw = pw / Math.max(1, cols.length), rh = ph / rows;
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.font = Math.min(14, cw * 0.7) + 'px ' + css('--font-mono'); ctx.textAlign = 'center';
+    cols.forEach(function (c, ci) { c.levels.forEach(function (lvl) { var y = pad.t + ph - (lvl + 1) * rh; ctx.fillStyle = c.up ? css('--accent-cyan') : css('--danger'); ctx.fillText(c.up ? 'X' : 'O', pad.l + (ci + 0.5) * cw, y + rh * 0.75); }); });
+    setLegend([{ color: css('--accent-cyan'), label: 'X column (rising)' }, { color: css('--danger'), label: 'O column (falling)' }]);
+  }
+  function renderKagi(data) {
+    var vals = data.map(function (d) { return d.value; }), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 20, t: 20, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    for (var i = 1; i < vals.length; i++) { var up = vals[i] >= vals[i - 1]; ctx.strokeStyle = up ? css('--accent-cyan') : css('--danger'); ctx.lineWidth = up ? 2.4 : 1.2; ctx.beginPath(); ctx.moveTo(X(i - 1), Y(vals[i - 1])); ctx.lineTo(X(i), Y(vals[i])); ctx.stroke(); }
+    setLegend([{ color: css('--accent-cyan'), label: 'rising (yang)' }, { color: css('--danger'), label: 'falling (yin)' }]);
+  }
+  function renderZigzag(data) {
+    var vals = data.map(function (d) { return d.value; }), piv = [{ i: 0, v: vals[0] }], dir = 0, last = vals[0], ext = 0, extI = 0, th = 0.03;
+    for (var i = 1; i < vals.length; i++) { if (dir >= 0 && vals[i] > ext) { ext = vals[i]; extI = i; } if (dir <= 0 && vals[i] < ext) { ext = vals[i]; extI = i; } if (dir >= 0 && vals[i] < ext * (1 - th)) { piv.push({ i: extI, v: ext }); dir = -1; ext = vals[i]; extI = i; } else if (dir <= 0 && vals[i] > ext * (1 + th)) { piv.push({ i: extI, v: ext }); dir = 1; ext = vals[i]; extI = i; } if (dir === 0) { dir = vals[i] >= last ? 1 : -1; ext = vals[i]; extI = i; } }
+    piv.push({ i: vals.length - 1, v: vals[vals.length - 1] });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 20, t: 20, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.35; ctx.beginPath(); vals.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); ctx.globalAlpha = 1;
+    ctx.strokeStyle = css('--accent-gold'); ctx.lineWidth = 2; ctx.beginPath(); piv.forEach(function (p, i) { if (i === 0) ctx.moveTo(X(p.i), Y(p.v)); else ctx.lineTo(X(p.i), Y(p.v)); }); ctx.stroke(); ctx.fillStyle = css('--accent-gold'); piv.forEach(function (p) { ctx.beginPath(); ctx.arc(X(p.i), Y(p.v), 3, 0, Math.PI * 2); ctx.fill(); });
+    setLegend([{ color: css('--accent-gold'), label: 'swing pivots (3% reversal)' }, { color: css('--text-muted'), label: 'price path', shape: 'swatch' }]);
+  }
+  function renderAnnotated(data) {
+    renderLine(data);
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 48, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.strokeStyle = css('--accent-gold'); ctx.setLineDash([5, 4]); ctx.lineWidth = 1; [hi - sp * 0.18, lo + sp * 0.2].forEach(function (lv) { ctx.beginPath(); ctx.moveTo(pad.l, Y(lv)); ctx.lineTo(W - pad.r, Y(lv)); ctx.stroke(); }); ctx.setLineDash([]);
+    ctx.strokeStyle = css('--accent-cyan'); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(pad.l + pw * 0.1, Y(lo + sp * 0.25)); ctx.lineTo(W - pad.r - pw * 0.1, Y(hi - sp * 0.2)); ctx.stroke();
+    setLegend([{ color: css('--accent-cyan'), label: 'price + trendline', shape: 'swatch' }, { color: css('--accent-gold'), label: 'support / resistance levels', shape: 'swatch' }]);
+  }
+  function sma(vals, w) { var out = []; for (var i = 0; i < vals.length; i++) { var lo = Math.max(0, i - w + 1), s = 0; for (var j = lo; j <= i; j++) s += vals[j]; out.push(s / (i - lo + 1)); } return out; }
+  function renderMARibbon(data) {
+    var vals = data.map(function (d) { return d.value; }), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, wins = [5, 10, 20, 50], all = vals.slice(); wins.forEach(function (w) { all = all.concat(sma(vals, w)); });
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.08; hi += sp * 0.08;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.45; ctx.beginPath(); vals.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); ctx.globalAlpha = 1;
+    wins.forEach(function (w, wi) { var s = sma(vals, w); ctx.strokeStyle = COLORS[wi % COLORS.length]; ctx.lineWidth = 1.7; ctx.beginPath(); s.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); });
+    setLegend([{ color: css('--text-muted'), label: 'price', shape: 'swatch' }].concat(wins.map(function (w, i) { return { color: COLORS[i % COLORS.length], label: 'SMA ' + w, shape: 'swatch' }; })));
+  }
+  function renderBollinger(data) {
+    var vals = data.map(function (d) { return d.value; }), m = sma(vals, 20), up = [], dn = [];
+    vals.forEach(function (v, i) { var lo = Math.max(0, i - 19), s = vals.slice(lo, i + 1), mean = sum(s) / s.length, sd = Math.sqrt(sum(s.map(function (x) { return (x - mean) * (x - mean); })) / s.length); up.push(mean + 2 * sd); dn.push(mean - 2 * sd); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = vals.concat(up, dn), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.08; hi += sp * 0.08;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    ctx.fillStyle = css('--accent-cyan'); ctx.globalAlpha = 0.12; ctx.beginPath(); up.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); for (var i = vals.length - 1; i >= 0; i--) ctx.lineTo(X(i), Y(dn[i])); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    [['price', vals, css('--text-primary')], ['SMA 20', m, css('--accent-gold')], ['upper', up, css('--accent-cyan')], ['lower', dn, css('--accent-cyan')]].forEach(function (s) { ctx.strokeStyle = s[2]; ctx.lineWidth = 1.6; ctx.beginPath(); s[1].forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); });
+    setLegend([{ color: css('--text-primary'), label: 'price', shape: 'swatch' }, { color: css('--accent-gold'), label: 'SMA 20', shape: 'swatch' }, { color: css('--accent-cyan'), label: '±2σ band', shape: 'swatch' }]);
+  }
+  function ema(vals, n) { var k = 2 / (n + 1), out = [vals[0]]; for (var i = 1; i < vals.length; i++) out.push(vals[i] * k + out[i - 1] * (1 - k)); return out; }
+  function renderMACD(data) {
+    var vals = data.map(function (d) { return d.value; }), e12 = ema(vals, 12), e26 = ema(vals, 26), macd = e12.map(function (v, i) { return v - e26[i]; }), sig = ema(macd, 9);
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = macd.concat(sig), mx = Math.max.apply(null, all.map(Math.abs)) || 1, mid = pad.t + ph / 2;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return mid - v / mx * (ph / 2); }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.strokeStyle = css('--text-muted'); ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(pad.l, mid); ctx.lineTo(W - pad.r, mid); ctx.stroke(); ctx.setLineDash([]);
+    macd.forEach(function (v, i) { var h = Y(0) - Y(v - sig[i]); ctx.fillStyle = v - sig[i] >= 0 ? css('--accent-cyan') : css('--danger'); ctx.globalAlpha = 0.55; ctx.fillRect(X(i) - 1, Y(0), Math.max(1, pw / vals.length - 1), h); ctx.globalAlpha = 1; });
+    [['MACD', macd, css('--accent-cyan')], ['signal', sig, css('--accent-gold')]].forEach(function (s) { ctx.strokeStyle = s[2]; ctx.lineWidth = 1.8; ctx.beginPath(); s[1].forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); });
+    setLegend([{ color: css('--accent-cyan'), label: 'MACD (12, 26)', shape: 'swatch' }, { color: css('--accent-gold'), label: 'signal (9)', shape: 'swatch' }]);
+  }
+  function renderRSI(data) {
+    var vals = data.map(function (d) { return d.value; }), gains = [0], losses = [0]; for (var i = 1; i < vals.length; i++) { var d = vals[i] - vals[i - 1]; gains.push(Math.max(0, d)); losses.push(Math.max(0, -d)); }
+    var ag = 0, al = 0, rsi = vals.map(function (_, i) { var w = Math.min(14, i + 1); ag = (ag * (w - 1) + gains[i]) / w; al = (al * (w - 1) + losses[i]) / w; return al === 0 ? 100 : 100 - 100 / (1 + ag / al); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (100 - v) / 100 * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.fillStyle = css('--danger'); ctx.globalAlpha = 0.06; ctx.fillRect(pad.l, Y(100), pw, Y(70) - Y(100)); ctx.fillRect(pad.l, Y(30), pw, Y(0) - Y(30)); ctx.globalAlpha = 1;
+    [30, 50, 70].forEach(function (v) { ctx.strokeStyle = css('--border-subtle'); ctx.setLineDash(v === 50 ? [] : [3, 3]); ctx.beginPath(); ctx.moveTo(pad.l, Y(v)); ctx.lineTo(W - pad.r, Y(v)); ctx.stroke(); ctx.setLineDash([]); });
+    ctx.strokeStyle = css('--accent-cyan'); ctx.lineWidth = 2; ctx.beginPath(); rsi.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke();
+    setLegend([{ color: css('--accent-cyan'), label: 'RSI 14', shape: 'swatch' }, { color: css('--text-muted'), label: '30 / 70 bands' }]);
+  }
+  function renderStochastic(data) {
+    var vals = data.map(function (d) { return d.value; }), k = [], dline = [];
+    vals.forEach(function (v, i) { var s = vals.slice(Math.max(0, i - 13), i + 1), lo = Math.min.apply(null, s), hi = Math.max.apply(null, s); k.push(hi === lo ? 50 : (v - lo) / (hi - lo) * 100); });
+    k.forEach(function (_, i) { var s = k.slice(Math.max(0, i - 2), i + 1); dline.push(sum(s) / s.length); });
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (100 - v) / 100 * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); [20, 80].forEach(function (v) { ctx.strokeStyle = css('--border-subtle'); ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(pad.l, Y(v)); ctx.lineTo(W - pad.r, Y(v)); ctx.stroke(); ctx.setLineDash([]); });
+    [['%K', k, css('--accent-cyan')], ['%D', dline, css('--accent-gold')]].forEach(function (s) { ctx.strokeStyle = s[2]; ctx.lineWidth = 1.8; ctx.beginPath(); s[1].forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke(); });
+    setLegend([{ color: css('--accent-cyan'), label: '%K 14', shape: 'swatch' }, { color: css('--accent-gold'), label: '%D 3', shape: 'swatch' }]);
+  }
+  function renderFrontier(data) {
+    renderRiskReturn(data);
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, xs = data.map(function (d) { return d.vol; }), ys = data.map(function (d) { return d.ret; });
+    var xhi = Math.max.apply(null, xs) * 1.15 || 1, ylo = Math.min(0, Math.min.apply(null, ys)) * 1.1, yhi = Math.max.apply(null, ys) * 1.15 || 0.1;
+    function X(v) { return pad.l + v / xhi * pw; } function Y(v) { return pad.t + (yhi - v) / (yhi - ylo) * ph; }
+    var sorted = data.slice().sort(function (a, b) { return a.vol - b.vol; }), front = [], best = -Infinity; sorted.forEach(function (d) { if (d.ret > best) { best = d.ret; front.push(d); } });
+    ctx.strokeStyle = css('--accent-gold'); ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5; ctx.beginPath(); front.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(d.vol), Y(d.ret)); else ctx.lineTo(X(d.vol), Y(d.ret)); }); ctx.stroke(); ctx.setLineDash([]);
+  }
+  function renderBubble(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 52, r: 20, t: 20, b: 36 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, xs = data.map(function (d) { return d.x; }), ys = data.map(function (d) { return d.y; }), zs = data.map(function (d) { return d.size; });
+    var xlo = Math.min.apply(null, xs), xhi = Math.max.apply(null, xs), ylo = Math.min.apply(null, ys), yhi = Math.max.apply(null, ys), zmax = Math.max.apply(null, zs) || 1, spx = xhi - xlo || 1, spy = yhi - ylo || 1;
+    function X(v) { return pad.l + (v - xlo) / spx * pw; } function Y(v) { return pad.t + (yhi - v) / spy * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad);
+    data.forEach(function (d, i) { var r = 5 + 18 * Math.sqrt(d.size / zmax); ctx.fillStyle = COLORS[i % COLORS.length]; ctx.globalAlpha = 0.55; ctx.beginPath(); ctx.arc(X(d.x), Y(d.y), r, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1; ctx.fillStyle = css('--text-primary'); ctx.font = '10px ' + css('--font-body'); ctx.textAlign = 'center'; ctx.fillText(d.label, X(d.x), Y(d.y) - r - 4); });
+    setLegend(data.map(function (d, i) { return { color: COLORS[i % COLORS.length], label: d.label }; }));
+  }
+  function renderMarimekko(data) {
+    var cats = [], series = [], map = {}; data.forEach(function (d) { if (cats.indexOf(d.category) < 0) cats.push(d.category); if (series.indexOf(d.series) < 0) series.push(d.series); if (!map[d.category]) map[d.category] = {}; map[d.category][d.series] = d.value; });
+    var totals = cats.map(function (c) { return sum(series.map(function (s) { return map[c][s] || 0; })); }), grand = sum(totals) || 1, cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 30, r: 18, t: 22, b: 38 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, x = pad.l;
+    ctx.clearRect(0, 0, W, H);
+    cats.forEach(function (c, ci) { var w = pw * totals[ci] / grand, y = pad.t + ph; series.forEach(function (s, si) { var v = map[c][s] || 0, h = ph * v / (totals[ci] || 1); y -= h; ctx.fillStyle = COLORS[si % COLORS.length]; ctx.fillRect(x + 1, y, Math.max(1, w - 2), Math.max(0, h - 1)); }); ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText(c, x + w / 2, H - 10); x += w; });
+    setLegend(series.map(function (s, i) { return { color: COLORS[i % COLORS.length], label: s }; }));
+  }
+  function renderRidge(data) {
+    var gm = groupMap(data), names = Object.keys(gm), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 60, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.2; hi += sp * 0.2;
+    function X(v) { return pad.l + (v - lo) / (hi - lo) * pw; }
+    ctx.clearRect(0, 0, W, H);
+    names.forEach(function (name, gi) { var a = gm[name], m = sum(a) / a.length, sd = Math.sqrt(sum(a.map(function (v) { return (v - m) * (v - m); })) / a.length) || 1e-6, base = pad.t + ph * (gi + 0.7) / names.length, amp = ph / names.length * 0.7; ctx.strokeStyle = COLORS[gi % COLORS.length]; ctx.lineWidth = 1.7; ctx.beginPath(); for (var k = 0; k <= 80; k++) { var v = lo + (hi - lo) * k / 80, d = sum(a.map(function (x) { return Math.exp(-0.5 * Math.pow((v - x) / (sd * 0.5), 2)); })) / (a.length * sd * 0.5 * Math.sqrt(2 * Math.PI)), px = X(v), py = base - Math.min(amp, d * amp * 1.6); if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); } ctx.stroke(); ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'right'; ctx.fillText(name, pad.l - 8, base - 4); });
+    setLegend(names.map(function (n, i) { return { color: COLORS[i % COLORS.length], label: n }; }));
+  }
+  function renderHighLow(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.reduce(function (a, d) { return a.concat([d.high, d.low]); }, []), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1; lo -= sp * 0.08; hi += sp * 0.08;
+    function X(i) { return pad.l + i / (data.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.fillStyle = css('--accent-cyan'); ctx.globalAlpha = 0.18; ctx.beginPath(); data.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(i), Y(d.high)); else ctx.lineTo(X(i), Y(d.high)); }); for (var i = data.length - 1; i >= 0; i--) ctx.lineTo(X(i), Y(data[i].low)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    [['high', function (d) { return d.high; }], ['low', function (d) { return d.low; }]].forEach(function (s) { ctx.strokeStyle = css('--accent-cyan'); ctx.lineWidth = 1.5; ctx.beginPath(); data.forEach(function (d, i) { var y = Y(s[1](d)); if (i === 0) ctx.moveTo(X(i), y); else ctx.lineTo(X(i), y); }); ctx.stroke(); });
+    setLegend([{ color: css('--accent-cyan'), label: 'high–low range', shape: 'swatch' }]);
+  }
+  function renderStep(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function X(i) { return pad.l + i / (data.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); ctx.strokeStyle = css('--accent-cyan'); ctx.lineWidth = 2; ctx.beginPath(); data.forEach(function (d, i) { if (i === 0) ctx.moveTo(X(i), Y(d.value)); else { ctx.lineTo(X(i), Y(data[i - 1].value)); ctx.lineTo(X(i), Y(d.value)); } }); ctx.stroke();
+    setLegend([{ color: css('--accent-cyan'), label: 'step series', shape: 'swatch' }]);
+  }
+  function renderCalendar(data) {
+    var years = [], months = [], map = {}; data.forEach(function (d) { var dt = new Date(d.date); var y = dt.getUTCFullYear(), m = dt.getUTCMonth(); if (years.indexOf(y) < 0) years.push(y); if (months.indexOf(m) < 0) months.push(m); map[y + '|' + m] = (map[y + '|' + m] || []).concat([d.value]); }); years.sort(); months.sort(function (a, b) { return a - b; });
+    var vals = data.map(function (d) { return d.value; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 56, r: 24, t: 26, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, cw = pw / months.length, ch = ph / years.length;
+    ctx.clearRect(0, 0, W, H);
+    years.forEach(function (y, i) { months.forEach(function (m, j) { var a = map[y + '|' + m]; if (!a) return; var v = sum(a) / a.length, p = (v - lo) / (hi - lo || 1); ctx.fillStyle = v >= 0 ? 'hsl(176 65% ' + (24 + 30 * p) + '%)' : 'hsl(8 65% ' + (24 + 30 * (1 - p)) + '%)'; ctx.fillRect(pad.l + j * cw, pad.t + i * ch, cw - 2, ch - 2); ctx.fillStyle = '#04050A'; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.fillText((v * 100).toFixed(1) + '%', pad.l + (j + 0.5) * cw, pad.t + (i + 0.5) * ch + 3); }); });
+    ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); months.forEach(function (m, j) { ctx.textAlign = 'center'; ctx.fillText(['J','F','M','A','M','J','J','A','S','O','N','D'][m] || m, pad.l + (j + 0.5) * cw, H - 14); }); years.forEach(function (y, i) { ctx.textAlign = 'right'; ctx.fillText(y, pad.l - 8, pad.t + (i + 0.5) * ch + 3); });
+    setLegend([{ color: '#5BF0E7', label: 'positive' }, { color: '#F87171', label: 'negative' }]);
+  }
+  function renderGantt(data) {
+    var cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 110, r: 24, t: 20, b: 34 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, all = data.reduce(function (a, d) { return a.concat([d.start, d.end]); }, []), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all), sp = hi - lo || 1, bh = ph / data.length;
+    function X(v) { return pad.l + (v - lo) / sp * pw; }
+    ctx.clearRect(0, 0, W, H);
+    data.forEach(function (d, i) { var y = pad.t + i * bh, col = COLORS[i % COLORS.length]; ctx.fillStyle = col; ctx.globalAlpha = 0.75; ctx.fillRect(X(d.start), y + bh * 0.2, Math.max(4, X(d.end) - X(d.start)), bh * 0.55); ctx.globalAlpha = 1; ctx.fillStyle = css('--text-primary'); ctx.font = '10px ' + css('--font-body'); ctx.textAlign = 'right'; ctx.fillText(d.label, pad.l - 8, y + bh / 2 + 3); });
+    setLegend([{ color: css('--accent-cyan'), label: 'start → end span', shape: 'swatch' }]);
+  }
+  function renderEventStudy(data) {
+    var vals = data.map(function (d) { return d.value; }), cv = $('vizCanvas'), ctx = cv.getContext('2d'), dims = fitCanvas(cv, ctx); if (!dims) return;
+    var W = dims.w, H = dims.h, pad = { l: 50, r: 18, t: 18, b: 30 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b, lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), sp = hi - lo || 1; lo -= sp * 0.1; hi += sp * 0.1;
+    function X(i) { return pad.l + i / (vals.length - 1) * pw; } function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H); axes(ctx, W, H, pad); var mid = Math.floor(vals.length / 2); ctx.strokeStyle = css('--accent-gold'); ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(X(mid), pad.t); ctx.lineTo(X(mid), H - pad.b); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = css('--accent-cyan'); ctx.lineWidth = 2; ctx.beginPath(); vals.forEach(function (v, i) { if (i === 0) ctx.moveTo(X(i), Y(v)); else ctx.lineTo(X(i), Y(v)); }); ctx.stroke();
+    setLegend([{ color: css('--accent-cyan'), label: 'event-time path', shape: 'swatch' }, { color: css('--accent-gold'), label: 'event date', shape: 'swatch' }]);
+  }
+
+  /* ── registry ────────────────────────────────────────── */
+  var VIZ = [
+    { id: 'rrg', name: 'Relative Rotation Graph', family: 'Relative rotation', hint: 'date,series,value — include a Benchmark series and at least one asset.', desc: 'RS-Ratio against RS-Momentum with trails over time; benchmark at 100/100.', defaultText: defaultRRG, parse: parseLong, render: renderRRG },
+    { id: 'price', name: 'Price Line Chart', family: 'Time series', hint: 'date,value — two or more rows.', desc: 'A value over time: level, trend, turning points, and gaps.', defaultText: function () { return csv(genPrices(80, 101, 0.0005, 0.012, 100, false), 'date,value'); }, parse: parseDateValue, render: renderLine },
+    { id: 'area', name: 'Area Chart', family: 'Time series', hint: 'date,value — two or more rows.', desc: 'Filled line chart emphasising magnitude or cumulative value.', defaultText: function () { return csv(genPrices(80, 111, 0.0006, 0.011, 100, false), 'date,value'); }, parse: parseDateValue, render: renderArea },
+    { id: 'candlestick', name: 'Candlestick / OHLC Chart', family: 'Time series', hint: 'date,open,high,low,close,volume.', desc: 'Open, high, low, and close per period: range, direction, and reversals.', defaultText: defaultOHLC, parse: parseOHLC, render: renderCandlestick },
+    { id: 'volume', name: 'Volume Bar Chart', family: 'Time series', hint: 'date,value — volume or activity per period.', desc: 'Vertical bars of activity per period.', defaultText: function () { return csv(genPrices(60, 121, 0.0002, 0.02, 1000, false).map(function (r) { return [r[0], Math.round(r[1])]; }), 'date,value'); }, parse: parseDateValue, render: renderVolume },
+    { id: 'drawdown', name: 'Drawdown Chart', family: 'Risk', hint: 'date,value — two or more rows.', desc: 'Percentage decline from the running peak: depth, duration, recovery.', defaultText: function () { return csv(genPrices(140, 303, 0.0002, 0.02, 100, false, -0.10), 'date,value'); }, parse: parseDateValue, render: renderDrawdown },
+    { id: 'volatility', name: 'Rolling Volatility', family: 'Risk', hint: 'date,value prices — rolling standard deviation of log returns.', desc: 'Changing risk level over time and volatility clustering.', defaultText: function () { return csv(genPrices(180, 404, 0.0003, 0.014, 100, false), 'date,value'); }, parse: parseDateValue, render: renderVolatility },
+    { id: 'fan', name: 'Fan Chart', family: 'Time series', hint: 'date,value,lower,upper.', desc: 'Forecast path with an uncertainty band widening over the horizon.', defaultText: defaultFan, parse: parseFan, render: renderFan },
+    { id: 'small-multiples', name: 'Small Multiple Chart', family: 'Time series', hint: 'date,series,value.', desc: 'Grid of small time-series panels for comparison across series.', defaultText: defaultSmallMultiples, parse: parseLong, render: renderSmallMultiples },
+    { id: 'returns', name: 'Return Distribution', family: 'Distribution', hint: 'date,value prices — returns are computed from consecutive values.', desc: 'Histogram of percentage returns: centre, spread, skew, tails.', defaultText: function () { return csv(genPrices(120, 202, 0.0003, 0.015, 100, false), 'date,value'); }, parse: parseDateValue, render: renderHistogram },
+    { id: 'box', name: 'Box Plot', family: 'Distribution', hint: 'group,value.', desc: 'Box-and-whisker summary per group: median, quartiles, range, outliers.', defaultText: defaultGroupValues, parse: parseGroupValue, render: renderBox },
+    { id: 'violin', name: 'Violin Plot', family: 'Distribution', hint: 'group,value.', desc: 'Mirrored density estimate per group with median marks.', defaultText: defaultGroupValues, parse: parseGroupValue, render: renderViolin },
+    { id: 'qq', name: 'QQ Plot', family: 'Distribution', hint: 'date,value prices — returns are compared with a normal reference.', desc: 'Sample quantiles against theoretical normal quantiles.', defaultText: function () { return csv(genPrices(100, 212, 0.0002, 0.018, 100, false), 'date,value'); }, parse: parseDateValue, render: renderQQ },
+    { id: 'ecdf', name: 'ECDF Plot', family: 'Distribution', hint: 'date,value prices — empirical cumulative distribution of returns.', desc: 'Cumulative distribution step function without binning.', defaultText: function () { return csv(genPrices(100, 213, 0.0002, 0.018, 100, false), 'date,value'); }, parse: parseDateValue, render: renderECDF },
+    { id: 'pie', name: 'Pie Chart', family: 'Part-to-whole', hint: 'label,value — positive shares.', desc: 'Slices of a circle proportional to each category.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: function (d) { renderPie(d, false); } },
+    { id: 'donut', name: 'Donut Chart', family: 'Part-to-whole', hint: 'label,value — positive shares.', desc: 'Pie with a central hole and total label.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: function (d) { renderPie(d, true); } },
+    { id: 'treemap', name: 'Treemap', family: 'Hierarchy', hint: 'group,label,value.', desc: 'Nested rectangles sized by value, grouped by category.', defaultText: function () { return DEFAULT_TREE; }, parse: parseHierarchy, render: renderTreemap },
+    { id: 'sunburst', name: 'Sunburst', family: 'Hierarchy', hint: 'group,label,value.', desc: 'Concentric rings of nested categories sized by value.', defaultText: function () { return DEFAULT_TREE; }, parse: parseHierarchy, render: renderSunburst },
+    { id: 'stacked-bar', name: 'Stacked Bar Chart', family: 'Part-to-whole', hint: 'category,series,value.', desc: 'Bars split into category segments over a few groups.', defaultText: function () { return DEFAULT_STACK; }, parse: parseCategorySeries, render: function (d) { renderStackedBar(d, false); } },
+    { id: 'stacked-bar-100', name: '100% Stacked Bar Chart', family: 'Part-to-whole', hint: 'category,series,value.', desc: 'Stacked bars normalised to 100% per category.', defaultText: function () { return DEFAULT_STACK; }, parse: parseCategorySeries, render: function (d) { renderStackedBar(d, true); } },
+    { id: 'stacked-area', name: 'Stacked Area Chart', family: 'Part-to-whole', hint: 'date,series,value.', desc: 'Cumulative areas over time by category.', defaultText: function () { return DEFAULT_STACK_AREA; }, parse: parseLong, render: renderStackedArea },
+    { id: 'waterfall', name: 'Waterfall Chart', family: 'Part-to-whole', hint: 'step,value.', desc: 'Sequential positive and negative contributions leading to a total.', defaultText: function () { return DEFAULT_WATERFALL; }, parse: parseStep, render: renderWaterfall },
+    { id: 'waffle', name: 'Waffle Chart', family: 'Part-to-whole', hint: 'label,value — coarse shares.', desc: 'Grid of equal cells coloured by category share.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: renderWaffle },
+    { id: 'rank-change', name: 'Rank-Change / Bump Chart', family: 'Ranking', hint: 'period,asset,value — ranks are computed from value.', desc: 'Lines connecting each asset’s rank across periods.', defaultText: defaultRank, parse: parseRank, render: renderBump },
+    { id: 'ranked-bar', name: 'Ranked Bar Chart', family: 'Ranking', hint: 'label,value.', desc: 'Horizontal bars sorted by value.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: renderRankedBar },
+    { id: 'lollipop', name: 'Lollipop Chart', family: 'Ranking', hint: 'label,value.', desc: 'Dot at the value with a thin stem to the baseline.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: renderLollipop },
+    { id: 'slope', name: 'Slope Chart', family: 'Ranking', hint: 'label,start,end.', desc: 'Two-period line per asset showing change.', defaultText: function () { return DEFAULT_SLOPE; }, parse: parseLabelStartEnd, render: renderSlope },
+    { id: 'dumbbell', name: 'Dumbbell Chart', family: 'Ranking', hint: 'label,start,end.', desc: 'Two dots per category connected by a segment.', defaultText: function () { return DEFAULT_DUMBBELL; }, parse: parseLabelStartEnd, render: renderDumbbell },
+    { id: 'alluvial', name: 'Alluvial Diagram', family: 'Flow', hint: 'stage,source,target,value.', desc: 'Nodes at stages with ribbons connecting source and target categories.', defaultText: defaultFlow, parse: parseFlow, render: renderFlow },
+    { id: 'sankey', name: 'Sankey Diagram', family: 'Flow', hint: 'stage,source,target,value.', desc: 'Flow diagram whose ribbon width is proportional to quantity.', defaultText: defaultFlow, parse: parseFlow, render: renderFlow },
+    { id: 'chord', name: 'Chord Diagram', family: 'Flow', hint: 'source,target,value.', desc: 'Circular arcs connected by ribbons for pairwise flows.', defaultText: function () { return DEFAULT_CHORD; }, parse: parseNetwork, render: renderChord },
+    { id: 'funnel', name: 'Funnel Chart', family: 'Flow', hint: 'stage,value.', desc: 'Stages narrowing from first to last with conversion drops.', defaultText: function () { return DEFAULT_FUNNEL; }, parse: parseStage, render: renderFunnel },
+    { id: 'network', name: 'Network Graph', family: 'Network', hint: 'source,target,weight.', desc: 'Nodes and weighted edges showing relationships.', defaultText: function () { return DEFAULT_NETWORK; }, parse: parseNetwork, render: renderNetwork },
+    { id: 'parallel', name: 'Parallel Coordinate Plot', family: 'Cross-section', hint: 'asset,f1,f2,f3,f4.', desc: 'One polyline per asset across several factor axes.', defaultText: function () { return DEFAULT_PARALLEL; }, parse: parseParallel, render: renderParallel },
+    { id: 'radar', name: 'Radar / Factor Profile', family: 'Cross-section', hint: 'asset,factor,value.', desc: 'Radial axes per factor with a polygon per asset.', defaultText: function () { return DEFAULT_RADAR; }, parse: parseRadar, render: renderRadar },
+    { id: 'correlation', name: 'Correlation Heatmap', family: 'Cross-section', hint: 'Header row of asset names, then one row per asset with correlations.', desc: 'Matrix of pairwise correlations: co-movement and diversification.', defaultText: function () { return DEFAULT_CORR; }, parse: parseMatrix, render: renderCorrelation },
+    { id: 'risk-return', name: 'Risk–Return Scatter', family: 'Cross-section', hint: 'asset,return,volatility.', desc: 'Return against volatility, one point per asset.', defaultText: function () { return DEFAULT_RISK; }, parse: parseRisk, render: renderRiskReturn },
+    { id: 'yield', name: 'Yield Curve', family: 'Curve', hint: 'maturity,yield.', desc: 'Yield against maturity: level, slope, curvature, inversion.', defaultText: function () { return DEFAULT_YIELD; }, parse: parseYield, render: renderYield },
+    { id: 'vol-smile', name: 'Volatility Smile', family: 'Curve', hint: 'strike,iv.', desc: 'Implied volatility against strike or moneyness.', defaultText: function () { return DEFAULT_VOL; }, parse: parseVolSmile, render: renderVolSmile },
+    { id: 'surface', name: 'Yield Surface Heatmap', family: 'Surface', hint: 'maturity,tenor,value.', desc: 'Matrix of yields by maturity and tenor or date.', defaultText: function () { return DEFAULT_SURFACE; }, parse: parseSurface, render: renderSurface },
+    { id: 'depth', name: 'Order-Book Depth Chart', family: 'Microstructure', hint: 'price,bid_size,ask_size.', desc: 'Cumulative bid and ask size against price.', defaultText: function () { return DEFAULT_DEPTH; }, parse: parseDepth, render: renderDepth },
+    { id: 'volume-profile', name: 'Volume Profile', family: 'Microstructure', hint: 'price,volume.', desc: 'Horizontal volume bars by price level.', defaultText: function () { return DEFAULT_VPROFILE; }, parse: parsePriceVolume, render: renderVolumeProfile },
+    { id: 'seasonality', name: 'Seasonality Heatmap', family: 'Calendar', hint: 'year,month,value.', desc: 'Matrix of returns by year and month.', how: 'Read rows as years and columns as months; colour and cell labels show the return for each month.', watch: 'Each cell has a small sample; apparent seasonality can be spurious.', defaultText: function () { return DEFAULT_SEASON; }, parse: parseYearMonth, render: renderSeasonality },
+    { id: 'heikin-ashi', name: 'Heikin-Ashi Chart', family: 'Technical analysis', hint: 'date,open,high,low,close,volume.', desc: 'Smoothed candlestick chart built from averaged open, high, low and close values.', how: 'Read the smoothed bodies and wicks for trend continuation or exhaustion rather than exact price levels.', watch: 'Heikin-Ashi prices are synthetic averages and do not match actual traded prices.', defaultText: defaultOHLC, parse: parseOHLC, render: renderCandlestick },
+    { id: 'renko', name: 'Renko Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Brick chart that prints a new brick only after price moves by a fixed amount.', how: 'Read rising cyan bricks and falling red bricks; ignore time and focus on trend direction and reversals.', watch: 'Time is removed and the brick size choice changes every signal.', defaultText: function () { return csv(genPrices(100, 501, 0.0004, 0.018, 100, false), 'date,value'); }, parse: parseDateValue, render: renderRenko },
+    { id: 'point-figure', name: 'Point and Figure Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Columns of X and O marks that record only price movement beyond a box threshold.', how: 'X columns mark rising prices, O columns mark falling prices; read column reversals and horizontal support/resistance.', watch: 'Box size and reversal count are arbitrary; time and volume are absent.', defaultText: function () { return csv(genPrices(120, 502, 0.0003, 0.02, 100, false), 'date,value'); }, parse: parseDateValue, render: renderPointFigure },
+    { id: 'kagi', name: 'Kagi Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Line chart whose thickness changes when price breaks a prior swing level.', how: 'Thick yang segments mark rising strength; thin yin segments mark falling strength; read line changes as reversals.', watch: 'The reversal threshold changes the chart structure.', defaultText: function () { return csv(genPrices(100, 503, 0.0004, 0.016, 100, false), 'date,value'); }, parse: parseDateValue, render: renderKagi },
+    { id: 'zigzag', name: 'Swing / Zigzag Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Price path with swing pivots connected when price reverses by a chosen threshold.', how: 'Read alternating peaks and troughs to see the swing structure without short-term noise.', watch: 'The last leg is provisional and the reversal threshold defines which swings exist.', defaultText: function () { return csv(genPrices(120, 504, 0.0003, 0.02, 100, false), 'date,value'); }, parse: parseDateValue, render: renderZigzag },
+    { id: 'market-profile', name: 'Market Profile Chart', family: 'Technical analysis', hint: 'price,volume.', desc: 'Horizontal volume distribution across price levels.', how: 'Read the longest bars as high-activity price levels and the distribution shape as value area.', watch: 'Depends on the price grid and sample window.', defaultText: function () { return DEFAULT_VPROFILE; }, parse: parsePriceVolume, render: renderVolumeProfile },
+    { id: 'annotated-price', name: 'Annotated Price Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Price line with support/resistance levels and a trendline overlay.', how: 'Read the price path against the dashed levels and trendline to locate breaks and reactions.', watch: 'Levels and trendlines are drawn from the sample and are not predictive by themselves.', defaultText: function () { return csv(genPrices(80, 505, 0.0005, 0.014, 100, false), 'date,value'); }, parse: parseDateValue, render: renderAnnotated },
+    { id: 'ma-ribbon', name: 'Moving Average Ribbon', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Price with several moving averages of different lengths.', how: 'Read the ordering and fanning of the averages: stacked rising averages indicate an uptrend, compression a transition.', watch: 'All averages lag; the windows are fixed in this view.', defaultText: function () { return csv(genPrices(120, 506, 0.0004, 0.014, 100, false), 'date,value'); }, parse: parseDateValue, render: renderMARibbon },
+    { id: 'bollinger', name: 'Bollinger Band Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Price with a 20-period moving average and ±2 standard-deviation bands.', how: 'Read band width as volatility and touches of the bands as stretched price relative to its recent mean.', watch: 'Bands are not signals by themselves; volatility changes widen them mechanically.', defaultText: function () { return csv(genPrices(100, 507, 0.0004, 0.016, 100, false), 'date,value'); }, parse: parseDateValue, render: renderBollinger },
+    { id: 'macd', name: 'MACD Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'MACD line, signal line and histogram derived from two exponential moving averages.', how: 'Read line crosses, the zero line, and histogram expansion or contraction for momentum shifts.', watch: 'MACD is lagging and whipsaws in range-bound markets.', defaultText: function () { return csv(genPrices(140, 508, 0.0003, 0.016, 100, false), 'date,value'); }, parse: parseDateValue, render: renderMACD },
+    { id: 'rsi', name: 'RSI Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Relative Strength Index line with 30 and 70 reference bands.', how: 'Read moves above 70 as stretched strength, below 30 as stretched weakness, and divergences against price.', watch: 'RSI can stay overbought or oversold for long stretches in a strong trend.', defaultText: function () { return csv(genPrices(100, 509, 0.0003, 0.016, 100, false), 'date,value'); }, parse: parseDateValue, render: renderRSI },
+    { id: 'stochastic', name: 'Stochastic Oscillator Chart', family: 'Technical analysis', hint: 'date,value — price series.', desc: 'Fast %K and smoothed %D oscillator lines in a 0–100 range.', how: 'Read crosses near the 20 and 80 levels as momentum shifts within the recent range.', watch: 'In strong trends the oscillator can remain pinned at an extreme.', defaultText: function () { return csv(genPrices(100, 510, 0.0003, 0.016, 100, false), 'date,value'); }, parse: parseDateValue, render: renderStochastic },
+    { id: 'advance-decline', name: 'Advance–Decline Line', family: 'Market breadth', hint: 'date,value — cumulative breadth line.', desc: 'Cumulative line of advancing minus declining issues.', how: 'Read the slope and divergences against the index: a falling line while prices rise warns of narrow leadership.', watch: 'Depends on the universe and weighting of issues.', defaultText: function () { return csv(genPrices(80, 511, 0.0004, 0.01, 1000, false), 'date,value'); }, parse: parseDateValue, render: renderLine },
+    { id: 'relative-strength', name: 'Relative Strength Ratio Line', family: 'Relative rotation', hint: 'date,value — relative strength ratio.', desc: 'Ratio of an asset to a benchmark over time.', how: 'Read a rising line as outperformance and a falling line as underperformance; compare slope and breaks.', watch: 'A ratio can rise while both asset and benchmark fall.', defaultText: function () { return csv(genPrices(80, 512, 0.0003, 0.008, 1, false), 'date,value'); }, parse: parseDateValue, render: renderLine },
+    { id: 'open-interest', name: 'Open Interest Chart', family: 'Derivatives', hint: 'date,value — open interest series.', desc: 'Open interest over time, showing outstanding contracts.', how: 'Read rising open interest with price as participation and falling open interest as position closing.', watch: 'Open interest alone does not say whether positions are long or short.', defaultText: function () { return csv(genPrices(80, 513, 0.0005, 0.02, 50000, false), 'date,value'); }, parse: parseDateValue, render: renderLine },
+    { id: 'vix-term', name: 'Volatility Term Structure', family: 'Curve', hint: 'maturity,yield — use term as maturity and volatility as yield.', desc: 'Implied volatility across maturities.', how: 'Read upward-sloping curves as calm term structure and inversion as near-term stress.', watch: 'Term structure depends on the underlying and quote conventions.', defaultText: function () { return 'maturity,yield\n0.08,16.5\n0.25,17.2\n0.5,18.0\n1,18.8\n2,19.2'; }, parse: parseYield, render: renderYield },
+    { id: 'credit-spread', name: 'Credit Spread Curve', family: 'Curve', hint: 'maturity,yield — use maturity in years and spread in percent.', desc: 'Credit spread against maturity.', how: 'Read the slope and level of spreads: steepening often signals growth or stress expectations, inversion quality concerns.', watch: 'Spread depends on rating, sector, and liquidity.', defaultText: function () { return 'maturity,yield\n1,0.65\n2,0.85\n3,1.05\n5,1.35\n7,1.55\n10,1.75'; }, parse: parseYield, render: renderYield },
+    { id: 'option-surface', name: 'Option Surface Heatmap', family: 'Surface', hint: 'maturity,tenor,value — map maturity to expiry and tenor to strike.', desc: 'Implied volatility by expiry and strike as a heatmap.', how: 'Read the smile and term structure together: cells at the same expiry show the smile, columns show term structure.', watch: 'Colour scale and sparse quotes can exaggerate shape.', defaultText: function () { return DEFAULT_SURFACE; }, parse: parseSurface, render: renderSurface },
+    { id: 'oi-strike', name: 'Open Interest by Strike', family: 'Derivatives', hint: 'price,volume — map strike to price and open interest to volume.', desc: 'Open interest profile across strike prices.', how: 'Read the largest bars as strikes with the most outstanding contracts and potential pinning levels.', watch: 'Open interest changes with expiry and roll; it is not a directional signal.', defaultText: function () { return DEFAULT_VPROFILE; }, parse: parsePriceVolume, render: renderVolumeProfile },
+    { id: 'max-pain', name: 'Max Pain Chart', family: 'Derivatives', hint: 'label,value — strike and total option value at expiry.', desc: 'Total option payout by strike, with the minimum marking the max-pain level.', how: 'Read the lowest point as the strike where option holders lose the most at expiry.', watch: 'Max pain is a heuristic; positioning and pinning are not guaranteed.', defaultText: function () { return DEFAULT_PIE; }, parse: parseCategory, render: renderLollipop },
+    { id: 'efficient-frontier', name: 'Efficient Frontier', family: 'Portfolio', hint: 'asset,return,volatility.', desc: 'Risk–return scatter with the upper envelope of non-dominated portfolios.', how: 'Read assets on the upper-left frontier as offering more return for less volatility; points below are dominated in this sample.', watch: 'The frontier is historical and sensitive to the sample and estimator.', defaultText: function () { return DEFAULT_RISK; }, parse: parseRisk, render: renderFrontier },
+    { id: 'bubble', name: 'Bubble Chart', family: 'Cross-section', hint: 'label,x,y,size.', desc: 'Three-variable scatter with bubble area encoding size.', how: 'Read position on the two axes and circle area as the third variable; compare clusters and outliers.', watch: 'Area perception is approximate; overlapping bubbles hide points.', defaultText: function () { return DEFAULT_BUBBLE; }, parse: parseBubble, render: renderBubble },
+    { id: 'marimekko', name: 'Marimekko Chart', family: 'Part-to-whole', hint: 'category,series,value.', desc: 'Mosaic of stacked bars whose width is proportional to category total.', how: 'Read width as category size, height as internal share, and area as the combined contribution.', watch: 'Layout order and scale choices shape the visual story.', defaultText: function () { return DEFAULT_STACK; }, parse: parseCategorySeries, render: renderMarimekko },
+    { id: 'ridge', name: 'Ridge Plot', family: 'Distribution', hint: 'group,value.', desc: 'Overlapping density curves per group, offset vertically.', how: 'Read peak positions and overlaps across groups to compare distributions.', watch: 'Overlap and bandwidth choice can hide or create apparent modes.', defaultText: defaultGroupValues, parse: parseGroupValue, render: renderRidge },
+    { id: 'high-low', name: 'High–Low Range Chart', family: 'Time series', hint: 'date,high,low.', desc: 'Band showing the high–low range over time.', how: 'Read band width as range and the edges as period highs and lows.', watch: 'The band hides open/close order and volume.', defaultText: defaultHighLow, parse: parseHighLow, render: renderHighLow },
+    { id: 'step', name: 'Step Chart', family: 'Time series', hint: 'date,value — two or more rows.', desc: 'Line that holds each value until the next change.', how: 'Read flat plateaus and vertical jumps for discrete changes such as rates, limits, or policy steps.', watch: 'Step timing depends on the observation schedule.', defaultText: function () { return csv(genPrices(60, 514, 0.0004, 0.01, 100, false), 'date,value'); }, parse: parseDateValue, render: renderStep },
+    { id: 'calendar-heatmap', name: 'Calendar Heatmap', family: 'Calendar', hint: 'date,value — daily observations over multiple years.', desc: 'Month-by-year grid of aggregated values.', how: 'Read rows as years and columns as months; colour shows the average return or change.', watch: 'Aggregation hides daily path and each cell has few observations.', defaultText: function () { return csv(genPrices(420, 515, 0.0002, 0.012, 100, false), 'date,value'); }, parse: parseDateValue, render: renderCalendar },
+    { id: 'gantt', name: 'Gantt / Holding-Period Timeline', family: 'Calendar', hint: 'label,start,end — numeric time positions.', desc: 'Horizontal bars showing when each task or holding is active.', how: 'Read left-to-right spans for overlap, duration, and sequencing.', watch: 'Time units must be consistent; bars hide magnitude unless encoded elsewhere.', defaultText: function () { return DEFAULT_GANTT; }, parse: parseLabelStartEnd, render: renderGantt },
+    { id: 'event-study', name: 'Event Study Chart', family: 'Time series', hint: 'date,value — path around an event; the midpoint is the event.', desc: 'Path of a value before and after a focal event.', how: 'Read pre-event baseline, immediate jump, and post-event drift relative to the event line.', watch: 'Event definition and confounding events can dominate the path.', defaultText: function () { return csv(genPrices(60, 516, 0.0003, 0.012, 100, false), 'date,value'); }, parse: parseDateValue, render: renderEventStudy },
+    { id: 'mst', name: 'Minimum Spanning Tree', family: 'Network', hint: 'source,target,weight — correlation or distance edges.', desc: 'Network keeping the strongest connecting edges among nodes.', how: 'Read clusters and central nodes; thicker edges mean stronger weight.', watch: 'Edge thresholds and layout change the apparent structure.', defaultText: function () { return DEFAULT_NETWORK; }, parse: parseNetwork, render: renderNetwork },
+    { id: 'long-short-ratio', name: 'Long–Short Ratio Chart', family: 'Positioning', hint: 'date,series,value — series named Long and Short.', desc: 'Long and short positioning over time.', how: 'Read the gap between long and short lines as net positioning and turning points as sentiment shifts.', watch: 'Positioning data can lag the market and depends on the reporting panel.', defaultText: function () { return DEFAULT_LONG_SHORT; }, parse: parseLong, render: function (d) { multiLine(d, ['Long', 'Short'], [css('--accent-cyan'), css('--danger')], false); } },
+    { id: 'funding-rate', name: 'Funding Rate Chart', family: 'Crypto', hint: 'date,value — funding rate series.', desc: 'Perpetual funding rate over time.', how: 'Read positive values as longs paying shorts and negative values as shorts paying longs; extremes show crowded positioning.', watch: 'Funding is venue-specific and can stay extreme for long periods.', defaultText: function () { return csv(genPrices(80, 517, 0.0002, 0.01, 0.02, false), 'date,value'); }, parse: parseDateValue, render: renderLine },
+    { id: 'basis-carry', name: 'Basis / Carry Chart', family: 'Crypto', hint: 'date,value — basis or carry series.', desc: 'Futures basis or carry over time.', how: 'Read positive basis as futures above spot and negative as backwardation; changes show carry shifts.', watch: 'Basis depends on contract expiry, venue, and funding conventions.', defaultText: function () { return csv(genPrices(80, 518, 0.0002, 0.012, 0.05, false), 'date,value'); }, parse: parseDateValue, render: renderLine }
+  ];
+
+  var DETAILS = {
+    rrg: ['Each asset is placed by RS-Ratio horizontally and RS-Momentum vertically; trails show recent movement and the benchmark sits at 100/100. Leading is top-right, Weakening bottom-right, Lagging bottom-left, Improving top-left.', 'Rotation is relative, not absolute, and depends on lookback, smoothing, normalisation and benchmark; quadrant crossings are not forecasts.'],
+    price: ['Read level, direction and turning points along time; compare the slope and gaps rather than single points.', 'Scale and sampling hide volatility; the line implies continuity between observations.'],
+    area: ['Read the filled area as cumulative magnitude or weight over time.', 'Filling the area can overstate magnitude and makes exact comparison harder than a line.'],
+    candlestick: ['Each candle shows open, high, low and close; body colour gives direction and wicks give the period range.', 'Many periods become dense and body/wick conventions vary.'],
+    volume: ['Compare bar heights across periods to see activity bursts and confirm or contradict price moves.', 'Volume alone says nothing about direction and the scale dominates.'],
+    drawdown: ['Read depth below zero and the time to recover to zero; the running peak is the reference.', 'Depends on the sample window and does not give a probability or forecast.'],
+    volatility: ['Read the rolling standard deviation line as changing risk; spikes mark turbulent stretches.', 'The window dominates the picture and the estimate is backward-looking.'],
+    fan: ['The central line is the path; the shaded band widens with horizon to show forecast uncertainty.', 'The band is only as good as the model and its assumptions.'],
+    'small-multiples': ['Compare the same visual pattern across panels; read each panel on its own scale or a shared one.', 'Small panels reduce detail and a shared scale can hide differences.'],
+    returns: ['Read the centre, spread and tails of the histogram; compare the shape with a normal reference.', 'Bin width and sample length shape the picture and time order is lost.'],
+    box: ['Compare medians, boxes, whiskers and outlier points across groups.', 'Hides multimodality and sample size; the whisker rule matters.'],
+    violin: ['Read the width of each shape as density and the centre mark as the median; compare shape and spread across groups.', 'Bandwidth choice shapes the violin and small samples mislead.'],
+    qq: ['Points near the diagonal match the normal reference; curvature or tails show skew and heavy tails.', 'Interpretation depends on the reference distribution and sample size.'],
+    ecdf: ['Read the height at a value as the share of observations at or below it; compare percentiles directly.', 'Less intuitive than a histogram and dense with large samples.'],
+    pie: ['Read slice angle as share of the total; compare a few slices, not tiny differences.', 'Angle perception is poor with many slices; use a ranked bar or treemap for exact comparison.'],
+    donut: ['Read slice angle as share and the centre as the total or summary label.', 'Same angle limits as a pie; the hole adds no second encoding.'],
+    treemap: ['Read rectangle area as value; groups sit in adjacent columns and labels inside rectangles identify members.', 'Area comparison is approximate and layout order affects perception.'],
+    sunburst: ['Read the inner ring as groups and the outer ring as members; angle is share of total.', 'Outer rings get thin and many categories become unreadable.'],
+    'stacked-bar': ['Compare segment heights within a bar and total bar height across categories.', 'Middle segments are hard to compare and a zero baseline is essential.'],
+    'stacked-bar-100': ['Compare the share of each segment across categories; each bar totals 100%.', 'Middle segments remain hard to compare and small shares are hard to read.'],
+    'stacked-area': ['Read the total height over time and the thickness of each layer as its contribution.', 'Layers obscure each other; totals are easier to read than individual series.'],
+    waterfall: ['Follow the running total from left to right; cyan bars are totals, gold increases and red decreases.', 'The order of steps changes the visual story and interactions are not shown.'],
+    waffle: ['Each cell is one equal unit; count or compare coloured cells for coarse shares.', 'Only works for coarse shares and exact differences are hard.'],
+    'rank-change': ['Each line is an asset; vertical position is rank, so crossings show rank changes over periods.', 'Ranks discard magnitude and ties or crossings are hard to read.'],
+    'ranked-bar': ['Read bar length as value and order from largest to smallest.', 'Long labels and many categories need space; zero baseline matters.'],
+    lollipop: ['Read dot position as value and the stem as its distance from zero.', 'Dot position is less precise than a bar edge for small differences.'],
+    slope: ['Read the left and right dots as two periods and the line as direction and size of change.', 'Only two periods; crossing lines can clutter.'],
+    dumbbell: ['Read the two dots as start and end; the connecting segment is the gap.', 'The segment has no intrinsic scale and labels can overlap.'],
+    alluvial: ['Read vertical nodes as categories at each stage and ribbon thickness as flow size; follow ribbons left to right.', 'Node ordering changes the story and crossing ribbons become unreadable.'],
+    sankey: ['Read ribbon width as quantity and node height as total flow through that stage.', 'Flow conservation and ordering are assumptions; dense graphs clutter.'],
+    chord: ['Read arcs as category totals and connecting ribbons as pairwise flows; ribbon thickness is flow size.', 'Arc order and overlap make large matrices hard to read.'],
+    funnel: ['Read stage widths as the remaining quantity; the narrowing shows attrition or conversion.', 'Implies a fixed linear process and stage order.'],
+    network: ['Read nodes as entities and edges as relationships; thicker edges mean stronger weight and clusters show structure.', 'Layout is arbitrary and dense graphs become hairballs.'],
+    parallel: ['Each polyline is one asset across factor axes; read crossings and axis positions for trade-offs.', 'Axis order changes the pattern and many lines overplot.'],
+    radar: ['Each axis is a factor and each polygon is an asset; compare shape and reach across factors.', 'Area and angle are hard to compare and axis scaling is arbitrary.'],
+    correlation: ['Cells show pairwise correlation; colour and printed value give sign and strength; the diagonal is self-correlation.', 'Correlation is linear and sample-dependent; colour scales can exaggerate differences.'],
+    'risk-return': ['Read volatility on the horizontal axis and return on the vertical; points higher and further left are more efficient in this sample.', 'Historical sample only; no causal claim or forward guarantee.'],
+    yield: ['Read yield against maturity; slope, curvature and inversion describe the term structure.', 'A snapshot, not a forecast; interpolation is a modelling choice.'],
+    'vol-smile': ['Read implied volatility across strikes; the curve shape shows skew and smile.', 'Depends on expiry, underlying and pricing model.'],
+    surface: ['Read rows and columns as maturity and tenor; colour and cell value show the level.', 'Colour scale and missing cells shape the picture.'],
+    depth: ['Read cumulative bid and ask size against price; the gap between curves shows imbalance and liquidity.', 'Snapshot only; hidden orders and cancellations are absent.'],
+    'volume-profile': ['Read horizontal bar length as volume traded at that price level.', 'Depends on the price grid and sample window.'],
+    seasonality: ['Read rows as years and columns as months; colour and cell labels show each month return.', 'Each cell has a small sample; apparent seasonality can be spurious.']
+  };
+  VIZ.forEach(function (v) { if (!v.how && DETAILS[v.id]) { v.how = DETAILS[v.id][0]; v.watch = DETAILS[v.id][1]; } });
+
+  var current = null, currentData = null, currentText = '', lastFocus = null, currentFiltered = [];
+
+  function scrollSidebarToActive() {
+    var list = $('vizList'), active = list.querySelector('.viz-btn.on'); if (!active) return;
+    var ar = active.getBoundingClientRect(), lr = list.getBoundingClientRect();
+    if (ar.top < lr.top) list.scrollTop -= (lr.top - ar.top) + 8;
+    else if (ar.bottom > lr.bottom) list.scrollTop += (ar.bottom - lr.bottom) + 8;
+  }
+
+  /* ── sidebar ─────────────────────────────────────────── */
+  function drawCurrent() {
+    try { current.render(currentData); $('chartMsg').hidden = true; $('chartMsg').textContent = ''; }
+    catch (e) { $('chartMsg').hidden = false; $('chartMsg').textContent = e.message; }
+  }
+  function buildList(filter) {
+    var q = String(filter || '').trim().toLowerCase(), list = $('vizList');
+    var matched = VIZ.filter(function (v) { return !q || (v.name + ' ' + v.family + ' ' + v.desc + ' ' + v.hint).toLowerCase().indexOf(q) >= 0; })
+      .sort(function (a, b) { return a.name.localeCompare(b.name); });
+    list.innerHTML = '';
+    $('clearSearch').hidden = !filter;
+    currentFiltered = matched.map(function (v) { return v.id; });
+    $('randomGraph').disabled = !matched.length;
+    if (!matched.length) {
+      list.innerHTML = '<div class="viz-empty">No graphs match “' + String(filter).replace(/</g, '&lt;') + '”. Try a family name or a data shape.</div>';
+      $('searchCount').textContent = '0 of ' + VIZ.length + ' graphs';
+      return;
+    }
+    matched.forEach(function (v) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'viz-btn' + (current && v.id === current.id ? ' on' : ''); b.dataset.id = v.id; b.setAttribute('role', 'option');
+      b.setAttribute('aria-selected', current && v.id === current.id ? 'true' : 'false');
+      b.innerHTML = '<span class="vn">' + v.name + '</span>';
+      b.addEventListener('click', function () { selectViz(v.id); });
+      list.appendChild(b);
+    });
+    $('searchCount').textContent = matched.length + ' of ' + VIZ.length + ' graphs';
+    scrollSidebarToActive();
+  }
+  function selectViz(id) {
+    var v = VIZ.filter(function (x) { return x.id === id; })[0]; if (!v) return;
+    current = v; currentData = null; currentText = v.defaultText();
+    $('vizTitle').textContent = v.name; $('vizFamily').textContent = v.family;
+    $('vizDesc').innerHTML = '<p>' + v.desc + '</p>' +
+      (v.how ? '<p class="entry-line"><span>How to read</span>' + v.how + '</p>' : '') +
+      (v.watch ? '<p class="entry-line"><span>Watch for</span>' + v.watch + '</p>' : '');
+    $('vizSource').textContent = v.hint;
+    $('vizCanvas').setAttribute('aria-label', v.name + ' visualization');
+    document.querySelectorAll('.viz-btn').forEach(function (b) { b.classList.toggle('on', b.dataset.id === id); b.setAttribute('aria-selected', b.dataset.id === id ? 'true' : 'false'); });
+    try { currentData = v.parse(currentText); drawCurrent(); }
+    catch (e) { $('chartMsg').hidden = false; $('chartMsg').textContent = e.message; }
+    if (history.replaceState) history.replaceState(null, '', '#' + v.id);
+    scrollSidebarToActive();
+  }
+  function setMsg(text, err) { var m = $('dataMsg'); m.textContent = text; m.classList.toggle('err', !!err); }
+
+  /* ── data modal ──────────────────────────────────────── */
+  function openDataModal() {
+    if (!current) return;
+    lastFocus = document.activeElement;
+    $('dataModalTitle').textContent = 'Data — ' + current.name;
+    $('dataHint').textContent = current.hint + ' · CSV or tab-separated; the first row may be a header.';
+    $('dataInput').value = currentText; $('dataInput').classList.remove('err'); $('dataInput').scrollTop = 0;
+    setMsg('');
+    $('dataModal').hidden = false; document.body.classList.add('no-scroll');
+    ['#layout', '.site-nav', '.site-footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) el.inert = true; });
+    setTimeout(function () { $('dataInput').focus(); }, 30);
+  }
+  function closeDataModal() {
+    if ($('dataModal').hidden) return;
+    $('dataModal').hidden = true; document.body.classList.remove('no-scroll');
+    ['#layout', '.site-nav', '.site-footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) el.inert = false; });
+    if (lastFocus && lastFocus.focus) try { lastFocus.focus(); } catch (e) {}
+  }
+  function applyModalData() {
+    try { var text = $('dataInput').value, parsed = current.parse(text); currentText = text; currentData = parsed; drawCurrent(); $('dataInput').classList.remove('err'); setMsg(''); closeDataModal(); }
+    catch (e) { $('dataInput').classList.add('err'); setMsg(e.message, true); }
+  }
+  $('openDataBtn').addEventListener('click', openDataModal);
+  $('closeDataModal').addEventListener('click', closeDataModal);
+  $('cancelData').addEventListener('click', closeDataModal);
+  $('dataModal').addEventListener('click', function (e) { if (e.target === $('dataModal')) closeDataModal(); });
+  $('applyData').addEventListener('click', applyModalData);
+  $('resetData').addEventListener('click', function () {
+    try { currentText = current.defaultText(); $('dataInput').value = currentText; currentData = current.parse(currentText); drawCurrent(); $('dataInput').classList.remove('err'); setMsg('Default data applied.'); }
+    catch (e) { $('dataInput').classList.add('err'); setMsg(e.message, true); }
+  });
+  $('dataInput').addEventListener('input', function () { this.classList.remove('err'); });
+  $('dataModal').addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var items = Array.prototype.filter.call($('dataModal').querySelectorAll('button, textarea, [href]'), function (el) { return el.offsetParent !== null; });
+    if (!items.length) return; var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('dataModal').hidden) closeDataModal(); });
+
+  /* ── wiring ──────────────────────────────────────────── */
+  $('graphSearch').addEventListener('input', function () { buildList(this.value); });
+  $('graphSearch').addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { this.value = ''; buildList(''); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); var first = $('vizList').querySelector('.viz-btn'); if (first) first.focus(); }
+  });
+  $('clearSearch').addEventListener('click', function () { $('graphSearch').value = ''; buildList(''); $('graphSearch').focus(); });
+  $('randomGraph').addEventListener('click', function () {
+    if (!currentFiltered.length) return;
+    var pool = currentFiltered.filter(function (id) { return !current || id !== current.id; });
+    if (!pool.length) pool = currentFiltered;
+    selectViz(pool[Math.floor(Math.random() * pool.length)]);
+  });
+  $('vizList').addEventListener('keydown', function (e) {
+    if (['ArrowDown', 'ArrowUp', 'Home', 'End'].indexOf(e.key) < 0) return;
+    var btns = Array.prototype.slice.call($('vizList').querySelectorAll('.viz-btn')); if (!btns.length) return;
+    var idx = btns.indexOf(document.activeElement), next = idx;
+    if (e.key === 'ArrowDown') next = Math.min(btns.length - 1, idx + 1);
+    else if (e.key === 'ArrowUp') next = Math.max(0, idx - 1);
+    else if (e.key === 'Home') next = 0;
+    else next = btns.length - 1;
+    e.preventDefault(); btns[next].focus();
+  });
+  window.addEventListener('resize', function () { if (currentData) drawCurrent(); });
+  window.addEventListener('epistecnica-theme', function () { applyPalette(); if (currentData) drawCurrent(); });
+  (function () {
+    var toggle = $('themeToggle'), label = $('themeLabel');
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; applyPalette(); }
+    toggle.addEventListener('click', function () { var root = document.documentElement; root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {} apply(); window.dispatchEvent(new CustomEvent('epistecnica-theme')); });
+    apply();
+  })();
+  applyPalette();
+  var initial = (location.hash || '').replace('#', '');
+  var first = VIZ.filter(function (v) { return v.id === initial; })[0] || VIZ[0];
+  current = first; buildList('');
+  selectViz(first.id);
+})();
+</script>
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+</body>
+</html>

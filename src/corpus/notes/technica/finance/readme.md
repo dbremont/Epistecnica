@@ -14,6 +14,7 @@ tags: [note, finance, technique, catalog]
 - [Phenomenology](/view.html?p=notes/technica/finance/phenomenology/readme.md) — the phenomena the models are about: the market, its equity and fixed-income instances and the price, with the documented regularities a model must reproduce.
 - [Modelling](/view.html?p=notes/technica/finance/modelling.md) — quantitative finance: price and market models, the technique catalogue and fixed-income modelling.
 - [Technique](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves: technical analysis, quantitative trading, momentum, discounting and factor models.
+- [Visual Projection Catalog](/view.html?p=notes/technica/finance/visual-projection/readme.md) — financial data visualization graph forms, from Relative Rotation Graphs to yield curves and correlation heatmaps.
 - [Derivative](/view.html?p=notes/technica/finance/derivative/readme.md) — options, futures, forwards and swaps: pricing, hedging, structuring and clearing.
 - [Digital Finance](/view.html?p=notes/technica/finance/digital/readme.md) — blockchain, cryptocurrencies, payments and tokenised assets.
 - [Investment](/view.html?p=notes/technica/finance/investment/readme.md) — discounting, averaging and allocation.

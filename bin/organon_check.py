@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the Organon observation-domain catalogue.
+"""Validate the Observation Domain Map catalogue.
 
 Checks src/corpus/notes/epistemica/observation/organon.json against the rules
 stated in organon.md: one kind per entry, the type decides the allowed extra

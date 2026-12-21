@@ -16814,6 +16814,11 @@
     "summary": "Retarget the optogenetics link to the shelf's technique/ directory.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -16861,6 +16866,11 @@
     "summary": "Demote to order 1 under the new shelf readme and retarget the optogenetics links to technique/.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -16900,6 +16910,11 @@
     "kind": "move",
     "summary": "Move under the shelf's technique/ directory: the concrete technique sits beside the method-family scope it belongs to.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -17697,7 +17712,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/computational/exponential-smoothing-ets.md",
+  "file_path": "epistemica/inference/smoothing/exponential-smoothing-ets.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -17716,6 +17731,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/computational/exponential-smoothing-ets.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Move ETS from computational into the inference smoothing family, distinguish it from the smoothing estimators, and link the smoothing window and forecast scope."
    }
   ]
  },
@@ -20329,6 +20349,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/filter/filter.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the moving-average and Savitzky–Golay catalog rows to the inference smoothing family and link it from the filter catalog."
    }
   ]
  },
@@ -21157,6 +21182,11 @@
     "summary": "Linked Prediction-Powered Inference from the Computational Learning System section and added Angelopoulos et al. (2023).",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Add a Smoothing section linking the Smoothing Technique Space."
    }
   ]
  },
@@ -22407,6 +22437,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/process/markov-model.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the State Estimation link to the inference state-estimation note after the singular duplicate was merged and removed."
    }
   ]
  },
@@ -22996,6 +23031,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/state-estimation.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Merge the singular/state-estimation.md technique table, references and See also links into this inference master; retarget the smoothing-family links."
    }
   ]
  },
@@ -24027,6 +24067,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -24087,6 +24132,11 @@
     "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list.",
     "commit": "21f0076c160d07ee3564595974d935e373428358",
     "before": "414c51f3878150a42bb25628edfaf27bc2b1c188"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -24572,13 +24622,18 @@
   ]
  },
  {
-  "file_path": "epistemica/signal/savitzkygolay-sg-filter.md",
+  "file_path": "epistemica/inference/smoothing/savitzky-golay.md",
   "logs": [
    {
     "date": "2026-11-17",
     "kind": "move",
     "summary": "Move from epistemica/observational/filter/savitzkygolay-sg-filter.md: local polynomial smoothing that keeps the shape of peaks.",
     "commit": "e03a1a05a50addd84e409596654e448965ad4053"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move Savitzky–Golay out of signal into the inference smoothing family, rename the file to savitzky-golay.md, and add the definition and cross-links."
    }
   ]
  },
@@ -24611,6 +24666,11 @@
     "summary": "Added the LTI-convolution explanation and a section on why the Fourier basis turns convolution into pointwise multiplication.",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the Savitzky–Golay link to the inference smoothing family and link the smoothing estimators."
    }
   ]
  },
@@ -26990,7 +27050,7 @@
   ]
  },
  {
-  "file_path": "epistemica/singular/smoothing.md",
+  "file_path": "epistemica/inference/smoothing/readme.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -27023,6 +27083,26 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move Smoothing out of the singular scope onto the observation shelf, alongside the transformation and representation practice it belongs to; update the inbound link from Moving Average."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move Smoothing into the inference smoothing family as its shelf master, fill the Smoothing Technique Space with the complete linked technique overview, link the smoothing playground and related shelves."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Split the Spline / penalized family into Spline and Penalized notes; retarget method rows and add penalized-smoother.md."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Add Smoother Families and QA sections; retarget the technique table to the concrete edge-preserving, Kalman/Bayesian and penalized smoother notes."
    }
   ]
  },
@@ -27145,6 +27225,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Merge into epistemica/inference/state-estimation.md and remove the duplicate note; its filter-variant table, references and links now live there."
    }
   ]
  },
@@ -33107,6 +33192,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -43806,6 +43896,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -45525,6 +45620,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -48166,6 +48266,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -53710,6 +53815,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -56581,6 +56691,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -64816,6 +64931,11 @@
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed.",
     "commit": "17006429196e46b2916ac73cfe2e88a3e808f862",
     "before": "6555688ad2b41f8b9291a10bd884391eed04a2f3"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -64910,6 +65030,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -64949,6 +65074,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -138091,6 +138221,11 @@
     "date": "2026-11-18",
     "kind": "edit",
     "summary": "Link now points at the Organon atlas page (organon.html); the organon.md companion note was removed."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -149581,6 +149716,11 @@
     "kind": "refactor",
     "summary": "Move from epistemica/adaptative/control-system.md to technica/cybernetic/control-system.md.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -154756,6 +154896,11 @@
     "kind": "refactor",
     "summary": "Move into the Biotecnica shelf: the biotechnology domain, its methods, instruments and applications belong with the shelf.",
     "commit": "dc4bfa4b2ec9d780e1830510b276d6c474e8e903"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -157183,6 +157328,11 @@
     "kind": "docs",
     "summary": "Retarget the Electronic Circuit link to the moved shelf path.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -157215,6 +157365,11 @@
     "kind": "move",
     "summary": "Move from technica/general/fisicatecnica/electromagnetic/telescope.md: consolidate the electronic shelf under Electrotenica and import the Electronic System export: retag the note and strip the Notion artifacts.",
     "commit": "769ae9f6531aaa44493904c9e8483a8f6fb32b56"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Rename the observation catalogue link label to Observation Domain Map."
    }
   ]
  },
@@ -161113,16 +161268,11 @@
   "file_path": "technica/production/industry/finance/asset/readme.md",
   "logs": [
    {
-    "date": "2026-11-18",
+    "date": "2026-12-10",
     "kind": "edit",
-    "summary": "The debt-instruments row now links the new Convertible Bond note."
-   },
-   {
-    "date": "2026-11-20",
-    "kind": "edit",
-    "summary": "Link the asset index to the filled notes and add the collective investment vehicles row.",
-    "commit": "2dca77723f1039a5e998b4aa3272b26e1e8de813",
-    "before": "81e68883176004e37288d778e48df250c972c4c9"
+    "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row.",
+    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
+    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
    }
   ]
  },
@@ -161195,49 +161345,11 @@
   "file_path": "technica/production/industry/finance/readme.md",
   "logs": [
    {
-    "date": "2026-11-19",
+    "date": "2026-12-10",
     "kind": "edit",
-    "summary": "Retarget the Breviarium links after technica/breviarium/ moved under technica/general/."
-   },
-   {
-    "date": "2026-11-18",
-    "kind": "edit",
-    "summary": "References now link the fixed-income modelling note, the modelling stack for the debt assets."
-   },
-   {
-    "date": "2026-11-19",
-    "kind": "edit",
-    "summary": "Structured-finance and crisis references added: Gorton (2008), Coval/Jurek/Stafford (2009), Brunnermeier/Gorton/Krishnamurthy (2012), Adrian & Shin (2009).",
-    "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
-    "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
-   },
-   {
-    "date": "2026-12-07",
-    "kind": "docs",
-    "summary": "Link the Money Market row to the canonical social money-market note and the Monetary System.",
-    "commit": "f005e4b3900acfb7e8e2a183a092bb453ded28c0",
-    "before": "a6f50fc5a14354035850495f84eca829b6c8b331"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "docs",
-    "summary": "Retarget the finance links and boundary after the finance technique move.",
-    "commit": "655267ec4aa3c28fa0a16b8d724f747550006a22",
-    "before": "96cea9aed4ef2571f3004db0084849278ffc3bbb"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "docs",
-    "summary": "Retarget the Finance Technique link to the merged shelf readme after finance.md was folded into it.",
-    "commit": "f230b8aeb727b1ed56660c04314fe95f388fa9b7",
-    "before": "8b82cfff9d0bdb90f23d659fcfb6e8197e7f7c90"
-   },
-   {
-    "date": "2026-12-08",
-    "kind": "docs",
-    "summary": "Retarget the Quantitative Finance links to the modelling/ directory after the quantitative-finance grouping was renamed.",
-    "commit": "71447a75b030dd99f627479570d2989cd6124258",
-    "before": "118526e2262220c8cb4d9a844d8b313630bd4634"
+    "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note.",
+    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
+    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
    }
   ]
  },
@@ -188519,7 +188631,7 @@
   ]
  },
  {
-  "file_path": "epistemica/inference/filter/moving-average.md",
+  "file_path": "epistemica/inference/smoothing/moving-average.md",
   "logs": [
    {
     "date": "2026-12-07",
@@ -188532,6 +188644,16 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/filter/moving-average.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Point the Smoothing link at the observation shelf after the note moved."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move Moving Average into the inference smoothing family; update related links to Smoothing, Savitzky–Golay and ETS."
    }
   ]
  },
@@ -189048,6 +189170,11 @@
     "summary": "Listed the Computational Financial Agent at the finance root after the move.",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Shelves: add the Visual Projection Catalog entry."
    }
   ]
  },
@@ -189995,6 +190122,11 @@
     "summary": "Add Alpha Sources to the technique catalogue.",
     "commit": "7a46827d6c151df7b5cd025169b374eca1888e58",
     "before": "203f019a64ad96a7622fae6745ae4f05515850a0"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "References: link the Visual Projection Catalog as the graph-form reference for technical analysis."
    }
   ]
  },
@@ -190070,6 +190202,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the Moving Average link to the inference smoothing family."
    }
   ]
  },
@@ -190171,6 +190308,11 @@
     "summary": "Retarget the dataset shelf links from data-sources.md to the dataset readme.",
     "commit": "ebd1b224c31c3b08417865f6687f7a9933d4bdae",
     "before": "c92a09e3c638ef107df98578740eca8b9710ed05"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Name the observation catalogue the Observation Domain Map and point smoothing, as an estimation transformation, to the inference smoothing family."
    }
   ]
  },
@@ -190359,30 +190501,6 @@
     "kind": "create",
     "summary": "Create the Bill of Exchange note: the written order to pay (drawer, drawee, payee, acceptance, sight and usance bills), the negotiable chain (endorsement, discounting, aval, protest), the instrument family against the cheque, promissory note, banker's acceptance and treasury bill, its use in documentary collection and under a letter of credit, and the two codifications (Bills of Exchange Act 1882, Geneva Uniform Law 1930–31, UCC Article 3) with its decline.",
     "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8"
-   }
-  ]
- },
- {
-  "file_path": "technica/production/industry/finance/readme.md",
-  "logs": [
-   {
-    "date": "2026-12-10",
-    "kind": "edit",
-    "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note.",
-    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
-    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
-   }
-  ]
- },
- {
-  "file_path": "technica/production/industry/finance/asset/readme.md",
-  "logs": [
-   {
-    "date": "2026-12-10",
-    "kind": "edit",
-    "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row.",
-    "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
-    "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
    }
   ]
  },
@@ -191005,6 +191123,351 @@
     "summary": "Add a methods-and-guarantees table (method, description, role, history) and a QA on how fixed-point methods can be alternatives to optimization methods.",
     "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
     "before": "0f71d931b16bfbc75469de0102ad04625874c678"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/kernel-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: the kernel smoother family — Nadaraya–Watson, local linear and polynomial regression, LOESS/LOWESS, k-NN and moving least squares."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "See also: link Spline Smoother and Penalized Smoother separately after the split."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/spline-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: spline and penalized smoothers — smoothing splines, P-splines, B-splines, Whittaker, HP, L1 trend filtering and ridge regularization."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Split the combined spline and penalized note: keep spline methods here (cubic smoothing spline, B-spline regression, P-spline) and move Whittaker, HP, L1 trend filtering and ridge/Tikhonov to penalized-smoother.md."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/kalman-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Bayesian smoothers — RTS, extended/unscented/ensemble Kalman smoothers, particle and hidden-Markov smoothing, Gaussian processes — and the filter/smoother/prediction distinction."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Refactor into the Kalman/Bayesian family hub: keep the filtering/smoothing distinction and shared limits, link each concrete smoother note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/edge-preserving-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: nonlinear and edge-preserving smoothers — median, bilateral, guided, non-local means, anisotropic diffusion, total variation and morphological smoothing."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Refactor into the edge-preserving family hub: keep the shared scope and limits, link each concrete smoother note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/wavelet-denoising.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: wavelet denoising — hard/soft thresholding, VisuShrink, SURE, BayesShrink and translation-invariant denoising."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/economic-trend-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: economic trend filters — HP, Baxter–King, Christiano–Fitzgerald, Hamilton, moving-average trend and STL."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "See also: point HP and Whittaker to Penalized Smoother and add Spline Smoother link; order shifted to 10 after adding the penalized note."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "See also: link the new concrete Hodrick–Prescott filter note."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/meta/nature/trend.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: trend as a phenomenon of dynamics — directional regularity predicated over a trajectory, with its properties, horizon, limitation factors, and epistemic/technical readings cross-linked."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/penalized-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: penalized smoothers — Whittaker, HP cross-link, L1 trend filtering and ridge/Tikhonov, split from the spline note."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "refactor",
+    "summary": "Refactor into the penalized family hub: link Whittaker, HP, L1 trend filtering and ridge/Tikhonov concrete notes."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/median-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: median filter — window median, parameters, edge preservation and limits."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/weighted-median-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: weighted median filter — distance- or similarity-weighted median."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/bilateral-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: bilateral filter — spatial × range weighting and edge-aware averaging."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/guided-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: guided filter — self-guided local linear edge-aware filter."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/non-local-means.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: non-local means — patch-similarity weighted averaging."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/anisotropic-diffusion.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: anisotropic diffusion — Perona–Malik edge-aware diffusion."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/morphological-smoothing.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: morphological smoothing — opening and closing with a structuring element."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/total-variation-denoising.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: total-variation denoising — ROF estimate and staircase artefacts."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/rauch-tung-striebel-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Rauch–Tung–Striebel smoother — linear-Gaussian forward filter and backward smoothing pass."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/extended-kalman-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: extended Kalman smoother — nonlinear smoothing by local linearisation."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/unscented-kalman-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: unscented Kalman smoother — derivative-free sigma-point smoothing."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/ensemble-kalman-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: ensemble Kalman smoother — Monte Carlo ensemble smoothing."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/particle-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: particle smoother — sequential Monte Carlo smoothing for nonlinear non-Gaussian states."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/hidden-markov-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: hidden Markov smoother — forward–backward state probabilities."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/gaussian-process-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Gaussian process smoother — posterior mean and kriging uncertainty."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/whittaker-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Whittaker smoother — difference-penalty smoother over the whole series."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/hodrick-prescott-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Hodrick–Prescott filter — second-difference trend filter and its endpoint bias."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/l1-trend-filtering.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: L1 trend filtering — slope total-variation penalty and piecewise-linear trend."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/ridge-tikhonov-regularization.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: ridge / Tikhonov regularization — quadratic penalty as a linear smoother."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/visual-projection/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Financial Data Visualization Catalog — graph forms for financial datasets with Family, Visual Projection, Description, Source Data, Scope and Limits."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "content",
+    "summary": "Expand the catalog to the full financial graph vocabulary: part-to-whole, hierarchy, ranking, flow, distribution, curves, surfaces, microstructure, calendar and cross-section forms."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Add a Choosing a graph section mapping questions to graph families."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Use singular Title Case graph names consistently across the catalog."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "content",
+    "summary": "Expand the catalog with technical-analysis, breadth, derivatives, portfolio, positioning and crypto graph forms."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/visual-projection/relative-rotation-graph.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "New note: Relative Rotation Graph — RS-Ratio vs RS-Momentum, quadrants, construction and limits."
    }
   ]
  }

@@ -100,7 +100,9 @@ where $\varepsilon_t$ is white noise. The MA($q$) model describes dependence on 
 ## Related notes
 
 - [Filter](/view.html?p=notes/epistemica/inference/filter/filter.md) — the general account of selective transformation operators
-- [Smoothing](/view.html?p=notes/epistemica/singular/smoothing.md) — the broader smoothing family
+- [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — the broader smoothing family
+- [Savitzky–Golay](/view.html?p=notes/epistemica/inference/smoothing/savitzky-golay.md) — local polynomial smoothing that preserves peak shape
+- [Exponential Smoothing (ETS)](/view.html?p=notes/epistemica/inference/smoothing/exponential-smoothing-ets.md) — the recursive forecast model built from exponentially weighted components
 - [Time Series](/view.html?p=notes/epistemica/inference/practice/time-series.md) — the object being smoothed
 - [Forecast](/view.html?p=notes/epistemica/inference/forecast/forecast.md) — prediction as a distinct practice
 - [Kalman Filter](/view.html?p=notes/epistemica/inference/filter/kalman-filter.md) and [Particle Filter](/view.html?p=notes/epistemica/inference/filter/particle-filter.md) — model-based state estimators

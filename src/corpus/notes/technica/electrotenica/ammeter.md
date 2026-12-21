@@ -25,12 +25,12 @@ tags: [note, technica, electrotenica, instrument, electrical-measurement, techni
 
 ## In the catalogue
 
-> The instrument belongs to the **current measurement** technique in the [Organon atlas](/corpus/notes/epistemica/observation/organon.html), in the electrical-measurement family, and its reading is only a measurement once the meter is calibrated against a reference — see [Metrology](/view.html?p=notes/technica/general/metrology.md).
+> The instrument belongs to the **current measurement** technique in the [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html), in the electrical-measurement family, and its reading is only a measurement once the meter is calibrated against a reference — see [Metrology](/view.html?p=notes/technica/general/metrology.md).
 
 ## References
 
 - [Ammeter — Wikipedia](https://en.wikipedia.org/wiki/Ammeter)
-- [Organon — the observation domain](/corpus/notes/epistemica/observation/organon.html) — the catalogue this instrument belongs to
+- [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the catalogue this instrument belongs to
 - [Electronic Circuit](/view.html?p=notes/technica/electrotenica/circuit/electronic-circuit.md) — the circuits it measures
 - [Electronics](/view.html?p=notes/technica/general/electronics.md) — the discipline
 - [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — the disturbance the burden voltage embodies

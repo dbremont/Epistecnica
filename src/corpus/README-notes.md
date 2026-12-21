@@ -176,7 +176,7 @@ companion is `/corpus/notes/epistemica/ees.md`.
   and one shared controls spine (sham, negative control, specificity,
   dosimetry, pre-registration). The concrete techniques sit in `technique/`,
   `optogenetics.md` first; `experimental-design.md` holds the allocation of
-  conditions, `organon.{html,json}` the observation-technology catalogue,
+  conditions, `organon.{html,json}` the Observation Domain Map,
   `experiment/` the dated cases and `dataset/` the sources. The identification
   reading stays in `epistemica/causality/`, and the same routine read as
   production is a technica `Technique`, not a second epistemica note.

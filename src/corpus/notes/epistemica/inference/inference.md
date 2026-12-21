@@ -30,6 +30,10 @@ order: 0
 > See more in [Ontology](https://app.notion.com/p/Ontology-138eea37a34f43ed87c16d1818629723?pvs=21), …
 > 
 
+## Smoothing
+
+> Estimating the underlying signal from noisy observations before modelling: see the [Smoothing Technique Space](/view.html?p=notes/epistemica/inference/smoothing/readme.md) for the complete technique overview and its family notes.
+
 ## Modelling
 
 > **Inductive bias** is any knowledge or assumptions that you have prior to seeing the data. Inductive biases are the tools we  used to make easier the task of a modelling certain domain. Think a certain given structure.

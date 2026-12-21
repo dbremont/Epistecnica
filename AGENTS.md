@@ -450,6 +450,17 @@ frontend-facing surface in the deployment; there is no database behind it
   Countries without a temporal periodisation link to their base technical or
   scientific facet pages instead.
 
+## Interface rules (apply to every surface)
+
+- **Do not number what is not a sequence.** No decorative `01`, `02`, … section
+  numbers, chapter numbers, step badges, or numbered labels just to organize a
+  page. Number only when the number is intrinsic to the content (rank, index,
+  version, quantity) or when the user must follow an ordered procedure. A
+  section named “Comparison” is not “02 · Comparison”; a table of contents uses
+  plain names and anchor links. This applies to playgrounds, live notes, facet
+  pages, docs and catalogs. Refer to sections by name (“the Diagnostics
+  panel”), never by a decorative number (“Section 3”).
+
 ## Facet Representation UI
 
 These rules are durable; they came out of the Japan/China/US facet work and the
@@ -997,7 +1008,7 @@ instance-decomposition table:
   the access / infrastructure / evaluation lanes and one shared controls spine —
   and `technique/` holds the concrete techniques, `optogenetics.md` first. The
   other members are `experimental-design.md` (the allocation of conditions),
-  `organon.{html,json}` (the observation-technology catalogue and its store),
+  `organon.{html,json}` (the Observation Domain Map and its store),
   `experiment/` (the dated cases), `dataset/` (the sources) and the
   `data-based-modeling-dbm.md` stub. Method notes decompose the routine into
   sub-methods only; tools and standards are carried by the scope's lanes. The
@@ -1008,7 +1019,13 @@ instance-decomposition table:
   estimation, modelling and testing over the data the observation shelf
   produces. Material belongs there when it fits a model, and on the observation
   shelf when it defines a variable, collects it, measures it, derives a
-  quantity or fixes a form.
+  quantity or fixes a form. The **smoothing family** lives in `inference/smoothing/`
+  (`readme.md` master, `moving-average.md`, `savitzky-golay.md`,
+  `exponential-smoothing-ets.md`) — the
+  estimators whose objective is the smoothed signal, with ETS as the
+  forecasting model beside them; the broader
+  selective-transformation and state-estimation catalog stays in
+  `inference/filter/`.
 - The **singular scope** lives in `epistemica/singular/`: the former
   `science/` notes together with the notes that bind one particular
   epistemic-element instance rather than a domain — `firm-clustering`,

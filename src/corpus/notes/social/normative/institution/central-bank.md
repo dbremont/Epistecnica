@@ -47,6 +47,14 @@ tags: [note, social, unfinished]
 
 > ...
 
+## QA 
+
+### How does the central bank's policy rate affect market interest rates? What is the transmission mechanism, and what are its limitations?
+
+### What does Active rate, Passive rate and Monetary policy rate means?
+
+> ...
+
 ## References
 
 - McLeay, M., Radia, A., & Thomas, R. (2014). [Money creation in the modern economy](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy). *Bank of England Quarterly Bulletin, 2014 Q1*.

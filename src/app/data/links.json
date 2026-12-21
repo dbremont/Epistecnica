@@ -691,6 +691,12 @@
    "kind": "related"
   },
   {
+   "from": "technica/finance/technique/",
+   "to": "technica/finance/visual-projection/",
+   "label": "Visual Projection Catalog",
+   "kind": "related"
+  },
+  {
    "from": "technica/finance/",
    "to": "social/coordinator/market/instance/finantial/",
    "label": "Financial Market",
@@ -742,6 +748,12 @@
    "from": "technica/computation/platform/virtualization/",
    "to": "technica/computation/distributed-computing/",
    "label": "Distributed Computing",
+   "kind": "related"
+  },
+  {
+   "from": "epistemica/inference/smoothing/",
+   "to": "epistemica/playground/",
+   "label": "Smoothing Playground",
    "kind": "related"
   }
  ]

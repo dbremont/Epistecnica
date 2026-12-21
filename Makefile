@@ -145,7 +145,7 @@ object-taxonomy-check: ## validate the technical-object taxonomy section of the 
 approximation-check: ## validate the approximation playground problem bank (approximation-problems.json)
 	python3 bin/approximation_check.py
 
-organon-check: ## validate the Organon observation-domain catalogue (organon.json)
+organon-check: ## validate the Observation Domain Map catalogue (organon.json)
 	python3 bin/organon_check.py
 
 safety-check: ## validate the product-safety hazard store (src/corpus/notes/social/good/safety.json)
