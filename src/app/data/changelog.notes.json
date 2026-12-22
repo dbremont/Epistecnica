@@ -112007,12 +112007,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Link the Market Maker role and card from the trading catalog."
-   },
-   {
-    "date": "2026-12-22",
-    "kind": "docs",
-    "summary": "Link the WPRS note from the Trading techniques list."
+    "summary": "Link the Market Maker role and card and the WPRS note from the trading catalog.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
+    "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
    }
   ]
  },
@@ -162021,7 +162018,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Add GICS to the product-classification table and the catalog list beside NAICS."
+    "summary": "Add GICS to the product-classification table and the catalog list beside NAICS.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
+    "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
    }
   ]
  },
@@ -190280,12 +190279,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Retarget the Market Making row to the new Market Maker note."
-   },
-   {
-    "date": "2026-12-22",
-    "kind": "docs",
-    "summary": "Add the WPRS row to the Technique catalogue."
+    "summary": "Retarget the Market Making row to the Market Maker note and add the WPRS row to the Technique catalogue.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
+    "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
    }
   ]
  },
@@ -190322,7 +190318,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Rewrite as a toolbox of charting, support/resistance, market-structure and trend-analysis techniques with research-validation ratings, add QA on practitioner self-deception and methodological best practices, and update references."
+    "summary": "Rewrite as a toolbox of charting, support/resistance, market-structure and trend-analysis techniques with research-validation ratings, add QA on practitioner self-deception and methodological best practices, and update references.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
+    "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
    }
   ]
  },
@@ -190947,7 +190945,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Expand the World Possibility Representation section, the concept tables, the demand/supply and operational protocol questions, and the references."
+    "summary": "Expand the World Possibility Representation section, the concept tables, the demand/supply and operational protocol questions, and the references.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
+    "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
    }
   ]
  },
@@ -192193,7 +192193,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Market Maker note: liquidity-provision role, spread capture, inventory and adverse-selection mechanics, forms, boundaries, risks and QA."
+    "summary": "Add the Market Maker note: liquidity-provision role, spread capture, inventory and adverse-selection mechanics, forms, boundaries, risks and QA.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b"
    }
   ]
  },
@@ -192203,7 +192204,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the World Possibility Representation System (WPRS) note: configuration-transition model, next-world generation, fuzzy possibility degree and ledger, alternative representations, finance use and deep QA."
+    "summary": "Add the World Possibility Representation System (WPRS) note: configuration-transition model, next-world generation, fuzzy possibility degree and ledger, alternative representations, finance use and deep QA.",
+    "commit": "ce200fd66a58fccb67efc78284773389edebc56b"
    }
   ]
  }
