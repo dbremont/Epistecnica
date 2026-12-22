@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance]
+tags: [note, technica, finance, quantitative-finance]
 ---
 
 # Price

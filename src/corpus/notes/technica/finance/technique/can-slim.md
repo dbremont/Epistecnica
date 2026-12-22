@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, strategy, investment, trading]
+tags: [note, technica, finance, technique, strategy, investment, trading]
 ---
 
 # CAN SLIM

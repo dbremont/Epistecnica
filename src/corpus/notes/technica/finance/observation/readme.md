@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, observation]
+tags: [note, technica, finance, quantitative-finance, observation]
 ---
 
 # Observation

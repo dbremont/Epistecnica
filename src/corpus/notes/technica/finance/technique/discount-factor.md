@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-parameter, technique, technica]
+tags: [note, technica, finance, firm, investment, discounting, technical-parameter, technique]
 qa:
  - Why is the discount factor not a probability?
  - Why does a discount factor fall as time increases?

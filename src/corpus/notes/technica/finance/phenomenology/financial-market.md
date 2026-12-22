@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, market]
+tags: [note, technica, finance, quantitative-finance, market]
 ---
 
 # Financial Market

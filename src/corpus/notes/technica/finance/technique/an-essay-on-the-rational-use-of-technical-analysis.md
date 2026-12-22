@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, trading, essay, epistemology, methodology]
+tags: [note, technica, finance, technique, trading, essay, epistemology, methodology]
 ---
 
 # On the Rational Use of Technical Analysis

@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, fintech, distributed-ledger]
+tags: [note, technica, finance, fintech, distributed-ledger]
 ---
 
 # Distributed Ledger

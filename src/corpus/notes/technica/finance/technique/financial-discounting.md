@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-technique, technique, technica]
+tags: [note, technica, finance, firm, investment, discounting, technical-technique, technique]
 qa:
  - Why is the discount rate not a property of the cash flow?
  - When is discounting a risky cash flow at the risk-free rate a category error?

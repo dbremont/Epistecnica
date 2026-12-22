@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, fintech]
+tags: [note, technica, finance, fintech]
 ---
 
 # Ethereum

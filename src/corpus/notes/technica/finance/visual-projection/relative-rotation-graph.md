@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, visualization]
+tags: [note, technica, finance, technique, visualization]
 ---
 
 # Relative Rotation Graph

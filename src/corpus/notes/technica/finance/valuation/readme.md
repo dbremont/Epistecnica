@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, firm, valuation]
+tags: [note, technica, finance, firm, valuation]
 ---
 
 # Valuation

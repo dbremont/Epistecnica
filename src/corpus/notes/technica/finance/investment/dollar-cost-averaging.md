@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, technique]
+tags: [note, technica, finance, firm, investment, technique]
 qa:
  - If dollar-cost averaging lowers the average price paid per share, why does it not raise the expected return?
  - When is a fixed-amount purchase plan the only available strategy rather than a chosen one?

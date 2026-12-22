@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, derivative, catalog]
+tags: [note, technica, finance, derivative, catalog]
 ---
 
 # Derivatives

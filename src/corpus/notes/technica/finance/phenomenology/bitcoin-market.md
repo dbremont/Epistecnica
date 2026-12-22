@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, market, bitcoin, ontic]
+tags: [note, technica, finance, quantitative-finance, market, bitcoin, ontic]
 ---
 
 # Bitcoin Market

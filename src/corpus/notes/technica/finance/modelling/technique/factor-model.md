@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, technique]
+tags: [note, technica, finance, quantitative-finance, technique]
 ---
 
 # Factor Model

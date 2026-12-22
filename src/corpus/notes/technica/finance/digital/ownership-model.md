@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, fintech, ownership-model]
+tags: [note, technica, finance, fintech, ownership-model]
 ---
 
 # Ownership Model

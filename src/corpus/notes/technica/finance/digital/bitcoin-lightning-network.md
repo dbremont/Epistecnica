@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, fintech, cryptocurrency]
+tags: [note, technica, finance, fintech, cryptocurrency]
 ---
 
 # Bitcoin Lightning Network

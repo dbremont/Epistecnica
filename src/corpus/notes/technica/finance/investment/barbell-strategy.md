@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, technique, strategy]
+tags: [note, technica, finance, firm, investment, technique, strategy]
 qa:
   - Is the barbell a bet on the extremes or a way of refusing the middle?
   - Why is a bond barbell not automatically safer than a ladder?

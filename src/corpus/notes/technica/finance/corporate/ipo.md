@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, corporate-finance, ipo, equity]
+tags: [note, technica, finance, corporate-finance, ipo, equity]
 qa:
  - Why is the offer price systematically below the first-day close, and who pays for the difference?
  - Is the long-run underperformance of new issues a market inefficiency, a risk premium, or a measurement artefact?

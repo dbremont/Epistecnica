@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, investment, catalog]
+tags: [note, technica, finance, quantitative-finance, investment, catalog]
 ---
 
 # Quantitative Finance

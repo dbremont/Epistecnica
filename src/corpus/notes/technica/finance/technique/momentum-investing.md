@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, technique, strategy]
+tags: [note, technica, finance, firm, investment, technique, strategy]
 qa:
   - Is momentum a risk premium, an anomaly, or a data-mined pattern?
   - Why does momentum crash when a falling market rebounds?

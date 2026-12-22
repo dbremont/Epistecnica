@@ -734,6 +734,12 @@
   },
   {
    "from": "technica/finance/",
+   "to": "miscellanea/trading-systems-construction-and-self-evolution.md",
+   "label": "Trading Systems Construction and Self-Evolution",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/",
    "to": "social/coordinator/market/instance/finantial/",
    "label": "Financial Market",
    "kind": "related"

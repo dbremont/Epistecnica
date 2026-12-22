@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, observation, relational]
+tags: [note, technica, finance, quantitative-finance, observation, relational]
 ---
 
 # Relational Observation

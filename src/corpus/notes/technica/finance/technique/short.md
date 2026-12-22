@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, trading]
+tags: [note, technica, finance, technique, trading]
 ---
 
 # Short

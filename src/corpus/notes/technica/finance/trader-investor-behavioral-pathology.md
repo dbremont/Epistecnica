@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, behavior, catalog]
+tags: [note, technica, finance, behavior, catalog]
 ---
 
 # Trader–Investor Behavioral Pathology Catalog

@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, firm, trading, technical-practice, technica]
+tags: [note, technica, finance, firm, trading, technical-practice]
 ---
 
 # Trading

@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, trading, catalog, traders, investment]
+tags: [note, technica, finance, trading, catalog, traders, investment]
 ---
 
 # Trader Catalogue

@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, fixed-income, modelling, technical-practice]
+tags: [note, technica, finance, fixed-income, modelling, technical-practice]
 qa:
  - Is fixed-income modelling a practice or a set of models — and does the answer change how it is validated?
  - Why can the same bond carry a different value in two models that both fit the market?

@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, firm, corporate-finance]
+tags: [note, technica, finance, firm, corporate-finance]
 ---
 
 # Corporate Finance

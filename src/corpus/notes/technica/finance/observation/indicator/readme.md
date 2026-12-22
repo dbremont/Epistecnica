@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, observation, indicator, catalog]
+tags: [note, technica, finance, quantitative-finance, observation, indicator, catalog]
 ---
 
 # Financial Indicator

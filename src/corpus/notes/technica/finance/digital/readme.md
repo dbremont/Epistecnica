@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, digital-finance, catalog]
+tags: [note, technica, finance, digital-finance, catalog]
 ---
 
 # Digital Finance

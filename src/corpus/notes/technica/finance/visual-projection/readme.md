@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, catalog]
+tags: [note, technica, finance, technique, catalog]
 ---
 
 # Financial Data Visualization Catalog

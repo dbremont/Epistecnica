@@ -1,5 +1,5 @@
 ---
-tags: [note, firm, finance, investment, discounting, technical-parameter, technique, technica]
+tags: [note, technica, finance, firm, investment, discounting, technical-parameter, technique]
 qa:
  - Why is the discount rate not a property of the cash flow?
  - When is the weighted average cost of capital the wrong rate for a project?

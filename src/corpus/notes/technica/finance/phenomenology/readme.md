@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, market, catalog]
+tags: [note, technica, finance, quantitative-finance, market, catalog]
 order: 0
 ---
 

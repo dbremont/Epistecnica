@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, research]
+tags: [note, technica, finance, quantitative-finance, research]
 ---
 
 # Research

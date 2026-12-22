@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, digital-finance, fintech]
+tags: [note, technica, finance, digital-finance, fintech]
 ---
 
 # Digital Finance

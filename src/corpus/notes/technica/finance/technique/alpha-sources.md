@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, technique, catalog, alpha, strategy]
+tags: [note, technica, finance, technique, catalog, alpha, strategy]
 ---
 
 # Alpha Sources

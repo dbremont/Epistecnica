@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, firm, investment]
+tags: [note, technica, finance, firm, investment]
 ---
 
 # Investment

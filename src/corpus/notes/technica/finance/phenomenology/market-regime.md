@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, quantitative-finance, market, regime]
+tags: [note, technica, finance, quantitative-finance, market, regime]
 ---
 
 # Market Regime

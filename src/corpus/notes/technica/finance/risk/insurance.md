@@ -1,5 +1,5 @@
 ---
-tags: [note, finance, firm, insurance, risk]
+tags: [note, technica, finance, firm, insurance, risk]
 ---
 
 # Insurance
