@@ -251,7 +251,7 @@ It is not ambiguous with **investment**: the two share instruments and venues, a
 | | Swing Trader | Holds positions for days to weeks, on short-term trends. | Days – weeks |
 | | Position Trader | Long-term trades on fundamentals and macro trends. | Weeks – years |
 | **By Strategy** | Arbitrage Trader | Exploits price discrepancies: statistical, spatial, merger. | Varies |
-| | Market Maker | Provides liquidity by quoting bid and ask. | Seconds – hours |
+| | [Market Maker](/view.html?p=notes/technica/finance/trading/market-maker.md) | Provides liquidity by quoting bid and ask. | Seconds – hours |
 | | Algorithmic Trader | Uses automated systems: VWAP, TWAP, execution algos. | Milliseconds – days |
 | | Quantitative Trader | Uses mathematical models: statistical arbitrage, machine learning. | Days – months |
 | | News or Event Trader | Trades on economic data, earnings or geopolitical events. | Minutes – days |
@@ -278,6 +278,8 @@ It is not ambiguous with **investment**: the two share instruments and venues, a
 - [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the systematic, data-driven strategy workflow.
 - [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) — the trend-following signal shared with investment.
 - [Short Selling](/view.html?p=notes/technica/finance/technique/short.md) — profiting from a decline, shared with investment.
+- [Market Maker](/view.html?p=notes/technica/finance/trading/market-maker.md) — the liquidity-provision role and its inventory, adverse-selection and latency trade-offs.
+- [World Possibility Representation System](/view.html?p=notes/technica/finance/technique/world-possibility-representation-system.md) — the current regime and its possible next worlds, with evidence and fuzzy possibility degree.
 - [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the factor reading of returns.
 - [Technique catalogue](/view.html?p=notes/technica/finance/technique/readme.md) — the techniques shared across the activity shelves.
 - [Trader Catalogue](trader-catalogue.md) — the practitioners to study, their claimed edges, lessons and failure cases.

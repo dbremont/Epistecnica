@@ -112003,6 +112003,16 @@
     "summary": "Link the Trader Catalogue from the trading techniques list.",
     "commit": "4a49015d22f8c1b0a9a36a71663248146ff8524e",
     "before": "d38f02646321a04138de8f412f35a20387e46836"
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Link the Market Maker role and card from the trading catalog."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Link the WPRS note from the Trading techniques list."
    }
   ]
  },
@@ -162007,6 +162017,11 @@
     "summary": "Mention the product-or-service ranking and the automotive finance and vehicle-services branch in the Product Taxonomy link.",
     "commit": "0f4bdfd1cd16578a13d36432166ae1aec960113d",
     "before": "649e0232f3a63c0f521485361ebfa832c400253e"
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Add GICS to the product-classification table and the catalog list beside NAICS."
    }
   ]
  },
@@ -190261,6 +190276,16 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "References: link the Visual Projection Catalog as the graph-form reference for technical analysis."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Retarget the Market Making row to the new Market Maker note."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Add the WPRS row to the Technique catalogue."
    }
   ]
  },
@@ -190293,6 +190318,11 @@
     "summary": "Add a See Also link to Murphy's Technical Analysis of the Financial Markets (1999).",
     "commit": "6c990c8b10f3a6410861ee3acad49a518d8a84c6",
     "before": "0f71d931b16bfbc75469de0102ad04625874c678"
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Rewrite as a toolbox of charting, support/resistance, market-structure and trend-analysis techniques with research-validation ratings, add QA on practitioner self-deception and methodological best practices, and update references."
    }
   ]
  },
@@ -190913,6 +190943,11 @@
     "summary": "Updated the Computational Financial Agent link after the note moved to the finance root.",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Expand the World Possibility Representation section, the concept tables, the demand/supply and operational protocol questions, and the references."
    }
   ]
  },
@@ -192149,6 +192184,26 @@
     "kind": "feat",
     "summary": "Add the X-13ARIMA-SEATS note as one-smoother note in the smoothing shelf.",
     "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/trading/market-maker.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Market Maker note: liquidity-provision role, spread capture, inventory and adverse-selection mechanics, forms, boundaries, risks and QA."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/technique/world-possibility-representation-system.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the World Possibility Representation System (WPRS) note: configuration-transition model, next-world generation, fuzzy possibility degree and ledger, alternative representations, finance use and deep QA."
    }
   ]
  }

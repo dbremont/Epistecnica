@@ -1,0 +1,2186 @@
+[
+ {
+  "code": "10",
+  "title": "Energy",
+  "level": "sector",
+  "slug": "10-energy",
+  "description": "GICS sector comprising the industry groups: Energy.",
+  "parent": null
+ },
+ {
+  "code": "15",
+  "title": "Materials",
+  "level": "sector",
+  "slug": "15-materials",
+  "description": "GICS sector comprising the industry groups: Materials.",
+  "parent": null
+ },
+ {
+  "code": "20",
+  "title": "Industrials",
+  "level": "sector",
+  "slug": "20-industrials",
+  "description": "GICS sector comprising the industry groups: Capital Goods; Commercial & Professional Services; Transportation.",
+  "parent": null
+ },
+ {
+  "code": "25",
+  "title": "Consumer Discretionary",
+  "level": "sector",
+  "slug": "25-consumer-discretionary",
+  "description": "GICS sector comprising the industry groups: Automobiles & Components; Consumer Durables & Apparel; Consumer Services; Consumer Discretionary Distribution & Retail.",
+  "parent": null
+ },
+ {
+  "code": "30",
+  "title": "Consumer Staples",
+  "level": "sector",
+  "slug": "30-consumer-staples",
+  "description": "GICS sector comprising the industry groups: Consumer Staples Distribution & Retail; Food, Beverage & Tobacco; Household & Personal Products.",
+  "parent": null
+ },
+ {
+  "code": "35",
+  "title": "Health Care",
+  "level": "sector",
+  "slug": "35-health-care",
+  "description": "GICS sector comprising the industry groups: Health Care Equipment & Services; Pharmaceuticals, Biotechnology & Life Sciences.",
+  "parent": null
+ },
+ {
+  "code": "40",
+  "title": "Financials",
+  "level": "sector",
+  "slug": "40-financials",
+  "description": "GICS sector comprising the industry groups: Banks; Financial Services; Insurance.",
+  "parent": null
+ },
+ {
+  "code": "45",
+  "title": "Information Technology",
+  "level": "sector",
+  "slug": "45-information-technology",
+  "description": "GICS sector comprising the industry groups: Software & Services; Technology Hardware & Equipment; Semiconductors & Semiconductor Equipment.",
+  "parent": null
+ },
+ {
+  "code": "50",
+  "title": "Communication Services",
+  "level": "sector",
+  "slug": "50-communication-services",
+  "description": "GICS sector comprising the industry groups: Telecommunication Services; Media & Entertainment.",
+  "parent": null
+ },
+ {
+  "code": "55",
+  "title": "Utilities",
+  "level": "sector",
+  "slug": "55-utilities",
+  "description": "GICS sector comprising the industry groups: Utilities.",
+  "parent": null
+ },
+ {
+  "code": "60",
+  "title": "Real Estate",
+  "level": "sector",
+  "slug": "60-real-estate",
+  "description": "GICS sector comprising the industry groups: Equity Real Estate Investment Trusts (REITs); Real Estate Management & Development.",
+  "parent": null
+ },
+ {
+  "code": "1010",
+  "title": "Energy",
+  "level": "industry-group",
+  "slug": "1010-energy",
+  "description": "GICS industry group in the Energy sector; industries: Energy Equipment & Services; Oil, Gas & Consumable Fuels.",
+  "parent": "10"
+ },
+ {
+  "code": "1510",
+  "title": "Materials",
+  "level": "industry-group",
+  "slug": "1510-materials",
+  "description": "GICS industry group in the Materials sector; industries: Chemicals; Construction Materials; Containers & Packaging; Metals & Mining; Paper & Forest Products; Construction & Engineering; Electrical Equipment; Industrial Conglomerates; Machinery; Trading Companies & Distributors.",
+  "parent": "15"
+ },
+ {
+  "code": "2010",
+  "title": "Capital Goods",
+  "level": "industry-group",
+  "slug": "2010-capital-goods",
+  "description": "GICS industry group in the Industrials sector; industries: Aerospace & Defense; Building Products.",
+  "parent": "20"
+ },
+ {
+  "code": "2020",
+  "title": "Commercial & Professional Services",
+  "level": "industry-group",
+  "slug": "2020-commercial-professional-services",
+  "description": "GICS industry group in the Industrials sector; industries: Commercial Services & Supplies; Professional Services.",
+  "parent": "20"
+ },
+ {
+  "code": "2030",
+  "title": "Transportation",
+  "level": "industry-group",
+  "slug": "2030-transportation",
+  "description": "GICS industry group in the Industrials sector; industries: Air Freight & Logistics; Passenger Airlines; Marine Transportation; Ground Transportation; Transportation Infrastructure.",
+  "parent": "20"
+ },
+ {
+  "code": "2510",
+  "title": "Automobiles & Components",
+  "level": "industry-group",
+  "slug": "2510-automobiles-components",
+  "description": "GICS industry group in the Consumer Discretionary sector; industries: Automobile Components; Automobiles.",
+  "parent": "25"
+ },
+ {
+  "code": "2520",
+  "title": "Consumer Durables & Apparel",
+  "level": "industry-group",
+  "slug": "2520-consumer-durables-apparel",
+  "description": "GICS industry group in the Consumer Discretionary sector; industries: Household Durables; Leisure Products; Textiles, Apparel & Luxury Goods.",
+  "parent": "25"
+ },
+ {
+  "code": "2530",
+  "title": "Consumer Services",
+  "level": "industry-group",
+  "slug": "2530-consumer-services",
+  "description": "GICS industry group in the Consumer Discretionary sector; industries: Hotels, Restaurants & Leisure; Diversified Consumer Services.",
+  "parent": "25"
+ },
+ {
+  "code": "2550",
+  "title": "Consumer Discretionary Distribution & Retail",
+  "level": "industry-group",
+  "slug": "2550-consumer-discretionary-distribution-retail",
+  "description": "GICS industry group in the Consumer Discretionary sector; industries: Distributors; Broadline Retail; Specialty Retail.",
+  "parent": "25"
+ },
+ {
+  "code": "3010",
+  "title": "Consumer Staples Distribution & Retail",
+  "level": "industry-group",
+  "slug": "3010-consumer-staples-distribution-retail",
+  "description": "GICS industry group in the Consumer Staples sector; industries: Consumer Staples Distribution & Retail.",
+  "parent": "30"
+ },
+ {
+  "code": "3020",
+  "title": "Food, Beverage & Tobacco",
+  "level": "industry-group",
+  "slug": "3020-food-beverage-tobacco",
+  "description": "GICS industry group in the Consumer Staples sector; industries: Beverages; Food Products; Tobacco.",
+  "parent": "30"
+ },
+ {
+  "code": "3030",
+  "title": "Household & Personal Products",
+  "level": "industry-group",
+  "slug": "3030-household-personal-products",
+  "description": "GICS industry group in the Consumer Staples sector; industries: Household Products; Personal Care Products.",
+  "parent": "30"
+ },
+ {
+  "code": "3510",
+  "title": "Health Care Equipment & Services",
+  "level": "industry-group",
+  "slug": "3510-health-care-equipment-services",
+  "description": "GICS industry group in the Health Care sector; industries: Health Care Equipment & Supplies; Health Care Providers & Services; Health Care Technology.",
+  "parent": "35"
+ },
+ {
+  "code": "3520",
+  "title": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "level": "industry-group",
+  "slug": "3520-pharmaceuticals-biotechnology-life-sciences",
+  "description": "GICS industry group in the Health Care sector; industries: Biotechnology; Pharmaceuticals; Life Sciences Tools & Services.",
+  "parent": "35"
+ },
+ {
+  "code": "4010",
+  "title": "Banks",
+  "level": "industry-group",
+  "slug": "4010-banks",
+  "description": "GICS industry group in the Financials sector; industries: Banks.",
+  "parent": "40"
+ },
+ {
+  "code": "4020",
+  "title": "Financial Services",
+  "level": "industry-group",
+  "slug": "4020-financial-services",
+  "description": "GICS industry group in the Financials sector; industries: Financial Services; Consumer Finance; Capital Markets; Mortgage Real Estate Investment Trusts (REITs).",
+  "parent": "40"
+ },
+ {
+  "code": "4030",
+  "title": "Insurance",
+  "level": "industry-group",
+  "slug": "4030-insurance",
+  "description": "GICS industry group in the Financials sector; industries: Insurance.",
+  "parent": "40"
+ },
+ {
+  "code": "4510",
+  "title": "Software & Services",
+  "level": "industry-group",
+  "slug": "4510-software-services",
+  "description": "GICS industry group in the Information Technology sector; industries: IT Services; Software.",
+  "parent": "45"
+ },
+ {
+  "code": "4520",
+  "title": "Technology Hardware & Equipment",
+  "level": "industry-group",
+  "slug": "4520-technology-hardware-equipment",
+  "description": "GICS industry group in the Information Technology sector; industries: Communications Equipment; Technology Hardware, Storage & Peripherals; Electronic Equipment, Instruments & Components.",
+  "parent": "45"
+ },
+ {
+  "code": "4530",
+  "title": "Semiconductors & Semiconductor Equipment",
+  "level": "industry-group",
+  "slug": "4530-semiconductors-semiconductor-equipment",
+  "description": "GICS industry group in the Information Technology sector; industries: Semiconductors & Semiconductor Equipment.",
+  "parent": "45"
+ },
+ {
+  "code": "5010",
+  "title": "Telecommunication Services",
+  "level": "industry-group",
+  "slug": "5010-telecommunication-services",
+  "description": "GICS industry group in the Communication Services sector; industries: Diversified Telecommunication Services; Wireless Telecommunication Services.",
+  "parent": "50"
+ },
+ {
+  "code": "5020",
+  "title": "Media & Entertainment",
+  "level": "industry-group",
+  "slug": "5020-media-entertainment",
+  "description": "GICS industry group in the Communication Services sector; industries: Media; Entertainment; Interactive Media & Services.",
+  "parent": "50"
+ },
+ {
+  "code": "5510",
+  "title": "Utilities",
+  "level": "industry-group",
+  "slug": "5510-utilities",
+  "description": "GICS industry group in the Utilities sector; industries: Electric Utilities; Gas Utilities; Multi-Utilities; Water Utilities; Independent Power and Renewable Electricity Producers.",
+  "parent": "55"
+ },
+ {
+  "code": "6010",
+  "title": "Equity Real Estate Investment Trusts (REITs)",
+  "level": "industry-group",
+  "slug": "6010-equity-real-estate-investment-trusts-reits",
+  "description": "GICS industry group in the Real Estate sector; industries: Diversified REITs; Industrial REITs; Hotel & Resort REITs; Office REITs; Health Care REITs; Residential REITs; Retail REITs; Specialized REITs.",
+  "parent": "60"
+ },
+ {
+  "code": "6020",
+  "title": "Real Estate Management & Development",
+  "level": "industry-group",
+  "slug": "6020-real-estate-management-development",
+  "description": "GICS industry group in the Real Estate sector; industries: Real Estate Management & Development.",
+  "parent": "60"
+ },
+ {
+  "code": "101010",
+  "title": "Energy Equipment & Services",
+  "level": "industry",
+  "slug": "101010-energy-equipment-services",
+  "description": "GICS industry in the Energy industry group; sub-industries: Oil & Gas Drilling; Oil & Gas Equipment & Services.",
+  "parent": "1010"
+ },
+ {
+  "code": "101020",
+  "title": "Oil, Gas & Consumable Fuels",
+  "level": "industry",
+  "slug": "101020-oil-gas-consumable-fuels",
+  "description": "GICS industry in the Energy industry group; sub-industries: Integrated Oil & Gas; Oil & Gas Exploration & Production; Oil & Gas Refining & Marketing; Oil & Gas Storage & Transportation; Coal & Consumable Fuels.",
+  "parent": "1010"
+ },
+ {
+  "code": "151010",
+  "title": "Chemicals",
+  "level": "industry",
+  "slug": "151010-chemicals",
+  "description": "GICS industry in the Materials industry group; sub-industries: Commodity Chemicals; Diversified Chemicals; Fertilizers & Agricultural Chemicals; Industrial Gases; Specialty Chemicals.",
+  "parent": "1510"
+ },
+ {
+  "code": "151020",
+  "title": "Construction Materials",
+  "level": "industry",
+  "slug": "151020-construction-materials",
+  "description": "GICS industry in the Materials industry group; sub-industries: Construction Materials.",
+  "parent": "1510"
+ },
+ {
+  "code": "151030",
+  "title": "Containers & Packaging",
+  "level": "industry",
+  "slug": "151030-containers-packaging",
+  "description": "GICS industry in the Materials industry group; sub-industries: Metal, Glass & Plastic Containers; Paper & Plastic Packaging Products & Materials.",
+  "parent": "1510"
+ },
+ {
+  "code": "151040",
+  "title": "Metals & Mining",
+  "level": "industry",
+  "slug": "151040-metals-mining",
+  "description": "GICS industry in the Materials industry group; sub-industries: Aluminum; Diversified Metals & Mining; Copper; Gold; Precious Metals & Minerals; Silver; Steel.",
+  "parent": "1510"
+ },
+ {
+  "code": "151050",
+  "title": "Paper & Forest Products",
+  "level": "industry",
+  "slug": "151050-paper-forest-products",
+  "description": "GICS industry in the Materials industry group; sub-industries: Forest Products; Paper Products.",
+  "parent": "1510"
+ },
+ {
+  "code": "201010",
+  "title": "Aerospace & Defense",
+  "level": "industry",
+  "slug": "201010-aerospace-defense",
+  "description": "GICS industry in the Capital Goods industry group; sub-industries: Aerospace & Defense.",
+  "parent": "2010"
+ },
+ {
+  "code": "201020",
+  "title": "Building Products",
+  "level": "industry",
+  "slug": "201020-building-products",
+  "description": "GICS industry in the Capital Goods industry group; sub-industries: Building Products.",
+  "parent": "2010"
+ },
+ {
+  "code": "201030",
+  "title": "Construction & Engineering",
+  "level": "industry",
+  "slug": "201030-construction-engineering",
+  "description": "GICS industry in the Materials industry group; sub-industries: Construction & Engineering.",
+  "parent": "1510"
+ },
+ {
+  "code": "201040",
+  "title": "Electrical Equipment",
+  "level": "industry",
+  "slug": "201040-electrical-equipment",
+  "description": "GICS industry in the Materials industry group; sub-industries: Electrical Components & Equipment; Heavy Electrical Equipment.",
+  "parent": "1510"
+ },
+ {
+  "code": "201050",
+  "title": "Industrial Conglomerates",
+  "level": "industry",
+  "slug": "201050-industrial-conglomerates",
+  "description": "GICS industry in the Materials industry group; sub-industries: Industrial Conglomerates.",
+  "parent": "1510"
+ },
+ {
+  "code": "201060",
+  "title": "Machinery",
+  "level": "industry",
+  "slug": "201060-machinery",
+  "description": "GICS industry in the Materials industry group; sub-industries: Construction Machinery & Heavy Transportation Equipment; Agricultural & Farm Machinery; Industrial Machinery & Supplies & Components.",
+  "parent": "1510"
+ },
+ {
+  "code": "201070",
+  "title": "Trading Companies & Distributors",
+  "level": "industry",
+  "slug": "201070-trading-companies-distributors",
+  "description": "GICS industry in the Materials industry group; sub-industries: Trading Companies & Distributors.",
+  "parent": "1510"
+ },
+ {
+  "code": "202010",
+  "title": "Commercial Services & Supplies",
+  "level": "industry",
+  "slug": "202010-commercial-services-supplies",
+  "description": "GICS industry in the Commercial & Professional Services industry group; sub-industries: Commercial Printing; Environmental & Facilities Services; Office Services & Supplies; Diversified Support Services; Security & Alarm Services.",
+  "parent": "2020"
+ },
+ {
+  "code": "202020",
+  "title": "Professional Services",
+  "level": "industry",
+  "slug": "202020-professional-services",
+  "description": "GICS industry in the Commercial & Professional Services industry group; sub-industries: Human Resource & Employment Services; Research & Consulting Services; Data Processing & Outsourced Services.",
+  "parent": "2020"
+ },
+ {
+  "code": "203010",
+  "title": "Air Freight & Logistics",
+  "level": "industry",
+  "slug": "203010-air-freight-logistics",
+  "description": "GICS industry in the Transportation industry group; sub-industries: Air Freight & Logistics.",
+  "parent": "2030"
+ },
+ {
+  "code": "203020",
+  "title": "Passenger Airlines",
+  "level": "industry",
+  "slug": "203020-passenger-airlines",
+  "description": "GICS industry in the Transportation industry group; sub-industries: Passenger Airlines.",
+  "parent": "2030"
+ },
+ {
+  "code": "203030",
+  "title": "Marine Transportation",
+  "level": "industry",
+  "slug": "203030-marine-transportation",
+  "description": "GICS industry in the Transportation industry group; sub-industries: Marine Transportation.",
+  "parent": "2030"
+ },
+ {
+  "code": "203040",
+  "title": "Ground Transportation",
+  "level": "industry",
+  "slug": "203040-ground-transportation",
+  "description": "GICS industry in the Transportation industry group; sub-industries: Rail Transportation; Cargo Ground Transportation; Passenger Ground Transportation.",
+  "parent": "2030"
+ },
+ {
+  "code": "203050",
+  "title": "Transportation Infrastructure",
+  "level": "industry",
+  "slug": "203050-transportation-infrastructure",
+  "description": "GICS industry in the Transportation industry group; sub-industries: Airport Services; Highways & Railtracks; Marine Ports & Services.",
+  "parent": "2030"
+ },
+ {
+  "code": "251010",
+  "title": "Automobile Components",
+  "level": "industry",
+  "slug": "251010-automobile-components",
+  "description": "GICS industry in the Automobiles & Components industry group; sub-industries: Automotive Parts & Equipment; Tires & Rubber.",
+  "parent": "2510"
+ },
+ {
+  "code": "251020",
+  "title": "Automobiles",
+  "level": "industry",
+  "slug": "251020-automobiles",
+  "description": "GICS industry in the Automobiles & Components industry group; sub-industries: Automobile Manufacturers; Motorcycle Manufacturers.",
+  "parent": "2510"
+ },
+ {
+  "code": "252010",
+  "title": "Household Durables",
+  "level": "industry",
+  "slug": "252010-household-durables",
+  "description": "GICS industry in the Consumer Durables & Apparel industry group; sub-industries: Consumer Electronics; Home Furnishings; Homebuilding; Household Appliances; Housewares & Specialties.",
+  "parent": "2520"
+ },
+ {
+  "code": "252020",
+  "title": "Leisure Products",
+  "level": "industry",
+  "slug": "252020-leisure-products",
+  "description": "GICS industry in the Consumer Durables & Apparel industry group; sub-industries: Leisure Products.",
+  "parent": "2520"
+ },
+ {
+  "code": "252030",
+  "title": "Textiles, Apparel & Luxury Goods",
+  "level": "industry",
+  "slug": "252030-textiles-apparel-luxury-goods",
+  "description": "GICS industry in the Consumer Durables & Apparel industry group; sub-industries: Apparel, Accessories & Luxury Goods; Footwear; Textiles.",
+  "parent": "2520"
+ },
+ {
+  "code": "253010",
+  "title": "Hotels, Restaurants & Leisure",
+  "level": "industry",
+  "slug": "253010-hotels-restaurants-leisure",
+  "description": "GICS industry in the Consumer Services industry group; sub-industries: Casinos & Gaming; Hotels, Resorts & Cruise Lines; Leisure Facilities; Restaurants.",
+  "parent": "2530"
+ },
+ {
+  "code": "253020",
+  "title": "Diversified Consumer Services",
+  "level": "industry",
+  "slug": "253020-diversified-consumer-services",
+  "description": "GICS industry in the Consumer Services industry group; sub-industries: Education Services; Specialized Consumer Services.",
+  "parent": "2530"
+ },
+ {
+  "code": "255010",
+  "title": "Distributors",
+  "level": "industry",
+  "slug": "255010-distributors",
+  "description": "GICS industry in the Consumer Discretionary Distribution & Retail industry group; sub-industries: Distributors.",
+  "parent": "2550"
+ },
+ {
+  "code": "255030",
+  "title": "Broadline Retail",
+  "level": "industry",
+  "slug": "255030-broadline-retail",
+  "description": "GICS industry in the Consumer Discretionary Distribution & Retail industry group; sub-industries: Broadline Retail.",
+  "parent": "2550"
+ },
+ {
+  "code": "255040",
+  "title": "Specialty Retail",
+  "level": "industry",
+  "slug": "255040-specialty-retail",
+  "description": "GICS industry in the Consumer Discretionary Distribution & Retail industry group; sub-industries: Apparel Retail; Computer & Electronics Retail; Home Improvement Retail; Other Specialty Retail; Automotive Retail; Homefurnishing Retail.",
+  "parent": "2550"
+ },
+ {
+  "code": "301010",
+  "title": "Consumer Staples Distribution & Retail",
+  "level": "industry",
+  "slug": "301010-consumer-staples-distribution-retail",
+  "description": "GICS industry in the Consumer Staples Distribution & Retail industry group; sub-industries: Drug Retail; Food Distributors; Food Retail; Consumer Staples Merchandise Retail.",
+  "parent": "3010"
+ },
+ {
+  "code": "302010",
+  "title": "Beverages",
+  "level": "industry",
+  "slug": "302010-beverages",
+  "description": "GICS industry in the Food, Beverage & Tobacco industry group; sub-industries: Brewers; Distillers & Vintners; Soft Drinks & Non-alcoholic Beverages.",
+  "parent": "3020"
+ },
+ {
+  "code": "302020",
+  "title": "Food Products",
+  "level": "industry",
+  "slug": "302020-food-products",
+  "description": "GICS industry in the Food, Beverage & Tobacco industry group; sub-industries: Agricultural Products & Services; Packaged Foods & Meats.",
+  "parent": "3020"
+ },
+ {
+  "code": "302030",
+  "title": "Tobacco",
+  "level": "industry",
+  "slug": "302030-tobacco",
+  "description": "GICS industry in the Food, Beverage & Tobacco industry group; sub-industries: Tobacco.",
+  "parent": "3020"
+ },
+ {
+  "code": "303010",
+  "title": "Household Products",
+  "level": "industry",
+  "slug": "303010-household-products",
+  "description": "GICS industry in the Household & Personal Products industry group; sub-industries: Household Products.",
+  "parent": "3030"
+ },
+ {
+  "code": "303020",
+  "title": "Personal Care Products",
+  "level": "industry",
+  "slug": "303020-personal-care-products",
+  "description": "GICS industry in the Household & Personal Products industry group; sub-industries: Personal Care Products.",
+  "parent": "3030"
+ },
+ {
+  "code": "351010",
+  "title": "Health Care Equipment & Supplies",
+  "level": "industry",
+  "slug": "351010-health-care-equipment-supplies",
+  "description": "GICS industry in the Health Care Equipment & Services industry group; sub-industries: Health Care Equipment; Health Care Supplies.",
+  "parent": "3510"
+ },
+ {
+  "code": "351020",
+  "title": "Health Care Providers & Services",
+  "level": "industry",
+  "slug": "351020-health-care-providers-services",
+  "description": "GICS industry in the Health Care Equipment & Services industry group; sub-industries: Health Care Distributors; Health Care Services; Health Care Facilities; Managed Health Care.",
+  "parent": "3510"
+ },
+ {
+  "code": "351030",
+  "title": "Health Care Technology",
+  "level": "industry",
+  "slug": "351030-health-care-technology",
+  "description": "GICS industry in the Health Care Equipment & Services industry group; sub-industries: Health Care Technology.",
+  "parent": "3510"
+ },
+ {
+  "code": "352010",
+  "title": "Biotechnology",
+  "level": "industry",
+  "slug": "352010-biotechnology",
+  "description": "GICS industry in the Pharmaceuticals, Biotechnology & Life Sciences industry group; sub-industries: Biotechnology.",
+  "parent": "3520"
+ },
+ {
+  "code": "352020",
+  "title": "Pharmaceuticals",
+  "level": "industry",
+  "slug": "352020-pharmaceuticals",
+  "description": "GICS industry in the Pharmaceuticals, Biotechnology & Life Sciences industry group; sub-industries: Pharmaceuticals.",
+  "parent": "3520"
+ },
+ {
+  "code": "352030",
+  "title": "Life Sciences Tools & Services",
+  "level": "industry",
+  "slug": "352030-life-sciences-tools-services",
+  "description": "GICS industry in the Pharmaceuticals, Biotechnology & Life Sciences industry group; sub-industries: Life Sciences Tools & Services.",
+  "parent": "3520"
+ },
+ {
+  "code": "401010",
+  "title": "Banks",
+  "level": "industry",
+  "slug": "401010-banks",
+  "description": "GICS industry in the Banks industry group; sub-industries: Diversified Banks; Regional Banks.",
+  "parent": "4010"
+ },
+ {
+  "code": "402010",
+  "title": "Financial Services",
+  "level": "industry",
+  "slug": "402010-financial-services",
+  "description": "GICS industry in the Financial Services industry group; sub-industries: Diversified Financial Services; Multi-Sector Holdings; Specialized Finance; Commercial & Residential Mortgage Finance; Transaction & Payment Processing Services.",
+  "parent": "4020"
+ },
+ {
+  "code": "402020",
+  "title": "Consumer Finance",
+  "level": "industry",
+  "slug": "402020-consumer-finance",
+  "description": "GICS industry in the Financial Services industry group; sub-industries: Consumer Finance.",
+  "parent": "4020"
+ },
+ {
+  "code": "402030",
+  "title": "Capital Markets",
+  "level": "industry",
+  "slug": "402030-capital-markets",
+  "description": "GICS industry in the Financial Services industry group; sub-industries: Asset Management & Custody Banks; Investment Banking & Brokerage; Diversified Capital Markets; Financial Exchanges & Data.",
+  "parent": "4020"
+ },
+ {
+  "code": "402040",
+  "title": "Mortgage Real Estate Investment Trusts (REITs)",
+  "level": "industry",
+  "slug": "402040-mortgage-real-estate-investment-trusts-reits",
+  "description": "GICS industry in the Financial Services industry group; sub-industries: Mortgage REITs.",
+  "parent": "4020"
+ },
+ {
+  "code": "403010",
+  "title": "Insurance",
+  "level": "industry",
+  "slug": "403010-insurance",
+  "description": "GICS industry in the Insurance industry group; sub-industries: Insurance Brokers; Life & Health Insurance; Multi-line Insurance; Property & Casualty Insurance; Reinsurance.",
+  "parent": "4030"
+ },
+ {
+  "code": "451020",
+  "title": "IT Services",
+  "level": "industry",
+  "slug": "451020-it-services",
+  "description": "GICS industry in the Software & Services industry group; sub-industries: IT Consulting & Other Services; Internet Services & Infrastructure.",
+  "parent": "4510"
+ },
+ {
+  "code": "451030",
+  "title": "Software",
+  "level": "industry",
+  "slug": "451030-software",
+  "description": "GICS industry in the Software & Services industry group; sub-industries: Application Software; Systems Software.",
+  "parent": "4510"
+ },
+ {
+  "code": "452010",
+  "title": "Communications Equipment",
+  "level": "industry",
+  "slug": "452010-communications-equipment",
+  "description": "GICS industry in the Technology Hardware & Equipment industry group; sub-industries: Communications Equipment.",
+  "parent": "4520"
+ },
+ {
+  "code": "452020",
+  "title": "Technology Hardware, Storage & Peripherals",
+  "level": "industry",
+  "slug": "452020-technology-hardware-storage-peripherals",
+  "description": "GICS industry in the Technology Hardware & Equipment industry group; sub-industries: Technology Hardware, Storage & Peripherals.",
+  "parent": "4520"
+ },
+ {
+  "code": "452030",
+  "title": "Electronic Equipment, Instruments & Components",
+  "level": "industry",
+  "slug": "452030-electronic-equipment-instruments-components",
+  "description": "GICS industry in the Technology Hardware & Equipment industry group; sub-industries: Electronic Equipment & Instruments; Electronic Components; Electronic Manufacturing Services; Technology Distributors.",
+  "parent": "4520"
+ },
+ {
+  "code": "453010",
+  "title": "Semiconductors & Semiconductor Equipment",
+  "level": "industry",
+  "slug": "453010-semiconductors-semiconductor-equipment",
+  "description": "GICS industry in the Semiconductors & Semiconductor Equipment industry group; sub-industries: Semiconductor Materials & Equipment; Semiconductors.",
+  "parent": "4530"
+ },
+ {
+  "code": "501010",
+  "title": "Diversified Telecommunication Services",
+  "level": "industry",
+  "slug": "501010-diversified-telecommunication-services",
+  "description": "GICS industry in the Telecommunication Services industry group; sub-industries: Alternative Carriers; Integrated Telecommunication Services.",
+  "parent": "5010"
+ },
+ {
+  "code": "501020",
+  "title": "Wireless Telecommunication Services",
+  "level": "industry",
+  "slug": "501020-wireless-telecommunication-services",
+  "description": "GICS industry in the Telecommunication Services industry group; sub-industries: Wireless Telecommunication Services.",
+  "parent": "5010"
+ },
+ {
+  "code": "502010",
+  "title": "Media",
+  "level": "industry",
+  "slug": "502010-media",
+  "description": "GICS industry in the Media & Entertainment industry group; sub-industries: Advertising; Broadcasting; Cable & Satellite; Publishing.",
+  "parent": "5020"
+ },
+ {
+  "code": "502020",
+  "title": "Entertainment",
+  "level": "industry",
+  "slug": "502020-entertainment",
+  "description": "GICS industry in the Media & Entertainment industry group; sub-industries: Movies & Entertainment; Interactive Home Entertainment.",
+  "parent": "5020"
+ },
+ {
+  "code": "502030",
+  "title": "Interactive Media & Services",
+  "level": "industry",
+  "slug": "502030-interactive-media-services",
+  "description": "GICS industry in the Media & Entertainment industry group; sub-industries: Interactive Media & Services.",
+  "parent": "5020"
+ },
+ {
+  "code": "551010",
+  "title": "Electric Utilities",
+  "level": "industry",
+  "slug": "551010-electric-utilities",
+  "description": "GICS industry in the Utilities industry group; sub-industries: Electric Utilities.",
+  "parent": "5510"
+ },
+ {
+  "code": "551020",
+  "title": "Gas Utilities",
+  "level": "industry",
+  "slug": "551020-gas-utilities",
+  "description": "GICS industry in the Utilities industry group; sub-industries: Gas Utilities.",
+  "parent": "5510"
+ },
+ {
+  "code": "551030",
+  "title": "Multi-Utilities",
+  "level": "industry",
+  "slug": "551030-multi-utilities",
+  "description": "GICS industry in the Utilities industry group; sub-industries: Multi-Utilities.",
+  "parent": "5510"
+ },
+ {
+  "code": "551040",
+  "title": "Water Utilities",
+  "level": "industry",
+  "slug": "551040-water-utilities",
+  "description": "GICS industry in the Utilities industry group; sub-industries: Water Utilities.",
+  "parent": "5510"
+ },
+ {
+  "code": "551050",
+  "title": "Independent Power and Renewable Electricity Producers",
+  "level": "industry",
+  "slug": "551050-independent-power-and-renewable-electricity-producers",
+  "description": "GICS industry in the Utilities industry group; sub-industries: Independent Power Producers & Energy Traders; Renewable Electricity.",
+  "parent": "5510"
+ },
+ {
+  "code": "601010",
+  "title": "Diversified REITs",
+  "level": "industry",
+  "slug": "601010-diversified-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Diversified REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601025",
+  "title": "Industrial REITs",
+  "level": "industry",
+  "slug": "601025-industrial-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Industrial REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601030",
+  "title": "Hotel & Resort REITs",
+  "level": "industry",
+  "slug": "601030-hotel-resort-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Hotel & Resort REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601040",
+  "title": "Office REITs",
+  "level": "industry",
+  "slug": "601040-office-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Office REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601050",
+  "title": "Health Care REITs",
+  "level": "industry",
+  "slug": "601050-health-care-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Health Care REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601060",
+  "title": "Residential REITs",
+  "level": "industry",
+  "slug": "601060-residential-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Multi-Family Residential REITs; Single-Family Residential REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601070",
+  "title": "Retail REITs",
+  "level": "industry",
+  "slug": "601070-retail-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Retail REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "601080",
+  "title": "Specialized REITs",
+  "level": "industry",
+  "slug": "601080-specialized-reits",
+  "description": "GICS industry in the Equity Real Estate Investment Trusts (REITs) industry group; sub-industries: Other Specialized REITs; Self-Storage REITs; Telecom Tower REITs; Timber REITs; Data Center REITs.",
+  "parent": "6010"
+ },
+ {
+  "code": "602010",
+  "title": "Real Estate Management & Development",
+  "level": "industry",
+  "slug": "602010-real-estate-management-development",
+  "description": "GICS industry in the Real Estate Management & Development industry group; sub-industries: Diversified Real Estate Activities; Real Estate Operating Companies; Real Estate Development; Real Estate Services.",
+  "parent": "6020"
+ },
+ {
+  "code": "10101010",
+  "title": "Oil & Gas Drilling",
+  "level": "sub-industry",
+  "slug": "10101010-oil-gas-drilling",
+  "description": "Drilling contractors or owners of drilling rigs that contract their services for drilling wells.",
+  "parent": "101010"
+ },
+ {
+  "code": "10101020",
+  "title": "Oil & Gas Equipment & Services",
+  "level": "sub-industry",
+  "slug": "10101020-oil-gas-equipment-services",
+  "description": "Manufacturers of equipment, including drilling rigs and equipment, and providers of supplies and services to companies involved in the drilling, evaluation and completion of oil and gas wells.",
+  "parent": "101010"
+ },
+ {
+  "code": "10102010",
+  "title": "Integrated Oil & Gas",
+  "level": "sub-industry",
+  "slug": "10102010-integrated-oil-gas",
+  "description": "Integrated oil companies engaged in the exploration & production of oil and gas, as well as at least one other significant activity in either refining, marketing and transportation, or chemicals.",
+  "parent": "101020"
+ },
+ {
+  "code": "10102020",
+  "title": "Oil & Gas Exploration & Production",
+  "level": "sub-industry",
+  "slug": "10102020-oil-gas-exploration-production",
+  "description": "Companies engaged in the exploration and production of oil and gas not classified elsewhere.",
+  "parent": "101020"
+ },
+ {
+  "code": "10102030",
+  "title": "Oil & Gas Refining & Marketing",
+  "level": "sub-industry",
+  "slug": "10102030-oil-gas-refining-marketing",
+  "description": "Companies engaged in the refining and marketing of oil, gas and/or refined products not classified in the Integrated Oil & Gas or Independent Power Producers & Energy Traders Sub-Industries.",
+  "parent": "101020"
+ },
+ {
+  "code": "10102040",
+  "title": "Oil & Gas Storage & Transportation",
+  "level": "sub-industry",
+  "slug": "10102040-oil-gas-storage-transportation",
+  "description": "Companies engaged in the storage and/or transportation of oil, gas and/or refined products. Includes diversified midstream natural gas companies, oil and refined product pipelines, coal slurry pipelines and oil & gas shipping companies.",
+  "parent": "101020"
+ },
+ {
+  "code": "10102050",
+  "title": "Coal & Consumable Fuels",
+  "level": "sub-industry",
+  "slug": "10102050-coal-consumable-fuels",
+  "description": "Companies primarily involved in the production and mining of coal, related products and other consumable fuels related to the generation of energy. Excludes companies primarily producing gases classified in the Industrial Gases Sub-Industry and companies primarily mining for metallurgical (coking) coal used for steel production.",
+  "parent": "101020"
+ },
+ {
+  "code": "15101010",
+  "title": "Commodity Chemicals",
+  "level": "sub-industry",
+  "slug": "15101010-commodity-chemicals",
+  "description": "Companies that primarily produce industrial chemicals and basic chemicals. Including but not limited to plastics, synthetic fibers, films, commodity-based paints & pigments, explosives and petrochemicals. Excludes chemical companies classified in the Diversified Chemicals, Fertilizers & Agricultural Chemicals, Industrial Gases, or Specialty Chemicals Sub-Industries.",
+  "parent": "151010"
+ },
+ {
+  "code": "15101020",
+  "title": "Diversified Chemicals",
+  "level": "sub-industry",
+  "slug": "15101020-diversified-chemicals",
+  "description": "Manufacturers of a diversified range of chemical products not classified in the Industrial Gases, Commodity Chemicals, Specialty Chemicals or Fertilizers & Agricultural Chemicals Sub-Industries.",
+  "parent": "151010"
+ },
+ {
+  "code": "15101030",
+  "title": "Fertilizers & Agricultural Chemicals",
+  "level": "sub-industry",
+  "slug": "15101030-fertilizers-agricultural-chemicals",
+  "description": "Producers of fertilizers, pesticides, potash or other agriculture-related chemicals not classified elsewhere.",
+  "parent": "151010"
+ },
+ {
+  "code": "15101040",
+  "title": "Industrial Gases",
+  "level": "sub-industry",
+  "slug": "15101040-industrial-gases",
+  "description": "Manufacturers of industrial gases.",
+  "parent": "151010"
+ },
+ {
+  "code": "15101050",
+  "title": "Specialty Chemicals",
+  "level": "sub-industry",
+  "slug": "15101050-specialty-chemicals",
+  "description": "Companies that primarily produce high value-added chemicals used in the manufacture of a wide variety of products, including but not limited to fine chemicals, additives, advanced polymers, adhesives, sealants and specialty paints, pigments and coatings.",
+  "parent": "151010"
+ },
+ {
+  "code": "15102010",
+  "title": "Construction Materials",
+  "level": "sub-industry",
+  "slug": "15102010-construction-materials",
+  "description": "Manufacturers of construction materials including sand, clay, gypsum, lime, aggregates, cement, concrete and bricks. Other finished or semi-finished building materials are classified in the Building Products Sub-Industry.",
+  "parent": "151020"
+ },
+ {
+  "code": "15103010",
+  "title": "Metal, Glass & Plastic Containers",
+  "level": "sub-industry",
+  "slug": "15103010-metal-glass-plastic-containers",
+  "description": "Manufacturers of metal, glass or plastic containers. Includes corks and caps.",
+  "parent": "151030"
+ },
+ {
+  "code": "15103020",
+  "title": "Paper & Plastic Packaging Products & Materials",
+  "level": "sub-industry",
+  "slug": "15103020-paper-plastic-packaging-products-materials",
+  "description": "Manufacturers of paper and cardboard containers and packaging.",
+  "parent": "151030"
+ },
+ {
+  "code": "15104010",
+  "title": "Aluminum",
+  "level": "sub-industry",
+  "slug": "15104010-aluminum",
+  "description": "Producers of aluminum and related products, including companies that mine or process bauxite and companies that recycle aluminum to produce finished or semi-finished products. Excludes companies that primarily produce aluminum building materials classified in the Building Products Sub-Industry.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104020",
+  "title": "Diversified Metals & Mining",
+  "level": "sub-industry",
+  "slug": "15104020-diversified-metals-mining",
+  "description": "Companies engaged in the diversified production or extraction of metals and minerals not classified elsewhere. Including, but not limited to, nonferrous metal mining (except bauxite), salt and borate mining, phosphate rock mining, and diversified mining operations. Excludes iron ore mining, classified in the Steel Sub-Industry, bauxite mining, classified in the Aluminum Sub-Industry, and coal mining, classified in either the Steel or Coal & Consumable Fuels Sub-Industries.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104025",
+  "title": "Copper",
+  "level": "sub-industry",
+  "slug": "15104025-copper",
+  "description": "Companies involved primarily in copper ore mining.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104030",
+  "title": "Gold",
+  "level": "sub-industry",
+  "slug": "15104030-gold",
+  "description": "Producers of gold and related products, including companies that mine or process gold and the South African finance houses which primarily invest in, but do not operate, gold mines.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104040",
+  "title": "Precious Metals & Minerals",
+  "level": "sub-industry",
+  "slug": "15104040-precious-metals-minerals",
+  "description": "Companies mining precious metals and minerals not classified in the Gold Sub-Industry. Includes companies primarily mining platinum.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104045",
+  "title": "Silver",
+  "level": "sub-industry",
+  "slug": "15104045-silver",
+  "description": "Companies primarily mining silver. Excludes companies classified in the Gold or Precious Metals & Minerals Sub-Industries.",
+  "parent": "151040"
+ },
+ {
+  "code": "15104050",
+  "title": "Steel",
+  "level": "sub-industry",
+  "slug": "15104050-steel",
+  "description": "Producers of iron and steel and related products, including metallurgical (coking) coal mining used for steel production.",
+  "parent": "151040"
+ },
+ {
+  "code": "15105010",
+  "title": "Forest Products",
+  "level": "sub-industry",
+  "slug": "15105010-forest-products",
+  "description": "Manufacturers of timber and related wood products. Includes lumber for the building industry.",
+  "parent": "151050"
+ },
+ {
+  "code": "15105020",
+  "title": "Paper Products",
+  "level": "sub-industry",
+  "slug": "15105020-paper-products",
+  "description": "Manufacturers of all grades of paper. Excludes companies specializing in paper packaging classified in the Paper & Plastic Packaging Products & Materials Sub-Industry.",
+  "parent": "151050"
+ },
+ {
+  "code": "20101010",
+  "title": "Aerospace & Defense",
+  "level": "sub-industry",
+  "slug": "20101010-aerospace-defense",
+  "description": "Manufacturers of civil or military aerospace and defense equipment, parts or products. Includes defense electronics and space equipment.",
+  "parent": "201010"
+ },
+ {
+  "code": "20102010",
+  "title": "Building Products",
+  "level": "sub-industry",
+  "slug": "20102010-building-products",
+  "description": "Manufacturers of building components and home improvement products and equipment. Excludes lumber and plywood classified under Forest Products and cement and other materials classified in the Construction Materials Sub-Industry.",
+  "parent": "201020"
+ },
+ {
+  "code": "20103010",
+  "title": "Construction & Engineering",
+  "level": "sub-industry",
+  "slug": "20103010-construction-engineering",
+  "description": "Companies engaged in primarily non-residential construction. Includes civil engineering companies and large-scale contractors. Excludes companies classified in the Homebuilding Sub-Industry.",
+  "parent": "201030"
+ },
+ {
+  "code": "20104010",
+  "title": "Electrical Components & Equipment",
+  "level": "sub-industry",
+  "slug": "20104010-electrical-components-equipment",
+  "description": "Companies that produce electric cables and wires, electrical components or equipment not classified in the Heavy Electrical Equipment Sub-Industry.",
+  "parent": "201040"
+ },
+ {
+  "code": "20104020",
+  "title": "Heavy Electrical Equipment",
+  "level": "sub-industry",
+  "slug": "20104020-heavy-electrical-equipment",
+  "description": "Manufacturers of power-generating equipment and other heavy electrical equipment, including power turbines, heavy electrical machinery intended for fixed-use and large electrical systems. Excludes cables and wires, classified in the Electrical Components & Equipment Sub-Industry.",
+  "parent": "201040"
+ },
+ {
+  "code": "20105010",
+  "title": "Industrial Conglomerates",
+  "level": "sub-industry",
+  "slug": "20105010-industrial-conglomerates",
+  "description": "Diversified industrial companies with business activities in three or more sectors, none of which contributes a majority of revenues. Stakes held are predominantly of a controlling nature and stake holders maintain an operational interest in the running of the subsidiaries.",
+  "parent": "201050"
+ },
+ {
+  "code": "20106010",
+  "title": "Construction Machinery & Heavy Transportation Equipment",
+  "level": "sub-industry",
+  "slug": "20106010-construction-machinery-heavy-transportation-equipment",
+  "description": "Manufacturers of heavy duty trucks, rolling machinery, earth-moving and construction equipment, and manufacturers of related parts. Includes non-military shipbuilding.",
+  "parent": "201060"
+ },
+ {
+  "code": "20106015",
+  "title": "Agricultural & Farm Machinery",
+  "level": "sub-industry",
+  "slug": "20106015-agricultural-farm-machinery",
+  "description": "Companies manufacturing agricultural machinery, farm machinery, and their related parts. Includes machinery used for the production of crops and agricultural livestock, agricultural tractors, planting and fertilizing machinery, fertilizer and chemical application equipment, and grain dryers and blowers.",
+  "parent": "201060"
+ },
+ {
+  "code": "20106020",
+  "title": "Industrial Machinery & Supplies & Components",
+  "level": "sub-industry",
+  "slug": "20106020-industrial-machinery-supplies-components",
+  "description": "Manufacturers of industrial machinery and industrial components. Includes companies that manufacture presses, machine tools, compressors, pollution control equipment, elevators, escalators, insulators, pumps, roller bearings and other metal fabrications.",
+  "parent": "201060"
+ },
+ {
+  "code": "20107010",
+  "title": "Trading Companies & Distributors",
+  "level": "sub-industry",
+  "slug": "20107010-trading-companies-distributors",
+  "description": "Trading companies and other distributors of industrial equipment and products.",
+  "parent": "201070"
+ },
+ {
+  "code": "20201010",
+  "title": "Commercial Printing",
+  "level": "sub-industry",
+  "slug": "20201010-commercial-printing",
+  "description": "Companies providing commercial printing services. Includes printers primarily serving the media industry.",
+  "parent": "202010"
+ },
+ {
+  "code": "20201050",
+  "title": "Environmental & Facilities Services",
+  "level": "sub-industry",
+  "slug": "20201050-environmental-facilities-services",
+  "description": "Companies providing environmental and facilities maintenance services. Includes waste management, facilities management and pollution control services. Excludes large-scale water treatment systems classified in the Water Utilities Sub-Industry.",
+  "parent": "202010"
+ },
+ {
+  "code": "20201060",
+  "title": "Office Services & Supplies",
+  "level": "sub-industry",
+  "slug": "20201060-office-services-supplies",
+  "description": "Providers of office services and manufacturers of office supplies and equipment not classified elsewhere.",
+  "parent": "202010"
+ },
+ {
+  "code": "20201070",
+  "title": "Diversified Support Services",
+  "level": "sub-industry",
+  "slug": "20201070-diversified-support-services",
+  "description": "Companies primarily providing labor oriented support services to businesses and governments. Includes commercial cleaning services, dining & catering services, equipment repair services, industrial maintenance services, industrial auctioneers, storage & warehousing, transaction services, uniform rental services, and other business support services.",
+  "parent": "202010"
+ },
+ {
+  "code": "20201080",
+  "title": "Security & Alarm Services",
+  "level": "sub-industry",
+  "slug": "20201080-security-alarm-services",
+  "description": "Companies providing security and protection services to business and governments. Includes companies providing services such as correctional facilities, security & alarm services, armored transportation & guarding. Excludes companies providing security software classified under the Systems Software Sub-Industry and home security services classified under the Specialized Consumer Services Sub-Industry. Also excludes companies manufacturing security system equipment classified under the Electronic Equipment & Instruments Sub-Industry.",
+  "parent": "202010"
+ },
+ {
+  "code": "20202010",
+  "title": "Human Resource & Employment Services",
+  "level": "sub-industry",
+  "slug": "20202010-human-resource-employment-services",
+  "description": "Companies providing business support services relating to human capital management. This Sub-Industry includes employment agencies, employee training, payroll processing, benefit & retirement support services, corporate & job seeker recruitment services, and online job portals generating revenue from fees or commissions for offering recruitment services to companies or job seekers.",
+  "parent": "202020"
+ },
+ {
+  "code": "20202020",
+  "title": "Research & Consulting Services",
+  "level": "sub-industry",
+  "slug": "20202020-research-consulting-services",
+  "description": "Companies primarily providing research and consulting services to businesses and governments not classified elsewhere. Includes companies involved in management consulting services, architectural design, business information or scientific research, marketing, and testing & certification services. Excludes companies providing information technology consulting services classified in the IT Consulting & Other Services Sub-Industry.",
+  "parent": "202020"
+ },
+ {
+  "code": "20202030",
+  "title": "Data Processing & Outsourced Services",
+  "level": "sub-industry",
+  "slug": "20202030-data-processing-outsourced-services",
+  "description": "Providers of commercial data processing and/or business process outsourcing services. This Sub-Industry includes companies providing services for customer experience management, back-office automation, call center management, and investor communications.",
+  "parent": "202020"
+ },
+ {
+  "code": "20301010",
+  "title": "Air Freight & Logistics",
+  "level": "sub-industry",
+  "slug": "20301010-air-freight-logistics",
+  "description": "Companies providing air freight transportation, courier and logistics services, including package and mail delivery and customs agents. Excludes those companies classified in the Passenger Airlines, Marine Transportation, Cargo Ground Transportation and Passenger Ground Transportation Sub-Industries.",
+  "parent": "203010"
+ },
+ {
+  "code": "20302010",
+  "title": "Passenger Airlines",
+  "level": "sub-industry",
+  "slug": "20302010-passenger-airlines",
+  "description": "Companies providing primarily passenger air transportation.",
+  "parent": "203020"
+ },
+ {
+  "code": "20303010",
+  "title": "Marine Transportation",
+  "level": "sub-industry",
+  "slug": "20303010-marine-transportation",
+  "description": "Companies providing goods or passenger maritime transportation. Excludes cruise-ships classified in the Hotels, Resorts & Cruise Lines Sub-Industry.",
+  "parent": "203030"
+ },
+ {
+  "code": "20304010",
+  "title": "Rail Transportation",
+  "level": "sub-industry",
+  "slug": "20304010-rail-transportation",
+  "description": "Companies providing primarily goods and passenger rail transportation.",
+  "parent": "203040"
+ },
+ {
+  "code": "20304030",
+  "title": "Cargo Ground Transportation",
+  "level": "sub-industry",
+  "slug": "20304030-cargo-ground-transportation",
+  "description": "Companies providing ground transportation services for goods and freight.",
+  "parent": "203040"
+ },
+ {
+  "code": "20304040",
+  "title": "Passenger Ground Transportation",
+  "level": "sub-industry",
+  "slug": "20304040-passenger-ground-transportation",
+  "description": "Companies providing passenger ground transportation and related services, including bus, taxi, vehicle rental, ride sharing and on-demand ride sharing platforms, and other passenger logistics.",
+  "parent": "203040"
+ },
+ {
+  "code": "20305010",
+  "title": "Airport Services",
+  "level": "sub-industry",
+  "slug": "20305010-airport-services",
+  "description": "Operators of airports and companies providing related services.",
+  "parent": "203050"
+ },
+ {
+  "code": "20305020",
+  "title": "Highways & Railtracks",
+  "level": "sub-industry",
+  "slug": "20305020-highways-railtracks",
+  "description": "Owners and operators of roads, tunnels and railtracks.",
+  "parent": "203050"
+ },
+ {
+  "code": "20305030",
+  "title": "Marine Ports & Services",
+  "level": "sub-industry",
+  "slug": "20305030-marine-ports-services",
+  "description": "Owners and operators of marine ports and related services.",
+  "parent": "203050"
+ },
+ {
+  "code": "25101010",
+  "title": "Automotive Parts & Equipment",
+  "level": "sub-industry",
+  "slug": "25101010-automotive-parts-equipment",
+  "description": "Manufacturers of parts and accessories for automobiles and motorcycles. Excludes companies classified in the Tires & Rubber Sub-Industry.",
+  "parent": "251010"
+ },
+ {
+  "code": "25101020",
+  "title": "Tires & Rubber",
+  "level": "sub-industry",
+  "slug": "25101020-tires-rubber",
+  "description": "Manufacturers of tires and rubber.",
+  "parent": "251010"
+ },
+ {
+  "code": "25102010",
+  "title": "Automobile Manufacturers",
+  "level": "sub-industry",
+  "slug": "25102010-automobile-manufacturers",
+  "description": "Companies that produce mainly passenger automobiles and light trucks. Excludes companies producing mainly motorcycles and three-wheelers classified in the Motorcycle Manufacturers Sub-Industry and heavy duty trucks classified in the Construction Machinery & Heavy Transportation Equipment Sub-Industry.",
+  "parent": "251020"
+ },
+ {
+  "code": "25102020",
+  "title": "Motorcycle Manufacturers",
+  "level": "sub-industry",
+  "slug": "25102020-motorcycle-manufacturers",
+  "description": "Companies that produce motorcycles, scooters or three-wheelers. Excludes bicycles classified in the Leisure Products Sub-Industry.",
+  "parent": "251020"
+ },
+ {
+  "code": "25201010",
+  "title": "Consumer Electronics",
+  "level": "sub-industry",
+  "slug": "25201010-consumer-electronics",
+  "description": "Manufacturers of consumer electronics products including TVs, home audio equipment, game consoles, digital cameras, and related products. Excludes personal home computer manufacturers classified in the Technology Hardware, Storage & Peripherals Sub-Industry, and electric household appliances classified in the Household Appliances Sub-Industry.",
+  "parent": "252010"
+ },
+ {
+  "code": "25201020",
+  "title": "Home Furnishings",
+  "level": "sub-industry",
+  "slug": "25201020-home-furnishings",
+  "description": "Manufacturers of soft home furnishings or furniture, including upholstery, carpets and wall-coverings.",
+  "parent": "252010"
+ },
+ {
+  "code": "25201030",
+  "title": "Homebuilding",
+  "level": "sub-industry",
+  "slug": "25201030-homebuilding",
+  "description": "Residential construction companies. Includes manufacturers of prefabricated houses and semi-fixed manufactured homes.",
+  "parent": "252010"
+ },
+ {
+  "code": "25201040",
+  "title": "Household Appliances",
+  "level": "sub-industry",
+  "slug": "25201040-household-appliances",
+  "description": "Manufacturers of electric household appliances and related products. Includes manufacturers of power and hand tools, including garden improvement tools. Excludes TVs and other audio and video products classified in the Consumer Electronics Sub-Industry and personal computers classified in the Technology Hardware, Storage & Peripherals Sub-Industry.",
+  "parent": "252010"
+ },
+ {
+  "code": "25201050",
+  "title": "Housewares & Specialties",
+  "level": "sub-industry",
+  "slug": "25201050-housewares-specialties",
+  "description": "Manufacturers of durable household products, including cutlery, cookware, glassware, crystal, silverware, utensils, kitchenware and consumer specialties not classified elsewhere.",
+  "parent": "252010"
+ },
+ {
+  "code": "25202010",
+  "title": "Leisure Products",
+  "level": "sub-industry",
+  "slug": "25202010-leisure-products",
+  "description": "Manufacturers of leisure products and equipment including sports equipment, bicycles and toys.",
+  "parent": "252020"
+ },
+ {
+  "code": "25203010",
+  "title": "Apparel, Accessories & Luxury Goods",
+  "level": "sub-industry",
+  "slug": "25203010-apparel-accessories-luxury-goods",
+  "description": "Manufacturers of apparel, accessories & luxury goods. Includes companies primarily producing designer handbags, wallets, luggage, jewelry and watches. Excludes shoes classified in the Footwear Sub-Industry.",
+  "parent": "252030"
+ },
+ {
+  "code": "25203020",
+  "title": "Footwear",
+  "level": "sub-industry",
+  "slug": "25203020-footwear",
+  "description": "Manufacturers of footwear. Includes sport and leather shoes.",
+  "parent": "252030"
+ },
+ {
+  "code": "25203030",
+  "title": "Textiles",
+  "level": "sub-industry",
+  "slug": "25203030-textiles",
+  "description": "Manufacturers of textile and related products not classified in the Apparel, Accessories & Luxury Goods, Footwear or Home Furnishings Sub-Industries.",
+  "parent": "252030"
+ },
+ {
+  "code": "25301010",
+  "title": "Casinos & Gaming",
+  "level": "sub-industry",
+  "slug": "25301010-casinos-gaming",
+  "description": "Owners and operators of casinos and gaming facilities. Includes companies providing lottery and betting services.",
+  "parent": "253010"
+ },
+ {
+  "code": "25301020",
+  "title": "Hotels, Resorts & Cruise Lines",
+  "level": "sub-industry",
+  "slug": "25301020-hotels-resorts-cruise-lines",
+  "description": "Owners and operators of hotels, resorts and cruise-ships. Includes travel agencies, tour operators and related services not classified elsewhere . Excludes casino-hotels classified in the Casinos & Gaming Sub-Industry.",
+  "parent": "253010"
+ },
+ {
+  "code": "25301030",
+  "title": "Leisure Facilities",
+  "level": "sub-industry",
+  "slug": "25301030-leisure-facilities",
+  "description": "Owners and operators of leisure facilities, including sport and fitness centers, stadiums, golf courses and amusement parks not classified in the Movies & Entertainment Sub-Industry.",
+  "parent": "253010"
+ },
+ {
+  "code": "25301040",
+  "title": "Restaurants",
+  "level": "sub-industry",
+  "slug": "25301040-restaurants",
+  "description": "Owners and operators of restaurants, bars, pubs, fast-food or take-out facilities. Includes companies that provide food catering services.",
+  "parent": "253010"
+ },
+ {
+  "code": "25302010",
+  "title": "Education Services",
+  "level": "sub-industry",
+  "slug": "25302010-education-services",
+  "description": "Companies providing educational services, either on-line or through conventional teaching methods. Includes, private universities, correspondence teaching, providers of educational seminars, educational materials and technical education. Excludes companies providing employee education programs classified in the Human Resources & Employment Services Sub-Industry.",
+  "parent": "253020"
+ },
+ {
+  "code": "25302020",
+  "title": "Specialized Consumer Services",
+  "level": "sub-industry",
+  "slug": "25302020-specialized-consumer-services",
+  "description": "Companies providing consumer services not classified elsewhere. Includes residential services, home security, legal services, personal services, renovation & interior design services, consumer auctions and wedding & funeral services.",
+  "parent": "253020"
+ },
+ {
+  "code": "25501010",
+  "title": "Distributors",
+  "level": "sub-industry",
+  "slug": "25501010-distributors",
+  "description": "Distributors and wholesalers of general merchandise not classified elsewhere. Includes vehicle distributors.",
+  "parent": "255010"
+ },
+ {
+  "code": "25503030",
+  "title": "Broadline Retail",
+  "level": "sub-industry",
+  "slug": "25503030-broadline-retail",
+  "description": "Retailers offering a wide range of consumer discretionary merchandise. This Sub-Industry includes general and discount merchandise retailers, department stores and on-line retailers and marketplaces selling mostly consumer discretionary merchandise.",
+  "parent": "255030"
+ },
+ {
+  "code": "25504010",
+  "title": "Apparel Retail",
+  "level": "sub-industry",
+  "slug": "25504010-apparel-retail",
+  "description": "Retailers specialized mainly in apparel and accessories.",
+  "parent": "255040"
+ },
+ {
+  "code": "25504020",
+  "title": "Computer & Electronics Retail",
+  "level": "sub-industry",
+  "slug": "25504020-computer-electronics-retail",
+  "description": "Owners and operators of consumer electronics, computers, video and related products retail stores.",
+  "parent": "255040"
+ },
+ {
+  "code": "25504030",
+  "title": "Home Improvement Retail",
+  "level": "sub-industry",
+  "slug": "25504030-home-improvement-retail",
+  "description": "Owners and operators of home and garden improvement retail stores. Includes stores offering building materials and supplies.",
+  "parent": "255040"
+ },
+ {
+  "code": "25504040",
+  "title": "Other Specialty Retail",
+  "level": "sub-industry",
+  "slug": "25504040-other-specialty-retail",
+  "description": "Owners and operators of specialty retail stores not classified elsewhere. Includes jewelry stores, toy stores, office supply stores, health & vision care stores, and book & entertainment stores.",
+  "parent": "255040"
+ },
+ {
+  "code": "25504050",
+  "title": "Automotive Retail",
+  "level": "sub-industry",
+  "slug": "25504050-automotive-retail",
+  "description": "Owners and operators of stores specializing in automotive retail. Includes auto dealers, gas stations, and retailers of auto accessories, motorcycles & parts, automotive glass, and automotive equipment & parts.",
+  "parent": "255040"
+ },
+ {
+  "code": "25504060",
+  "title": "Homefurnishing Retail",
+  "level": "sub-industry",
+  "slug": "25504060-homefurnishing-retail",
+  "description": "Owners and operators of furniture and home furnishings retail stores. Includes residential furniture, homefurnishings, housewares, and interior design. Excludes home and garden improvement stores, classified in the Home Improvement Retail Sub-Industry.",
+  "parent": "255040"
+ },
+ {
+  "code": "30101010",
+  "title": "Drug Retail",
+  "level": "sub-industry",
+  "slug": "30101010-drug-retail",
+  "description": "Owners and operators of primarily drug retail stores and pharmacies.",
+  "parent": "301010"
+ },
+ {
+  "code": "30101020",
+  "title": "Food Distributors",
+  "level": "sub-industry",
+  "slug": "30101020-food-distributors",
+  "description": "Distributors of food products to other companies and not directly to the consumer.",
+  "parent": "301010"
+ },
+ {
+  "code": "30101030",
+  "title": "Food Retail",
+  "level": "sub-industry",
+  "slug": "30101030-food-retail",
+  "description": "Owners and operators of primarily food retail stores.",
+  "parent": "301010"
+ },
+ {
+  "code": "30101040",
+  "title": "Consumer Staples Merchandise Retail",
+  "level": "sub-industry",
+  "slug": "30101040-consumer-staples-merchandise-retail",
+  "description": "Retailers offering a wide range of consumer staples merchandise such as food, household, and personal care products. This Sub-Industry includes hypermarkets, super centers and other consumer staples retailers such as discount retail spaces and on-line marketplaces selling mostly consumer staples goods.",
+  "parent": "301010"
+ },
+ {
+  "code": "30201010",
+  "title": "Brewers",
+  "level": "sub-industry",
+  "slug": "30201010-brewers",
+  "description": "Producers of beer and malt liquors. Includes breweries not classified in the Restaurants Sub-Industry.",
+  "parent": "302010"
+ },
+ {
+  "code": "30201020",
+  "title": "Distillers & Vintners",
+  "level": "sub-industry",
+  "slug": "30201020-distillers-vintners",
+  "description": "Distillers, vintners and producers of alcoholic beverages not classified in the Brewers Sub-Industry.",
+  "parent": "302010"
+ },
+ {
+  "code": "30201030",
+  "title": "Soft Drinks & Non-alcoholic Beverages",
+  "level": "sub-industry",
+  "slug": "30201030-soft-drinks-non-alcoholic-beverages",
+  "description": "Producers of non-alcoholic beverages including mineral waters. Excludes producers of milk classified in the Packaged Foods & Meats Sub-Industry.",
+  "parent": "302010"
+ },
+ {
+  "code": "30202010",
+  "title": "Agricultural Products & Services",
+  "level": "sub-industry",
+  "slug": "30202010-agricultural-products-services",
+  "description": "Producers of agricultural products. Includes crop growers, owners of plantations and companies that produce and process foods but do not package and market them. Excludes companies classified in the Forest Products Sub-Industry and those that package and market the food products classified in the Packaged Foods & Meats Sub-Industry.",
+  "parent": "302020"
+ },
+ {
+  "code": "30202030",
+  "title": "Packaged Foods & Meats",
+  "level": "sub-industry",
+  "slug": "30202030-packaged-foods-meats",
+  "description": "Producers of packaged foods including dairy products, fruit juices, meats, poultry, fish and pet foods.",
+  "parent": "302020"
+ },
+ {
+  "code": "30203010",
+  "title": "Tobacco",
+  "level": "sub-industry",
+  "slug": "30203010-tobacco",
+  "description": "Manufacturers of cigarettes and other tobacco products.",
+  "parent": "302030"
+ },
+ {
+  "code": "30301010",
+  "title": "Household Products",
+  "level": "sub-industry",
+  "slug": "30301010-household-products",
+  "description": "Producers of non-durable household products, including detergents, soaps, diapers and other tissue and household paper products not classified in the Paper Products Sub-Industry.",
+  "parent": "303010"
+ },
+ {
+  "code": "30302010",
+  "title": "Personal Care Products",
+  "level": "sub-industry",
+  "slug": "30302010-personal-care-products",
+  "description": "Manufacturers of personal and beauty care products, including cosmetics and perfumes.",
+  "parent": "303020"
+ },
+ {
+  "code": "35101010",
+  "title": "Health Care Equipment",
+  "level": "sub-industry",
+  "slug": "35101010-health-care-equipment",
+  "description": "Manufacturers of health care equipment and devices. Includes medical instruments, drug delivery systems, cardiovascular & orthopedic devices, and diagnostic equipment.",
+  "parent": "351010"
+ },
+ {
+  "code": "35101020",
+  "title": "Health Care Supplies",
+  "level": "sub-industry",
+  "slug": "35101020-health-care-supplies",
+  "description": "Manufacturers of health care supplies and medical products not classified elsewhere. Includes eye care products, hospital supplies, and safety needle & syringe devices.",
+  "parent": "351010"
+ },
+ {
+  "code": "35102010",
+  "title": "Health Care Distributors",
+  "level": "sub-industry",
+  "slug": "35102010-health-care-distributors",
+  "description": "Distributors and wholesalers of health care products not classified elsewhere.",
+  "parent": "351020"
+ },
+ {
+  "code": "35102015",
+  "title": "Health Care Services",
+  "level": "sub-industry",
+  "slug": "35102015-health-care-services",
+  "description": "Providers of patient health care services not classified elsewhere. Includes dialysis centers, lab testing services, and pharmacy management services. Also includes companies providing business support services to health care providers, such as clerical support services, collection agency services, staffing services and outsourced sales & marketing services.",
+  "parent": "351020"
+ },
+ {
+  "code": "35102020",
+  "title": "Health Care Facilities",
+  "level": "sub-industry",
+  "slug": "35102020-health-care-facilities",
+  "description": "Owners and operators of health care facilities, including hospitals, nursing homes, rehabilitation centers and animal hospitals.",
+  "parent": "351020"
+ },
+ {
+  "code": "35102030",
+  "title": "Managed Health Care",
+  "level": "sub-industry",
+  "slug": "35102030-managed-health-care",
+  "description": "Owners and operators of Health Maintenance Organizations (HMOs) and other managed plans.",
+  "parent": "351020"
+ },
+ {
+  "code": "35103010",
+  "title": "Health Care Technology",
+  "level": "sub-industry",
+  "slug": "35103010-health-care-technology",
+  "description": "Companies providing information technology services primarily to health care providers. Includes companies providing application, systems and/or data processing software, internet-based tools, and IT consulting services to doctors, hospitals or businesses operating primarily in the Health Care Sector.",
+  "parent": "351030"
+ },
+ {
+  "code": "35201010",
+  "title": "Biotechnology",
+  "level": "sub-industry",
+  "slug": "35201010-biotechnology",
+  "description": "Companies primarily engaged in the research, development, manufacturing and/or marketing of products based on genetic analysis and genetic engineering. Includes companies specializing in protein-based therapeutics to treat human diseases. Excludes companies manufacturing products using biotechnology but without a health care application.",
+  "parent": "352010"
+ },
+ {
+  "code": "35202010",
+  "title": "Pharmaceuticals",
+  "level": "sub-industry",
+  "slug": "35202010-pharmaceuticals",
+  "description": "Companies engaged in the research, development or production of pharmaceuticals. Includes veterinary drugs.",
+  "parent": "352020"
+ },
+ {
+  "code": "35203010",
+  "title": "Life Sciences Tools & Services",
+  "level": "sub-industry",
+  "slug": "35203010-life-sciences-tools-services",
+  "description": "Companies enabling the drug discovery, development and production continuum by providing analytical tools, instruments, consumables & supplies, clinical trial services and contract research services. Includes firms primarily servicing the pharmaceutical and biotechnology industries.",
+  "parent": "352030"
+ },
+ {
+  "code": "40101010",
+  "title": "Diversified Banks",
+  "level": "sub-industry",
+  "slug": "40101010-diversified-banks",
+  "description": "Large, geographically diverse banks with a national footprint whose revenues are derived primarily from conventional banking operations, have significant business activity in retail banking and small and medium corporate lending, and provide a diverse range of financial services. Excludes banks classified in the Regional Banks and Commercial & Residential Mortgage Finance Sub-Industries. Also excludes investment banks classified in the Investment Banking & Brokerage Sub-Industry.",
+  "parent": "401010"
+ },
+ {
+  "code": "40101015",
+  "title": "Regional Banks",
+  "level": "sub-industry",
+  "slug": "40101015-regional-banks",
+  "description": "Commercial banks, savings banks and thrifts whose business are derived primarily from conventional banking operations such as retail banking, corporate lending and originating various residential and commercial mortgage loans funded mainly through deposits. Regional banks tend to operate in limited geographic regions. Excludes companies classified in the Diversified Banks and Commercial & Residential Mortgage Finance Sub-Industries. Also excludes investment banks classified in the Investment Banking & Brokerage Sub-Industry.",
+  "parent": "401010"
+ },
+ {
+  "code": "40201020",
+  "title": "Diversified Financial Services",
+  "level": "sub-industry",
+  "slug": "40201020-diversified-financial-services",
+  "description": "Providers of a diverse range of financial services and/or with some interest in a wide range of financial services including banking, insurance and capital markets, but with no dominant business line. Excludes companies classified in the Regional Banks and Diversified Banks Sub-Industries.",
+  "parent": "402010"
+ },
+ {
+  "code": "40201030",
+  "title": "Multi-Sector Holdings",
+  "level": "sub-industry",
+  "slug": "40201030-multi-sector-holdings",
+  "description": "A company with significantly diversified holdings across three or more sectors, none of which contributes a majority of profit and/or sales. Stakes held are predominantly of a non-controlling nature. Includes diversified financial companies where stakes held are of a controlling nature. Excludes other diversified companies classified in the Industrials Conglomerates Sub-Industry.",
+  "parent": "402010"
+ },
+ {
+  "code": "40201040",
+  "title": "Specialized Finance",
+  "level": "sub-industry",
+  "slug": "40201040-specialized-finance",
+  "description": "Providers of specialized financial services not classified elsewhere. Companies in this Sub-Industry derive a majority of revenue from one specialized line of business. Includes, but not limited to, commercial financing companies, central banks, leasing institutions, factoring services, and specialty boutiques. Excludes companies classified in the Financial Exchanges & Data Sub-Industry.",
+  "parent": "402010"
+ },
+ {
+  "code": "40201050",
+  "title": "Commercial & Residential Mortgage Finance",
+  "level": "sub-industry",
+  "slug": "40201050-commercial-residential-mortgage-finance",
+  "description": "Financial companies providing commercial and residential mortgage financing and related mortgage services. This Sub-Industry includes non-deposit funded mortgage lending institutions, building societies, companies providing real estate financing products, loan servicing, mortgage broker services, and mortgage insurance.",
+  "parent": "402010"
+ },
+ {
+  "code": "40201060",
+  "title": "Transaction & Payment Processing Services",
+  "level": "sub-industry",
+  "slug": "40201060-transaction-payment-processing-services",
+  "description": "Providers of transaction & payment processing services and related payment services including digital/mobile payment processors, payment service providers & gateways, and digital wallet providers.",
+  "parent": "402010"
+ },
+ {
+  "code": "40202010",
+  "title": "Consumer Finance",
+  "level": "sub-industry",
+  "slug": "40202010-consumer-finance",
+  "description": "Providers of consumer finance services, including personal credit, credit cards, lease financing, travel-related money services and pawn shops. Excludes mortgage lenders classified in the Commercial & Residential Mortgage Finance Sub-Industry.",
+  "parent": "402020"
+ },
+ {
+  "code": "40203010",
+  "title": "Asset Management & Custody Banks",
+  "level": "sub-industry",
+  "slug": "40203010-asset-management-custody-banks",
+  "description": "Financial institutions primarily engaged in investment management and/or related custody and securities fee-based services. Includes companies operating mutual funds, closed-end funds and unit investment trusts. Excludes banks and other financial institutions primarily involved in commercial lending, investment banking, brokerage and other specialized financial activities.",
+  "parent": "402030"
+ },
+ {
+  "code": "40203020",
+  "title": "Investment Banking & Brokerage",
+  "level": "sub-industry",
+  "slug": "40203020-investment-banking-brokerage",
+  "description": "Financial institutions primarily engaged in investment banking & brokerage services, including equity and debt underwriting, mergers and acquisitions, securities lending and advisory services. Excludes banks and other financial institutions primarily involved in commercial lending, asset management and specialized financial activities.",
+  "parent": "402030"
+ },
+ {
+  "code": "40203030",
+  "title": "Diversified Capital Markets",
+  "level": "sub-industry",
+  "slug": "40203030-diversified-capital-markets",
+  "description": "Financial institutions primarily engaged in diversified capital markets activities, including a significant presence in at least two of the following area: large/major corporate lending, investment banking, brokerage and asset management. Excludes less diversified companies classified in the Asset Management & Custody Banks or Investment Banking & Brokerage Sub-Industries. Also excludes companies classified in the Banks or Insurance industry groups or the Consumer Finance Sub-Industry.",
+  "parent": "402030"
+ },
+ {
+  "code": "40203040",
+  "title": "Financial Exchanges & Data",
+  "level": "sub-industry",
+  "slug": "40203040-financial-exchanges-data",
+  "description": "Financial exchanges for securities, commodities, derivatives and other financial instruments, and providers of financial decision support tools and products including ratings agencies.",
+  "parent": "402030"
+ },
+ {
+  "code": "40204010",
+  "title": "Mortgage REITs",
+  "level": "sub-industry",
+  "slug": "40204010-mortgage-reits",
+  "description": "Companies or Trusts that service, originate, purchase and/or securitize residential and/or commercial mortgage loans. Includes trusts that invest in mortgage-backed securities and other mortgage related assets.",
+  "parent": "402040"
+ },
+ {
+  "code": "40301010",
+  "title": "Insurance Brokers",
+  "level": "sub-industry",
+  "slug": "40301010-insurance-brokers",
+  "description": "Insurance and reinsurance brokerage firms.",
+  "parent": "403010"
+ },
+ {
+  "code": "40301020",
+  "title": "Life & Health Insurance",
+  "level": "sub-industry",
+  "slug": "40301020-life-health-insurance",
+  "description": "Companies providing primarily life, disability, indemnity or supplemental health insurance. Excludes managed care companies classified in the Managed Health Care Sub-Industry.",
+  "parent": "403010"
+ },
+ {
+  "code": "40301030",
+  "title": "Multi-line Insurance",
+  "level": "sub-industry",
+  "slug": "40301030-multi-line-insurance",
+  "description": "Insurance companies with diversified interests in life, health and property and casualty insurance.",
+  "parent": "403010"
+ },
+ {
+  "code": "40301040",
+  "title": "Property & Casualty Insurance",
+  "level": "sub-industry",
+  "slug": "40301040-property-casualty-insurance",
+  "description": "Companies providing primarily property and casualty insurance.",
+  "parent": "403010"
+ },
+ {
+  "code": "40301050",
+  "title": "Reinsurance",
+  "level": "sub-industry",
+  "slug": "40301050-reinsurance",
+  "description": "Companies providing primarily reinsurance.",
+  "parent": "403010"
+ },
+ {
+  "code": "45102010",
+  "title": "IT Consulting & Other Services",
+  "level": "sub-industry",
+  "slug": "45102010-it-consulting-other-services",
+  "description": "Providers of information technology and systems integration services not classified in the Data Processing & Outsourced Services or Internet Software & Services Sub-Industries. Includes information technology consulting and information management services.",
+  "parent": "451020"
+ },
+ {
+  "code": "45102030",
+  "title": "Internet Services & Infrastructure",
+  "level": "sub-industry",
+  "slug": "45102030-internet-services-infrastructure",
+  "description": "Companies providing services and infrastructure for the internet industry including data centers and cloud networking and storage infrastructure. Also includes companies providing web hosting services. Excludes companies classified in the Software Industry.",
+  "parent": "451020"
+ },
+ {
+  "code": "45103010",
+  "title": "Application Software",
+  "level": "sub-industry",
+  "slug": "45103010-application-software",
+  "description": "Companies engaged in developing and producing software designed for specialized applications for the business or consumer market. Includes enterprise and technical software, as well as cloud-based software. Excludes companies classified in the Interactive Home Entertainment Sub-Industry. Also excludes companies producing systems or database management software classified in the Systems Software Sub-Industry.",
+  "parent": "451030"
+ },
+ {
+  "code": "45103020",
+  "title": "Systems Software",
+  "level": "sub-industry",
+  "slug": "45103020-systems-software",
+  "description": "Companies engaged in developing and producing systems and database management software.",
+  "parent": "451030"
+ },
+ {
+  "code": "45201020",
+  "title": "Communications Equipment",
+  "level": "sub-industry",
+  "slug": "45201020-communications-equipment",
+  "description": "Manufacturers of communication equipment and products, including LANs, WANs, routers, telephones, switchboards and exchanges. Excludes cellular phone manufacturers classified in the Technology Hardware, Storage & Peripherals Sub-Industry.",
+  "parent": "452010"
+ },
+ {
+  "code": "45202030",
+  "title": "Technology Hardware, Storage & Peripherals",
+  "level": "sub-industry",
+  "slug": "45202030-technology-hardware-storage-peripherals",
+  "description": "Manufacturers of cellular phones, personal computers, servers, electronic computer components and peripherals. Includes data storage components, motherboards, audio and video cards, monitors, keyboards, printers, and other peripherals. Excludes semiconductors classified in the Semiconductors Sub-Industry.",
+  "parent": "452020"
+ },
+ {
+  "code": "45203010",
+  "title": "Electronic Equipment & Instruments",
+  "level": "sub-industry",
+  "slug": "45203010-electronic-equipment-instruments",
+  "description": "Manufacturers of electronic equipment and instruments including analytical, electronic test and measurement instruments, scanner/barcode products, lasers, display screens, point-of-sales machines, and security system equipment.",
+  "parent": "452030"
+ },
+ {
+  "code": "45203015",
+  "title": "Electronic Components",
+  "level": "sub-industry",
+  "slug": "45203015-electronic-components",
+  "description": "Manufacturers of electronic components. Includes electronic components, connection devices, electron tubes, electronic capacitors and resistors, electronic coil, printed circuit board, transformer and other inductors, signal processing technology/components.",
+  "parent": "452030"
+ },
+ {
+  "code": "45203020",
+  "title": "Electronic Manufacturing Services",
+  "level": "sub-industry",
+  "slug": "45203020-electronic-manufacturing-services",
+  "description": "Producers of electronic equipment mainly for the OEM (Original Equipment Manufacturers) markets.",
+  "parent": "452030"
+ },
+ {
+  "code": "45203030",
+  "title": "Technology Distributors",
+  "level": "sub-industry",
+  "slug": "45203030-technology-distributors",
+  "description": "Distributors of technology hardware and equipment. Includes distributors of communications equipment, computers & peripherals, semiconductors, and electronic equipment and components.",
+  "parent": "452030"
+ },
+ {
+  "code": "45301010",
+  "title": "Semiconductor Materials & Equipment",
+  "level": "sub-industry",
+  "slug": "45301010-semiconductor-materials-equipment",
+  "description": "Manufacturers of semiconductor equipment, including manufacturers of the raw material and equipment used in the solar power industry.",
+  "parent": "453010"
+ },
+ {
+  "code": "45301020",
+  "title": "Semiconductors",
+  "level": "sub-industry",
+  "slug": "45301020-semiconductors",
+  "description": "Manufacturers of semiconductors and related products, including manufacturers of solar modules and cells.",
+  "parent": "453010"
+ },
+ {
+  "code": "50101010",
+  "title": "Alternative Carriers",
+  "level": "sub-industry",
+  "slug": "50101010-alternative-carriers",
+  "description": "Providers of communications and high-density data transmission services primarily through a high bandwidth/fiber-optic cable network.",
+  "parent": "501010"
+ },
+ {
+  "code": "50101020",
+  "title": "Integrated Telecommunication Services",
+  "level": "sub-industry",
+  "slug": "50101020-integrated-telecommunication-services",
+  "description": "Operators of primarily fixed-line telecommunications networks and companies providing both wireless and fixed-line telecommunications services not classified elsewhere. Also includes internet service providers offering internet access to end users.",
+  "parent": "501010"
+ },
+ {
+  "code": "50102010",
+  "title": "Wireless Telecommunication Services",
+  "level": "sub-industry",
+  "slug": "50102010-wireless-telecommunication-services",
+  "description": "Providers of primarily cellular or wireless telecommunication services.",
+  "parent": "501020"
+ },
+ {
+  "code": "50201010",
+  "title": "Advertising",
+  "level": "sub-industry",
+  "slug": "50201010-advertising",
+  "description": "Companies providing advertising, marketing or public relations services.",
+  "parent": "502010"
+ },
+ {
+  "code": "50201020",
+  "title": "Broadcasting",
+  "level": "sub-industry",
+  "slug": "50201020-broadcasting",
+  "description": "Owners and operators of television or radio broadcasting systems, including programming. Includes radio and television broadcasting, radio networks, and radio stations.",
+  "parent": "502010"
+ },
+ {
+  "code": "50201030",
+  "title": "Cable & Satellite",
+  "level": "sub-industry",
+  "slug": "50201030-cable-satellite",
+  "description": "Providers of cable or satellite television services. Includes cable networks and program distribution.",
+  "parent": "502010"
+ },
+ {
+  "code": "50201040",
+  "title": "Publishing",
+  "level": "sub-industry",
+  "slug": "50201040-publishing",
+  "description": "Publishers of newspapers, magazines and books in print or electronic formats.",
+  "parent": "502010"
+ },
+ {
+  "code": "50202010",
+  "title": "Movies & Entertainment",
+  "level": "sub-industry",
+  "slug": "50202010-movies-entertainment",
+  "description": "Companies that engage in producing and selling entertainment products and services, including companies engaged in the production, distribution and screening of movies and television shows, producers and distributors of music, entertainment theaters and sports teams. Also includes companies offering and/or producing entertainment content streamed online.",
+  "parent": "502020"
+ },
+ {
+  "code": "50202020",
+  "title": "Interactive Home Entertainment",
+  "level": "sub-industry",
+  "slug": "50202020-interactive-home-entertainment",
+  "description": "Producers of interactive gaming products, including mobile gaming applications. Also includes educational software used primarily in the home. Excludes online gambling companies classified in the Casinos & Gaming Sub-Industry.",
+  "parent": "502020"
+ },
+ {
+  "code": "50203010",
+  "title": "Interactive Media & Services",
+  "level": "sub-industry",
+  "slug": "50203010-interactive-media-services",
+  "description": "Companies engaging in content and information creation or distribution through proprietary platforms, where revenues are derived primarily through pay-per-click advertisements. Includes search engines, social media and networking platforms, online classifieds, and online review companies.",
+  "parent": "502030"
+ },
+ {
+  "code": "55101010",
+  "title": "Electric Utilities",
+  "level": "sub-industry",
+  "slug": "55101010-electric-utilities",
+  "description": "Companies that produce or distribute electricity. Includes both nuclear and non-nuclear facilities.",
+  "parent": "551010"
+ },
+ {
+  "code": "55102010",
+  "title": "Gas Utilities",
+  "level": "sub-industry",
+  "slug": "55102010-gas-utilities",
+  "description": "Companies whose main charter is to distribute and transmit natural and manufactured gas. Excludes companies primarily involved in gas exploration or production classified in the Oil & Gas Exploration & Production Sub-Industry. Also excludes companies engaged in the storage and/or transportation of oil, gas, and/or refined products classified in the Oil & Gas Storage & Transportation Sub-Industry.",
+  "parent": "551020"
+ },
+ {
+  "code": "55103010",
+  "title": "Multi-Utilities",
+  "level": "sub-industry",
+  "slug": "55103010-multi-utilities",
+  "description": "Utility companies with significantly diversified activities in addition to core Electric Utility, Gas Utility and/or Water Utility operations.",
+  "parent": "551030"
+ },
+ {
+  "code": "55104010",
+  "title": "Water Utilities",
+  "level": "sub-industry",
+  "slug": "55104010-water-utilities",
+  "description": "Companies that purchase and redistribute water to the end-consumer. Includes large-scale water treatment systems.",
+  "parent": "551040"
+ },
+ {
+  "code": "55105010",
+  "title": "Independent Power Producers & Energy Traders",
+  "level": "sub-industry",
+  "slug": "55105010-independent-power-producers-energy-traders",
+  "description": "Companies that operate as Independent Power Producers (IPPs), Gas & Power Marketing & Trading Specialists and/or Integrated Energy Merchants. Excludes producers of electricity using renewable sources, such as solar power, hydropower, and wind power. Also excludes electric transmission companies and utility distribution companies classified in the Electric Utilities Sub-Industry.",
+  "parent": "551050"
+ },
+ {
+  "code": "55105020",
+  "title": "Renewable Electricity",
+  "level": "sub-industry",
+  "slug": "55105020-renewable-electricity",
+  "description": "Companies that engage in the generation and distribution of electricity using renewable sources, including, but not limited to, companies that produce electricity using biomass, geothermal energy, solar energy, hydropower, and wind power. Excludes companies manufacturing capital equipment used to generate electricity using renewable sources, such as manufacturers of solar power systems, installers of photovoltaic cells, and companies involved in the provision of technology, components, and services mainly to this market.",
+  "parent": "551050"
+ },
+ {
+  "code": "60101010",
+  "title": "Diversified REITs",
+  "level": "sub-industry",
+  "slug": "60101010-diversified-reits",
+  "description": "A company or Trust with significantly diversified operations across two or more property types.",
+  "parent": "601010"
+ },
+ {
+  "code": "60102510",
+  "title": "Industrial REITs",
+  "level": "sub-industry",
+  "slug": "60102510-industrial-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of industrial properties. Includes companies operating industrial warehouses and distribution properties.",
+  "parent": "601025"
+ },
+ {
+  "code": "60103010",
+  "title": "Hotel & Resort REITs",
+  "level": "sub-industry",
+  "slug": "60103010-hotel-resort-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of hotel and resort properties.",
+  "parent": "601030"
+ },
+ {
+  "code": "60104010",
+  "title": "Office REITs",
+  "level": "sub-industry",
+  "slug": "60104010-office-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of office properties.",
+  "parent": "601040"
+ },
+ {
+  "code": "60105010",
+  "title": "Health Care REITs",
+  "level": "sub-industry",
+  "slug": "60105010-health-care-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of properties serving the health care industry, including hospitals, nursing homes, and assisted living properties.",
+  "parent": "601050"
+ },
+ {
+  "code": "60106010",
+  "title": "Multi-Family Residential REITs",
+  "level": "sub-industry",
+  "slug": "60106010-multi-family-residential-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of apartments and other multi-family housing including student housing.",
+  "parent": "601060"
+ },
+ {
+  "code": "60106020",
+  "title": "Single-Family Residential REITs",
+  "level": "sub-industry",
+  "slug": "60106020-single-family-residential-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of single-family residential housing including manufactured homes.",
+  "parent": "601060"
+ },
+ {
+  "code": "60107010",
+  "title": "Retail REITs",
+  "level": "sub-industry",
+  "slug": "60107010-retail-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of shopping malls, outlet malls, neighborhood and community shopping centers.",
+  "parent": "601070"
+ },
+ {
+  "code": "60108010",
+  "title": "Other Specialized REITs",
+  "level": "sub-industry",
+  "slug": "60108010-other-specialized-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of properties not classified elsewhere. This Sub-Industry includes REITs that manage and own properties such as natural gas and crude oil pipelines, gas stations, fiber optic cables, prisons, automobile parking, and automobile dealerships.",
+  "parent": "601080"
+ },
+ {
+  "code": "60108020",
+  "title": "Self-Storage REITs",
+  "level": "sub-industry",
+  "slug": "60108020-self-storage-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of self storage properties.",
+  "parent": "601080"
+ },
+ {
+  "code": "60108030",
+  "title": "Telecom Tower REITs",
+  "level": "sub-industry",
+  "slug": "60108030-telecom-tower-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of telecom towers and related structures that support wireless telecommunications.",
+  "parent": "601080"
+ },
+ {
+  "code": "60108040",
+  "title": "Timber REITs",
+  "level": "sub-industry",
+  "slug": "60108040-timber-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of timberland and timber-related properties.",
+  "parent": "601080"
+ },
+ {
+  "code": "60108050",
+  "title": "Data Center REITs",
+  "level": "sub-industry",
+  "slug": "60108050-data-center-reits",
+  "description": "Companies or Trusts engaged in the acquisition, development, ownership, leasing, management and operation of data center properties.",
+  "parent": "601080"
+ },
+ {
+  "code": "60201010",
+  "title": "Diversified Real Estate Activities",
+  "level": "sub-industry",
+  "slug": "60201010-diversified-real-estate-activities",
+  "description": "Companies engaged in a diverse spectrum of real estate activities including real estate development & sales, real estate management, or real estate services, but with no dominant business line.",
+  "parent": "602010"
+ },
+ {
+  "code": "60201020",
+  "title": "Real Estate Operating Companies",
+  "level": "sub-industry",
+  "slug": "60201020-real-estate-operating-companies",
+  "description": "Companies engaged in operating real estate properties for the purpose of leasing & management.",
+  "parent": "602010"
+ },
+ {
+  "code": "60201030",
+  "title": "Real Estate Development",
+  "level": "sub-industry",
+  "slug": "60201030-real-estate-development",
+  "description": "Companies that develop real estate and sell the properties after development. Excludes companies classified in the Homebuilding Sub-Industry.",
+  "parent": "602010"
+ },
+ {
+  "code": "60201040",
+  "title": "Real Estate Services",
+  "level": "sub-industry",
+  "slug": "60201040-real-estate-services",
+  "description": "Real estate service providers such as real estate agents, brokers & real estate appraisers.",
+  "parent": "602010"
+ }
+]

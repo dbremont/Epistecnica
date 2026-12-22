@@ -80,6 +80,7 @@ tags: [note, production]
 | ----------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------- |
 | **HS (Harmonized System)**                                  | International standard for classifying traded goods (used in customs)             | Very detailed (6–10 digits) |
 | **NAICS (North American Industry Classification System)**   | Classifies industries (by the kind of product/service they produce)               | Moderate (2–6 digits)       |
+| **GICS (Global Industry Classification Standard)**          | Classifies companies and industries for equity markets and index construction      | Moderate (8-digit hierarchy: sector, industry group, industry, sub-industry) |
 | **ISIC (International Standard Industrial Classification)** | UN system similar to NAICS                                                        | Moderate (4 levels)         |
 | **CPA (EU Classification of Products by Activity)**         | EU system for economic statistics, linked to NACE (EU version of ISIC)            | Very detailed               |
 | **BEC (Broad Economic Categories)**                         | Classifies products by their use (e.g., capital, consumption, intermediate goods) | Broad                       |
@@ -93,6 +94,7 @@ tags: [note, production]
 - [Product Taxonomy](/corpus/notes/technica/production/product-taxonomy.html) — the custom category → subcategory → class → product-or-service ranking, including the automotive finance and vehicle-services branch.
 - [HS Explorer](/corpus/notes/technica/production/hs-explorer.html) — the Harmonized System headings.
 - [NAICS Explorer](/corpus/notes/technica/production/naics-explorer.html) — the industry classification.
+- [GICS Explorer](/corpus/notes/technica/production/gics-explorer.html) — the Global Industry Classification Standard (2023).
 - [Good-Producing Goods](/corpus/notes/technica/production/good-producing-good.html) — the goods whose product is another good.
 
 **The goods, by industry**

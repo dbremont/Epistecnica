@@ -6,93 +6,177 @@ tags: [note]
 
 > A Principles-Driven Engineering Programme
 
+- ...
+
 ## QA 
+
+### Which are the set of concepts useful to carry out this program?
+
+| Category | Concept | Description |
+|---|---|---|
+| **Ontological** | Ontology | Identification and classification of the entities, properties, relations, and processes that constitute the market domain. |
+| Ontological | Ontology Evolution | How the constitution of the market domain changes over time. |
+| Ontological | Entity | An identifiable element within the market domain. |
+| Ontological | Attribute | A property characterizing an entity or state. |
+| Ontological | Actor Space | The set of actors participating in the market domain. |
+| Ontological | Actor Model | Representation of an actor's characteristics, objectives, resources, constraints, and behaviors. |
+| **Structural** | Market Structure | Organization of actors, institutions, instruments, and market mechanisms. |
+| Structural | Interaction | Relations and processes through which actors influence one another. |
+| Structural | Interaction Type | Classification of interactions according to their nature and mechanisms. |
+| Structural | Network | Representation of interconnected actors and relationships. |
+| Structural | Institutional Structure | Formal and informal arrangements governing market participation. |
+| **Dynamic** | Market Dynamics | Processes through which market states evolve. |
+| Dynamic | State Transition | Change from one identifiable market state to another. |
+| Dynamic | Feedback Loop | Circular causal relationships through which outcomes influence subsequent behavior. |
+| Dynamic | Demand Model | Representation of the mechanisms determining demand. |
+| Dynamic | Contingency | A possible state or development of the market domain. |
+| Dynamic | Variability | Degree and nature of variation in observable properties and processes. |
+| Dynamic | Kinetic Contingency | Possible developments arising from ongoing interactions and dynamic processes. |
+| Dynamic | Cycles | Recurrent temporal patterns in market activity. |
+| **Environmental** | Facet Interface | Interface between market dynamics and external domains influencing market behavior. |
+| Environmental | External Factors | Factors originating outside the immediate market system that influence its behavior. |
+| Environmental | Fiscal Cycles | Recurring fiscal processes, including tax payments, government spending, and tax deadlines. |
+| Environmental | Constraints | Conditions restricting possible market states or actor behaviors. |
+| Environmental | Perturbations | External or internal disturbances affecting market dynamics. |
+| **Regime Analysis** | Level of Reality | Analytical level at which market phenomena and processes are characterized. |
+| Regime Analysis | Market Regime | A relatively persistent configuration of market conditions and dynamics. |
+| Regime Analysis | Regime Transition | Change from one market regime to another. |
+| Regime Analysis | State Space | Set of possible configurations of the represented market system. |
+| **Epistemic** | Observation | Acquisition of information about market states and processes. |
+| Epistemic | Measurement | Operational quantification of observable properties. |
+| Epistemic | Representation | Construction of analytical representations from observations. |
+| Epistemic | Regularity | Recurrent or sufficiently stable property, relationship, or behavior identified in the market domain. |
+| Epistemic | Fundamental Regularity | A regularity grounded in an underlying mechanism or structural relationship. |
+| Epistemic | Meta-Regularity | A regularity concerning the formation, persistence, variation, or breakdown of other regularities. |
+| Epistemic | Regularity Extraction | Identification and formalization of regularities from observations and representations. |
+| Epistemic | Regularity Validation | Assessment of whether an extracted regularity is empirically supported. |
+| Epistemic | Regularity Monitoring | Continuous assessment of a regularity's persistence and validity. |
+| Epistemic | Regularity Strength | Characterization of the evidential strength and uncertainty-reduction capacity of a regularity. |
+| Epistemic | Regularity Space | Analytical space of possible characterizations, explanations, mechanisms, and conditions associated with a regularity. |
+| Epistemic | Regularity Evaluation | Assessment of a regularity's explanatory, analytical, and potential trading utility. |
+| Epistemic | Explanation | Identification of the mechanisms and conditions underlying an observed regularity. |
+| Epistemic | Experimentation | Design and execution of procedures to investigate hypotheses and assess regularities. |
+| Epistemic | Uncertainty | Characterization of limitations in available knowledge and the range of possible outcomes. |
+| **Evaluative** | Utility | Contribution of an epistemic construction or technical system toward an established objective. |
+| Evaluative | Predictive Power | Capacity to provide useful information about subsequent market states. |
+| Evaluative | Economic Value | Economic contribution of a regularity or strategy after accounting for costs and risks. |
+| Evaluative | Robustness | Persistence of performance under variations in conditions and assumptions. |
+| Evaluative | Generalization | Capacity to maintain validity beyond the observations used in initial construction. |
+| Evaluative | Performance Attribution | Identification of the factors contributing to observed trading performance. |
+| **Decision** | Objective | Desired outcome or condition guiding decision-making. |
+| Decision | Decision Rule | Criteria determining which actions should be selected under specified conditions. |
+| Decision | Signal | An actionable condition derived from observations and validated analytical constructions. |
+| Decision | Signal Evaluation | Assessment of a signal's validity, reliability, and potential economic utility. |
+| Decision | Allocation | Distribution of available capital and risk across positions and opportunities. |
+| **Technical** | Trading Strategy | Organized set of principles and decision rules governing market interventions. |
+| Technical | Trading Action | An intervention in the market, such as opening, modifying, or closing a position. |
+| Technical | Execution Protocol | Procedures translating trading decisions into actual market operations. |
+| Technical | Risk Management | Identification, measurement, allocation, and control of exposure to potential losses. |
+| Technical | Control | Mechanisms ensuring that system operations remain within predefined constraints. |
+| Technical | Automation | Implementation of technical processes through automated mechanisms. |
+| Technical | Metrics | Quantitative measures used to characterize system behavior and performance. |
+| **Reflection** | Trading History | Structured record of observations, decisions, actions, and outcomes. |
+| Reflection | Performance Evaluation | Assessment of trading results against established objectives and benchmarks. |
+| Reflection | Diagnostics | Identification of weaknesses, failures, and unexpected system behaviors. |
+| Reflection | Postmortem | Retrospective examination of individual decisions and trading outcomes. |
+| Reflection | Learning | Incorporation of accumulated evidence into subsequent epistemic and technical practices. |
+| **Evolutionary** | Epistemic Evolution | Improvement of representations, models, regularities, and knowledge-generation procedures. |
+| Evolutionary | Technical Evolution | Improvement of strategies, execution protocols, and operational infrastructure. |
+| Evolutionary | Adaptation | Modification of system configurations in response to changing conditions. |
+| Evolutionary | Experimentation | Controlled investigation of proposed epistemic or technical improvements. |
+| Evolutionary | System Evolution | Coordinated development of the complete trading system over time. |
+| **Governance** | Invariants | Conditions and properties that must remain preserved during system operation. |
+| Governance | Constraints | Operational boundaries governing permitted actions. |
+| Governance | Permissions | Conditions determining which operations the system is authorized to perform. |
+| Governance | Deployment Controls | Mechanisms governing the introduction, modification, and withdrawal of system components. |
+| **Benchmarks** | Reference Models | Models used as reference points for evaluating system performance. |
+| Benchmarks | Baselines | Established performance levels against which improvements are assessed. |
+| Benchmarks | Actor Comparison | Study of the performance, behaviors, and strategies of other market participants. |
+| Benchmarks | Competitive Analysis | Assessment of relative performance against alternative strategies and market participants. |
+
+### Which kinds of concepts are used to parse the 'dynamics' of fin markets?
+
+| Concept | Analytical Meaning | Note |
+|---|---|---|
+| **Trend** | Directional movement over time. | Uptrend, downtrend, sideways trend. |
+| **Cycle** | Recurrent oscillatory movement or sequence of phases. | Expansion and contraction cycles. |
+| **Momentum** | Magnitude and persistence of directional movement. | Increasing upward price momentum. |
+| **Volatility** | Magnitude of variation in a variable. | High-volatility market. |
+| **Oscillation** | Repeated movement around a reference level. | Price oscillation around its moving average. |
+| **Mean Reversion** | Tendency of a variable to return toward a reference level. | Price reverting toward its estimated mean. |
+| **Drift** | Systematic directional component of a stochastic process. | Positive expected return drift. |
+| **Persistence** | Degree to which a variable's behavior continues over time. | Persistent volatility or positive autocorrelation. |
+| **Acceleration** | Change in the rate of movement. | Increasing rate of price appreciation. |
+| **Deceleration** | Reduction in the rate of movement. | Weakening upward momentum. |
+| **Reversal** | Change in the direction of movement. | Transition from an uptrend to a downtrend. |
+| **Correction** | Movement against an established directional trend. | Price retracement during an uptrend. |
+| **Breakout** | Movement beyond an established price range or boundary. | Price exceeding a resistance level. |
+| **Consolidation** | Period of relatively constrained directional movement. | Price moving within a horizontal range. |
+| **Convergence** | Reduction in the distance between variables or values. | Convergence of moving averages. |
+| **Divergence** | Increasing separation between variables or indicators. | Price making higher highs while momentum makes lower highs. |
+| **Synchronization** | Coordinated movement between different variables. | Multiple equity indices moving together. |
+| **Regime** | Relatively persistent configuration of market characteristics. | High-volatility bearish regime. |
+| **Transition** | Change from one dynamic configuration to another. | Transition from consolidation to expansion. |
 
 ### What should be the guiding idea behind our thinking about the stock market and other financial markets?
 
 > ...
 
-### Which are the set of concepts useful to carry out this program?
+### How to think about the practice of trading?
 
-- Ontological: What exists in the domain?
-- Structural: How are its elements organized?
-- Dynamic: How does the domain change?
-- Epistemic: How do we acquire and validate knowledge?
-- Evaluative: How do we determine whether something is useful?
-- Technical: How do we act upon the domain?
-- Evolutionary: How do our knowledge and systems improve over time?
-
-- Ontology
-- Ontololy Evolution
-- Actor Space
-- Interaction
-- Contigency, Variablity, Quinitic Contigency 
-
-- Dynamic:
-  - Which are the feedbacks loops?
-  - Which are the models for demand?
-  - 
-- Facet Interface:
- - Which external factors influence market behavior?
- - Fiscal cycles (tax payments, government spending, tax deadlines, etc.).
-
-- Level of Reality: Market Regime, etc.
-
-- Regularity  
-- Fundamental or Meta Regularity
-- Epistemic:
-  - Regularity Extraction
-  - Regularity Validation
-  - Regularity Monitoring
-  - Regularity Strength (Uncertantiy Reduction)
-  - Regularity Space: Explanation, etc.
-  - Regularity Evaluation: Is this `Regularity` useful in trading? Can we make money? What is the explanation (mechanism behind) this regularity? 
-  - How to conduct experiments?
-  - Actor Model: Firm Model, etc.
-
-- Technical Action:
-  - Risk Management
-  - Reflection
-  - Evolution: Epistemic, Technical
-  - Which are the metrics to be tracking? How to design a system to record `history` to guide reflection and evaluation?
-  - Trading Action: Type, Evaluation, Etc.
-  - 
-
-- Benchmarks
-  - How to study the performance of others actors?
-  - ...
-
-| Domain | Fundamental concepts | Central question |
-|---|---|---|
-| Ontology | Ontology, Ontology Evolution, Entity, Attribute, Relation, State | What exists? |
-| Structure | Actor Space, Market Structure, Institutional Structure, Network | How is the domain organized? |
-| Interaction | Interaction, Transaction, Exchange, Influence, Dependency | How do elements affect one another? |
-| Dynamics | State Transition, Process, Feedback, Equilibrium, Disequilibrium, Cycles | How does the domain evolve? |
-| Environment | External Factors, Constraints, Perturbations, Exogenous Variables | What influences the system from outside? |
-| Regimes | Market Regime, State Space, Transition, Regime Change | Under what conditions does the system operate? |
-| Epistemology | Observation, Measurement, Regularity Extraction, Explanation, Validation, Uncertainty | What can we know? |
-| Evaluation | Utility, Predictive Power, Economic Value, Robustness, Generalization | Is our knowledge useful? |
-| Decision | Objective, Preference, Decision Rule, Optimization, Allocation | What should we do? |
-| Technical Action | Strategy, Execution, Risk Management, Control, Automation | How do we act? |
-| Reflection | History, Performance Attribution, Diagnostics, Postmortem, Learning | What can we learn from our actions? |
-| Evolution | Epistemic Evolution, Technical Evolution, Adaptation, Experimentation | How do we improve? |
-| Governance | Constraints, Invariants, Permissions, Safety Conditions, Deployment Controls | What must never be violated? |
-| Benchmarks | Reference Models, Baselines, Competitors, Performance Comparisons | How do we compare? |
-
-### What is the organizing principle of action in a trading system?
-
-- Trading Action 
-- Trading Signal
-- Justifiation  (Grounding)
-- Trading Operation Itself: Risk Management, Positioning Sizing, How to operate with a level of uncertaintly?
--  (Which are the regularities of the technique itself?)  Operation in a Partially Observable, Stochastic, Quasi-Open Environment:  Which are the principle of action (given a level of grounding level) needed to over the long run  generate value? See Kelly Criterion, etc.
-
-
-- Seems Justification (Grounding) is  a stochstic charactization, and potential future states; tarding is always about - given a structure of sothcasticity and its dynamics,  how does a oeprational practice allow us to make money in this alwasy moving watters.
+- **Representation:** How to construct an adequate representation of market reality?
+- **Regularity:** Which recurrent properties, relationships, and behaviors can be identified and validated?
+- **Regularity Evaluation:** How reliable, stable, and generalizable are the extracted regularities?
+- **Signal:** How to translate validated regularities into actionable market conditions?
+- **Signal Evaluation:** How valid and actionable is the generated signal under current market conditions?
+- **Trading (Execution) Protocol:** How to translate signals into **market interventions** while controlling exposure and **risk**?
+- **Overall Evaluation:** How justified, operationally sound, and effective is the complete trading system?
+- **Complete Trading System**: Signal Generator (Representation + Regularity Extraction) -> Signal + Execution Protocol.
 
 ### How do trading signals emerge? How can a market regularity be transformed into an actionable trading signal?
 
-> ...
+> Empirically supported recurrent relationships or behaviors that can be connected to underlying mechanisms and used to justify decisions or interventions.
+
+> A good trading signal is one that reliably identifies conditions associated with economically valuable opportunities, supported by robust empirical evidence, and remains operationally viable under the relevant market conditions.
+
+### How to evaluate a trading signal? What makes a signal a good signal?
+
+| Criteria | Description |
+|---|---|
+| **Grounding** | Whether the signal is derived from an empirically supported regularity or identifiable market mechanism. |
+| **Validity** | Whether the observed market conditions actually satisfy the signal's generating criteria. |
+| **Statistical Significance** | Whether the observed relationship is distinguishable from random variation under an appropriate statistical framework. |
+| **Predictive Power** | Whether the signal provides useful information about subsequent market states or price movements. |
+| **Discriminative Power** | Whether the signal distinguishes conditions associated with different market outcomes. |
+| **Reliability** | Whether the signal produces sufficiently consistent results across comparable observations. |
+| **Robustness** | Whether its performance persists under reasonable changes in parameters, samples, and market conditions. |
+| **Regime Dependency** | Whether the signal's validity is conditional on particular market regimes and whether those conditions can be identified. |
+| **Temporal Stability** | Whether the underlying regularity and signal performance persist over time. |
+| **Lead Time** | How much time elapses between signal generation and the occurrence of the relevant market event. |
+| **Signal Frequency** | How frequently the signal occurs and whether the resulting number of opportunities is sufficient for evaluation and implementation. |
+| **False Positive Rate** | How frequently the signal identifies an opportunity that does not satisfy its intended outcome criteria. |
+| **False Negative Rate** | How frequently relevant opportunities occur without being identified by the signal. |
+| **Economic Significance** | Whether the signal identifies opportunities with meaningful economic consequences. |
+| **Expected Return** | The expected financial outcome associated with acting on the signal. |
+| **Risk-Adjusted Return** | The expected return relative to the risk assumed when acting on the signal. |
+| **Asymmetry** | The relationship between potential gains and potential losses associated with the signal. |
+| **Transaction Costs** | Whether the signal retains economic value after spreads, commissions, slippage, and other execution costs. |
+| **Capacity** | Whether the signal can be implemented at the intended capital allocation without materially degrading its performance. |
+| **Reproducibility** | Whether independent testing or repeated application produces comparable results. |
+| **Interpretability** | Whether the conditions, assumptions, and mechanisms underlying the signal can be understood and examined. |
+
+### Which are the sources of alpha?
+
+| Pattern Category | Description | Instance |
+|---|---|---|
+| **Correlational** | Statistical association between variables or events. | NVDA rising when semiconductor stocks rise. |
+| **Temporal** | Regularities associated with time or sequencing. | Intraday opening volatility, monthly seasonality. |
+| **Structural** | Patterns arising from the organization of market participants and market mechanisms. | Liquidity concentrations, order-book imbalances. |
+| **Behavioral** | Recurrent patterns in participant behavior. | Momentum chasing, panic selling, profit-taking. |
+| **Mechanistic** | Patterns generated by identifiable causal or operational mechanisms. | Forced liquidations generating cascading selling pressure. |
+| **Conditional** | Patterns that emerge under particular market conditions or regimes. | Breakout continuation under high directional momentum. |
+| **Reflexive** | Patterns generated or amplified by participants reacting to market developments. | Positive feedback between price appreciation and capital inflows. |
+| **Statistical-distributional** | Regularities in the distribution of price changes or other market variables. | Volatility clustering, fat tails. |
 
 ### How to Think About Uncertainty in Financial Markets? 
 
@@ -123,7 +207,9 @@ tags: [note]
 
 ### Which are the sets of representation of the Social Facet of Reality - useful for Market Operation Protocol?
 
-> Goal: Cotigency structure specification; that  generate a well ordering of increase materialization future posibility.
+> Goal: Cotigency structure specification; that  generate a well ordering of 
+
+increase materialization future posibility.
 
 Stock Market:
 
@@ -231,7 +317,9 @@ Formal Represetentatioal Systems:
 
 > Are stock price theories definitions, guiding principles, or verifiable, well-grounded concepts?
 
-### Which are the set of useful principle for guiding operational protocol and their evoution?
+### Which are the set of useful principle for guiding operational protocol and their evolution?
+
+> Choose the most secure way to preseve money; and rotate that tougth etf or something. aka goveernment bonds.
 
 | Principle | Description |
 |---|---|
@@ -255,6 +343,124 @@ Formal Represetentatioal Systems:
 | **Controlled Experimentation** | Test new strategies and hypotheses through limited exposures before committing substantial capital. |
 | **Compounding Orientation** | Favor sustainable long-term capital growth over strategies that maximize immediate returns at the expense of future opportunities. |
 | **Protocol Evolution** | Treat operational protocols as evolving systems: periodically review, test, refine, and replace procedures as evidence and capabilities develop. |
+
+### Which quantites can be derived from price?
+
+> Remember guys we can have the price of the stock, and the price of a section synthentic (bundles) of the stock.
+
+> Correlation with other assets (bonds, etc).
+
+> **Note:** Some entities require additional inputs beyond price alone. Correlation requires another series, while volume-based indicators require trading volume.
+
+| Category | Derived Entity | Description |
+|---|---|---|
+| Temporal Dynamics | First Derivative (Velocity) | Instantaneous rate of price change. |
+| Temporal Dynamics | Second Derivative (Acceleration) | Rate of change of price velocity. |
+| Temporal Dynamics | Third Derivative (Jerk) | Rate of change of price acceleration. |
+| Variation | Absolute Change | Absolute difference between two price observations. |
+| Variation | Percentage Change | Relative price variation between observations. |
+| Variation | Log Return | Continuously compounded price return. |
+| Variation | Cumulative Return | Accumulated return over a specified period. |
+| Momentum | Momentum | Magnitude and direction of recent price movement. |
+| Momentum | Rate of Change (ROC) | Percentage price change over a specified period. |
+| Dispersion | Variance | Squared dispersion of returns. |
+| Dispersion | Standard Deviation | Square root of return variance. |
+| Dispersion | Volatility | Degree of dispersion of returns over time. |
+| Dispersion | Historical Volatility | Standard deviation of historical returns. |
+| Dispersion | Realized Volatility | Volatility calculated from observed returns over a period. |
+| Dispersion | Average True Range (ATR) | Average magnitude of price movements, including gaps. |
+| Dispersion | Range | Difference between maximum and minimum prices. |
+| Distribution | Mean | Arithmetic average price or return. |
+| Distribution | Median | Middle observation in a distribution. |
+| Distribution | Quantiles | Distribution thresholds dividing observations into intervals. |
+| Distribution | Skewness | Asymmetry of the return distribution. |
+| Distribution | Kurtosis | Relative weight of distribution tails. |
+| Relational Properties | Correlation | Degree of linear association between two return series. |
+| Relational Properties | Covariance | Joint variation between two variables. |
+| Relational Properties | Beta | Sensitivity of an asset's returns to a benchmark. |
+| Relational Properties | Correlation Matrix | Pairwise correlations across multiple assets. |
+| Relational Properties | Cross-Correlation | Relationship between two series at different time lags. |
+| Dependence | Autocorrelation | Relationship between observations and their lagged values. |
+| Dependence | Partial Autocorrelation | Correlation at a particular lag after accounting for intermediate lags. |
+| Dependence | Cointegration | Long-term statistical relationship between non-stationary series. |
+| Risk | Maximum Drawdown | Largest peak-to-trough price decline. |
+| Risk | Drawdown Duration | Time spent below a previous price peak. |
+| Risk | Downside Deviation | Dispersion of returns below a specified threshold. |
+| Risk | Value at Risk (VaR) | Estimated loss threshold at a specified confidence level. |
+| Risk | Expected Shortfall | Expected loss conditional on exceeding the VaR threshold. |
+| Price Structure | Moving Average | Average price over a rolling observation window. |
+| Price Structure | Exponential Moving Average | Weighted average emphasizing recent prices. |
+| Price Structure | Support Levels | Estimated price regions where downward movement encounters buying pressure. |
+| Price Structure | Resistance Levels | Estimated price regions where upward movement encounters selling pressure. |
+| Price Structure | Price Density | Distribution of observations across price levels. |
+| Spectral Properties | Dominant Frequency | Frequency with the strongest spectral contribution. |
+| Spectral Properties | Spectral Density | Distribution of signal power across frequencies. |
+| Spectral Properties | Periodicity | Recurrent patterns over time. |
+| Spectral Properties | Cycle Length | Estimated duration of a recurring oscillation. |
+| Spectral Properties | Spectral Power | Magnitude of a frequency component. |
+| Temporal Structure | Trend | Persistent directional movement in price. |
+| Temporal Structure | Trend Persistence | Tendency of a directional movement to continue. |
+| Temporal Structure | Mean Reversion | Tendency of prices or returns to revert toward an estimated reference level. |
+| Temporal Structure | Regime | Identified state of price behaviour. |
+| Temporal Structure | Regime Transition | Change from one statistical regime to another. |
+| Temporal Structure | Structural Break | Significant change in the statistical properties of a series. |
+| Temporal Structure | Change Point | Estimated location of a structural change. |
+| Temporal Structure | Hurst Exponent | Measure associated with long-range dependence and persistence. |
+| Composite Indicators | Relative Strength Index (RSI) | Indicator comparing recent upward and downward price movements. |
+| Composite Indicators | MACD | Difference between two exponential moving averages. |
+| Composite Indicators | Bollinger Bands | Moving average with volatility-based upper and lower bands. |
+| Composite Indicators | Sharpe Ratio | Excess return relative to total return volatility. |
+| Composite Indicators | Sortino Ratio | Excess return relative to downside deviation. |
+| Composite Indicators | Calmar Ratio | Annualized return relative to maximum drawdown. |
+| Composite Indicators | Z-Score | Standardized distance from a statistical reference level. |
+| Composite Indicators | Volatility-Adjusted Momentum | Momentum normalized by volatility. |
+
+### How to think about smoothing techniques?
+
+| Category | Use | Description |
+|---|---|---|
+| Noise Reduction | Noise Filtering | Reduce irregular short-term fluctuations that obscure underlying patterns. |
+| Trend Identification | Trend Extraction | Identify the underlying direction of price movements over a given period. |
+| Pattern Recognition | Pattern Detection | Make recurring structures, cycles, and other regularities easier to identify. |
+| Regime Identification | Regime Characterization | Help distinguish different market conditions, such as trending, ranging, or high-volatility regimes. |
+| Volatility Analysis | Volatility Estimation | Reduce the influence of isolated observations when estimating volatility and its evolution. |
+| Signal Extraction | Signal-to-Noise Improvement | Separate potentially informative movements from less informative fluctuations. |
+| Statistical Estimation | Parameter Estimation | Improve the stability of statistical estimates used in financial models. |
+| Visualization | Data Interpretation | Make financial time series easier to inspect and interpret. |
+| Anomaly Detection | Deviation Identification | Establish a baseline against which unusual movements can be identified. |
+| Forecasting | Model Preparation | Produce smoother inputs for certain forecasting models and statistical procedures. |
+
+### What is the nature of a market regime? Is this a valid analytical concept? Can a Market Regime be Identified?
+
+> ...
+
+### How **risk** is model?
+
+> ...
+
+### How to compute this **Risk-adjusted excess return**?
+
+> ...
+
+### How is the Reinforcement Learning (RL) can be used for Finance?
+
+- https://github.com/AI4Finance-Foundation/FinRL
+- https://www.youtube.com/watch?v=Pka0DC_P17k
+- https://paperswithbacktest.com/videos/c0gpgCyjTM8#1
+- https://en.wikipedia.org/wiki/Q-learning
+- https://github.com/microsoft/qlib
+- https://www.youtube.com/watch?v=F1bO2QvrAb8
+- https://www.youtube.com/watch?v=WfrGj3qvDEQ
+- https://www.youtube.com/watch?v=c0gpgCyjTM8
+- https://github.com/microsoft/qlib
+
+### Which types of epistemic constructions (results) can be produced through the smoothing of financial market data?
+
+> Note: This is just a new representation of the data—one that makes some tasks easier via simplification, hopefully removing the irrelevant.
+
+### Are they relly momentuygn based regulatieis? Can they become signal? How to trade on this?
+
+> ...
 
 ## References
 

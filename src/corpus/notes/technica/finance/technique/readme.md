@@ -20,6 +20,7 @@ tags: [note, technica, finance, technique, catalog]
 | **Discount Factor** | The multiplier a discount rate produces for a date. | Investment, Valuation | [Discount Factor](/view.html?p=notes/technica/finance/technique/discount-factor.md) |
 | **Factor Models** | Explains returns through common factors and exposures. | Investment, Modelling | [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) |
 | **Alpha Sources** | Catalogues where alpha can originate (information, analytical, behavioural, structural, risk-bearing and more) and the strategy families that harvest it. | Investment, Trading, Modelling | [Alpha Sources](/view.html?p=notes/technica/finance/technique/alpha-sources.md) |
+| **World Possibility Representation System (WPRS)** | Represents the current regime as a configuration and generates possible next worlds with evidence, assumptions and a fuzzy possibility degree. | Trading, Modelling | [WPRS](/view.html?p=notes/technica/finance/technique/world-possibility-representation-system.md) |
 | **Mean Reversion / Statistical Arbitrage** | Bets deviations from a mean or a cointegrated spread revert; pairs trading and market-neutral portfolios. | Investment, Trading | — |
 | **Value Investing** | Buys below intrinsic value with a margin of safety; fundamental, long-horizon selection. | Investment | — |
 | **Growth and Quality Investing** | Buys growing, durable, high-return businesses; GARP and quality growth. | Investment | — |
@@ -29,7 +30,7 @@ tags: [note, technica, finance, technique, catalog]
 | **Risk / Merger Arbitrage** | Trades the spread between a deal price and the target's market price, or between equivalent claims. | Trading | — |
 | **Factor Investing / Smart Beta** | Takes systematic exposure to value, size, quality, low volatility, carry and multi-factor premia. | Investment, Modelling | [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) |
 | **Global Macro** | Trades rates, FX, commodities and indices from macro regimes and expectations; discretionary or quant. | Trading, Investment | — |
-| **Market Making** | Quotes both sides, captures the spread and manages inventory and adverse selection. | Trading | [Trading](/view.html?p=notes/technica/finance/trading/readme.md) |
+| **Market Making** | Quotes both sides, captures the spread and manages inventory and adverse selection. | Trading | [Market Maker](/view.html?p=notes/technica/finance/trading/market-maker.md) |
 | **Trend Following / Managed Futures** | Systematic long/short trend across futures, FX and commodities with volatility scaling; CTA form. | Trading, Investment | [Momentum Investing](/view.html?p=notes/technica/finance/technique/momentum-investing.md) |
 | **Contrarian Investing** | Fades consensus and extremes; reversal, oversold and short-squeeze bets. | Investment, Trading | — |
 | **Arbitrage Trading** | Trades price differences between equivalent claims or venues — index/ETF, convertible, cross-asset, crypto basis. | Trading | [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) |
