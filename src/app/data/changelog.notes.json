@@ -17761,7 +17761,9 @@
    {
     "date": "2026-12-22",
     "kind": "move",
-    "summary": "Move to epistemica/inference/forecast/exponential-smoothing-ets.md: ETS is a forecasting state-space model, not a smoother; rewrite it as the single ETS model note and split the smoothing methods into individual notes."
+    "summary": "Move to epistemica/inference/forecast/exponential-smoothing-ets.md: ETS is a forecasting state-space model, not a smoother; rewrite it as the single ETS model note and split the smoothing methods into individual notes.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -20384,7 +20386,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Retarget the EMA row to the exponential-moving-average note after the smoothing split."
+    "summary": "Retarget the EMA row to the exponential-moving-average note after the smoothing split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -27190,7 +27194,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Make the smoothing catalog the single index: retarget every method row to its one-smoother note, fold the family descriptions into the readme, and drop the family-hub QA."
+    "summary": "Make the smoothing catalog the single index: retarget every method row to its one-smoother note, fold the family descriptions into the readme, and drop the family-hub QA.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -188779,7 +188785,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Rewrite as the Simple Moving Average note: keep the trailing SMA definition and filter reading; split centered, cumulative, weighted and exponential moving averages into their own notes."
+    "summary": "Rewrite as the Simple Moving Average note: keep the trailing SMA definition and filter reading; split centered, cumulative, weighted and exponential moving averages into their own notes.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191321,7 +191329,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Split into one note per kernel smoother: Nadaraya–Watson, local linear regression, local polynomial regression, LOESS/LOWESS, k-nearest-neighbour smoother and moving least squares."
+    "summary": "Split into one note per kernel smoother: Nadaraya–Watson, local linear regression, local polynomial regression, LOESS/LOWESS, k-nearest-neighbour smoother and moving least squares.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191341,7 +191351,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Split into one note per spline smoother: cubic smoothing spline, P-spline and B-spline regression."
+    "summary": "Split into one note per spline smoother: cubic smoothing spline, P-spline and B-spline regression.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191361,7 +191373,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Remove the family hub: the Kalman and Bayesian family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
+    "summary": "Remove the family hub: the Kalman and Bayesian family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191381,7 +191395,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Remove the family hub: the edge-preserving family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
+    "summary": "Remove the family hub: the edge-preserving family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191396,7 +191412,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191421,7 +191439,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Split into one note per trend filter: Baxter–King, Christiano–Fitzgerald, Hamilton, STL decomposition and X-13ARIMA-SEATS; HP keeps its own note."
+    "summary": "Split into one note per trend filter: Baxter–King, Christiano–Fitzgerald, Hamilton, STL decomposition and X-13ARIMA-SEATS; HP keeps its own note.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191436,7 +191456,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Retarget the trend-filter link to the smoothing catalog after the economic-trend-filter split."
+    "summary": "Retarget the trend-filter link to the smoothing catalog after the economic-trend-filter split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191456,7 +191478,9 @@
    {
     "date": "2026-12-22",
     "kind": "remove",
-    "summary": "Remove the family hub: the penalized family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
+    "summary": "Remove the family hub: the penalized family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191471,7 +191495,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191486,7 +191512,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191501,7 +191529,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191516,7 +191546,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191531,7 +191563,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191546,7 +191580,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191561,7 +191597,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191576,7 +191614,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191591,7 +191631,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191606,7 +191648,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191621,7 +191665,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191636,7 +191682,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191651,7 +191699,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191666,7 +191716,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191681,7 +191733,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191696,7 +191750,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191711,7 +191767,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191726,7 +191784,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191741,7 +191801,9 @@
    {
     "date": "2026-12-22",
     "kind": "docs",
-    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21",
+    "before": "2c317ffc7657d8d716bd0faf640b5f1ab84bd827"
    }
   ]
  },
@@ -191843,7 +191905,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the ETS (Error, Trend, Seasonal) State-Space Models note as one-smoother note in the smoothing shelf."
+    "summary": "Add the ETS (Error, Trend, Seasonal) State-Space Models note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191853,7 +191916,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the B-Spline Regression note as one-smoother note in the smoothing shelf."
+    "summary": "Add the B-Spline Regression note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191863,7 +191927,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Baxter–King Filter note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Baxter–King Filter note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191873,7 +191938,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Centered Moving Average note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Centered Moving Average note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191883,7 +191949,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Christiano–Fitzgerald Filter note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Christiano–Fitzgerald Filter note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191893,7 +191960,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Cubic Smoothing Spline note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Cubic Smoothing Spline note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191903,7 +191971,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Cumulative Moving Average note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Cumulative Moving Average note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191913,7 +191982,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Damped Trend Smoothing note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Damped Trend Smoothing note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191923,7 +191993,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Exponential Moving Average note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Exponential Moving Average note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191933,7 +192004,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Hamilton Filter note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Hamilton Filter note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191943,7 +192015,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Holt Linear Trend note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Holt Linear Trend note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191953,7 +192026,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Holt–Winters note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Holt–Winters note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191963,7 +192037,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the k-Nearest-Neighbour Smoother note as one-smoother note in the smoothing shelf."
+    "summary": "Add the k-Nearest-Neighbour Smoother note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191973,7 +192048,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Local Linear Regression note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Local Linear Regression note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191983,7 +192059,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Local Polynomial Regression note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Local Polynomial Regression note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -191993,7 +192070,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the LOESS / LOWESS note as one-smoother note in the smoothing shelf."
+    "summary": "Add the LOESS / LOWESS note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192003,7 +192081,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Moving Least Squares note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Moving Least Squares note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192013,7 +192092,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Nadaraya–Watson Smoother note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Nadaraya–Watson Smoother note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192023,7 +192103,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the P-Spline note as one-smoother note in the smoothing shelf."
+    "summary": "Add the P-Spline note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192033,7 +192114,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Simple Exponential Smoothing note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Simple Exponential Smoothing note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192043,7 +192125,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the STL Decomposition note as one-smoother note in the smoothing shelf."
+    "summary": "Add the STL Decomposition note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192053,7 +192136,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the Weighted Moving Average note as one-smoother note in the smoothing shelf."
+    "summary": "Add the Weighted Moving Average note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  },
@@ -192063,7 +192147,8 @@
    {
     "date": "2026-12-22",
     "kind": "feat",
-    "summary": "Add the X-13ARIMA-SEATS note as one-smoother note in the smoothing shelf."
+    "summary": "Add the X-13ARIMA-SEATS note as one-smoother note in the smoothing shelf.",
+    "commit": "9aafebd6ba8bfa98147771a49a470d683783aa21"
    }
   ]
  }
