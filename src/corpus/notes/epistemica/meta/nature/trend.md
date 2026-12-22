@@ -91,4 +91,4 @@ Related: [Dynamic](/view.html?p=notes/epistemica/meta/nature/dynamic.md), [Chang
 - [Time Series](/view.html?p=notes/nature/time-series.md) — the natural element a trend is predicated over.
 - [Smoothness & Regularity](/view.html?p=notes/nature/smoothness-regularity.md) — the adjacent regularity phenomenon.
 - [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — the epistemic/technical reading of trend extraction.
-- [Economic Trend Filter](/view.html?p=notes/epistemica/inference/smoothing/economic-trend-filter.md) — filters that isolate trend and cycle components.
+- [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — smoothers and trend filters that isolate trend and cycle components.

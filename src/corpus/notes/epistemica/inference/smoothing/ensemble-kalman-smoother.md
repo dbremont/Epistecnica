@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, kalman]
-order: 22
+order: 41
 ---
 
 # Ensemble Kalman Smoother
@@ -22,7 +22,6 @@ order: 22
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Unscented Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/unscented-kalman-smoother.md) — the sigma-point alternative.
 - [Particle Smoother](/view.html?p=notes/epistemica/inference/smoothing/particle-smoother.md) — the sequential Monte Carlo alternative.
 

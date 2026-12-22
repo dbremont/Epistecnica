@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, gaussian-process]
-order: 25
+order: 44
 ---
 
 # Gaussian Process Smoother
@@ -30,9 +30,8 @@ $$
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Gaussian Process](/view.html?p=notes/epistemica/inference/process/gaussian-process.md) — the process model.
-- [Kernel Smoother](/view.html?p=notes/epistemica/inference/smoothing/kernel-smoother.md) — the local kernel-weighted alternative.
+- [Nadaraya–Watson Smoother](/view.html?p=notes/epistemica/inference/smoothing/nadaraya-watson-smoother.md) — the local kernel-weighted alternative.
 
 ## References
 

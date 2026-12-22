@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, image-processing]
-order: 12
+order: 31
 ---
 
 # Weighted Median Filter
@@ -29,7 +29,6 @@ $$
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Median Filter](/view.html?p=notes/epistemica/inference/smoothing/median-filter.md) — the equal-weight case.
 - [Bilateral Filter](/view.html?p=notes/epistemica/inference/smoothing/bilateral-filter.md) — similarity-weighted local average.
 

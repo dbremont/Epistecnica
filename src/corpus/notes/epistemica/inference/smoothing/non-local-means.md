@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, image-processing]
-order: 15
+order: 34
 ---
 
 # Non-Local Means
@@ -31,7 +31,6 @@ $$
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Bilateral Filter](/view.html?p=notes/epistemica/inference/smoothing/bilateral-filter.md) — local similarity weighting without patches.
 - [Anisotropic Diffusion](/view.html?p=notes/epistemica/inference/smoothing/anisotropic-diffusion.md) — a PDE-based edge-aware alternative.
 

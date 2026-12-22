@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, kalman]
-order: 21
+order: 40
 ---
 
 # Unscented Kalman Smoother
@@ -23,7 +23,6 @@ The sigma points are chosen to match the mean and covariance of the current stat
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Extended Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/extended-kalman-smoother.md) — the Jacobian-based alternative.
 - [Ensemble Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/ensemble-kalman-smoother.md) — the Monte Carlo ensemble alternative.
 

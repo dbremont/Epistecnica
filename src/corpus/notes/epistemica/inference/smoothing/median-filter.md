@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, image-processing]
-order: 11
+order: 30
 ---
 
 # Median Filter
@@ -26,7 +26,6 @@ $$
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Weighted Median Filter](/view.html?p=notes/epistemica/inference/smoothing/weighted-median-filter.md) — distance- or similarity-weighted variant.
 - [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md) — the smoothing family master.
 

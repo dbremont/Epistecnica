@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, estimation]
-order: 26
+order: 20
 ---
 
 # Whittaker Smoother
@@ -30,9 +30,9 @@ The Hodrick–Prescott filter is the second-difference case.
 
 ## See also
 
-- [Penalized Smoother](/view.html?p=notes/epistemica/inference/smoothing/penalized-smoother.md) — the family hub.
 - [Hodrick–Prescott Filter](/view.html?p=notes/epistemica/inference/smoothing/hodrick-prescott-filter.md) — the second-difference special case.
-- [Spline Smoother](/view.html?p=notes/epistemica/inference/smoothing/spline-smoother.md) — the spline-basis counterpart.
+- [Cubic Smoothing Spline](/view.html?p=notes/epistemica/inference/smoothing/cubic-smoothing-spline.md) — the continuous variational counterpart.
+- [P-Spline](/view.html?p=notes/epistemica/inference/smoothing/p-spline.md) — the penalized B-spline basis counterpart.
 - [L1 Trend Filtering](/view.html?p=notes/epistemica/inference/smoothing/l1-trend-filtering.md) — the L1 slope-penalty alternative.
 
 ## References

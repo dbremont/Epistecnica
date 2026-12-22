@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, estimation, time-series]
-order: 27
+order: 21
 ---
 
 # Hodrick–Prescott Filter
@@ -28,9 +28,8 @@ The cyclical component is $y_t - \hat g_t$.
 
 ## See also
 
-- [Penalized Smoother](/view.html?p=notes/epistemica/inference/smoothing/penalized-smoother.md) — the family hub.
 - [Whittaker Smoother](/view.html?p=notes/epistemica/inference/smoothing/whittaker-smoother.md) — the general difference-penalty formulation.
-- [Economic Trend Filter](/view.html?p=notes/epistemica/inference/smoothing/economic-trend-filter.md) — HP alongside band-pass and decomposition filters.
+- [Baxter–King Filter](/view.html?p=notes/epistemica/inference/smoothing/baxter-king-filter.md) — the band-pass alternative.
 
 ## References
 

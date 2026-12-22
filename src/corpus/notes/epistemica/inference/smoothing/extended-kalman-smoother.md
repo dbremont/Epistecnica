@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, kalman]
-order: 20
+order: 39
 ---
 
 # Extended Kalman Smoother
@@ -31,7 +31,6 @@ and the linear RTS recursion is run on the linearised model.
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Rauch–Tung–Striebel Smoother](/view.html?p=notes/epistemica/inference/smoothing/rauch-tung-striebel-smoother.md) — the linear-Gaussian base case.
 - [Unscented Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/unscented-kalman-smoother.md) — derivative-free sigma-point alternative.
 

@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, hidden-markov]
-order: 24
+order: 43
 ---
 
 # Hidden Markov Smoother
@@ -29,7 +29,6 @@ $$
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Hidden Markov Model](/view.html?p=notes/epistemica/inference/computational/hmm-hidden-markov-model.md) — the model family.
 - [Particle Smoother](/view.html?p=notes/epistemica/inference/smoothing/particle-smoother.md) — the continuous-state Monte Carlo alternative.
 

@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, monte-carlo]
-order: 23
+order: 42
 ---
 
 # Particle Smoother
@@ -23,7 +23,6 @@ Forward filtering propagates particles through the transition and reweights them
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Particle Filter](/view.html?p=notes/epistemica/inference/filter/particle-filter.md) — the forward filtering side.
 - [Ensemble Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/ensemble-kalman-smoother.md) — the ensemble alternative.
 

@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, estimation, regularization]
-order: 29
+order: 23
 ---
 
 # Ridge / Tikhonov Regularization
@@ -28,7 +28,6 @@ $$
 
 ## See also
 
-- [Penalized Smoother](/view.html?p=notes/epistemica/inference/smoothing/penalized-smoother.md) — the family hub.
 - [Whittaker Smoother](/view.html?p=notes/epistemica/inference/smoothing/whittaker-smoother.md) — a difference-penalty linear smoother.
 - [Regularization](/view.html?p=notes/epistemica/inference/regularization.md) — the broader estimation context.
 

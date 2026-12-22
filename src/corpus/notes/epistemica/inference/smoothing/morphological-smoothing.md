@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, morphology]
-order: 17
+order: 36
 ---
 
 # Morphological Smoothing
@@ -22,7 +22,6 @@ For a structuring element $B$, the opening is $(x \ominus B) \oplus B$ (erosion 
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Median Filter](/view.html?p=notes/epistemica/inference/smoothing/median-filter.md) — a rank-based smoother at a similar scale.
 - [Filter](/view.html?p=notes/epistemica/inference/filter/filter.md) — the broader filter catalog.
 

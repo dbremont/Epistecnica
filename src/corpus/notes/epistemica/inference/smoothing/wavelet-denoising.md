@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, signal-processing]
-order: 9
+order: 24
 ---
 
 # Wavelet Denoising
@@ -30,7 +30,6 @@ order: 9
 - [Wavelet](/view.html?p=notes/epistemica/signal/wavelet.md) — the transform being thresholded.
 - [Signal Processing](/view.html?p=notes/epistemica/signal/signal-processing.md) — the transform toolkit.
 - [Filter](/view.html?p=notes/epistemica/inference/filter/filter.md) — the broader filter class, including wavelet filters.
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — nonlinear spatial smoothing.
 
 ## References
 

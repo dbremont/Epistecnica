@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, optimization]
-order: 18
+order: 37
 ---
 
 # Total-Variation Denoising
@@ -28,7 +28,6 @@ $$
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [L1 Trend Filtering](/view.html?p=notes/epistemica/inference/smoothing/l1-trend-filtering.md) — the slope-penalized counterpart.
 - [Anisotropic Diffusion](/view.html?p=notes/epistemica/inference/smoothing/anisotropic-diffusion.md) — the PDE-based edge-aware alternative.
 - [Total Variation Norm](/view.html?p=notes/epistemica/mathematical/norm/norm.md) — the norm behind the penalty.

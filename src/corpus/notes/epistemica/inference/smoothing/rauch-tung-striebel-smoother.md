@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, state-estimation, kalman]
-order: 19
+order: 38
 ---
 
 # Rauch–Tung–Striebel Smoother
@@ -31,7 +31,6 @@ with the analogous covariance update.
 
 ## See also
 
-- [Kalman and Bayesian Smoother](/view.html?p=notes/epistemica/inference/smoothing/kalman-smoother.md) — the family hub.
 - [Kalman Filter](/view.html?p=notes/epistemica/inference/filter/kalman-filter.md) — the forward, causal filter.
 - [State Estimation](/view.html?p=notes/epistemica/inference/state-estimation.md) — the broader filter and smoother catalog.
 - [Extended Kalman Smoother](/view.html?p=notes/epistemica/inference/smoothing/extended-kalman-smoother.md) — the nonlinear approximation.

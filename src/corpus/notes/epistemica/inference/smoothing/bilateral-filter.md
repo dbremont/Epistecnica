@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, image-processing]
-order: 13
+order: 32
 ---
 
 # Bilateral Filter
@@ -32,7 +32,6 @@ $$
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Guided Filter](/view.html?p=notes/epistemica/inference/smoothing/guided-filter.md) — a local-linear edge-aware alternative.
 - [Median Filter](/view.html?p=notes/epistemica/inference/smoothing/median-filter.md) — the order-statistic alternative.
 

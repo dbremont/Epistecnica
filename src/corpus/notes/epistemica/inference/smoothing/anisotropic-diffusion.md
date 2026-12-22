@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, pde]
-order: 16
+order: 35
 ---
 
 # Anisotropic Diffusion
@@ -32,7 +32,6 @@ iterated from the observations $u(\cdot,0)=x$ for a chosen time or number of ste
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Total-Variation Denoising](/view.html?p=notes/epistemica/inference/smoothing/total-variation-denoising.md) — a variational edge-preserving alternative.
 - [Non-Local Means](/view.html?p=notes/epistemica/inference/smoothing/non-local-means.md) — patch-similarity smoothing.
 

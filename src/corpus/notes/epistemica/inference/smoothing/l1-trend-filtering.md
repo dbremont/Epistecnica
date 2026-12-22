@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, estimation, optimization]
-order: 28
+order: 22
 ---
 
 # L1 Trend Filtering
@@ -27,7 +27,6 @@ $$
 
 ## See also
 
-- [Penalized Smoother](/view.html?p=notes/epistemica/inference/smoothing/penalized-smoother.md) — the family hub.
 - [Whittaker Smoother](/view.html?p=notes/epistemica/inference/smoothing/whittaker-smoother.md) — the L2 difference-penalty counterpart.
 - [Total-Variation Denoising](/view.html?p=notes/epistemica/inference/smoothing/total-variation-denoising.md) — the first-order L1 penalty on the signal itself.
 

@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, image-processing]
-order: 14
+order: 33
 ---
 
 # Guided Filter
@@ -31,9 +31,8 @@ and the output is the window average of $a_k x_i + b_k$.
 
 ## See also
 
-- [Edge-Preserving Smoother](/view.html?p=notes/epistemica/inference/smoothing/edge-preserving-smoother.md) — the family hub.
 - [Bilateral Filter](/view.html?p=notes/epistemica/inference/smoothing/bilateral-filter.md) — the local weighted-average alternative.
-- [Local Linear (LOESS-like)](/view.html?p=notes/epistemica/inference/smoothing/kernel-smoother.md) — the non-edge-aware local-linear fit.
+- [Local Linear Regression](/view.html?p=notes/epistemica/inference/smoothing/local-linear-regression.md) — the non-edge-aware local-linear fit.
 
 ## References
 

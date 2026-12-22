@@ -17757,6 +17757,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Move ETS from computational into the inference smoothing family, distinguish it from the smoothing estimators, and link the smoothing window and forecast scope."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "move",
+    "summary": "Move to epistemica/inference/forecast/exponential-smoothing-ets.md: ETS is a forecasting state-space model, not a smoother; rewrite it as the single ETS model note and split the smoothing methods into individual notes."
    }
   ]
  },
@@ -20375,6 +20380,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Retarget the moving-average and Savitzky–Golay catalog rows to the inference smoothing family and link it from the filter catalog."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Retarget the EMA row to the exponential-moving-average note after the smoothing split."
    }
   ]
  },
@@ -27176,6 +27186,11 @@
     "date": "2026-12-21",
     "kind": "refactor",
     "summary": "Add Smoother Families and QA sections; retarget the technique table to the concrete edge-preserving, Kalman/Bayesian and penalized smoother notes."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Make the smoothing catalog the single index: retarget every method row to its one-smoother note, fold the family descriptions into the readme, and drop the family-hub QA."
    }
   ]
  },
@@ -188760,6 +188775,11 @@
     "date": "2026-12-21",
     "kind": "move",
     "summary": "Move Moving Average into the inference smoothing family; update related links to Smoothing, Savitzky–Golay and ETS."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Rewrite as the Simple Moving Average note: keep the trailing SMA definition and filter reading; split centered, cumulative, weighted and exponential moving averages into their own notes."
    }
   ]
  },
@@ -191297,6 +191317,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "See also: link Spline Smoother and Penalized Smoother separately after the split."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Split into one note per kernel smoother: Nadaraya–Watson, local linear regression, local polynomial regression, LOESS/LOWESS, k-nearest-neighbour smoother and moving least squares."
    }
   ]
  },
@@ -191312,6 +191337,11 @@
     "date": "2026-12-21",
     "kind": "refactor",
     "summary": "Split the combined spline and penalized note: keep spline methods here (cubic smoothing spline, B-spline regression, P-spline) and move Whittaker, HP, L1 trend filtering and ridge/Tikhonov to penalized-smoother.md."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Split into one note per spline smoother: cubic smoothing spline, P-spline and B-spline regression."
    }
   ]
  },
@@ -191327,6 +191357,11 @@
     "date": "2026-12-21",
     "kind": "refactor",
     "summary": "Refactor into the Kalman/Bayesian family hub: keep the filtering/smoothing distinction and shared limits, link each concrete smoother note."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Remove the family hub: the Kalman and Bayesian family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
    }
   ]
  },
@@ -191342,6 +191377,11 @@
     "date": "2026-12-21",
     "kind": "refactor",
     "summary": "Refactor into the edge-preserving family hub: keep the shared scope and limits, link each concrete smoother note."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Remove the family hub: the edge-preserving family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
    }
   ]
  },
@@ -191352,6 +191392,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: wavelet denoising — hard/soft thresholding, VisuShrink, SURE, BayesShrink and translation-invariant denoising."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191372,6 +191417,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "See also: link the new concrete Hodrick–Prescott filter note."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Split into one note per trend filter: Baxter–King, Christiano–Fitzgerald, Hamilton, STL decomposition and X-13ARIMA-SEATS; HP keeps its own note."
    }
   ]
  },
@@ -191382,6 +191432,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: trend as a phenomenon of dynamics — directional regularity predicated over a trajectory, with its properties, horizon, limitation factors, and epistemic/technical readings cross-linked."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Retarget the trend-filter link to the smoothing catalog after the economic-trend-filter split."
    }
   ]
  },
@@ -191397,6 +191452,11 @@
     "date": "2026-12-21",
     "kind": "refactor",
     "summary": "Refactor into the penalized family hub: link Whittaker, HP, L1 trend filtering and ridge/Tikhonov concrete notes."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Remove the family hub: the penalized family description lives in the smoothing readme catalog, and each concrete smoother keeps its own note."
    }
   ]
  },
@@ -191407,6 +191467,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: median filter — window median, parameters, edge preservation and limits."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191417,6 +191482,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: weighted median filter — distance- or similarity-weighted median."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191427,6 +191497,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: bilateral filter — spatial × range weighting and edge-aware averaging."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191437,6 +191512,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: guided filter — self-guided local linear edge-aware filter."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191447,6 +191527,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: non-local means — patch-similarity weighted averaging."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191457,6 +191542,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: anisotropic diffusion — Perona–Malik edge-aware diffusion."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191467,6 +191557,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: morphological smoothing — opening and closing with a structuring element."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191477,6 +191572,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: total-variation denoising — ROF estimate and staircase artefacts."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191487,6 +191587,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: Rauch–Tung–Striebel smoother — linear-Gaussian forward filter and backward smoothing pass."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191497,6 +191602,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: extended Kalman smoother — nonlinear smoothing by local linearisation."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191507,6 +191617,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: unscented Kalman smoother — derivative-free sigma-point smoothing."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191517,6 +191632,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: ensemble Kalman smoother — Monte Carlo ensemble smoothing."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191527,6 +191647,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: particle smoother — sequential Monte Carlo smoothing for nonlinear non-Gaussian states."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191537,6 +191662,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: hidden Markov smoother — forward–backward state probabilities."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191547,6 +191677,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: Gaussian process smoother — posterior mean and kriging uncertainty."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191557,6 +191692,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: Whittaker smoother — difference-penalty smoother over the whole series."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191567,6 +191707,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: Hodrick–Prescott filter — second-difference trend filter and its endpoint bias."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191577,6 +191722,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: L1 trend filtering — slope total-variation penalty and piecewise-linear trend."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191587,6 +191737,11 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: ridge / Tikhonov regularization — quadratic penalty as a linear smoother."
+   },
+   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "summary": "Drop the family-hub link and keep the concrete-smoother See also links after the one-smoother-per-note split."
    }
   ]
  },
@@ -191679,6 +191834,236 @@
     "kind": "docs",
     "summary": "Retitle Financial Indicator; merge financial-indicator.md into the catalog master and retarget the finance indicator links to it.",
     "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/forecast/exponential-smoothing-ets.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the ETS (Error, Trend, Seasonal) State-Space Models note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/b-spline-regression.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the B-Spline Regression note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/baxter-king-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Baxter–King Filter note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/centered-moving-average.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Centered Moving Average note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/christiano-fitzgerald-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Christiano–Fitzgerald Filter note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/cubic-smoothing-spline.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Cubic Smoothing Spline note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/cumulative-moving-average.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Cumulative Moving Average note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/damped-trend-smoothing.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Damped Trend Smoothing note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/exponential-moving-average.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Exponential Moving Average note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/hamilton-filter.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Hamilton Filter note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/holt-linear-trend.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Holt Linear Trend note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/holt-winters.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Holt–Winters note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/k-nearest-neighbour-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the k-Nearest-Neighbour Smoother note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/local-linear-regression.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Local Linear Regression note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/local-polynomial-regression.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Local Polynomial Regression note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/loess-lowess.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the LOESS / LOWESS note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/moving-least-squares.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Moving Least Squares note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/nadaraya-watson-smoother.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Nadaraya–Watson Smoother note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/p-spline.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the P-Spline note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/simple-exponential-smoothing.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Simple Exponential Smoothing note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/stl-decomposition.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the STL Decomposition note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/weighted-moving-average.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the Weighted Moving Average note as one-smoother note in the smoothing shelf."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/inference/smoothing/x-13arima-seats.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "feat",
+    "summary": "Add the X-13ARIMA-SEATS note as one-smoother note in the smoothing shelf."
    }
   ]
  }

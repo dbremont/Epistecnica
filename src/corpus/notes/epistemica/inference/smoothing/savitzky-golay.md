@@ -1,6 +1,6 @@
 ---
 tags: [note, smoothing, filter, technique]
-order: 2
+order: 6
 ---
 
 # Savitzky–Golay (S–G) Filter
