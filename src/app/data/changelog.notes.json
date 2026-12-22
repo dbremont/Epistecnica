@@ -192215,5 +192215,15 @@
     "commit": "ce200fd66a58fccb67efc78284773389edebc56b"
    }
   ]
+ },
+ {
+  "file_path": "nature/gamma-function.md",
+  "logs": [
+   {
+    "date": "2026-12-22",
+    "kind": "remove",
+    "summary": "Delete the note at nature/gamma-function.md."
+   }
+  ]
  }
 ]
