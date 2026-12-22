@@ -462,6 +462,15 @@ Formal Represetentatioal Systems:
 
 > ...
 
+### How to study - model the market? Which are the modelling dimensions?
+
+- Sector, Sub Sector
+- Regime
+- Entire Market
+- Correlation
+- Autocorrelation
+- Operational Aspects (Position Sizing, etc)
+
 ## References
 
 - Almgren, R., & Chriss, N. (2001). Optimal execution of portfolio transactions. *Journal of Risk*, 3(2), 5–39.
@@ -609,5 +618,4 @@ Formal Represetentatioal Systems:
 
 - [Possibility Theory](https://en.wikipedia.org/wiki/Possibility_theory)
 - [Bayesian operational modal analysis (BAYOMA)](https://en.wikipedia.org/wiki/Bayesian_operational_modal_analysis)
-- 
 
