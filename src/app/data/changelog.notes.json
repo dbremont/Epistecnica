@@ -1421,7 +1421,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -6371,7 +6373,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -15870,7 +15874,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -23977,7 +23983,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -24030,7 +24038,8 @@
    {
     "date": "2026-12-21",
     "kind": "move",
-    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  },
@@ -24101,7 +24110,8 @@
    {
     "date": "2026-12-21",
     "kind": "move",
-    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  },
@@ -24171,7 +24181,8 @@
    {
     "date": "2026-12-21",
     "kind": "move",
-    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus; capitalize the title and section headings."
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus; capitalize the title and section headings.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  },
@@ -24200,7 +24211,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -24262,7 +24275,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -24315,7 +24330,8 @@
    {
     "date": "2026-12-21",
     "kind": "move",
-    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  },
@@ -24672,7 +24688,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -30699,7 +30717,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -109939,7 +109959,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget the finance indicator neighbour link to the merged Financial Indicator note."
+    "summary": "Retarget the finance indicator neighbour link to the merged Financial Indicator note.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -139499,7 +139521,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -157412,7 +157436,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -190402,7 +190428,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Add the Indicator note to the shelf table."
+    "summary": "Add the Indicator note to the shelf table.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -190477,7 +190505,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Recast the record map as grouped Observable / Description / Instance tables covering exchange, reference, issuer, estimates, positioning, derivatives, official, alternative and legal records."
+    "summary": "Recast the record map as grouped Observable / Description / Instance tables covering exchange, reference, issuer, estimates, positioning, derivatives, official, alternative and legal records.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -190543,7 +190573,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -190564,7 +190596,9 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Link the Indicator note from the construct-indicator relation chain."
+    "summary": "Link the Indicator note from the construct-indicator relation chain.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
+    "before": "4ce929289a2613202baad0b52b4568836096e106"
    }
   ]
  },
@@ -191612,7 +191646,8 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retarget the finance indicator link to the merged Financial Indicator note."
+    "summary": "Retarget the finance indicator link to the merged Financial Indicator note.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  },
@@ -191642,7 +191677,8 @@
    {
     "date": "2026-12-21",
     "kind": "docs",
-    "summary": "Retitle Financial Indicator; merge financial-indicator.md into the catalog master and retarget the finance indicator links to it."
+    "summary": "Retitle Financial Indicator; merge financial-indicator.md into the catalog master and retarget the finance indicator links to it.",
+    "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
    }
   ]
  }
