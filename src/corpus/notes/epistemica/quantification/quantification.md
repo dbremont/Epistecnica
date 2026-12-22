@@ -18,7 +18,7 @@ qa:
   - How to evaluation a measurement procedure?
 ---
 
-# quantification
+# Quantification
 
 > **quantification** binds a magnitude to a number: it fixes a scale, names a unit, and writes a value — so that *more than* becomes *how much*, and the result can be compared, combined, and converted. it is the representational scheme through which the quantitative properties of reality enter arithmetic.
 
@@ -26,19 +26,19 @@ qa:
 
 > a quantity is never a bare number. `42` quantifies nothing until a unit and a scale say what kind of magnitude it stands for and which operations it admits: `42 kg` is a mass, `42 °c` an interval-scaled temperature, and `42` alone is as likely a count as a line number. remove the unit and the quantity is gone, though the number remains.
 
-> quantification is one class of [measurement](/view.html?p=notes/epistemica/quantification/measurement.md), not its whole. categorization assigns a label, ordering assigns a rank, and only quantification assigns a magnitude. the three share the act of assigning a value under a declared scale, which is why one genus covers them; they part at the unit, which only this class has.
+> quantification is one class of [measurement](/view.html?p=notes/epistemica/observation/measurement.md), not its whole. categorization assigns a label, ordering assigns a rank, and only quantification assigns a magnitude. the three share the act of assigning a value under a declared scale, which is why one genus covers them; they part at the unit, which only this class has.
 
 > numbers and the schemes that bind them to magnitudes co-evolve: what counts as quantifiable is partly fixed by the notation available for it, and the notation is extended by what inquiry needs to quantify (see [number](/view.html?p=notes/epistemica/mathematical/number/number.md)).
 
-> **note on the shelf.** the scope is named for this class because it is the one the corpus develops furthest, but the shelf is not the genus: [measurement](/view.html?p=notes/epistemica/quantification/measurement.md) is the genus and [categorization](/view.html?p=notes/epistemica/quantification/categorization.md) and [ordering](/view.html?p=notes/epistemica/quantification/ordering.md) are its two weaker classes, filed here because all three share the act and part at the unit — this one carries the unit and the arithmetic, the other two do not.
+> **note on the shelf.** the scope is named for this class because it is the one the corpus develops furthest, but the shelf is not the genus: [measurement](/view.html?p=notes/epistemica/observation/measurement.md) is the genus, kept on the [Observation shelf](/explorer.html?dir=notes/epistemica/observation) with its scales, units and theory, and [categorization](/view.html?p=notes/epistemica/quantification/categorization.md) and [ordering](/view.html?p=notes/epistemica/quantification/ordering.md) are its two weaker classes, filed here because all three share the act and part at the unit — this one carries the unit and the arithmetic, the other two do not.
 
-## formulation
+## Formulation
 
-### what is this epistemic instance?
+### What is this epistemic instance?
 
 > the **quantification instance** is the representational scheme that assigns a numeric value to a magnitude under a declared unit and scale. three components carry it, and none stands alone:
 >
-> 1. **a scale** — the structure of admissible comparisons. within the quantitative class the assignment licenses two levels: *interval* (order and differences, no ratios) and *ratio* (order, differences, and ratios, with a meaningful zero). an *absolute* scale is the ratio case whose unit is the natural count. the other two classes of measurement — *categorization*, whose scale licenses equality alone, and *ordering*, whose scale licenses order without distance — carry no unit and no magnitude, so they are decomposed in their own notes and reached from [measurement](/view.html?p=notes/epistemica/quantification/measurement.md), never from here.
+> 1. **a scale** — the structure of admissible comparisons. within the quantitative class the assignment licenses two levels: *interval* (order and differences, no ratios) and *ratio* (order, differences, and ratios, with a meaningful zero). an *absolute* scale is the ratio case whose unit is the natural count. the other two classes of measurement — *categorization*, whose scale licenses equality alone, and *ordering*, whose scale licenses order without distance — carry no unit and no magnitude, so they are decomposed in their own notes and reached from [measurement](/view.html?p=notes/epistemica/observation/measurement.md), never from here.
 > 2. **a unit** — the reference magnitude in which the value is expressed, together with the system that fixes which units are admitted and how derived ones compose (si, cgs, imperial, natural).
 > 3. **a numeral** — the value written against that unit: how many times the reference magnitude the magnitude is.
 
@@ -50,17 +50,17 @@ qa:
 
 > the scheme is portable across attributes: the same structure quantifies a length, a mass, a duration, a probability, a price, a count. what changes between them is the unit, the dimension, and the level — never the form of the binding.
 
-### what epistemic element type does this epistemic instance belong to?
+### What epistemic element type does this epistemic instance belong to?
 
 > primary type: **`epistemic representation`** — the **quantification scheme**: the representational construct through which a magnitude is carried as a number in a unit on a scale, together with the sign system and the rules that constitute it.
 
 > `readable as` an **`epistemic act`** when attention falls on a single act of assigning a value — the guide types `measurement` as an action element, and counting, estimating, and ranking sit at the same grain. `readable as` an **`epistemic practice`** when attention falls on the organized doing — metrology, the laboratories and standards bodies that sustain it. `readable as` an **`epistemic construction`** when attention falls on a quantity statement as a description of a segment.
 
-> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the scale levels, the unit systems, and the conversion rules decomposed below would have no home under it — the act is what fires the scheme, not what the scheme is made of. the practice is [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)'s subject, and a quantity statement is one product of the scheme, not the scheme.
+> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the scale levels, the unit systems, and the conversion rules decomposed below would have no home under it — the act is what fires the scheme, not what the scheme is made of. the practice is [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)'s subject, and a quantity statement is one product of the scheme, not the scheme.
 
 > the magnitudes quantified are read in the **ontic order**; the scheme that binds them is epistemic. the ontic decomposition of a magnitude belongs to the naturalis grammar: it is named here and never grown.
 
-### is the type of this `epistemic element instance` ambiguous?
+### Is the type of this `epistemic element instance` ambiguous?
 
 > yes, in four ways the decomposition keeps apart.
 
@@ -71,26 +71,26 @@ qa:
 | construct | what it does | why it is not this |
 | --- | --- | --- |
 | **quantification** | binds a magnitude to a number under a declared unit and scale | — |
-| **measurement** (the genus) | assigns a value to an observable under a declared scale | wider: it also covers the classes that assign a label or a rank and bind no magnitude (see [measurement](/view.html?p=notes/epistemica/quantification/measurement.md)) |
+| **measurement** (the genus) | assigns a value to an observable under a declared scale | wider: it also covers the classes that assign a label or a rank and bind no magnitude (see [measurement](/view.html?p=notes/epistemica/observation/measurement.md)) |
 | **quantization** | replaces a value drawn from a continuum by one of finitely many levels | it discretizes a range of values; it binds nothing to a unit or a scale (see [quantization](/view.html?p=notes/epistemica/signal/quantization.md)) |
 | **categorization** | assigns a label to an observable | a class of measurement that licenses equality alone — no order, no unit (see [categorization](/view.html?p=notes/epistemica/quantification/categorization.md)) |
 | **ordering** | assigns a rank to an observable | a class of measurement that licenses order but no distance (see [ordering](/view.html?p=notes/epistemica/quantification/ordering.md)) |
-| **measurement theory** | explains where a numerical assignment comes from | the representational account of the map, not the scheme it analyses (see [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)) |
+| **measurement theory** | explains where a numerical assignment comes from | the representational account of the map, not the scheme it analyses (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)) |
 | **counting** | assigns a cardinality to a collection | the scheme's discrete case, with the unit implicit (see [enumeration](/view.html?p=notes/epistemica/mathematical/discrete/enumeration-counting.md)) |
 | **measure** in mathematics | assigns a size to a set | a set function in measure theory, not a binding of a magnitude to a unit (see [measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md)) |
 | **logical quantification** | binds a variable under ∀ or ∃ | it ranges over a domain of things, not over how much of an attribute an item carries |
 
-> **level.** the magnitude reading is licensed only from the interval level up. "twice as hot" is meaningless on an interval scale, and "twice the number" is meaningless on a nominal one — but the nominal case is not a *quantification* at all. it is categorization, a class of measurement that assigns a label where this scheme assigns a magnitude. the boundary is drawn in [measurement](/view.html?p=notes/epistemica/quantification/measurement.md) and developed in [categorization](/view.html?p=notes/epistemica/quantification/categorization.md) and [ordering](/view.html?p=notes/epistemica/quantification/ordering.md); this note carries only the two levels that bind a magnitude.
+> **level.** the magnitude reading is licensed only from the interval level up. "twice as hot" is meaningless on an interval scale, and "twice the number" is meaningless on a nominal one — but the nominal case is not a *quantification* at all. it is categorization, a class of measurement that assigns a label where this scheme assigns a magnitude. the boundary is drawn in [measurement](/view.html?p=notes/epistemica/observation/measurement.md) and developed in [categorization](/view.html?p=notes/epistemica/quantification/categorization.md) and [ordering](/view.html?p=notes/epistemica/quantification/ordering.md); this note carries only the two levels that bind a magnitude.
 
 > **relatum.** only a quantitative property can be quantified. turning a quality into a measurable attribute is itself a construction — operationalization — and its warrant belongs to measurement theory rather than here; see [quantitative property](/view.html?p=notes/epistemica/mathematical/number/quantitative-property.md).
 
 > the ambiguity is resolved by declaring `epistemic representation` primary, typing the five scale levels as `convention`s of one substrate, and keeping the modes — counting, measuring, estimating, ranking — as prose. filing the modes as sub-schemes would split one representation into four; filing the levels as sub-schemes would make an interval reading a different construct from a ratio reading of the same magnitude.
 
-### what is the recursive instance decomposition of this epistemic instance?
+### What is the recursive instance decomposition of this epistemic instance?
 
 > **boundary.** this table decomposes one epistemic instance — the quantification scheme — into the sign system that carries it, the rules and structures constituting it, and the predicates it carries. the acts that exercise the scheme are named in prose and linked, never grown here; the same holds for the magnitudes bound, whose decomposition belongs to the naturalis grammar.
 
-> **stopping rule.** a row is terminal when it names a notation element, a foundation, a convention, a formation rule, a transformation rule, an interpretation, or a predicate. the arithmetic that consumes the value is not decomposed here (see [arithmetic](/view.html?p=notes/epistemica/mathematical/number/arithmetic.md)), and neither is the metrology that produces it (see [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)).
+> **stopping rule.** a row is terminal when it names a notation element, a foundation, a convention, a formation rule, a transformation rule, an interpretation, or a predicate. the arithmetic that consumes the value is not decomposed here (see [arithmetic](/view.html?p=notes/epistemica/mathematical/number/arithmetic.md)), and neither is the metrology that produces it (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)).
 
 > **identity.** instance tree path holds instances only — never epistemic element types; every path in this table is unique, and no type segment terminates a branch.
 
@@ -100,7 +100,7 @@ qa:
 
 | instance tree path | description |
 | --- | --- |
-| `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement | the scheme assigning a value to an observable under a declared scale — the genus through which categorization, ordering and quantification are read as one construct. see [measurement](/view.html?p=notes/epistemica/quantification/measurement.md). |
+| `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement | the scheme assigning a value to an observable under a declared scale — the genus through which categorization, ordering and quantification are read as one construct. see [measurement](/view.html?p=notes/epistemica/observation/measurement.md). |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` | grouping: the sign system carrying the bound value — one system elaborated by three classes. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` (→ instance) scale | the structure of admissible comparisons over the observable: which relations among items the assigned values must preserve. the class is the declared content of the scale, never an extra component. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` (→ instance) scale (→ instance) categorization class | grouping: values are labels; equality and difference of label alone are licensed. see [categorization](/view.html?p=notes/epistemica/quantification/categorization.md). |
@@ -175,7 +175,7 @@ qa:
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` (→ instance) scale (→ instance) quantification class (→ has property) `property` (→ instance) unit invariance | the magnitude is invariant under conversion; only the written value changes, and the scheme is worthless if it does not. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` (→ instance) scale (→ instance) quantification class (→ has property) `property` (→ instance) sensitivity | how much the written value changes per unit change of the magnitude — the derivative the notation can resolve. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has) `representational system` (→ instance) scale (→ instance) quantification class (→ has property) `property` (→ instance) construct validity | whether the scale quantifies the attribute it claims to quantify, rather than a proxy correlated with it. |
-### what is a critical conceptual evaluation of this `epistemic element instance`?
+### What is a critical conceptual evaluation of this `epistemic element instance`?
 
 > **verdict.** the scheme is determinate where its declaration is explicit and indeterminate where it is left implicit: once the scale class and level, the unit, and the dimension are fixed, every question this note asks has a checkable answer — which operations are licensed, which rewrites preserve the magnitude, which expressions are well formed. its weakness is the same explicitness: the classic errors in quantitative work — a mean of ordinal ranks, a ratio of celsius temperatures, a conversion that silently changes dimension — are failures of the declaration, not of the arithmetic, and the definition cannot by itself prevent them.
 
@@ -186,7 +186,7 @@ qa:
 | conceptual determinacy | moderate | boundary rule: a claim is a quantification iff a magnitude is bound to a value under a declared scale. borderline cases — ordinal indices, composite scores, proxy metrics — are decided by the declared level rather than by the numeral, which is why the level must be recorded, not assumed. |
 | internal consistency | strong | the interval and ratio levels are conventions of one substrate, never rival definitions of the scheme, and the other two classes of measurement are excluded from the table rather than demoted to it; the conversion rules preserve the magnitude exactly as the interpretation says they must, so notation and meaning cannot drift apart. |
 | representational adequacy | strong | elements, foundations, conventions, formation rules, transformations, and interpretations are carried in separate branches, so a scale-level claim is never confused with a notational one and a predicate is never mistaken for a constituent. |
-| purpose adequacy | strong | the scheme serves the three uses quantification exists for — comparison, combination, and conversion — and it never claims a magnitude reading where only an ordering one is licensed, which is what the class boundary in [measurement](/view.html?p=notes/epistemica/quantification/measurement.md) enforces. |
+| purpose adequacy | strong | the scheme serves the three uses quantification exists for — comparison, combination, and conversion — and it never claims a magnitude reading where only an ordering one is licensed, which is what the class boundary in [measurement](/view.html?p=notes/epistemica/observation/measurement.md) enforces. |
 
 ## Which is the structure of a quantification scheme?
 
@@ -246,15 +246,15 @@ qa:
 
 
 
-## qa
+## QA
 
-### why does a ratio scale license "twice as much" while an interval scale does not?
+### Why does a ratio scale license "twice as much" while an interval scale does not?
 
 > because a ratio needs a zero that means absence. on a ratio scale the value is a multiple of the unit: 0 kg is no mass, and 20 kg is exactly twice 10 kg, because both are multiples of the same unit from the same origin. on an interval scale the zero is a convention rather than an absence: 0 °c is the freezing point of water, not the absence of temperature, and the origin can be moved by an affine rescaling without changing any magnitude.
 
 > ratios are not preserved by affine transformations. $(20\ \text{°c})/(10\ \text{°c}) = 2$, but the same two temperatures in kelvin give $(293.15\ \text{k})/(283.15\ \text{k}) \approx 1.035$. the "2" is an artefact of the chosen origin, and a scale that does not fix its origin cannot license it. differences *are* preserved by affine maps, which is exactly why an interval scale licenses "10 degrees warmer" and refuses "twice as warm".
 
-### is counting a measurement?
+### Is counting a measurement?
 
 > in the scheme's terms, counting is its discrete case: it binds a cardinality to a numeral, with the unit left implicit (one item) and the scale absolute. whether that counts as *measurement* depends on which reading of measurement is meant, and the two readings agree here.
 
@@ -262,7 +262,7 @@ qa:
 
 > the consequence worth keeping is that counting has no uncertainty of the measurement kind. its error is the failure to count correctly — a mistake, not a distribution around a true value. cases in between, such as a census or a wildlife count, are aggregations with estimated cardinality: the scheme treats them as quantifications with a count unit whose uncertainty is real, and the difference from an exact tally is precisely whether the cardinality was observed or inferred.
 
-### why is logical quantification (∀, ∃) not this construct?
+### Why is logical quantification (∀, ∃) not this construct?
 
 > because the relata differ. logical quantification binds a *variable* to a domain — $\forall x\, p(x)$, $\exists x\, p(x)$ — and its product is a truth condition for a formula, not a value for a magnitude. nothing in it names a unit or a scale, and no comparison, combination, or conversion of magnitudes is licensed by it: "for all $x$" ranges over a domain, not over how much of an attribute an item carries.
 
@@ -325,11 +325,11 @@ qa:
 | **Variance** | Dispersion of a distribution or dataset | Distribution | \(\operatorname{Var}(X)\) |
 | **Entropy** | Uncertainty or informational dispersion | Probability distribution | \(H(X)\) |
 
-## references
+## References
 
 - [philosophia artium epistemicarum et operis](https://raw.githubusercontent.com/csiglab/naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)
 - [number](/view.html?p=notes/epistemica/mathematical/number/number.md) · [quantitative property](/view.html?p=notes/epistemica/mathematical/number/quantitative-property.md) · [ratio](/view.html?p=notes/epistemica/mathematical/number/ratio.md) · [fraction](/view.html?p=notes/epistemica/mathematical/number/fraction.md) · [numeric system](/view.html?p=notes/epistemica/mathematical/number/numeric-system.md) · [rounding](/view.html?p=notes/epistemica/mathematical/number/rounding.md)
-- [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) · [system of units of measurement](/view.html?p=notes/epistemica/quantification/isu.md) · [enumeration (counting)](/view.html?p=notes/epistemica/mathematical/discrete/enumeration-counting.md) · [measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md) · [quantization](/view.html?p=notes/epistemica/signal/quantization.md)
+- [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) · [system of units of measurement](/view.html?p=notes/epistemica/observation/isu.md) · [enumeration (counting)](/view.html?p=notes/epistemica/mathematical/discrete/enumeration-counting.md) · [measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md) · [quantization](/view.html?p=notes/epistemica/signal/quantization.md)
 - [quantification (science)](https://en.wikipedia.org/wiki/quantification_(science))
 - stevens, s. s. (1946). on the theory of scales of measurement. *science*, 103(2684), 677–680.
 - suppes, p., krantz, d. h., luce, r. d., & tversky, a. (1971). *foundations of measurement, vol. i: additive and polynomial representations*. academic press.

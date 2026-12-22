@@ -9,9 +9,9 @@ qa:
   - "is a preference order a measurement?"
 ---
 
-# ordering
+# Ordering
 
-> **ordering** assigns a rank to an observable: each item receives a value from a declared ordered range, and the value records where the item stands relative to the others. it is the middle class of [measurement](/view.html?p=notes/epistemica/quantification/measurement.md) — stronger than a label, weaker than a magnitude — and it is what inquiry uses whenever it can compare without being able to say by how much.
+> **ordering** assigns a rank to an observable: each item receives a value from a declared ordered range, and the value records where the item stands relative to the others. it is the middle class of [measurement](/view.html?p=notes/epistemica/observation/measurement.md) — stronger than a label, weaker than a magnitude — and it is what inquiry uses whenever it can compare without being able to say by how much.
 
 > the scale licenses order and nothing further. if one item ranks above another, the observable stands above it too; what the gap between two ranks amounts to is not information. the admissible transformation is any strictly increasing map: reassigning `1, 2, 3` as `10, 20, 25` or as `0, 5, 6` rearranges the numerals and preserves every ordering claim. a mean of ranks and a difference of ranks are therefore not licensed — they shrink or stretch as the relabelling shifts, and what they report is an artefact of the numerals.
 
@@ -19,9 +19,9 @@ qa:
 
 > ties are part of the structure, not a gap in it. two items with the same rank are recorded as indifferent, and the preorder says exactly that: neither outranks the other. collapsing a tie into a forced choice invents a distinction the observable did not exhibit, which is the ordinal mirror of reading a label as a rank.
 
-## formulation
+## Formulation
 
-### what is this epistemic instance?
+### What is this epistemic instance?
 
 > the **ordering instance** is the representational scheme that assigns a value from an ordered range to each item of an observed segment, so that the order among the values preserves the order the observable carries.
 
@@ -39,17 +39,17 @@ qa:
 
 > the map is a homomorphism for order. it cannot be more: the observable exhibits no comparative relation beyond $\succsim$, so nothing richer can be preserved, and a procedure that produces a spacing produces it from somewhere other than the observable — a convention, a fitted model, or a scale borrowed from a different attribute.
 
-### what epistemic element type does this epistemic instance belong to?
+### What epistemic element type does this epistemic instance belong to?
 
 > primary type: **`epistemic representation`** — the **ordering scheme**: the representational construct through which an observable is carried as a rank under a declared comparison criterion, together with the ordered range and the rules that constitute the assignment.
 
 > `readable as` an **`epistemic act`** when attention falls on ordering one item against others. `readable as` an **`epistemic practice`** when attention falls on the organized doing — psychometric scaling, judging panels, competitive ranking, the institutional work that maintains a ranking. `readable as` an **`epistemic construction`** when attention falls on a ranking as a description of a segment.
 
-> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the comparison criterion and the preorder conditions would have no home under it. the practice is [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)'s subject when its yardstick is formalized, and a ranking is one product of the scheme.
+> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the comparison criterion and the preorder conditions would have no home under it. the practice is [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)'s subject when its yardstick is formalized, and a ranking is one product of the scheme.
 
 > the items ranked are read in the **ontic order**; the comparative relation they bear is ontic as well, and its decomposition belongs to the naturalis grammar.
 
-### is the type of this `epistemic element instance` ambiguous?
+### Is the type of this `epistemic element instance` ambiguous?
 
 > yes, in four ways the decomposition keeps apart.
 
@@ -73,7 +73,7 @@ qa:
 
 > the ambiguity is resolved by declaring `epistemic representation` primary and by hanging the preorder conditions as `foundation` members of one substrate, with the admissibility rule confined to what order alone licenses.
 
-### what is the recursive instance decomposition of this epistemic instance?
+### What is the recursive instance decomposition of this epistemic instance?
 
 > **boundary.** this table decomposes one epistemic instance — the ordering scheme — into the ranked value system that carries the assigned rank, the rules and structures constituting the preorder, and the predicates it carries. the acts of comparing and ranking are named in prose and linked; the preference structure that a decision procedure aggregates is not grown here.
 
@@ -121,7 +121,7 @@ qa:
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) ordering (→ has property) `property` (→ instance) additivity of differences | whether equal rank steps represent equal jumps in the observable; if they do, the assignment is not merely ordinal and has crossed into the quantitative class. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) ordering (→ has property) `property` (→ instance) construct validity | whether the criterion tracks the property the ordering claims to rank, rather than an available and correlated one. |
 
-### what is a critical conceptual evaluation of this `epistemic element instance`?
+### What is a critical conceptual evaluation of this `epistemic element instance`?
 
 > **evaluated concept.** *ordering*, precisified as "the representational scheme that assigns a rank from an ordered value range to each item of an observed segment, so that the rank's order preserves the order carried by a declared comparison relation that is total and transitive, with strictly increasing maps as its admissible transformations." the evaluation applies the criteria of the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
 
@@ -163,30 +163,30 @@ qa:
 | normative justification | moderate | the criterion may encode a value judgement, and the scheme records the criterion rather than hiding it — a procedural, not a substantive, guarantee. |
 | misuse resistance | moderate | the admissibility rule refuses differences and means, and the scheme still permits a range to present itself as a ladder of equal steps, which the crossing rule exposes but does not prevent. |
 
-## qa
+## QA
 
-### when may an ordinal scale carry a mean?
+### When may an ordinal scale carry a mean?
 
 > only when the ranking has ceased to be merely ordinal. a mean of ranks is licensed when the equal steps the arithmetic assumes are empirically grounded — that is, when the observable supports comparisons of *differences*: this pair is further apart than that pair, as reliably as either ranks above the other. conjoint measurement is the standard route: when the attribute can be embedded in a structure whose order satisfies the solvability and separability conditions, a numerical representation unique up to an affine transformation exists, and the mean then draws on real distances.
 
 > absent that demonstration, the mean of `1, 2, 3` letters is a statistic about the assignment procedure. it changes when the letters are relabelled, which is precisely what a statement about the observable must not do.
 
-### how does an ordinal scale become an interval scale?
+### How does an ordinal scale become an interval scale?
 
 > when the difference relation is registered as well as the order. the ordinal class observes only which of two items stands higher; the interval class observes how far apart pairs are, relative to other pairs. the crossing is licensed by a representation theorem — not by a wider ladder — because the theorem is what makes the resulting numbers unique up to an affine map, and therefore makes their differences mean something.
 
 > the practical consequence is that a finer rating scale does not make an instrument quantitative. what makes it quantitative is an empirical structure with a difference relation under it; the number of rungs is notation.
 
-### is a preference order a measurement?
+### Is a preference order a measurement?
 
 > a preference order is a measurement of the preference, and a measurement of the observable only when the preference tracks it. if a judge's ranking is transitive and complete and reproduces how the items stand under the criterion, it is an ordering of that criterion. if it is intransitive, or turns on context and framing, the ranking reports the judge's procedure and the observable's order is not what is being measured.
 
-## references
+## References
 
-- [Measurement](/view.html?p=notes/epistemica/quantification/measurement.md)
+- [Measurement](/view.html?p=notes/epistemica/observation/measurement.md)
 - [Categorization](/view.html?p=notes/epistemica/quantification/categorization.md)
 - [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md)
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)
 - [Decision Making](/view.html?p=notes/epistemica/inference/decision/decision-making.md)
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md)

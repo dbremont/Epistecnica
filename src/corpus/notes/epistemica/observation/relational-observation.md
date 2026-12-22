@@ -19,7 +19,7 @@ tags: [note, observation, relational]
 | **Warrant** | The instrument registers the quantity | The indicators track the construct under stated conditions |
 | **Typical failure** | Instrument error, resolution | Spurious relation, confounding, regime change |
 
-> The chain has four links, and each must be argued: **construct** (what cannot be seen) → **indicator** (what can) → **relation** (why the indicator tracks the construct) → **inference** (what the reading licenses). A link assumed rather than argued is where the failure will appear.
+> The chain has four links, and each must be argued: **construct** (what cannot be seen) → **indicator** (what can) → **relation** (why the indicator tracks the construct) → **inference** (what the reading licenses). A link assumed rather than argued is where the failure will appear. The indicator link itself — the scheme binding observable to construct, with its bridge claim and validity scope — is the subject of [Indicator](/view.html?p=notes/epistemica/observation/indicator.md).
 
 ## The Four Grounds
 
@@ -61,7 +61,7 @@ tags: [note, observation, relational]
 
 ## The Limit
 
-> Every relational reading is an inference from the observable to the unobservable, and it is underdetermined without assumptions. Different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The general form is in [Modelling](/view.html?p=notes/epistemica/meta/theory/modelling.md); the design that states what a correlation alone can license is [Correlational Study](/view.html?p=notes/epistemica/causality/correlational-study.md); what makes an indicator a valid measurement is [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md).
+> Every relational reading is an inference from the observable to the unobservable, and it is underdetermined without assumptions. Different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The general form is in [Modelling](/view.html?p=notes/epistemica/meta/theory/modelling.md); the design that states what a correlation alone can license is [Correlational Study](/view.html?p=notes/epistemica/causality/correlational-study.md); what makes an indicator a valid measurement is [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md).
 
 ## Doing It Well
 
@@ -93,7 +93,7 @@ tags: [note, observation, relational]
 ## References
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — scales, admissible transformations and what a valid indicator requires.
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) — scales, admissible transformations and what a valid indicator requires.
 - [Modelling](/view.html?p=notes/epistemica/meta/theory/modelling.md) — identifiability, observational equivalence and equifinality.
 - [Correlational Study](/view.html?p=notes/epistemica/causality/correlational-study.md) — the design that states what a correlation alone licenses.
 - Bhaskar, R. (1975). *A Realist Theory of Science*. Leeds Books.

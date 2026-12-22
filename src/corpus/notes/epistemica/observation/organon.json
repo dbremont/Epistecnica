@@ -112,7 +112,7 @@
       "name": "Measurement",
       "type": "activity",
       "description": "The assignment of a value from a defined scale to a property, by a procedure that is stated and repeatable.",
-      "note": "notes/epistemica/quantification/measurement.md"
+      "note": "notes/epistemica/observation/measurement.md"
     },
     {
       "id": "experiment",
@@ -794,7 +794,7 @@
       "name": "Measurement Theory",
       "type": "theory",
       "description": "The formal account of what a measurement is: a mapping from a property to a scale, with the conditions under which the mapping is meaningful.",
-      "note": "notes/epistemica/quantification/measurement-theory.md"
+      "note": "notes/epistemica/observation/measurement-theory.md"
     },
     {
       "id": "uncertainty",

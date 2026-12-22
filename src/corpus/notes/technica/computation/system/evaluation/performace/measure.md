@@ -22,6 +22,6 @@ tags: [note, data-collection]
 
 ## References
 
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)
-- [System of Units of Measurement](/view.html?p=notes/epistemica/quantification/isu.md)
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)
+- [System of Units of Measurement](/view.html?p=notes/epistemica/observation/isu.md)
 - [Quantification (folder)](/explorer.html?dir=notes/epistemica/quantification)

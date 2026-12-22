@@ -10,7 +10,7 @@ qa:
   - "is counting measurement?"
 ---
 
-# measurement
+# Measurement
 
 > **measurement** assigns a value to an observable under a declared scale — a label, a rank, or a magnitude in a unit, depending on what the scale licenses. it is the genus under which every such assignment is read, and the scale is what divides it into classes: assign a *name* and it is categorization, a *rank* and it is ordering, a *magnitude in a unit* and it is quantification.
 
@@ -20,9 +20,9 @@ qa:
 
 > the scheme is empirical in a way a number is not. `3` measures nothing; `3 rd`, `class 3` and `3 kg` are three measurements of three classes, and only the last has a unit. see [quantification](/view.html?p=notes/epistemica/quantification/quantification.md) for the class that binds a magnitude, and [number](/view.html?p=notes/epistemica/mathematical/number/number.md) for the notation all three classes write in.
 
-## formulation
+## Formulation
 
-### what is this epistemic instance?
+### What is this epistemic instance?
 
 > the **measurement instance** is the representational scheme that assigns a value to an observable under a declared scale. three components carry it, and the first is what sets the class:
 
@@ -38,17 +38,17 @@ qa:
 
 > the classes nest because the relations nest. every quantitative measurement preserves order, and every order-preserving measurement preserves identity, so the classes form one chain of increasing structure. this is the sense in which ordering is a class of measurement and not a stage to be outgrown: an ordinal assignment that is exact at its class is a completed measurement, and it is only its misuse — reading it as interval — that makes it a poor one.
 
-### what epistemic element type does this epistemic instance belong to?
+### What epistemic element type does this epistemic instance belong to?
 
 > primary type: **`epistemic representation`** — the **measurement scheme**: the representational construct through which an observable is carried as a value under a declared scale, together with the sign system that carries the value and the rules that constitute the assignment.
 
 > `readable as` an **`epistemic act`** when attention falls on a single act of assigning a value to one item. `readable as` an **`epistemic practice`** when attention falls on the organized doing — metrology, psychometrics, taxonomy, the institutional work that sustains a scale. `readable as` an **`epistemic construction`** when attention falls on a measurement statement as a description of a segment.
 
-> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the scale, the declaration, and the class rules would have no home under it; the act fires the scheme, it is not what the scheme is made of. the practice is [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)'s subject, and a measurement statement is one product of the scheme, not the scheme.
+> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the scale, the declaration, and the class rules would have no home under it; the act fires the scheme, it is not what the scheme is made of. the practice is [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)'s subject, and a measurement statement is one product of the scheme, not the scheme.
 
 > the observables measured are read in the **ontic order**; the scheme that binds them is epistemic. the ontic decomposition of a property or a magnitude belongs to the naturalis grammar: it is named here and never grown.
 
-### is the type of this `epistemic element instance` ambiguous?
+### Is the type of this `epistemic element instance` ambiguous?
 
 > yes, in four ways the decomposition keeps apart.
 
@@ -64,7 +64,7 @@ qa:
 | **quantification** | binds a magnitude to a numeral in a unit | one class of this scheme, the one that carries a unit (see [quantification](/view.html?p=notes/epistemica/quantification/quantification.md)) |
 | **categorization** | assigns a label to an observable | one class, equality alone, no unit (see [categorization](/view.html?p=notes/epistemica/quantification/categorization.md)) |
 | **ordering** | assigns a rank to an observable | one class, order without distance (see [ordering](/view.html?p=notes/epistemica/quantification/ordering.md)) |
-| **measurement theory** | explains where a numerical assignment comes from | the representational account of the map, not the scheme it analyses (see [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)) |
+| **measurement theory** | explains where a numerical assignment comes from | the representational account of the map, not the scheme it analyses (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)) |
 | **measure** in mathematics | assigns a size to a set | a set function in measure theory, whose relatum is a set and whose value is not read on a declared scale of an attribute (see [measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md)) |
 | **quantization** | replaces a continuum value by one of finitely many levels | it discretizes a range of values; it assigns nothing to an observable under a scale (see [quantization](/view.html?p=notes/epistemica/signal/quantization.md)) |
 | **operationalization** | decides which observable stands for an attribute | the construction that precedes measurement — it fixes *what* is observed, not *how* the value is read (see [quantitative property](/view.html?p=notes/epistemica/mathematical/number/quantitative-property.md)) |
@@ -73,11 +73,11 @@ qa:
 
 > the ambiguity is resolved by declaring `epistemic representation` primary and by hanging the three classes as `scale` instances under one `representational system`, each of which a `convention` member of the shared substrate names. the classes are therefore read from the instance path itself — a class segment declares what a value may assert — and no class is a second scheme.
 
-### what is the recursive instance decomposition of this epistemic instance?
+### What is the recursive instance decomposition of this epistemic instance?
 
 > **boundary.** this table decomposes one epistemic instance — the measurement scheme — into the value system that carries an assigned value, the rules and structures constituting class membership, and the predicates it carries. the classes themselves are named here and decomposed in their own notes; the acts that exercise the scheme are named in prose and linked, never grown here; the observables measured belong to the naturalis grammar.
 
-> **stopping rule.** a row is terminal when it names a scale level, a foundation, a convention, a formation rule, a transformation rule, an interpretation, or a predicate. the arithmetic that consumes a quantitative value is not decomposed here (see [arithmetic](/view.html?p=notes/epistemica/mathematical/number/arithmetic.md)), nor is the metrology that sustains a scale (see [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)).
+> **stopping rule.** a row is terminal when it names a scale level, a foundation, a convention, a formation rule, a transformation rule, an interpretation, or a predicate. the arithmetic that consumes a quantitative value is not decomposed here (see [arithmetic](/view.html?p=notes/epistemica/mathematical/number/arithmetic.md)), nor is the metrology that sustains a scale (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)).
 
 > **identity.** instance tree path holds instances only — never epistemic element types; every path in this table is unique, and no type segment terminates a branch.
 
@@ -126,7 +126,7 @@ qa:
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has property) `property` (→ instance) traceability | an unbroken chain of comparisons links the assignment to a declared reference — a standard unit, a defined label set, or an ordered criterion set. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) measurement (→ has property) `property` (→ instance) construct validity | whether the observable assigned a value actually stands for the property the measurement claims to measure, rather than a proxy correlated with it. |
 
-### what is a critical conceptual evaluation of this `epistemic element instance`?
+### What is a critical conceptual evaluation of this `epistemic element instance`?
 
 > **evaluated concept.** *measurement*, precisified as "the representational scheme that assigns a value to an observable under a declared scale, where the declared scale fixes which relations of the observable the value must preserve and therefore which class — categorization, ordering, or quantification — the assignment belongs to." the evaluation applies the criteria of the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
 
@@ -170,32 +170,32 @@ qa:
 
 > **standing objection, answered.** the representational theory's critics hold that nominal and ordinal assignments are not measurement, because measurement is the discovery of ratios among magnitudes and a label discovers none. the precised genus neither refutes nor concedes that: it holds that the three classes differ in the relations assigned, and that only the quantitative class establishes the ratio a quantitative science is built on. the common word denotes the family; the class decides how much of the claim is made. the position is not this note's invention — mari, maul, torres irribarra and wilson (2017) argue the metrological case that quantification is neither necessary nor sufficient for measurement, and separate the three concepts so that a definition of measurement can apply beyond physics without being trivialized.
 
-## qa
+## QA
 
-### is a nominal classification a measurement at all?
+### Is a nominal classification a measurement at all?
 
 > under this scheme, yes — and the answer costs nothing to the quantitative reading. a classification is an assignment of a value to an observable under a declared scale, the scale licenses equality and nothing more, and that is a complete class rather than a failed quantity. what makes it a measurement in this sense is that it is a homomorphism for identity: two items get the same label exactly when identity is the only relation the method registered.
 
 > the standing objection is that this only relabels classification as measurement. the honest reply is that the scheme does not claim more for it — a nominal value licenses no order, no mean, and no distance, and the admissibility rule forbids exactly those operations. the cost of calling it measurement is only that the word no longer implies a ratio; the benefit is that one rule explains why a mean of eye-colour codes is an error rather than a statistical choice.
 
-### why is ordering a class of measurement and not a preliminary to it?
+### Why is ordering a class of measurement and not a preliminary to it?
 
 > because the order it establishes is the empirical relation measurement exists to preserve. an ordinal assignment reports a real fact — that one item is more than another — and the fact is what the procedure was built to register; the distance it cannot report was never observed, so the class is exact at what it does rather than approximate at what it does not.
 
 > the class becomes a preliminary only through a category mistake: treating the assigned rank as a spacing, computing means and differences with it, and calling the result quantitative. the correction is not to stop ordering but to stop reading the order at the wrong class — see [ordering](/view.html?p=notes/epistemica/quantification/ordering.md).
 
-### what exactly does a ratio scale license that an interval scale does not?
+### What exactly does a ratio scale license that an interval scale does not?
 
 > ratios, because it alone fixes a zero that means absence. the interval scale's zero is a convention, movable by an affine rescaling that leaves the empirical content intact — which is why `20 °c` is not twice `10 °c` while `20 kg` is twice `10 kg`. the general test is the one the scheme states as a foundation: a numerical statement is licensed when it survives every admissible transformation of its class.
 
-## references
+## References
 
 - [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md)
 - [Categorization](/view.html?p=notes/epistemica/quantification/categorization.md)
 - [Ordering](/view.html?p=notes/epistemica/quantification/ordering.md)
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)
-- [Measurement System](/view.html?p=notes/epistemica/quantification/system.md)
-- [International System of Units](/view.html?p=notes/epistemica/quantification/isu.md)
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)
+- [Measurement System](/view.html?p=notes/epistemica/observation/system.md)
+- [International System of Units](/view.html?p=notes/epistemica/observation/isu.md)
 - [Measure](/view.html?p=notes/epistemica/mathematical/measure/measure.md)
 - [Quantitative Property](/view.html?p=notes/epistemica/mathematical/number/quantitative-property.md)
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)

@@ -86,7 +86,7 @@ tags: [note, finance, quantitative-finance, observation, relational]
 
 ## Boundary
 
-> **Measurement is not here.** A directly measurable quantity is observed with an instrument and its scales are the subject of [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md); relational observation is what remains when there is no such instrument.
+> **Measurement is not here.** A directly measurable quantity is observed with an instrument and its scales are the subject of [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md); relational observation is what remains when there is no such instrument.
 
 > **The inference is not here.** Estimating the relation, testing it and forecasting with it belong to [Inference](/view.html?p=notes/epistemica/inference/inference.md); this note only establishes what is read.
 
@@ -98,7 +98,7 @@ tags: [note, finance, quantitative-finance, observation, relational]
 
 - [Observation](/view.html?p=notes/technica/finance/observation/readme.md) — the shelf this technique belongs to, and the derived-measurement rule.
 - [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) — the practice note and its observation/derived-measurement rule.
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — what makes an indicator a valid measurement of a construct.
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) — what makes an indicator a valid measurement of a construct.
 - [Inference](/view.html?p=notes/epistemica/inference/inference.md) — the estimation the relation feeds.
 - [Causality](/view.html?p=notes/epistemica/causality/causality.md) and [Correlational Study](/view.html?p=notes/epistemica/causality/correlational-study.md) — what a relation alone can and cannot license.
 - [Modelling](/view.html?p=notes/epistemica/meta/theory/modelling.md) — identifiability, observational equivalence and equifinality.

@@ -1417,6 +1417,11 @@
     "summary": "Point the domain catalogue at the renamed inference shelf.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -6362,6 +6367,11 @@
     "summary": "Link the distribution shelf: every Radon measure is a distribution, and the inclusion is proper.",
     "commit": "228f4f441b71e9126a2ede670358c463277ff162",
     "before": "ef8b02e5c2ab3184ee6e36405b00c5106d0fd35a"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -15856,6 +15866,11 @@
     "summary": "Rename the linked shelf label from Observational to Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -23958,11 +23973,16 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
    }
   ]
  },
  {
-  "file_path": "epistemica/quantification/isu.md",
+  "file_path": "epistemica/observation/isu.md",
   "logs": [
    {
     "date": "2026-11-12",
@@ -24006,11 +24026,16 @@
     "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf.",
     "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
     "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
    }
   ]
  },
  {
-  "file_path": "epistemica/quantification/measurement-theory.md",
+  "file_path": "epistemica/observation/measurement-theory.md",
   "logs": [
    {
     "date": "2026-10-17",
@@ -24072,11 +24097,16 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Rename the observation catalogue link label to Observation Domain Map."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
    }
   ]
  },
  {
-  "file_path": "epistemica/quantification/measurement.md",
+  "file_path": "epistemica/observation/measurement.md",
   "logs": [
    {
     "date": "2026-11-13",
@@ -24137,6 +24167,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Rename the observation catalogue link label to Observation Domain Map."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus; capitalize the title and section headings."
    }
   ]
  },
@@ -24161,6 +24196,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
    }
   ]
  },
@@ -24218,11 +24258,16 @@
     "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list.",
     "commit": "21f0076c160d07ee3564595974d935e373428358",
     "before": "414c51f3878150a42bb25628edfaf27bc2b1c188"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Capitalize headings; retarget links to the moved measurement notes on the observation shelf."
    }
   ]
  },
  {
-  "file_path": "epistemica/quantification/system.md",
+  "file_path": "epistemica/observation/system.md",
   "logs": [
    {
     "date": "2026-11-12",
@@ -24266,6 +24311,11 @@
     "summary": "Retarget the Symbol Atlas link after the atlas moved to the miscellanea shelf.",
     "commit": "c9f6b38bc0e6ad95e66c69f9618fbf35ba51dce6",
     "before": "885f765eb0164ce6e8ec8bc850b7e70aaed59ca1"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus."
    }
   ]
  },
@@ -24618,6 +24668,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -30640,6 +30695,11 @@
     "summary": "Distinguished prediction-powered inference from calibration and added Angelopoulos et al. (2023).",
     "commit": "9ee7d41ac3b1260fa287541ff093501da9bc28fb",
     "before": "c03b5b783cfdfbf2277618cb1087e941a71a7c26"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -109870,6 +109930,16 @@
     "summary": "Restructure the indicator shelf around output, labour, investment, credit, trade and sentiment, and add the new statistics notes.",
     "commit": "603257add56ef8f5663f9631d6a19f140fc96d10",
     "before": "b7cee8d5cbd2f413468c3e8a0130a576cf9c35be"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Link the finance financial-indicator catalog and the general indicator scheme as neighbours."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the finance indicator neighbour link to the merged Financial Indicator note."
    }
   ]
  },
@@ -139425,6 +139495,11 @@
     "kind": "move",
     "summary": "Move up from technica/computation/system/evaluation/performace/conceptual-model-performance/ into technica/computation/system/evaluation/performace/: flatten the redundant conceptual-model nesting level.",
     "commit": "76bd9aba86c7ec688952c7a579742c5734143470"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -157333,6 +157408,11 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Rename the observation catalogue link label to Observation Domain Map."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -190313,6 +190393,16 @@
     "date": "2026-12-21",
     "kind": "docs",
     "summary": "Name the observation catalogue the Observation Domain Map and point smoothing, as an estimation transformation, to the inference smoothing family."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Own the measurement apparatus: list Measurement, Measurement Theory, Measurement System and the International System of Units on the shelf and update the Quantification boundary."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Add the Indicator note to the shelf table."
    }
   ]
  },
@@ -190368,6 +190458,26 @@
     "summary": "Retarget the filing reference from the removed SEC note to the EDGAR Database note.",
     "commit": "27a4f87c169d2033254ea830d642e52150f27f21",
     "before": "f98726fe8adb5968bcb87edde9eae7a0ed873508"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Add Financial Indicator and Financial Indicators to the shelf table and link the general indicator scheme."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Expand What Is Observed into the raw record map (market, reference, issuer, estimates, positioning, derivatives/fixed income, official, alternative, legal/ESG) and distinguish observed records from derived series."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Recast the record map as grouped Observable / Description / Instance tables covering exchange, reference, issuer, estimates, positioning, derivatives, official, alternative and legal records."
    }
   ]
  },
@@ -190429,6 +190539,11 @@
     "summary": "Point the finance application at the general relational-observation note.",
     "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a",
     "before": "1ea4d66e2e30c50356bf47299ad651d2a08b37d6"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
    }
   ]
  },
@@ -190440,6 +190555,16 @@
     "kind": "create",
     "summary": "Create the general technique note: relational observation as reading a construct with no instrument of its own through its relations with observable phenomena — the construct-indicator-relation-inference chain, the four grounds of scientific knowledge, the traditions, the levels of knowledge, the underdetermination limit, the six-step procedure and the failure modes, with the finance application linked.",
     "commit": "f2c3afb8255958de9235a75f5c89fd858b80a08a"
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget links to the moved measurement notes now on the observation shelf."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Link the Indicator note from the construct-indicator relation chain."
    }
   ]
  },
@@ -191468,6 +191593,56 @@
     "date": "2026-12-21",
     "kind": "feat",
     "summary": "New note: Relative Rotation Graph — RS-Ratio vs RS-Momentum, quadrants, construction and limits."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observation/indicator.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "Add the indicator note: the epistemic representation that binds an observable to a construct by a declared bridge claim, with its validity scope, composite form, and misreadings."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Add financial indicator as a domain instance and link the finance catalog."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retarget the finance indicator link to the merged Financial Indicator note."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/observation/indicator/financial-indicator.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "Add the Financial Indicator note: the finance-domain reading of the indicator scheme — construct, indicator variable, bridge claim, validity scope and failure modes."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "move",
+    "summary": "Merged into the Financial Indicator catalog master (readme.md) and removed."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/finance/observation/indicator/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-21",
+    "kind": "feat",
+    "summary": "Add the Financial Indicators catalog: market, valuation, profitability, leverage, risk, rate/credit/money, bank soundness and sentiment indicators grouped by the construct each reads."
+   },
+   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "summary": "Retitle Financial Indicator; merge financial-indicator.md into the catalog master and retarget the finance indicator links to it."
    }
   ]
  }

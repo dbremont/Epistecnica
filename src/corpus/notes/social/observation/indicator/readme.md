@@ -55,6 +55,9 @@ tags: [note, social, observation, indicator]
 ## Neighbours
 
 - [Observation](/view.html?p=notes/social/observation/readme.md) — the shelf of observed states and conditions.
+- [Financial Indicators](/view.html?p=notes/technica/finance/observation/indicator/readme.md) — the finance observation shelf's catalog of market, firm, valuation, risk, credit and system indicators.
+- [Financial Indicator](/view.html?p=notes/technica/finance/observation/indicator/readme.md) — the finance-domain reading of the indicator scheme and its catalog.
+- [Indicator](/view.html?p=notes/epistemica/observation/indicator.md) — the epistemic reading of an indicator shared by this catalog and the finance one.
 - [National Output](/view.html?p=notes/social/dynamic/finance/national-output.md) — the flow GDP measures, filed on the finance shelf as a concept.
 - [Demand](/view.html?p=notes/social/dynamic/consumption/demand.md) — the behaviour consumer confidence is read as a signal of.
 

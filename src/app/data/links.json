@@ -205,9 +205,45 @@
    "kind": "related"
   },
   {
+   "from": "epistemica/quantification/",
+   "to": "epistemica/observation/",
+   "label": "Observation",
+   "kind": "related"
+  },
+  {
    "from": "epistemica/observation/",
-   "to": "epistemica/quantification/measurement-theory.md",
-   "label": "Measurement Theory",
+   "to": "social/observation/indicator/",
+   "label": "Social Indicators",
+   "kind": "related"
+  },
+  {
+   "from": "epistemica/observation/",
+   "to": "technica/finance/observation/indicator/",
+   "label": "Financial Indicators",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/observation/indicator/",
+   "to": "epistemica/observation/",
+   "label": "Observation",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/observation/indicator/",
+   "to": "social/observation/indicator/",
+   "label": "Social Indicators",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/observation/indicator/",
+   "to": "social/coordinator/market/instance/finantial/",
+   "label": "Financial Market",
+   "kind": "related"
+  },
+  {
+   "from": "social/observation/indicator/",
+   "to": "technica/finance/observation/indicator/",
+   "label": "Financial Indicators",
    "kind": "related"
   },
   {
@@ -700,6 +736,18 @@
    "from": "technica/finance/",
    "to": "social/coordinator/market/instance/finantial/",
    "label": "Financial Market",
+   "kind": "related"
+  },
+  {
+   "from": "technica/finance/observation/",
+   "to": "social/coordinator/market/instance/finantial/",
+   "label": "Financial Market",
+   "kind": "related"
+  },
+  {
+   "from": "social/coordinator/market/instance/finantial/",
+   "to": "technica/finance/observation/",
+   "label": "Finance Observation",
    "kind": "related"
   },
   {

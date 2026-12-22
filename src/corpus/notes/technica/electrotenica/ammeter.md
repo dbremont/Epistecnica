@@ -17,7 +17,7 @@ tags: [note, technica, electrotenica, instrument, electrical-measurement, techni
 
 ## What it changes
 
-> The shunt is the whole story. To make the current produce a readable voltage, a resistance must be inserted into the circuit, and that resistance dissipates power and drops voltage: the **burden voltage**. In a low-voltage or high-current circuit the meter becomes a significant load, and the reading is systematically low — a *loading error*, which is the electrical form of the measurement-disturbance problem the corpus carries at the level of [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md).
+> The shunt is the whole story. To make the current produce a readable voltage, a resistance must be inserted into the circuit, and that resistance dissipates power and drops voltage: the **burden voltage**. In a low-voltage or high-current circuit the meter becomes a significant load, and the reading is systematically low — a *loading error*, which is the electrical form of the measurement-disturbance problem the corpus carries at the level of [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md).
 
 > Two practical corollaries follow, and both are taught as rules rather than derived. An ammeter is connected **in series**, never across a source — across a source it is a near short circuit, and if the fuse does not save it the circuit will. And a voltmeter is the mirror image: high impedance, in parallel, because its job is to draw as little current as possible. The two instruments are the same movement with different series resistance, which is why the **multimeter** can be both from one set of terminals with a switch.
 
@@ -33,5 +33,5 @@ tags: [note, technica, electrotenica, instrument, electrical-measurement, techni
 - [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) — the catalogue this instrument belongs to
 - [Electronic Circuit](/view.html?p=notes/technica/electrotenica/circuit/electronic-circuit.md) — the circuits it measures
 - [Electronics](/view.html?p=notes/technica/general/electronics.md) — the discipline
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — the disturbance the burden voltage embodies
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) — the disturbance the burden voltage embodies
 - [Metrology](/view.html?p=notes/technica/general/metrology.md) — calibration, which makes the reading traceable

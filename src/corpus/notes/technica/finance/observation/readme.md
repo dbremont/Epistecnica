@@ -14,20 +14,132 @@ tags: [note, finance, quantitative-finance, observation]
 
 ## What Is Observed
 
-> Finance observes a market that is already instrumented: every trade and quote is a record, every filing a datum, every macro series a publication. The first question is not which model to fit but which record, at which grain, produced by whom.
+> Finance observes a market that is already instrumented: every trade and quote is a record, every filing a datum, every published series a publication. The first question is not which model to fit but which record exists, at which grain, produced by whom, under which reporting rule.
 
-| Record | What it carries | Grain | Producer | What it silently assumes |
-| --- | --- | --- | --- | --- |
-| **Trade print** | Price, size, side, venue, timestamp | Event (ms–µs) | Exchange matching engine | That the trade is *a* price — it is one transaction, and size, venue and latency make it one |
-| **Quote (NBBO)** | Best bid and ask with size | Event | Venues plus consolidator | That the quotes were simultaneously live and firm |
-| **Reference data** | Symbol, split factor, corporate actions, delisting | Daily | Exchange or vendor | That history was adjusted consistently and once |
-| **Filings and fundamentals** | Revenue, earnings, balance sheet, guidance | Quarterly or annual, point-in-time | Issuer, regulator, vendor | That the filing date is the knowledge date |
-| **Holdings and flows** | Positions, fund NAV, 13F filings | Quarterly or monthly | Filer | That the reporting lag is ignorable |
-| **Macro and alternative series** | Rates, CPI, card spend, satellite, text | Monthly, daily or event | Agency, vendor | That the revision history is the series |
+### The Record Map
 
-> None of these is a number in the abstract. Each is a record with a grain (event, day, quarter), a producer, and a set of conventions baked in — consolidated versus primary venue, adjusted versus raw, as-reported versus restated. The conventions are part of the datum: a price series is not the market, it is one vendor's settled reading of the market.
+> One row per observable. **Observable** names the raw thing; **Description** says what it carries, its grain, its producer and the convention or assumption baked into it; **Instance** gives concrete examples.
 
-> **Observed versus derived.** A price is registered; a return, a yield, an index level, an adjusted price and a ratio are computed. The distinction is not pedantic: an error in the record propagates, and a derived series adds its own. The rule and its consequences are stated once, on the [observation shelf](/view.html?p=notes/epistemica/observation/readme.md#sec-observation-and-derived-measurement); this note applies it.
+#### Exchange and Market Records
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Trade print** | Price, size, side, venue and timestamp of one execution (event; exchange matching engine) — assumes one print is *a* price, not the market | NYSE or Nasdaq consolidated trade tape; LSE trade report; CME futures trade |
+| **Quote / NBBO** | Best bid and ask with size (event; venues plus consolidator) — assumes quotes were simultaneously live and firm | SIP NBBO quote; exchange Level 1 quote; dealer indicative quote |
+| **Order and cancel message** | Order submission, modification and cancellation (event; exchange) — assumes message sequence reconstructs intent | ITCH/OUCH order message; FIX order entry; cancel/replace record |
+| **Order-book snapshot** | Resting bids and offers by price level (event/tick; exchange or vendor) — assumes visible depth is the available liquidity | Level 2/Level 3 book snapshot; depth-of-book feed |
+| **Auction result** | Clearing price, allocation and bid-to-cover (event; exchange or auction facility) — assumes the auction cleared at a single fair price | NYSE opening/closing auction; Treasury auction result; ECB main refinancing operation result |
+| **Official close / settlement price** | Exchange or clearing-house closing or settlement price (daily; exchange/clearing house) — assumes the close is representative and final | NYSE official close; CME settlement price; LME official price |
+| **Benchmark fixing** | Published reference rate from contributed or transaction quotes (daily; benchmark administrator) — assumes the panel and waterfall are representative | LIBOR (historic); EURIBOR; ICE BofA benchmark; WM/Reuters FX fix |
+| **Dark-pool / ATS print** | Off-exchange trade report with venue and timestamp (event; ATS or TRF) — assumes reporting delay and venue attribution are known | FINRA TRF print; ATS trade report |
+| **Short interest** | Shares short over float (settlement period; exchange/regulator) — assumes reporting lag is ignorable and hedges are not separated | FINRA short interest; exchange short-interest report |
+| **Margin debt** | Brokerage loans collateralized by securities (monthly; FINRA) — assumes margin conventions are stable | FINRA margin statistics; exchange margin debt balance |
+
+#### Instrument and Reference Records
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Security identifier** | Ticker, ISIN, CUSIP, SEDOL, FIGI (static/reference; exchange, depository or vendor) — assumes identifiers map cleanly across venues and time | ISIN on a Bloomberg security record; CUSIP in a 13F filing |
+| **Security master / reference data** | Instrument type, issuer, currency, market, lot size, trading calendar (static; exchange or vendor) — assumes the record is point-in-time and complete | Exchange security master; vendor reference-data file |
+| **Contract specification** | Underlying, multiplier, expiry, settlement, exercise style, tick size (static; exchange) — assumes terms are fixed for the contract's life | CME E-mini S&P 500 futures spec; listed option contract terms |
+| **Corporate action** | Split, dividend, merger, spin-off, rights issue, ticker change (event; issuer/depository) — assumes adjustment factor and effective date are correct | NYSE ex-dividend notice; split adjustment factor; merger consideration record |
+| **Listing and delisting record** | Admission, suspension, transfer and delisting events (event; exchange) — assumes delisting dates and reasons are complete | Exchange listing notice; delisting announcement |
+| **Index membership and weight** | Constituents and weights at a date (daily/quarterly; index provider) — assumes membership is point-in-time and the rule is stable | S&P 500 constituent list; MSCI index weight file |
+| **Margin and settlement terms** | Initial and maintenance margin, haircut, settlement cycle (reference; exchange/clearing house/regulator) — assumes terms apply uniformly to the position | Clearing-house margin schedule; T+1 settlement rule |
+
+#### Issuer Disclosures
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Periodic filing** | Financial statements, notes and management discussion (quarterly/annual, point-in-time; issuer/regulator) — assumes filing date is the knowledge date and accounting is comparable | SEC Form 10-K or 10-Q on EDGAR; annual report; ESEF filing |
+| **Event filing** | Material event, current report, prospectus or offering document (event; issuer/regulator) — assumes the disclosure is timely and complete | SEC Form 8-K; S-1 prospectus; prospectus supplement; 6-K |
+| **Earnings release** | Headline results, guidance and reconciliation (quarterly; issuer) — assumes unaudited figures reconcile to the filing | Company earnings press release; Regulation FD filing |
+| **Earnings-call transcript** | Management commentary and analyst Q&A (quarterly; issuer/vendor) — assumes the transcript is accurate and complete | Company earnings-call transcript; webcast transcript |
+| **Investor presentation** | Management narrative, segment and guidance slides (event; issuer) — assumes selective disclosure is captured elsewhere | Investor day deck; quarterly results presentation |
+| **Proxy statement** | Board, compensation, governance and shareholder proposals (annual; issuer/regulator) — assumes ownership and remuneration disclosure is complete | SEC DEF 14A proxy statement |
+| **Insider transaction** | Officer, director or large-holder trades (event; issuer/regulator) — assumes the filing captures the whole beneficial position | SEC Form 4; Form 144 notice |
+| **Ownership filing** | Beneficial ownership stake and intent (event; investor/regulator) — assumes the threshold and group attribution are correct | SEC Schedule 13D/13G |
+| **Restatement or guidance update** | Revised figures or revised outlook (event; issuer) — assumes prior figures are superseded on the stated date | 10-K/A restatement; 8-K guidance update |
+
+#### Estimates and Assessments
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Analyst forecast** | Estimate of earnings, revenue or target (event/quarterly; broker/analyst) — assumes the forecaster is independent and the timestamp is the revision date | Broker EPS estimate; revenue forecast |
+| **Consensus estimate** | Average or median of analyst forecasts (daily/quarterly; data vendor) — assumes the contributing panel is representative and stale estimates are handled | FactSet or Bloomberg consensus EPS |
+| **Estimate revision** | Change in a forecast or consensus (event; analyst/vendor) — assumes the change is attributable to new information | Upgrade/downgrade note; revision history |
+| **Price target and recommendation** | Analyst target price and buy/hold/sell rating (event; broker) — assumes the rating is comparable across houses and conflicts are disclosed | Sell-side rating action; price-target revision |
+| **Credit rating and outlook** | Issuer or issue rating, outlook and watch status (event; rating agency) — assumes the rating scale and methodology are comparable | S&P/Moody's/Fitch issuer rating; CreditWatch/outlook action |
+| **Index classification** | Sector, country, size or ESG classification (periodic; index provider) — assumes the classification rule is stable and disclosed | GICS sector assignment; MSCI ESG rating |
+| **Sell-side research** | Narrative research and models (event; broker) — assumes restricted distribution and conflicts are accounted for | Broker initiation report; sector strategy note |
+
+#### Ownership, Positioning and Flows
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Institutional holdings** | Long equity positions and changes (quarterly; filer/regulator) — assumes reporting lag is ignorable and shorts/derivatives are omitted | SEC Form 13F holdings report |
+| **Fund holdings and NAV** | Portfolio positions and net asset value (monthly/quarterly; fund) — assumes marks are current and holdings are complete | Mutual-fund holdings filing; ETF daily basket; fund NAV statement |
+| **ETF creation and redemption** | Primary-market basket creations/redemptions and shares outstanding (daily; ETF issuer/authorized participant) — assumes the basket is representative | ETF creation-unit file; shares-outstanding record |
+| **Fund flow** | Net subscriptions or redemptions (daily/monthly; fund, distributor or vendor) — assumes the reporting universe and lag are known | Mutual-fund flow estimate; ETF flow report |
+| **Central-bank reserves and FX holdings** | Official reserve assets and currency composition (monthly/quarterly; central bank) — assumes valuation and reporting conventions are consistent | IMF COFER; central-bank reserve statement |
+| **Commitments of Traders** | Reportable futures positions by trader category (weekly; CFTC/exchange) — assumes the category thresholds and reporting lag are understood | CFTC Commitments of Traders report |
+| **Open interest** | Outstanding derivative contracts by strike or expiry (daily; exchange/clearing house) — assumes expiry and roll conventions are known | CME open-interest report; exchange option open interest |
+| **Insider and institutional ownership register** | Beneficial ownership and shareholder register (periodic; registry/company) — assumes holdings are current and the register is complete | Company share register; proxy ownership table |
+
+#### Derivatives and Fixed-Income Records
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Option chain quote** | Bid, ask, volume, open interest and implied inputs by strike and expiry (tick/day; exchange) — assumes quotes are executable or indicative consistently | Cboe options chain; OCC series quote |
+| **Futures price and curve** | Contract prices across expiries (tick/day; exchange) — assumes the curve is built from comparable settlement or trade prices | CME futures settlement curve; ICE Brent curve |
+| **Swap rate and curve** | Fixed or floating swap rates by tenor (intraday/day; dealer/market) — assumes the quotes are executable and the curve construction is documented | USD SOFR swap curve; EURIBOR swap rate |
+| **Repo and secured funding rate** | Rate and collateral for secured borrowing (intraday/day; market/central bank) — assumes collateral haircut and counterparty are comparable | SOFR; GCF repo rate; ECB repo operation rate |
+| **CDS quote** | Spread and upfront for credit protection by tenor and reference entity (intraday/day; dealer/market) — assumes contract terms and liquidity are comparable | CDX IG spread; single-name CDS quote |
+| **Bond price and quote** | Clean/dirty price, yield and spread by issue (intraday/day; dealer/exchange) — assumes conventions and accrued interest are handled | TRACE corporate bond print; Treasury yield quote |
+| **Auction result and issuance calendar** | Bid-to-cover, high yield, allocation and scheduled issuance (event; treasury/auction facility) — assumes the auction cleared at a single price | US Treasury auction result; sovereign syndication calendar |
+| **Policy and term rate** | Administered or benchmark rate set by a central bank or administrator (event/daily; central bank/administrator) — assumes the rate applies to the stated corridor, term and collateral | Federal funds target range; EFFR; IORB; ECB deposit facility rate; SOFR |
+| **Credit spread quote** | Yield or CDS spread over a matched reference (intraday/day; dealer/index provider) — assumes the two legs are matched in maturity, currency and seniority | ICE BofA high-yield OAS; G-spread |
+
+#### Official and Macro-Financial Publications
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Central-bank decision** | Policy rate decision and statement (event; central bank) — assumes the statement is the complete policy communication | FOMC statement; ECB Governing Council decision; BoJ statement |
+| **Central-bank minutes and speech** | Deliberation record or official communication (event; central bank) — assumes the release lag and speaker authority are known | FOMC minutes; ECB account; central-bank speech |
+| **Government statistic** | Official inflation, output, employment, trade or production series (monthly/quarterly; statistics agency) — assumes the release date is the knowledge date and revisions are the series | BLS CPI; BEA GDP; Eurostat HICP; OECD industrial production |
+| **Regulatory call report** | Bank balance sheet, capital and income data (quarterly; regulator) — assumes the reporting definitions and consolidation scope are uniform | FFIEC Call Report; ECB supervisory reporting |
+| **Treasury issuance and debt record** | Auction, issuance, redemption and outstanding debt (event/monthly; treasury) — assumes the maturity and ownership conventions are consistent | US Treasury Daily Treasury Statement; debt-to-the-penny |
+| **Flow-of-funds account** | Sectoral financial assets and liabilities (quarterly; central bank/statistics agency) — assumes the sector and instrument classification is comparable | Federal Reserve Z.1 Financial Accounts; Eurostat financial accounts |
+| **Balance-of-payments record** | Cross-border flows and positions (quarterly; central bank/statistics agency) — assumes the residence and valuation conventions are consistent | IMF BPM6 balance-of-payments table; central-bank external accounts |
+| **Payment and credit aggregate** | Credit, money and payment-system totals (monthly/quarterly; central bank/regulator) — assumes the reporting panel and definitions are stable | Federal Reserve H.8 bank credit; M2 money stock; BIS credit-to-GDP |
+
+#### Alternative and Operational Records
+
+| Observable | Description | Instance |
+| --- | --- | --- |
+| **Card and payment transaction** | Transaction value, count, merchant and location (event/day; processor/panel) — assumes the panel is representative and consent-valid | Card-processor panel; bank transaction tape; POS authorization record |
+| **Bank statement and loan tape** | Account balances, payments and loan performance (monthly/quarterly; bank/borrower) — assumes the sampling frame and reporting lag are known | Loan-level tape; bank statement feed; credit-card repayment record |
+| **Invoice and ERP record** | Orders, invoices, receivables and inventory (event/day; firm) — assumes the system's counterparty and date conventions are understood | ERP invoice table; accounts-receivable ledger; purchase order |
+| **POS / scanner data** | Retail sales by product, store and price (weekly; panel/vendor) — assumes store coverage and channel coverage are representative | Nielsen scanner data; retailer POS feed |
+| **App, web and search activity** | Downloads, usage, traffic, search interest and job postings (daily/weekly; vendor/platform) — assumes the digital proxy maps to the financial construct | App-store download panel; Similarweb traffic; Google Trends; job-listing panel |
+| **Shipping, port and supply-chain record** | Vessel movements, port calls, container and cargo flows (event/day; port/vendor) — assumes the coverage and attribution are complete | AIS vessel tracking; port call log; container throughput |
+| **Satellite, geolocation, weather and sensor reading** | Physical activity, footfall, temperature, precipitation or IoT measurement (daily/event; satellite/sensor network) — assumes the geospatial proxy and sensor calibration are valid | Satellite imagery of parking lots; cell-phone footfall; weather-station reading |
+| **Patent and trademark record** | Filings, grants and assignments (event; patent office) — assumes the classification and applicant identity are reliable | USPTO patent grant; EPO filing; trademark register |
+| **Court and bankruptcy filing** | Claims, dockets and insolvency events (event; court) — assumes the court record is complete and the case link is correct | PACER docket; bankruptcy petition; civil judgment |
+| **Corporate-registry record** | Incorporation, directors, filings and ownership (event/static; registry) — assumes the registry and filing lag are known | Companies House filing; state business registration; local company registry |
+| **Sanctions, enforcement and regulatory action** | Designations, fines, orders and investigations (event; regulator/agency) — assumes the list and action are current and attributable | OFAC SDN list; SEC enforcement order; FCA fine |
+| **Lobbying and political contribution** | Reported lobbying spend and campaign contributions (periodic; disclosure registry) — assumes disclosure thresholds and attribution rules | LDA lobbying filing; FEC contribution record |
+| **Sustainability and climate disclosure** | Emissions, transition plans, targets and physical-risk disclosure (annual; company/framework) — assumes the standard and scope are comparable | CSRD report; ISSB/TCFD disclosure; CDP response |
+| **Controversy and incident record** | Incidents, scandals and operational disruptions (event; NGO/vendor/company) — assumes the incident classification and coverage are consistent | NGO controversy log; operational incident report |
+| **News and social-media record** | Published text, posts and sentiment (event; publisher/platform) — assumes the source, timestamp and sampling are recorded and representative | Newswire article; exchange announcement; social-media post archive |
+
+> None of these is a number in the abstract. Each is a record with a grain (event, day, quarter), a producer and a set of conventions baked in — consolidated versus primary venue, adjusted versus raw, as-reported versus restated, point-in-time versus latest, surveyed versus administrative. The conventions are part of the datum: a price series is not the market, it is one venue's or vendor's settled reading of the market; a macro series is not the economy, it is one agency's vintage.
+
+### Observed versus Derived
+
+> A trade print, a quote, a filing line, a rating action, an auction result and a survey response are observed records. A return, a yield, a spread, an adjusted close, an index level, an implied volatility, a volatility surface, a ratio, a multiple, a z-score, a composite index, a factor exposure and a nowcast are **derived**: each is computed from records and inherits their errors, conventions and reporting lags while adding its own choices — window, frequency, adjustment, weighting, deflator, currency.
+
+> The distinction is not pedantic. An error in the record propagates, a derived series adds its own, and a reading built on a derived series cannot be more valid than the chain behind it. The rule and its consequences are stated once on the [observation shelf](/view.html?p=notes/epistemica/observation/readme.md#sec-observation-and-derived-measurement); this note applies it to finance. The general indicator scheme that turns these records into readings is [Indicator](/view.html?p=notes/epistemica/observation/indicator.md); the finance catalog of those readings is [Financial Indicator](/view.html?p=notes/technica/finance/observation/indicator/readme.md).
 
 ## From Price to Return
 
@@ -152,17 +264,20 @@ $$\mathbb{E}[r] = \ln\!\left(1 + \mathbb{E}[R]\right) - \tfrac{\sigma^2}{2}$$
 
 | Member | What it carries |
 | --- | --- |
+| [Financial Indicator](/view.html?p=notes/technica/finance/observation/indicator/readme.md) | The finance reading of the indicator scheme — construct, indicator variable, bridge claim, validity scope and failure modes — and the catalog of market, valuation, profitability, leverage, risk, rate, credit and system indicators. |
 | [Relational Observation](/view.html?p=notes/technica/finance/observation/relational-observation.md) | Reading a construct that has no instrument of its own through its relations with observable phenomena — risk appetite, liquidity, stress, expectations, positioning — and the assumptions that make the reading valid. |
 
 ## References
 
 - [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md) — the practice this note applies, and the derived-measurement rule.
+- [Indicator](/view.html?p=notes/epistemica/observation/indicator.md) — the general indicator scheme the finance indicators instantiate.
+- [Financial Indicator](/view.html?p=notes/technica/finance/observation/indicator/readme.md) — the finance-domain reading of that scheme and its catalog.
 - [Time Series](/view.html?p=notes/epistemica/inference/practice/time-series.md) — the inference side: the models fitted to the represented series.
 - [Price](/view.html?p=notes/technica/finance/phenomenology/price.md) — the observable the field is about.
 - [Stock Price](/view.html?p=notes/technica/finance/phenomenology/stock-price.md) — the equity case.
 - [Quantitative Trading](/view.html?p=notes/technica/finance/technique/quantitative-trading.md) — the practice that consumes the signals derived from these representations.
 - [EDGAR Database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) — the filing side of the record.
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — why a representation is a commitment about admissible operations.
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) — why a representation is a commitment about admissible operations.
 - [Metrology](/view.html?p=notes/technica/general/metrology.md) — traceability and calibration, the instrument side of the same question.
 - Campbell, J. Y., Lo, A. W., & MacKinlay, A. C. (1997). *The Econometrics of Financial Markets*. Princeton University Press.
 - Cont, R. (2001). Empirical properties of asset returns: Stylized facts and statistical issues. *Quantitative Finance*, 1(2), 223–236.

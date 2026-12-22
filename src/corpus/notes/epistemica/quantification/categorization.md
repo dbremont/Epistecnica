@@ -9,9 +9,9 @@ qa:
   - "why does the nominal class forbid a mean?"
 ---
 
-# categorization
+# Categorization
 
-> **categorization** assigns a label to an observable: each item of the observed segment receives a value drawn from a declared label set, and the value records which class of items the item belongs to. it is the weakest class of [measurement](/view.html?p=notes/epistemica/quantification/measurement.md) and the one most of inquiry uses, because most observables are registered by deciding *which kind* they are before anything else is asked of them.
+> **categorization** assigns a label to an observable: each item of the observed segment receives a value drawn from a declared label set, and the value records which class of items the item belongs to. it is the weakest class of [measurement](/view.html?p=notes/epistemica/observation/measurement.md) and the one most of inquiry uses, because most observables are registered by deciding *which kind* they are before anything else is asked of them.
 
 > the scale licenses equality and nothing else. two items are the same under the assignment exactly when they carry the same label; an item is different exactly when it carries another. the labels' order is not information, their distances are not information, and a mean of labels has no referent at all. the admissible transformation is any one-to-one relabelling of the label set: reassigning `A, B, C` as `1, 2, 3` or as `red, green, blue` changes the notation and no claim.
 
@@ -19,9 +19,9 @@ qa:
 
 > the class's error is not an uncertainty around a true value; it is disagreement. a label has no distribution, so two assigners who disagree have made two assignments, and the question is which one the declaration endorses — which is settled by the definition of the classes, not by averaging them.
 
-## formulation
+## Formulation
 
-### what is this epistemic instance?
+### What is this epistemic instance?
 
 > the **categorization instance** is the representational scheme that assigns a label from a declared label set to each item of an observed segment, under a partition that the classes jointly exhaust and are mutually disjoint.
 
@@ -39,23 +39,23 @@ qa:
 
 > the map is a homomorphism for identity: two items map to the same value exactly when the partition puts them in the same class, and to different ones exactly when it does not. that is the whole of the structure the class preserves, and it is why nothing beyond membership follows from a label.
 
-### what epistemic element type does this epistemic instance belong to?
+### What epistemic element type does this epistemic instance belong to?
 
 > primary type: **`epistemic representation`** — the **categorization scheme**: the representational construct through which an observable is carried as a label under a declared partition, together with the label set and the rules that constitute the assignment.
 
 > `readable as` an **`epistemic act`** when attention falls on placing one item: classifying this specimen. `readable as` an **`epistemic practice`** when attention falls on the organized doing — taxonomy, nosology, coding standards, the institutional work that maintains a classification. `readable as` an **`epistemic construction`** when attention falls on a classification statement or a reported code as a description of a segment.
 
-> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the partition, the label set, and the admissibility rule would have no home under it. the practice is a [measurement system](/view.html?p=notes/epistemica/quantification/system.md)'s register, and a reported code is one product of the scheme, not the scheme.
+> the exclusion is argued, not asserted. an act has no constitutive parts to grow, so the partition, the label set, and the admissibility rule would have no home under it. the practice is a [measurement system](/view.html?p=notes/epistemica/observation/system.md)'s register, and a reported code is one product of the scheme, not the scheme.
 
 > the items categorized are read in the **ontic order**; the scheme that sorts them is epistemic. the ontic decomposition of the kinds sorted belongs to the naturalis grammar, and the sorted population's ontic character to the sciences that study it: neither is grown here.
 
-### is the type of this `epistemic element instance` ambiguous?
+### Is the type of this `epistemic element instance` ambiguous?
 
 > yes, in four ways the decomposition keeps apart.
 
 > **aspect.** *categorization* names the act of placing, the scheme that makes the placing well formed, and the result — a classification. this note types the scheme; the act and the result stay `readable as` prose.
 
-> **class.** the class is the weakest of the three in [measurement](/view.html?p=notes/epistemica/quantification/measurement.md), and the boundary that matters runs upward: a classification that also fixes an order is [ordering](/view.html?p=notes/epistemica/quantification/ordering.md) as well, and one that also fixes a magnitude is [quantification](/view.html?p=notes/epistemica/quantification/quantification.md). the common case is a classification read as the weaker of the two declarations, which is the safe error only if the order or magnitude is genuinely not claimed.
+> **class.** the class is the weakest of the three in [measurement](/view.html?p=notes/epistemica/observation/measurement.md), and the boundary that matters runs upward: a classification that also fixes an order is [ordering](/view.html?p=notes/epistemica/quantification/ordering.md) as well, and one that also fixes a magnitude is [quantification](/view.html?p=notes/epistemica/quantification/quantification.md). the common case is a classification read as the weaker of the two declarations, which is the safe error only if the order or magnitude is genuinely not claimed.
 
 > **sense.** the false friends are load-bearing, and every one of them is a different construct:
 
@@ -73,7 +73,7 @@ qa:
 
 > the ambiguity is resolved by declaring `epistemic representation` primary and by hanging the partition and the label set as `constitutive substrate` and `representation system` constituents of one substrate, exactly as the quantitative class does.
 
-### what is the recursive instance decomposition of this epistemic instance?
+### What is the recursive instance decomposition of this epistemic instance?
 
 > **boundary.** this table decomposes one epistemic instance — the categorization scheme — into the label system that carries the assigned label, the rules and structures constituting the partition, and the predicates it carries. the acts that place items are named in prose and linked; the sorted kinds belong to the naturalis grammar.
 
@@ -116,7 +116,7 @@ qa:
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) categorization (→ has property) `property` (→ instance) construct validity | whether the classes track the property the classification claims to register, rather than an available and correlated one. |
 | `epistemic element` (→ kind) `epistemic representation` (→ instance) categorization (→ has property) `property` (→ instance) reproducibility | whether the procedure yields the same label for the same item under a repeat of the conditions. |
 
-### what is a critical conceptual evaluation of this `epistemic element instance`?
+### What is a critical conceptual evaluation of this `epistemic element instance`?
 
 > **evaluated concept.** *categorization*, precisified as "the representational scheme that assigns a label from a declared label set to each item of an observed segment, under a partition whose classes are mutually disjoint and jointly exhaustive, and whose admissible transformations are the bijections of the label set." the evaluation applies the criteria of the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
 
@@ -158,24 +158,24 @@ qa:
 | normative justification | moderate | the partition is answerable to the purpose: a classification that serves one inquiry badly can serve another well, and the scheme does not choose between them. |
 | misuse resistance | moderate | the admissibility rule blocks the mean of labels, and the scheme still permits a class list to encode a hidden hierarchy, which is the most common abuse. |
 
-## qa
+## QA
 
-### why is inter-coder agreement not a measurement uncertainty?
+### Why is inter-coder agreement not a measurement uncertainty?
 
 > because a label has no distributable value to be uncertain about. an uncertainty is a doubt around a magnitude — the true length lies in an interval — and a category has no magnitude to lie around. two assigners who disagree have produced two assignments, and the disagreement is evidence about the partition and the procedure: an ambiguous class condition, an item that straddles two classes, an observer effect.
 
 > the practical payoff is that agreement failure names a repair. a high disagreement rate sends one back to the class definitions or the assignment procedure, not to an error bar, and the reported number is a rate rather than an interval.
 
-### can a classification be wrong without being unreliable?
+### Can a classification be wrong without being unreliable?
 
 > yes. reliability asks whether the procedure gives the same label twice; validity asks whether the labels track the property the classification claims. a code list can be applied consistently — every coder reaching the same label every time — and still sort by an incidental feature such as spelling or provenance rather than by the kinds claimed. the scheme carries both as properties, and it cannot settle construct validity from inside the partition.
 
-## references
+## References
 
-- [Measurement](/view.html?p=notes/epistemica/quantification/measurement.md)
+- [Measurement](/view.html?p=notes/epistemica/observation/measurement.md)
 - [Ordering](/view.html?p=notes/epistemica/quantification/ordering.md)
 - [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md)
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md)
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)
 - [Formal Concept Analysis](/view.html?p=notes/epistemica/singular/formal-concept-analysis-fca.md)
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md)
 - [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md)

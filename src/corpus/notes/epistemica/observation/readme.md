@@ -15,13 +15,13 @@ order: 0
 
 | Question | Decides | Lives in |
 | --- | --- | --- |
-| **What to observe** | The variables, phenomena, events and quantities the inquiry attends to — and the ones it deliberately ignores. | [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) for the allocation of conditions; [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md) for the variables and their scales. |
+| **What to observe** | The variables, phenomena, events and quantities the inquiry attends to — and the ones it deliberately ignores. | [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) for the allocation of conditions; [Measurement](/view.html?p=notes/epistemica/observation/measurement.md) for the variables and their scales; [Quantification](/view.html?p=notes/epistemica/quantification/quantification.md) for the quantitative class. |
 | **What to collect** | The raw observations and the source data the inquiry stands on: recorded values, fields, traces, filings, patents. | [Sources](/view.html?p=notes/epistemica/observation/dataset/readme.md) and the [records](/corpus/notes/epistemica/observation/dataset/patent.md) under `dataset/`; the record types in the [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html). |
-| **How to measure** | The measurement procedure, its scale, its unit and its uncertainty — what the instrument does to the system and what the number means. | [Measurement](/view.html?p=notes/epistemica/quantification/measurement.md), [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md), [System of Units](/view.html?p=notes/epistemica/quantification/isu.md), [Measurement Units](/view.html?p=notes/nature/measurement-units.md), [Metrology](/view.html?p=notes/technica/general/metrology.md); the instruments and standards in the [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html). |
+| **How to measure** | The measurement procedure, its scale, its unit and its uncertainty — what the instrument does to the system and what the number means. | [Measurement](/view.html?p=notes/epistemica/observation/measurement.md), [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md), [System of Units](/view.html?p=notes/epistemica/observation/isu.md), [Measurement Units](/view.html?p=notes/nature/measurement-units.md), [Metrology](/view.html?p=notes/technica/general/metrology.md); the instruments and standards in the [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html). |
 | **How to transform** | The calculations, derivations and aggregations that turn observations into the quantity the model needs. | This note, below — and the canonical case is the log return. |
 | **How to represent** | The form the data is carried in: table, time series, distribution, indicator, matrix, text. | This note, below — and the forms themselves in the [inference shelf](/view.html?p=notes/epistemica/inference/inference.md) and the [Signal](/view.html?p=notes/epistemica/signal/signal-processing.md) tools beside it. |
 
-> The measurement apparatus these determinations rely on is the whole [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification) — quantities, scales, units and their system — with [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) as the formal warrant behind every scale it licenses.
+> The measurement apparatus these determinations rely on sits on this shelf — the scales, units and their system — with [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) as the formal warrant behind every scale it licenses and the [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification) covering the classes of measurement.
 
 > Two components organise the practice: **Observation Design** for the first three questions, **Data Representation** for the last two.
 
@@ -57,13 +57,13 @@ order: 0
 - **Provenance is part of the datum.** A derived measurement without its chain — source, operation, parameters, window — is not reproducible, and a series that cannot be reproduced cannot be validated. The chain is short enough to record in a column name or a codebook, and it must be recorded there.
 - **The choice is made for a purpose.** The transformation is selected because a model needs it: log returns for additivity and stationarity, deflation to compare across time, standardisation to compare across units. That purpose is a modelling purpose, which is why the transformation lives on this shelf and the model lives on the next one.
 
-> The measurement-theoretic reading of the same boundary is in [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md); the ratio as a scale transformation is in [Ratio](/view.html?p=notes/epistemica/mathematical/number/ratio.md).
+> The measurement-theoretic reading of the same boundary is in [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md); the ratio as a scale transformation is in [Ratio](/view.html?p=notes/epistemica/mathematical/number/ratio.md).
 
 ## Boundary
 
 > **Inference.** This shelf produces and represents the data; the [inference shelf](/view.html?p=notes/epistemica/inference/inference.md) estimates, models and tests with it. A note that fits a model belongs there; a note that defines a variable, collects it, measures it, derives a quantity or fixes a form belongs here.
 
-> **Quantification.** Units, scales, measurement theory and the system of units are owned by the [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification), whose master is [quantification](/view.html?p=notes/epistemica/quantification/quantification.md); this shelf cites it rather than repeats it.
+> **Quantification.** The scales, units, measurement theory and the system of units are owned by this shelf; the classes of measurement — categorization, ordering and quantification — belong to the [Quantification shelf](/explorer.html?dir=notes/epistemica/quantification), whose master is [quantification](/view.html?p=notes/epistemica/quantification/quantification.md).
 
 > **Technica.** The same routine read as a way of producing an effect rather than of learning one is a technica **Technique**, not a second epistemica note. [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) is the clean case: a biotechnical technique there, an epistemic method here.
 
@@ -76,7 +76,12 @@ order: 0
 | `technique/` | The concrete techniques of the practice, one note per technique — [Optogenetics](/view.html?p=notes/epistemica/observation/technique/optogenetics.md) first. The method *families* they belong to are in the [Experimental Method](/view.html?p=notes/epistemica/observation/experimental-method.md) scope. |
 | [Experimental Method](/view.html?p=notes/epistemica/observation/experimental-method.md) | The catalogue of routines by which a system is made to yield observations, filed by what the routine does to the system — perturbation, stimulation, ablation, recording, imaging, preparation. |
 | [Experimental Design](/view.html?p=notes/epistemica/observation/experimental-design.md) | The allocation of conditions: which condition goes to which unit, in what order, how many times. |
+| [Measurement](/view.html?p=notes/epistemica/observation/measurement.md) | The genus of assigning a value to an observable under a declared scale — categorization, ordering and quantification as its classes. |
+| [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) | The representational account of measurement: empirical and numerical relational structures and the admissible transformations between them. |
+| [Measurement System](/view.html?p=notes/epistemica/observation/system.md) | The constellation of units, standards and rules that makes a measurement reproducible, and the space of systems. |
+| [International System of Units](/view.html?p=notes/epistemica/observation/isu.md) | SI: its base quantities, derived units, prefixes, the 2019 revision and what it does not cover. |
 | [Relational Observation](/view.html?p=notes/epistemica/observation/relational-observation.md) | The technique that reads a construct with no instrument of its own through its relations with observable phenomena, the four grounds of scientific knowledge and the assumptions that make the reading valid. |
+| [Indicator](/view.html?p=notes/epistemica/observation/indicator.md) | The representational scheme that binds an observable to a construct by a declared bridge claim — its validity scope, composite form, and misreadings. |
 | [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) | The observation-technology catalogue — techniques, instruments, sensors, standards, records, theories, designs, activities and methods — with the store in `organon.json` behind it. |
 | `experiment/` | The dated cases: the runs the routines recur across, from the double slit to the marshmallow test. |
 | `dataset/` | The sources: the [dataset shelf](/view.html?p=notes/epistemica/observation/dataset/readme.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [EDGAR database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
@@ -114,7 +119,7 @@ order: 0
 
 These are different levels of knowledge, not interchangeable explanations. The lower levels constrain the higher, and none substitutes for another: a correlation does not name a mechanism, and a mechanism does not by itself fix the constitution.
 
-**The limit.** Every indirect ground is an inference from the observable to the unobservable, and it is underdetermined without assumptions: different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The [modelling note](/view.html?p=notes/epistemica/meta/theory/modelling.md) states the identifiability problem in its general form; the [causality scope](/view.html?p=notes/epistemica/causality/causality.md) states the intervention that licenses the causal ground; [measurement theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) states what a valid indicator requires.
+**The limit.** Every indirect ground is an inference from the observable to the unobservable, and it is underdetermined without assumptions: different mechanisms can produce the same manifestations — observational equivalence — and different structures can fit the same relations. The [modelling note](/view.html?p=notes/epistemica/meta/theory/modelling.md) states the identifiability problem in its general form; the [causality scope](/view.html?p=notes/epistemica/causality/causality.md) states the intervention that licenses the causal ground; [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) states what a valid indicator requires.
 
 > The classification is a proposed organising taxonomy — the four grounds are useful distinctions, not an established universal classification of the sciences. Its value is that it separates *what is investigated* (constitution, relations, mechanisms) from *how knowledge is established* (direct access, indirect inference), a distinction the phrase "understanding a phenomenon" usually conflates.
 
@@ -123,7 +128,7 @@ These are different levels of knowledge, not interchangeable explanations. The l
 ## References
 
 - [Philosophia Artium Epistemicarum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-artium-epistemicarum-et-operis.md) (schema owner)
-- [Measurement Theory](/view.html?p=notes/epistemica/quantification/measurement-theory.md) — the scales and the admissible transformations this practice relies on.
+- [Measurement Theory](/view.html?p=notes/epistemica/observation/measurement-theory.md) — the scales and the admissible transformations this practice relies on.
 - [Inference](/view.html?p=notes/epistemica/inference/inference.md) — the shelf that models the represented data.
 - [Validation](/view.html?p=notes/epistemica/validation/validation.md) — whether the represented data and the inference drawn from it hold.
 - [Signal Processing](/view.html?p=notes/epistemica/signal/signal-processing.md) — the tools for the sampled signal the observations are carried as.
