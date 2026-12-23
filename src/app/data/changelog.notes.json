@@ -161489,6 +161489,11 @@
     "summary": "Link the new Bill of Exchange note from the instrument-space table, so the row resolves to its note.",
     "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
     "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "edit",
+    "summary": "Add the Firm Space roster of finance firms and investment vehicles with returns, risk notes and public references."
    }
   ]
  },
