@@ -12,154 +12,297 @@
   <style>
     :root {
       --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
-      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
-      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --text-primary: #E2E4EB; --text-secondary: #9A9FB4; --text-muted: #7E849B;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.14);
       --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
-      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
-      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
-      --danger: #f87171;
+      --border-subtle: rgba(255,255,255,0.09); --border-strong: rgba(255,255,255,0.17);
+      --panel-bg: rgba(11,14,23,0.84); --card-bg: rgba(11,13,20,0.78);
+      --control-bg: #080B12; --control-bg-hover: #0F141F; --input-bg: #060810;
+      --nav-bg: rgba(4,5,10,0.84); --footer-bg: rgba(4,5,10,0.72);
+      --transport-bg: rgba(9,12,20,0.96);
+      --on-gold: #0B0D14;
+      --danger: #f87171; --danger-dim: rgba(248,113,113,0.12);
       --tile-up-rgb: 91,240,231; --tile-down-rgb: 244,113,113;
+      --ambient-gold: rgba(197,164,103,0.065); --ambient-cyan: rgba(91,240,231,0.045);
+      --radius-lg: 16px; --radius-md: 12px; --radius-sm: 9px;
+      --shadow-dock: 0 16px 44px rgba(0,0,0,0.42);
       --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
     }
     html[data-theme="light"] {
       --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
-      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #6B7180;
       --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
-      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
-      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
-      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
-      --danger: #b3261e;
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.09);
+      --border-subtle: rgba(20,22,30,0.11); --border-strong: rgba(20,22,30,0.20);
+      --panel-bg: rgba(255,255,255,0.86); --card-bg: rgba(255,255,255,0.82);
+      --control-bg: #FFFFFF; --control-bg-hover: #F7F4EC; --input-bg: #FFFFFF;
+      --nav-bg: rgba(247,245,240,0.88); --footer-bg: rgba(247,245,240,0.78);
+      --transport-bg: rgba(255,255,255,0.96);
+      --on-gold: #0B0D14;
+      --danger: #b3261e; --danger-dim: rgba(179,38,30,0.10);
       --tile-up-rgb: 14,124,114; --tile-down-rgb: 179,38,30;
+      --ambient-gold: rgba(154,123,63,0.07); --ambient-cyan: rgba(14,124,114,0.045);
+      --shadow-dock: 0 16px 44px rgba(31,35,45,0.16);
     }
+    [hidden] { display: none !important; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; background: var(--bg-void); }
-    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; line-height: 1.5; padding-bottom: var(--dock-space, 152px); transition: background-color 0.2s ease, color 0.2s ease; }
+    body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(900px 480px at 18% -8%, var(--ambient-gold), transparent 62%), radial-gradient(760px 420px at 82% 4%, var(--ambient-cyan), transparent 56%); }
     a { color: inherit; text-decoration: none; }
     button, input, select { font-family: inherit; }
-    button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
-    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
-    .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
-    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; }
-    .nav-mark { height: 26px; width: auto; }
-    .nav-brand em { font-style: italic; color: var(--accent-gold); }
-    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
-    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
-    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
-    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
-    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
-    .crumbs a:hover { color: var(--accent-cyan); }
-    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
-    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
-    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
-    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
-    blockquote.intro { margin: 0 0 1.8rem; padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); max-width: 86ch; }
-    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
-    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-    .panel h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.55rem; line-height: 1.2; margin-bottom: 0.45rem; }
-    .chart-note { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.7rem; max-width: 92ch; }
-    .chart-note b { color: var(--text-primary); font-weight: 500; }
-    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 0.75rem 0.9rem; align-items: end; }
-    .field { display: flex; flex-direction: column; gap: 0.35rem; }
-    .field label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); }
-    .field input, .field select { width: 100%; padding: 0.5rem 0.6rem; background: var(--bg-void); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 8px; font-family: var(--font-mono); font-size: 12px; }
-    .field input:focus, .field select:focus { border-color: var(--accent-cyan); outline: none; }
-    .field input[type="range"] { accent-color: var(--accent-cyan); padding: 0; border: 0; height: 32px; cursor: pointer; background: transparent; }
-    .control-bar { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
-    .btn { padding: 0.55rem 0.95rem; border-radius: 8px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent; }
-    .btn.primary { background: var(--accent-gold); color: #0B0D14; border-color: var(--accent-gold); }
-    .btn.primary:hover { filter: brightness(1.08); }
-    .btn.ghost { background: transparent; color: var(--text-secondary); border-color: var(--border-subtle); }
-    .btn.ghost:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
-    .run-meta { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.06em; color: var(--text-muted); margin-left: auto; }
-    .timeline { margin-top: 0.9rem; }
-    .timeline input[type="range"] { width: 100%; accent-color: var(--accent-gold); cursor: pointer; height: 22px; }
-    .timeline-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); margin-top: 0.15rem; }
-    .timeline-row #dateInfo { color: var(--accent-gold); }
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; align-items: stretch; }
-    .stat { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 0.8rem 0.9rem; min-height: 112px; }
-    #statLeader, #statAlloc, #statLeaderSub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
-    .stat-label { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.35rem; }
-    .stat-value { font-family: var(--font-display); font-size: 1.7rem; line-height: 1.1; color: var(--text-primary); }
-    .stat-sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.35rem; line-height: 1.55; }
-    .chart-box { position: relative; width: 100%; height: 340px; }
-    .chart-box.tall { height: 390px; }
-    .chart-box canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
-    .chart-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 9px; padding: 0.5rem 0.65rem; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 8px 28px rgba(0,0,0,0.28); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-width: 165px; max-width: 290px; }
-    .chart-tip .tt-date { color: var(--accent-gold); margin-bottom: 0.25rem; letter-spacing: 0.04em; }
-    .chart-tip .tt-row { display: flex; align-items: center; gap: 0.4rem; justify-content: space-between; }
-    .chart-tip .tt-name { display: inline-flex; align-items: center; gap: 0.35rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .chart-tip .tt-name i { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
-    .chart-tip .tt-val { color: var(--text-primary); white-space: nowrap; }
-    .alloc-bar { display: flex; height: 10px; border-radius: 6px; overflow: hidden; border: 1px solid var(--border-subtle); margin: 0.1rem 0 0.75rem; background: var(--bg-surface); }
-    .alloc-bar span { display: block; height: 100%; transition: width 0.12s linear; }
-    .ab-vti { background: var(--accent-gold); }
-    .ab-bnd { background: var(--accent-cyan); }
-    .ab-cash { background: var(--text-muted); opacity: 0.6; }
-    .legend .li.clickable { cursor: pointer; transition: color 0.12s ease; }
-    .legend .li.clickable:hover { color: var(--text-primary); }
-    .legend .li.active { color: var(--text-primary); }
-    .legend .li.active .sw { box-shadow: 0 0 0 2px var(--accent-cyan); }
-    table.data tbody tr.clickable { cursor: pointer; }
-    table.data tbody tr.clickable:hover td { background: var(--bg-surface); }
-    table.data tbody tr.active td { background: var(--accent-cyan-dim); }
-    table.data th.clickable { cursor: pointer; }
-    table.data th.clickable:hover { color: var(--text-primary); }
-    table.data th.active { color: var(--text-primary); }
-    .kbd-hint { margin-top: 0.6rem; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.03em; color: var(--text-muted); line-height: 1.6; }
-    .strategy-picker-wrap { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; margin-top: 0.9rem; }
-    .strategy-picker-label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); margin-right: 0.2rem; }
-    .strategy-picker { display: flex; flex-wrap: wrap; gap: 0.35rem 0.45rem; }
-    .st-check { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.28rem 0.55rem; border: 1px solid var(--border-subtle); border-radius: 99px; background: var(--bg-void); font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); cursor: pointer; user-select: none; transition: border-color 0.12s ease, color 0.12s ease, opacity 0.12s ease; }
-    .st-check:hover { border-color: var(--accent-cyan); color: var(--text-primary); }
-    .st-check input { accent-color: var(--accent-cyan); width: 12px; height: 12px; cursor: pointer; margin: 0; }
-    .st-check i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
-    .st-check.off { opacity: 0.48; }
-    .mini-btn { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; background: transparent; border: 1px solid var(--border-subtle); color: var(--text-muted); border-radius: 6px; padding: 0.28rem 0.5rem; cursor: pointer; }
-    .mini-btn:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
     .hidden { display: none !important; }
-    .legend-empty { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
-    .legend { min-height: 22px; align-items: center; }
-    #wealthLegend { min-height: 34px; }
-    .metrics-wrap { min-height: 302px; }
-    .years-wrap { min-height: 502px; }
-    .tile-anim { transition: opacity 0.14s ease, background-color 0.14s ease; }
-    .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
-    .chart-grid .panel { margin-bottom: 0; }
-    .legend { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin-top: 0.7rem; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-secondary); }
-    .legend .li { display: inline-flex; align-items: center; gap: 0.4rem; }
-    .legend .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
-    .legend .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
-    .table-wrap { overflow-x: auto; }
-    table.data { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
-    table.data th { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 400; text-align: right; padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
-    table.data th:first-child { text-align: left; }
-    table.data td { padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); text-align: right; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); white-space: nowrap; }
-    table.data td:first-child { text-align: left; font-family: var(--font-body); font-size: 12px; color: var(--text-primary); }
-    table.data tr:last-child td { border-bottom: 0; }
-    table.years th, table.years td { text-align: center; min-width: 86px; }
-    table.years td:first-child, table.years th:first-child { text-align: left; }
-    .strat-name { display: inline-flex; align-items: center; gap: 0.45rem; }
-    .strat-name i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
     .neg { color: var(--danger); }
     .pos { color: var(--accent-cyan); }
     .muted { color: var(--text-muted); }
-    .ref-list { list-style: none; margin: 0.2rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
-    .ref-list li { position: relative; padding-left: 0.9rem; font-size: 0.82rem; line-height: 1.55; color: var(--text-secondary); }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-inner { max-width: 1280px; margin: 0 auto; padding: 0.8rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.25rem; letter-spacing: 0.02em; }
+    .nav-mark { height: 26px; width: auto; }
+    .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .nav-right { display: flex; align-items: center; gap: 0.8rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-secondary); background: var(--control-bg); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.45rem 0.7rem; cursor: pointer; transition: color 0.15s ease, border-color 0.15s ease; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 2rem 2rem 4rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.13em; line-height: 1.7; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.4rem; overflow-wrap: anywhere; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.4em; opacity: 0.5; }
+    .crumbs .here { color: var(--accent-gold); }
+    .hero { margin-bottom: 1.7rem; }
+    .eyebrow { display: flex; align-items: center; gap: 0.65rem; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.75rem; }
+    .eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--accent-gold); opacity: 0.65; }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2.4rem, 5.4vw, 4.2rem); line-height: 0.98; letter-spacing: -0.015em; padding-bottom: 0; border-bottom: 0; margin: 0 0 1rem; max-width: 15ch; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem; }
+    .chip { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--text-secondary); background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0.32rem 0.65rem; }
+    .note-meta .chip:first-child { color: var(--accent-cyan); border-color: var(--accent-cyan-dim); background: var(--accent-cyan-dim); }
+    blockquote.intro { margin: 0 0 1.35rem; padding: 0.05rem 0 0.05rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: clamp(1.05rem, 1.7vw, 1.25rem); line-height: 1.55; color: var(--text-secondary); max-width: 78ch; }
+    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .asset-strip { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .asset-pill { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.48rem 0.75rem; border: 1px solid var(--border-subtle); border-radius: 999px; background: var(--card-bg); font-size: 0.78rem; color: var(--text-secondary); }
+    .asset-pill b { color: var(--text-primary); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.06em; font-weight: 500; }
+    .asset-pill .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; background: var(--text-muted); }
+    .asset-vti .dot { background: var(--accent-gold); }
+    .asset-bnd .dot { background: var(--accent-cyan); }
+    .asset-cash .dot { background: var(--text-muted); opacity: 0.65; }
+    .panel { background: var(--panel-bg); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 1.35rem 1.5rem; margin-bottom: 1.25rem; box-shadow: inset 0 1px 0 rgba(255,255,255,0.025); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+    .panel-head, .section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 0.55rem; }
+    .section-kicker { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.36rem; }
+    .panel h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 2.2vw, 1.85rem); line-height: 1.15; letter-spacing: -0.005em; color: var(--text-primary); margin: 0; }
+    .section-sub { margin-top: 0.4rem; font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); max-width: 72ch; }
+    .chart-note { font-size: 0.82rem; line-height: 1.65; color: var(--text-secondary); margin-bottom: 1rem; max-width: 90ch; }
+    .chart-note b { color: var(--text-primary); font-weight: 500; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 38px; padding: 0.55rem 0.95rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, filter 0.15s ease, opacity 0.15s ease; }
+    .btn.primary { background: var(--accent-gold); color: var(--on-gold); border-color: var(--accent-gold); font-weight: 500; }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.primary.is-dirty { box-shadow: 0 0 0 3px var(--accent-gold-dim); }
+    .btn.ghost { background: var(--control-bg); color: var(--text-secondary); border-color: var(--border-subtle); }
+    .btn.ghost:hover:not(:disabled) { color: var(--text-primary); border-color: var(--accent-cyan); background: var(--control-bg-hover); }
+    .btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .mini-btn { min-height: 30px; padding: 0.3rem 0.62rem; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; background: transparent; border: 1px solid var(--border-subtle); color: var(--text-muted); border-radius: 999px; cursor: pointer; transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; }
+    .mini-btn:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); background: var(--accent-cyan-dim); }
+    .controls-grid { display: grid; gap: 0.85rem 0.9rem; align-items: end; margin-top: 0.95rem; }
+    .world-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .rule-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .field { display: flex; flex-direction: column; gap: 0.4rem; min-width: 0; }
+    .field label { font-family: var(--font-mono); font-size: 10px; font-weight: 500; letter-spacing: 0.11em; text-transform: uppercase; color: var(--text-secondary); }
+    .field input, .field select { width: 100%; min-height: 38px; padding: 0.5rem 0.65rem; background: var(--input-bg); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 12px; transition: border-color 0.15s ease, box-shadow 0.15s ease; }
+    .field input { font-variant-numeric: tabular-nums; }
+    .field input:hover, .field select:hover { border-color: var(--border-strong); }
+    .field input:focus, .field select:focus { border-color: var(--accent-cyan); outline: none; box-shadow: 0 0 0 3px var(--accent-cyan-dim); }
+    .rule-details { margin-top: 1rem; border-top: 1px solid var(--border-subtle); padding-top: 0.9rem; }
+    .rule-details summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding: 0.15rem 0; user-select: none; }
+    .rule-details summary::-webkit-details-marker { display: none; }
+    .summary-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); }
+    .summary-values { flex: 1; min-width: 210px; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); }
+    .summary-action { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-cyan); }
+    .summary-action::after { content: "＋"; display: inline-block; margin-left: 0.4rem; font-size: 12px; }
+    .rule-details[open] .summary-action::after { content: "－"; }
+    .rule-details .rule-body { margin-top: 0.85rem; }
+    .rule-details .rule-body .controls-grid { margin-top: 0; }
+    .dirty-note { display: inline-flex; align-items: center; gap: 0.45rem; flex-shrink: 0; margin-top: 0.25rem; padding: 0.35rem 0.65rem; border: 1px solid var(--accent-gold-dim); border-radius: 999px; background: var(--accent-gold-dim); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.02em; color: var(--accent-gold); }
+    .dirty-note::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-gold); flex-shrink: 0; }
+    .setup-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle); }
+    .run-meta { margin-left: auto; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.02em; color: var(--text-muted); text-align: right; line-height: 1.5; }
+    .strategy-tray { margin-bottom: 1.25rem; padding: 1.15rem 1.5rem; background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); }
+    .tray-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
+    .tray-title { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; }
+    .tray-title h2 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 400; line-height: 1.2; margin: 0; }
+    .count-pill { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; color: var(--text-secondary); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 0.22rem 0.55rem; white-space: nowrap; }
+    .tray-actions { display: flex; gap: 0.35rem; flex-shrink: 0; }
+    .strategy-picker { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .st-check { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 34px; padding: 0.4rem 0.7rem; border: 1px solid var(--border-subtle); border-radius: 999px; background: var(--control-bg); font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); cursor: pointer; user-select: none; transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease, opacity 0.15s ease; }
+    .st-check:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .st-check input { accent-color: var(--accent-cyan); width: 13px; height: 13px; margin: 0; cursor: pointer; }
+    .st-check i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .st-check.off { opacity: 0.45; background: transparent; }
+    .st-check.off:hover { opacity: 0.72; }
+    .snapshot { padding: 1.35rem 1.5rem; }
+    .snap-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .inspect-control { display: flex; align-items: center; gap: 0.55rem; flex-shrink: 0; }
+    .inspect-control label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.11em; text-transform: uppercase; color: var(--text-muted); }
+    .inspect-control select { min-height: 34px; max-width: 235px; padding: 0.35rem 0.6rem; background: var(--input-bg); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 11px; cursor: pointer; transition: border-color 0.15s ease, box-shadow 0.15s ease; }
+    .inspect-control select:hover { border-color: var(--border-strong); }
+    .inspect-control select:focus { outline: none; border-color: var(--accent-cyan); box-shadow: 0 0 0 3px var(--accent-cyan-dim); }
+    .inspect-control select:disabled { opacity: 0.45; cursor: not-allowed; }
+    .snap-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(185px, 0.8fr) minmax(235px, 1.05fr); margin-top: 1.05rem; }
+    .snap-grid > * { min-width: 0; padding: 0 1.15rem; border-left: 1px solid var(--border-subtle); }
+    .snap-grid > :first-child { padding-left: 0; border-left: 0; }
+    .snap-grid > :last-child { padding-right: 0; }
+    .snap-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.52rem; }
+    .snap-name-line { display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.35rem; }
+    .snap-swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; background: var(--border-strong); }
+    .snap-name { font-size: 0.95rem; font-weight: 500; color: var(--text-primary); overflow-wrap: anywhere; }
+    .snap-value-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.55rem 0.7rem; margin-bottom: 0.75rem; }
+    .snap-wealth { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 400; line-height: 1; letter-spacing: -0.015em; color: var(--text-primary); }
+    .snap-return { font-family: var(--font-mono); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+    .snap-vs { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    .alloc-bar { display: flex; height: 9px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-subtle); background: var(--bg-surface); margin: 0 0 0.6rem; }
+    .alloc-bar span { display: block; height: 100%; transition: width 0.12s linear; }
+    .ab-vti { background: var(--accent-gold); }
+    .ab-bnd { background: var(--accent-cyan); }
+    .ab-cash { background: var(--text-muted); opacity: 0.65; }
+    .alloc-tags { display: flex; flex-wrap: wrap; gap: 0.35rem 0.85rem; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); }
+    .alloc-tag { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+    .alloc-tag i { width: 7px; height: 7px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+    .tag-vti { background: var(--accent-gold); }
+    .tag-bnd { background: var(--accent-cyan); }
+    .tag-cash { background: var(--text-muted); opacity: 0.65; }
+    .snap-leader { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 0.35rem; }
+    .leader-swatch { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex-shrink: 0; background: var(--border-strong); }
+    #snapLeaderName { font-size: 0.94rem; font-weight: 500; color: var(--text-primary); overflow-wrap: anywhere; }
+    #snapLeaderWealth { font-family: var(--font-mono); font-size: 11px; font-weight: 500; color: var(--text-primary); }
+    .snap-sub { font-family: var(--font-mono); font-size: 10.5px; line-height: 1.6; color: var(--text-muted); }
+    .market-row { display: grid; grid-template-columns: 70px 56px minmax(0, 1fr); gap: 0.5rem; align-items: baseline; padding: 0.34rem 0; border-bottom: 1px solid var(--border-subtle); font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); }
+    .market-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .market-row > span:first-child { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--text-primary); font-family: var(--font-body); font-size: 0.78rem; }
+    .m-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; background: var(--text-muted); }
+    .m-dot.vti { background: var(--accent-gold); }
+    .m-dot.bnd { background: var(--accent-cyan); }
+    .m-dot.cash { opacity: 0.65; }
+    .market-row b { font-weight: 500; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+    .market-row em { font-style: normal; color: var(--text-muted); line-height: 1.45; overflow-wrap: anywhere; }
+    .chart-panel .chart-box.tall { height: clamp(285px, 44vh, 460px); min-height: 285px; }
+    .chart-box { position: relative; width: 100%; height: clamp(225px, 31vh, 315px); min-height: 225px; }
+    .chart-box canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
+    .chart-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; margin-bottom: 1.25rem; align-items: stretch; }
+    .chart-grid .panel { margin-bottom: 0; }
+    .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; min-height: 24px; margin-top: 0.85rem; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); }
+    .legend .li { display: inline-flex; align-items: center; gap: 0.42rem; padding: 0.28rem 0.52rem; border: 1px solid transparent; border-radius: 999px; line-height: 1.25; }
+    .legend .li.clickable { cursor: pointer; transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease; }
+    .legend .li.clickable:hover { background: var(--control-bg); border-color: var(--border-subtle); color: var(--text-primary); }
+    .legend .li.active { color: var(--text-primary); border-color: var(--border-strong); background: var(--control-bg); }
+    .legend .sw { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+    .legend .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .legend .li.active .sw { box-shadow: 0 0 0 2px var(--accent-cyan); }
+    .legend-empty { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); }
+    .chart-tip { position: absolute; z-index: 5; pointer-events: none; min-width: 185px; max-width: 310px; padding: 0.62rem 0.72rem; background: var(--transport-bg); border: 1px solid var(--border-strong); border-radius: 10px; font-family: var(--font-mono); font-size: 11px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 12px 32px rgba(0,0,0,0.28); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .chart-tip .tt-date { color: var(--accent-gold); margin-bottom: 0.34rem; letter-spacing: 0.03em; font-size: 10.5px; }
+    .chart-tip .tt-row { display: flex; align-items: center; justify-content: space-between; gap: 0.9rem; padding: 0.06rem 0; }
+    .chart-tip .tt-name { display: inline-flex; align-items: center; gap: 0.4rem; min-width: 0; max-width: 215px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .chart-tip .tt-name i { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+    .chart-tip .tt-val { color: var(--text-primary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .table-hint { padding-top: 0.4rem; font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); white-space: nowrap; }
+    .table-wrap { overflow-x: auto; margin-top: 0.9rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-surface); scrollbar-color: var(--border-strong) transparent; -webkit-overflow-scrolling: touch; }
+    table.data { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.8rem; min-width: 700px; }
+    table.data thead th { position: sticky; top: 0; z-index: 2; background: var(--bg-surface); padding: 0.72rem 0.7rem; border-bottom: 1px solid var(--border-subtle); font-family: var(--font-mono); font-size: 10px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); text-align: right; white-space: nowrap; }
+    table.data th:first-child, table.data td:first-child { position: sticky; left: 0; z-index: 1; background: var(--bg-surface); text-align: left; }
+    table.data thead th:first-child { z-index: 3; }
+    table.data tbody td { padding: 0.68rem 0.7rem; border-bottom: 1px solid var(--border-subtle); text-align: right; font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    table.data tbody td:first-child { font-family: var(--font-body); font-size: 0.8rem; color: var(--text-primary); font-variant-numeric: normal; }
+    table.data tbody tr:last-child td { border-bottom: 0; }
+    table.data tbody tr.clickable { cursor: pointer; }
+    table.data tbody tr.clickable:hover td { background: var(--control-bg-hover); }
+    table.data tbody tr.active td { background: var(--accent-cyan-dim); color: var(--text-primary); }
+    table.data tbody tr.active td:first-child { box-shadow: inset 3px 0 0 var(--accent-cyan); }
+    table.data th.clickable { cursor: pointer; }
+    table.data th.clickable:hover { color: var(--text-primary); }
+    table.data th.active { color: var(--accent-cyan); }
+    table.years { min-width: 680px; }
+    table.years thead th { padding: 0.68rem 0.35rem; letter-spacing: 0.04em; }
+    table.years tbody td { padding: 0.64rem 0.35rem; }
+    table.years th, table.years td { text-align: center; min-width: 82px; }
+    table.years td:first-child, table.years th:first-child { text-align: left; min-width: 58px; }
+    table.years td:first-child { font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary); }
+    .strat-name { display: inline-flex; align-items: center; gap: 0.45rem; }
+    .strat-name i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+    .ref-list { list-style: none; margin: 0.45rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 1.7rem; }
+    .ref-list li { position: relative; padding-left: 0.95rem; font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); }
     .ref-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent-gold); }
     .ref-list a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
     .ref-list a:hover { border-bottom-color: var(--accent-cyan); }
     .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
-    .site-footer .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer .foot-inner { max-width: 1280px; margin: 0 auto; padding: 1.4rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); }
     .site-footer a:hover { color: var(--accent-cyan); }
-    @media (max-width: 900px) {
-      .chart-grid { grid-template-columns: 1fr; }
-      .chart-box { height: 290px; }
-      .chart-box.tall { height: 330px; }
-      .run-meta { margin-left: 0; flex-basis: 100%; }
+    .transport { position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; padding: 0 0.9rem 0.9rem; pointer-events: none; }
+    .transport-inner { pointer-events: auto; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: auto minmax(220px, 1fr) auto; gap: 0.65rem 1rem; align-items: center; padding: 0.75rem 0.95rem; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--transport-bg); box-shadow: var(--shadow-dock); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .transport-primary { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .transport-timeline { min-width: 0; }
+    .transport-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.15rem; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); white-space: nowrap; }
+    .transport-row #dateInfo { color: var(--accent-gold); }
+    #scrub { width: 100%; height: 18px; margin: 0; accent-color: var(--accent-gold); cursor: pointer; }
+    .transport-settings { display: flex; align-items: center; gap: 0.85rem; }
+    .inline-field { display: flex; flex-direction: column; gap: 0.24rem; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    .inline-field label { display: flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+    .inline-field select { min-height: 30px; padding: 0.25rem 0.45rem; background: var(--input-bg); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 7px; font-family: var(--font-mono); font-size: 10px; cursor: pointer; }
+    .speed-field { min-width: 150px; }
+    .speed-field input[type="range"] { width: 150px; accent-color: var(--accent-cyan); cursor: pointer; margin: 0; height: 16px; }
+    #speedVal { color: var(--text-primary); }
+    .transport-hint { grid-column: 1 / -1; border-top: 1px solid var(--border-subtle); padding-top: 0.42rem; text-align: center; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.02em; line-height: 1.4; color: var(--text-muted); }
+    @media (max-width: 1040px) {
+      .world-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .rule-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .snap-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.1rem 0; }
+      .snap-primary { grid-column: 1 / -1; padding: 0 0 1.1rem; border-left: 0; border-bottom: 1px solid var(--border-subtle); }
+      .snap-metric { padding-left: 0; border-left: 0; }
+      .chart-grid { grid-template-columns: minmax(0, 1fr); }
+      .transport-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.8rem; }
+      .transport-timeline { order: -1; flex: 1 1 100%; }
+      .transport-primary { flex: 1 1 auto; }
+      .transport-settings { flex: 1 1 auto; justify-content: flex-end; flex-wrap: wrap; }
+      .transport-hint { flex: 1 1 100%; text-align: left; }
     }
-    @media (max-width: 600px) {
-      .layout { padding-left: 1rem; padding-right: 1rem; }
-      .nav-inner { padding-left: 1rem; padding-right: 1rem; }
+    @media (max-width: 760px) {
+      .nav-inner { padding: 0.75rem 1.2rem; }
+      .layout { padding: 1.35rem 1.2rem 3rem; }
+      .site-footer .foot-inner { padding: 1.2rem; }
+      .hero { margin-bottom: 1.35rem; }
+      .note-meta { gap: 0.4rem; }
+      .panel, .snapshot, .strategy-tray { padding: 1.1rem; }
+      .panel-head, .section-head { flex-wrap: wrap; }
+      .world-grid, .rule-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .run-meta { flex-basis: 100%; margin-left: 0; text-align: left; }
+      .snap-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .snap-grid > * { padding: 0.95rem 0; border-left: 0; border-top: 1px solid var(--border-subtle); }
+      .snap-grid > :first-child { padding-top: 0; border-top: 0; }
+      .snap-primary { border-bottom: 0; }
+      .inspect-control { width: 100%; justify-content: space-between; margin-top: 0.35rem; }
+      .inspect-control select { flex: 1; max-width: none; }
+      .chart-box { height: 245px; min-height: 245px; }
+      .chart-panel .chart-box.tall { height: 300px; min-height: 300px; }
+      .table-hint { display: none; }
+      .ref-list { grid-template-columns: minmax(0, 1fr); }
+      .transport { padding: 0 0.55rem 0.55rem; }
+      .transport-inner { border-radius: 13px; padding: 0.55rem 0.7rem; gap: 0.45rem; }
+      .transport-primary { flex: 1 1 100%; }
+      .transport-primary .btn { flex: 1; min-height: 34px; padding: 0.42rem 0.55rem; }
+      .transport-settings { flex: 1 1 100%; justify-content: space-between; gap: 0.7rem; }
+      .speed-field { flex: 1; min-width: 0; }
+      .speed-field input[type="range"] { width: 100%; }
+      .transport-hint { display: none; }
+    }
+    @media (max-width: 560px) {
+      .world-grid, .rule-grid { grid-template-columns: minmax(0, 1fr); }
+      .setup-actions { align-items: stretch; }
+      .setup-actions .btn.primary { flex: 1 1 100%; }
+      .setup-actions .btn.ghost { flex: 1 1 auto; }
+      .rule-details summary { gap: 0.4rem; }
+      .summary-values { flex: 1 1 100%; order: 3; }
+      .strategy-picker .st-check { flex: 1 1 calc(50% - 0.3rem); justify-content: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
   </style>
   <link rel="stylesheet" href="/shared/usearch.css">
@@ -181,71 +324,138 @@
 </nav>
 
 <div class="layout" id="layout">
-  <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">VTI allocation simulation</span></div>
-  <h1 class="note-title">VTI Allocation Simulation</h1>
-  <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">#finance</span><span class="chip">#simulation</span></div>
-  <blockquote class="intro">A seeded synthetic three-asset world — the US total-market ETF (<b>VTI</b>), a bond fund and <b>cash</b> — to test several allocation and rotation rules of the same money. Money is always split across VTI, bonds and cash; the strategies differ in how they rotate it, down to a random allocation drawn afresh at each rebalance. No real market data is used.</blockquote>
+  <header class="hero">
+    <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">VTI allocation simulation</span></div>
+    <div class="eyebrow">Interactive notebook · Finance</div>
+    <h1 class="note-title">VTI Allocation Simulation</h1>
+    <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">#finance</span><span class="chip">#simulation</span></div>
+    <blockquote class="intro">A seeded synthetic three-asset world — the US total-market ETF (<b>VTI</b>), a bond fund and <b>cash</b> — to test several allocation and rotation rules of the same money. Money is always split across VTI, bonds and cash; the strategies differ in how they rotate it, down to a random allocation drawn afresh at each rebalance. No real market data is used.</blockquote>
+    <div class="asset-strip" aria-label="Asset universe">
+      <span class="asset-pill asset-vti"><span class="dot"></span><b>VTI</b><span>US total-market ETF</span></span>
+      <span class="asset-pill asset-bnd"><span class="dot"></span><b>Bonds</b><span>fixed-income fund</span></span>
+      <span class="asset-pill asset-cash"><span class="dot"></span><b>Cash</b><span>cash yield</span></span>
+    </div>
+  </header>
 
-  <section class="panel">
-    <h2>Simulation</h2>
-    <div class="controls-grid">
+  <section class="panel setup-panel" aria-labelledby="setupTitle">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Configuration</div>
+        <h2 id="setupTitle">Run setup</h2>
+        <p class="section-sub">Choose the synthetic world and rebalance rule; changes apply when you run the simulation.</p>
+      </div>
+      <div class="dirty-note" id="dirtyNote" hidden>Settings changed — press Run simulation to apply.</div>
+    </div>
+    <div class="controls-grid world-grid">
       <div class="field"><label for="seed">Seed</label><input id="seed" type="number" min="1" max="9999" step="1" value="7"></div>
       <div class="field"><label for="years">Years</label><input id="years" type="number" min="3" max="30" step="1" value="15"></div>
       <div class="field"><label for="costBps">Cost (bps / turnover)</label><input id="costBps" type="number" min="0" max="50" step="1" value="5"></div>
       <div class="field"><label for="freq">Rebalance</label>
         <select id="freq"><option value="21" selected>Monthly · 21 days</option><option value="63">Quarterly · 63 days</option><option value="5">Weekly · 5 days</option></select>
       </div>
-      <div class="field"><label for="lookback">Lookback (months)</label><input id="lookback" type="number" min="1" max="24" step="1" value="12"></div>
-      <div class="field"><label for="trendWin">Trend window (days)</label><input id="trendWin" type="number" min="20" max="500" step="10" value="200"></div>
-      <div class="field"><label for="volTarget">Vol target (%)</label><input id="volTarget" type="number" min="2" max="30" step="1" value="10"></div>
-      <div class="field"><label for="band">Band (%)</label><input id="band" type="number" min="1" max="25" step="1" value="5"></div>
       <div class="field"><label for="cashYield">Cash yield (%)</label><input id="cashYield" type="number" min="0" max="10" step="0.25" value="3.5"></div>
-      <div class="field"><label for="selStrat">Inspect strategy</label><select id="selStrat"></select></div>
-      <div class="field"><label for="resolution">Resolution</label>
-        <select id="resolution"><option value="1">Daily · 1 day</option><option value="5">Weekly · 5 days</option><option value="21">Monthly · 21 days</option></select>
+    </div>
+    <details class="rule-details">
+      <summary>
+        <span class="summary-label">Rule parameters</span>
+        <span class="summary-values" id="ruleSummary">12m lookback · 200d trend · 10% vol target · 5% band</span>
+        <span class="summary-action">Edit</span>
+      </summary>
+      <div class="rule-body">
+        <div class="controls-grid rule-grid">
+          <div class="field"><label for="lookback">Lookback (months)</label><input id="lookback" type="number" min="1" max="24" step="1" value="12"></div>
+          <div class="field"><label for="trendWin">Trend window (days)</label><input id="trendWin" type="number" min="20" max="500" step="10" value="200"></div>
+          <div class="field"><label for="volTarget">Vol target (%)</label><input id="volTarget" type="number" min="2" max="30" step="1" value="10"></div>
+          <div class="field"><label for="band">Band (%)</label><input id="band" type="number" min="1" max="25" step="1" value="5"></div>
+        </div>
       </div>
-      <div class="field"><label for="speed">Speed — <span id="speedVal">30</span> steps / sec</label><input id="speed" type="range" min="1" max="120" step="1" value="30"></div>
-    </div>
-    <div class="strategy-picker-wrap">
-      <span class="strategy-picker-label">Strategies</span>
-      <div class="strategy-picker" id="strategyPicker" role="group" aria-label="Strategies shown in the comparison"></div>
-      <button type="button" class="mini-btn" id="allStrats">All</button>
-      <button type="button" class="mini-btn" id="noneStrats">None</button>
-    </div>
-    <div class="control-bar">
-      <button type="button" class="btn primary" id="btnPlay">▶ Start</button>
-      <button type="button" class="btn ghost" id="btnStep">Step ▸</button>
-      <button type="button" class="btn ghost" id="btnRestart">Restart</button>
-      <button type="button" class="btn ghost" id="btnNew">New run</button>
+    </details>
+    <div class="setup-actions">
+      <button type="button" class="btn primary" id="btnNew">▶ Run simulation</button>
+      <button type="button" class="btn ghost" id="btnDefaults">Reset defaults</button>
       <div class="run-meta" id="runMeta"></div>
-    </div>
-    <div class="timeline">
-      <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline through the simulation">
-      <div class="timeline-row"><span id="dayInfo">—</span><span id="dateInfo">—</span></div>
-      <div class="kbd-hint">Space play / pause · ← → step · Home / End jump · click a chart or a legend item to jump / inspect</div>
     </div>
   </section>
 
-  <div class="stats-grid">
-    <div class="stat"><div class="stat-label">VTI</div><div class="stat-value" id="statVti">—</div><div class="stat-sub" id="statVtiSub">—</div></div>
-    <div class="stat"><div class="stat-label">Bonds</div><div class="stat-value" id="statBnd">—</div><div class="stat-sub" id="statBndSub">—</div></div>
-    <div class="stat"><div class="stat-label">Cash</div><div class="stat-value" id="statCash">—</div><div class="stat-sub" id="statCashSub">—</div></div>
-    <div class="stat"><div class="stat-label" id="allocLabel">Allocation</div><div class="stat-value" id="statAlloc" style="font-size:1.25rem">—</div><div class="stat-sub" id="statAllocSub">—</div></div>
-    <div class="stat"><div class="stat-label">Leader at this day</div><div class="stat-value" id="statLeader" style="font-size:1.02rem">—</div><div class="stat-sub" id="statLeaderSub">—</div></div>
-  </div>
+  <section class="strategy-tray" aria-labelledby="strategiesTitle">
+    <div class="tray-head">
+      <div class="tray-title">
+        <div>
+          <div class="section-kicker">Visibility</div>
+          <h2 id="strategiesTitle">Strategies</h2>
+        </div>
+        <span class="count-pill" id="strategyCount">9 shown</span>
+      </div>
+      <div class="tray-actions">
+        <button type="button" class="mini-btn" id="allStrats">All</button>
+        <button type="button" class="mini-btn" id="noneStrats">None</button>
+      </div>
+    </div>
+    <div class="strategy-picker" id="strategyPicker" role="group" aria-label="Strategies shown in the comparison"></div>
+  </section>
 
-  <section class="panel">
-    <h2>Wealth of $100</h2>
-    <p class="chart-note">Growth of $100 in each strategy, net of turnover costs, drawn up to the current simulated day.</p>
+  <section class="panel snapshot" aria-labelledby="snapshotTitle">
+    <div class="snap-head">
+      <div>
+        <div class="section-kicker">Current state</div>
+        <h2 id="snapshotTitle">Day snapshot</h2>
+      </div>
+      <div class="inspect-control">
+        <label for="selStrat">Inspect strategy</label>
+        <select id="selStrat"></select>
+      </div>
+    </div>
+    <div class="snap-grid">
+      <div class="snap-primary">
+        <div class="snap-label">Inspected strategy</div>
+        <div class="snap-name-line"><i class="snap-swatch" id="snapSwatch"></i><span class="snap-name" id="snapName">—</span></div>
+        <div class="snap-value-row">
+          <span class="snap-wealth" id="snapWealth">—</span>
+          <span class="snap-return" id="snapReturn">—</span>
+          <span class="snap-vs" id="snapVs">—</span>
+        </div>
+        <div class="alloc-bar" id="allocBar" aria-label="Current allocation"><span class="ab-vti" id="abVti"></span><span class="ab-bnd" id="abBnd"></span><span class="ab-cash" id="abCash"></span></div>
+        <div class="alloc-tags" aria-label="Current allocation weights">
+          <span class="alloc-tag"><i class="tag-vti"></i><span id="snapAllocVti">VTI 0%</span></span>
+          <span class="alloc-tag"><i class="tag-bnd"></i><span id="snapAllocBnd">Bonds 0%</span></span>
+          <span class="alloc-tag"><i class="tag-cash"></i><span id="snapAllocCash">Cash 0%</span></span>
+        </div>
+      </div>
+      <div class="snap-metric">
+        <div class="snap-label">Leader at this day</div>
+        <div class="snap-leader"><i class="leader-swatch" id="snapLeaderSwatch"></i><span id="snapLeaderName">—</span><b id="snapLeaderWealth"></b></div>
+        <div class="snap-sub" id="snapLeaderSub">—</div>
+      </div>
+      <div class="snap-market">
+        <div class="snap-label">Market backdrop</div>
+        <div class="market-row"><span><i class="m-dot vti"></i>VTI</span><b id="snapVtiLevel">—</b><em id="snapVtiMeta">—</em></div>
+        <div class="market-row"><span><i class="m-dot bnd"></i>Bonds</span><b id="snapBndLevel">—</b><em id="snapBndMeta">—</em></div>
+        <div class="market-row"><span><i class="m-dot cash"></i>Cash</span><b id="snapCashLevel">—</b><em id="snapCashMeta">—</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel chart-panel">
+    <div class="panel-head">
+      <div>
+        <div class="section-kicker">Observation</div>
+        <h2>Wealth of $100</h2>
+      </div>
+    </div>
+    <p class="chart-note">Growth of $100 in each visible strategy, net of turnover costs, drawn up to the current simulated day. The bold curve is the inspected strategy.</p>
     <div class="chart-box tall"><canvas id="wealthCanvas" aria-label="Wealth curves by strategy"></canvas><div class="chart-tip" id="wealthTip" hidden></div></div>
     <div class="legend" id="wealthLegend"></div>
   </section>
 
   <div class="chart-grid">
     <section class="panel">
-      <h2>Allocation over time</h2>
+      <div class="panel-head">
+        <div>
+          <div class="section-kicker">Diagnostic</div>
+          <h2>Allocation over time</h2>
+        </div>
+      </div>
       <p class="chart-note">100% stacked mix of the inspected strategy: where the money sits in VTI, bonds and cash as the rule rotates it.</p>
-      <div class="alloc-bar" id="allocBar" aria-label="Current allocation"><span class="ab-vti" id="abVti"></span><span class="ab-bnd" id="abBnd"></span><span class="ab-cash" id="abCash"></span></div>
       <div class="chart-box"><canvas id="allocCanvas" aria-label="Allocation over time for the inspected strategy"></canvas><div class="chart-tip" id="allocTip" hidden></div></div>
       <div class="legend" id="allocLegend">
         <span class="legend-empty" id="allocLegendEmpty" hidden>No strategies checked.</span>
@@ -255,7 +465,12 @@
       </div>
     </section>
     <section class="panel">
-      <h2>Underwater drawdown</h2>
+      <div class="panel-head">
+        <div>
+          <div class="section-kicker">Diagnostic</div>
+          <h2>Underwater drawdown</h2>
+        </div>
+      </div>
       <p class="chart-note">Decline from the running peak for the inspected strategy and for VTI buy-and-hold (gold).</p>
       <div class="chart-box"><canvas id="ddCanvas" aria-label="Underwater drawdown"></canvas><div class="chart-tip" id="ddTip" hidden></div></div>
       <div class="legend" id="ddLegend">
@@ -266,20 +481,37 @@
     </section>
   </div>
 
-  <section class="panel">
-    <h2>Strategy comparison</h2>
+  <section class="panel analysis-panel">
+    <div class="panel-head">
+      <div>
+        <div class="section-kicker">Analysis</div>
+        <h2>Strategy comparison</h2>
+      </div>
+      <span class="table-hint">Click a row to inspect</span>
+    </div>
     <p class="chart-note">Live statistics for every checked rule up to the current simulated day, net of costs. Sharpe is measured over the cash rate; worst year is the worst <em>completed</em> calendar year; annualised ratios show “—” until a month of trading days has elapsed.</p>
     <div class="table-wrap metrics-wrap"><table class="data" id="metricsTable"></table></div>
   </section>
 
-  <section class="panel">
-    <h2>Annual returns</h2>
+  <section class="panel analysis-panel">
+    <div class="panel-head">
+      <div>
+        <div class="section-kicker">Analysis</div>
+        <h2>Annual returns</h2>
+      </div>
+      <span class="table-hint">Click a strategy heading to inspect</span>
+    </div>
     <p class="chart-note">Calendar-year returns up to the current simulated day, tinted cyan for gains and red for losses; the current year is year-to-date.</p>
     <div class="table-wrap years-wrap"><table class="data years" id="yearsTable"></table></div>
   </section>
 
   <section class="panel" id="references">
-    <h2>References</h2>
+    <div class="panel-head">
+      <div>
+        <div class="section-kicker">Sources</div>
+        <h2>References</h2>
+      </div>
+    </div>
     <ul class="ref-list">
       <li><a href="/view.html?p=notes/epistemica/simulation/stock-market-simulation.md">Stock Market Simulation</a> — the market-observer companion notebook: how the synthetic market factor and regimes work.</li>
       <li><a href="/view.html?p=notes/epistemica/simulation/simulation.md">Simulation</a> — the epistemic reading of simulation behind the seeded synthetic model.</li>
@@ -297,6 +529,32 @@
 </div>
 
 <footer class="site-footer"><div class="foot-inner"><div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; playground</div><a href="/explorer.html">&larr; CATALOG</a></div></footer>
+
+<div class="transport" id="transport" role="region" aria-label="Playback controls">
+  <div class="transport-inner">
+    <div class="transport-primary">
+      <button type="button" class="btn primary" id="btnPlay">▶ Start</button>
+      <button type="button" class="btn ghost" id="btnStepBack" aria-label="Step back">◂ Step</button>
+      <button type="button" class="btn ghost" id="btnStep">Step ▸</button>
+      <button type="button" class="btn ghost" id="btnRestart">↺ Restart</button>
+    </div>
+    <div class="transport-timeline">
+      <div class="transport-row"><span id="dayInfo">—</span><span id="dateInfo">—</span></div>
+      <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline through the simulation">
+    </div>
+    <div class="transport-settings">
+      <div class="inline-field">
+        <label for="resolution">Resolution</label>
+        <select id="resolution"><option value="1">Daily</option><option value="5">Weekly</option><option value="21">Monthly</option></select>
+      </div>
+      <div class="inline-field speed-field">
+        <label for="speed">Speed <span id="speedVal">30</span></label>
+        <input id="speed" type="range" min="1" max="120" step="1" value="30">
+      </div>
+    </div>
+    <div class="transport-hint">Space play / pause · ← → step · Home / End jump · click a chart, legend item or table row to inspect</div>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -540,7 +798,7 @@
   function drawGrid(ctx, X, Y, W, H, pad, yVals, yFmt, xTicks) {
     var cBorder = css('--border-subtle'), cMuted = css('--text-muted');
     ctx.lineWidth = 1; ctx.strokeStyle = cBorder;
-    ctx.font = '10px ' + css('--font-mono'); ctx.fillStyle = cMuted;
+    ctx.font = '10.5px ' + css('--font-mono'); ctx.fillStyle = cMuted;
     ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
     yVals.forEach(function (v) {
       var y = Y(v);
@@ -548,7 +806,14 @@
       ctx.fillText(yFmt(v), pad.l - 7, y);
     });
     ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-    xTicks.forEach(function (tk) { ctx.fillText(tk.label, X(tk.t), H - pad.b + 8); });
+    var lastX = -Infinity;
+    xTicks.forEach(function (tk) {
+      var tx = X(tk.t), tw = ctx.measureText(tk.label).width;
+      if (tx - tw / 2 - lastX >= 8) {
+        ctx.fillText(tk.label, tx, H - pad.b + 8);
+        lastX = tx + tw / 2;
+      }
+    });
     ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, W - pad.l - pad.r, H - pad.t - pad.b);
   }
   function stratColor(st) { return PALETTE[st.colorIdx % PALETTE.length]; }
@@ -560,6 +825,9 @@
   var hidden = {};
   var wealthLegRefs = [];
   var liveCache = { day: -1, data: null };
+  var DEFAULTS = { seed: 7, years: 15, costBps: 5, freq: 21, lookback: 12, trendWin: 200, volTarget: 10, band: 5, cashYield: 3.5 };
+  var CONFIG_IDS = ['seed', 'years', 'costBps', 'freq', 'lookback', 'trendWin', 'volTarget', 'band', 'cashYield'];
+  var lastRunSignature = '';
 
   function resDays() { return clamp(parseInt($('resolution').value, 10) || 1, 1, 21); }
   function speedSteps() { return clamp(parseFloat($('speed').value) || 30, 1, 120); }
@@ -670,12 +938,18 @@
     ctx.clearRect(0, 0, W, H);
     var yVals = []; for (var g = 0; g <= 4; g++) yVals.push(lo + (hi - lo) * g / 4);
     drawGrid(ctx, X, Y, W, H, pad, yVals, function (v) { return '$' + v.toFixed(v >= 1000 ? 0 : 1); }, yearlyTicks(sim.dates));
+    if (100 >= lo && 100 <= hi) {
+      ctx.save();
+      ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.38; ctx.lineWidth = 1; ctx.setLineDash([2, 4]);
+      ctx.beginPath(); ctx.moveTo(pad.l, Y(100)); ctx.lineTo(W - pad.r, Y(100)); ctx.stroke();
+      ctx.restore();
+    }
     var order = [];
     vis.forEach(function (si) { if (si !== sel) order.push(si); });
     if (sel >= 0) order.push(sel);
     order.forEach(function (si) {
       var st = sim.strategies[si], color = stratColor(st);
-      ctx.strokeStyle = color; ctx.lineWidth = si === sel ? 2.2 : 1.5; ctx.globalAlpha = si === sel ? 1 : 0.82; ctx.lineJoin = 'round';
+      ctx.strokeStyle = color; ctx.lineWidth = si === sel ? 2.4 : 1.35; ctx.globalAlpha = si === sel ? 1 : 0.62; ctx.lineJoin = 'round';
       ctx.beginPath();
       for (var t = 0; t <= shown; t++) {
         var px = X(t), py = Y(st.wealth[t]);
@@ -683,6 +957,16 @@
       }
       ctx.stroke(); ctx.globalAlpha = 1;
     });
+    if (shown === 0) {
+      var initialOrder = [];
+      vis.forEach(function (si) { if (si !== sel) initialOrder.push(si); });
+      if (sel >= 0) initialOrder.push(sel);
+      initialOrder.forEach(function (si) {
+        var st = sim.strategies[si];
+        ctx.fillStyle = stratColor(st);
+        ctx.beginPath(); ctx.arc(X(0), Y(st.wealth[0]), si === sel ? 3.4 : 2.2, 0, Math.PI * 2); ctx.fill();
+      });
+    }
     if (hover.chart === 'wealth' && hover.day >= 0 && hover.day <= shown) {
       var hx = X(hover.day);
       ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.55; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
@@ -733,6 +1017,13 @@
     band(function (t) { return w0[t]; }, function () { return 0; }, PALETTE[1], 0.82); // VTI
     band(function (t) { return w0[t] + w1[t]; }, function (t) { return w0[t]; }, PALETTE[0], 0.72); // Bonds
     band(function () { return 1; }, function (t) { return w0[t] + w1[t]; }, css('--text-muted'), 0.40); // Cash
+    if (shown === 0) {
+      var sv0 = clamp(st.alloc[0][0], 0, 1), sv1 = clamp(st.alloc[1][0], 0, 1);
+      var sx = pad.l;
+      ctx.fillStyle = PALETTE[1]; ctx.fillRect(sx, Y(sv0), 3, Y(0) - Y(sv0));
+      ctx.fillStyle = PALETTE[0]; ctx.fillRect(sx, Y(sv0 + sv1), 3, Y(sv0) - Y(sv0 + sv1));
+      ctx.fillStyle = css('--text-muted'); ctx.globalAlpha = 0.4; ctx.fillRect(sx, Y(1), 3, Y(sv0 + sv1) - Y(1)); ctx.globalAlpha = 1;
+    }
     if (hover.chart === 'alloc' && hover.day >= 0 && hover.day <= shown) {
       var hx = X(hover.day);
       ctx.strokeStyle = css('--text-primary'); ctx.globalAlpha = 0.55; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
@@ -766,6 +1057,14 @@
     function Y(v) { return pad.t + (0 - v) / (0 - lo) * ph; }
     ctx.clearRect(0, 0, W, H);
     drawGrid(ctx, X, Y, W, H, pad, [0, lo * 0.5, lo], function (v) { return (v * 100).toFixed(0) + '%'; }, yearlyTicks(sim.dates));
+    if (shown > 0) {
+      ctx.save();
+      ctx.fillStyle = stratColor(sel); ctx.globalAlpha = 0.10;
+      ctx.beginPath(); ctx.moveTo(X(0), Y(0));
+      for (var ft = 0; ft <= shown; ft++) ctx.lineTo(X(ft), Y(sel.dd[ft]));
+      ctx.lineTo(X(shown), Y(0)); ctx.closePath(); ctx.fill();
+      ctx.restore();
+    }
     function line(st, color, width, alpha) {
       ctx.strokeStyle = color; ctx.lineWidth = width; ctx.globalAlpha = alpha; ctx.lineJoin = 'round';
       ctx.beginPath();
@@ -777,6 +1076,14 @@
     }
     if (showBench) line(bench, stratColor(bench), 1.7, 0.85);
     line(sel, stratColor(sel), 2.1, 1);
+    if (shown === 0) {
+      if (showBench) {
+        ctx.fillStyle = stratColor(bench);
+        ctx.beginPath(); ctx.arc(X(0), Y(bench.dd[0]), 2.6, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.fillStyle = stratColor(sel);
+      ctx.beginPath(); ctx.arc(X(0), Y(sel.dd[0]), 3.2, 0, Math.PI * 2); ctx.fill();
+    }
     if (hover.chart === 'dd' && hover.day >= 0 && hover.day <= shown) {
       var hx = X(hover.day);
       ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.55; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
@@ -796,43 +1103,114 @@
   function updateStats() {
     var t = shown, D = sim.D;
     var dayV = sim.vtiRet[t], cumV = sim.vtiLevel[t] / 100 - 1;
-    $('statVti').textContent = sim.vtiLevel[t].toFixed(1);
-    $('statVtiSub').innerHTML = '<span class="' + (dayV >= 0 ? 'pos' : 'neg') + '">' + signedPct(dayV, 2) + '</span> today · <span class="' + (cumV >= 0 ? 'pos' : 'neg') + '">' + signedPct(cumV, 1) + '</span> since start';
     var dayB = sim.bndRet[t], cumB = sim.bndLevel[t] / 100 - 1;
-    $('statBnd').textContent = sim.bndLevel[t].toFixed(1);
-    $('statBndSub').innerHTML = '<span class="' + (dayB >= 0 ? 'pos' : 'neg') + '">' + signedPct(dayB, 2) + '</span> today · <span class="' + (cumB >= 0 ? 'pos' : 'neg') + '">' + signedPct(cumB, 1) + '</span> since start';
-    $('statCash').textContent = sim.cashLevel[t].toFixed(1);
-    $('statCashSub').textContent = signedPct(sim.cashLevel[t] / 100 - 1, 1) + ' since start · ' + sim.params.cashYield.toFixed(2) + '% / yr';
+    var cumC = sim.cashLevel[t] / 100 - 1;
+    $('snapVtiLevel').textContent = sim.vtiLevel[t].toFixed(1);
+    $('snapVtiMeta').innerHTML = '<span class="' + (dayV >= 0 ? 'pos' : 'neg') + '">' + signedPct(dayV, 2) + '</span> today · <span class="' + (cumV >= 0 ? 'pos' : 'neg') + '">' + signedPct(cumV, 1) + '</span> total';
+    $('snapBndLevel').textContent = sim.bndLevel[t].toFixed(1);
+    $('snapBndMeta').innerHTML = '<span class="' + (dayB >= 0 ? 'pos' : 'neg') + '">' + signedPct(dayB, 2) + '</span> today · <span class="' + (cumB >= 0 ? 'pos' : 'neg') + '">' + signedPct(cumB, 1) + '</span> total';
+    $('snapCashLevel').textContent = sim.cashLevel[t].toFixed(1);
+    $('snapCashMeta').innerHTML = '<span class="' + (cumC >= 0 ? 'pos' : 'neg') + '">' + signedPct(cumC, 1) + '</span> total · ' + sim.params.cashYield.toFixed(2) + '% / yr';
+
     var selIdx = selectedIndex();
     if (selIdx < 0) {
-      $('allocLabel').textContent = 'Allocation';
-      $('statAlloc').textContent = '—';
-      $('statAllocSub').textContent = 'no strategies checked';
+      $('snapSwatch').style.background = 'var(--border-strong)';
+      $('snapName').textContent = 'No strategy selected';
+      $('snapWealth').textContent = '—';
+      $('snapReturn').textContent = '—';
+      $('snapReturn').className = 'snap-return muted';
+      $('snapVs').textContent = 'no strategies checked';
+      $('snapVs').className = 'snap-vs muted';
+      $('snapAllocVti').textContent = 'VTI —';
+      $('snapAllocBnd').textContent = 'Bonds —';
+      $('snapAllocCash').textContent = 'Cash —';
       $('abVti').style.width = '0%'; $('abBnd').style.width = '0%'; $('abCash').style.width = '0%';
-      $('statLeader').textContent = '—';
-      $('statLeaderSub').textContent = 'no strategies checked';
+      $('snapLeaderSwatch').style.background = 'var(--border-strong)';
+      $('snapLeaderName').textContent = '—';
+      $('snapLeaderWealth').textContent = '';
+      $('snapLeaderSub').textContent = 'no strategies checked';
+      $('snapLeaderSub').title = '';
     } else {
-      var sel = sim.strategies[selIdx];
-      $('allocLabel').textContent = 'Allocation — ' + sel.name;
-      $('statAlloc').textContent = pct(sel.alloc[0][t], 0) + ' / ' + pct(sel.alloc[1][t], 0) + ' / ' + pct(sel.alloc[2][t], 0);
-      $('statAllocSub').textContent = 'VTI / bonds / cash';
-      var wv = clamp(sel.alloc[0][t], 0, 1), wb = clamp(sel.alloc[1][t], 0, 1), wc = Math.max(0, 1 - wv - wb);
+      var sel = sim.strategies[selIdx], bench = sim.strategies[0];
+      $('snapSwatch').style.background = stratColor(sel);
+      $('snapName').textContent = sel.name;
+      $('snapWealth').textContent = '$' + sel.wealth[t].toFixed(1);
+      var totalSel = sel.wealth[t] / 100 - 1;
+      $('snapReturn').textContent = signedPct(totalSel, 1);
+      $('snapReturn').className = 'snap-return ' + (totalSel >= 0 ? 'pos' : 'neg');
+      if (selIdx === 0) {
+        $('snapVs').textContent = 'VTI benchmark';
+        $('snapVs').className = 'snap-vs muted';
+      } else {
+        var excess = (sel.wealth[t] - bench.wealth[t]) / 100;
+        $('snapVs').textContent = signedPct(excess, 1) + ' vs VTI';
+        $('snapVs').className = 'snap-vs ' + (excess >= 0 ? 'pos' : 'neg');
+      }
+      var a0 = sel.alloc[0][t], a1 = sel.alloc[1][t], a2 = sel.alloc[2][t];
+      $('snapAllocVti').textContent = 'VTI ' + pct(a0, 0);
+      $('snapAllocBnd').textContent = 'Bonds ' + pct(a1, 0);
+      $('snapAllocCash').textContent = 'Cash ' + pct(a2, 0);
+      var wv = clamp(a0, 0, 1), wb = clamp(a1, 0, 1), wc = Math.max(0, 1 - wv - wb);
       $('abVti').style.width = (wv * 100).toFixed(2) + '%';
       $('abBnd').style.width = (wb * 100).toFixed(2) + '%';
       $('abCash').style.width = (wc * 100).toFixed(2) + '%';
+
       var vis = visibleIndices(), best = sim.strategies[vis[0]], bestV = -Infinity;
       vis.forEach(function (si) { if (sim.strategies[si].wealth[t] > bestV) { bestV = sim.strategies[si].wealth[t]; best = sim.strategies[si]; } });
-      var leaderTxt = best.name + ' · $' + best.wealth[t].toFixed(1);
-      $('statLeader').innerHTML = '<span style="color:' + stratColor(best) + '">' + best.name + '</span> · $' + best.wealth[t].toFixed(1);
-      $('statLeader').title = leaderTxt;
-      var leaderSub = 'VTI buy-and-hold is $' + sim.strategies[0].wealth[t].toFixed(1);
-      $('statLeaderSub').textContent = leaderSub;
-      $('statLeaderSub').title = leaderSub;
+      $('snapLeaderSwatch').style.background = stratColor(best);
+      $('snapLeaderName').textContent = best.name;
+      $('snapLeaderWealth').textContent = '$' + best.wealth[t].toFixed(1);
+      var leaderSub = 'VTI buy-and-hold is $' + bench.wealth[t].toFixed(1);
+      $('snapLeaderSub').textContent = leaderSub;
+      $('snapLeaderSub').title = leaderSub;
     }
-    $('dayInfo').textContent = 'Trading day ' + (t + 1) + ' / ' + D;
+    $('dayInfo').textContent = 'Day ' + (t + 1) + ' / ' + D;
     $('dateInfo').textContent = sim.dates[t].toISOString().slice(0, 10);
     var scrub = $('scrub');
     if (parseInt(scrub.value, 10) !== t) scrub.value = t;
+    $('btnStepBack').disabled = t <= 0;
+    $('btnStep').disabled = t >= D - 1;
+  }
+
+  function updateRuleSummary() {
+    var el = $('ruleSummary'); if (!el) return;
+    el.textContent = $('lookback').value + 'm lookback · ' + $('trendWin').value + 'd trend · ' + $('volTarget').value + '% vol target · ' + $('band').value + '% band';
+  }
+  function configSignature() {
+    return CONFIG_IDS.map(function (id) {
+      var el = $(id); return el ? String(el.value) : '';
+    }).join('|');
+  }
+  function markDirty() {
+    updateRuleSummary();
+    var dirty = lastRunSignature !== '' && configSignature() !== lastRunSignature;
+    var note = $('dirtyNote');
+    if (note) note.hidden = !dirty;
+    var btn = $('btnNew');
+    if (btn) btn.classList.toggle('is-dirty', dirty);
+  }
+  function clearDirty() {
+    var note = $('dirtyNote');
+    if (note) note.hidden = true;
+    var btn = $('btnNew');
+    if (btn) btn.classList.remove('is-dirty');
+  }
+  function resetDefaults() {
+    CONFIG_IDS.forEach(function (id) {
+      var el = $(id); if (!el) return;
+      el.value = String(DEFAULTS[id]);
+    });
+    updateRuleSummary();
+    markDirty();
+  }
+  function updateStrategyCount() {
+    var el = $('strategyCount'); if (!el) return;
+    el.textContent = visibleIndices().length + ' shown';
+  }
+  function updateDockSpace() {
+    var dock = $('transport'); if (!dock) return;
+    var h = dock.getBoundingClientRect().height;
+    document.documentElement.style.setProperty('--dock-space', Math.ceil(h + 24) + 'px');
   }
 
   function buildMetricsTable() {
@@ -1155,6 +1533,7 @@
   function afterVisibilityChange() {
     var y = window.pageYOffset;
     refreshPicker();
+    updateStrategyCount();
     syncSelection();
     updateTableState();
     render();
@@ -1176,6 +1555,9 @@
 
   function newRun() {
     pausePlayback();
+    updateRuleSummary();
+    lastRunSignature = configSignature();
+    clearDirty();
     var y = window.pageYOffset;
     hover.chart = null; hover.day = -1;
     sim = runSimulation(readParams());
@@ -1196,8 +1578,15 @@
 
   $('btnPlay').addEventListener('click', function () { if (playing) pausePlayback(); else startPlayback(); });
   $('btnStep').addEventListener('click', function () { stepBy(resDays()); });
+  $('btnStepBack').addEventListener('click', function () { stepBy(-resDays()); });
   $('btnRestart').addEventListener('click', function () { if (!sim) return; pausePlayback(); shown = 0; render(); startPlayback(); });
   $('btnNew').addEventListener('click', newRun);
+  CONFIG_IDS.forEach(function (id) {
+    var el = $(id); if (!el) return;
+    el.addEventListener('input', markDirty);
+    el.addEventListener('change', markDirty);
+  });
+  $('btnDefaults').addEventListener('click', resetDefaults);
   $('selStrat').addEventListener('change', function () {
     if (!sim) return;
     updateTableState();
@@ -1226,6 +1615,7 @@
 
   var resizeTimer = null;
   window.addEventListener('resize', function () {
+    updateDockSpace();
     if (resizeTimer) clearTimeout(resizeTimer);
     resizeTimer = setTimeout(function () { if (sim) render(); }, 150);
   });
@@ -1250,6 +1640,10 @@
   buildInspectOptions();
   buildWealthLegend();
   newRun();
+  updateStrategyCount();
+  updateDockSpace();
+  window.addEventListener('load', updateDockSpace);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateDockSpace);
 })();
 </script>
 <script src="/shared/usearch.js" data-root="../../../../"></script>
