@@ -161493,7 +161493,9 @@
    {
     "date": "2026-12-23",
     "kind": "edit",
-    "summary": "Add the Firm Space roster of finance firms and investment vehicles with returns, risk notes and public references."
+    "summary": "Add the Firm Space roster of finance firms and investment vehicles with returns, risk notes and public references.",
+    "commit": "294d95b5355fd4cfaa9d8721b5b6ca9d579af4a4",
+    "before": "4db178c4e6c2deb3c2548b584f8f38bd948dbf89"
    }
   ]
  },
