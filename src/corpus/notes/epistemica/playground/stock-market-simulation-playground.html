@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Market Simulation</title>
+  <link rel="icon" href="/img/favicon.ico">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
+      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
+      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
+      --danger: #f87171;
+      --tile-up-rgb: 91,240,231; --tile-down-rgb: 244,113,113;
+      --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
+      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
+      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
+      --danger: #b3261e;
+      --tile-up-rgb: 14,124,114; --tile-down-rgb: 179,38,30;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; }
+    .nav-mark { height: 26px; width: auto; }
+    .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
+    blockquote.intro { margin: 0 0 1.8rem; padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); max-width: 86ch; }
+    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .panel h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.55rem; line-height: 1.2; margin-bottom: 0.45rem; }
+    .chart-note { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.7rem; max-width: 92ch; }
+    .chart-note b { color: var(--text-primary); font-weight: 500; }
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.8rem 1rem; align-items: end; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); }
+    .field input, .field select { width: 100%; padding: 0.5rem 0.6rem; background: var(--bg-void); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 8px; font-family: var(--font-mono); font-size: 12px; }
+    .field input:focus, .field select:focus { border-color: var(--accent-cyan); outline: none; }
+    .field input[type="range"] { accent-color: var(--accent-cyan); padding: 0; border: 0; height: 32px; cursor: pointer; background: transparent; }
+    .control-bar { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+    .btn { padding: 0.55rem 0.95rem; border-radius: 8px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent; }
+    .btn.primary { background: var(--accent-gold); color: #0B0D14; border-color: var(--accent-gold); }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.ghost { background: transparent; color: var(--text-secondary); border-color: var(--border-subtle); }
+    .btn.ghost:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .run-meta { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.06em; color: var(--text-muted); margin-left: auto; }
+    .timeline { margin-top: 0.9rem; }
+    .timeline input[type="range"] { width: 100%; accent-color: var(--accent-gold); cursor: pointer; height: 22px; }
+    .timeline-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); margin-top: 0.15rem; }
+    .timeline-row #dateInfo { color: var(--accent-gold); }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; }
+    .stat { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 0.8rem 0.9rem; }
+    .stat-label { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.35rem; }
+    .stat-value { font-family: var(--font-display); font-size: 1.8rem; line-height: 1.1; color: var(--text-primary); }
+    .stat-sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.35rem; line-height: 1.55; }
+    .chart-box { position: relative; width: 100%; height: 330px; }
+    .chart-box.tall { height: 360px; }
+    .chart-box canvas { width: 100%; height: 100%; display: block; }
+    .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .chart-grid .panel { margin-bottom: 0; }
+    .sector-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.6rem; }
+    .sector-tile { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.65rem 0.75rem; background: var(--bg-surface); }
+    .st-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+    .st-ticker { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.12em; color: var(--accent-gold); }
+    .st-rank { font-family: var(--font-mono); font-size: 9px; color: var(--text-muted); }
+    .st-name { font-size: 12px; font-weight: 500; color: var(--text-primary); margin: 0.15rem 0 0.4rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .st-ret { font-family: var(--font-mono); font-size: 14px; }
+    .st-meta { font-family: var(--font-mono); font-size: 9px; color: var(--text-muted); margin-top: 0.3rem; display: flex; justify-content: space-between; gap: 0.5rem; }
+    .sub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 0.5rem; }
+    .sub-tile { border: 1px solid var(--border-subtle); border-radius: 9px; padding: 0.55rem 0.65rem; background: var(--bg-surface); }
+    .sub-top { display: flex; justify-content: space-between; gap: 0.5rem; align-items: baseline; }
+    .sub-name { font-size: 11.5px; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sub-tag { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.08em; color: var(--accent-gold); flex-shrink: 0; }
+    .sub-meta { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.3rem; display: flex; justify-content: space-between; gap: 0.5rem; }
+    .neg { color: var(--danger); }
+    .pos { color: var(--accent-cyan); }
+    .ref-list { list-style: none; margin: 0.2rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+    .ref-list li { position: relative; padding-left: 0.9rem; font-size: 0.82rem; line-height: 1.55; color: var(--text-secondary); }
+    .ref-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent-gold); }
+    .ref-list a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .ref-list a:hover { border-bottom-color: var(--accent-cyan); }
+    .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
+    .site-footer .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer a:hover { color: var(--accent-cyan); }
+    @media (max-width: 900px) {
+      .chart-grid { grid-template-columns: 1fr; }
+      .chart-box { height: 290px; }
+      .chart-box.tall { height: 320px; }
+      .run-meta { margin-left: 0; flex-basis: 100%; }
+    }
+    @media (max-width: 600px) {
+      .layout { padding-left: 1rem; padding-right: 1rem; }
+      .nav-inner { padding-left: 1rem; padding-right: 1rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+</head>
+<body>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="layout" id="layout">
+  <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <span class="here">stock market simulation</span></div>
+  <h1 class="note-title">Stock Market Simulation</h1>
+  <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">#finance</span><span class="chip">#simulation</span></div>
+  <blockquote class="intro">A synthetic US equity market, generated in the browser from a seed: eleven GICS sectors, their sub-sectors and representative stocks, with a total-market index, a VIX proxy and market breadth. Play it day by day and watch the whole market, the sectors and the sub-sectors rotate. No real market data and no investment strategies.</blockquote>
+
+  <section class="panel">
+    <h2>Simulation</h2>
+    <div class="controls-grid">
+      <div class="field"><label for="seed">Seed</label><input id="seed" type="number" min="1" max="9999" step="1" value="7"></div>
+      <div class="field"><label for="years">Years</label><input id="years" type="number" min="1" max="10" step="1" value="5"></div>
+      <div class="field"><label for="stocks">Stocks</label><input id="stocks" type="number" min="40" max="400" step="10" value="150"></div>
+      <div class="field"><label for="resolution">Resolution</label>
+        <select id="resolution">
+          <option value="1">Daily · 1 day</option>
+          <option value="5">Weekly · 5 days</option>
+          <option value="21">Monthly · 21 days</option>
+        </select>
+      </div>
+      <div class="field"><label for="speed">Speed — <span id="speedVal">8</span> steps / sec</label><input id="speed" type="range" min="1" max="60" step="1" value="8"></div>
+    </div>
+    <div class="control-bar">
+      <button type="button" class="btn primary" id="btnPlay">▶ Start</button>
+      <button type="button" class="btn ghost" id="btnStep">Step ▸</button>
+      <button type="button" class="btn ghost" id="btnRestart">Restart</button>
+      <button type="button" class="btn ghost" id="btnNew">New run</button>
+      <div class="run-meta" id="runMeta"></div>
+    </div>
+    <div class="timeline">
+      <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline through the simulated market">
+      <div class="timeline-row"><span id="dayInfo">—</span><span id="dateInfo">—</span></div>
+    </div>
+  </section>
+
+  <div class="stats-grid">
+    <div class="stat"><div class="stat-label">Index</div><div class="stat-value" id="statIndex">—</div><div class="stat-sub" id="statIndexSub">—</div></div>
+    <div class="stat"><div class="stat-label">VIX proxy</div><div class="stat-value" id="statVix">—</div><div class="stat-sub">20-day realised volatility</div></div>
+    <div class="stat"><div class="stat-label">Breadth</div><div class="stat-value" id="statBreadth">—</div><div class="stat-sub">stocks above their 50-day average</div></div>
+    <div class="stat"><div class="stat-label">Advancers / Decliners</div><div class="stat-value" id="statAdv">—</div><div class="stat-sub">stocks up / down today</div></div>
+    <div class="stat"><div class="stat-label">Leader / Laggard</div><div class="stat-value" id="statLeader" style="font-size:1.15rem">—</div><div class="stat-sub" id="statLaggard">—</div></div>
+  </div>
+
+  <section class="panel">
+    <h2>Whole market</h2>
+    <p class="chart-note">The cap-weighted total-market index at 100 on the start date, drawn up to the current simulated day.</p>
+    <div class="chart-box tall"><canvas id="mktCanvas" aria-label="Whole-market index over time"></canvas></div>
+  </section>
+
+  <div class="chart-grid">
+    <section class="panel">
+      <h2>Volatility index</h2>
+      <p class="chart-note">VIX proxy built from the index’s 20-day realised volatility, drawn as the simulation advances.</p>
+      <div class="chart-box"><canvas id="vixCanvas" aria-label="Volatility index proxy over time"></canvas></div>
+    </section>
+    <section class="panel">
+      <h2>Market breadth</h2>
+      <p class="chart-note">Share of simulated stocks trading above their 50-day average price; the dashed line marks half the market.</p>
+      <div class="chart-box"><canvas id="breadthCanvas" aria-label="Market breadth over time"></canvas></div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>Sectors</h2>
+    <p class="chart-note">The eleven GICS sector bundles, ranked by today’s return: today’s move, return since the start of the simulation, and cap weight in the market. Background tint shows today’s direction and size.</p>
+    <div class="sector-grid" id="sectorGrid"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Sector rotation</h2>
+    <p class="chart-note">Each sector ETF ranked by its trailing 21-trading-day return (rank 1 at the top). Lines cross as leadership rotates through the market, revealed up to the current day.</p>
+    <div class="chart-box tall"><canvas id="bumpCanvas" aria-label="Sector rotation rank chart"></canvas></div>
+  </section>
+
+  <section class="panel">
+    <h2>Sub-sectors</h2>
+    <p class="chart-note">All sub-industries in the simulated market, ranked by today’s return: today’s move and return since the start, tagged with their sector ETF.</p>
+    <div class="sub-grid" id="subGrid"></div>
+  </section>
+
+  <section class="panel" id="references">
+    <h2>References</h2>
+    <ul class="ref-list">
+      <li><a href="/view.html?p=notes/epistemica/simulation/stock-market-simulation.md">Stock Market Simulation</a> — the corpus entry for this page: aspects, generation strategies, techniques, limits and sources.</li>
+      <li><a href="/view.html?p=notes/epistemica/simulation/simulation.md">Simulation</a> — the epistemic reading of simulation the page is applied against.</li>
+      <li><a href="/view.html?p=notes/technica/finance/visual-projection/readme.md">Financial Data Visualization Catalog</a> — the graph forms used here (line, area, rank-change, distribution) mapped to data shapes.</li>
+      <li><a href="index.html">Playground</a> — the notebook index this page belongs to.</li>
+      <li>S&amp;P Dow Jones Indices &amp; MSCI. <a href="https://www.msci.com/our-solutions/indexes/gics"><em>Global Industry Classification Standard (GICS)</em></a> — the sector → industry group → industry → sub-industry taxonomy approximated here.</li>
+      <li>Cboe Global Indices. <a href="https://cdn.cboe.com/api/global/us_indices/governance/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf"><em>VIX Index Methodology White Paper</em></a> — the volatility-index construction this realised-volatility proxy stands in for.</li>
+      <li>Hamilton, J. D. (1989). <a href="https://doi.org/10.2307/1912559">A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle</a>. <em>Econometrica</em>, 57(2), 357–384 — the two-state Markov regime-switching market factor.</li>
+      <li>Fama, E. F., &amp; French, K. R. (1993). <a href="https://doi.org/10.1016/0304-405X(93)90023-5">Common risk factors in the returns on stocks and bonds</a>. <em>Journal of Financial Economics</em>, 33(1), 3–56 — the market/sector/stock factor decomposition.</li>
+      <li>Bollerslev, T. (1986). <a href="https://doi.org/10.1016/0304-4076(86)90063-1">Generalized autoregressive conditional heteroskedasticity</a>. <em>Journal of Econometrics</em>, 31(3), 307–327 — volatility clustering, the reason the market factor switches regimes.</li>
+    </ul>
+  </section>
+</div>
+
+<footer class="site-footer"><div class="foot-inner"><div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; playground</div><a href="/explorer.html">&larr; CATALOG</a></div></footer>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var DARK_COLORS = ['#5BF0E7', '#C5A467', '#B48EF0', '#F78C6C', '#A3E635', '#F472B6', '#60A5FA', '#FACC15', '#FB7185', '#38BDF8', '#C084FC', '#2DD4BF'];
+  var LIGHT_COLORS = ['#0E7C72', '#9A7B3F', '#6D4AA8', '#C2410C', '#4D7C0F', '#BE185D', '#1D4ED8', '#A16207', '#BE123C', '#0369A1', '#7E22CE', '#0F766E'];
+  var PALETTE = DARK_COLORS.slice();
+  var TILE_UP_RGB = '91,240,231', TILE_DOWN_RGB = '244,113,113';
+  function applyPalette() {
+    PALETTE = (document.documentElement.dataset.theme === 'light' ? LIGHT_COLORS : DARK_COLORS).slice();
+    TILE_UP_RGB = css('--tile-up-rgb').trim() || TILE_UP_RGB;
+    TILE_DOWN_RGB = css('--tile-down-rgb').trim() || TILE_DOWN_RGB;
+  }
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function normal(r) { var u = Math.max(1e-12, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+  var GICS = [
+    { id: 'tech', name: 'Information Technology', short: 'Tech', ticker: 'XLK', w: 0.320, beta: 1.20, vol: 0.105, drift: 0.012, amp: 0.13, period: 2.4, industries: [['Software & Services', 0.42], ['Technology Hardware', 0.22], ['Semiconductors', 0.36]] },
+    { id: 'fin', name: 'Financials', short: 'Financials', ticker: 'XLF', w: 0.130, beta: 1.15, vol: 0.120, drift: 0.004, amp: 0.11, period: 3.1, industries: [['Banks', 0.35], ['Financial Services', 0.35], ['Insurance', 0.30]] },
+    { id: 'disc', name: 'Consumer Discretionary', short: 'Disc.', ticker: 'XLY', w: 0.105, beta: 1.20, vol: 0.120, drift: 0.005, amp: 0.12, period: 2.8, industries: [['Retailing', 0.40], ['Autos & Components', 0.20], ['Consumer Services', 0.40]] },
+    { id: 'health', name: 'Health Care', short: 'Health', ticker: 'XLV', w: 0.100, beta: 0.75, vol: 0.100, drift: 0.003, amp: 0.09, period: 3.6, industries: [['Pharma & Biotech', 0.45], ['Health Care Equipment', 0.35], ['Health Care Providers', 0.20]] },
+    { id: 'comm', name: 'Communication Services', short: 'Comm.', ticker: 'XLC', w: 0.095, beta: 1.10, vol: 0.120, drift: 0.006, amp: 0.13, period: 2.6, industries: [['Interactive Media', 0.50], ['Entertainment', 0.25], ['Telecom', 0.25]] },
+    { id: 'ind', name: 'Industrials', short: 'Indust.', ticker: 'XLI', w: 0.080, beta: 1.05, vol: 0.110, drift: 0.003, amp: 0.10, period: 3.3, industries: [['Capital Goods', 0.45], ['Transportation', 0.25], ['Commercial Services', 0.30]] },
+    { id: 'staples', name: 'Consumer Staples', short: 'Staples', ticker: 'XLP', w: 0.060, beta: 0.55, vol: 0.080, drift: 0.002, amp: 0.07, period: 3.8, industries: [['Food & Beverage', 0.50], ['Household Products', 0.30], ['Staples Retailing', 0.20]] },
+    { id: 'energy', name: 'Energy', short: 'Energy', ticker: 'XLE', w: 0.040, beta: 1.10, vol: 0.170, drift: -0.004, amp: 0.16, period: 2.9, industries: [['Oil & Gas', 0.65], ['Energy Equipment', 0.20], ['Refining', 0.15]] },
+    { id: 'util', name: 'Utilities', short: 'Util.', ticker: 'XLU', w: 0.030, beta: 0.55, vol: 0.090, drift: 0.002, amp: 0.07, period: 3.7, industries: [['Electric Utilities', 0.70], ['Gas Utilities', 0.15], ['Water Utilities', 0.15]] },
+    { id: 'reit', name: 'Real Estate', short: 'REITs', ticker: 'XLRE', w: 0.025, beta: 0.95, vol: 0.130, drift: 0.001, amp: 0.10, period: 3.0, industries: [['Equity REITs', 0.60], ['Specialized REITs', 0.40]] },
+    { id: 'mat', name: 'Materials', short: 'Mater.', ticker: 'XLB', w: 0.020, beta: 1.00, vol: 0.130, drift: 0.000, amp: 0.12, period: 3.4, industries: [['Chemicals', 0.45], ['Metals & Mining', 0.30], ['Construction Materials', 0.25]] }
+  ];
+
+  function buildMarket(seed, stockCount) {
+    var rng = mulberry32(seed);
+    var sectors = GICS.map(function (s) {
+      return {
+        id: s.id, name: s.name, short: s.short, ticker: s.ticker, w: s.w, beta: s.beta,
+        vol: s.vol, drift: s.drift, amp: s.amp, period: s.period, phase: rng() * Math.PI * 2,
+        industries: s.industries.map(function (ind) { return { name: ind[0], w: ind[1] }; })
+      };
+    });
+    var sumW = sectors.reduce(function (a, s) { return a + s.w; }, 0);
+    sectors.forEach(function (s) { s.w /= sumW; });
+
+    var industries = [];
+    sectors.forEach(function (s, si) {
+      var indSum = s.industries.reduce(function (a, x) { return a + x.w; }, 0);
+      s.industries.forEach(function (ind) {
+        ind.w /= indSum;
+        industries.push({
+          name: ind.name, sector: si, sectorTicker: s.ticker, sectorW: s.w, relW: ind.w, w: s.w * ind.w,
+          vol: 0.06 + 0.05 * rng(), stockCount: 0
+        });
+      });
+    });
+
+    var nInd = industries.length;
+    var raw = industries.map(function (ind) { return stockCount * ind.w; });
+    var alloc = raw.map(function () { return 1; });
+    var used = nInd;
+    while (used < stockCount) {
+      var best = 0, bestVal = -Infinity;
+      for (var i = 0; i < nInd; i++) {
+        var val = raw[i] - alloc[i];
+        if (val > bestVal) { bestVal = val; best = i; }
+      }
+      alloc[best]++; used++;
+    }
+    while (used > stockCount) {
+      var maxI = 0;
+      for (var k = 1; k < nInd; k++) if (alloc[k] > alloc[maxI]) maxI = k;
+      if (alloc[maxI] > 1) { alloc[maxI]--; used--; } else break;
+    }
+
+    var stocks = [];
+    industries.forEach(function (ind, ji) {
+      var n = alloc[ji], weights = [], ws = 0, k;
+      for (k = 0; k < n; k++) { var w = Math.exp(2.0 * normal(rng)); weights.push(w); ws += w; }
+      var s = sectors[ind.sector];
+      for (k = 0; k < n; k++) {
+        var within = weights[k] / ws;
+        stocks.push({
+          sector: ind.sector, industry: ji,
+          beta: clamp(s.beta + 0.18 * normal(rng), 0.35, 1.9),
+          secBeta: clamp(0.95 + 0.15 * normal(rng), 0.55, 1.45),
+          indGamma: clamp(0.85 + 0.15 * normal(rng), 0.45, 1.4),
+          idio: clamp(0.22 + 0.10 * Math.abs(normal(rng)), 0.12, 0.55),
+          mktW: industries[ji].w * within
+        });
+      }
+      ind.stockCount = n;
+    });
+    sectors.forEach(function (s, si) {
+      var c = 0;
+      industries.forEach(function (ind) { if (ind.sector === si) c += ind.stockCount; });
+      s.stockCount = c;
+    });
+
+    return { sectors: sectors, industries: industries, stocks: stocks };
+  }
+
+  function tradingCalendar(years) {
+    var dates = [], d = new Date(Date.UTC(2021, 0, 4)), end = new Date(Date.UTC(2021 + years, 0, 1));
+    while (d < end) {
+      var wd = d.getUTCDay();
+      if (wd !== 0 && wd !== 6) dates.push(new Date(d.getTime()));
+      d.setUTCDate(d.getUTCDate() + 1);
+    }
+    return dates;
+  }
+
+  function runSimulation(p) {
+    var market = buildMarket(p.seed, p.stocks);
+    var sectors = market.sectors, industries = market.industries, stocks = market.stocks;
+    var dates = tradingCalendar(p.years);
+    var D = dates.length, nSec = sectors.length, nInd = industries.length, nStock = stocks.length;
+    var budget = 1 / 252, SQ = 1 / Math.sqrt(252);
+    var rng = mulberry32(p.seed ^ 0x9E3779B9);
+    var mktRet = new Float64Array(D), mktLevel = new Float64Array(D), vix = new Float64Array(D);
+    var adv = new Int32Array(D), dec = new Int32Array(D);
+    var secRet = [], secLevel = [], indRet = [], indLevel = [];
+    var i, s, t;
+    for (s = 0; s < nSec; s++) { secRet.push(new Float64Array(D)); secLevel.push(new Float64Array(D)); }
+    for (i = 0; i < nInd; i++) { indRet.push(new Float64Array(D)); indLevel.push(new Float64Array(D)); }
+    var stockLevels = [];
+    for (i = 0; i < nStock; i++) stockLevels.push(new Float64Array(D));
+
+    var secFac = new Float64Array(nSec), indFac = new Float64Array(nInd), secSum = new Float64Array(nSec), indSum = new Float64Array(nInd);
+    var stress = 0, rvHist = new Float64Array(20), rvPos = 0, rvSumSq = 0, rvCount = 0;
+
+    for (t = 0; t < D; t++) {
+      if (stress) { if (rng() < 0.06) stress = 0; }
+      else if (rng() < 0.006) stress = 1;
+      var mkt = (stress ? -0.22 : 0.09) * budget + (stress ? 0.28 : 0.12) * SQ * normal(rng);
+      if (rng() < (stress ? 0.012 : 0.0025)) mkt -= 0.004 + 0.012 * Math.abs(normal(rng));
+
+      for (s = 0; s < nSec; s++) {
+        var sec = sectors[s];
+        var cyc = Math.cos(2 * Math.PI * t / (sec.period * 252) + sec.phase);
+        secFac[s] = (sec.drift + sec.amp * cyc) * budget + sec.vol * SQ * normal(rng);
+      }
+      for (i = 0; i < nInd; i++) indFac[i] = industries[i].vol * SQ * normal(rng);
+
+      secSum.fill(0); indSum.fill(0);
+      var mktSum = 0, up = 0, down = 0;
+      for (i = 0; i < nStock; i++) {
+        var st = stocks[i];
+        var r = st.beta * mkt + st.secBeta * secFac[st.sector] + st.indGamma * indFac[st.industry] + st.idio * SQ * normal(rng);
+        if (rng() < 0.0006) r -= 0.02 + 0.05 * Math.abs(normal(rng));
+        if (r > 0) up++; else if (r < 0) down++;
+        mktSum += st.mktW * r;
+        secSum[st.sector] += st.mktW * r;
+        indSum[st.industry] += st.mktW * r;
+        stockLevels[i][t] = (t === 0 ? 100 : stockLevels[i][t - 1]) * (1 + r);
+      }
+      mktRet[t] = mktSum; adv[t] = up; dec[t] = down;
+      mktLevel[t] = (t === 0 ? 100 : mktLevel[t - 1]) * (1 + mktSum);
+      for (s = 0; s < nSec; s++) {
+        secRet[s][t] = secSum[s] / sectors[s].w;
+        secLevel[s][t] = (t === 0 ? 100 : secLevel[s][t - 1]) * (1 + secRet[s][t]);
+      }
+      for (i = 0; i < nInd; i++) {
+        indRet[i][t] = indSum[i] / industries[i].w;
+        indLevel[i][t] = (t === 0 ? 100 : indLevel[i][t - 1]) * (1 + indRet[i][t]);
+      }
+
+      var oldSq = rvHist[rvPos];
+      rvSumSq -= oldSq;
+      rvHist[rvPos] = mktSum * mktSum;
+      rvSumSq += rvHist[rvPos];
+      rvPos = (rvPos + 1) % 20;
+      if (rvCount < 20) rvCount++;
+      var rv = Math.sqrt((rvSumSq / rvCount) * 252);
+      vix[t] = Math.max(9, 100 * (1.05 * rv + 0.02) + (stress ? 4.5 : 0) + 0.8 * normal(rng));
+    }
+
+    // Market breadth: share of stocks above their 50-day average price
+    var above = new Int32Array(D);
+    for (i = 0; i < nStock; i++) {
+      var arr = stockLevels[i], pref = new Float64Array(D + 1);
+      for (t = 0; t < D; t++) pref[t + 1] = pref[t] + arr[t];
+      for (t = 0; t < D; t++) {
+        var from = Math.max(0, t - 49), avg = (pref[t + 1] - pref[from]) / (t + 1 - from);
+        if (arr[t] > avg) above[t]++;
+      }
+    }
+    var breadth = new Float32Array(D);
+    for (t = 0; t < D; t++) breadth[t] = above[t] / nStock;
+
+    // Sector rotation ranks: trailing 21-trading-day return each day
+    var ranks = new Array(D);
+    for (t = 0; t < D; t++) {
+      var from2 = Math.max(0, t - 21), order = [];
+      for (s = 0; s < nSec; s++) order.push({ s: s, ret: t > 0 ? secLevel[s][t] / secLevel[s][from2] - 1 : 0 });
+      order.sort(function (a, b) { return b.ret - a.ret; });
+      var rk = new Int8Array(nSec);
+      order.forEach(function (o, idx) { rk[o.s] = idx + 1; });
+      ranks[t] = rk;
+    }
+
+    return {
+      params: p, dates: dates, D: D, nSec: nSec, nInd: nInd, nStock: nStock,
+      sectors: sectors, industries: industries,
+      mktRet: mktRet, mktLevel: mktLevel, vix: vix, breadth: breadth, adv: adv, dec: dec,
+      secRet: secRet, secLevel: secLevel, indRet: indRet, indLevel: indLevel, ranks: ranks
+    };
+  }
+
+  /* ── formatting & canvas helpers ──────────────────────── */
+  function pct(v, d) { if (!Number.isFinite(v)) return '—'; d = d === undefined ? 1 : d; return (v * 100).toFixed(d) + '%'; }
+  function signedPct(v, d) { var s = pct(v, d); return v > 0 ? '+' + s : s; }
+  function fitCanvas(cv) {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), rect = cv.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    cv.width = Math.round(rect.width * dpr); cv.height = Math.round(rect.height * dpr);
+    var ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { ctx: ctx, w: rect.width, h: rect.height };
+  }
+  function yearlyTicks(dates) {
+    var out = [];
+    for (var t = 0; t < dates.length; t++) {
+      var dt = dates[t];
+      if (dt.getUTCMonth() === 0 && (t === 0 || dates[t - 1].getUTCFullYear() !== dt.getUTCFullYear())) out.push({ t: t, label: String(dt.getUTCFullYear()) });
+    }
+    return out;
+  }
+  function drawGrid(ctx, X, Y, W, H, pad, yVals, yFmt, xTicks) {
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted');
+    ctx.lineWidth = 1; ctx.strokeStyle = cBorder;
+    ctx.font = '10px ' + css('--font-mono'); ctx.fillStyle = cMuted;
+    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    yVals.forEach(function (v) {
+      var y = Y(v);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      ctx.fillText(yFmt(v), pad.l - 7, y);
+    });
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    xTicks.forEach(function (tk) { ctx.fillText(tk.label, X(tk.t), H - pad.b + 8); });
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, W - pad.l - pad.r, H - pad.t - pad.b);
+  }
+
+  /* ── playback state ───────────────────────────────────── */
+  var sim = null, shown = 0, playing = false, rafId = null, lastTs = 0, acc = 0, lastDraw = 0;
+
+  function resDays() { return clamp(parseInt($('resolution').value, 10) || 1, 1, 21); }
+  function speedSteps() { return clamp(parseFloat($('speed').value) || 8, 1, 60); }
+  function updatePlayButton() { $('btnPlay').textContent = playing ? '❚❚ Pause' : (shown === 0 ? '▶ Start' : '▶ Play'); }
+
+  /* ── charts ───────────────────────────────────────────── */
+  function drawMarket() {
+    var cv = $('mktCanvas'), d = fitCanvas(cv); if (!d) return;
+    var ctx = d.ctx, W = d.w, H = d.h, pad = { l: 58, r: 22, t: 16, b: 30 };
+    var D = sim.D, arr = sim.mktLevel, i;
+    var lo = Infinity, hi = -Infinity;
+    for (i = 0; i < D; i++) { if (arr[i] < lo) lo = arr[i]; if (arr[i] > hi) hi = arr[i]; }
+    var span = (hi - lo) || 1; lo = Math.max(0, lo - span * 0.08); hi += span * 0.08;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 1 ? pw / 2 : t / (D - 1) * pw); }
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var yVals = []; for (var g = 0; g <= 4; g++) yVals.push(lo + (hi - lo) * g / 4);
+    drawGrid(ctx, X, Y, W, H, pad, yVals, function (v) { return v.toFixed(1); }, yearlyTicks(sim.dates));
+    var color = PALETTE[1];
+    ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.lineJoin = 'round';
+    ctx.beginPath();
+    for (i = 0; i <= shown; i++) { var px = X(i), py = Y(arr[i]); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.fillStyle = color;
+    ctx.beginPath(); ctx.arc(X(shown), Y(arr[shown]), 3.6, 0, Math.PI * 2); ctx.fill();
+  }
+
+  function drawVix() {
+    var cv = $('vixCanvas'), d = fitCanvas(cv); if (!d) return;
+    var ctx = d.ctx, W = d.w, H = d.h, pad = { l: 44, r: 16, t: 14, b: 28 };
+    var D = sim.D, arr = sim.vix, i, hi = 0;
+    for (i = 0; i < D; i++) if (arr[i] > hi) hi = arr[i];
+    hi *= 1.08; var lo = 9;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 1 ? pw / 2 : t / (D - 1) * pw); }
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var yVals = []; for (var g = 0; g <= 4; g++) yVals.push(lo + (hi - lo) * g / 4);
+    drawGrid(ctx, X, Y, W, H, pad, yVals, function (v) { return v.toFixed(0); }, yearlyTicks(sim.dates));
+    var color = PALETTE[5];
+    ctx.strokeStyle = color; ctx.lineWidth = 1.7; ctx.lineJoin = 'round';
+    ctx.beginPath();
+    for (i = 0; i <= shown; i++) { var px = X(i), py = Y(arr[i]); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.fillStyle = color;
+    ctx.beginPath(); ctx.arc(X(shown), Y(arr[shown]), 3.2, 0, Math.PI * 2); ctx.fill();
+  }
+
+  function drawBreadth() {
+    var cv = $('breadthCanvas'), d = fitCanvas(cv); if (!d) return;
+    var ctx = d.ctx, W = d.w, H = d.h, pad = { l: 44, r: 16, t: 14, b: 28 };
+    var D = sim.D, arr = sim.breadth, i, lo = 0, hi = 1;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 1 ? pw / 2 : t / (D - 1) * pw); }
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    drawGrid(ctx, X, Y, W, H, pad, [0, 0.25, 0.5, 0.75, 1], function (v) { return Math.round(v * 100) + '%'; }, yearlyTicks(sim.dates));
+    ctx.strokeStyle = css('--text-muted'); ctx.lineWidth = 1; ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(pad.l, Y(0.5)); ctx.lineTo(W - pad.r, Y(0.5)); ctx.stroke();
+    ctx.setLineDash([]);
+    var color = PALETTE[0];
+    ctx.strokeStyle = color; ctx.lineWidth = 1.7; ctx.lineJoin = 'round';
+    ctx.beginPath();
+    for (i = 0; i <= shown; i++) { var px = X(i), py = Y(arr[i]); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.fillStyle = color;
+    ctx.beginPath(); ctx.arc(X(shown), Y(arr[shown]), 3.2, 0, Math.PI * 2); ctx.fill();
+  }
+
+  function drawBump() {
+    var cv = $('bumpCanvas'), d = fitCanvas(cv); if (!d) return;
+    var ctx = d.ctx, W = d.w, H = d.h, pad = { l: 30, r: 74, t: 14, b: 26 };
+    var D = sim.D, nSec = sim.nSec, i, s, m;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 1 ? pw / 2 : t / (D - 1) * pw); }
+    function Y(rank) { return pad.t + (rank - 1) / Math.max(1, nSec - 1) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted');
+    ctx.strokeStyle = cBorder; ctx.lineWidth = 1;
+    ctx.font = '9px ' + css('--font-mono'); ctx.fillStyle = cMuted; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    for (var r = 1; r <= nSec; r++) {
+      var yy = Y(r);
+      if (r === 1 || r === nSec || r % 2 === 1) { ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.moveTo(pad.l, yy); ctx.lineTo(W - pad.r, yy); ctx.stroke(); ctx.globalAlpha = 1; }
+      ctx.fillText(String(r), pad.l - 7, yy);
+    }
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    yearlyTicks(sim.dates).forEach(function (tk) { ctx.fillText(tk.label, X(tk.t), H - pad.b + 8); });
+
+    for (s = 0; s < nSec; s++) {
+      var color = PALETTE[s % PALETTE.length];
+      ctx.strokeStyle = color; ctx.lineWidth = 1.5; ctx.globalAlpha = 0.85; ctx.lineJoin = 'round';
+      ctx.beginPath();
+      for (m = 0; m <= shown; m++) {
+        var px = X(m), py = Y(sim.ranks[m][s]);
+        if (m === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.stroke(); ctx.globalAlpha = 1;
+      ctx.fillStyle = color;
+      ctx.beginPath(); ctx.arc(X(shown), Y(sim.ranks[shown][s]), 3.1, 0, Math.PI * 2); ctx.fill();
+      ctx.font = '10px ' + css('--font-body'); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillText(sim.sectors[s].short, X(shown) + 9, Y(sim.ranks[shown][s]));
+    }
+  }
+
+  /* ── live boards & stats ──────────────────────────────── */
+  function tileBg(ret) {
+    var up = ret >= 0;
+    var alpha = Math.min(0.26, 0.03 + Math.abs(ret) * 5);
+    return 'rgba(' + (up ? TILE_UP_RGB : TILE_DOWN_RGB) + ',' + alpha.toFixed(3) + ')';
+  }
+
+  function updateStats() {
+    var t = shown, D = sim.D;
+    var lvl = sim.mktLevel[t], day = sim.mktRet[t], cum = lvl / 100 - 1;
+    $('statIndex').textContent = lvl.toFixed(1);
+    $('statIndexSub').innerHTML = '<span class="' + (day >= 0 ? 'pos' : 'neg') + '">' + signedPct(day, 2) + '</span> today · <span class="' + (cum >= 0 ? 'pos' : 'neg') + '">' + signedPct(cum, 1) + '</span> since start';
+    $('statVix').textContent = sim.vix[t].toFixed(1);
+    $('statBreadth').textContent = Math.round(sim.breadth[t] * 100) + '%';
+    $('statAdv').textContent = sim.adv[t] + ' / ' + sim.dec[t];
+    var best = 0, worst = 0, bestV = -Infinity, worstV = Infinity;
+    for (var s = 0; s < sim.nSec; s++) {
+      var v = sim.secRet[s][t];
+      if (v > bestV) { bestV = v; best = s; }
+      if (v < worstV) { worstV = v; worst = s; }
+    }
+    $('statLeader').textContent = sim.sectors[best].short + ' ' + signedPct(bestV, 2);
+    $('statLaggard').innerHTML = 'laggard: ' + sim.sectors[worst].short + ' <span class="' + (worstV >= 0 ? 'pos' : 'neg') + '">' + signedPct(worstV, 2) + '</span>';
+    $('dayInfo').textContent = 'Trading day ' + (t + 1) + ' / ' + D;
+    $('dateInfo').textContent = sim.dates[t].toISOString().slice(0, 10);
+    var scrub = $('scrub');
+    if (parseInt(scrub.value, 10) !== t) scrub.value = t;
+  }
+
+  function renderSectors() {
+    var t = shown, list = [], s;
+    for (s = 0; s < sim.nSec; s++) list.push({ s: s, day: sim.secRet[s][t], cum: sim.secLevel[s][t] / 100 - 1 });
+    list.sort(function (a, b) { return b.day - a.day; });
+    $('sectorGrid').innerHTML = list.map(function (o, idx) {
+      var sec = sim.sectors[o.s], up = o.day >= 0;
+      return '<div class="sector-tile" style="background:' + tileBg(o.day) + '">' +
+        '<div class="st-top"><span class="st-ticker">' + sec.ticker + '</span><span class="st-rank">#' + (idx + 1) + '</span></div>' +
+        '<div class="st-name">' + sec.name + '</div>' +
+        '<div class="st-ret ' + (up ? 'pos' : 'neg') + '">' + signedPct(o.day, 2) + '</div>' +
+        '<div class="st-meta"><span>since start ' + signedPct(o.cum, 1) + '</span><span>' + pct(sec.w, 1) + '</span></div>' +
+        '</div>';
+    }).join('');
+  }
+
+  function renderSubsectors() {
+    var t = shown, list = [], j;
+    for (j = 0; j < sim.nInd; j++) list.push({ j: j, day: sim.indRet[j][t], cum: sim.indLevel[j][t] / 100 - 1 });
+    list.sort(function (a, b) { return b.day - a.day; });
+    $('subGrid').innerHTML = list.map(function (o) {
+      var ind = sim.industries[o.j], up = o.day >= 0;
+      return '<div class="sub-tile" style="background:' + tileBg(o.day) + '">' +
+        '<div class="sub-top"><span class="sub-name" title="' + ind.name + ' · ' + ind.stockCount + ' stocks · ' + pct(ind.w, 1) + ' of market">' + ind.name + '</span><span class="sub-tag">' + ind.sectorTicker + '</span></div>' +
+        '<div class="sub-meta"><span class="' + (up ? 'pos' : 'neg') + '">' + signedPct(o.day, 2) + ' today</span><span>since start ' + signedPct(o.cum, 1) + '</span></div>' +
+        '</div>';
+    }).join('');
+  }
+
+  function render() {
+    if (!sim) return;
+    updateStats();
+    drawMarket();
+    drawVix();
+    drawBreadth();
+    drawBump();
+    renderSectors();
+    renderSubsectors();
+  }
+
+  /* ── playback loop & controls ─────────────────────────── */
+  function loop(ts) {
+    if (!playing || !sim) { rafId = null; return; }
+    if (!lastTs) lastTs = ts;
+    var dt = Math.min(0.25, (ts - lastTs) / 1000);
+    lastTs = ts;
+    var step = resDays();
+    acc += dt * speedSteps();
+    var moved = false;
+    while (acc >= 1 && shown < sim.D - 1) {
+      acc -= 1;
+      shown = Math.min(sim.D - 1, shown + step);
+      moved = true;
+    }
+    if (shown >= sim.D - 1) {
+      if (playing) { playing = false; updatePlayButton(); }
+      acc = 0;
+    }
+    if (moved && (ts - lastDraw > 55 || !playing)) { lastDraw = ts; render(); }
+    if (playing) rafId = requestAnimationFrame(loop); else rafId = null;
+  }
+  function startPlayback() {
+    if (!sim) return;
+    if (playing) { if (!rafId) { lastTs = 0; rafId = requestAnimationFrame(loop); } return; }
+    if (shown >= sim.D - 1) shown = 0;
+    playing = true; updatePlayButton();
+    lastTs = 0; acc = 0; lastDraw = 0;
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(loop);
+  }
+  function pausePlayback() {
+    playing = false; updatePlayButton();
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = null;
+  }
+  function stepBy(delta) {
+    if (!sim) return;
+    pausePlayback();
+    shown = clamp(shown + delta, 0, sim.D - 1);
+    render();
+  }
+
+  function readParams() {
+    var seed = parseInt($('seed').value, 10); if (!Number.isFinite(seed)) seed = 7;
+    var years = clamp(parseInt($('years').value, 10) || 5, 1, 10);
+    var stocks = clamp(parseInt($('stocks').value, 10) || 150, 40, 400);
+    return { seed: seed, years: years, stocks: stocks };
+  }
+  function newRun() {
+    pausePlayback();
+    sim = runSimulation(readParams());
+    shown = 0;
+    $('scrub').max = String(sim.D - 1);
+    $('scrub').value = '0';
+    $('runMeta').textContent = 'Seed ' + sim.params.seed + ' · ' + sim.params.years + ' years · ' + sim.nStock + ' stocks · ' + sim.nInd + ' sub-sectors · ' + sim.nSec + ' sectors · ' + sim.D.toLocaleString('en-US') + ' trading days';
+    render();
+    updatePlayButton();
+  }
+
+  $('btnPlay').addEventListener('click', function () { if (playing) pausePlayback(); else startPlayback(); });
+  $('btnStep').addEventListener('click', function () { stepBy(resDays()); });
+  $('btnRestart').addEventListener('click', function () { if (!sim) return; pausePlayback(); shown = 0; render(); startPlayback(); });
+  $('btnNew').addEventListener('click', newRun);
+  $('scrub').addEventListener('input', function () {
+    if (!sim) return;
+    pausePlayback();
+    shown = clamp(parseInt(this.value, 10) || 0, 0, sim.D - 1);
+    render();
+  });
+  $('speed').addEventListener('input', function () { $('speedVal').textContent = this.value; });
+  $('resolution').addEventListener('change', function () { if (!playing) render(); });
+
+  window.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') {
+      if (e.key === ' ' && e.target.type === 'range') { /* let space toggle on range too */ } else return;
+    }
+    if (e.key === ' ') { e.preventDefault(); if (playing) pausePlayback(); else startPlayback(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); stepBy(resDays()); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); stepBy(-resDays()); }
+    else if (e.key === 'Home') { e.preventDefault(); stepBy(-(sim ? sim.D : 0)); }
+    else if (e.key === 'End') { e.preventDefault(); stepBy(sim ? sim.D : 0); }
+  });
+
+  var resizeTimer = null;
+  window.addEventListener('resize', function () {
+    if (resizeTimer) clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { if (sim) render(); }, 150);
+  });
+
+  (function () {
+    var toggle = $('themeToggle'), label = $('themeLabel');
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      var root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {}
+      apply(); applyPalette();
+      if (sim) render();
+      window.dispatchEvent(new CustomEvent('epistecnica-theme'));
+    });
+    apply();
+  })();
+  applyPalette();
+  window.addEventListener('epistecnica-theme', function () { applyPalette(); if (sim) render(); });
+
+  newRun();
+})();
+</script>
+<script src="/shared/usearch.js" data-root="../../../../"></script>
+</body>
+</html>

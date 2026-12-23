@@ -341,3 +341,4 @@ Simulation: Conceptual Model
 - [Plato’s Dialectic Method](https://app.notion.com/p/Plato-s-Dialectic-Method-268c0f5171ec805cbb91d16158ae579e?pvs=21)
 - https://en.wikipedia.org/wiki/Simulation
 - [**Discrete-Event Simulation**](/view.html?p=notes/epistemica/singular/discrete-event-simulation.md)
+- [**Stock Market Simulation**](/view.html?p=notes/epistemica/simulation/stock-market-simulation.md) — a seeded synthetic US equity market: aspects, generation strategies, techniques and sources ([playground](/corpus/notes/epistemica/playground/stock-market-simulation-playground.html)).

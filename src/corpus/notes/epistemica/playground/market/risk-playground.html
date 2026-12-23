@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risk Playground</title>
+  <link rel="icon" href="/img/favicon.ico">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
+      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
+      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
+      --danger: #f87171;
+      --tile-up-rgb: 91,240,231; --tile-down-rgb: 244,113,113;
+      --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
+      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
+      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
+      --danger: #b3261e;
+      --tile-up-rgb: 14,124,114; --tile-down-rgb: 179,38,30;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; }
+    .nav-mark { height: 26px; width: auto; }
+    .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
+    blockquote.intro { margin: 0 0 1.8rem; padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); max-width: 86ch; }
+    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .panel h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.55rem; line-height: 1.2; margin-bottom: 0.45rem; }
+    .chart-note { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.7rem; max-width: 92ch; }
+    .chart-note b { color: var(--text-primary); font-weight: 500; }
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem 0.9rem; align-items: end; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); }
+    .field input, .field select { width: 100%; padding: 0.5rem 0.6rem; background: var(--bg-void); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 8px; font-family: var(--font-mono); font-size: 12px; }
+    .field input:focus, .field select:focus { border-color: var(--accent-cyan); outline: none; }
+    .field input[type="range"] { accent-color: var(--accent-cyan); padding: 0; border: 0; height: 32px; cursor: pointer; background: transparent; }
+    .control-bar { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+    .btn { padding: 0.55rem 0.95rem; border-radius: 8px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent; }
+    .btn.primary { background: var(--accent-gold); color: #0B0D14; border-color: var(--accent-gold); }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.ghost { background: transparent; color: var(--text-secondary); border-color: var(--border-subtle); }
+    .btn.ghost:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .run-meta { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.06em; color: var(--text-muted); margin-left: auto; }
+    .timeline { margin-top: 0.9rem; }
+    .timeline input[type="range"] { width: 100%; accent-color: var(--accent-gold); cursor: pointer; height: 22px; }
+    .timeline-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); margin-top: 0.15rem; }
+    .timeline-row #dateInfo { color: var(--accent-gold); }
+    .kbd-hint { margin-top: 0.55rem; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.03em; color: var(--text-muted); line-height: 1.6; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; align-items: stretch; }
+    .stat { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 0.8rem 0.9rem; min-height: 104px; }
+    .stat-label { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.35rem; }
+    .stat-value { font-family: var(--font-display); font-size: 1.65rem; line-height: 1.1; color: var(--text-primary); }
+    .stat-sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.35rem; line-height: 1.55; }
+    .chart-box { position: relative; width: 100%; height: 340px; }
+    .chart-box.tall { height: 380px; }
+    .chart-box canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
+    .chart-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 9px; padding: 0.5rem 0.65rem; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 8px 28px rgba(0,0,0,0.28); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-width: 150px; max-width: 280px; }
+    .chart-tip .tt-date { color: var(--accent-gold); margin-bottom: 0.25rem; letter-spacing: 0.04em; }
+    .chart-tip .tt-row { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+    .chart-tip .tt-name { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .chart-tip .tt-name i { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+    .chart-tip .tt-val { color: var(--text-primary); white-space: nowrap; }
+    .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .chart-grid .panel { margin-bottom: 0; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin-top: 0.7rem; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-secondary); min-height: 22px; align-items: center; }
+    .legend .li { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .legend .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+    .legend-empty { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
+    .hidden { display: none !important; }
+    .neg { color: var(--danger); }
+    .pos { color: var(--accent-cyan); }
+    .muted { color: var(--text-muted); }
+    .table-wrap { overflow-x: auto; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    table.data th { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 400; text-align: right; padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+    table.data th:first-child { text-align: left; }
+    table.data td { padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); text-align: right; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); white-space: nowrap; }
+    table.data td:first-child { text-align: left; font-family: var(--font-body); font-size: 12px; color: var(--text-primary); }
+    table.data tr:last-child td { border-bottom: 0; }
+    .ref-list { list-style: none; margin: 0.2rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+    .ref-list li { position: relative; padding-left: 0.9rem; font-size: 0.82rem; line-height: 1.55; color: var(--text-secondary); }
+    .ref-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent-gold); }
+    .ref-list a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .ref-list a:hover { border-bottom-color: var(--accent-cyan); }
+    .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
+    .site-footer .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer a:hover { color: var(--accent-cyan); }
+    @media (max-width: 900px) {
+      .chart-grid { grid-template-columns: 1fr; }
+      .chart-box { height: 290px; }
+      .chart-box.tall { height: 320px; }
+      .run-meta { margin-left: 0; flex-basis: 100%; }
+    }
+    @media (max-width: 600px) {
+      .layout { padding-left: 1rem; padding-right: 1rem; }
+      .nav-inner { padding-left: 1rem; padding-right: 1rem; }
+    }
+
+    .tech-desc { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin: 0.25rem 0 0.85rem; min-height: 6.5em; max-width: 94ch; }
+    .tech-desc b { color: var(--text-primary); font-weight: 500; }
+</style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+</head>
+<body>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="layout" id="layout">
+  <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <a href="index.html">market</a> <span class="sep">/</span> <span class="here">risk</span></div>
+  <h1 class="note-title">Risk</h1>
+  <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">market</span><span class="chip">#finance</span><span class="chip">#risk</span></div>
+  <blockquote class="intro">The <b>risk</b> aspect of markets: how far can a portfolio's cumulative return fall, how deep can its drawdown get, and how much does the answer depend on the technique used to simulate paths? A seeded synthetic market history feeds five resampling and distribution techniques — normal, Student-t, historical, block bootstrap and EVT tails — across hundreds of forward paths.</blockquote>
+
+  <section class="panel">
+    <h2>Simulation</h2>
+    <div class="controls-grid">
+      <div class="field"><label for="technique">Technique</label><select id="technique"></select></div>
+      <div class="field"><label for="seed">Seed</label><input id="seed" type="number" min="1" max="9999" step="1" value="7"></div>
+      <div class="field"><label for="paths">Paths</label><input id="paths" type="number" min="50" max="1000" step="10" value="300"></div>
+      <div class="field"><label for="years">Horizon (years)</label><input id="years" type="number" min="1" max="40" step="1" value="20"></div>
+      <div class="field" id="paramField"><label for="techParam" id="paramLabel">Parameter</label><input id="techParam" type="number" value="4"></div>
+      <div class="field"><label for="resolution">Resolution</label>
+        <select id="resolution"><option value="1">Monthly · 1 month</option><option value="3">Quarterly · 3 months</option><option value="12">Yearly · 12 months</option></select>
+      </div>
+      <div class="field"><label for="speed">Speed — <span id="speedVal">30</span> steps / sec</label><input id="speed" type="range" min="1" max="120" step="1" value="30"></div>
+    </div>
+    <p class="tech-desc" id="techDesc"></p>
+    <div class="control-bar">
+      <button type="button" class="btn primary" id="btnPlay">▶ Start</button>
+      <button type="button" class="btn ghost" id="btnStep">Step ▸</button>
+      <button type="button" class="btn ghost" id="btnRestart">Restart</button>
+      <button type="button" class="btn ghost" id="btnNew">New run</button>
+      <div class="run-meta" id="runMeta"></div>
+    </div>
+    <div class="timeline">
+      <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline through the simulation">
+      <div class="timeline-row"><span id="dayInfo">—</span><span id="dateInfo">—</span></div>
+      <div class="kbd-hint">Space play / pause · ← → step · Home / End jump · hover a chart for values · click a chart to jump</div>
+    </div>
+  </section>
+
+  <div class="stats-grid">
+    <div class="stat"><div class="stat-label">Median return</div><div class="stat-value" id="statMedian">—</div><div class="stat-sub" id="statMedianSub">—</div></div>
+    <div class="stat"><div class="stat-label">5th percentile (VaR 95)</div><div class="stat-value" id="statP5">—</div><div class="stat-sub">bad but not worst case</div></div>
+    <div class="stat"><div class="stat-label">Mean return</div><div class="stat-value" id="statMean">—</div><div class="stat-sub">average across paths</div></div>
+    <div class="stat"><div class="stat-label">Median max drawdown</div><div class="stat-value" id="statMaxDD">—</div><div class="stat-sub">worst peak-to-trough so far</div></div>
+    <div class="stat"><div class="stat-label">Chance of a loss</div><div class="stat-value" id="statProbLoss">—</div><div class="stat-sub" id="statProbLossSub">share of paths below zero</div></div>
+  </div>
+
+  <section class="panel">
+    <h2>Cumulative return paths</h2>
+    <p class="chart-note">Percentile fan across all simulated paths: the outer band is the 5th–95th percentile range, the inner band 25th–75th, the solid line the median, the dashed gold line the mean, and faint lines a sample of individual paths. Revealed up to the current month.</p>
+    <div class="chart-box tall"><canvas id="fanCanvas" aria-label="Percentile fan of cumulative returns"></canvas><div class="chart-tip" id="fanTip" hidden></div></div>
+    <div class="legend" id="fanLegend"></div>
+  </section>
+
+  <div class="chart-grid">
+    <section class="panel">
+      <h2>Distribution at this month</h2>
+      <p class="chart-note">Histogram of the cumulative return across all paths at the current month; dashed lines mark the 5th percentile and the median.</p>
+      <div class="chart-box"><canvas id="histCanvas" aria-label="Distribution of cumulative returns"></canvas></div>
+    </section>
+    <section class="panel">
+      <h2>Risk summary</h2>
+      <p class="chart-note">The same distribution read as numbers at the current month.</p>
+      <div class="table-wrap"><table class="data" id="riskTable"></table></div>
+    </section>
+  </div>
+
+  <section class="panel" id="references">
+    <h2>References</h2>
+    <ul class="ref-list">
+      <li><a href="index.html">Market Simulations</a> — the aspect-based notebook index.</li>
+      <li><a href="/view.html?p=notes/epistemica/simulation/simulation.md">Simulation</a> — the epistemic reading of simulation behind Monte Carlo ensembles.</li>
+      <li>Artzner, P., Delbaen, F., Eber, J.-M., &amp; Heath, D. (1999). <a href="https://doi.org/10.1111/1468-0262.00071">Coherent Measures of Risk</a>. <em>Mathematical Finance</em>, 9(3), 203–228 — VaR, expected shortfall and coherent risk measures.</li>
+      <li>McNeil, A. J., Frey, R., &amp; Embrechts, P. (2015). <em>Quantitative Risk Management: Concepts, Techniques and Tools</em>. Princeton University Press — historical simulation, filtered historical simulation, EVT and copulas.</li>
+      <li>Cont, R. (2001). <a href="https://doi.org/10.1080/713665670">Empirical properties of asset returns: stylized facts and statistical issues</a>. <em>Quantitative Finance</em>, 1(2), 223–236 — fat tails, volatility clustering and the case for bootstrap/EVT over normal models.</li>
+      <li>Politis, D. N., &amp; Romano, J. P. (1994). <a href="https://doi.org/10.1080/01621459.1994.10476818">The Stationary Bootstrap</a>. <em>Journal of the American Statistical Association</em>, 89(428), 1303–1313 — block bootstrap for dependent data.</li>
+      <li>Embrechts, P., Klüppelberg, C., &amp; Mikosch, T. (1997). <em>Modelling Extremal Events for Insurance and Finance</em>. Springer — peaks-over-threshold and the generalized Pareto distribution.</li>
+      <li>Hurst, H. E. (1951). Long-term storage capacity of reservoirs. <em>Transactions of the American Society of Civil Engineers</em>, 116, 770–799 — the drawdown lens, applied to retirement paths by <em>The Journal of Retirement</em> literature on sequence-of-returns risk.</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer class="site-footer"><div class="foot-inner"><div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; market playground</div><a href="index.html">&larr; MARKET</a></div></footer>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var DARK_COLORS = ['#5BF0E7', '#C5A467', '#B48EF0', '#F78C6C', '#A3E635', '#F472B6', '#60A5FA', '#FACC15', '#FB7185', '#38BDF8', '#C084FC', '#2DD4BF'];
+  var LIGHT_COLORS = ['#0E7C72', '#9A7B3F', '#6D4AA8', '#C2410C', '#4D7C0F', '#BE185D', '#1D4ED8', '#A16207', '#BE123C', '#0369A1', '#7E22CE', '#0F766E'];
+  var PALETTE = DARK_COLORS.slice();
+  function applyPalette() { PALETTE = (document.documentElement.dataset.theme === 'light' ? LIGHT_COLORS : DARK_COLORS).slice(); }
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function normal(r) { var u = Math.max(1e-12, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function pct(v, d) { if (!Number.isFinite(v)) return '—'; d = d === undefined ? 1 : d; return (v * 100).toFixed(d) + '%'; }
+  function signedPct(v, d) { var s = pct(v, d); return v > 0 ? '+' + s : s; }
+  function fitCanvas(cv) {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), rect = cv.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    cv.width = Math.round(rect.width * dpr); cv.height = Math.round(rect.height * dpr);
+    var ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { ctx: ctx, w: rect.width, h: rect.height };
+  }
+  function drawGrid(ctx, X, Y, W, H, pad, yVals, yFmt, xTicks, xFmt) {
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted');
+    ctx.lineWidth = 1; ctx.strokeStyle = cBorder;
+    ctx.font = '10px ' + css('--font-mono'); ctx.fillStyle = cMuted;
+    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    yVals.forEach(function (v) {
+      var y = Y(v);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      ctx.fillText(yFmt(v), pad.l - 7, y);
+    });
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    xTicks.forEach(function (tk) { ctx.fillText(xFmt ? xFmt(tk.label) : tk.label, X(tk.t), H - pad.b + 8); });
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, W - pad.l - pad.r, H - pad.t - pad.b);
+  }
+
+  (function () {
+    var toggle = $('themeToggle'), label = $('themeLabel');
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      var root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {}
+      apply(); applyPalette();
+      if (window.__onTheme) window.__onTheme();
+    });
+    apply();
+  })();
+  applyPalette();
+
+  
+  var TECHS = [
+    { id: 'normal', name: 'Normal (parametric)', param: null, desc: 'Fit a mean and volatility to the synthetic market history and draw independent normal daily returns. The baseline: no fat tails, no volatility clustering.', watch: 'Understates crises: VaR and drawdowns too mild.' },
+    { id: 'student-t', name: 'Student-t (fat tails)', param: { key: 'df', label: 'Degrees of freedom ν', min: 2.5, max: 20, step: 0.5, value: 4 }, desc: 'Same mean and volatility, but scaled Student-t innovations: lower ν means heavier tails and more extreme paths. Shows how much of tail risk is pure shape.', watch: 'Symmetric tails; no clustering or regime shifts.' },
+    { id: 'iid', name: 'Historical simulation (IID resample)', param: null, desc: 'Resample individual daily returns from the synthetic market history with replacement, keeping the empirical fat tails and jumps but forgetting their order.', watch: 'Breaks volatility clustering and autocorrelation.' },
+    { id: 'block', name: 'Block bootstrap', param: { key: 'block', label: 'Block length (days)', min: 2, max: 60, step: 1, value: 21 }, desc: 'Resample contiguous blocks of daily returns from the history, preserving short-run dependence and volatility clustering inside each block.', watch: 'Block length drives the result; long blocks reduce variety of paths.' },
+    { id: 'evt', name: 'EVT tail (GPD)', param: null, desc: 'Body resampled from the central 90% of the history, tails modelled with a generalized Pareto distribution fitted to the 5% exceedances. Focuses the risk estimate on rare extremes.', watch: 'Very sensitive to the threshold and the handful of tail observations.' }
+  ];
+
+  var paramSpec = {};
+  function pad2(n) { return String(n).padStart(2, '0'); }
+  function quantileSorted(arr, p) { if (!arr.length) return 0; var idx = (arr.length - 1) * p, lo = Math.floor(idx), hi = Math.ceil(idx); if (lo === hi) return arr[lo]; return arr[lo] + (arr[hi] - arr[lo]) * (idx - lo); }
+
+  function gammaSample(rng, shape) {
+    if (shape < 1) return gammaSample(rng, shape + 1) * Math.pow(rng(), 1 / shape);
+    var d = shape - 1 / 3, c = 1 / Math.sqrt(9 * d);
+    while (true) {
+      var x, v;
+      do { x = normal(rng); v = 1 + c * x; } while (v <= 0);
+      v = v * v * v;
+      var u = rng();
+      if (u < 1 - 0.0331 * x * x * x * x || Math.log(u) < 0.5 * x * x + d * (1 - v + Math.log(v))) return d * v;
+    }
+  }
+  function tSample(rng, df) { return normal(rng) / Math.sqrt(2 * gammaSample(rng, df / 2) / df); }
+
+  function buildHistory(seed) {
+    var rng = mulberry32(seed >>> 0), D = 20 * 252, hist = new Float64Array(D);
+    var stress = 0, budget = 1 / 252, SQ = 1 / Math.sqrt(252);
+    for (var t = 0; t < D; t++) {
+      if (stress) { if (rng() < 0.09) stress = 0; } else if (rng() < 0.003) stress = 1;
+      var mu = (stress ? -0.18 : 0.12) * budget, vol = (stress ? 0.25 : 0.135) * SQ;
+      var r = mu + vol * normal(rng);
+      if (rng() < (stress ? 0.006 : 0.001)) r -= 0.004 + 0.008 * Math.abs(normal(rng));
+      hist[t] = r;
+    }
+    return hist;
+  }
+
+  function runRisk(p) {
+    var tech = TECHS.filter(function (x) { return x.id === p.technique; })[0] || TECHS[0];
+    var rng = mulberry32((p.seed ^ 0x5EED1234) >>> 0);
+    var hist = buildHistory(p.seed);
+    var sorted = Array.prototype.slice.call(hist).sort(function (a, b) { return a - b; });
+    var meanD = 0, sqD = 0, i, t;
+    for (i = 0; i < hist.length; i++) { meanD += hist[i]; sqD += hist[i] * hist[i]; }
+    meanD /= hist.length; var varD = Math.max(0, sqD / hist.length - meanD * meanD), sdD = Math.sqrt(varD);
+    var q05 = quantileSorted(sorted, 0.05), q95 = quantileSorted(sorted, 0.95);
+    // GPD fit on upper tail excesses
+    var excesses = [], mE = 0;
+    for (i = 0; i < hist.length; i++) if (hist[i] > q95) excesses.push(hist[i] - q95);
+    for (i = 0; i < excesses.length; i++) mE += excesses[i];
+    mE /= Math.max(1, excesses.length);
+    var vE = 0; for (i = 0; i < excesses.length; i++) { var e = excesses[i] - mE; vE += e * e; }
+    vE /= Math.max(1, excesses.length);
+    var xi = vE > 1e-18 ? clamp(0.5 * (1 - mE * mE / vE), 0.02, 0.6) : 0.15;
+    var beta = mE * (1 - xi); if (!(beta > 0)) beta = sdD * 0.4;
+
+    var N = p.paths, M = p.years * 12, m, pi, d;
+    var cum = [], ddMax = [], sampleIdx = [];
+    for (pi = 0; pi < N; pi++) { cum.push(new Float32Array(M + 1)); ddMax.push(new Float32Array(M + 1)); }
+    var nSamples = Math.min(14, N);
+    for (i = 0; i < nSamples; i++) sampleIdx.push(Math.floor((i + 0.5) * N / nSamples));
+
+    function drawReturn(st) {
+      if (tech.id === 'normal') return meanD + sdD * normal(rng);
+      if (tech.id === 'student-t') {
+        var df = p.param;
+        return meanD + sdD * Math.sqrt((df - 2) / df) * tSample(rng, df);
+      }
+      if (tech.id === 'iid') return hist[Math.floor(rng() * hist.length)];
+      if (tech.id === 'block') {
+        if (st.left <= 0) { var L = Math.min(p.param, hist.length); st.start = Math.floor(rng() * (hist.length - L)); st.pos = 0; st.left = L; }
+        var val = hist[st.start + st.pos]; st.pos++; st.left--; return val;
+      }
+      // evt
+      if (rng() < 0.10) {
+        var u = rng(), ex = xi > 1e-6 ? (beta / xi) * (Math.pow(1 - u, -xi) - 1) : -beta * Math.log(1 - u);
+        return rng() < 0.5 ? q95 + ex : q05 - ex;
+      }
+      var r;
+      do { r = hist[Math.floor(rng() * hist.length)]; } while (r < q05 || r > q95);
+      return r;
+    }
+
+    for (pi = 0; pi < N; pi++) {
+      var w = 100, peak = 100, dd = 0, blk = { left: 0, start: 0, pos: 0 };
+      cum[pi][0] = 0; ddMax[pi][0] = 0;
+      for (m = 1; m <= M; m++) {
+        for (d = 0; d < 21; d++) {
+          w *= 1 + drawReturn(blk);
+          if (w > peak) peak = w;
+          var dv = w / peak - 1; if (dv < dd) dd = dv;
+        }
+        cum[pi][m] = w / 100 - 1; ddMax[pi][m] = dd;
+      }
+    }
+
+    var qs = { p5: new Float32Array(M + 1), p25: new Float32Array(M + 1), p50: new Float32Array(M + 1), p75: new Float32Array(M + 1), p95: new Float32Array(M + 1), mean: new Float32Array(M + 1), d50: new Float32Array(M + 1), probLoss: new Float32Array(M + 1) };
+    var vals = new Float64Array(N), dvals = new Float64Array(N);
+    var gMin = Infinity, gMax = -Infinity;
+    for (m = 0; m <= M; m++) {
+      var sum = 0, loss = 0;
+      for (pi = 0; pi < N; pi++) { var v = cum[pi][m]; vals[pi] = v; dvals[pi] = ddMax[pi][m]; sum += v; if (v < 0) loss++; }
+      vals.sort(); dvals.sort();
+      qs.p5[m] = quantileSorted(vals, 0.05); qs.p25[m] = quantileSorted(vals, 0.25); qs.p50[m] = quantileSorted(vals, 0.50);
+      qs.p75[m] = quantileSorted(vals, 0.75); qs.p95[m] = quantileSorted(vals, 0.95); qs.mean[m] = sum / N;
+      qs.d50[m] = quantileSorted(dvals, 0.50); qs.probLoss[m] = loss / N;
+      if (qs.p5[m] < gMin) gMin = qs.p5[m]; if (qs.p95[m] > gMax) gMax = qs.p95[m];
+    }
+    return {
+      tech: tech, params: p, M: M, N: N, cum: cum, qs: qs, sampleIdx: sampleIdx, gMin: gMin, gMax: gMax,
+      histLen: hist.length
+    };
+  }
+
+  /* ── state ── */
+  var sim = null, shown = 0, playing = false, rafId = null, lastTs = 0, acc = 0, lastDraw = 0;
+  var hover = { day: -1, mx: 0, my: 0 }, hoverPending = false;
+  var FAN_PAD = { l: 62, r: 22 };
+  function resMonths() { return clamp(parseInt($('resolution').value, 10) || 1, 1, 12); }
+  function speedSteps() { return clamp(parseFloat($('speed').value) || 30, 1, 120); }
+  function monthLabel(m) { return new Date(Date.UTC(2021, m, 1)).toISOString().slice(0, 7); }
+  function updatePlayButton() { $('btnPlay').textContent = playing ? '❚❚ Pause' : (shown === 0 ? '▶ Start' : '▶ Play'); }
+
+  function syncTechFields() {
+    var tech = TECHS.filter(function (x) { return x.id === $('technique').value; })[0] || TECHS[0];
+    $('techDesc').innerHTML = '<b>' + tech.name + '</b> — ' + tech.desc + ' <span class="muted">Watch for: ' + tech.watch + '</span>';
+    var input = $('techParam'), label = $('paramLabel');
+    if (tech.param) {
+      label.textContent = tech.param.label;
+      input.disabled = false; input.min = tech.param.min; input.max = tech.param.max; input.step = tech.param.step;
+      input.value = paramSpec[tech.id] != null ? paramSpec[tech.id] : tech.param.value;
+    } else {
+      label.textContent = 'Parameter';
+      input.disabled = true; input.value = '—'; input.removeAttribute('min'); input.removeAttribute('max'); input.removeAttribute('step');
+    }
+  }
+  function readParams() {
+    var tech = TECHS.filter(function (x) { return x.id === $('technique').value; })[0] || TECHS[0];
+    var seed = parseInt($('seed').value, 10); if (!Number.isFinite(seed)) seed = 7;
+    var paths = clamp(parseInt($('paths').value, 10) || 300, 50, 1000);
+    var years = clamp(parseInt($('years').value, 10) || 20, 1, 40);
+    var param = tech.param ? clamp(parseFloat($('techParam').value) || tech.param.value, tech.param.min, tech.param.max) : null;
+    if (tech.param) paramSpec[tech.id] = param;
+    return { technique: tech.id, seed: seed, paths: paths, years: years, param: param };
+  }
+
+  /* ── charts ── */
+  function xTicksYears(M) {
+    var years = Math.round(M / 12), step = Math.max(1, Math.round(years / 5)), out = [];
+    for (var y = 0; y <= years; y += step) out.push({ t: y * 12, label: y === 0 ? 'start' : y + 'y' });
+    if (out[out.length - 1].t !== M) out.push({ t: M, label: years + 'y' });
+    return out;
+  }
+  function drawFan() {
+    var cv = $('fanCanvas'), dims = fitCanvas(cv); if (!dims || !sim) return;
+    var ctx = dims.ctx, W = dims.w, H = dims.h, pad = { l: 62, r: 22, t: 16, b: 30 };
+    var M = sim.M, qs = sim.qs, D = M + 1;
+    var lo = Math.min(sim.gMin, 0), hi = Math.max(sim.gMax, 0);
+    var span = (hi - lo) || 0.2; lo -= span * 0.08; hi += span * 0.08;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (M === 0 ? pw / 2 : t / M * pw); }
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var yVals = []; for (var g = 0; g <= 4; g++) yVals.push(lo + (hi - lo) * g / 4);
+    drawGrid(ctx, X, Y, W, H, pad, yVals, function (v) { return signedPct(v, 0); }, xTicksYears(M), function (s) { return s; });
+    function band(upper, lower, alpha) {
+      ctx.fillStyle = PALETTE[0]; ctx.globalAlpha = alpha;
+      ctx.beginPath();
+      ctx.moveTo(X(0), Y(upper(0)));
+      for (var t = 0; t <= shown; t++) ctx.lineTo(X(t), Y(upper(t)));
+      for (t = shown; t >= 0; t--) ctx.lineTo(X(t), Y(lower(t)));
+      ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    }
+    band(function (t) { return qs.p95[t]; }, function (t) { return qs.p5[t]; }, 0.12);
+    band(function (t) { return qs.p75[t]; }, function (t) { return qs.p25[t]; }, 0.18);
+    ctx.lineWidth = 1; ctx.strokeStyle = PALETTE[2]; ctx.globalAlpha = 0.25;
+    sim.sampleIdx.forEach(function (pi) {
+      ctx.beginPath();
+      for (var t = 0; t <= shown; t++) { var px = X(t), py = Y(sim.cum[pi][t]); if (t === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+      ctx.stroke();
+    });
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = PALETTE[1]; ctx.lineWidth = 1.6; ctx.setLineDash([4, 3]); ctx.beginPath();
+    for (var t = 0; t <= shown; t++) { var px = X(t), py = Y(qs.mean[t]); if (t === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = PALETTE[0]; ctx.lineWidth = 2.2; ctx.lineJoin = 'round'; ctx.beginPath();
+    for (t = 0; t <= shown; t++) { var px2 = X(t), py2 = Y(qs.p50[t]); if (t === 0) ctx.moveTo(px2, py2); else ctx.lineTo(px2, py2); }
+    ctx.stroke();
+    ctx.fillStyle = PALETTE[0]; ctx.beginPath(); ctx.arc(X(shown), Y(qs.p50[shown]), 3.4, 0, Math.PI * 2); ctx.fill();
+    if (hover.day >= 0 && hover.day <= shown) {
+      var hx = X(hover.day);
+      ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.55; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
+      ctx.beginPath(); ctx.moveTo(hx, pad.t); ctx.lineTo(hx, H - pad.b); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+      ctx.fillStyle = PALETTE[0]; ctx.beginPath(); ctx.arc(hx, Y(qs.p50[hover.day]), 3, 0, Math.PI * 2); ctx.fill();
+    }
+    $('fanLegend').innerHTML =
+      '<span class="li"><span class="sw" style="background:' + PALETTE[0] + ';opacity:0.25"></span>5%–95% band</span>' +
+      '<span class="li"><span class="sw" style="background:' + PALETTE[0] + ';opacity:0.45"></span>25%–75% band</span>' +
+      '<span class="li"><span class="sw" style="background:' + PALETTE[0] + '"></span>median</span>' +
+      '<span class="li"><span class="sw" style="background:' + PALETTE[1] + '"></span>mean</span>' +
+      '<span class="li"><span class="sw" style="background:' + PALETTE[2] + ';opacity:0.45"></span>sample paths</span>';
+  }
+  function drawHist() {
+    var cv = $('histCanvas'), dims = fitCanvas(cv); if (!dims || !sim) return;
+    var ctx = dims.ctx, W = dims.w, H = dims.h, pad = { l: 48, r: 16, t: 14, b: 28 };
+    var N = sim.N, bins = 41, m = shown, i;
+    var lo = Math.min(sim.gMin, -0.05), hi = Math.max(sim.gMax, 0.05);
+    var span = hi - lo || 0.1; lo -= span * 0.04; hi += span * 0.04;
+    var counts = new Int32Array(bins), maxC = 0;
+    for (i = 0; i < N; i++) {
+      var v = sim.cum[i][m], b = Math.floor((v - lo) / (hi - lo) * bins);
+      if (b < 0) b = 0; if (b >= bins) b = bins - 1;
+      counts[b]++; if (counts[b] > maxC) maxC = counts[b];
+    }
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(v) { return pad.l + (v - lo) / (hi - lo) * pw; }
+    function Y(c) { return pad.t + (1 - c / Math.max(1, maxC)) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var yVals = [0, Math.round(maxC / 2), maxC];
+    drawGrid(ctx, X, Y, W, H, pad, yVals, function (x) { return String(Math.round(x)); }, [{ t: lo + 0.001, label: '' }], function (s) { return s; });
+    var bw = pw / bins;
+    for (i = 0; i < bins; i++) {
+      if (!counts[i]) continue;
+      var x0 = X(lo + i * (hi - lo) / bins) + 1, x1 = x0 + bw - 2, y0 = Y(counts[i]);
+      var val = lo + (i + 0.5) * (hi - lo) / bins;
+      ctx.fillStyle = val >= 0 ? PALETTE[0] : PALETTE[3];
+      ctx.globalAlpha = 0.72; ctx.fillRect(x0, y0, Math.max(1, x1 - x0), H - pad.b - y0); ctx.globalAlpha = 1;
+    }
+    function marker(v, color, label) {
+      var x = X(v);
+      ctx.strokeStyle = color; ctx.lineWidth = 1.4; ctx.setLineDash([4, 3]);
+      ctx.beginPath(); ctx.moveTo(x, pad.t); ctx.lineTo(x, H - pad.b); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = color; ctx.font = '9px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+      ctx.fillText(label, clamp(x, pad.l + 22, W - pad.r - 22), pad.t + 2);
+    }
+    marker(sim.qs.p5[m], PALETTE[3], 'p5 ' + signedPct(sim.qs.p5[m], 0));
+    marker(sim.qs.p50[m], PALETTE[0], 'median ' + signedPct(sim.qs.p50[m], 0));
+    // x axis labels
+    ctx.fillStyle = css('--text-muted'); ctx.font = '10px ' + css('--font-mono'); ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    var ticks = 5; for (i = 0; i <= ticks; i++) { var tv = lo + (hi - lo) * i / ticks; ctx.fillText(signedPct(tv, 0), X(tv), H - pad.b + 8); }
+  }
+  function updateStats() {
+    var qs = sim.qs, t = shown;
+    function setCol(el, text) { el.textContent = text; el.classList.remove('pos', 'neg'); el.classList.add(text.indexOf('-') === 0 ? 'neg' : 'pos'); }
+    $('statMedian').textContent = signedPct(qs.p50[t], 1);
+    $('statMedian').className = 'stat-value ' + (qs.p50[t] >= 0 ? 'pos' : 'neg');
+    $('statMedianSub').textContent = 'month ' + t + ' of ' + sim.M;
+    $('statP5').textContent = signedPct(qs.p5[t], 1);
+    $('statP5').className = 'stat-value ' + (qs.p5[t] >= 0 ? 'pos' : 'neg');
+    $('statMean').textContent = signedPct(qs.mean[t], 1);
+    $('statMean').className = 'stat-value ' + (qs.mean[t] >= 0 ? 'pos' : 'neg');
+    $('statMaxDD').textContent = pct(qs.d50[t], 1);
+    $('statMaxDD').className = 'stat-value neg';
+    $('statProbLoss').textContent = pct(qs.probLoss[t], 0);
+    $('statProbLoss').className = 'stat-value';
+    $('statProbLossSub').textContent = Math.round(qs.probLoss[t] * sim.N) + ' of ' + sim.N + ' paths below zero';
+    $('riskTable').innerHTML = '<thead><tr><th>Metric</th><th>At this month</th></tr></thead><tbody>' +
+      [['5th percentile', qs.p5[t], 'p'], ['25th percentile', qs.p25[t], 'p'], ['Median', qs.p50[t], 'p'], ['Mean', qs.mean[t], 'p'], ['75th percentile', qs.p75[t], 'p'], ['95th percentile', qs.p95[t], 'p'], ['Median max drawdown', qs.d50[t], 'p'], ['Chance of loss', qs.probLoss[t], 'p']].map(function (r) {
+        var txt = r[0] === 'Median max drawdown' || r[0] === 'Chance of loss' ? pct(r[1], 1) : signedPct(r[1], 1);
+        return '<tr><td>' + r[0] + '</td><td class="' + (r[1] < 0 ? 'neg' : 'pos') + '">' + txt + '</td></tr>';
+      }).join('') + '</tbody>';
+    $('dayInfo').textContent = 'Month ' + t + ' / ' + sim.M;
+    $('dateInfo').textContent = monthLabel(t);
+    var scrub = $('scrub');
+    if (parseInt(scrub.value, 10) !== t) scrub.value = t;
+  }
+  function updateHover() {
+    var tip = $('fanTip');
+    if (hover.day < 0 || hover.day > shown || !sim) { tip.hidden = true; return; }
+    var t = hover.day, qs = sim.qs;
+    tip.innerHTML = '<div class="tt-date">' + monthLabel(t) + ' · month ' + t + '</div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>95th</span><span class="tt-val">' + signedPct(qs.p95[t], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>75th</span><span class="tt-val">' + signedPct(qs.p75[t], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>Median</span><span class="tt-val">' + signedPct(qs.p50[t], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[1] + '"></i>Mean</span><span class="tt-val">' + signedPct(qs.mean[t], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>25th</span><span class="tt-val">' + signedPct(qs.p25[t], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>5th</span><span class="tt-val">' + signedPct(qs.p5[t], 1) + '</span></div>';
+    tip.hidden = false;
+    var box = tip.parentElement.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+    var x = hover.mx + 16; if (x + tw > box.width - 8) x = hover.mx - tw - 16;
+    tip.style.left = clamp(x, 8, Math.max(8, box.width - tw - 8)) + 'px';
+    tip.style.top = clamp(hover.my - th / 2, 8, Math.max(8, box.height - th - 8)) + 'px';
+  }
+  function render() {
+    if (!sim) return;
+    drawFan(); drawHist(); updateStats(); updateHover();
+  }
+  function scheduleRender() {
+    if (hoverPending) return; hoverPending = true;
+    requestAnimationFrame(function () { hoverPending = false; render(); });
+  }
+  (function bindFan() {
+    var cv = $('fanCanvas');
+    cv.addEventListener('mousemove', function (e) {
+      if (!sim) return;
+      var rect = cv.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      var pw = rect.width - FAN_PAD.l - FAN_PAD.r, frac = clamp((mx - FAN_PAD.l) / Math.max(1, pw), 0, 1);
+      hover.day = Math.min(shown, Math.round(frac * sim.M)); hover.mx = mx; hover.my = my;
+      scheduleRender();
+    });
+    cv.addEventListener('mouseleave', function () { if (hover.day >= 0) { hover.day = -1; render(); } });
+    cv.addEventListener('click', function () { if (hover.day >= 0 && sim) { pausePlayback(); shown = hover.day; render(); } });
+  })();
+
+  /* ── playback ── */
+  function loop(ts) {
+    if (!playing || !sim) { rafId = null; return; }
+    if (!lastTs) lastTs = ts;
+    var dt = Math.min(0.25, (ts - lastTs) / 1000); lastTs = ts;
+    var step = resMonths();
+    acc += dt * speedSteps();
+    var moved = false;
+    while (acc >= 1 && shown < sim.M) { acc -= 1; shown = Math.min(sim.M, shown + step); moved = true; }
+    if (shown >= sim.M) { if (playing) { playing = false; updatePlayButton(); } acc = 0; }
+    if (moved && (ts - lastDraw > 55 || !playing)) { lastDraw = ts; render(); }
+    if (playing) rafId = requestAnimationFrame(loop); else rafId = null;
+  }
+  function startPlayback() {
+    if (!sim) return;
+    if (playing) { if (!rafId) { lastTs = 0; rafId = requestAnimationFrame(loop); } return; }
+    if (shown >= sim.M) shown = 0;
+    playing = true; updatePlayButton(); lastTs = 0; acc = 0; lastDraw = 0;
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(loop);
+  }
+  function pausePlayback() { playing = false; updatePlayButton(); if (rafId) cancelAnimationFrame(rafId); rafId = null; }
+  function stepBy(delta) { if (!sim) return; pausePlayback(); shown = clamp(shown + delta, 0, sim.M); render(); }
+
+  function newRun() {
+    pausePlayback();
+    var y = window.pageYOffset;
+    sim = runRisk(readParams());
+    shown = 0; hover.day = -1;
+    $('scrub').max = String(sim.M); $('scrub').value = '0';
+    $('runMeta').textContent = sim.tech.name + ' · ' + sim.N + ' paths · ' + sim.params.years + ' years · ' + sim.M + ' months · synthetic history 20 years';
+    render(); updatePlayButton();
+    if (Math.abs(window.pageYOffset - y) > 0.5) window.scrollTo(0, y);
+  }
+
+  TECHS.forEach(function (t) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.name; $('technique').appendChild(o); });
+  var hashTech = (location.hash || '').replace('#', '');
+  if (hashTech && TECHS.some(function (t) { return t.id === hashTech; })) $('technique').value = hashTech;
+  syncTechFields();
+  $('technique').addEventListener('change', function () {
+    syncTechFields();
+    if (history.replaceState) history.replaceState(null, '', '#' + this.value);
+    newRun();
+  });
+  $('techParam').addEventListener('change', function () { var t = TECHS.filter(function (x) { return x.id === $('technique').value; })[0]; if (t && t.param) { paramSpec[t.id] = clamp(parseFloat(this.value) || t.param.value, t.param.min, t.param.max); this.value = paramSpec[t.id]; newRun(); } });
+  $('btnPlay').addEventListener('click', function () { if (playing) pausePlayback(); else startPlayback(); });
+  $('btnStep').addEventListener('click', function () { stepBy(resMonths()); });
+  $('btnRestart').addEventListener('click', function () { if (!sim) return; pausePlayback(); shown = 0; render(); startPlayback(); });
+  $('btnNew').addEventListener('click', newRun);
+  $('scrub').addEventListener('input', function () { if (!sim) return; pausePlayback(); shown = clamp(parseInt(this.value, 10) || 0, 0, sim.M); render(); });
+  $('speed').addEventListener('input', function () { $('speedVal').textContent = this.value; });
+  $('resolution').addEventListener('change', function () { if (!playing && sim) render(); });
+  window.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') { if (e.key === ' ' && e.target.type === 'range') {} else return; }
+    if (e.key === ' ') { e.preventDefault(); if (playing) pausePlayback(); else startPlayback(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); stepBy(resMonths()); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); stepBy(-resMonths()); }
+    else if (e.key === 'Home') { e.preventDefault(); stepBy(-(sim ? sim.M : 0)); }
+    else if (e.key === 'End') { e.preventDefault(); stepBy(sim ? sim.M : 0); }
+  });
+  var resizeTimer = null;
+  window.addEventListener('resize', function () { if (resizeTimer) clearTimeout(resizeTimer); resizeTimer = setTimeout(function () { if (sim) render(); }, 150); });
+  window.__onTheme = function () { if (sim) render(); };
+  newRun();
+
+})();
+</script>
+<script src="/shared/usearch.js" data-root="../../../../../"></script>
+</body>
+</html>

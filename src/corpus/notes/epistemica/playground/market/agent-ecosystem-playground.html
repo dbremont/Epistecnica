@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Ecosystem Playground</title>
+  <link rel="icon" href="/img/favicon.ico">
+  <script>document.documentElement.dataset.theme = localStorage.getItem('epistecnica-theme') === 'light' ? 'light' : 'dark';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #04050A; --bg-surface: #0B0D14; --bg-card: #11141D;
+      --text-primary: #E2E4EB; --text-secondary: #8A8FA6; --text-muted: #737891;
+      --accent-gold: #C5A467; --accent-gold-dim: rgba(197,164,103,0.15);
+      --accent-cyan: #5BF0E7; --accent-cyan-dim: rgba(91,240,231,0.10);
+      --border-subtle: rgba(255,255,255,0.07); --card-bg: rgba(11,13,20,0.72);
+      --nav-bg: rgba(4,5,10,0.82); --footer-bg: rgba(4,5,10,0.70);
+      --danger: #f87171;
+      --tile-up-rgb: 91,240,231; --tile-down-rgb: 244,113,113;
+      --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace;
+    }
+    html[data-theme="light"] {
+      --bg-void: #F7F5F0; --bg-surface: #F1EEE7; --bg-card: #FFFFFF;
+      --text-primary: #1A1D24; --text-secondary: #4A4F5E; --text-muted: #7A7F8E;
+      --accent-gold: #9A7B3F; --accent-gold-dim: rgba(154,123,63,0.12);
+      --accent-cyan: #0E7C72; --accent-cyan-dim: rgba(14,124,114,0.08);
+      --border-subtle: rgba(20,22,30,0.10); --card-bg: rgba(255,255,255,0.78);
+      --nav-bg: rgba(247,245,240,0.85); --footer-bg: rgba(247,245,240,0.75);
+      --danger: #b3261e;
+      --tile-up-rgb: 14,124,114; --tile-down-rgb: 179,38,30;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-void); }
+    body { font-family: var(--font-body); background: var(--bg-void); color: var(--text-primary); min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .site-nav { position: sticky; top: 0; z-index: 60; background: var(--nav-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-subtle); }
+    .nav-inner { max-width: 1220px; margin: 0 auto; padding: 0.95rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-size: 1.2rem; }
+    .nav-mark { height: 26px; width: auto; }
+    .nav-brand em { font-style: italic; color: var(--accent-gold); }
+    .nav-right { display: flex; align-items: center; gap: 1.2rem; }
+    .theme-toggle { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.45rem 0.75rem; cursor: pointer; }
+    .theme-toggle:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .layout { position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1220px; margin: 0 auto; padding: 2.5rem 2rem 3.5rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.2rem; }
+    .crumbs a:hover { color: var(--accent-cyan); }
+    .crumbs .sep { margin: 0 0.35em; opacity: 0.5; } .crumbs .here { color: var(--accent-gold); }
+    h1.note-title { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 2rem; }
+    .note-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: -1.2rem 0 2rem; position: relative; top: 0.8rem; }
+    .chip { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.35rem 0.7rem; }
+    blockquote.intro { margin: 0 0 1.8rem; padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--accent-gold); font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.6; color: var(--text-secondary); max-width: 86ch; }
+    blockquote.intro a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .panel { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .panel h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.55rem; line-height: 1.2; margin-bottom: 0.45rem; }
+    .chart-note { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 0.7rem; max-width: 92ch; }
+    .chart-note b { color: var(--text-primary); font-weight: 500; }
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem 0.9rem; align-items: end; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); }
+    .field input, .field select { width: 100%; padding: 0.5rem 0.6rem; background: var(--bg-void); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 8px; font-family: var(--font-mono); font-size: 12px; }
+    .field input:focus, .field select:focus { border-color: var(--accent-cyan); outline: none; }
+    .field input[type="range"] { accent-color: var(--accent-cyan); padding: 0; border: 0; height: 32px; cursor: pointer; background: transparent; }
+    .control-bar { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+    .btn { padding: 0.55rem 0.95rem; border-radius: 8px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; border: 1px solid transparent; }
+    .btn.primary { background: var(--accent-gold); color: #0B0D14; border-color: var(--accent-gold); }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.ghost { background: transparent; color: var(--text-secondary); border-color: var(--border-subtle); }
+    .btn.ghost:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+    .run-meta { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.06em; color: var(--text-muted); margin-left: auto; }
+    .timeline { margin-top: 0.9rem; }
+    .timeline input[type="range"] { width: 100%; accent-color: var(--accent-gold); cursor: pointer; height: 22px; }
+    .timeline-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); margin-top: 0.15rem; }
+    .timeline-row #dateInfo { color: var(--accent-gold); }
+    .kbd-hint { margin-top: 0.55rem; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.03em; color: var(--text-muted); line-height: 1.6; }
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; align-items: stretch; }
+    .stat { background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 0.8rem 0.9rem; min-height: 104px; }
+    .stat-label { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.35rem; }
+    .stat-value { font-family: var(--font-display); font-size: 1.65rem; line-height: 1.1; color: var(--text-primary); }
+    .stat-sub { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); margin-top: 0.35rem; line-height: 1.55; }
+    .chart-box { position: relative; width: 100%; height: 340px; }
+    .chart-box.tall { height: 380px; }
+    .chart-box canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
+    .chart-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card-bg); border: 1px solid var(--border-subtle); border-radius: 9px; padding: 0.5rem 0.65rem; font-family: var(--font-mono); font-size: 9.5px; line-height: 1.55; color: var(--text-secondary); box-shadow: 0 8px 28px rgba(0,0,0,0.28); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-width: 150px; max-width: 280px; }
+    .chart-tip .tt-date { color: var(--accent-gold); margin-bottom: 0.25rem; letter-spacing: 0.04em; }
+    .chart-tip .tt-row { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+    .chart-tip .tt-name { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .chart-tip .tt-name i { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+    .chart-tip .tt-val { color: var(--text-primary); white-space: nowrap; }
+    .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+    .chart-grid .panel { margin-bottom: 0; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin-top: 0.7rem; font-family: var(--font-mono); font-size: 9.5px; color: var(--text-secondary); min-height: 22px; align-items: center; }
+    .legend .li { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .legend .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+    .legend-empty { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
+    .hidden { display: none !important; }
+    .neg { color: var(--danger); }
+    .pos { color: var(--accent-cyan); }
+    .muted { color: var(--text-muted); }
+    .table-wrap { overflow-x: auto; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+    table.data th { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 400; text-align: right; padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+    table.data th:first-child { text-align: left; }
+    table.data td { padding: 0.45rem 0.55rem; border-bottom: 1px solid var(--border-subtle); text-align: right; font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); white-space: nowrap; }
+    table.data td:first-child { text-align: left; font-family: var(--font-body); font-size: 12px; color: var(--text-primary); }
+    table.data tr:last-child td { border-bottom: 0; }
+    .ref-list { list-style: none; margin: 0.2rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+    .ref-list li { position: relative; padding-left: 0.9rem; font-size: 0.82rem; line-height: 1.55; color: var(--text-secondary); }
+    .ref-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent-gold); }
+    .ref-list a { color: var(--accent-cyan); border-bottom: 1px solid var(--accent-cyan-dim); }
+    .ref-list a:hover { border-bottom-color: var(--accent-cyan); }
+    .site-footer { border-top: 1px solid var(--border-subtle); background: var(--footer-bg); position: relative; z-index: 1; }
+    .site-footer .foot-inner { max-width: 1220px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+    .site-footer a:hover { color: var(--accent-cyan); }
+    @media (max-width: 900px) {
+      .chart-grid { grid-template-columns: 1fr; }
+      .chart-box { height: 290px; }
+      .chart-box.tall { height: 320px; }
+      .run-meta { margin-left: 0; flex-basis: 100%; }
+    }
+    @media (max-width: 600px) {
+      .layout { padding-left: 1rem; padding-right: 1rem; }
+      .nav-inner { padding-left: 1rem; padding-right: 1rem; }
+    }
+
+    .tech-desc { font-size: 0.8rem; line-height: 1.6; color: var(--text-secondary); margin: 0.25rem 0 0.85rem; min-height: 6.5em; max-width: 94ch; }
+    .tech-desc b { color: var(--text-primary); font-weight: 500; }
+</style>
+  <link rel="stylesheet" href="/shared/usearch.css">
+</head>
+<body>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../../../../"><img class="nav-mark" src="/img/mark-alpha.png" alt="">Episte<em>cnica</em></a>
+    <div class="nav-right">
+      <div class="usearch-wrap">
+        <svg class="usearch-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="usearch" placeholder="search everything…  ( / · r dice )" aria-label="Universal search" role="combobox" aria-expanded="false" aria-controls="usearch-drop" aria-autocomplete="list" aria-haspopup="listbox" autocomplete="off">
+        <button type="button" id="usurprise" title="Surprise me — open a random entry (r)" aria-label="Open a random entry" disabled><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+        <div class="usearch-drop" id="usearch-drop" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="layout" id="layout">
+  <div class="crumbs"><a href="/explorer.html">notes</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica">epistemica</a> <span class="sep">/</span> <a href="/explorer.html?dir=notes/epistemica/playground">playground</a> <span class="sep">/</span> <a href="index.html">market</a> <span class="sep">/</span> <span class="here">agent ecosystem</span></div>
+  <h1 class="note-title">Agent Ecosystem</h1>
+  <div class="note-meta"><span class="chip">live note</span><span class="chip">playground</span><span class="chip">market</span><span class="chip">#finance</span><span class="chip">#agents</span></div>
+  <blockquote class="intro">The <b>agent ecosystem</b> aspect: bubbles, crashes and excess volatility emerging from interacting beliefs rather than fundamentals alone. Pick a technique — chartists vs fundamentalists, Kirman herding, or the minority game — and watch the population and the price co-evolve.</blockquote>
+
+  <section class="panel">
+    <h2>Simulation</h2>
+    <div class="controls-grid">
+      <div class="field"><label for="technique">Technique</label><select id="technique"></select></div>
+      <div class="field"><label for="seed">Seed</label><input id="seed" type="number" min="1" max="9999" step="1" value="7"></div>
+      <div class="field"><label for="steps">Steps</label><input id="steps" type="number" min="200" max="3000" step="100" value="1200"></div>
+      <div class="field" id="paramField"><label for="techParam" id="paramLabel">Parameter</label><input id="techParam" type="number" value="4"></div>
+      <div class="field"><label for="resolution">Resolution</label>
+        <select id="resolution"><option value="1">Every step</option><option value="10">10 steps</option><option value="50">50 steps</option></select>
+      </div>
+      <div class="field"><label for="speed">Speed — <span id="speedVal">30</span> steps / sec</label><input id="speed" type="range" min="1" max="120" step="1" value="30"></div>
+    </div>
+    <p class="tech-desc" id="techDesc"></p>
+    <div class="control-bar">
+      <button type="button" class="btn primary" id="btnPlay">▶ Start</button>
+      <button type="button" class="btn ghost" id="btnStep">Step ▸</button>
+      <button type="button" class="btn ghost" id="btnRestart">Restart</button>
+      <button type="button" class="btn ghost" id="btnNew">New run</button>
+      <div class="run-meta" id="runMeta"></div>
+    </div>
+    <div class="timeline">
+      <input id="scrub" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline through the simulation">
+      <div class="timeline-row"><span id="dayInfo">—</span><span id="dateInfo">—</span></div>
+      <div class="kbd-hint">Space play / pause · ← → step · Home / End jump · hover the price chart for values · click it to jump</div>
+    </div>
+  </section>
+
+  <div class="stats-grid">
+    <div class="stat"><div class="stat-label" id="sl1">—</div><div class="stat-value" id="sv1">—</div><div class="stat-sub" id="ss1">—</div></div>
+    <div class="stat"><div class="stat-label" id="sl2">—</div><div class="stat-value" id="sv2">—</div><div class="stat-sub" id="ss2">—</div></div>
+    <div class="stat"><div class="stat-label" id="sl3">—</div><div class="stat-value" id="sv3">—</div><div class="stat-sub" id="ss3">—</div></div>
+    <div class="stat"><div class="stat-label" id="sl4">—</div><div class="stat-value" id="sv4">—</div><div class="stat-sub" id="ss4">—</div></div>
+    <div class="stat"><div class="stat-label" id="sl5">—</div><div class="stat-value" id="sv5">—</div><div class="stat-sub" id="ss5">—</div></div>
+  </div>
+
+  <section class="panel">
+    <h2>Price</h2>
+    <p class="chart-note" id="priceNote">Price up to the current step.</p>
+    <div class="chart-box tall"><canvas id="priceCanvas" aria-label="Price over time"></canvas><div class="chart-tip" id="priceTip" hidden></div></div>
+    <div class="legend" id="priceLegend"></div>
+  </section>
+
+  <div class="chart-grid">
+    <section class="panel">
+      <h2 id="shareTitle">—</h2>
+      <p class="chart-note" id="shareNote"></p>
+      <div class="chart-box"><canvas id="shareCanvas" aria-label="Agent population share"></canvas></div>
+      <div class="legend" id="shareLegend"></div>
+    </section>
+    <section class="panel">
+      <h2>Reading the technique</h2>
+      <p class="chart-note" id="readNote"></p>
+    </section>
+  </div>
+
+  <section class="panel" id="references">
+    <h2>References</h2>
+    <ul class="ref-list">
+      <li><a href="index.html">Market Simulations</a> — the aspect-based notebook index.</li>
+      <li>Brock, W. A., &amp; Hommes, C. H. (1998). <a href="https://doi.org/10.1016/S0167-2681(97)00051-6">Heterogeneous beliefs and routes to chaos in a simple asset pricing model</a>. <em>Journal of Economic Dynamics and Control</em>, 22(8–9), 1235–1274 — chartists, fundamentalists and adaptive beliefs.</li>
+      <li>Kirman, A. (1993). <a href="https://doi.org/10.2307/2938437">Ants, Rationality, and Recruitment</a>. <em>Quarterly Journal of Economics</em>, 108(1), 137–156 — herding, recruitment and sentiment swings.</li>
+      <li>Challet, D., &amp; Zhang, Y.-C. (1997). <a href="https://doi.org/10.1103/PhysRevE.56.1339">Emergence of cooperation and organization in an evolutionary game</a>. <em>Physical Review E</em>, 56(6), 1339–1348 — the minority game.</li>
+      <li>Lux, T., &amp; Marchesi, M. (2000). <a href="https://doi.org/10.1088/1469-7688/1/1/304">Volatility clustering in financial markets: a microsimulation of interacting agents</a>. <em>International Journal of Theoretical and Applied Finance</em>, 3(4), 675–702 — interacting chartists and fundamentalists.</li>
+      <li>Arthur, W. B. (1994). <a href="https://doi.org/10.1007/BF01236366">Inductive reasoning and bounded rationality</a>. <em>American Economic Review</em>, 84(2), 406–411 — the El Farol problem.</li>
+      <li><a href="/view.html?p=notes/epistemica/simulation/simulation.md">Simulation</a> — the epistemic reading of simulation.</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer class="site-footer"><div class="foot-inner"><div>Episte<em style="color:var(--accent-gold);font-style:italic">cnica</em> &middot; market playground</div><a href="index.html">&larr; MARKET</a></div></footer>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var DARK_COLORS = ['#5BF0E7', '#C5A467', '#B48EF0', '#F78C6C', '#A3E635', '#F472B6', '#60A5FA', '#FACC15', '#FB7185', '#38BDF8', '#C084FC', '#2DD4BF'];
+  var LIGHT_COLORS = ['#0E7C72', '#9A7B3F', '#6D4AA8', '#C2410C', '#4D7C0F', '#BE185D', '#1D4ED8', '#A16207', '#BE123C', '#0369A1', '#7E22CE', '#0F766E'];
+  var PALETTE = DARK_COLORS.slice();
+  function applyPalette() { PALETTE = (document.documentElement.dataset.theme === 'light' ? LIGHT_COLORS : DARK_COLORS).slice(); }
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function normal(r) { var u = Math.max(1e-12, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function pct(v, d) { if (!Number.isFinite(v)) return '—'; d = d === undefined ? 1 : d; return (v * 100).toFixed(d) + '%'; }
+  function signedPct(v, d) { var s = pct(v, d); return v > 0 ? '+' + s : s; }
+  function fitCanvas(cv) {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), rect = cv.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    cv.width = Math.round(rect.width * dpr); cv.height = Math.round(rect.height * dpr);
+    var ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { ctx: ctx, w: rect.width, h: rect.height };
+  }
+  function drawGrid(ctx, X, Y, W, H, pad, yVals, yFmt, xTicks, xFmt) {
+    var cBorder = css('--border-subtle'), cMuted = css('--text-muted');
+    ctx.lineWidth = 1; ctx.strokeStyle = cBorder;
+    ctx.font = '10px ' + css('--font-mono'); ctx.fillStyle = cMuted;
+    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    yVals.forEach(function (v) {
+      var y = Y(v);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      ctx.fillText(yFmt(v), pad.l - 7, y);
+    });
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    xTicks.forEach(function (tk) { ctx.fillText(xFmt ? xFmt(tk.label) : tk.label, X(tk.t), H - pad.b + 8); });
+    ctx.strokeStyle = cBorder; ctx.strokeRect(pad.l, pad.t, W - pad.l - pad.r, H - pad.t - pad.b);
+  }
+
+  (function () {
+    var toggle = $('themeToggle'), label = $('themeLabel');
+    function apply() { label.textContent = document.documentElement.dataset.theme === 'light' ? 'DARK' : 'LIGHT'; }
+    toggle.addEventListener('click', function () {
+      var root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('epistecnica-theme', root.dataset.theme); } catch (e) {}
+      apply(); applyPalette();
+      if (window.__onTheme) window.__onTheme();
+    });
+    apply();
+  })();
+  applyPalette();
+
+  
+  var TECHS = [
+    { id: 'bh', name: 'Chartists vs fundamentalists', param: { key: 'beta', label: 'Intensity of choice β', min: 0.5, max: 20, step: 0.5, value: 4 },
+      desc: 'Two types of traders — fundamentalists who bet on reversion to fundamental value and chartists who extrapolate recent returns — update their beliefs by how well each rule has recently paid. Price moves with the demand of the prevailing beliefs.',
+      read: 'Watch the price against fundamental value and the chartist share (next chart). When chartists take over, momentum pushes price away from the fundamental — a bubble — until the fundamentalists’ reversion signal becomes profitable enough to pull them back; that is the endogenous crash. Raise β to make the population switch faster.' },
+    { id: 'kirman', name: 'Herding (Kirman ants)', param: { key: 'herd', label: 'Herding probability', min: 0.05, max: 0.95, step: 0.05, value: 0.45 },
+      desc: 'Agents are either bullish or bearish. Each step one agent either copies a randomly chosen other agent (herding) or switches independently; price follows the majority sentiment plus noise.',
+      read: 'Watch the bull share (next chart) and the price. Unlike a random walk, the sentiment can stay near an extreme for a long time because imitation reinforces itself, then flip; the price inherits those persistent swings as bubbles and crashes.' },
+    { id: 'minority', name: 'Minority game (El Farol)', param: { key: 'memory', label: 'Memory length m', min: 2, max: 6, step: 1, value: 3 },
+      desc: 'Agents choose among strategies that map recent history to buy or stay out. The crowded side loses, so returns reward the minority; price accumulates those minority-game returns.',
+      read: 'Watch attendance (next chart): around half the agents choose buy most of the time, and price drifts through the small imbalances. Memory length controls how many past patterns the strategies can distinguish — longer memory makes the ecology of strategies more complex.' }
+  ];
+  var paramSpec = {};
+
+  function runBH(p, rng) {
+    var D = p.steps, beta = p.param;
+    var price = new Float64Array(D + 1), fair = new Float64Array(D + 1), share = new Float32Array(D + 1), rets = new Float32Array(D + 1);
+    var F = 100, P = 100, prevP = 100, nC = 0.5, Uc = 0, Uf = 0;
+    price[0] = 100; fair[0] = 100; share[0] = 0.5;
+    var gC = 7.0, gF = 0.8, maxR = 0.06;
+    for (var t = 1; t <= D; t++) {
+      F *= 1 + 0.0004 + 0.008 * normal(rng);
+      var mom = prevP > 0 ? P / prevP - 1 : 0;
+      var gap = (F - P) / P;
+      var Ec = gC * mom, Ef = gF * gap;
+      var demand = nC * Ec + (1 - nC) * Ef;
+      var r = maxR * Math.tanh(demand) + 0.004 * normal(rng);
+      prevP = P; P *= 1 + r;
+      Uc = 0.97 * Uc + 100 * Ec * r;
+      Uf = 0.97 * Uf + 100 * Ef * r;
+      var diff = clamp(beta * (Uc - Uf), -30, 30);
+      nC = 1 / (1 + Math.exp(-diff));
+      price[t] = P; fair[t] = F; share[t] = nC; rets[t] = r;
+    }
+    return { tech: 'bh', D: D, price: price, fair: fair, share: share, rets: rets };
+  }
+
+  function runKirman(p, rng) {
+    var D = p.steps, herd = p.param, N = 101, eps = 0.02;
+    var st = new Uint8Array(N), bulls = 0, i;
+    for (i = 0; i < N; i++) { st[i] = rng() < 0.5 ? 1 : 0; bulls += st[i]; }
+    var price = new Float64Array(D + 1), share = new Float32Array(D + 1), rets = new Float32Array(D + 1);
+    var P = 100; price[0] = P; share[0] = bulls / N;
+    for (var t = 1; t <= D; t++) {
+      var i1 = Math.floor(rng() * N);
+      if (rng() < herd) {
+        var i2 = Math.floor(rng() * (N - 1)); if (i2 >= i1) i2++;
+        if (st[i1] !== st[i2]) { if (st[i2]) { st[i1] = 1; bulls++; } else { st[i1] = 0; bulls--; } }
+      } else if (rng() < eps) {
+        if (st[i1]) { st[i1] = 0; bulls--; } else { st[i1] = 1; bulls++; }
+      }
+      var x = bulls / N, sentiment = 2 * x - 1;
+      var r = 0.002 * sentiment + 0.003 * normal(rng);
+      P *= 1 + r;
+      price[t] = P; share[t] = x; rets[t] = r;
+    }
+    return { tech: 'kirman', D: D, price: price, fair: null, share: share, rets: rets };
+  }
+
+  function runMinority(p, rng) {
+    var D = p.steps, mem = Math.round(p.param), M = 1 << mem, N = 101, S = 2;
+    var strat = [], scores = [];
+    for (var a = 0; a < N; a++) {
+      var st = [], sc = [];
+      for (var s = 0; s < S; s++) { var arr = new Uint8Array(M); for (var j = 0; j < M; j++) arr[j] = rng() < 0.5 ? 1 : 0; st.push(arr); sc.push(0); }
+      strat.push(st); scores.push(sc);
+    }
+    var price = new Float64Array(D + 1), share = new Float32Array(D + 1), rets = new Float32Array(D + 1);
+    var P = 100, hist = 0; price[0] = P; share[0] = 0;
+    for (var t = 1; t <= D; t++) {
+      var A = 0, actions = new Uint8Array(N), choice = new Uint8Array(N);
+      for (a = 0; a < N; a++) {
+        var sc = scores[a], pick = sc[0] > sc[1] ? 0 : (sc[1] > sc[0] ? 1 : (rng() < 0.5 ? 0 : 1));
+        choice[a] = pick; var act = strat[a][pick][hist]; actions[a] = act; A += act;
+      }
+      var win = A < N - A ? 1 : 0;
+      for (a = 0; a < N; a++) {
+        for (s = 0; s < S; s++) if (strat[a][s][hist] === win) scores[a][s] += 1;
+      }
+      var att = A / N;
+      var r = 0.01 * (0.5 - att) + 0.0005 + 0.002 * normal(rng);
+      P *= 1 + r; price[t] = P; share[t] = att; rets[t] = r;
+      hist = ((hist << 1) | (A > N - A ? 1 : 0)) & (M - 1);
+    }
+    return { tech: 'minority', D: D, price: price, fair: null, share: share, rets: rets };
+  }
+
+  function runSim(p) {
+    var rng = mulberry32((p.seed ^ 0x7E57A6) >>> 0);
+    var sim;
+    if (p.technique === 'bh') sim = runBH(p, rng);
+    else if (p.technique === 'kirman') sim = runKirman(p, rng);
+    else sim = runMinority(p, rng);
+    sim.params = p; sim.tech = TECHS.filter(function (x) { return x.id === p.technique; })[0];
+    return sim;
+  }
+
+  var sim = null, shown = 0, playing = false, rafId = null, lastTs = 0, acc = 0, lastDraw = 0;
+  var hover = { day: -1, mx: 0, my: 0 }, hoverPending = false;
+  var PP = { l: 58, r: 20 };
+  function resSteps() { return clamp(parseInt($('resolution').value, 10) || 1, 1, 50); }
+  function speedSteps() { return clamp(parseFloat($('speed').value) || 30, 1, 120); }
+  function updatePlayButton() { $('btnPlay').textContent = playing ? '❚❚ Pause' : (shown === 0 ? '▶ Start' : '▶ Play'); }
+
+  function syncTechFields() {
+    var tech = TECHS.filter(function (x) { return x.id === $('technique').value; })[0] || TECHS[0];
+    $('techDesc').innerHTML = '<b>' + tech.name + '</b> — ' + tech.desc;
+    $('readNote').innerHTML = tech.read;
+    $('paramLabel').textContent = tech.param.label;
+    var input = $('techParam');
+    input.disabled = false; input.min = tech.param.min; input.max = tech.param.max; input.step = tech.param.step;
+    input.value = paramSpec[tech.id] != null ? paramSpec[tech.id] : tech.param.value;
+    if (tech.id === 'bh') {
+      $('priceNote').textContent = 'Market price (cyan) against fundamental value (dashed gold), up to the current step.';
+      $('shareTitle').textContent = 'Chartist share';
+      $('shareNote').textContent = 'Fraction of agents using the chartist (trend-following) rule — the population switches with recent performance.';
+    } else if (tech.id === 'kirman') {
+      $('priceNote').textContent = 'Market price up to the current step.';
+      $('shareTitle').textContent = 'Bullish share';
+      $('shareNote').textContent = 'Fraction of agents in the bullish state; herding lets sentiment stay high or low and then flip.';
+    } else {
+      $('priceNote').textContent = 'Market price accumulated from minority-game returns, up to the current step.';
+      $('shareTitle').textContent = 'Attendance (share choosing buy)';
+      $('shareNote').textContent = 'Fraction of agents choosing the crowded action; the dashed line marks half, the minority side wins.';
+    }
+  }
+  function readParams() {
+    var tech = TECHS.filter(function (x) { return x.id === $('technique').value; })[0] || TECHS[0];
+    var seed = parseInt($('seed').value, 10); if (!Number.isFinite(seed)) seed = 7;
+    var steps = clamp(parseInt($('steps').value, 10) || 1200, 200, 3000);
+    var param = clamp(parseFloat($('techParam').value) || tech.param.value, tech.param.min, tech.param.max);
+    paramSpec[tech.id] = param;
+    return { technique: tech.id, seed: seed, steps: steps, param: param };
+  }
+
+  function xTicks(D) {
+    var n = 5, out = [];
+    for (var i = 0; i <= n; i++) { var t = Math.round(D * i / n); out.push({ t: t, label: i === 0 ? 'start' : String(t) }); }
+    return out;
+  }
+  function drawPrice() {
+    var cv = $('priceCanvas'), dims = fitCanvas(cv); if (!dims || !sim) return;
+    var ctx = dims.ctx, W = dims.w, H = dims.h, pad = { l: PP.l, r: PP.r, t: 16, b: 30 };
+    var D = sim.D, i, lo = Infinity, hi = -Infinity;
+    for (i = 0; i <= D; i++) { if (sim.price[i] < lo) lo = sim.price[i]; if (sim.price[i] > hi) hi = sim.price[i]; if (sim.fair && sim.fair[i] < lo) lo = sim.fair[i]; if (sim.fair && sim.fair[i] > hi) hi = sim.fair[i]; }
+    var span = (hi - lo) || 1; lo -= span * 0.08; hi += span * 0.08;
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 0 ? pw / 2 : t / D * pw); }
+    function Y(v) { return pad.t + (hi - v) / (hi - lo) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    var yVals = []; for (var g = 0; g <= 4; g++) yVals.push(lo + (hi - lo) * g / 4);
+    drawGrid(ctx, X, Y, W, H, pad, yVals, function (v) { return v.toFixed(1); }, xTicks(D), function (s) { return s; });
+    if (sim.fair) {
+      ctx.strokeStyle = PALETTE[1]; ctx.lineWidth = 1.5; ctx.setLineDash([5, 4]); ctx.beginPath();
+      for (i = 0; i <= shown; i++) { var fx = X(i), fy = Y(sim.fair[i]); if (i === 0) ctx.moveTo(fx, fy); else ctx.lineTo(fx, fy); }
+      ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.strokeStyle = PALETTE[0]; ctx.lineWidth = 1.9; ctx.lineJoin = 'round'; ctx.beginPath();
+    for (i = 0; i <= shown; i++) { var px = X(i), py = Y(sim.price[i]); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.fillStyle = PALETTE[0]; ctx.beginPath(); ctx.arc(X(shown), Y(sim.price[shown]), 3.4, 0, Math.PI * 2); ctx.fill();
+    if (hover.day >= 0 && hover.day <= shown) {
+      var hx = X(hover.day);
+      ctx.strokeStyle = css('--text-muted'); ctx.globalAlpha = 0.55; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
+      ctx.beginPath(); ctx.moveTo(hx, pad.t); ctx.lineTo(hx, H - pad.b); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+      ctx.fillStyle = PALETTE[0]; ctx.beginPath(); ctx.arc(hx, Y(sim.price[hover.day]), 3.1, 0, Math.PI * 2); ctx.fill();
+      if (sim.fair) { ctx.fillStyle = PALETTE[1]; ctx.beginPath(); ctx.arc(hx, Y(sim.fair[hover.day]), 3.1, 0, Math.PI * 2); ctx.fill(); }
+    }
+    var legend = '<span class="li"><span class="sw" style="background:' + PALETTE[0] + '"></span>price</span>';
+    if (sim.fair) legend += '<span class="li"><span class="sw" style="background:' + PALETTE[1] + '"></span>fundamental value</span>';
+    $('priceLegend').innerHTML = legend;
+  }
+  function drawShare() {
+    var cv = $('shareCanvas'), dims = fitCanvas(cv); if (!dims || !sim) return;
+    var ctx = dims.ctx, W = dims.w, H = dims.h, pad = { l: 46, r: 16, t: 14, b: 28 };
+    var D = sim.D, i, color = sim.tech.id === 'bh' ? PALETTE[2] : (sim.tech.id === 'kirman' ? PALETTE[5] : PALETTE[4]);
+    var pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+    function X(t) { return pad.l + (D === 0 ? pw / 2 : t / D * pw); }
+    function Y(v) { return pad.t + (1 - v) * ph; }
+    ctx.clearRect(0, 0, W, H);
+    drawGrid(ctx, X, Y, W, H, pad, [0, 0.25, 0.5, 0.75, 1], function (v) { return Math.round(v * 100) + '%'; }, xTicks(D), function (s) { return s; });
+    if (sim.tech.id === 'minority') {
+      ctx.strokeStyle = css('--text-muted'); ctx.lineWidth = 1; ctx.setLineDash([4, 4]);
+      ctx.beginPath(); ctx.moveTo(pad.l, Y(0.5)); ctx.lineTo(W - pad.r, Y(0.5)); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.strokeStyle = color; ctx.lineWidth = 1.7; ctx.lineJoin = 'round'; ctx.beginPath();
+    for (i = 0; i <= shown; i++) { var px = X(i), py = Y(sim.share[i]); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.stroke();
+    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(X(shown), Y(sim.share[shown]), 3.1, 0, Math.PI * 2); ctx.fill();
+    var lbl = sim.tech.id === 'bh' ? 'chartist share' : (sim.tech.id === 'kirman' ? 'bullish agents' : 'buy-side attendance');
+    $('shareLegend').innerHTML = '<span class="li"><span class="sw" style="background:' + color + '"></span>' + lbl + '</span>';
+  }
+  function updateStats() {
+    var t = shown, id = sim.tech.id, labs, vals, subs, i;
+    var lastRet = sim.rets[t];
+    if (id === 'bh') {
+      var share = sim.share[t], bubble = sim.price[t] / sim.fair[t] - 1;
+      labs = ['Price', 'Fundamental value', 'Bubble (P/F − 1)', 'Chartist share', 'Last return'];
+      vals = [sim.price[t].toFixed(1), sim.fair[t].toFixed(1), signedPct(bubble, 1), pct(share, 0), signedPct(lastRet, 2)];
+      subs = ['market price', 'fundamental random walk', 'premium of price over fundamentals', 'agents following the chartist rule', 'this step'];
+    } else if (id === 'kirman') {
+      var bull = sim.share[t], sent = 2 * bull - 1;
+      labs = ['Price', 'Bullish share', 'Sentiment (2x − 1)', 'Last return', 'Herd probability'];
+      vals = [sim.price[t].toFixed(1), pct(bull, 0), signedPct(sent, 0), signedPct(lastRet, 2), sim.params.param.toFixed(2)];
+      subs = ['market price', 'fraction of bullish agents', 'bullish minus bearish share', 'this step', 'copying probability'];
+    } else {
+      var att = sim.share[t], maxA = 0;
+      for (i = 0; i <= t; i++) if (sim.share[i] > maxA) maxA = sim.share[i];
+      labs = ['Price', 'Buy-side attendance', 'Excess over half', 'Last return', 'Max attendance so far'];
+      vals = [sim.price[t].toFixed(1), pct(att, 1), signedPct(att - 0.5, 1), signedPct(lastRet, 2), pct(maxA, 1)];
+      subs = ['price accumulated from returns', 'share choosing the crowded action', 'positive = crowd on buy side', 'this step', 'peak crowding'];
+    }
+    for (i = 0; i < 5; i++) {
+      $('sl' + (i + 1)).textContent = labs[i];
+      var el = $('sv' + (i + 1)); el.textContent = vals[i];
+      el.className = 'stat-value';
+    }
+    $('dayInfo').textContent = 'Step ' + t + ' / ' + sim.D;
+    $('dateInfo').textContent = 't = ' + t;
+    var scrub = $('scrub');
+    if (parseInt(scrub.value, 10) !== t) scrub.value = t;
+  }
+  function updateHover() {
+    var tip = $('priceTip');
+    if (hover.day < 0 || hover.day > shown || !sim) { tip.hidden = true; return; }
+    var d = hover.day, id = sim.tech.id;
+    var html = '<div class="tt-date">step ' + d + '</div>' +
+      '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[0] + '"></i>price</span><span class="tt-val">' + sim.price[d].toFixed(2) + '</span></div>';
+    if (sim.fair) html += '<div class="tt-row"><span class="tt-name"><i style="background:' + PALETTE[1] + '"></i>fundamental</span><span class="tt-val">' + sim.fair[d].toFixed(2) + '</span></div>';
+    var shareLbl = id === 'bh' ? 'chartists' : (id === 'kirman' ? 'bullish' : 'attendance');
+    html += '<div class="tt-row"><span class="tt-name">' + shareLbl + '</span><span class="tt-val">' + pct(sim.share[d], 1) + '</span></div>' +
+      '<div class="tt-row"><span class="tt-name">last return</span><span class="tt-val">' + signedPct(sim.rets[d], 2) + '</span></div>';
+    tip.innerHTML = html; tip.hidden = false;
+    var box = tip.parentElement.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+    var x = hover.mx + 16; if (x + tw > box.width - 8) x = hover.mx - tw - 16;
+    tip.style.left = clamp(x, 8, Math.max(8, box.width - tw - 8)) + 'px';
+    tip.style.top = clamp(hover.my - th / 2, 8, Math.max(8, box.height - th - 8)) + 'px';
+  }
+  function render() {
+    if (!sim) return;
+    drawPrice(); drawShare(); updateStats(); updateHover();
+  }
+  function scheduleRender() {
+    if (hoverPending) return; hoverPending = true;
+    requestAnimationFrame(function () { hoverPending = false; render(); });
+  }
+  var priceCv = $('priceCanvas');
+  priceCv.addEventListener('mousemove', function (e) {
+    if (!sim) return;
+    var rect = priceCv.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
+    var pw = rect.width - PP.l - PP.r, frac = clamp((mx - PP.l) / Math.max(1, pw), 0, 1);
+    hover.day = Math.min(shown, Math.round(frac * sim.D)); hover.mx = mx; hover.my = my;
+    scheduleRender();
+  });
+  priceCv.addEventListener('mouseleave', function () { if (hover.day >= 0) { hover.day = -1; render(); } });
+  priceCv.addEventListener('click', function () { if (hover.day >= 0 && sim) { pausePlayback(); shown = hover.day; render(); } });
+
+  function loop(ts) {
+    if (!playing || !sim) { rafId = null; return; }
+    if (!lastTs) lastTs = ts;
+    var dt = Math.min(0.25, (ts - lastTs) / 1000); lastTs = ts;
+    var step = resSteps();
+    acc += dt * speedSteps();
+    var moved = false;
+    while (acc >= 1 && shown < sim.D) { acc -= 1; shown = Math.min(sim.D, shown + step); moved = true; }
+    if (shown >= sim.D) { if (playing) { playing = false; updatePlayButton(); } acc = 0; }
+    if (moved && (ts - lastDraw > 55 || !playing)) { lastDraw = ts; render(); }
+    if (playing) rafId = requestAnimationFrame(loop); else rafId = null;
+  }
+  function startPlayback() {
+    if (!sim) return;
+    if (playing) { if (!rafId) { lastTs = 0; rafId = requestAnimationFrame(loop); } return; }
+    if (shown >= sim.D) shown = 0;
+    playing = true; updatePlayButton(); lastTs = 0; acc = 0; lastDraw = 0;
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(loop);
+  }
+  function pausePlayback() { playing = false; updatePlayButton(); if (rafId) cancelAnimationFrame(rafId); rafId = null; }
+  function stepBy(delta) { if (!sim) return; pausePlayback(); shown = clamp(shown + delta, 0, sim.D); render(); }
+
+  function newRun() {
+    pausePlayback();
+    var y = window.pageYOffset;
+    sim = runSim(readParams());
+    shown = 0; hover.day = -1;
+    $('scrub').max = String(sim.D); $('scrub').value = '0';
+    $('runMeta').textContent = sim.tech.name + ' · ' + sim.params.steps + ' steps · seed ' + sim.params.seed;
+    render(); updatePlayButton();
+    if (Math.abs(window.pageYOffset - y) > 0.5) window.scrollTo(0, y);
+  }
+
+  TECHS.forEach(function (t) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.name; $('technique').appendChild(o); });
+  var hashTech = (location.hash || '').replace('#', '');
+  if (hashTech && TECHS.some(function (t) { return t.id === hashTech; })) $('technique').value = hashTech;
+  syncTechFields();
+  $('technique').addEventListener('change', function () {
+    syncTechFields();
+    if (history.replaceState) history.replaceState(null, '', '#' + this.value);
+    newRun();
+  });
+  $('techParam').addEventListener('change', function () { var t = TECHS.filter(function (x) { return x.id === $('technique').value; })[0]; if (t) { paramSpec[t.id] = clamp(parseFloat(this.value) || t.param.value, t.param.min, t.param.max); this.value = paramSpec[t.id]; newRun(); } });
+  $('btnPlay').addEventListener('click', function () { if (playing) pausePlayback(); else startPlayback(); });
+  $('btnStep').addEventListener('click', function () { stepBy(resSteps()); });
+  $('btnRestart').addEventListener('click', function () { if (!sim) return; pausePlayback(); shown = 0; render(); startPlayback(); });
+  $('btnNew').addEventListener('click', newRun);
+  $('scrub').addEventListener('input', function () { if (!sim) return; pausePlayback(); shown = clamp(parseInt(this.value, 10) || 0, 0, sim.D); render(); });
+  $('speed').addEventListener('input', function () { $('speedVal').textContent = this.value; });
+  $('resolution').addEventListener('change', function () { if (!playing && sim) render(); });
+  window.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') { if (e.key === ' ' && e.target.type === 'range') {} else return; }
+    if (e.key === ' ') { e.preventDefault(); if (playing) pausePlayback(); else startPlayback(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); stepBy(resSteps()); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); stepBy(-resSteps()); }
+    else if (e.key === 'Home') { e.preventDefault(); stepBy(-(sim ? sim.D : 0)); }
+    else if (e.key === 'End') { e.preventDefault(); stepBy(sim ? sim.D : 0); }
+  });
+  var resizeTimer = null;
+  window.addEventListener('resize', function () { if (resizeTimer) clearTimeout(resizeTimer); resizeTimer = setTimeout(function () { if (sim) render(); }, 150); });
+  window.__onTheme = function () { if (sim) render(); };
+  newRun();
+
+})();
+</script>
+<script src="/shared/usearch.js" data-root="../../../../../"></script>
+</body>
+</html>

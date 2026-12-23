@@ -24868,6 +24868,11 @@
     "summary": "Update the note and re-point its corpus links after the reorganisation.",
     "commit": "fb474e80ef44566966bf0e366d302a59fca63c87",
     "before": "fc3d3ea72f11f035841e28b3bbb62b3bc1b365aa"
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "docs",
+    "summary": "Add the Stock Market Simulation note and its playground to the references as a worked application of simulation."
    }
   ]
  },
@@ -192225,6 +192230,106 @@
     "summary": "Delete the note at nature/gamma-function.md.",
     "commit": "8dcb38c482d8d1f815e761774b709f297043c6ca",
     "before": "4befc7cf8e10ade166ba073817b6ab3021f0b8b9"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/simulation/stock-market-simulation.md",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New note: Stock Market Simulation — the seeded synthetic US equity market, its aspects (market, sectors, sub-sectors, stocks, rotation, time), generation strategies, techniques, limits and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/stock-market-simulation-playground.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New live notebook: a seeded synthetic US equity market played day by day — index, VIX proxy, breadth, sectors, sub-sectors and a sector rotation bump chart, with pause/step/start controls, resolution, speed, scrubber and references; no investment strategies."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/index.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "Add the Stock Market Simulation card to the Finance playground section, link its corpus entry, and add it to the references list."
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "Add the VTI Allocation Simulation card to the Finance playground section and list its notebook in the references."
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "Add the Market Simulations card to the Finance playground section and list the market shelf in the references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/vti-allocation-simulation-playground.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New live notebook: a seeded synthetic VTI, bond and cash allocation simulation testing eight rotation rules (buy-and-hold, static 60/40 and 80/20, trend, dual momentum, buy-the-dip, volatility targeting, band rebalancing) with day-by-day playback, interactive hover readouts, click-to-jump charts, clickable legends and tables, allocation bars, and annual returns."
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "Add per-strategy checkboxes (with All / None) to show or hide strategies across the wealth chart, legend, metrics table, annual returns, drawdown benchmark, inspect selector and leader stat."
+   },
+   {
+    "date": "2026-12-23",
+    "kind": "style",
+    "summary": "Make UI updates seamless and in-place: stable page height (reserved heights for stats, legends and tables), in-place legend/table/select updates instead of innerHTML churn, picker swatches recoloured on theme change without rebuild, and preserved scroll/focus across toggles, selections and new runs."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/market/index.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New Market Simulations shelf index: aspect-based notebook map (Risk & tails, Microstructure, Agents & ecosystems live; Volatility, Contagion, Macro, Strategy & execution planned) with technique deep-links and related-notebook links."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/market/risk-playground.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New live notebook: Risk & tails aspect with a technique picker (normal, Student-t, historical simulation, block bootstrap, EVT GPD tails), percentile fan, live distribution histogram, risk summary table, and day-by-month playback."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/market/microstructure-playground.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New live notebook: Market Microstructure aspect with a technique picker (zero-intelligence order book, market-maker inventory, informed vs noise traders), live price chart, order-book depth / inventory-P&L / mispricing diagnostics, and step-by-step playback."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/playground/market/agent-ecosystem-playground.html",
+  "logs": [
+   {
+    "date": "2026-12-23",
+    "kind": "feat",
+    "summary": "New live notebook: Agent Ecosystem aspect with a technique picker (chartists vs fundamentalists, Kirman herding, minority game), price and population-share charts, and step-by-step playback."
    }
   ]
  }
