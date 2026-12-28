@@ -24215,7 +24215,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Add index to the false-friends table as a derived quantitative representation, linked to the new Index note."
+    "summary": "Add index to the false-friends table as a derived quantitative representation, linked to the new Index note.",
+    "commit": "41eba29385ab5a929031a09585641f3f4f3cd141",
+    "before": "da5302f70fca20ae60c0145239c382e9066d2cc5"
    }
   ]
  },
@@ -190536,7 +190538,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Add the Index note to the shelf table."
+    "summary": "Add the Index note to the shelf table.",
+    "commit": "41eba29385ab5a929031a09585641f3f4f3cd141",
+    "before": "da5302f70fca20ae60c0145239c382e9066d2cc5"
    }
   ]
  },
@@ -191961,7 +191965,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Link the index row of the false-friends table to the new Index note and state that an index is defined by its construction, not by a bridge claim."
+    "summary": "Link the index row of the false-friends table to the new Index note and state that an index is defined by its construction, not by a bridge claim.",
+    "commit": "41eba29385ab5a929031a09585641f3f4f3cd141",
+    "before": "da5302f70fca20ae60c0145239c382e9066d2cc5"
    }
   ]
  },
@@ -192400,7 +192406,8 @@
    {
     "date": "2026-12-28",
     "kind": "feat",
-    "summary": "Add the note on index: reference-relative and aggregate constructions, what must be declared, and the comparison with measurement, metric, indicator, statistic and quantitative representation."
+    "summary": "Add the note on index: reference-relative and aggregate constructions, what must be declared, and the comparison with measurement, metric, indicator, statistic and quantitative representation.",
+    "commit": "41eba29385ab5a929031a09585641f3f4f3cd141"
    }
   ]
  }
