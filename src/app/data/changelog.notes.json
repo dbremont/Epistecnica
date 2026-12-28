@@ -24211,6 +24211,11 @@
     "kind": "move",
     "summary": "Move from epistemica/quantification/ to epistemica/observation/ with the measurement apparatus; capitalize the title and section headings.",
     "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Add index to the false-friends table as a derived quantitative representation, linked to the new Index note."
    }
   ]
  },
@@ -190527,6 +190532,11 @@
     "summary": "Link the new Data note from the Data Representation section and the shelf table.",
     "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee",
     "before": "c32108a713e3baf8f02019c4ad4cb6d627c11b36"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Add the Index note to the shelf table."
    }
   ]
  },
@@ -191947,6 +191957,11 @@
     "kind": "docs",
     "summary": "Retarget the finance indicator link to the merged Financial Indicator note.",
     "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Link the index row of the false-friends table to the new Index note and state that an index is defined by its construction, not by a bridge claim."
    }
   ]
  },
@@ -192376,6 +192391,16 @@
     "kind": "feat",
     "summary": "Add the general note on data: datum as uncertainty reduction, data primacy, semantic yield, the past/present/future horizons with the price-data case, and the competitive caveat.",
     "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observation/index.md",
+  "logs": [
+   {
+    "date": "2026-12-28",
+    "kind": "feat",
+    "summary": "Add the note on index: reference-relative and aggregate constructions, what must be declared, and the comparison with measurement, metric, indicator, statistic and quantitative representation."
    }
   ]
  }

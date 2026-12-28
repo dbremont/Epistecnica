@@ -57,7 +57,7 @@ tags: [note, observation, indicator, measurement, representation, validity]
 | **indicator** | binds an observable to a construct by a declared bridge claim | — |
 | **measurement** | assigns a value to an observable under a declared scale | the observable's own property, not a stand-in for another construct (see [measurement](/view.html?p=notes/epistemica/observation/measurement.md)) |
 | **measurement theory** | explains where a numerical assignment comes from and what it licenses | the account of the scale and its admissible transformations, not the bridge to a construct (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)) |
-| **index** | aggregates several indicators into one composite value | a composite form of indicator, with its own weighting and aggregation rules, not a separate scheme |
+| **index** | a constructed numerical representation relative to a reference or by aggregation (see [index](/view.html?p=notes/epistemica/observation/index.md)) | a composite index can serve as an indicator when it carries a bridge claim, but an index is defined by its construction, not by the bridge |
 | **operationalization** | fixes the procedure by which a construct is measured or identified | the procedure that defines how the construct is read, not the observable that stands for it |
 | **proxy** | substitutes one measurable quantity for another | the measured quantity is the target's own kind; the indicator's target is the construct it is evidence about |
 | **indicator function** | maps an element to 1 or 0 by set membership | a mathematical function, not an epistemic reading of a construct (see [indicator function](/view.html?p=notes/epistemica/inference/indicator-function.md)) |

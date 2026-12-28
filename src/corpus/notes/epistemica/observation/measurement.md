@@ -62,6 +62,7 @@ qa:
 | --- | --- | --- |
 | **measurement** | assigns a value to an observable under a declared scale | — |
 | **quantification** | binds a magnitude to a numeral in a unit | one class of this scheme, the one that carries a unit (see [quantification](/view.html?p=notes/epistemica/quantification/quantification.md)) |
+| **index** | a constructed numerical representation relative to a reference or by aggregation | a derived quantitative representation built from measurements, not a direct assignment of a value to an observable (see [index](/view.html?p=notes/epistemica/observation/index.md)) |
 | **categorization** | assigns a label to an observable | one class, equality alone, no unit (see [categorization](/view.html?p=notes/epistemica/quantification/categorization.md)) |
 | **ordering** | assigns a rank to an observable | one class, order without distance (see [ordering](/view.html?p=notes/epistemica/quantification/ordering.md)) |
 | **measurement theory** | explains where a numerical assignment comes from | the representational account of the map, not the scheme it analyses (see [measurement theory](/view.html?p=notes/epistemica/observation/measurement-theory.md)) |
