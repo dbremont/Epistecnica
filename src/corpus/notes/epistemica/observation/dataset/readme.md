@@ -7,7 +7,7 @@ order: 0
 
 > **Dataset** is the source shelf of [Observation & Data Representation](/view.html?p=notes/epistemica/observation/readme.md): the places the inquiry's observations are drawn from and the record types and classifications the collected records are filed under. The practice decides what to observe, what to collect, how to measure, how to transform and how to represent; this directory keeps the sources and the records themselves, so the choice of source is recorded and can be argued with.
 
-> Collection is not selection: a source that is easy to collect from is not thereby the source that answers the question. Each source is filed here with what it supplies and where its record stops.
+> Collection is not selection: a source that is easy to collect from is not thereby the source that answers the question. Each source is filed here with what it supplies and where its record stops. What a source can distinguish for a question is the test in [Data](/view.html?p=notes/epistemica/observation/data.md).
 
 ## Sources
 

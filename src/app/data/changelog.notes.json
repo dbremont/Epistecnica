@@ -16486,6 +16486,11 @@
     "kind": "move",
     "summary": "Move from epistemica/data/data-based-modeling-dbm.md: the collection inventory, the design, the dated cases and the routines that produce them are one observation scope, not a separate data shelf.",
     "commit": "f9ad0083bd03a85362abc15c2ca102b3cc3e9972"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Point the stub at the new Data note on the observation shelf."
    }
   ]
  },
@@ -19082,6 +19087,11 @@
     "kind": "move",
     "summary": "Move from epistemica/observational/data.md: the scope is renamed inference — it estimates, models and tests from data, while observation is the practice that produces the data (epistemica/observation/); the master note is retitled Inference.",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Cross-link the observation-shelf Data note from the inference-shelf entry."
    }
   ]
  },
@@ -25987,6 +25997,11 @@
     "summary": "Add the Berkshire Hathaway Shareholder Letters to the Sources table and References.",
     "commit": "779e2a144ed5f1b451ac0d357091c9de946c7469",
     "before": "238ff996412d77a0ca38824e0f330212e015c5db"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Link the new Data note as the test of what a source can distinguish for a question."
    }
   ]
  },
@@ -190499,6 +190514,11 @@
     "summary": "Add the Indicator note to the shelf table.",
     "commit": "833dc87cb2d2b6d842395f48fdb6c525edc855fe",
     "before": "4ce929289a2613202baad0b52b4568836096e106"
+   },
+   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "summary": "Link the new Data note from the Data Representation section and the shelf table."
    }
   ]
  },
@@ -192337,6 +192357,16 @@
     "date": "2026-12-23",
     "kind": "feat",
     "summary": "New live notebook: Agent Ecosystem aspect with a technique picker (chartists vs fundamentalists, Kirman herding, minority game), price and population-share charts, and step-by-step playback."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/observation/data.md",
+  "logs": [
+   {
+    "date": "2026-12-28",
+    "kind": "feat",
+    "summary": "Add the general note on data: datum as uncertainty reduction, data primacy, semantic yield, the past/present/future horizons with the price-data case, and the competitive caveat."
    }
   ]
  }

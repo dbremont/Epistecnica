@@ -40,7 +40,7 @@ order: 0
 
 ## Data Representation
 
-> **Data representation** turns what was registered into what the model consumes. It has two halves: the **transformation**, which computes a new quantity from the observations, and the **form**, which fixes how that quantity is carried.
+> **Data representation** turns what was registered into what the model consumes. It has two halves: the **transformation**, which computes a new quantity from the observations, and the **form**, which fixes how that quantity is carried. What a datum is, and what a dataset can distinguish for a question, is the subject of [Data](/view.html?p=notes/epistemica/observation/data.md).
 
 > The transformations are ordinary and consequential: a difference (change over a period), a ratio (price to earnings, signal to noise), a deflation (nominal to real), a standardisation (a z-score, a min–max), an aggregation (a sum, a mean, an index), a re-expression (a logarithm). The forms are equally ordinary: a table, a time series, a distribution, an indicator, a matrix, a text corpus. The [inference shelf](/view.html?p=notes/epistemica/inference/inference.md) owns what is done with them — estimation, modelling, testing; smoothing the series into an estimate of the underlying signal is one of those estimation steps, in [Smoothing](/view.html?p=notes/epistemica/inference/smoothing/readme.md). [Validation](/view.html?p=notes/epistemica/validation/validation.md) owns whether what is done holds. Representation owns the step before both: the choice that decides what any later inference is even able to say.
 
@@ -85,6 +85,7 @@ order: 0
 | [Observation Domain Map](/corpus/notes/epistemica/observation/organon.html) | The observation-technology catalogue — techniques, instruments, sensors, standards, records, theories, designs, activities and methods — with the store in `organon.json` behind it. |
 | `experiment/` | The dated cases: the runs the routines recur across, from the double slit to the marshmallow test. |
 | `dataset/` | The sources: the [dataset shelf](/view.html?p=notes/epistemica/observation/dataset/readme.md), [patent data](/view.html?p=notes/epistemica/observation/dataset/patent.md), [EDGAR database](/view.html?p=notes/epistemica/observation/dataset/edgar-database.md) and the [nomenclature](/view.html?p=notes/epistemica/observation/dataset/nomenclature.md) the records are filed under. |
+| [Data](/view.html?p=notes/epistemica/observation/data.md) | What a datum is, what a dataset can distinguish, the three time horizons, and the competitive caveat. |
 | [Data-Based Modeling (DBM)](/view.html?p=notes/epistemica/observation/data-based-modeling-dbm.md) | A stub: the modelling reading of data-driven practice, to be developed or moved to the inference shelf. |
 
 ## QA
