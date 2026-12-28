@@ -16490,7 +16490,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Point the stub at the new Data note on the observation shelf."
+    "summary": "Point the stub at the new Data note on the observation shelf.",
+    "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee",
+    "before": "c32108a713e3baf8f02019c4ad4cb6d627c11b36"
    }
   ]
  },
@@ -19091,7 +19093,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Cross-link the observation-shelf Data note from the inference-shelf entry."
+    "summary": "Cross-link the observation-shelf Data note from the inference-shelf entry.",
+    "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee",
+    "before": "c32108a713e3baf8f02019c4ad4cb6d627c11b36"
    }
   ]
  },
@@ -26001,7 +26005,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Link the new Data note as the test of what a source can distinguish for a question."
+    "summary": "Link the new Data note as the test of what a source can distinguish for a question.",
+    "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee",
+    "before": "c32108a713e3baf8f02019c4ad4cb6d627c11b36"
    }
   ]
  },
@@ -190518,7 +190524,9 @@
    {
     "date": "2026-12-28",
     "kind": "docs",
-    "summary": "Link the new Data note from the Data Representation section and the shelf table."
+    "summary": "Link the new Data note from the Data Representation section and the shelf table.",
+    "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee",
+    "before": "c32108a713e3baf8f02019c4ad4cb6d627c11b36"
    }
   ]
  },
@@ -192366,7 +192374,8 @@
    {
     "date": "2026-12-28",
     "kind": "feat",
-    "summary": "Add the general note on data: datum as uncertainty reduction, data primacy, semantic yield, the past/present/future horizons with the price-data case, and the competitive caveat."
+    "summary": "Add the general note on data: datum as uncertainty reduction, data primacy, semantic yield, the past/present/future horizons with the price-data case, and the competitive caveat.",
+    "commit": "95d2b9b6d101aa7ea293cf5e84c5c03c93f5a6ee"
    }
   ]
  }
