@@ -42146,5 +42146,35 @@
     "commit": "301bed4677d265b79577f916b12dac215c2907c1"
    }
   ]
+ },
+ {
+  "file_path": "books/kaufman-2013-trading-systems-and-methods-wiley.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "feat",
+    "summary": "Added Kaufman (2013), Trading Systems and Methods (5th ed., Wiley), with its scope from charting and regression through system testing, risk control and portfolio allocation, and the supplied PDF link."
+   }
+  ]
+ },
+ {
+  "file_path": "books/harris-2003-trading-and-exchanges-market-microstructure-practitioners-oxford.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "feat",
+    "summary": "Added Harris (2003), Trading and Exchanges: Market Microstructure for Practitioners (Oxford University Press), covering orders, liquidity, transaction costs, market structure and regulation."
+   }
+  ]
+ },
+ {
+  "file_path": "books/ohara-1995-market-microstructure-theory-blackwell.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "feat",
+    "summary": "Added O'Hara (1995), Market Microstructure Theory (Blackwell), covering market making, inventory and information-based models, strategic trading, price discovery and liquidity, with the theoretical companion link to Harris (2003)."
+   }
+  ]
  }
 ]
