@@ -15,7 +15,7 @@ tags: [note, finance]
 | **Certificate of deposit (CD)** | Bank | Typically 1–12 months | A time deposit with a negotiable certificate |
 | **Banker's acceptance** | Bank, guaranteed | Up to 180 days | A draft the bank promises to pay |
 | **Repo** | Dealer, against collateral | Overnight to a few months | A sale and repurchase: collateralised short funding |
-| **Money-market fund** | Fund | Daily liquidity | A [mutual fund](mutual-fund.md) holding the instruments above |
+| **Money-market fund** | Fund | Daily liquidity | A [mutual fund](../mutual-fund.md) holding the instruments above |
 
 ## Discount and yield
 

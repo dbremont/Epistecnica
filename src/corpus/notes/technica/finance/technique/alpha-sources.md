@@ -249,7 +249,7 @@ Any claimed alpha must survive:
 - [Factor Model](/view.html?p=notes/technica/finance/modelling/technique/factor-model.md) — the model that separates alpha from factor exposures
 - [Market Regularity](/view.html?p=notes/technica/finance/phenomenology/market-regularity.md) — the recurring empirical patterns strategies harvest
 - [Finance Research](/view.html?p=notes/technica/finance/modelling/research.md) — the research notes on signals, mechanisms and the alpha lifecycle
-- [ETF](/view.html?p=notes/technica/production/industry/finance/asset/etf.md) · [Securities](/view.html?p=notes/technica/production/industry/finance/asset/security.md)
+- [ETF](/view.html?p=notes/technica/production/industry/finance/etf.md) · [Securities](/view.html?p=notes/technica/production/industry/finance/asset/security.md)
 
 ## References
 

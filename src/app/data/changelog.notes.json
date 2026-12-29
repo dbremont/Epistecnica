@@ -161436,6 +161436,11 @@
     "kind": "feat",
     "summary": "Add the Money Market Instrument note: bills, commercial paper, CDs and repo.",
     "commit": "2dca77723f1039a5e998b4aa3272b26e1e8de813"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Retarget the mutual fund link after the note moved to the finance shelf root."
    }
   ]
  },
@@ -161470,6 +161475,11 @@
     "summary": "Add the Bill of Exchange to the asset index, in the tradable debt-instruments row.",
     "commit": "ee19caa6407bfe66ba74ba34e8a7907b21c454f8",
     "before": "a77efb8ef217836f492c2ac6a275c4772a9e4f32"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Update links after moving the ETF, mutual fund and REIT notes to the finance shelf root."
    }
   ]
  },
@@ -182880,6 +182890,11 @@
     "kind": "docs",
     "summary": "Add the Alpha Sources catalogue: alpha definition, expanded origins of alpha, strategy families, mapping to sources, research priorities, multi-domain scoring and evidence discipline.",
     "commit": "7a46827d6c151df7b5cd025169b374eca1888e58"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Retarget the ETF link after the note moved to the finance shelf root."
    }
   ]
  },
@@ -192536,6 +192551,36 @@
     "kind": "create",
     "summary": "Create the Proprietary Trading Firm actor type note: the own-capital trading and market-making firm, distinct from pooled-capital hedge and quantitative funds, with its formulation and decomposition.",
     "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/etf.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Move from technica/production/industry/finance/asset/etf.md to technica/production/industry/finance/etf.md."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/mutual-fund.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Move from technica/production/industry/finance/asset/mutual-fund.md to technica/production/industry/finance/mutual-fund.md."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/reit.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Move from technica/production/industry/finance/asset/reit.md to technica/production/industry/finance/reit.md."
    }
   ]
  }
