@@ -161440,7 +161440,9 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Retarget the mutual fund link after the note moved to the finance shelf root."
+    "summary": "Retarget the mutual fund link after the note moved to the finance shelf root.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9",
+    "before": "49ec6110619ee1d25341716ecf7eb44d2459f790"
    }
   ]
  },
@@ -161479,7 +161481,9 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Update links after moving the ETF, mutual fund and REIT notes to the finance shelf root."
+    "summary": "Update links after moving the ETF, mutual fund and REIT notes to the finance shelf root.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9",
+    "before": "49ec6110619ee1d25341716ecf7eb44d2459f790"
    }
   ]
  },
@@ -182894,7 +182898,9 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Retarget the ETF link after the note moved to the finance shelf root."
+    "summary": "Retarget the ETF link after the note moved to the finance shelf root.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9",
+    "before": "49ec6110619ee1d25341716ecf7eb44d2459f790"
    }
   ]
  },
@@ -192560,7 +192566,8 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Move from technica/production/industry/finance/asset/etf.md to technica/production/industry/finance/etf.md."
+    "summary": "Move from technica/production/industry/finance/asset/etf.md to technica/production/industry/finance/etf.md.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9"
    }
   ]
  },
@@ -192570,7 +192577,8 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Move from technica/production/industry/finance/asset/mutual-fund.md to technica/production/industry/finance/mutual-fund.md."
+    "summary": "Move from technica/production/industry/finance/asset/mutual-fund.md to technica/production/industry/finance/mutual-fund.md.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9"
    }
   ]
  },
@@ -192580,7 +192588,8 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Move from technica/production/industry/finance/asset/reit.md to technica/production/industry/finance/reit.md."
+    "summary": "Move from technica/production/industry/finance/asset/reit.md to technica/production/industry/finance/reit.md.",
+    "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9"
    }
   ]
  }
