@@ -33002,7 +33002,8 @@
    {
     "date": "2026-12-29",
     "kind": "style",
-    "summary": "Rename the untitled book entry to the author-year-title-publisher slug and replace the placeholder heading with the book title."
+    "summary": "Rename the untitled book entry to the author-year-title-publisher slug and replace the placeholder heading with the book title.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },

@@ -24400,7 +24400,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -74265,7 +74267,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -74362,7 +74366,9 @@
    {
     "date": "2026-12-29",
     "kind": "edit",
-    "summary": "Document the root-type / private-public-mixed-instance layout, add the Hedge Fund, Quantitative Fund, Proprietary Trading Firm and Boutique Asset Manager kinds, and link the mixed shelf."
+    "summary": "Document the root-type / private-public-mixed-instance layout, add the Hedge Fund, Quantitative Fund, Proprietary Trading Firm and Boutique Asset Manager kinds, and link the mixed shelf.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -74635,7 +74641,9 @@
    {
     "date": "2026-12-29",
     "kind": "edit",
-    "summary": "State the actor layout rule: generic types at the root; concrete instances under private/, public/ or the new mixed/ shelf; link the new finance actor types."
+    "summary": "State the actor layout rule: generic types at the root; concrete instances under private/, public/ or the new mixed/ shelf; link the new finance actor types.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -80506,7 +80514,9 @@
    {
     "date": "2026-12-29",
     "kind": "refactor",
-    "summary": "Make the Interaction Unit note the actor shelf readme with order 0; merge its history and retarget incoming links from interaction-unit.md."
+    "summary": "Make the Interaction Unit note the actor shelf readme with order 0; merge its history and retarget incoming links from interaction-unit.md.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -103275,7 +103285,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -104149,7 +104161,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -162081,7 +162095,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Add SIC 1987 to the product-classification table and the catalog list, with the SIC Explorer beside the NAICS and GICS explorers."
+    "summary": "Add SIC 1987 to the product-classification table and the catalog list, with the SIC Explorer beside the NAICS and GICS explorers.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -170377,7 +170393,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Add Agricultural Economics to the branches list."
+    "summary": "Add Agricultural Economics to the branches list.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -175233,7 +175251,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -184043,7 +184063,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Add Agricultural Economics to the references as the economic reading of the sector."
+    "summary": "Add Agricultural Economics to the references as the economic reading of the sector.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -187522,7 +187544,9 @@
    {
     "date": "2026-12-29",
     "kind": "docs",
-    "summary": "Link Agricultural Economics from the boundary statement for the farm, firm and market side."
+    "summary": "Link Agricultural Economics from the boundary statement for the farm, firm and market side.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -191098,7 +191122,8 @@
    {
     "date": "2026-12-29",
     "kind": "move",
-    "summary": "Move the Boutique Asset Manager type note from private/finance/ to the actor root, alongside the other generic actor types; link the adjacent fund and trading actor types."
+    "summary": "Move the Boutique Asset Manager type note from private/finance/ to the actor root, alongside the other generic actor types; link the adjacent fund and trading actor types.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },
@@ -192401,7 +192426,9 @@
    {
     "date": "2026-12-23",
     "kind": "feat",
-    "summary": "New Market Simulations shelf index: aspect-based notebook map (Risk & tails, Microstructure, Agents & ecosystems live; Volatility, Contagion, Macro, Strategy & execution planned) with technique deep-links and related-notebook links."
+    "summary": "New Market Simulations shelf index: aspect-based notebook map (Risk & tails, Microstructure, Agents & ecosystems live; Volatility, Contagion, Macro, Strategy & execution planned) with technique deep-links and related-notebook links.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31",
+    "before": "e0912609093abeb6a693c237e33df20c72b563ac"
    }
   ]
  },
@@ -192463,7 +192490,8 @@
    {
     "date": "2026-12-29",
     "kind": "feat",
-    "summary": "Add the Agricultural Economics discipline profile: its phenomenal domain and ontic cut, the mechanism-versus-signature reading of product relationships, and the producer natural-hedge problem."
+    "summary": "Add the Agricultural Economics discipline profile: its phenomenal domain and ontic cut, the mechanism-versus-signature reading of product relationships, and the producer natural-hedge problem.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },
@@ -192473,7 +192501,8 @@
    {
     "date": "2026-12-29",
     "kind": "create",
-    "summary": "Create the mixed actor instance shelf readme: the bucket for actors under mixed public-private ownership, funding or control."
+    "summary": "Create the mixed actor instance shelf readme: the bucket for actors under mixed public-private ownership, funding or control.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },
@@ -192483,7 +192512,8 @@
    {
     "date": "2026-12-29",
     "kind": "create",
-    "summary": "Create the Hedge Fund actor type note: the privately organized pooled-capital firm managing qualified-investor capital under a flexible mandate, with its formulation, decomposition and boundary against quantitative funds and proprietary trading firms."
+    "summary": "Create the Hedge Fund actor type note: the privately organized pooled-capital firm managing qualified-investor capital under a flexible mandate, with its formulation, decomposition and boundary against quantitative funds and proprietary trading firms.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },
@@ -192493,7 +192523,8 @@
    {
     "date": "2026-12-29",
     "kind": "create",
-    "summary": "Create the Quantitative Fund actor type note: the model-governed systematic fund or firm, distinct from discretionary hedge funds and own-capital proprietary trading firms, with its formulation and decomposition."
+    "summary": "Create the Quantitative Fund actor type note: the model-governed systematic fund or firm, distinct from discretionary hedge funds and own-capital proprietary trading firms, with its formulation and decomposition.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  },
@@ -192503,7 +192534,8 @@
    {
     "date": "2026-12-29",
     "kind": "create",
-    "summary": "Create the Proprietary Trading Firm actor type note: the own-capital trading and market-making firm, distinct from pooled-capital hedge and quantitative funds, with its formulation and decomposition."
+    "summary": "Create the Proprietary Trading Firm actor type note: the own-capital trading and market-making firm, distinct from pooled-capital hedge and quantitative funds, with its formulation and decomposition.",
+    "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
    }
   ]
  }
