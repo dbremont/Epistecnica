@@ -52,6 +52,7 @@ The archetype sits between the large-scale asset manager and the single-strategy
 | Large-scale asset manager | Runs broad product ranges, index and active strategies, and large distribution platforms. | Few strategies, limited distribution, direct client access; scale is not the competitive edge. |
 | Alternative investment firm | Raises pooled private capital and controls portfolio companies or real assets. | Mostly liquid client mandates rather than long-term control of private assets. |
 | Single-strategy fund | Runs one pooled vehicle, often with a lock-up and a defined life. | Multiple concentrated mandates or vehicles held open for ongoing client subscriptions and redemptions. |
+| Hedge fund / quantitative fund | Pools investor capital in a fund vehicle and runs a flexible or systematic mandate, often with leverage. | Manages discrete client mandates rather than a single pooled fund vehicle. |
 | Boutique investment bank | Advises on mergers, acquisitions and capital raising. | Manages portfolios rather than advising on transactions. |
 | Wealth manager / private bank | Advises on and administers a client's full balance sheet, often with custody. | Takes investment discretion over a mandate; advice and custody are separate functions. |
 
@@ -65,6 +66,7 @@ The cost is fragility: key-person dependence, succession risk, thin distribution
 
 - [Firm](/view.html?p=notes/social/actor/firm.md) — the economic subtype of Organization this archetype belongs to
 - [Finance Actor](/view.html?p=notes/social/actor/finance.md) — the functional actor family it sits beside
+- [Hedge Fund](/view.html?p=notes/social/actor/hedge-fund.md), [Quantitative Fund](/view.html?p=notes/social/actor/quantitative-fund.md) and [Proprietary Trading Firm](/view.html?p=notes/social/actor/proprietary-trading-firm.md) — adjacent pooled-capital and trading actor types
 - [Finance Sector](/view.html?p=notes/technica/production/industry/finance/readme.md) — the industry reading of asset management and its institutions
 - [BlackRock, Inc.](/view.html?p=notes/social/actor/private/firm/blackrock.md) and [KKR & Co. Inc.](/view.html?p=notes/social/actor/private/firm/kkr-co-inc.md) — the large-scale and alternative-manager comparators
 

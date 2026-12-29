@@ -31,6 +31,7 @@ tags: [note, discipline, economy, catalog]
 - [Institutional Economics](/view.html?p=notes/miscellanea/discipline/economy/institutional.md) — rules, norms and legal systems as shapers of economic behaviour.
 - [International Economy](/view.html?p=notes/miscellanea/discipline/economy/international.md) — trade, capital flows, migration and cross-border policy.
 - [Industrial Organization](/view.html?p=notes/miscellanea/discipline/economy/industrial.md) — competition, market structure and firm strategy.
+- [Agricultural Economics](/view.html?p=notes/miscellanea/discipline/economy/agricultural-economics.md) — production, allocation, exchange and risk in the agri-food system.
 - [Innovation Economics](/view.html?p=notes/miscellanea/discipline/economy/innovation.md) — innovation and technical change as drivers of growth.
 - [Financial Economics](/view.html?p=notes/miscellanea/discipline/economy/financial.md) — allocation over time under risk, and the valuation of assets.
 - [Developmental Economics](/view.html?p=notes/miscellanea/discipline/economy/developmental.md) — growth, poverty and structural change in low- and middle-income countries.

@@ -24396,6 +24396,11 @@
     "summary": "Retarget links to the koinomia -> collective shelf rename.",
     "commit": "be73448a54b5138731ffdb4ec8ce9de13fd879d5",
     "before": "3cca0bcf20a95c7cdb138954f226a81c7d4243a7"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
    }
   ]
  },
@@ -74256,6 +74261,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
    }
   ]
  },
@@ -74348,6 +74358,11 @@
     "summary": "Name the Export Credit Agency kind and link it to the type note.",
     "commit": "8096db95538b1e14862b6541a4c83c4542c06abb",
     "before": "1fdd93e5ca012a4bd91802638a18f481d25738c8"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "edit",
+    "summary": "Document the root-type / private-public-mixed-instance layout, add the Hedge Fund, Quantitative Fund, Proprietary Trading Firm and Boutique Asset Manager kinds, and link the mixed shelf."
    }
   ]
  },
@@ -74372,38 +74387,6 @@
     "date": "2026-12-18",
     "kind": "docs",
     "summary": "Link the Joint Business Venture note from the references."
-   }
-  ]
- },
- {
-  "file_path": "social/actor/interaction-unit.md",
-  "logs": [
-   {
-    "date": "2026-11-20",
-    "kind": "refactor",
-    "summary": "Move from social/unit.md to actor/ and name the file for the Interaction Unit element.",
-    "commit": "f7d49ba52cc07e6e9ef91ee399db635af3ed754f"
-   },
-   {
-    "date": "2026-11-20",
-    "kind": "edit",
-    "summary": "Add the Cybernetic Unit row to the QI table.",
-    "commit": "2fc2481c3056a49aee68b43daef9c991a73c82a4",
-    "before": "128021164dc2b660f5aa81f15ee9a79093ad9c11"
-   },
-   {
-    "date": "2026-11-20",
-    "kind": "edit",
-    "summary": "Retarget the Private Actor, Public Agency and human behavioral links.",
-    "commit": "791cf9db73adc499f6033ddacb5b8fdba0c2338d",
-    "before": "5285610687d79b35606dbaf2c97f981376febad4"
-   },
-   {
-    "date": "2026-11-20",
-    "kind": "edit",
-    "summary": "Retarget the scholarly-journal links and prose to the Publishing shelf.",
-    "commit": "0712703c95ddb6d74be90bfbb94d06b7826c5f96",
-    "before": "bcccf250e71950cad5dadd1f6c331b8ea3bcd1fa"
    }
   ]
  },
@@ -74648,6 +74631,11 @@
     "date": "2026-11-27",
     "kind": "docs",
     "summary": "Retarget the Education Actor link to its new path under the public education-actor directory."
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "edit",
+    "summary": "State the actor layout rule: generic types at the root; concrete instances under private/, public/ or the new mixed/ shelf; link the new finance actor types."
    }
   ]
  },
@@ -80501,6 +80489,24 @@
     "summary": "Retarget the scholarly-journal links and prose to the Publishing shelf.",
     "commit": "0712703c95ddb6d74be90bfbb94d06b7826c5f96",
     "before": "bcccf250e71950cad5dadd1f6c331b8ea3bcd1fa"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "refactor",
+    "summary": "Move from social/unit.md to actor/ and name the file for the Interaction Unit element.",
+    "commit": "f7d49ba52cc07e6e9ef91ee399db635af3ed754f"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "edit",
+    "summary": "Add the Cybernetic Unit row to the QI table.",
+    "commit": "2fc2481c3056a49aee68b43daef9c991a73c82a4",
+    "before": "128021164dc2b660f5aa81f15ee9a79093ad9c11"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "refactor",
+    "summary": "Make the Interaction Unit note the actor shelf readme with order 0; merge its history and retarget incoming links from interaction-unit.md."
    }
   ]
  },
@@ -103265,6 +103271,11 @@
     "summary": "Retarget the adaptative links to the technica cybernetic shelf.",
     "commit": "4c876963db2b935aa5fc848bdb5cc38eb7221b98",
     "before": "ef58195421eeb033d615670dff042417c13d2bad"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
    }
   ]
  },
@@ -104134,6 +104145,11 @@
     "summary": "Retarget links and/or retitle after the social-shelf reclassification.",
     "commit": "92053cfede2a8e8881f34fb89218594a64e5a728",
     "before": "f0eaf94ffabae80391ceba2ca8e2b5fe334d0dac"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
    }
   ]
  },
@@ -162061,6 +162077,11 @@
     "summary": "Add GICS to the product-classification table and the catalog list beside NAICS.",
     "commit": "ce200fd66a58fccb67efc78284773389edebc56b",
     "before": "063638cc9e8d15add03b3e3c4b9d334f189c99a7"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Add SIC 1987 to the product-classification table and the catalog list, with the SIC Explorer beside the NAICS and GICS explorers."
    }
   ]
  },
@@ -170352,6 +170373,11 @@
     "summary": "Retarget discipline links after the discipline-shelf reorganization.",
     "commit": "ef613b50f01387f799eaacc5830c3000bf6824c4",
     "before": "378b60c0535b1d609530b6c8f763fcea3038344c"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Add Agricultural Economics to the branches list."
    }
   ]
  },
@@ -175203,6 +175229,11 @@
     "summary": "Retarget the links to the renamed inference shelf (epistemica/observational/ → epistemica/inference/).",
     "commit": "44f84754255f6dcf99de19093897bef31b66f087",
     "before": "e2032041601f477c80f89b487e33d6cbf2d2829f"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Retarget the Interaction Unit link to the actor shelf readme."
    }
   ]
  },
@@ -184008,6 +184039,11 @@
     "summary": "Retarget links after the plant and animal technique sets moved into the Agrotecnica shelf.",
     "commit": "751fd882955011dcd6a1912cdf777440b5de38bf",
     "before": "4946fb4051ad3072e8d6a1d4678a02f70ed07dce"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Add Agricultural Economics to the references as the economic reading of the sector."
    }
   ]
  },
@@ -187482,6 +187518,11 @@
     "summary": "Flatten the References section: remove subheadings so the reference list stays one flat list.",
     "commit": "21f0076c160d07ee3564595974d935e373428358",
     "before": "414c51f3878150a42bb25628edfaf27bc2b1c188"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "docs",
+    "summary": "Link Agricultural Economics from the boundary statement for the farm, firm and market side."
    }
   ]
  },
@@ -191046,13 +191087,18 @@
   ]
  },
  {
-  "file_path": "social/actor/private/finance/boutique-asset-manager.md",
+  "file_path": "social/actor/boutique-asset-manager.md",
   "logs": [
    {
     "date": "2026-12-18",
     "kind": "create",
     "summary": "Create the Boutique Asset Manager type note: the closely held, strategy-focused asset-management firm archetype, its social-element typing as a firm, its decomposition, the boundary against adjacent firm forms, and why the form persists.",
     "commit": "779e2a144ed5f1b451ac0d357091c9de946c7469"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "move",
+    "summary": "Move the Boutique Asset Manager type note from private/finance/ to the actor root, alongside the other generic actor types; link the adjacent fund and trading actor types."
    }
   ]
  },
@@ -192408,6 +192454,56 @@
     "kind": "feat",
     "summary": "Add the note on index: reference-relative and aggregate constructions, what must be declared, and the comparison with measurement, metric, indicator, statistic and quantitative representation.",
     "commit": "41eba29385ab5a929031a09585641f3f4f3cd141"
+   }
+  ]
+ },
+ {
+  "file_path": "miscellanea/discipline/economy/agricultural-economics.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "feat",
+    "summary": "Add the Agricultural Economics discipline profile: its phenomenal domain and ontic cut, the mechanism-versus-signature reading of product relationships, and the producer natural-hedge problem."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/mixed/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "create",
+    "summary": "Create the mixed actor instance shelf readme: the bucket for actors under mixed public-private ownership, funding or control."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/hedge-fund.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "create",
+    "summary": "Create the Hedge Fund actor type note: the privately organized pooled-capital firm managing qualified-investor capital under a flexible mandate, with its formulation, decomposition and boundary against quantitative funds and proprietary trading firms."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/quantitative-fund.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "create",
+    "summary": "Create the Quantitative Fund actor type note: the model-governed systematic fund or firm, distinct from discretionary hedge funds and own-capital proprietary trading firms, with its formulation and decomposition."
+   }
+  ]
+ },
+ {
+  "file_path": "social/actor/proprietary-trading-firm.md",
+  "logs": [
+   {
+    "date": "2026-12-29",
+    "kind": "create",
+    "summary": "Create the Proprietary Trading Firm actor type note: the own-capital trading and market-making firm, distinct from pooled-capital hedge and quantitative funds, with its formulation and decomposition."
    }
   ]
  }

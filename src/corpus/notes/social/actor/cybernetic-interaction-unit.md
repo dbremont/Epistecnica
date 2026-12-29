@@ -6,7 +6,7 @@ tags: [note, social, actor, social-element, interaction-unit, cybernetics, artif
 
 > A **Cybernetic Interaction Unit** is a bounded artificial system capable of interaction: it measures its environment, decides on a course, and acts on it. Its agency is designed and delegated, not grown.
 
-It is the artificial kind of [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md) — the counterpart of the [Human](/view.html?p=notes/social/actor/human.md) in the actor typology. The unit is a *control loop* made into an actor: a sensor reads a state, a controller compares it to a reference and selects an action, an actuator changes the world, and the change feeds back into the next reading. What makes it one unit is the closed loop, not the parts.
+It is the artificial kind of [Interaction Unit](/view.html?p=notes/social/actor/readme.md) — the counterpart of the [Human](/view.html?p=notes/social/actor/human.md) in the actor typology. The unit is a *control loop* made into an actor: a sensor reads a state, a controller compares it to a reference and selects an action, an actuator changes the world, and the change feeds back into the next reading. What makes it one unit is the closed loop, not the parts.
 
 ## The loop
 
@@ -59,7 +59,7 @@ The social question is therefore not whether the unit is conscious but whether i
 ## Read it with
 
 - [Actor](/view.html?p=notes/social/actor/private-actor.md) — the typology the unit joins.
-- [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md) — the grammar root.
+- [Interaction Unit](/view.html?p=notes/social/actor/readme.md) — the grammar root.
 - [Human](/view.html?p=notes/social/actor/human.md) — the biological counterpart.
 - [Control System](/view.html?p=notes/technica/cybernetic/control-system.md) — the technical loop.
 - [Active Inference System](/view.html?p=notes/technica/cybernetic/ais.md) — the machine-intelligence realization.

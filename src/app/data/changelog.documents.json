@@ -32991,13 +32991,18 @@
   ]
  },
  {
-  "file_path": "books/untitled.md",
+  "file_path": "books/blanchard-1989-lectures-on-macroeconomics-mit-press.md",
   "logs": [
    {
     "date": "2026-09-24",
     "kind": "feat",
     "summary": "courses, documents, personas surfaces with tags plus universal search",
     "commit": "a397f68aafcb779cd3d6d9576b455ffc8f84ab4b"
+   },
+   {
+    "date": "2026-12-29",
+    "kind": "style",
+    "summary": "Rename the untitled book entry to the author-year-title-publisher slug and replace the placeholder heading with the book title."
    }
   ]
  },

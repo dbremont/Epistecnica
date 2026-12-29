@@ -2,7 +2,7 @@
 tags: [note, social]
 ---
 
-# Interaction Unit
+# Economic Interaction Unit
 
 > Economic Interaction Units (also referred to as agents, actors, or decision-making units (DMUs)) are entities that participate in economic interactions by making decisions related to resource allocation, production, exchange, or consumption.
 

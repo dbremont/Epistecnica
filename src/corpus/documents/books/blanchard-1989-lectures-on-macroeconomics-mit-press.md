@@ -2,7 +2,7 @@
 tags: [document, economics, physical]
 ---
 
-# X
+# Lectures on Macroeconomics
 
 
 ```jsx

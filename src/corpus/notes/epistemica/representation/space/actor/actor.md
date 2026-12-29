@@ -25,5 +25,5 @@ Guiding:
 ## References
 
 - [Actor](/view.html?p=notes/social/actor/private-actor.md)
-- [Interaction Unit](/view.html?p=notes/social/actor/interaction-unit.md)
+- [Interaction Unit](/view.html?p=notes/social/actor/readme.md)
 - [Role](/view.html?p=notes/social/synontic/role.md)

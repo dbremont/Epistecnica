@@ -20,7 +20,7 @@ It is not an `Agency` (the capacity to form intentions and select action — wha
 
 > A finance actor fixes *who allocates capital and settles claims, and how*: the charter or licence, the governing board, the capital and balance sheet, the instruments it issues and holds, and the payment, clearing, and settlement arrangements it operates. Its boundary is deliberately loose: the same body may be publicly chartered (a central bank, a development bank) or privately held (an exchange, a fund).
 
-Because the finance family mixes public and private bodies, its instances are split by public authority — **public finance actors** under `public/finance/` (monetary authorities, development and export-import banks, sovereign funds, the international financial institutions) and **private finance actors** under `private/finance/` (exchanges and private funds). This entry is the hub linking both halves; see the support links on the catalog for the two directories.
+The generic finance actor types sit at the actor root — hedge funds, quantitative funds, proprietary trading firms, boutique asset managers, exchanges, funds and public authorities. Their concrete instances are filed by constitution: **private finance actors** under `private/finance/` (exchanges and private funds), **public finance actors** through the collective shelf at [`collective/actor/instance/finance/`](/view.html?p=notes/social/collective/governance/actor/readme.md) (with the old `public/` path as a source shell), and **mixed public-private finance actors** under [`mixed/`](/view.html?p=notes/social/actor/mixed/readme.md). This entry is the hub linking the types and the instance shelves.
 
 ### What is the recursive instance decomposition of this social instance?
 
@@ -39,6 +39,10 @@ Because the finance family mixes public and private bodies, its instances are sp
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` Sovereign Wealth Fund | State-owned fund investing national reserves and resource revenue. |
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` State Holding and Investment Company | State-owned holding that manages public shareholdings and invests directly in strategic companies. |
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` Pension Fund | Fund pooling and investing retirement contributions. |
+| Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` [Hedge Fund](/view.html?p=notes/social/actor/hedge-fund.md) | Privately organized pooled-capital actor managing qualified-investor capital under a flexible mandate. |
+| Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` [Quantitative Fund](/view.html?p=notes/social/actor/quantitative-fund.md) | Model-governed fund or firm allocating capital through systematic strategies. |
+| Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` [Proprietary Trading Firm](/view.html?p=notes/social/actor/proprietary-trading-firm.md) | Own-capital trading firm earning from market making, arbitrage and proprietary trading. |
+| Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` [Boutique Asset Manager](/view.html?p=notes/social/actor/boutique-asset-manager.md) | Small, closely held asset manager running narrow strategies for a focused client base. |
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` Mortgage Agency | Body funding and guaranteeing housing finance. |
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` Exchange | Regulated venue listing, matching, and clearing securities and derivatives. |
 | Collective / Organization `(→ Part)` Finance Actor `(→ Kind)` International Financial Institution | Treaty-based body lending to and stabilizing member economies. |

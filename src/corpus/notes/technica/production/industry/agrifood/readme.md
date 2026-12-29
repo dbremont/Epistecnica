@@ -60,3 +60,4 @@ tags: [note, production, agrifood, agriculture, food]
 - [Agrotecnica](/view.html?p=notes/technica/agrotecnica/agrotecnica.md) — the primary-production technique shelf.
 - [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) — the organism-to-harvest domain.
 - [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) — the discipline behind the primary side.
+- [Agricultural Economics](/view.html?p=notes/miscellanea/discipline/economy/agricultural-economics.md) — the economic reading of farm production, markets, resources and risk.
