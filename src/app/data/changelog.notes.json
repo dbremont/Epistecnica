@@ -192657,5 +192657,15 @@
     "before": "580df10666fff27270523c987a25b1885e7b6fd1"
    }
   ]
+ },
+ {
+  "file_path": "social/collective/governance/actor/instance/finance/securities-and-exchange-commission.md",
+  "logs": [
+   {
+    "date": "2026-12-30",
+    "kind": "create",
+    "summary": "Create the Securities and Exchange Commission note: statutory mission, structure, disclosure and market-regulation functions, enforcement, statutory history, and the regulatory form."
+   }
+  ]
  }
 ]
