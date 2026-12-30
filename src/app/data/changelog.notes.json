@@ -192664,7 +192664,8 @@
    {
     "date": "2026-12-30",
     "kind": "create",
-    "summary": "Create the Securities and Exchange Commission note: statutory mission, structure, disclosure and market-regulation functions, enforcement, statutory history, and the regulatory form."
+    "summary": "Create the Securities and Exchange Commission note: statutory mission, structure, disclosure and market-regulation functions, enforcement, statutory history, and the regulatory form.",
+    "commit": "d08c30a8d4188cd593fc15230f71cee961316749"
    }
   ]
  }
