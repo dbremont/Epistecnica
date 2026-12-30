@@ -192612,7 +192612,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Add a QA entry on nano private equity (nano-PE): characteristics, related investment models, the central economic opportunity with a financing example, research directions and the Yale SOM source."
+    "summary": "Add a QA entry on nano private equity (nano-PE): characteristics, related investment models, the central economic opportunity with a financing example, research directions and the Yale SOM source.",
+    "commit": "fd4162ccce25ef00b625dbdf65c35a14b8f0a64b",
+    "before": "a7f5d295dacfbff0da00cc6293297da25a23f6be"
    }
   ]
  },
