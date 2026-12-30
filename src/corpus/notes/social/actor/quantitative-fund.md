@@ -44,6 +44,16 @@ The [Finance Sector](/view.html?p=notes/technica/production/industry/finance/rea
 | Collective / Organization `(→ Part)` Quantitative Fund `(→ Part)` Social Relation / Network `(→ Part)` Prime Broker Tie | Financing, clearing, securities-lending and execution relation with a broker. |
 | Collective / Organization `(→ Part)` Quantitative Fund `(→ Part)` Social Role `(→ Part)` Quantitative Researcher | Role developing, testing and monitoring the models that drive allocation. |
 
+## QA
+
+### How can a fund manage third-party accounts?
+
+> Through delegation, not ownership. The client opens a brokerage or custody account in its own name; the fund or manager is given a limited mandate — power of attorney or an investment-management agreement — to trade the account, while title, cash and securities stay the client's, held segregated at the broker/custodian. The manager can place orders but cannot take the assets, and the client keeps statements, read access and the right to audit every position and execution the manager produced. The arrangement is a separately managed account: the decision is delegated, ownership and custody are not. In a pooled fund it is different — the investor buys a share of a vehicle that owns the assets, and sees only what the manager reports.
+
+### Why are some funds very secretive?
+
+> Because private placement regimes — qualified-investor exemptions such as Reg D — forbid public solicitation and restrict the fund to a small set of sophisticated investors in exchange for little or no disclosure. Secrecy itself protects the edge: a published strategy gets copied and crowded, so capacity is kept small and the circle of investors closed. That also explains the high returns — a fund that admits few investors can preserve a small-capacity edge, and leverage, illiquidity and self-reporting/survivorship bias (only the spectacular funds become visible) flatter the reported number. Opacity and outsized returns are therefore linked: the private, unpromotable form buys freedom from disclosure at the cost of auditability, not proof of superior skill.
+
 ## Read it with
 
 - [Firm](/view.html?p=notes/social/actor/firm.md) — the economic subtype of Organization this actor belongs to

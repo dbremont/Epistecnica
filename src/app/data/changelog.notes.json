@@ -192588,6 +192588,11 @@
     "kind": "create",
     "summary": "Create the Quantitative Fund actor type note: the model-governed systematic fund or firm, distinct from discretionary hedge funds and own-capital proprietary trading firms, with its formulation and decomposition.",
     "commit": "2746aca531662d63e3e0e6ec263cc48105b24c31"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Add a QA section to the Quantitative Fund note: how a fund manages third-party accounts through a delegated, auditable mandate, and why some funds are secretive and unpromotable."
    }
   ]
  },
