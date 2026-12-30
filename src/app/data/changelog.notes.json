@@ -8969,7 +8969,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Rewrite the intro with a proper definition and characterisation, remove the broken Notion artifact, and add mathematical references and related note links."
+    "summary": "Rewrite the intro with a proper definition and characterisation, remove the broken Notion artifact, and add mathematical references and related note links.",
+    "commit": "005b992cd0e33793d9f962038fe25ec7e7b1aba4",
+    "before": "095b4012951378855aec5e1b382d7e87e0d0292d"
    }
   ]
  },
