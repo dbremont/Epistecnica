@@ -192619,7 +192619,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Split the nano private equity QA into separate questions: definition, basic characteristics, comparison with other acquisition models, central economic opportunity and research directions."
+    "summary": "Split the nano private equity QA into separate questions: definition, basic characteristics, comparison with other acquisition models, central economic opportunity and research directions.",
+    "commit": "459b4cba7e429f8c9c8c8a51b9fe02636876ffba",
+    "before": "8fb28b61d7072188c080b474d863c77d039e0fd8"
    }
   ]
  },
