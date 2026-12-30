@@ -111,12 +111,27 @@ Value comes mainly from **operation and ownership transition**, not leverage alo
 
 ## References
 
+The strongest directly relevant academic foundation is Hoffmann et al. (2024), Jenkinson et al. (2021), Brown & Volckmann (2026) and the Stanford search fund studies; the books provide practical acquisition and ownership frameworks.
+
+- Axelson, U., Strömberg, P., & Weisbach, M. S. (2009). Why are buyouts levered? The financial structure of private equity funds. *The Journal of Finance, 64*(4), 1549–1582. https://doi.org/10.1111/j.1540-6261.2009.01473.x
+- Brown, G., & Volckmann, W. M., II. (2026). *Independent sponsors: Investment characteristics and performance*. Institute for Private Capital & UNC Kenan-Flagler Business School. https://uncipc.com/publication/independent-sponsors
+- Deibel, W. (2018). *Buy then build: How acquisition entrepreneurs outsmart the startup game*. Independently published.
+- Ener, H., & Dávila, A. (2023). What makes search fund entrepreneurship different in Europe? *European Management Journal, 41*(4), 488–498. https://doi.org/10.1016/j.emj.2022.12.013
+- Gompers, P., Kaplan, S. N., & Mukharlyamov, V. (2016). What do private equity firms say they do? *Journal of Financial Economics, 121*(3), 449–476. https://doi.org/10.1016/j.jfineco.2016.06.003
+- Hoffmann, A., Kanbach, D. K., & Stubner, S. (2024). Entrepreneurship through acquisition: A scoping review. *Management Review Quarterly, 74*(4), 1981–2012. https://doi.org/10.1007/s11301-023-00352-6
+- Hunt, R. A., & Fund, B. (2012). Reassessing the practical and theoretical influence of entrepreneurship through acquisition. *The Journal of Entrepreneurial Finance, 16*(1), 29–56. https://doi.org/10.57229/2373-1761.1005
+- Jenkinson, T., Kim, H., & Weisbach, M. S. (2021). *Buyouts: A primer* (NBER Working Paper No. 29502). National Bureau of Economic Research. https://doi.org/10.3386/w29502
+- Kaplan, S. N., & Strömberg, P. (2009). Leveraged buyouts and private equity. *Journal of Economic Perspectives, 23*(1), 121–146. https://doi.org/10.1257/jep.23.1.121
+- Kelly, P., & Heston, S. (2024). *2024 search fund study*. Stanford Graduate School of Business. https://gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study
+- Kelly, P., & Heston, S. (2024). *A primer on search funds: A practical guide for entrepreneurs embarking on a search*. Stanford Graduate School of Business. https://gsb.stanford.edu/experience/about/centers-institutes/ghces/research/search-funds/primer
+- Kelly, P., Zenios, S., & Ng, D. (2026). *2026 search fund study: Selected observations*. Stanford Graduate School of Business. https://www.gsb.stanford.edu/faculty-research/case-studies/2026-search-fund-study-selected-observations
+- Roberts, M. R., & Sufi, A. (2009). Control rights and capital structure: An empirical investigation. *The Journal of Finance, 64*(4), 1657–1695. https://doi.org/10.1111/j.1540-6261.2009.01476.x
+- Ruback, R. S., & Yudkoff, R. (2017). *HBR guide to buying a small business: Think big, buy small, own your own company*. Harvard Business Review Press.
+- Wasserman, N. (2012). *The founder's dilemmas: Anticipating and avoiding the pitfalls that can sink a startup*. Princeton University Press.
 - [Private equity — Wikipedia](https://en.wikipedia.org/wiki/Private_equity)
 - [Search fund — Wikipedia](https://en.wikipedia.org/wiki/Search_fund)
 - [Entrepreneurship through acquisition — Wikipedia](https://en.wikipedia.org/wiki/Entrepreneurship_through_acquisition)
 - [Leveraged buyout — Wikipedia](https://en.wikipedia.org/wiki/Leveraged_buyout)
-- [2024 Search Fund Study — Stanford Graduate School of Business](https://gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study)
-- [Search Fund Primer — Stanford Graduate School of Business](https://gsb.stanford.edu/experience/about/centers-institutes/ghces/research/search-funds/primer)
 - [International Search Funds — 2024 Selected Observations — IESE Business School](https://iese.edu/media/research/pdfs/ST-0658-E.pdf)
 - [7(a) Loans — U.S. Small Business Administration](https://www.sba.gov/funding-programs/loans/7a-loans)
 - [Private Equity](readme.md) — the industry shelf this practice sits on

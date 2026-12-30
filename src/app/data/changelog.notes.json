@@ -192601,6 +192601,11 @@
     "kind": "feat",
     "summary": "Add the Micro Private Equity note: the small-business buyout bracket, its vehicles (search funds, self-funded search, independent sponsors, micro-PE funds, permanent-capital holding companies), financing, value creation, risks and QA.",
     "commit": "a7d5d7d56f09671eed9f2918dd983810d40a5879"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Expand the References section with APA 7th academic and practical sources on micro private equity, search funds and entrepreneurship through acquisition."
    }
   ]
  },
