@@ -109664,7 +109664,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Add the Organizing Idea in Parsing Social Reality section: the chain of determinations from interaction to normation, and the dynamics it yields."
+    "summary": "Add the Organizing Idea in Parsing Social Reality section: the chain of determinations from interaction to normation, and the dynamics it yields.",
+    "commit": "709d996d8aa5e00f6025459328e0736bd93903a1",
+    "before": "e0dc50909c0c42d33413f4ade2dff05538f9b32b"
    }
   ]
  },
