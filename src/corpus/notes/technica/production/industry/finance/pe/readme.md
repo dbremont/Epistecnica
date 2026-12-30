@@ -16,6 +16,8 @@ PE typically encompasses:
 - Distressed/Turnaround Investments
 - Mezzanine Financing
 
+See [Micro Private Equity](micro-private-equity.md) for the small-business end of the buyout market — search funds, independent sponsors, micro-PE funds and permanent-capital holding companies.
+
 ## Share
 
 > A share in a private company represents a unit of ownership interest in that company, entitling the holder to rights (such as economic benefits and governance participation) defined by corporate law and contractual agreements. Unlike public company shares, which are freely traded on stock exchanges, private company shares are not publicly listed and are typically subject to transfer restrictions.

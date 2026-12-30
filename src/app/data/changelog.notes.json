@@ -192592,5 +192592,25 @@
     "commit": "1402d0d0bbaf7fc1ba510e1b292942df71b77cd9"
    }
   ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/pe/micro-private-equity.md",
+  "logs": [
+   {
+    "date": "2026-12-30",
+    "kind": "feat",
+    "summary": "Add the Micro Private Equity note: the small-business buyout bracket, its vehicles (search funds, self-funded search, independent sponsors, micro-PE funds, permanent-capital holding companies), financing, value creation, risks and QA."
+   }
+  ]
+ },
+ {
+  "file_path": "technica/production/industry/finance/pe/readme.md",
+  "logs": [
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Link the new Micro Private Equity note from the Private Equity shelf master."
+   }
+  ]
  }
 ]
