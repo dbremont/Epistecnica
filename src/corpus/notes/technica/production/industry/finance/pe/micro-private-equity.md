@@ -113,6 +113,10 @@ Value comes mainly from **operation and ownership transition**, not leverage alo
 
 > **Nano private equity (nano-PE)** is the acquisition, ownership and operational improvement of very small privately held businesses, typically below the size threshold that attracts traditional private equity funds or institutional search funds. It is essentially a smaller-scale version of the traditional PE model.
 
+The terminology is not yet standardized. Yale's School of Management has explicitly described search-fund acquisitions as essentially *nano private equity transactions*.
+
+### What are the basic characteristics of a nano-PE deal?
+
 | Dimension | Nano-PE |
 | --- | --- |
 | Target | Small, established businesses |
@@ -124,7 +128,7 @@ Value comes mainly from **operation and ownership transition**, not leverage alo
 | Strategy | Acquire, improve, consolidate, eventually exit |
 | Management | Owner-operator or small management team |
 
-The terminology is not yet standardized. Yale's School of Management has explicitly described search-fund acquisitions as essentially *nano private equity transactions*.
+### How does nano-PE compare with other acquisition models?
 
 | Model | Basic concept |
 | --- | --- |
@@ -138,7 +142,11 @@ The terminology is not yet standardized. Yale's School of Management has explici
 | Micro-Buyout | Acquire a small business, often with limited institutional involvement. |
 | Buy-and-Build | Acquire multiple businesses and consolidate them into a larger group. |
 
-**The central economic opportunity.** Nano-PE operates in a relatively neglected segment of the business acquisition market. Consider a hypothetical acquisition:
+### What is the central economic opportunity in nano-PE?
+
+> Nano-PE operates in a relatively neglected segment of the business acquisition market.
+
+Consider a hypothetical acquisition:
 
 - Business EBITDA: €200,000
 - Acquisition multiple: 4× EBITDA
@@ -154,7 +162,9 @@ The buyer acquires control of an existing business without personally funding th
 
 > **Important:** Leverage magnifies losses as well as returns. The financing structure must account for working capital, debt service, owner compensation, and downside scenarios.
 
-**Research directions.** A serious research program would investigate:
+### What are the research directions for nano-PE?
+
+> A serious research program would investigate:
 
 1. **Acquisition Economics:** Valuation, multiples, transaction costs and returns.
 2. **Acquisition Financing:** Seller notes, bank debt, equity syndication and LBO structures.
