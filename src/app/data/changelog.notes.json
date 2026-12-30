@@ -8965,6 +8965,11 @@
     "summary": "Point the Clifford algebra stub at the new note on its irreducible modules.",
     "commit": "97196eddbeb2ff9d527fc19f2ab53d0e3819cf8d",
     "before": "740e59c2d4ed7e1eb542c2b494ee10283aa60d03"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Rewrite the intro with a proper definition and characterisation, remove the broken Notion artifact, and add mathematical references and related note links."
    }
   ]
  },
