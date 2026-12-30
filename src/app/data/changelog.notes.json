@@ -191152,6 +191152,11 @@
     "kind": "create",
     "summary": "Create the EDGAR Database note: what EDGAR is and covers, the filing forms it carries (folding the SEC forms catalogue into it), the web and API access surfaces, access rules, the record's limits, and guidance for using it as a dataset.",
     "commit": "27a4f87c169d2033254ea830d642e52150f27f21"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Add the What Information Truly Gets Reported section on Form 13F: what is reported, what is omitted, and what the gaps mean for modelling; add Form 13F to the forms table and references."
    }
   ]
  },

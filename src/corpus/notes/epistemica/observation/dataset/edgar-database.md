@@ -83,6 +83,7 @@ For specific activities, compliance areas and pooled-investment vehicles.
 | --- | --- |
 | **Form N-CSR** | Certified annual report of a registered investment company or ETF. |
 | **Form N-PORT** | Monthly portfolio report of a registered fund; public versions are published quarterly. |
+| **Form 13F** | Quarterly holdings report of Section 13(f) securities filed by institutional investment managers exercising discretion over at least $100 million; filed on EDGAR as 13F-HR, 13F-NT or 13F-CTR. |
 | **Form SD** | Conflict-minerals and other specialised disclosure. |
 | **Form D** | Notice of an exempt offering of securities. |
 | **Form ABS-15G** | Asset-backed issuer due-diligence and representation-and-warranty disclosure. |
@@ -143,6 +144,24 @@ Amended forms carry an `/A` suffix (10-K/A, S-1/A) and restate or add to the ori
 | **Filing lag** | The event happened before the filing date | Academic and trading signals must use the filing or acceptance date, not the period end |
 | **No private companies** | Only SEC registrants and filers appear | The record is the listed and regulated population, not the economy |
 
+## What Information Truly Gets Reported
+
+> A filing is a legal disclosure, not a mirror of the entity. The SEC's staff guidance on [Form 13F](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f) is the clearest worked case: the FAQ is long because the form reports a narrow slice of a portfolio, and the gap between what a filer holds and what a filing shows is where most modelling errors begin.
+
+Form 13F is the quarterly holdings report filed by institutional investment managers that exercise investment discretion over at least $100 million in Section 13(f) securities — primarily U.S. exchange-traded stocks, closed-end funds, ETFs, certain convertible debt and listed options and warrants. A manager may file a 13F-HR holdings report, a 13F-NT notice when another manager reports all its holdings, or a combination of both; foreign managers using U.S. interstate commerce are covered too, while a natural person managing only their own account is not. The report is due within 45 days after the end of the calendar quarter.
+
+| Reported on Form 13F | Not reported / omitted |
+| --- | --- |
+| Issuer name, class and description (common stock, put/call, convertible debenture, …), CUSIP — or FIGI since 2023 — and, since 2023, dollar values rounded to the nearest dollar | **Short positions and written options** — they are excluded and are not netted against long positions |
+| Number of shares or principal amount, and fair market value at the end of the quarter | **Non-13(f) holdings** — cash, mutual funds (open-end funds), most bonds and fixed income, commodities, private holdings, foreign-only listings and non-listed ADRs |
+| Investment discretion (`SOLE`, `DEFINED`, `OTHER`), voting authority (sole, shared, none), and other included managers sharing discretion | **Small positions** — a holding may be omitted if it is fewer than 10,000 shares *and* its aggregate fair market value is under $200,000 (both conditions required) |
+| A quarter-end snapshot, not a transaction log | **Confidential holdings** — personal holdings, ongoing acquisition or disposition programmes, and open risk-arbitrage positions can receive confidential treatment and be filed separately; they appear in a public amendment only if the request is denied or expires |
+| Holdings of the filing manager and other managers listed on the filing | **Cost basis, returns, flows, leverage, intra-quarter trades, counterparties and total AUM** — none of these is part of the form |
+
+The gaps are structural, not incidental. Shared investment discretion between a parent and its subsidiaries means the same position can be reported by more than one manager or attributed across them; a manager that reports on behalf of others can obscure who actually exercises discretion; and amendments can restate an earlier filing or add holdings that were omitted. The relatively narrow official list also explains why holdings in assets outside its scope never appear, even when they dominate the manager's portfolio.
+
+> For modelling, 13F is a **lagged, long-only, quarterly sample of a subset of institutional holdings**. It is not the manager's portfolio, not a transaction record, not a measure of performance, and not all institutional ownership of a security. Omitted positions, pending confidential treatment and small positions below the thresholds are missing data, not zeros; use the filing date and amendment history for point-in-time work, and map CUSIPs to issuers before treating a series as continuous.
+
 ## Using EDGAR as a Dataset
 
 - **Point-in-time first.** Keep the accession number, filing date, acceptance timestamp and period of report for every fact. Store the as-filed value and the latest amendment separately; a backtest that uses the latest revision is using future information.
@@ -163,3 +182,6 @@ Amended forms carry an `/A` suffix (10-K/A, S-1/A) and restate or add to the ori
 - [SEC.gov Webmaster FAQ — Developers](https://www.sec.gov/os/webmaster-faq#developers)
 - [EDGAR Full-Text Search FAQ](https://www.sec.gov/edgar/searchedgar/edgarfulltextfaq.htm)
 - [EDGAR Filer Manual](https://www.sec.gov/submit-filings/edgar-filer-manual)
+- [Frequently Asked Questions About Form 13F](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f)
+- [Form 13F](https://www.sec.gov/files/form13f.pdf)
+- [Official List of Section 13(f) Securities](https://www.sec.gov/rules-regulations/staff-guidance/official-list-section-13f-securities)
