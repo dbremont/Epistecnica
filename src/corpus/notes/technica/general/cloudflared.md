@@ -74,6 +74,41 @@ cloudflared tunnel run --token YOUR_TUNNEL_TOKEN
 
 The token carries the tunnel UUID and credentials, so no local `credentials-file`/`config.yml` is needed; the tunnel is created and routed in the Cloudflare Zero Trust dashboard first.
 
+### How do I run a Cloudflare Tunnel using systemd?
+
+> Create a systemd unit for the connector:
+
+```sh
+sudo nano /etc/systemd/system/cloudflared.service
+```
+
+```ini
+[Unit]
+Description=Cloudflare Tunnel
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/cloudflared tunnel run --token YOUR_TUNNEL_TOKEN
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Then enable and start it:
+
+```sh
+sudo systemctl daemon-reload
+sudo systemctl enable --now cloudflared
+systemctl status cloudflared
+journalctl -u cloudflared -f
+```
+
+Adjust the `cloudflared` binary path to your install (e.g. `/usr/bin/cloudflared`).
+
 ## References
 
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)
