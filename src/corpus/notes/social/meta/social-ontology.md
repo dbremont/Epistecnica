@@ -62,6 +62,27 @@ Doing:
 | **Heterogeneity**                   | Social systems comprise diverse agents, norms, and structures, resulting in variation in behavior and outcomes.                                        | Cultural diversity, economic inequality, organizational variety    |
 | **Non-Boundedness**                 | Social reality often transcends strict conceptual, institutional, or geographical boundaries.                                                          | Transnational networks, hybrid communities, cross-sector alliances |
 
+## Organizing Idea in Parsing Social Reality
+
+> The parse of a social system starts from **interaction**, not from the actor or the system. Social reality is the interactional dimension of reality: patterns, structures and norms emerge from the interactions of agents within specific social, cultural and institutional contexts.
+
+The organizing concepts form a chain of determinations, each step adding a determination to the last:
+
+| Concept | Determination |
+| --- | --- |
+| **Interaction** | Reciprocal or mutual action between two or more agents, each action meaningful in relation to the others. |
+| **Interaction Unit** | A bounded, recognizable entity capable of interacting with its environment and with other units — an individual, group, organization, polity or compound. |
+| **Interaction Type** | The kind of interaction (exchange, cooperation, competition, conflict, communication, command, …); the type scopes what can recur and what can be regulated. |
+| **Recurrent Interaction** | Interaction that repeats and stabilizes expectations — the route from interaction to norms, roles and institutions. |
+| **Agential Interaction Unit** | An interaction unit read with agency: intention, selection, execution, feedback, goals, decision and learning. The qualifier distinguishes an entity that acts from a mere node or position. |
+| **Interaction Regulation (Normation)** | The norms, rules and institutional constraints that guide and shape the behaviour of interaction units — both a structural protocol (laws, policies, customs) and an emergent product of repeated interaction. |
+
+> The chain yields the dynamics: **phenomena** (structured trajectories of state transformations), **epiphenomena** (effects that ride on a process without being its mechanism), **events** (bounded occurrences), **change** (a difference in state), **process** (a connected sequence of changes), **self-sustaining process** (a process that reproduces its own conditions), **regularity** (an invariance across cases), **property** (a characteristic of an element), and further derivative forms.
+
+The ordering matters because each step adds a determination: who interacts, what kind of interaction it is, whether it recurs, who can act intentionally, how it is regulated, and what dynamics the arrangement produces. A social system is parsed by asking which interactions constitute it, which units carry them, which types recur, which units are agential, which regulations stabilize them, and which dynamics emerge.
+
+Related: [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md), [Interaction Unit](/view.html?p=notes/social/actor/readme.md), [Social Action](/view.html?p=notes/social/dynamic/action/action.md), [Normation](/view.html?p=notes/social/collective/governance/domain/regulation/normation/normation.md), [Social Dynamics](/view.html?p=notes/social/dynamic/readme.md).
+
 ## Formalism: Social Reality
 
 > We introduce a guiding formal framework for modeling social reality — an abstract formulation with no immediate practical use, intended instead to orient the development of concrete models and representations.
