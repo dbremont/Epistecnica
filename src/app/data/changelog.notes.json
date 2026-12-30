@@ -192592,7 +192592,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Add a QA section to the Quantitative Fund note: how a fund manages third-party accounts through a delegated, auditable mandate, and why some funds are secretive and unpromotable."
+    "summary": "Add a QA section to the Quantitative Fund note: how a fund manages third-party accounts through a delegated, auditable mandate, and why some funds are secretive and unpromotable.",
+    "commit": "5695e16438c08b5e80136181155e296addf4abfc",
+    "before": "1fd78ab5040dd5de3d5eea2e409d1c9750f644bc"
    }
   ]
  },
