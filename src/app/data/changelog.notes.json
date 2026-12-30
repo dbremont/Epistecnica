@@ -155448,7 +155448,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Add a QA entry on running a private Cloudflare Tunnel with the tunnel token, and fix the References heading."
+    "summary": "Add a QA entry on running a private Cloudflare Tunnel with the tunnel token, and fix the References heading.",
+    "commit": "2facc0a1391771fa46a461cab37c6cfb8becbcf7",
+    "before": "ae5e8f26de2c4c028959f6a7ea71ea40fa1dd9a9"
    }
   ]
  },
