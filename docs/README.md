@@ -94,7 +94,8 @@ On the server:
 
 ```sh
 make deploy-server       # production: pull the GHCR image, run it
-make deploy-local        # dev/testing: docker build this repo, run the local image
+make deploy-epistecnica  # dev/testing: docker build this repo, run the local image
+                         # (deploy-local is an alias)
 ```
 
 Both targets run the same container (`make help` lists all targets):

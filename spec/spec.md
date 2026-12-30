@@ -97,7 +97,8 @@ the browser. The backend has no AI endpoints and must never hold keys.
 
 - CI builds one image on push to `main`: `ghcr.io/dbremont/epistecnica:latest`.
 - `make deploy-server` pulls and runs the GHCR image (production);
-  `make deploy-local` builds the repo and runs the local image (dev/testing).
+  `make deploy-epistecnica` builds the repo and runs the local image
+  (dev/testing; `deploy-local` is an alias).
   Both run container `epistecnica` (`--network host`, port 8000 default via
   `EPISTECNICA_PORT`, `.env` mounted read-only).
 - Replaces the two former deployments (`tecnica` :8000, `epistemica` :8010).

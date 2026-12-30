@@ -1,7 +1,7 @@
 # Epistecnica — project operations.
 #
-#   make deploy-local    build the local image and run the container (dev/testing)
-#   make deploy-server   pull the GHCR image CI publishes and run it (production)
+#   make deploy-epistecnica  build the local image and run the container (dev/testing)
+#   make deploy-server       pull the GHCR image CI publishes and run it (production)
 #
 # Deploys require Docker.
 
@@ -25,7 +25,7 @@ ifneq (,$(wildcard .env))
 ENV_MOUNT := -v $(CURDIR)/.env:/srv/.env:ro
 endif
 
-.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check benchmarks-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check social-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-local deploy-server logs stop
+.PHONY: help run check approximation-check antipattern-check index-status index-list index-background glossarium-index qa-index notes-index course-index document-index ees-check rees-check atlas-index atlas-check benchmarks-check terminology-check symbols-check pvalue-check gof-check math-atlas-check shape-atlas-index shape-atlas-check social-atlas-check object-taxonomy-check safety-check representation-check temporal-representation-check search-index index changelog-link build deploy-epistecnica deploy-local deploy-server logs stop
 
 help: ## list targets
 	@grep -E '^[a-zA-Z_-]+:.*## ' Makefile | awk 'BEGIN {FS = ":.*## "}; {printf "  %-15s %s\n", $$1, $$2}'
@@ -172,8 +172,10 @@ changelog-link: ## stamp commit links on corpus changelog logs introduced by HEA
 build: ## docker build the local image (epistecnica:local)
 	docker build -t $(LOCAL_IMAGE) .
 
-deploy-local: build ## build the local image and recreate container epistecnica
+deploy-epistecnica: build ## build the local image and recreate container epistecnica (local)
 	$(call run_container,$(LOCAL_IMAGE))
+
+deploy-local: deploy-epistecnica ## alias for deploy-epistecnica
 
 deploy-server: ## pull the GHCR image and recreate container epistecnica
 	docker pull $(GHCR_IMAGE)

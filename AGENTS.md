@@ -1247,7 +1247,7 @@ Verification (no test suite exists; `make check` covers the first):
 - Glossarium: `make glossarium-index` (chunked; `src/glossarium/app/data/index.json`, gitignored) → `curl -s :8000/glossarium/` (catalog), `/glossarium/?t=<slug>` (term view), `/glossarium/data/index.json` (lookup index); every note page loads `glossarium/js/glossarium-lookup.js` relatively with `data-glossarium`
 - Q/A log: `make qa-index` (chunked; `src/qa/app/data/qa-index.json`, gitignored) → `curl -s :8000/qa/` (catalog) and `/qa/entry.html?id=qa-00001` (entry)
 - Headless smoke: `google-chrome --headless=new --no-sandbox --virtual-time-budget=8000 --dump-dom http://localhost:8000/` and the `/docs` + `notes/` + `documents/` + `courses/` pages (check stderr for Uncaught errors)
-- Image: `make build` (`docker build -t epistecnica:local .`) then run it (`make deploy-local`)
+- Image: `make build` (`docker build -t epistecnica:local .`) then run it (`make deploy-epistecnica`; `deploy-local` is an alias)
 
 ## Git — conventions & gotchas (global hooks apply to this repo)
 
@@ -1292,8 +1292,8 @@ Deploy with one of two make targets:
 
 - `make deploy-server` — pull the GHCR image and run it (the production path;
   check the manifest digest changed before/after).
-- `make deploy-local` — `docker build` the repo and run the local image
-  (dev/testing).
+- `make deploy-epistecnica` — `docker build` the repo and run the local image
+  (dev/testing; `deploy-local` is an alias).
 
 Both targets run container `epistecnica` (`--network host`, port 8000 default
 via `EPISTECNICA_PORT`, `.env` mounted read-only). This container replaces
