@@ -155462,7 +155462,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Clarify the Cloudflare Tunnel QA: the token command runs in the foreground; add the sudo cloudflared service install path alongside the manual systemd unit."
+    "summary": "Clarify the Cloudflare Tunnel QA: the token command runs in the foreground; add the sudo cloudflared service install path alongside the manual systemd unit.",
+    "commit": "a4023bd4c3e272e53ab7ca6fd3ded1727cc27622",
+    "before": "19ec53cee0468e168c4fc15237e6c782f87af7ea"
    }
   ]
  },
