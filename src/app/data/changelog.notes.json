@@ -191156,7 +191156,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Add the What Information Truly Gets Reported section on Form 13F: what is reported, what is omitted, and what the gaps mean for modelling; add Form 13F to the forms table and references."
+    "summary": "Add the What Information Truly Gets Reported section on Form 13F: what is reported, what is omitted, and what the gaps mean for modelling; add Form 13F to the forms table and references.",
+    "commit": "67656f56c467ba09f3f3ae23b77c23f461f5889e",
+    "before": "9a20f7f583a958e0abb3b510047103de760036de"
    }
   ]
  },
