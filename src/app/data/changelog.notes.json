@@ -192605,7 +192605,9 @@
    {
     "date": "2026-12-30",
     "kind": "docs",
-    "summary": "Expand the References section with APA 7th academic and practical sources on micro private equity, search funds and entrepreneurship through acquisition."
+    "summary": "Expand the References section with APA 7th academic and practical sources on micro private equity, search funds and entrepreneurship through acquisition.",
+    "commit": "7ae862bb013c7a9eda8f579ab348b02a9bf44cae",
+    "before": "5ed4b7440dcc3b9e21b17d8deaf4a693b60e7183"
    }
   ]
  },
