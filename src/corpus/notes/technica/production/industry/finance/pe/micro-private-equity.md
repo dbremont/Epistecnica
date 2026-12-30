@@ -109,6 +109,64 @@ Value comes mainly from **operation and ownership transition**, not leverage alo
 
 > The common paths are a sale to a strategic buyer, a sale to a larger PE fund or roll-up, a sale to another operator or holding company, or holding for cash flow if the vehicle has permanent capital. Exits are slower and more relationship-driven than in public markets; a business that depends heavily on the buyer may be worth less to a third party, so building a management team and clean records is part of exit preparation.
 
+### What is nano private equity (nano-PE)?
+
+> **Nano private equity (nano-PE)** is the acquisition, ownership and operational improvement of very small privately held businesses, typically below the size threshold that attracts traditional private equity funds or institutional search funds. It is essentially a smaller-scale version of the traditional PE model.
+
+| Dimension | Nano-PE |
+| --- | --- |
+| Target | Small, established businesses |
+| EBITDA | Often below €1 million |
+| Acquisition value | Typically hundreds of thousands to a few million |
+| Investors | Individual investors, small investor groups |
+| Acquisition financing | Seller financing, bank debt, private equity |
+| Ownership | Majority or controlling ownership |
+| Strategy | Acquire, improve, consolidate, eventually exit |
+| Management | Owner-operator or small management team |
+
+The terminology is not yet standardized. Yale's School of Management has explicitly described search-fund acquisitions as essentially *nano private equity transactions*.
+
+| Model | Basic concept |
+| --- | --- |
+| Traditional Private Equity | Acquire established companies using institutional capital. |
+| Lower-Middle-Market PE | Acquire relatively small businesses. |
+| Micro-PE | Small-scale private equity acquisitions. |
+| Nano-PE | Very small business acquisitions, often involving individual operators. |
+| Search Funds | Raise capital to find, acquire, and operate one company. |
+| Independent Sponsors | Identify acquisitions and raise capital deal by deal. |
+| ETA (Entrepreneurship Through Acquisition) | Become an entrepreneur by acquiring an existing business. |
+| Micro-Buyout | Acquire a small business, often with limited institutional involvement. |
+| Buy-and-Build | Acquire multiple businesses and consolidate them into a larger group. |
+
+**The central economic opportunity.** Nano-PE operates in a relatively neglected segment of the business acquisition market. Consider a hypothetical acquisition:
+
+- Business EBITDA: €200,000
+- Acquisition multiple: 4× EBITDA
+- Enterprise value: €800,000
+
+Financing could combine:
+
+- €200,000 — buyer equity.
+- €300,000 — bank financing.
+- €300,000 — seller financing.
+
+The buyer acquires control of an existing business without personally funding the entire acquisition. The opportunity is to improve operations, increase cash flows, professionalize management, and potentially acquire complementary businesses.
+
+> **Important:** Leverage magnifies losses as well as returns. The financing structure must account for working capital, debt service, owner compensation, and downside scenarios.
+
+**Research directions.** A serious research program would investigate:
+
+1. **Acquisition Economics:** Valuation, multiples, transaction costs and returns.
+2. **Acquisition Financing:** Seller notes, bank debt, equity syndication and LBO structures.
+3. **Deal Origination:** Finding businesses that are not marketed through conventional M&A channels.
+4. **Due Diligence:** Assessing businesses with limited accounting and operational data.
+5. **Operational Improvement:** Increasing productivity, margins and organizational capabilities.
+6. **Portfolio Construction:** Diversifying across multiple small businesses.
+7. **Buy-and-Build:** Economies of scale and scope through business consolidation.
+8. **Exit Economics:** Resale, strategic acquisitions and long-term cash-flow ownership.
+
+**Recommendation:** study nano-PE primarily through the academic literature on Search Funds, Entrepreneurship Through Acquisition (ETA), Small Business Acquisitions, Independent Sponsors, and Micro-Buyouts. These are more established research categories than nano-PE itself.
+
 ## References
 
 The strongest directly relevant academic foundation is Hoffmann et al. (2024), Jenkinson et al. (2021), Brown & Volckmann (2026) and the Stanford search fund studies; the books provide practical acquisition and ownership frameworks.
@@ -134,6 +192,7 @@ The strongest directly relevant academic foundation is Hoffmann et al. (2024), J
 - [Leveraged buyout — Wikipedia](https://en.wikipedia.org/wiki/Leveraged_buyout)
 - [International Search Funds — 2024 Selected Observations — IESE Business School](https://iese.edu/media/research/pdfs/ST-0658-E.pdf)
 - [7(a) Loans — U.S. Small Business Administration](https://www.sba.gov/funding-programs/loans/7a-loans)
+- [On the Nature of What Business Sellers Are Looking for in a Buyer — Yale School of Management](https://som.yale.edu/sites/default/files/2025-04/On%20the%20Nature%20of%20What%20Business%20Sellers%20Are%20Looking%20for%20in%20a%20Buyer.pdf)
 - [Private Equity](readme.md) — the industry shelf this practice sits on
 - [Venture Capital](../venture/readme.md) — the early-stage equity sibling
 - [Finance Sector](../readme.md) — the industry this practice belongs to
