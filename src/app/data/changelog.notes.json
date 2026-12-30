@@ -155444,6 +155444,11 @@
     "kind": "refactor",
     "summary": "Move to technica/general/.",
     "commit": "6419d48be2a5328cb4dd352d4169ddbccbfe9211"
+   },
+   {
+    "date": "2026-12-30",
+    "kind": "docs",
+    "summary": "Add a QA entry on running a private Cloudflare Tunnel with the tunnel token, and fix the References heading."
    }
   ]
  },

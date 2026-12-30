@@ -62,6 +62,18 @@ Thus, more accurately:
 
 > It is an outbound reverse-proxy agent participating in an overlay connectivity system.
 
-## Refernces
+## QA
+
+### How do I run a private Cloudflare Tunnel?
+
+> Run the connector with the tunnel token:
+
+```sh
+cloudflared tunnel run --token YOUR_TUNNEL_TOKEN
+```
+
+The token carries the tunnel UUID and credentials, so no local `credentials-file`/`config.yml` is needed; the tunnel is created and routed in the Cloudflare Zero Trust dashboard first.
+
+## References
 
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)
