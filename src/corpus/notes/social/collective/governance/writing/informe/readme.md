@@ -79,6 +79,7 @@ The governance machinery — public administration, the civil service, the gover
 - [An Essay on Governing the World Without World Government](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-governing-the-world-without-world-government.md)
 - [An Essay on the Digital State](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-the-digital-state.md)
 - [An Essay on Enterprises with State Participation (ESP)](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-enterprises-with-state-participation-esp.md)
+- [Chinese Public–Quasi-Public Firms: Ownership, Governance and Operational Model Space](/view.html?p=notes/social/collective/governance/writing/informe/chinese-public-quasi-public-firms-ownership-governance-operational-model-space.md) — the ownership/control/governance gradient, the firm-characterization table, and six case studies from CNNC and CDB to a municipal platform, the Big Fund, Moutai and BYD.
 - [A Guide to Profile State Personnel Systems](/view.html?p=notes/social/collective/governance/writing/informe/a-guide-to-profile-state-personnel.md)
 - [An Essay on State Intelligence and Analysis Research and Action](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-state-intelligence-and-analysis-research-and-action.md)
 - [An Essay On State Investments For The Development of High Advanced Industries](/view.html?p=notes/social/collective/governance/writing/informe/an-essay-on-state-investments-for-the-development.md)

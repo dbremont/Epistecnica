@@ -156413,6 +156413,11 @@
     "summary": "List the Dominican Republic Financial Sector report under country and development studies.",
     "commit": "69c661be9f313a18ea4754a68f23d37095ccf8b0",
     "before": "5a2673fdd4c4c3b485e4416f95e9b9f4cb104d37"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Link the Chinese public–quasi-public firms informe in the state and public services section."
    }
   ]
  },
@@ -183392,6 +183397,16 @@
     "date": "2026-12-31",
     "kind": "edit",
     "summary": "Remove links to deleted placeholder stubs after the natural-corpus cleanup."
+   }
+  ]
+ },
+ {
+  "file_path": "social/collective/governance/writing/informe/chinese-public-quasi-public-firms-ownership-governance-operational-model-space.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the informe on Chinese public and quasi-public firms: ownership, control, governance and operational model space, with a firm-characterization table, six case studies and a QA section."
    }
   ]
  }
