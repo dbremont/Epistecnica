@@ -305,3 +305,4 @@ qa:
 - [Onebase: SMEE company and financing profile](https://onebase.whitefordresearch.com/company/semibase/shanghai-micro-electronics-equipment-group)
 - [Daily Economic News: Zhangjiang Hi-Tech holds 10.779% of SMEE](https://www.nbd.com.cn/articles/2025-05-23/3885606.html)
 - [Everbright: investment in SMEE](https://www.everbright.com/cn/node/5895)
+- [Asianometry: China’s “New” EUV Light Source](https://www.youtube.com/watch?v=rIR3wfZ-EV0&t=147s)

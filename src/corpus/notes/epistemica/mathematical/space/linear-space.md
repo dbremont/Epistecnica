@@ -1,5 +1,6 @@
 ---
 tags: [note, mathematics, linear-algebra, space]
+other-names: [Vector Space]
 ---
 
 # Linear Space

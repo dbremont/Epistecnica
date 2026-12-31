@@ -64,6 +64,7 @@ The map is also the general notion of which [Map](/view.html?p=notes/epistemica/
 - Halmos, P. R. (1958). *Finite-dimensional vector spaces* (2nd ed.). Van Nostrand. — the canonical treatment of the map as the object and the matrix as its basis-dependent description.
 - Strang, G. (2016). *Introduction to linear algebra* (5th ed.). Wellesley–Cambridge. — the computational counterweight: the four fundamental subspaces read directly off the matrix.
 - [Linear map — Wikipedia](https://en.wikipedia.org/wiki/Linear_map)
+- [Vector Space](/view.html?p=notes/epistemica/mathematical/space/linear-space.md)
 - [Linear Algebra](/view.html?p=notes/epistemica/mathematical/structure/linear/linear-algebra.md) — the aggregate this note is the central object of
 - [Linear Operator](/view.html?p=notes/epistemica/mathematical/structure/linear/linear-operator.md) · [Linear Functional](/view.html?p=notes/epistemica/mathematical/mapping/linear-functional.md) · [Multilinear Map](/view.html?p=notes/epistemica/mathematical/structure/linear/multilinear-map.md)
 - [Map](/view.html?p=notes/epistemica/mathematical/mapping/map.md) — the root notion; [Matrix](/view.html?p=notes/epistemica/mathematical/structure/linear/matrix.md) — the coordinate representation

@@ -576,6 +576,27 @@ tags: [note, social, actor, firm, japan, manufacturing]
   (`src/corpus/README-courses.md`) and the documents corpus
   (`src/corpus/README-documents.md`).
 
+## Other names
+
+Front matter may carry `other-names: [...]` — alternative names for the note,
+kept out of the title and body but used by search:
+
+```markdown
+---
+tags: [note, mathematics, linear-algebra, space]
+other-names: [Vector Space]
+---
+
+# Linear Space
+```
+
+- The indexer emits the list as `other_names` in the notes index.
+- Universal search carries it as `aliases` in `search-index.json`; the corpus
+  explorer carries it as `aliases` in `library-index.json` and scores it with
+  headings and tags.
+- Like the other metadata fields, a metadata-only `other-names` edit appends
+  no changelog log.
+
 ## Order
 
 Front matter may carry `order:` — a **natural number** (0, 1, 2, …) that sets

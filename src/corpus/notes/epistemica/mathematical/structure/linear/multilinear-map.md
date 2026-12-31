@@ -12,3 +12,4 @@ tags: [note, mathematics, linear-algebra, operator]
 ## References
 
 - [Bilinear Map](https://en.wikipedia.org/wiki/Bilinear_map)
+- [Vector Space](/view.html?p=notes/epistemica/mathematical/space/linear-space.md)

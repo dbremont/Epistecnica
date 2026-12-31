@@ -79,6 +79,8 @@ def build(progress=None) -> bool:
                 entry["course"] = prefix + "/" + item["course"]
             if item.get("order") is not None:
                 entry["order"] = item["order"]
+            if item.get("other_names"):
+                entry["aliases"] = item["other_names"]
             entries.append(entry)
         if progress is not None:
             progress.step(len(items), message=f"{corpus} merged")

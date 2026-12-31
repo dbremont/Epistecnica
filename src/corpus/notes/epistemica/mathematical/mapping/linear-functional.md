@@ -10,3 +10,4 @@ tags: [note, mathematics, functional, linear-algebra]
 ## References
 
 - https://en.wikipedia.org/wiki/Linear_form
+- [Vector Space](/view.html?p=notes/epistemica/mathematical/space/linear-space.md)

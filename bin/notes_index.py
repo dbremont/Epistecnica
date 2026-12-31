@@ -10,7 +10,8 @@ src/corpus/notes/index.json, the search corpus for the notes catalog
 For each note it extracts: path (relative to data/), title (markdown:
 first "# " heading; html: <title>, else first <h1>; fallback: the
 filename), top-level section (first path component), h2/h3 headings,
-tags (optional `tags: [...]` front matter, `---` style), order
+tags (optional `tags: [...]` front matter, `---` style), other names
+(optional `other-names: [...]` front matter for search aliases), order
 (optional `order:` front-matter natural number — the note's render
 position among the files of its directory), qa questions (optional `qa:`
 block-list front matter), lowercased plain text, and word
@@ -41,6 +42,7 @@ NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 FRONT_MATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
 TAGS_RE = re.compile(r"^tags:\s*\[(.*)\]\s*$")
+OTHER_NAMES_RE = re.compile(r"^other-names:\s*\[(.*)\]\s*$")
 QA_KEY_RE = re.compile(r"^qa:\s*$")
 QA_ITEM_RE = re.compile(r"^-\s+(.+)$")
 ORDER_RE = re.compile(r"^order:\s*(\S+)\s*$")
@@ -75,14 +77,16 @@ def plain_text(md: str) -> str:
 
 
 def parse_front_matter(md: str, rel: Path, warnings: list) -> tuple:
-    """Split optional `---` front matter off; return (body, tags, qa, order).
+    """Split optional `---` front matter off; return (body, tags, qa, order, other_names).
 
-    `tags: [...]`, a `qa:` block list (one open question per `- ` line), and
-    `order:` (a natural number: the note's render position among the files of
-    its directory) are read; anything else in the fence is ignored. Invalid
-    tags and orders warn and are dropped.
+    `tags: [...]`, `other-names: [...]`, a `qa:` block list (one open
+    question per `- ` line), and `order:` (a natural number: the note's
+    render position among the files of its directory) are read; anything
+    else in the fence is ignored. Invalid tags and orders warn and are
+    dropped.
     """
     tags = []
+    other_names = []
     qa = []
     order = None
     fm = FRONT_MATTER_RE.match(md)
@@ -115,6 +119,13 @@ def parse_front_matter(md: str, rel: Path, warnings: list) -> tuple:
                     else:
                         warnings.append(f"{rel.as_posix()} (tag '{tag}')")
                 continue
+            m = OTHER_NAMES_RE.match(stripped)
+            if m:
+                for raw in m.group(1).split(","):
+                    name = raw.strip().strip("'\"")
+                    if name and name not in other_names:
+                        other_names.append(name)
+                continue
             m = ORDER_RE.match(stripped)
             if m:
                 raw = m.group(1).strip().strip("'\"")
@@ -123,12 +134,12 @@ def parse_front_matter(md: str, rel: Path, warnings: list) -> tuple:
                 else:
                     warnings.append(f"{rel.as_posix()} (order '{raw}')")
         md = md[fm.end():]
-    return md, tags, qa, order
+    return md, tags, qa, order, other_names
 
 
 def parse(path: Path, rel: Path, warnings: list) -> dict:
     md = path.read_text(encoding="utf-8", errors="replace")
-    md, tags, qa, order = parse_front_matter(md, rel, warnings)
+    md, tags, qa, order, other_names = parse_front_matter(md, rel, warnings)
     title = None
     headings = []
     for line in md.splitlines():
@@ -143,7 +154,8 @@ def parse(path: Path, rel: Path, warnings: list) -> dict:
     if title is None:
         title = rel.stem.replace("-", " ")
     text = plain_text(md)
-    return entry(rel, title, headings, text, tags, qa, kind="note", order=order)
+    return entry(rel, title, headings, text, tags, qa, kind="note", order=order,
+                 other_names=other_names)
 
 
 def parse_html(path: Path, rel: Path, warnings: list) -> dict:
@@ -174,7 +186,7 @@ def parse_html(path: Path, rel: Path, warnings: list) -> dict:
     return entry(rel, title, headings, text, tags, [], kind="live")
 
 
-def entry(rel: Path, title: str, headings: list, text: str, tags: list, qa: list, kind: str, order: int = None) -> dict:
+def entry(rel: Path, title: str, headings: list, text: str, tags: list, qa: list, kind: str, order: int = None, other_names: list = None) -> dict:
     parts = rel.parts
     section = parts[0] if len(parts) > 1 else "root"
     item = {
@@ -186,6 +198,8 @@ def entry(rel: Path, title: str, headings: list, text: str, tags: list, qa: list
     }
     if order is not None:
         item["order"] = order
+    if other_names:
+        item["other_names"] = other_names
     if qa:
         item["qa"] = qa
     item.update({

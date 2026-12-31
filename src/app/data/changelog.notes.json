@@ -6055,6 +6055,11 @@
     "kind": "move",
     "summary": "Move from epistemica/mathematical/linear-functional.md: a functional is a map to the scalars; filed beside functional and operator.",
     "commit": "c7053d3f979e61ae36795bf63aa0ea2d26d941f6"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "docs",
+    "summary": "Add a Vector Space reference to the related linear-space note."
    }
   ]
  },
@@ -10105,6 +10110,11 @@
     "summary": "Filled the stub: the map as the object of linear algebra, with the matrix as its basis-dependent representation, kernel/image and rank-nullity, the change-of-basis formula and the category reading, and the kinds of map (operator, functional, automorphism, multilinear).",
     "commit": "04bac2ec362c9eb5da91acd7bc2151b7cd635a8f",
     "before": "0c5412dd8acdfa6964b8c66f19a2bcb8929776e3"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "docs",
+    "summary": "Add a Vector Space reference to the related linear-space note."
    }
   ]
  },
@@ -10257,6 +10267,11 @@
     "kind": "refactor",
     "summary": "Move into the structure scope and repoint links.",
     "commit": "12c217ca42a7cc460bacbfd21e123496bd5311af"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "docs",
+    "summary": "Add a Vector Space reference to the related linear-space note."
    }
   ]
  },
@@ -183442,6 +183457,11 @@
     "kind": "create",
     "summary": "Create the informe on China’s lithography drive: the DUV/EUV technology set, 02 Special Project, research lineages, papers, people, firms, institutes, finance, milestones and the evidence behind 2025–2026 capability claims.",
     "commit": "574493164a84f8046755341fcfbaf285a1bbae5d"
+   },
+   {
+    "date": "2026-12-31",
+    "kind": "edit",
+    "summary": "Add the Asianometry explainer on China’s reported LDP EUV light source to the references."
    }
   ]
  },
@@ -183453,6 +183473,56 @@
     "kind": "create",
     "summary": "Create the Lithography Technology Set decomposition: exposure sources, optics, mask, stages, resist, track, metrology, process practices, principles, parameters, constraints, evolution and evaluations.",
     "commit": "574493164a84f8046755341fcfbaf285a1bbae5d"
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/linear-form.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Linear Form terminology note with formulation, QA and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/bilinear-form.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Bilinear Form terminology note with formulation, QA and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/quadratic-form.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Quadratic Form terminology note with formulation, QA and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/multilinear-form.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Multilinear Form terminology note with formulation, QA and references."
+   }
+  ]
+ },
+ {
+  "file_path": "epistemica/mathematical/structure/algebra/trilinear-form.md",
+  "logs": [
+   {
+    "date": "2026-12-31",
+    "kind": "create",
+    "summary": "Create the Trilinear Form terminology note with formulation, QA and references."
    }
   ]
  }

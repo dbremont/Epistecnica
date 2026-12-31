@@ -807,6 +807,7 @@
             var t = n.title.toLowerCase().indexOf(q);
             if (t === 0) return 0;
             if (t > 0) return 1;
+            if (n.aliases && n.aliases.join(' ').toLowerCase().indexOf(q.toLowerCase()) >= 0) return 1;
             var headings = n.headings || [];
             for (var i = 0; i < headings.length; i++) {
                 if (headings[i].text.toLowerCase().indexOf(q) >= 0) return 2;

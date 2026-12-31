@@ -59,7 +59,7 @@ def corpus_entries() -> list:
     notes = load_index(app / "app" / "data" / "notes-index.json",
                        "make notes-index")
     for n in notes.get("notes", []):
-        entries.append({
+        entry = {
             "surface": "note",
             "kind": n.get("kind", "note"),
             "type": n.get("section", ""),
@@ -67,7 +67,10 @@ def corpus_entries() -> list:
             "path": n.get("path", ""),
             "tags": n.get("tags", []),
             "excerpt": excerpt(n.get("text", "")),
-        })
+        }
+        if n.get("other_names"):
+            entry["aliases"] = n["other_names"]
+        entries.append(entry)
 
     courses = load_index(app / "app" / "data" / "courses-index.json",
                          "make course-index")
