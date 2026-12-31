@@ -1,5 +1,61 @@
 ---
 tags: [note, nature, ontology, phenomenon]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  > `Phenomenon` at meso level of organization (Dynamical), per the [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md). A phenomenon is a higher-order property predicated over a state-trajectory: a pattern or regularity over a sequence of states. Trend is that directional regularity.
+
+  > It is not a `Property` in the strict sense of a feature carried by a body — mass, charge, temperature — and not a `Process`, which is the causally connected sequence of events that generates the trajectory. Read as a property of the dynamics, trend is the process's directional attribute; the bearer is the trajectory, and the ontic type remains `Phenomenon`.
+
+  ### What is this natural instance?
+
+  > A **trend** is a segment of a trajectory in which successive states are ordered preferentially along one aspect — rising, falling, or level — beyond what the residual fluctuation would explain, over a stated interval and scale. It includes:
+
+  - the bearer or process whose trajectory is read;
+  - the variable aspect along which direction is taken;
+  - the interval or horizon over which the direction holds;
+  - direction and rate;
+  - persistence or robustness under changes of window and scale;
+  - the residual fluctuations that do not count as trend.
+
+  > Excluded: the causes of the direction (decomposed under causality and mechanism), the act of estimating it (an epistemic construction — smoothing, filtering, trend tests), and the decision to act on it (technical or social). Those are secondary readings, not the phenomenon.
+
+  > The worked binding is a **river gauge's annual peak discharge over two decades**: the catchment's discharge dynamics generate the trajectory, the ordered annual peaks are its states, and the trend is the directional regularity — rising, falling, or flat — of that sequence, with its rate and persistence, while year-to-year fluctuations remain residual.
+
+  ### Which limitation factors bound this description?
+
+  - **Scale** — trend is interval- and level-dependent; a trend at one window may be a cycle or fluctuation at another.
+  - **Partial Observability** — only sampled states are recorded; the trajectory is reconstructed from the record, not seen whole.
+  - **Uncertainty** — noise, sampling, and the definition of the variable bound what can be affirmed about direction and rate.
+  - **Non-Repeatability** — the trajectory happens once; a rerun is another instance, not the same trend.
+  - **Nonlinearity** — direction and rate may change along the trajectory; a trend is not required to be linear or monotone.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > The root is the phenomenon; grouping types are `` `code` ``, instances are Title Case, every link names its relation, and each row carries its level.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend | The directional regularity predicated over the trajectory — in the worked binding, the rising or falling tendency of annual peak discharge. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` | Grouping: the ordered state sequence the trend is predicated over. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory | The ordered sequence of annual peak discharges over the observation window. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory `(→ Part)` `State` | Grouping: the states constituting the sequence. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory `(→ Part)` `State` `(→ Instance)` Annual Peak State | One year's peak discharge configuration — a single state in the sequence. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` | Grouping: determinable features of the trend phenomenon itself. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Direction | Whether the trajectory is preferentially rising, falling, or level along the chosen aspect. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Rate | How much the aspect changes per unit of the interval — the slope or pace of the directional regularity. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Persistence | Whether the direction survives windowing, scale change, and residual fluctuation. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Situation)` `Time` | Grouping: the temporal situation of the phenomenon. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Situation)` `Time` `(→ Instance)` Trend Horizon | The interval over which the directional regularity is asserted. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` | Grouping: description-bounding properties of the phenomenon. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Scale | The trend depends on the observation window and level of organization; another cut yields another phenomenon. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Partial Observability | Only sampled states are recorded; the trajectory is inferred from the record. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Uncertainty | Direction and rate carry estimation error; a trend below the noise floor is undecidable from the record. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Non-Repeatability | The historical trajectory occurs once; a rerun is a different instance. Meso. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Nonlinearity | Direction and rate may change along the trajectory; the trend need not be linear or monotone. Meso. |
+
+  > Secondary readings (kept as prose, never merged into the tree): readable as epistemic — detecting, estimating, and testing a trend through smoothing, filters, regression, or trend tests; readable as technique — trend extraction, detrending, and seasonal adjustment; readable as social — economic growth, business-cycle reading, and trend-following behaviour. The phenomenon is natural; the estimator and the instrument are epistemic and technical.
+END
 ---
 
 # Trend
@@ -12,60 +68,7 @@ Related: [Dynamic](/view.html?p=notes/epistemica/meta/nature/dynamic.md), [Chang
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-> `Phenomenon` at meso level of organization (Dynamical), per the [Philosophia Naturalis et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-naturalis-et-operis.md). A phenomenon is a higher-order property predicated over a state-trajectory: a pattern or regularity over a sequence of states. Trend is that directional regularity.
-
-> It is not a `Property` in the strict sense of a feature carried by a body — mass, charge, temperature — and not a `Process`, which is the causally connected sequence of events that generates the trajectory. Read as a property of the dynamics, trend is the process's directional attribute; the bearer is the trajectory, and the ontic type remains `Phenomenon`.
-
-### What is this natural instance?
-
-> A **trend** is a segment of a trajectory in which successive states are ordered preferentially along one aspect — rising, falling, or level — beyond what the residual fluctuation would explain, over a stated interval and scale. It includes:
-
-- the bearer or process whose trajectory is read;
-- the variable aspect along which direction is taken;
-- the interval or horizon over which the direction holds;
-- direction and rate;
-- persistence or robustness under changes of window and scale;
-- the residual fluctuations that do not count as trend.
-
-> Excluded: the causes of the direction (decomposed under causality and mechanism), the act of estimating it (an epistemic construction — smoothing, filtering, trend tests), and the decision to act on it (technical or social). Those are secondary readings, not the phenomenon.
-
-> The worked binding is a **river gauge's annual peak discharge over two decades**: the catchment's discharge dynamics generate the trajectory, the ordered annual peaks are its states, and the trend is the directional regularity — rising, falling, or flat — of that sequence, with its rate and persistence, while year-to-year fluctuations remain residual.
-
-### Which limitation factors bound this description?
-
-- **Scale** — trend is interval- and level-dependent; a trend at one window may be a cycle or fluctuation at another.
-- **Partial Observability** — only sampled states are recorded; the trajectory is reconstructed from the record, not seen whole.
-- **Uncertainty** — noise, sampling, and the definition of the variable bound what can be affirmed about direction and rate.
-- **Non-Repeatability** — the trajectory happens once; a rerun is another instance, not the same trend.
-- **Nonlinearity** — direction and rate may change along the trajectory; a trend is not required to be linear or monotone.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> The root is the phenomenon; grouping types are `` `code` ``, instances are Title Case, every link names its relation, and each row carries its level.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend | The directional regularity predicated over the trajectory — in the worked binding, the rising or falling tendency of annual peak discharge. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` | Grouping: the ordered state sequence the trend is predicated over. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory | The ordered sequence of annual peak discharges over the observation window. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory `(→ Part)` `State` | Grouping: the states constituting the sequence. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Predication)` `Trajectory` `(→ Instance)` River Gauge Peak Discharge Trajectory `(→ Part)` `State` `(→ Instance)` Annual Peak State | One year's peak discharge configuration — a single state in the sequence. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` | Grouping: determinable features of the trend phenomenon itself. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Direction | Whether the trajectory is preferentially rising, falling, or level along the chosen aspect. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Rate | How much the aspect changes per unit of the interval — the slope or pace of the directional regularity. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Attribute)` `Property` `(→ Instance)` Persistence | Whether the direction survives windowing, scale change, and residual fluctuation. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Situation)` `Time` | Grouping: the temporal situation of the phenomenon. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Situation)` `Time` `(→ Instance)` Trend Horizon | The interval over which the directional regularity is asserted. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` | Grouping: description-bounding properties of the phenomenon. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Scale | The trend depends on the observation window and level of organization; another cut yields another phenomenon. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Partial Observability | Only sampled states are recorded; the trajectory is inferred from the record. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Uncertainty | Direction and rate carry estimation error; a trend below the noise floor is undecidable from the record. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Non-Repeatability | The historical trajectory occurs once; a rerun is a different instance. Meso. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Trend `(→ Bound)` `Limitation Factor` `(→ Instance)` Nonlinearity | Direction and rate may change along the trajectory; the trend need not be linear or monotone. Meso. |
-
-> Secondary readings (kept as prose, never merged into the tree): readable as epistemic — detecting, estimating, and testing a trend through smoothing, filters, regression, or trend tests; readable as technique — trend extraction, detrending, and seasonal adjustment; readable as social — economic growth, business-cycle reading, and trend-following behaviour. The phenomenon is natural; the estimator and the instrument are epistemic and technical.
+(TBD)
 
 ## QA
 

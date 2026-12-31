@@ -4,6 +4,39 @@ qa:
   - AAFC combines policy, delivery, science and inspection in one department. Which of those functions would be better at arm's length?
   - The research centres sit inside a policy ministry. Does that make the science more relevant or less independent?
   - CFIA inspects and AAFC promotes. Is the split between promotion and enforcement clean enough?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Agriculture and Agri-Food Canada belongs to the `Public Organization` social element type, Kind of `Ministry`** — the central department of state directing a policy domain, holding the budget vote and answering to the executive. Its layer is **Ontic** where the department, its staff and its research centres exist extra-mentally, and **Synontic** where its authority rests on the statute and the minister's mandate. Its facet is **political and administrative**, with agriculture and agri-food as the policy domain.
+
+  Readable secondarily as a **research organization** through its research branch, and as a **programme delivery organization** through its cost-shared programmes with the provinces. Those are readings, not second roots; the tree below types the body once as the ministry it is.
+
+  It is not the **Canadian Food Inspection Agency** — the CFIA is a separate agency that reports to the same minister and does the inspection and enforcement. Not a **Crown corporation** such as Farm Credit Canada — those are arm's-length lenders, not departments. Not the **industry** — the producers, processors and associations are private actors the department serves and regulates.
+
+  ### What is this social instance?
+
+  > A federal department with a wide portfolio: the minister's policy advice; the programme suite that transfers money to farmers and processors; the market and trade analysis that supports negotiation and export; the research centres that produce the science; and the relations with the provinces, the industry and the international bodies. The department is the sector's counterpart inside the federal state.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one department, decomposed at shallow depth — its mandate, its branches, its portfolio, and the relations that give it force.
+  >
+  > Stopping rule: a row is terminal when it names a branch, a programme class, a function or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada | The federal department directing the agriculture and agri-food policy domain. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Policy Branch | The minister's advice: strategy, regulation design, trade positions and intergovernmental relations. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Programmes Branch | The transfer suite: income support, insurance, investment and cost-shared programmes with the provinces. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Research Branch | The network of research and development centres: crop, livestock, soil, agri-environmental and food science. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Market and Trade Branch | Market information, sector analysis and the analytical support for trade negotiations. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Minister | The political head who answers for the department in Parliament. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Provincial Governments | The cost-shared programme counterparts and the owners of much of the delivery. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Industry | The producers, processors and associations the department serves and consults. |
+  | `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Canadian Food Inspection Agency | The separate agency that inspects and enforces under the same minister. |
+END
 ---
 
 # Agriculture and Agri-Food Canada
@@ -14,37 +47,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Agriculture and Agri-Food Canada belongs to the `Public Organization` social element type, Kind of `Ministry`** — the central department of state directing a policy domain, holding the budget vote and answering to the executive. Its layer is **Ontic** where the department, its staff and its research centres exist extra-mentally, and **Synontic** where its authority rests on the statute and the minister's mandate. Its facet is **political and administrative**, with agriculture and agri-food as the policy domain.
-
-Readable secondarily as a **research organization** through its research branch, and as a **programme delivery organization** through its cost-shared programmes with the provinces. Those are readings, not second roots; the tree below types the body once as the ministry it is.
-
-It is not the **Canadian Food Inspection Agency** — the CFIA is a separate agency that reports to the same minister and does the inspection and enforcement. Not a **Crown corporation** such as Farm Credit Canada — those are arm's-length lenders, not departments. Not the **industry** — the producers, processors and associations are private actors the department serves and regulates.
-
-### What is this social instance?
-
-> A federal department with a wide portfolio: the minister's policy advice; the programme suite that transfers money to farmers and processors; the market and trade analysis that supports negotiation and export; the research centres that produce the science; and the relations with the provinces, the industry and the international bodies. The department is the sector's counterpart inside the federal state.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one department, decomposed at shallow depth — its mandate, its branches, its portfolio, and the relations that give it force.
->
-> Stopping rule: a row is terminal when it names a branch, a programme class, a function or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada | The federal department directing the agriculture and agri-food policy domain. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Policy Branch | The minister's advice: strategy, regulation design, trade positions and intergovernmental relations. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Programmes Branch | The transfer suite: income support, insurance, investment and cost-shared programmes with the provinces. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Research Branch | The network of research and development centres: crop, livestock, soil, agri-environmental and food science. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Part)` Market and Trade Branch | Market information, sector analysis and the analytical support for trade negotiations. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Minister | The political head who answers for the department in Parliament. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Provincial Governments | The cost-shared programme counterparts and the owners of much of the delivery. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Industry | The producers, processors and associations the department serves and consults. |
-| `Public Organization` `(→ Kind)` `Ministry` `(→ Instance)` Agriculture and Agri-Food Canada `(→ Relation)` Canadian Food Inspection Agency | The separate agency that inspects and enforces under the same minister. |
+(TBD)
 
 ## Identity
 

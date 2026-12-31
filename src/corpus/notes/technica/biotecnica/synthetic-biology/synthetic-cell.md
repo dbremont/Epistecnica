@@ -5,6 +5,79 @@ qa:
  - Is a genome-reduced cell the same kind of object as a liposome-based protocell, or only the same aspiration?
  - What has to be true for a synthetic cell to evolve — and what containment follows if it can?
  - How much of a minimal genome is understood, and how much is a list of genes whose deletion happened to be tolerated?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **The Synthetic Cell belongs to the `Technical Element Set` technical element type — a coherent engineered system assembled from a genome, a container, a reaction mixture, a control layer and a measurement interface.**
+
+  ```text
+  Technical Element Set
+  └── Synthetic Cell (engineered cell-like system: genome + container + metabolism + control)
+  ```
+
+  It is not a `Technical Domain`: the domain is [Synthetic Biology](/view.html?p=notes/technica/biotecnica/synthetic-biology/synthetic-biology.md), and the cell is one of its targets. It is readable as a `Constitutive Technical Object` when the cell is a part of a tissue, consortium or production system; that reading is secondary and is not promoted to a second root.
+
+  ### What is this technical instance?
+
+  > A cell-like system in which the information, the container and the reaction are brought together by design. The top-down route starts with a living cell and removes or rewrites its genome; the bottom-up route starts with molecules and builds a compartment that can transcribe, translate, metabolise and, in the strongest cases, grow and divide; the semi-synthetic route keeps the host and adds an engineered genome segment, genetic code or organelle.
+
+  | **Route** | **Starting point** | **What is designed** | **Examples** |
+  | --- | --- | --- | --- |
+  | **Top-down** | A living cell | Genome content, sequence or regulation | JCVI-syn1.0 (2010), JCVI-syn3.0 (2016), Sc2.0 synthetic yeast (2017) |
+  | **Bottom-up** | Molecules and extracts | Container, reaction mix, information and coupling | Liposome protocells, coacervate compartments, encapsulated TX–TL systems |
+  | **Semi-synthetic** | A living host | An added genome segment, expanded code or orthogonal system | Genomically recoded organisms, orthogonal replication, synthetic organelles |
+
+  The three routes are not stages of one pipeline. They answer different questions. Top-down asks what a living cell can do without; bottom-up asks what a cell needs to be assembled; semi-synthetic asks how much foreign machinery a living host can carry without losing its own organisation.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one engineered cell-like system, decomposed into its material parts, its design sets, its evolutionary routes, the requirements that decide viability and safety, the hazards that follow from replication, and the assays that decide whether the claim holds. The synthetic-biology domain is the parent; its member sets are not repeated.
+  >
+  > Stopping rule: a row is terminal when it names a concrete part, a design set, an era, a requirement, a hazard or an assay.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: a genome *encodes*; a container *bounds*; a reaction mix *transcribes and translates*; a circuit *regulates*; an assay *measures*; a containment *confines*.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Element Set` → Synthetic Cell | An engineered cell-like system: information, container, reaction, control and measurement brought together by design. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` | Grouping: the material parts of the cell. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Genome | The information molecule: natural, reduced, recoded or synthesised. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Synthetic Genome | A genome assembled from designed sequence and installed in a recipient cell. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Chassis Cell | The living host that supplies the cytoplasmic machinery and the growth programme. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Membrane Container | The lipid, polymer or coacervate boundary that separates the reaction from the medium. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Cytoplasmic Reaction Mix | The transcription, translation, metabolism and energy-supply components inside the container. |
+  | `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Genetic Circuit | The regulatory DNA that gives the cell a sensor, switch, oscillator or feedback loop. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` | Grouping: the design sets that constitute the cell. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Minimal Gene Set | The genes retained as sufficient for viability under the defined medium and conditions. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Genetic Circuit Set | The designed regulatory devices layered on the genome or the extract. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Growth Medium Set | The nutrients, salts, energy source and precursors that make the system viable. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Containment Set | Auxotrophy, kill switches, physical barriers and information controls that bound the system. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Characterization Set | Growth, microscopy, sequencing, fluorescence and biochemical assays that decide what the cell is. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` | Grouping: the routes by which synthetic cells have been made. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Synthetic Genome Era | A chemically synthesised bacterial genome transplanted into a recipient cell (JCVI-syn1.0, 2010). |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Minimal Genome Era | Genome reduction and design to a minimal gene set (JCVI-syn3.0, 2016). |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Synthetic Eukaryote Era | A synthetic yeast genome built chromosome by chromosome (Sc2.0, 2017). |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Protocell Era | Liposome and coacervate systems that couple a container, a reaction and an information molecule without a living host. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Cell-Free Synthetic Cell Era | Encapsulated TX–TL systems that mimic cell functions and are used to prototype circuits and metabolism. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` | Grouping: the requirements that decide whether the system is a cell. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Viability Requirement | The system must maintain itself, grow and, in the stronger claim, divide. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Genetic Stability Requirement | The designed information must persist through replication without unacceptable loss or rearrangement. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Metabolic Sufficiency Requirement | The reaction mix must supply energy, precursors and the chemistry the genome describes. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Containment Requirement | The system must remain inside its physical, ecological and genetic boundary. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Measurability Requirement | Growth, gene expression, morphology and failure must be observable enough to support the claim. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Hazard` | Grouping: the hazards that follow from making a cell-like system. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Containment Breach | Escape of a replicating system from its physical or genetic barrier. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Unexpected Fitness | A designed system that survives or outcompetes beyond the conditions it was designed for. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Dual-Use Sequence | Sequence or function that can be redirected to harmful use. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Measurement Artifact | A readout that mistakes a dead or contaminated system for a living one. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evaluation` | Grouping: the assays that decide the claim. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Growth And Division Assay | Optical density, colony formation, timelapse microscopy and viable counts. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Genome Sequencing Assay | Whole-genome sequencing to confirm the designed sequence and detect rearrangement. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Expression And Metabolism Assay | Fluorescence, mass spectrometry and biochemical assays for the designed function. |
+  | `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Containment Assay | Escape, auxotrophy, kill-switch and environmental-survival tests. |
+END
 ---
 
 # Synthetic Cell
@@ -17,77 +90,7 @@ It is a `Technical Element Set` — the cell as an engineered assembly of genome
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**The Synthetic Cell belongs to the `Technical Element Set` technical element type — a coherent engineered system assembled from a genome, a container, a reaction mixture, a control layer and a measurement interface.**
-
-```text
-Technical Element Set
-└── Synthetic Cell (engineered cell-like system: genome + container + metabolism + control)
-```
-
-It is not a `Technical Domain`: the domain is [Synthetic Biology](/view.html?p=notes/technica/biotecnica/synthetic-biology/synthetic-biology.md), and the cell is one of its targets. It is readable as a `Constitutive Technical Object` when the cell is a part of a tissue, consortium or production system; that reading is secondary and is not promoted to a second root.
-
-### What is this technical instance?
-
-> A cell-like system in which the information, the container and the reaction are brought together by design. The top-down route starts with a living cell and removes or rewrites its genome; the bottom-up route starts with molecules and builds a compartment that can transcribe, translate, metabolise and, in the strongest cases, grow and divide; the semi-synthetic route keeps the host and adds an engineered genome segment, genetic code or organelle.
-
-| **Route** | **Starting point** | **What is designed** | **Examples** |
-| --- | --- | --- | --- |
-| **Top-down** | A living cell | Genome content, sequence or regulation | JCVI-syn1.0 (2010), JCVI-syn3.0 (2016), Sc2.0 synthetic yeast (2017) |
-| **Bottom-up** | Molecules and extracts | Container, reaction mix, information and coupling | Liposome protocells, coacervate compartments, encapsulated TX–TL systems |
-| **Semi-synthetic** | A living host | An added genome segment, expanded code or orthogonal system | Genomically recoded organisms, orthogonal replication, synthetic organelles |
-
-The three routes are not stages of one pipeline. They answer different questions. Top-down asks what a living cell can do without; bottom-up asks what a cell needs to be assembled; semi-synthetic asks how much foreign machinery a living host can carry without losing its own organisation.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one engineered cell-like system, decomposed into its material parts, its design sets, its evolutionary routes, the requirements that decide viability and safety, the hazards that follow from replication, and the assays that decide whether the claim holds. The synthetic-biology domain is the parent; its member sets are not repeated.
->
-> Stopping rule: a row is terminal when it names a concrete part, a design set, an era, a requirement, a hazard or an assay.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: a genome *encodes*; a container *bounds*; a reaction mix *transcribes and translates*; a circuit *regulates*; an assay *measures*; a containment *confines*.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Element Set` → Synthetic Cell | An engineered cell-like system: information, container, reaction, control and measurement brought together by design. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` | Grouping: the material parts of the cell. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Genome | The information molecule: natural, reduced, recoded or synthesised. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Synthetic Genome | A genome assembled from designed sequence and installed in a recipient cell. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Chassis Cell | The living host that supplies the cytoplasmic machinery and the growth programme. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Membrane Container | The lipid, polymer or coacervate boundary that separates the reaction from the medium. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Cytoplasmic Reaction Mix | The transcription, translation, metabolism and energy-supply components inside the container. |
-| `Technical Element Set` → Synthetic Cell → `Constitutive Technical Object` → Genetic Circuit | The regulatory DNA that gives the cell a sensor, switch, oscillator or feedback loop. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` | Grouping: the design sets that constitute the cell. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Minimal Gene Set | The genes retained as sufficient for viability under the defined medium and conditions. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Genetic Circuit Set | The designed regulatory devices layered on the genome or the extract. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Growth Medium Set | The nutrients, salts, energy source and precursors that make the system viable. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Containment Set | Auxotrophy, kill switches, physical barriers and information controls that bound the system. |
-| `Technical Element Set` → Synthetic Cell → `Technical Element Set` → Characterization Set | Growth, microscopy, sequencing, fluorescence and biochemical assays that decide what the cell is. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` | Grouping: the routes by which synthetic cells have been made. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Synthetic Genome Era | A chemically synthesised bacterial genome transplanted into a recipient cell (JCVI-syn1.0, 2010). |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Minimal Genome Era | Genome reduction and design to a minimal gene set (JCVI-syn3.0, 2016). |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Synthetic Eukaryote Era | A synthetic yeast genome built chromosome by chromosome (Sc2.0, 2017). |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Protocell Era | Liposome and coacervate systems that couple a container, a reaction and an information molecule without a living host. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evolution` → Cell-Free Synthetic Cell Era | Encapsulated TX–TL systems that mimic cell functions and are used to prototype circuits and metabolism. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` | Grouping: the requirements that decide whether the system is a cell. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Viability Requirement | The system must maintain itself, grow and, in the stronger claim, divide. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Genetic Stability Requirement | The designed information must persist through replication without unacceptable loss or rearrangement. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Metabolic Sufficiency Requirement | The reaction mix must supply energy, precursors and the chemistry the genome describes. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Containment Requirement | The system must remain inside its physical, ecological and genetic boundary. |
-| `Technical Element Set` → Synthetic Cell → `Technical Requirement` → Measurability Requirement | Growth, gene expression, morphology and failure must be observable enough to support the claim. |
-| `Technical Element Set` → Synthetic Cell → `Technical Hazard` | Grouping: the hazards that follow from making a cell-like system. |
-| `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Containment Breach | Escape of a replicating system from its physical or genetic barrier. |
-| `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Unexpected Fitness | A designed system that survives or outcompetes beyond the conditions it was designed for. |
-| `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Dual-Use Sequence | Sequence or function that can be redirected to harmful use. |
-| `Technical Element Set` → Synthetic Cell → `Technical Hazard` → Measurement Artifact | A readout that mistakes a dead or contaminated system for a living one. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evaluation` | Grouping: the assays that decide the claim. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Growth And Division Assay | Optical density, colony formation, timelapse microscopy and viable counts. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Genome Sequencing Assay | Whole-genome sequencing to confirm the designed sequence and detect rearrangement. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Expression And Metabolism Assay | Fluorescence, mass spectrometry and biochemical assays for the designed function. |
-| `Technical Element Set` → Synthetic Cell → `Technical Evaluation` → Containment Assay | Escape, auxotrophy, kill-switch and environmental-survival tests. |
+(TBD)
 
 ## Three routes, one word
 

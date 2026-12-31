@@ -5,6 +5,40 @@ qa:
  - Does the organic fraction improve nutrient-use efficiency, or mainly add soil carbon?
  - When is a combined product better than separate mineral fertilizer and organic amendment?
  - How should biochar quality be specified so the product is not just a variable waste stream?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Organomineral fertilization belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work that prepares, formulates and applies a combined organic-mineral nutrient source.**
+
+  It is a practice and not a single object: the organic matrix, the mineral blend, the granulation step and the field application are different operations held together by one purpose. The product itself is readable as a `Production Technical Object`, and the whole ensemble — product, application regime, standards and evaluation — as a `Technical Element Set`. Those are secondary readings, stated here as prose rather than as additional roots.
+
+  The boundary against neighbouring practices matters. **Mineral fertilization** supplies nutrients without an organic matrix. **Organic amendment** supplies organic matter without a declared mineral nutrient analysis. **Biofertilisation** supplies living micro-organisms that fix, solubilise or mobilise nutrients. Organomineral fertilization is the co-formulation: a product with both an organic-carbon fraction and a mineral nutrient analysis, applied as one input.
+
+  ### What is this technical instance?
+
+  > The practice begins with an organic matrix — biochar from pyrolysis, mature compost, manure, digestate or a stabilised crop residue — and a mineral nutrient phase — urea, ammonium phosphates, potassium salts, limestone or dolomite for calcium and magnesium, and trace-element salts or chelates. The two are blended, granulated or coated into a product with a declared nutrient grade and a declared organic-carbon content, then applied at a rate and time that matches the crop, the soil and the nutrient budget.
+
+  > Its agronomic logic is complementary rather than additive. The mineral fraction gives the crop nutrients in the season of application; the organic fraction adds cation-exchange capacity, aggregate stability, water-holding capacity and a microbial habitat, and it can slow the release of nutrients by holding them in the matrix. The organic fraction also represents a carbon input, which is why biochar-based products carry a carbon-removal claim alongside the fertilizer claim.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one practice, decomposed at shallow depth — the operations that turn organic and mineral inputs into an applied product. The product specification and the crop response are separate elements.
+  >
+  > Stopping rule: a row is terminal when it names a concrete operation or a named input.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the organic matrix *conditions*; the mineral phase *supplies*; the granulation line *forms*; the applicator *places*.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Practice` → Organomineral Fertilization | The practice of delivering organic matter and mineral nutrients together in one formulated product. |
+  | `Technical Practice` → Organomineral Fertilization → `Operative Technique` | Grouping: the operations of the practice. |
+  | `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Organic-Matrix Preparation | Selection, composting, pyrolysis, drying and screening of the organic input into a stable, uncontaminated matrix. |
+  | `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Mineral Nutrient Blending | Matching the mineral phase to the target N-P-K grade and to the nutrients already carried by the organic matrix. |
+  | `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Granulation and Coating | Forming a uniform granule or coating the organic matrix so the two fractions do not segregate in storage or handling. |
+  | `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Field Application | Placing the product at the rate, depth and time the crop and soil require. |
+END
 ---
 
 # Organomineral Fertilization
@@ -15,38 +49,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Organomineral fertilization belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work that prepares, formulates and applies a combined organic-mineral nutrient source.**
-
-It is a practice and not a single object: the organic matrix, the mineral blend, the granulation step and the field application are different operations held together by one purpose. The product itself is readable as a `Production Technical Object`, and the whole ensemble — product, application regime, standards and evaluation — as a `Technical Element Set`. Those are secondary readings, stated here as prose rather than as additional roots.
-
-The boundary against neighbouring practices matters. **Mineral fertilization** supplies nutrients without an organic matrix. **Organic amendment** supplies organic matter without a declared mineral nutrient analysis. **Biofertilisation** supplies living micro-organisms that fix, solubilise or mobilise nutrients. Organomineral fertilization is the co-formulation: a product with both an organic-carbon fraction and a mineral nutrient analysis, applied as one input.
-
-### What is this technical instance?
-
-> The practice begins with an organic matrix — biochar from pyrolysis, mature compost, manure, digestate or a stabilised crop residue — and a mineral nutrient phase — urea, ammonium phosphates, potassium salts, limestone or dolomite for calcium and magnesium, and trace-element salts or chelates. The two are blended, granulated or coated into a product with a declared nutrient grade and a declared organic-carbon content, then applied at a rate and time that matches the crop, the soil and the nutrient budget.
-
-> Its agronomic logic is complementary rather than additive. The mineral fraction gives the crop nutrients in the season of application; the organic fraction adds cation-exchange capacity, aggregate stability, water-holding capacity and a microbial habitat, and it can slow the release of nutrients by holding them in the matrix. The organic fraction also represents a carbon input, which is why biochar-based products carry a carbon-removal claim alongside the fertilizer claim.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one practice, decomposed at shallow depth — the operations that turn organic and mineral inputs into an applied product. The product specification and the crop response are separate elements.
->
-> Stopping rule: a row is terminal when it names a concrete operation or a named input.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the organic matrix *conditions*; the mineral phase *supplies*; the granulation line *forms*; the applicator *places*.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Practice` → Organomineral Fertilization | The practice of delivering organic matter and mineral nutrients together in one formulated product. |
-| `Technical Practice` → Organomineral Fertilization → `Operative Technique` | Grouping: the operations of the practice. |
-| `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Organic-Matrix Preparation | Selection, composting, pyrolysis, drying and screening of the organic input into a stable, uncontaminated matrix. |
-| `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Mineral Nutrient Blending | Matching the mineral phase to the target N-P-K grade and to the nutrients already carried by the organic matrix. |
-| `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Granulation and Coating | Forming a uniform granule or coating the organic matrix so the two fractions do not segregate in storage or handling. |
-| `Technical Practice` → Organomineral Fertilization → `Operative Technique` → Field Application | Placing the product at the rate, depth and time the crop and soil require. |
+(TBD)
 
 ## Composition
 

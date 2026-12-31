@@ -5,6 +5,65 @@ qa:
  - Why does the same molecule calm a seasick passenger and erase a victim's memory?
  - The plant makes hyoscyamine and then epoxidises it. What does the extra oxygen buy?
  - How much of the "devil's breath" story is pharmacology and how much is folklore?
+decomposition: BEGIN
+  ### What natural element type does this scopolamine instance belong to?
+
+  **Scopolamine, read as a substance, belongs to `Ontic Element (→ Kind) Substance (→ Kind) Substance / Matter` — a stuff-kind individuated by composition.**
+
+  Readable secondarily as a `Building Block`: at the level of the tropane alkaloid class it is the epoxidised member that the plant derives from hyoscyamine, and the scaffold from which the semisynthetic anticholinergics descend. Readable again as an `Entity` when one molecule is counted — a ligand at a receptor, a molecule in a patch. Those readings are prose here, not second roots.
+
+  ### What is this natural instance?
+
+  > The molecule is **tropine esterified with tropic acid**, with an oxygen bridge across carbons 6 and 7 of the tropane ring. That epoxide is the whole structural difference from atropine/hyoscyamine, and it is enough to change the pharmacology: scopolamine crosses into the central nervous system more readily and produces sedation and amnesia at doses where atropine mostly produces peripheral dryness and tachycardia.
+
+  > In pure form it is a viscous, colourless to pale-yellow liquid or a white crystalline solid as the salt, with a bitter taste, a pKa near 7.6 at the tertiary amine, and enough lipophilicity at physiological pH to pass the blood–brain barrier. It is optically active: the natural enantiomer is (−)-scopolamine, and the synthetic racemate is a different, less potent substance.
+
+  > **Where it comes from.** The tropane skeleton is built from **ornithine** through putrescine to tropinone and tropine; the tropic acid moiety comes from **phenylalanine** through phenylpyruvate. The two are esterified to **hyoscyamine**, and a dioxygenase — hyoscyamine 6β-hydroxylase — hydroxylates and then epoxidises the ring to give scopolamine. The plant therefore makes the less CNS-active alkaloid first and the more CNS-active one second, and stores both in the same tissues.
+
+  > **What it does.** It is a competitive **antagonist at all five muscarinic acetylcholine receptor subtypes**, with little selectivity between them. In the periphery that produces the familiar anticholinergic set: dry mouth, mydriasis and cycloplegia, tachycardia, reduced secretions, urinary retention and constipation. In the brain it produces sedation, suppression of nausea and vomiting through the vestibular and area-postrema pathways, and — the effect that defines its reputation — a profound **anterograde amnesia**, so that events during the drug's action are not laid down as memory.
+
+  > **The therapeutic uses follow the receptor, not the plant.** Transdermal scopolamine, delivering about a milligram over three days behind the ear, is a standard prophylaxis for motion sickness and a postoperative antiemetic; the same drug is used to dry secretions in palliative care, and occasionally for mydriasis. Its central penetration is the reason it is preferred over atropine for nausea, and the reason its adverse effects are central as well as peripheral.
+
+  > **Overdose and the crime narrative.** At high dose the anticholinergic toxidrome appears — delirium, agitation, hallucinations, hyperthermia, mydriasis, tachycardia, urinary retention — and the antidote is **physostigmine**, a reversible cholinesterase inhibitor that crosses the blood–brain barrier. The crime association is real but narrower than the folklore: scopolamine can produce compliance and amnesia, and it has been used in robberies and assaults, principally in Colombia, where the story is known as *burundanga*; the tales of a blow to the face or a handshake that empties a victim's will are not pharmacology, and the drug's own emetic and sedative effects limit how reliably it can be administered without the victim noticing before the amnesia takes hold.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the molecule — the tropane ring, its ester and its epoxide, the stereocentres that fix its identity, the pathways that build it, the receptors it blocks, and the measurable properties by which it is identified. The plants that make it, the patients who take it and the receptors it occupies are related elements, not parts.
+  >
+  > Stopping rule: a row is terminal when it names a structural feature, a pathway, a receptor-mediated process, or a measurable attribute whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the molecule is **micro**; the plant, the receptor population and the therapeutic or toxic dose are **meso**. Limitation checklist for the segment: **Complexity** (five receptor subtypes, one stereocentre and two protonation states), **Nonlinearity** (peripheral effects and central effects appear at different doses), **Uncertainty** (the reported crime doses and the lethal threshold are poorly evidenced), **Partial Observability** (central receptor occupancy is inferred from behaviour and binding data, never seen).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine | Bound root instance: the tropane alkaloid C₁₇H₂₁NO₄. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` | Grouping: the structural features that constitute the molecule. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tropane Ring | The bicyclic tropine skeleton carrying the ester and the tertiary amine. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tropic Acid Moiety | The phenyl-substituted acid esterified onto the tropine, shared with atropine and hyoscyamine. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Epoxide Bridge | The oxygen across carbons 6 and 7 — the single feature that distinguishes scopolamine from hyoscyamine and raises its central penetration. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tertiary Amine | The tropane nitrogen: protonated at physiological pH, and the site whose charge governs distribution. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Ester Linkage | The ester bond that the body and the plant can hydrolyse; its cleavage ends the molecule's activity. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Chiral Centres | The three stereocentres that fix (−)-scopolamine apart from its mirror image and its epimers. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` | Grouping: the transformations that build and dismantle it. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Tropane Biosynthesis | Ornithine to putrescine to tropinone to tropine — the skeleton the plant builds in its roots. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Tropic Acid Biosynthesis | Phenylalanine to phenylpyruvate to tropic acid — the aromatic half of the ester. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Hyoscyamine 6β-Hydroxylase | The dioxygenase that hydroxylates and epoxidises hyoscyamine into scopolamine — the step that creates the drug's central character. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Muscarinic Antagonism | Competitive blockade of M1–M5 receptors, the single mechanism behind every therapeutic and toxic effect. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Hepatic Ester Hydrolysis | CYP3A4-mediated metabolism and ester cleavage, setting the duration of action. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` | Grouping: the processes the molecule enters. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Antiherbivore Defence | The plant's use: a neurotoxin that makes the leaf unpalatable to insects and grazers. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Vestibular Suppression | Blockade of the muscarinic link in the vestibular and area-postrema pathways — the antiemetic effect. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Anterograde Amnesia | Failure to lay down new memory during the drug's action — the effect that defines its reputation. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Anticholinergic Toxidrome | The high-dose syndrome — delirium, hyperthermia, tachycardia, retention — reversed by physostigmine. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` | Grouping: measurable attributes. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Molecular Formula | C₁₇H₂₁NO₄, molar mass 303.35 g·mol⁻¹ — the identity card of the substance. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Basicity | pKa ≈ 7.6 at the tropane nitrogen, so the molecule is partly protonated at blood pH. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Lipophilicity | The epoxide and the uncharged fraction raise brain penetration above atropine's — the reason for its central effects. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Receptor Affinity | Sub-nanomolar to nanomolar affinity at muscarinic subtypes, without meaningful selectivity between them. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Half-Life and Duration | Plasma half-life of several hours; the transdermal system delivers for about seventy-two. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Therapeutic Dose | About a milligram transdermally over three days; the peripheral effects appear well below the central ones. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Toxicity | A narrow margin between therapeutic and deliriant dose, with a lethal threshold that is quoted more confidently than it is evidenced. |
+END
 ---
 
 # Scopolamine
@@ -13,63 +72,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this scopolamine instance belong to?
-
-**Scopolamine, read as a substance, belongs to `Ontic Element (→ Kind) Substance (→ Kind) Substance / Matter` — a stuff-kind individuated by composition.**
-
-Readable secondarily as a `Building Block`: at the level of the tropane alkaloid class it is the epoxidised member that the plant derives from hyoscyamine, and the scaffold from which the semisynthetic anticholinergics descend. Readable again as an `Entity` when one molecule is counted — a ligand at a receptor, a molecule in a patch. Those readings are prose here, not second roots.
-
-### What is this natural instance?
-
-> The molecule is **tropine esterified with tropic acid**, with an oxygen bridge across carbons 6 and 7 of the tropane ring. That epoxide is the whole structural difference from atropine/hyoscyamine, and it is enough to change the pharmacology: scopolamine crosses into the central nervous system more readily and produces sedation and amnesia at doses where atropine mostly produces peripheral dryness and tachycardia.
-
-> In pure form it is a viscous, colourless to pale-yellow liquid or a white crystalline solid as the salt, with a bitter taste, a pKa near 7.6 at the tertiary amine, and enough lipophilicity at physiological pH to pass the blood–brain barrier. It is optically active: the natural enantiomer is (−)-scopolamine, and the synthetic racemate is a different, less potent substance.
-
-> **Where it comes from.** The tropane skeleton is built from **ornithine** through putrescine to tropinone and tropine; the tropic acid moiety comes from **phenylalanine** through phenylpyruvate. The two are esterified to **hyoscyamine**, and a dioxygenase — hyoscyamine 6β-hydroxylase — hydroxylates and then epoxidises the ring to give scopolamine. The plant therefore makes the less CNS-active alkaloid first and the more CNS-active one second, and stores both in the same tissues.
-
-> **What it does.** It is a competitive **antagonist at all five muscarinic acetylcholine receptor subtypes**, with little selectivity between them. In the periphery that produces the familiar anticholinergic set: dry mouth, mydriasis and cycloplegia, tachycardia, reduced secretions, urinary retention and constipation. In the brain it produces sedation, suppression of nausea and vomiting through the vestibular and area-postrema pathways, and — the effect that defines its reputation — a profound **anterograde amnesia**, so that events during the drug's action are not laid down as memory.
-
-> **The therapeutic uses follow the receptor, not the plant.** Transdermal scopolamine, delivering about a milligram over three days behind the ear, is a standard prophylaxis for motion sickness and a postoperative antiemetic; the same drug is used to dry secretions in palliative care, and occasionally for mydriasis. Its central penetration is the reason it is preferred over atropine for nausea, and the reason its adverse effects are central as well as peripheral.
-
-> **Overdose and the crime narrative.** At high dose the anticholinergic toxidrome appears — delirium, agitation, hallucinations, hyperthermia, mydriasis, tachycardia, urinary retention — and the antidote is **physostigmine**, a reversible cholinesterase inhibitor that crosses the blood–brain barrier. The crime association is real but narrower than the folklore: scopolamine can produce compliance and amnesia, and it has been used in robberies and assaults, principally in Colombia, where the story is known as *burundanga*; the tales of a blow to the face or a handshake that empties a victim's will are not pharmacology, and the drug's own emetic and sedative effects limit how reliably it can be administered without the victim noticing before the amnesia takes hold.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the molecule — the tropane ring, its ester and its epoxide, the stereocentres that fix its identity, the pathways that build it, the receptors it blocks, and the measurable properties by which it is identified. The plants that make it, the patients who take it and the receptors it occupies are related elements, not parts.
->
-> Stopping rule: a row is terminal when it names a structural feature, a pathway, a receptor-mediated process, or a measurable attribute whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the molecule is **micro**; the plant, the receptor population and the therapeutic or toxic dose are **meso**. Limitation checklist for the segment: **Complexity** (five receptor subtypes, one stereocentre and two protonation states), **Nonlinearity** (peripheral effects and central effects appear at different doses), **Uncertainty** (the reported crime doses and the lethal threshold are poorly evidenced), **Partial Observability** (central receptor occupancy is inferred from behaviour and binding data, never seen).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine | Bound root instance: the tropane alkaloid C₁₇H₂₁NO₄. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` | Grouping: the structural features that constitute the molecule. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tropane Ring | The bicyclic tropine skeleton carrying the ester and the tertiary amine. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tropic Acid Moiety | The phenyl-substituted acid esterified onto the tropine, shared with atropine and hyoscyamine. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Epoxide Bridge | The oxygen across carbons 6 and 7 — the single feature that distinguishes scopolamine from hyoscyamine and raises its central penetration. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Tertiary Amine | The tropane nitrogen: protonated at physiological pH, and the site whose charge governs distribution. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Ester Linkage | The ester bond that the body and the plant can hydrolyse; its cleavage ends the molecule's activity. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Part)` `Natural Object` `(→ Instance)` Chiral Centres | The three stereocentres that fix (−)-scopolamine apart from its mirror image and its epimers. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` | Grouping: the transformations that build and dismantle it. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Tropane Biosynthesis | Ornithine to putrescine to tropinone to tropine — the skeleton the plant builds in its roots. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Tropic Acid Biosynthesis | Phenylalanine to phenylpyruvate to tropic acid — the aromatic half of the ester. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Hyoscyamine 6β-Hydroxylase | The dioxygenase that hydroxylates and epoxidises hyoscyamine into scopolamine — the step that creates the drug's central character. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Muscarinic Antagonism | Competitive blockade of M1–M5 receptors, the single mechanism behind every therapeutic and toxic effect. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Component)` `Mechanism` `(→ Instance)` Hepatic Ester Hydrolysis | CYP3A4-mediated metabolism and ester cleavage, setting the duration of action. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` | Grouping: the processes the molecule enters. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Antiherbivore Defence | The plant's use: a neurotoxin that makes the leaf unpalatable to insects and grazers. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Vestibular Suppression | Blockade of the muscarinic link in the vestibular and area-postrema pathways — the antiemetic effect. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Anterograde Amnesia | Failure to lay down new memory during the drug's action — the effect that defines its reputation. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Occurrence)` `Natural Process` `(→ Instance)` Anticholinergic Toxidrome | The high-dose syndrome — delirium, hyperthermia, tachycardia, retention — reversed by physostigmine. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` | Grouping: measurable attributes. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Molecular Formula | C₁₇H₂₁NO₄, molar mass 303.35 g·mol⁻¹ — the identity card of the substance. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Basicity | pKa ≈ 7.6 at the tropane nitrogen, so the molecule is partly protonated at blood pH. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Lipophilicity | The epoxide and the uncharged fraction raise brain penetration above atropine's — the reason for its central effects. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Receptor Affinity | Sub-nanomolar to nanomolar affinity at muscarinic subtypes, without meaningful selectivity between them. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Half-Life and Duration | Plasma half-life of several hours; the transdermal system delivers for about seventy-two. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Therapeutic Dose | About a milligram transdermally over three days; the peripheral effects appear well below the central ones. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Scopolamine `(→ Attribute)` `Property` `(→ Instance)` Toxicity | A narrow margin between therapeutic and deliriant dose, with a lethal threshold that is quoted more confidently than it is evidenced. |
+(TBD)
 
 ## Sources and Pharmacology
 

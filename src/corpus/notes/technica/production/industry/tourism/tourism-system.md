@@ -1,5 +1,29 @@
 ---
 tags: [note, tourism, hospitality]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Tourism System belongs to the `Production Technical System` technical element type — an organized set of objects realizing hospitality capability.**
+
+  ### What is this technical instance?
+
+  > Hotels, tour operations, and booking platforms composed into destination ecosystems, analyzed by level of analysis, value-added capture, and side effects on host locations.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one tourism system, decomposed at shallow depth — root plus lodging, operation, and platform constituents only.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Production Technical System` → Tourism System | Destination hospitality ecosystem. |
+  | `Production Technical System` → Tourism System → `Production Technical Object` | Grouping: constituents of the ecosystem. |
+  | `Production Technical System` → Tourism System → `Production Technical Object` → Hotel Property | Lodging object of the destination. |
+  | `Production Technical System` → Tourism System → `Production Technical Object` → Tour Operation | Guided-experience operation object. |
+  | `Production Technical System` → Tourism System → `Production Virtual Technical Object` | Grouping: platform of the ecosystem. |
+  | `Production Technical System` → Tourism System → `Production Virtual Technical Object` → Booking Platform | Reservation coordination object. |
+END
 ---
 
 # Tourism System
@@ -8,28 +32,7 @@ tags: [note, tourism, hospitality]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Tourism System belongs to the `Production Technical System` technical element type — an organized set of objects realizing hospitality capability.**
-
-### What is this technical instance?
-
-> Hotels, tour operations, and booking platforms composed into destination ecosystems, analyzed by level of analysis, value-added capture, and side effects on host locations.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one tourism system, decomposed at shallow depth — root plus lodging, operation, and platform constituents only.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Production Technical System` → Tourism System | Destination hospitality ecosystem. |
-| `Production Technical System` → Tourism System → `Production Technical Object` | Grouping: constituents of the ecosystem. |
-| `Production Technical System` → Tourism System → `Production Technical Object` → Hotel Property | Lodging object of the destination. |
-| `Production Technical System` → Tourism System → `Production Technical Object` → Tour Operation | Guided-experience operation object. |
-| `Production Technical System` → Tourism System → `Production Virtual Technical Object` | Grouping: platform of the ecosystem. |
-| `Production Technical System` → Tourism System → `Production Virtual Technical Object` → Booking Platform | Reservation coordination object. |
+(TBD)
 
 ## References
 

@@ -14,6 +14,193 @@ qa:
   - Why is this useful 'The p-value is the probability under the null hypothesis of obtaining a real-valued test statistic at least as extreme as the one obtained '?
   
   - I find it difficult to interpret what it means to have \(p > 0.05\). Does this mean that we cannot reject the null hypothesis? What exactly do the tails tell us? Why is having a larger proportion of observations in the tail a reason not to reject the null hypothesis? Is this about how surprising the observed result is? If so, why?
+decomposition: BEGIN
+  ### What Is This Epistemic Instance?
+
+  > The intuitive, pre-formal idea behind p-values is the following.
+
+  > Suppose we need to validate a `fitted statistical  model` (parameters, properties of the parameters) for a population. Let us call this model \(M_p\).
+
+  > A sensible way to approach  to this -- is to draw multiple samples (subsets of the population) and recompute the parameters of interest for each sample. The resulting values form an **empirical** sampling **distribution** of the inference parameter (statistic), let's called  \(T\). In statistical terminology, each computed value is called a **test statistic**.
+
+  > This is the fundamental building block of any p-value calculation procedure. Computing a p-value involves **deriving a probability from the distribution of \(T\)**, typically by integrating over the **tails** - **extremes** (define relative to some **reference value**) (**our observation**). In other words, it measures how unusual the tails are relative to the rest of theelements in the distribution. After this, we use a **decision threshold**, usually denoted by \(\alpha\), to determine whether the observed sample results are in accordance with the model or not.
+
+  > Note: This makes seems like a paradox (at least to me) but thin tails, will have a small p-value, meanin less probably, that is less consistent with what the model overall entails.
+
+  > Note: In statistics, we never definitively prove or disprove a hypothesis; we simply evaluate and summarize the available evidence. This is because statistical models are not substantive descriptions of reality; they are surface-level representations of the aspects of reality captured by the observed data.
+
+  > Note: In  practice - the distribution is assume - and the value is just computed. So it's assumption after assumption.
+
+  ### Which is the usual technical formulation of the p-value computation?
+
+  > Note: For practical purposes, what we are interested in is the \(p\)-value of \(t_{\mathrm{obs}}\) derived from \(M_p\).
+
+  > Note: The specific formula for computing the `p-value` depends on the type of distribution, but it's always a measure of extremeness.How much do the elements differ from the common?
+
+  > Note: The extreme - blah, blah cames from the >, <.
+
+  > See [P-Value Atlas](/corpus/notes/epistemica/validation/atlas/pvalue.html) — the null distributions, their tail formulas, and a simulation lab.
+
+  > The p-value is the **largest** probability, over all parameter values consistent with the null hypothesis, of observing a test statistic **at least as extreme** as the one actually observed — where "at least as extreme" is defined by a pre-specified ordering \(\succeq\).
+
+  > Let:
+  > 
+  > - \(X = (X_1, \dots, X_n)\) be a random sample from a distribution \(P_\theta\), where \(\theta \in \Theta\).
+  > - \(\Theta_0 \subseteq \Theta\) be the **null parameter space** (the set of parameter values consistent with \(H_0\)).
+  > - \(T: \mathcal{X} \to \mathbb{R}\) be a **test statistic** (a measurable function of the sample).
+  > - \(\succeq\) be a **total preorder** on the range of \(T\) (the "at least as extreme as" ordering).
+  > - \(x\) be the **observed** sample, and \(t_{\text{obs}} = T(x)\) the observed value of the statistic.
+  >
+  > The **p-value** is defined as:
+  >
+  > \[
+  \boxed{
+  p(x) \;=\; \sup_{\theta \in \Theta_0} \; P_\theta\big(T(X) \succeq t_{\text{obs}}\big)
+  }
+  \]
+
+  ### Which are the parts of the technical formulation?
+
+
+  1. **Sample and sample space**  
+     - **Technical:** \(X=(X_1,\dots,X_n)\), sample space \(\mathcal{X}\), observed sample \(x\in\mathcal{X}\).  
+     - **Intuition:** This is the data you actually got, and all the data you could have gotten.
+
+  2. **Statistical model**  
+     - **Technical:** A family \(\{P_\theta:\theta\in\Theta\}\) plus assumptions such as independence, normality, identical distribution, etc.  
+     - **Intuition:** This is the assumed data-generating machine. It says what kinds of data are plausible under different parameter values.
+
+  3. **Null hypothesis / null parameter space**  
+     - **Technical:** \(H_0:\theta\in\Theta_0\), where \(\Theta_0\subseteq\Theta\). Simple null: \(\Theta_0=\{\theta_0\}\). Composite null: \(\Theta_0\) has more than one value.  
+     - **Intuition:** This is the claim you are testing — the “boring” or “no effect” model you want to check against the data.
+
+  4. **Test statistic**  
+     - **Technical:** A measurable function \(T:\mathcal{X}\to\mathbb{R}\), with observed value \(t_{\text{obs}}=T(x)\).  
+     - **Intuition:** This is the single number that summarizes how far the data are from what the null model expects.
+
+  5. **Extremeness ordering**  
+     - **Technical:** A total preorder \(\succeq\) on the range of \(T\), defining “at least as extreme as.” It is induced by the alternative hypothesis, the likelihood ratio, or a convention such as equal-tailed or shortest-interval.  
+     - **Intuition:** This says which outcomes count as “more surprising” or “more against \(H_0\)” than the observed one. Without it, “at least as extreme” is undefined.
+
+  6. **Null distribution / probability computation**  
+     - **Technical:** Compute  
+       \[
+       p(x)=\sup_{\theta\in\Theta_0} P_\theta\big(T(X)\succeq T(x)\big).
+       \]
+       For a simple null, this is just \(P_{\theta_0}(T(X)\succeq t_{\text{obs}})\).  
+     - **Intuition:** This is the actual tail probability: how often the test statistic would be at least as extreme as what you observed, if the null model were true. The supremum makes the p-value valid for composite nulls.
+
+
+  ### How to find p-values for different distributions?
+
+  ![p-value](/assets/note/epistemica/validation/p-value.png)
+
+  ### How to Interpret p-values?
+
+  > To interpret \(p_{\mathrm{obs}}\), we introduce the significance threshold, or significance level, \(\alpha\). Comparing \(p_{\mathrm{obs}}\) with \(\alpha\) provides a decision criterion for evaluating the compatibility of \(t_{\mathrm{obs}}\) with the null hypothesis ($P_m$).
+
+  > In research practice \(\alpha\) is set to 0.05.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: **`Epistemic Representation`** — the p-value is a `Representation Element` in a **Quantitative Representation** system, read as a **Statistical Quantity**. 
+
+  > Secondary type: **`Epistemic Operation`** — the p-value calculation is a **Statistical Operation** under **Statistical Inference** → **Hypothesis Testing**. The decomposition table roots both under the shared `Epistemic Element` genus, as the two hierarchies do.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > Yes, in four ways that the decomposition keeps apart.
+
+  > **First, aspect.** The p-value is a quantity, the p-value calculation is an operation, the rule $p \le \alpha$ is a decision rule, and "evidence" is a role the quantity can play under a severity reading. Collapsing them into one type makes "p-value" equivocal.
+
+  > **Second, framework.** Fisher's p-value is a continuous measure of evidence against $H_0$ without a specified alternative; the Neyman–Pearson framework uses a pre-specified $\alpha$, a power $\beta$, and a decision between $H_0$ and $H_1$; null-hypothesis significance testing (NHST) conflates the two; the Bayesian framework computes a posterior-predictive p-value and a Bayes factor against a posterior reference model. The note keeps the quantity and the decision rule separate, and files the four frameworks as formulations of the statistical significance validation — `Organization` → Statistical Significance Validation → Formulation.
+
+  > **Third, time.** $p(X)$ is a random variable with a null distribution; $p(x)$ is a realized value. A p-value is not a property of $H_0$ that exists before the sample.
+
+  > **Fourth, model and ordering.** "At least as extreme" is not determined by $H_0$ alone; it requires an ordering induced by the alternative or the likelihood ratio. Composite nulls use the supremum, discrete statistics produce conservative p-values, and two-sided tests need a convention that can fail for asymmetric null distributions. The same data can yield different p-values under different tests; that is the definition, not a defect.
+
+  > The ambiguity is resolved by declaring the two branches and keeping $\alpha$, the test statistic, the null model, the ordering, and the decision rule as separate elements. A p-value is determinate relative to a declared test, not absolutely.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: the table decomposes the p-value element under two kind branches — the representation (the quantity) and the operation (the statistical significance validation that computes it). Stopping rule: a row is terminal when it names a concrete quantity, model component, procedure, act, principle, test, or formulation; the branches are not decomposed further here. Identity: every path is unique; instance rows are Title Case; type groupings are backticked; no type terminates a branch. Typing: the root is `Epistemic Element`; the p-value branch is `Epistemic Representation`, the calculation branch is `Epistemic Operation`, organized as the statistical significance validation; both are read as elements of inquiry.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Element` → `Epistemic Representation` | Grouping: the p-value read as a representation. |
+  | `Epistemic Element` → `Epistemic Operation` | Grouping: the p-value calculation read as an operation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` | Grouping: the quantitative sign system in which the p-value is expressed. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation | The system of quantities, scales, and numerical comparison. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` | Grouping: the combinable constituents of the quantitative representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity | A quantity defined by a statistical model and a sampling distribution rather than by direct measurement. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Test Statistic | The statistic $T(X)$ whose sampling distribution orders the sample space. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Significance Level | The pre-specified threshold $\alpha$; a convention, not a property of the data. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Critical Region | The set of samples whose statistic is at least as extreme as the observed one. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` | Grouping: the constituents of the statistical quantity. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` → P-Value | The tail probability of a statistic at least as extreme as the observed one, under $H_0$. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` | Grouping: the rules and structures constituting the quantitative representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Model | The statistical model with $H_0$ imposed; the distribution that generates the p-value. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Sampling Distribution | The distribution of $T(X)$ under the null model. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Extremeness Ordering | The rule that defines "at least as extreme" — one-sided, two-sided, or likelihood-ratio. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Hypothesis | The hypothesis $H_0$ whose compatibility the p-value represents. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Hypothesis | The hypothesis $H_1$ that fixes the direction of extremeness. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Independence Assumption | The sampling units are independent under the model. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Distributional Assumption | The assumed family of the data or of the test statistic. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Nuisance Parameter | The parameter not fixed by $H_0$, eliminated by the supremum or by a conditional construction. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the p-value representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Unit Interval | The p-value lies in $[0,1]$. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Uniform Null Distribution | Under a simple null and a continuous statistic, the p-value is uniform on $(0,1)$. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Stochasticity | The p-value is a random variable before the sample is drawn. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Sample-Size Dependence | The null distribution, and often the p-value, changes with the sample size. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Model Dependence | The p-value depends on the model, the statistic, and the ordering, not on $H_0$ alone. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` | Grouping: the organized operation that validates a model by statistical significance. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation | The practice that validates a model by asking how surprising the observed data are under it. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation | The formulation the practice adopts: reference model, quantity, role of $\alpha$, licensed output, evidence claim, and error guarantee. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Fisherian Formulation | Null-reference tail probability read as graded evidence; $\alpha$ is a reporting grade; no alternative, no accept/reject. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Neyman–Pearson Formulation | Null-and-alternative reference with pre-set $\alpha$ and power $\beta$; the p-value serves a rejection rule whose currency is error rates. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → NHST Formulation | Fisher's tail probability run through Neyman–Pearson's threshold: a decision without an alternative or power, an evidence claim without severity. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Bayesian Formulation | Posterior-predictive reference: the Bayesian p-value and the Bayes factor replace the null tail and $\alpha$; a peer formulation whose reference model is the posterior, not $H_0$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` | Grouping: generalized ways of performing the validation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation | The organized class of operations that infer from sample to population under a statistical model. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference | Inference from sample to population under a model. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing | The method that evaluates $H_0$ against $H_1$ by a test statistic and a rejection rule. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` | Grouping: ordered routines within hypothesis testing. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation | The procedure that computes the p-value from the observed statistic and its null distribution. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` | Grouping: the steps of the p-value calculation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Test Statistic Computation | Compute $T(x)$ on the sample. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Tail Probability Computation | Integrate or sum the null distribution over the critical region. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Decision Comparison | Compare $p$ with the pre-specified $\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → P-Value Report | Report the value with the test, model, sample size, and multiplicity correction. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` | Grouping: the tests that realize hypothesis testing. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Z-Test | Test a mean or other parameter with a standard normal null distribution. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → T-Test | Test a mean with a $t$ null distribution and an estimated variance. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Chi-Square Test | Test categorical frequencies or model fit with a chi-square null distribution. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → F-Test | Test variance ratios or model terms with an $F$ null distribution. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Permutation Test | Build the null distribution by permuting observations or assignments. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` | Grouping: the primitive acts of the calculation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Specify Hypothesis Act | Fix $H_0$, $H_1$, the model, and the test statistic. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Choose Significance Level Act | Fix $\alpha$ before looking at the data. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compute Test Statistic Act | Evaluate $T(x)$ on the sample. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compute Tail Probability Act | Evaluate the probability of a statistic at least as extreme. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compare To Threshold Act | Apply the golden rule $p \le \alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Report P-Value Act | Report the value with its test, model, and multiplicity context. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` | Grouping: rules guiding the calculation and its use. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Significance Principle | Reject $H_0$ at level $\alpha$ iff $p \le \alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Severity Principle | Read the p-value as evidence only relative to a test with a good chance of detecting a false $H_0$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Multiplicity Principle | Adjust $\alpha$ or the p-values for multiple comparisons. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Model-Checking Principle | Check the model assumptions before reading the p-value. |
+
+  ### What is a critical conceptual evaluation of this `epistemic element instance`?
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | **Conceptual Identification** | Pass | The note distinguishes the p-value from $\alpha$, the test statistic, the decision rule, the posterior probability, the Bayes factor, and the effect size. |
+  | **Definitional Clarity** | Partial | The formal definition is clear only when the model, $H_0$, statistic, and extremeness ordering are declared; the ordinary-language definition ("probability of obtaining results at least as extreme") is ambiguous and easily misread. |
+  | **Conceptual Determinacy** | Partial | "At least as extreme" is not determined by $H_0$ alone; composite nulls, discrete statistics, and two-sided tests require conventions. The p-value is determinate relative to a declared test, not absolutely. |
+  | **Internal Consistency** | Pass | The quantity, the operation, and the decision rule are kept distinct; the golden rule is consistent with the definition; uniformity is stated under the conditions that make it true. |
+  | **Representational Adequacy** | Partial | It represents compatibility with $H_0$ under a model; it does not represent the truth of $H_0$, the size of an effect, the probability of replication, or the posterior. It is adequate for its purpose, not for general evidence quantification. |
+  | **Purpose Adequacy** | Partial | It serves test-based compatibility and decision rules well; it is inadequate as a standalone measure of evidence or for accepting $H_0$. Confidence intervals, effect sizes, Bayes factors, e-values, and severity are the complements. |
+END
 ---
 
 # P-Value
@@ -26,191 +213,7 @@ qa:
 
 ## Formulation
 
-### What Is This Epistemic Instance?
-
-> The intuitive, pre-formal idea behind p-values is the following.
-
-> Suppose we need to validate a `fitted statistical  model` (parameters, properties of the parameters) for a population. Let us call this model \(M_p\).
-
-> A sensible way to approach  to this -- is to draw multiple samples (subsets of the population) and recompute the parameters of interest for each sample. The resulting values form an **empirical** sampling **distribution** of the inference parameter (statistic), let's called  \(T\). In statistical terminology, each computed value is called a **test statistic**.
-
-> This is the fundamental building block of any p-value calculation procedure. Computing a p-value involves **deriving a probability from the distribution of \(T\)**, typically by integrating over the **tails** - **extremes** (define relative to some **reference value**) (**our observation**). In other words, it measures how unusual the tails are relative to the rest of theelements in the distribution. After this, we use a **decision threshold**, usually denoted by \(\alpha\), to determine whether the observed sample results are in accordance with the model or not.
-
-> Note: This makes seems like a paradox (at least to me) but thin tails, will have a small p-value, meanin less probably, that is less consistent with what the model overall entails.
-
-> Note: In statistics, we never definitively prove or disprove a hypothesis; we simply evaluate and summarize the available evidence. This is because statistical models are not substantive descriptions of reality; they are surface-level representations of the aspects of reality captured by the observed data.
-
-> Note: In  practice - the distribution is assume - and the value is just computed. So it's assumption after assumption.
-
-### Which is the usual technical formulation of the p-value computation?
-
-> Note: For practical purposes, what we are interested in is the \(p\)-value of \(t_{\mathrm{obs}}\) derived from \(M_p\).
-
-> Note: The specific formula for computing the `p-value` depends on the type of distribution, but it's always a measure of extremeness.How much do the elements differ from the common?
-
-> Note: The extreme - blah, blah cames from the >, <.
-
-> See [P-Value Atlas](/corpus/notes/epistemica/validation/atlas/pvalue.html) — the null distributions, their tail formulas, and a simulation lab.
-
-> The p-value is the **largest** probability, over all parameter values consistent with the null hypothesis, of observing a test statistic **at least as extreme** as the one actually observed — where "at least as extreme" is defined by a pre-specified ordering \(\succeq\).
-
-> Let:
-> 
-> - \(X = (X_1, \dots, X_n)\) be a random sample from a distribution \(P_\theta\), where \(\theta \in \Theta\).
-> - \(\Theta_0 \subseteq \Theta\) be the **null parameter space** (the set of parameter values consistent with \(H_0\)).
-> - \(T: \mathcal{X} \to \mathbb{R}\) be a **test statistic** (a measurable function of the sample).
-> - \(\succeq\) be a **total preorder** on the range of \(T\) (the "at least as extreme as" ordering).
-> - \(x\) be the **observed** sample, and \(t_{\text{obs}} = T(x)\) the observed value of the statistic.
->
-> The **p-value** is defined as:
->
-> \[
-\boxed{
-p(x) \;=\; \sup_{\theta \in \Theta_0} \; P_\theta\big(T(X) \succeq t_{\text{obs}}\big)
-}
-\]
-
-### Which are the parts of the technical formulation?
-
-
-1. **Sample and sample space**  
-   - **Technical:** \(X=(X_1,\dots,X_n)\), sample space \(\mathcal{X}\), observed sample \(x\in\mathcal{X}\).  
-   - **Intuition:** This is the data you actually got, and all the data you could have gotten.
-
-2. **Statistical model**  
-   - **Technical:** A family \(\{P_\theta:\theta\in\Theta\}\) plus assumptions such as independence, normality, identical distribution, etc.  
-   - **Intuition:** This is the assumed data-generating machine. It says what kinds of data are plausible under different parameter values.
-
-3. **Null hypothesis / null parameter space**  
-   - **Technical:** \(H_0:\theta\in\Theta_0\), where \(\Theta_0\subseteq\Theta\). Simple null: \(\Theta_0=\{\theta_0\}\). Composite null: \(\Theta_0\) has more than one value.  
-   - **Intuition:** This is the claim you are testing — the “boring” or “no effect” model you want to check against the data.
-
-4. **Test statistic**  
-   - **Technical:** A measurable function \(T:\mathcal{X}\to\mathbb{R}\), with observed value \(t_{\text{obs}}=T(x)\).  
-   - **Intuition:** This is the single number that summarizes how far the data are from what the null model expects.
-
-5. **Extremeness ordering**  
-   - **Technical:** A total preorder \(\succeq\) on the range of \(T\), defining “at least as extreme as.” It is induced by the alternative hypothesis, the likelihood ratio, or a convention such as equal-tailed or shortest-interval.  
-   - **Intuition:** This says which outcomes count as “more surprising” or “more against \(H_0\)” than the observed one. Without it, “at least as extreme” is undefined.
-
-6. **Null distribution / probability computation**  
-   - **Technical:** Compute  
-     \[
-     p(x)=\sup_{\theta\in\Theta_0} P_\theta\big(T(X)\succeq T(x)\big).
-     \]
-     For a simple null, this is just \(P_{\theta_0}(T(X)\succeq t_{\text{obs}})\).  
-   - **Intuition:** This is the actual tail probability: how often the test statistic would be at least as extreme as what you observed, if the null model were true. The supremum makes the p-value valid for composite nulls.
-
-
-### How to find p-values for different distributions?
-
-![p-value](/assets/note/epistemica/validation/p-value.png)
-
-### How to Interpret p-values?
-
-> To interpret \(p_{\mathrm{obs}}\), we introduce the significance threshold, or significance level, \(\alpha\). Comparing \(p_{\mathrm{obs}}\) with \(\alpha\) provides a decision criterion for evaluating the compatibility of \(t_{\mathrm{obs}}\) with the null hypothesis ($P_m$).
-
-> In research practice \(\alpha\) is set to 0.05.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: **`Epistemic Representation`** — the p-value is a `Representation Element` in a **Quantitative Representation** system, read as a **Statistical Quantity**. 
-
-> Secondary type: **`Epistemic Operation`** — the p-value calculation is a **Statistical Operation** under **Statistical Inference** → **Hypothesis Testing**. The decomposition table roots both under the shared `Epistemic Element` genus, as the two hierarchies do.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> Yes, in four ways that the decomposition keeps apart.
-
-> **First, aspect.** The p-value is a quantity, the p-value calculation is an operation, the rule $p \le \alpha$ is a decision rule, and "evidence" is a role the quantity can play under a severity reading. Collapsing them into one type makes "p-value" equivocal.
-
-> **Second, framework.** Fisher's p-value is a continuous measure of evidence against $H_0$ without a specified alternative; the Neyman–Pearson framework uses a pre-specified $\alpha$, a power $\beta$, and a decision between $H_0$ and $H_1$; null-hypothesis significance testing (NHST) conflates the two; the Bayesian framework computes a posterior-predictive p-value and a Bayes factor against a posterior reference model. The note keeps the quantity and the decision rule separate, and files the four frameworks as formulations of the statistical significance validation — `Organization` → Statistical Significance Validation → Formulation.
-
-> **Third, time.** $p(X)$ is a random variable with a null distribution; $p(x)$ is a realized value. A p-value is not a property of $H_0$ that exists before the sample.
-
-> **Fourth, model and ordering.** "At least as extreme" is not determined by $H_0$ alone; it requires an ordering induced by the alternative or the likelihood ratio. Composite nulls use the supremum, discrete statistics produce conservative p-values, and two-sided tests need a convention that can fail for asymmetric null distributions. The same data can yield different p-values under different tests; that is the definition, not a defect.
-
-> The ambiguity is resolved by declaring the two branches and keeping $\alpha$, the test statistic, the null model, the ordering, and the decision rule as separate elements. A p-value is determinate relative to a declared test, not absolutely.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: the table decomposes the p-value element under two kind branches — the representation (the quantity) and the operation (the statistical significance validation that computes it). Stopping rule: a row is terminal when it names a concrete quantity, model component, procedure, act, principle, test, or formulation; the branches are not decomposed further here. Identity: every path is unique; instance rows are Title Case; type groupings are backticked; no type terminates a branch. Typing: the root is `Epistemic Element`; the p-value branch is `Epistemic Representation`, the calculation branch is `Epistemic Operation`, organized as the statistical significance validation; both are read as elements of inquiry.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Element` → `Epistemic Representation` | Grouping: the p-value read as a representation. |
-| `Epistemic Element` → `Epistemic Operation` | Grouping: the p-value calculation read as an operation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` | Grouping: the quantitative sign system in which the p-value is expressed. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation | The system of quantities, scales, and numerical comparison. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` | Grouping: the combinable constituents of the quantitative representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity | A quantity defined by a statistical model and a sampling distribution rather than by direct measurement. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Test Statistic | The statistic $T(X)$ whose sampling distribution orders the sample space. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Significance Level | The pre-specified threshold $\alpha$; a convention, not a property of the data. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Critical Region | The set of samples whose statistic is at least as extreme as the observed one. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` | Grouping: the constituents of the statistical quantity. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` → P-Value | The tail probability of a statistic at least as extreme as the observed one, under $H_0$. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` | Grouping: the rules and structures constituting the quantitative representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Model | The statistical model with $H_0$ imposed; the distribution that generates the p-value. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Sampling Distribution | The distribution of $T(X)$ under the null model. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Extremeness Ordering | The rule that defines "at least as extreme" — one-sided, two-sided, or likelihood-ratio. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Hypothesis | The hypothesis $H_0$ whose compatibility the p-value represents. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Hypothesis | The hypothesis $H_1$ that fixes the direction of extremeness. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Independence Assumption | The sampling units are independent under the model. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Distributional Assumption | The assumed family of the data or of the test statistic. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Nuisance Parameter | The parameter not fixed by $H_0$, eliminated by the supremum or by a conditional construction. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the p-value representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Unit Interval | The p-value lies in $[0,1]$. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Uniform Null Distribution | Under a simple null and a continuous statistic, the p-value is uniform on $(0,1)$. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Stochasticity | The p-value is a random variable before the sample is drawn. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Sample-Size Dependence | The null distribution, and often the p-value, changes with the sample size. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Model Dependence | The p-value depends on the model, the statistic, and the ordering, not on $H_0$ alone. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` | Grouping: the organized operation that validates a model by statistical significance. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation | The practice that validates a model by asking how surprising the observed data are under it. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation | The formulation the practice adopts: reference model, quantity, role of $\alpha$, licensed output, evidence claim, and error guarantee. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Fisherian Formulation | Null-reference tail probability read as graded evidence; $\alpha$ is a reporting grade; no alternative, no accept/reject. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Neyman–Pearson Formulation | Null-and-alternative reference with pre-set $\alpha$ and power $\beta$; the p-value serves a rejection rule whose currency is error rates. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → NHST Formulation | Fisher's tail probability run through Neyman–Pearson's threshold: a decision without an alternative or power, an evidence claim without severity. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → Formulation → Bayesian Formulation | Posterior-predictive reference: the Bayesian p-value and the Bayes factor replace the null tail and $\alpha$; a peer formulation whose reference model is the posterior, not $H_0$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` | Grouping: generalized ways of performing the validation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation | The organized class of operations that infer from sample to population under a statistical model. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference | Inference from sample to population under a model. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing | The method that evaluates $H_0$ against $H_1$ by a test statistic and a rejection rule. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` | Grouping: ordered routines within hypothesis testing. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation | The procedure that computes the p-value from the observed statistic and its null distribution. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` | Grouping: the steps of the p-value calculation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Test Statistic Computation | Compute $T(x)$ on the sample. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Tail Probability Computation | Integrate or sum the null distribution over the critical region. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → Decision Comparison | Compare $p$ with the pre-specified $\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → P-Value Calculation → `Procedure` → P-Value Report | Report the value with the test, model, sample size, and multiplicity correction. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` | Grouping: the tests that realize hypothesis testing. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Z-Test | Test a mean or other parameter with a standard normal null distribution. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → T-Test | Test a mean with a $t$ null distribution and an estimated variance. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Chi-Square Test | Test categorical frequencies or model fit with a chi-square null distribution. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → F-Test | Test variance ratios or model terms with an $F$ null distribution. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Permutation Test | Build the null distribution by permuting observations or assignments. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` | Grouping: the primitive acts of the calculation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Specify Hypothesis Act | Fix $H_0$, $H_1$, the model, and the test statistic. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Choose Significance Level Act | Fix $\alpha$ before looking at the data. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compute Test Statistic Act | Evaluate $T(x)$ on the sample. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compute Tail Probability Act | Evaluate the probability of a statistic at least as extreme. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Compare To Threshold Act | Apply the golden rule $p \le \alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Action` → Report P-Value Act | Report the value with its test, model, and multiplicity context. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` | Grouping: rules guiding the calculation and its use. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Significance Principle | Reject $H_0$ at level $\alpha$ iff $p \le \alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Severity Principle | Read the p-value as evidence only relative to a test with a good chance of detecting a false $H_0$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Multiplicity Principle | Adjust $\alpha$ or the p-values for multiple comparisons. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → Statistical Significance Validation → `Principle` → Model-Checking Principle | Check the model assumptions before reading the p-value. |
-
-### What is a critical conceptual evaluation of this `epistemic element instance`?
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| **Conceptual Identification** | Pass | The note distinguishes the p-value from $\alpha$, the test statistic, the decision rule, the posterior probability, the Bayes factor, and the effect size. |
-| **Definitional Clarity** | Partial | The formal definition is clear only when the model, $H_0$, statistic, and extremeness ordering are declared; the ordinary-language definition ("probability of obtaining results at least as extreme") is ambiguous and easily misread. |
-| **Conceptual Determinacy** | Partial | "At least as extreme" is not determined by $H_0$ alone; composite nulls, discrete statistics, and two-sided tests require conventions. The p-value is determinate relative to a declared test, not absolutely. |
-| **Internal Consistency** | Pass | The quantity, the operation, and the decision rule are kept distinct; the golden rule is consistent with the definition; uniformity is stated under the conditions that make it true. |
-| **Representational Adequacy** | Partial | It represents compatibility with $H_0$ under a model; it does not represent the truth of $H_0$, the size of an effect, the probability of replication, or the posterior. It is adequate for its purpose, not for general evidence quantification. |
-| **Purpose Adequacy** | Partial | It serves test-based compatibility and decision rules well; it is inadequate as a standalone measure of evidence or for accepting $H_0$. Confidence intervals, effect sizes, Bayes factors, e-values, and severity are the complements. |
+(TBD)
 
 ## QA
 

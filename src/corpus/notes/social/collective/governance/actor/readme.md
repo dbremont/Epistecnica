@@ -1,5 +1,72 @@
 ---
 tags: [note, social, koinomia, actor, public-actor, public-organization, catalog]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Public Organization belongs to the `Collective / Organization` social element type — a compound Interaction Unit with identity, membership, and rules, carrying its own agencies, roles, and practices.**
+
+  It is the government subtype of Organization: what individuates it is not its internal machinery (shared with every organization) but its constitutive relation to public authority — created or chartered under law, directed toward public purposes, and answerable through political oversight. Its layer is **Ontic**: ministries, agencies, and municipal bodies exist extra-mentally, with staff, premises, budgets, and address. Its facet is **political** — its dominant causal mechanism is authoritative rule-execution. Legal-instrument readings (statutes, charters) and economic readings (fees, commercial revenue) are prose here, not separate trees.
+
+  ### What is this social instance?
+
+  > A public organization fixes *who exercises public authority and how*: the legal charter, the political principal to whom it answers, the agencies that form intention and select action, the internal governance stabilizing coordination, and the recurrent practices through which it serves, regulates, or trades. Canonical instances: ministry, council, implementation organization, policy research organization, task group, public agency, state-owned enterprise, municipal organization, nonprofit public-private organization.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one generic Public Organization — direct subtypes plus the governance chain, at shallow depth, with the agency forms expanded under Public Agency and the Crown Corporation under State-Owned Enterprise. This note is the single home of the government decomposition; the parent [Organization](/view.html?p=notes/social/actor/organization.md) carries only the stub row.
+  >
+  > Stopping rule: a row is terminal when it names a subtype, an agency, a role, a norm, an obligation, or a practice.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization | Organization wielding delegated public authority under law. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Ministry | Central department of state directing a policy domain — the policy organization: decides courses, holds the budget vote, answers to the executive. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council | Deliberative and advisory body of appointed members issuing opinions, coordination, or oversight without executive command. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Legislature | Assembly of a polity that deliberates and enacts binding rules and holds the executive to account — the rule-making organ, worked at [Legislature](/view.html?p=notes/social/actor/legislature.md). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee | Body of members drawn from a larger assembly, charged with preparing matters in a domain and reporting to that assembly — delegated rather than original authority, worked at [Committee](/view.html?p=notes/social/actor/committee.md). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Implementation Organization | Delivery body executing bounded programs and projects on the ground, distinct from the standing arm's-length operator. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Policy Research Organization | In-house institute or lab producing evidence, evaluation, and foresight for policy, constituted inside public authority. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Task Group | Temporary cross-unit team for a bounded mandate — task force, reform committee, [royal commission](/view.html?p=notes/social/collective/governance/actor/type/royal-commission.md) — dissolving on delivery. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Task Group `(→ Kind)` Public Inquiry | Temporary body appointed to investigate a matter of public concern and report; worked at [Public Inquiry](/view.html?p=notes/social/collective/governance/actor/type/public-inquiry.md). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency | Operational arm executing mandated functions at arm's length. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Autonomous Statutory Public Agency | Operating agency created by its own statute, with legal personality and arm's-length autonomy. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` (Japan) Incorporated Administrative Agency | Incorporated body (*dokuritsu gyōsei hōjin*) working to minister-set medium-term objectives with managerial autonomy. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Swedish Government Agency | Autonomous operating agency (*förvaltningsmyndighet*) under collective government decision, without ministerial rule. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` UK Executive Agency | Next-Steps executive arm working under a framework document with operational autonomy. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` State-Owned Enterprise | Commercial organization under controlling public ownership. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` State-Owned Enterprise `(→ Kind)` Crown Corporation | Commercially operating Crown-owned organization with board governance. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Municipal Organization | Local organization governing a bounded territory and its services — the wielding body of a [Municipal Government](/view.html?p=notes/social/collective/governance/actor/type/municipal-government.md). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Nonprofit Public–Private Organization | Mission-driven hybrid organization under mixed public-private control and funding. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Part)` Agency | Grouping: structured capacities forming intention and selecting action. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Part)` Agency `(→ Part)` Governing Board | Structured capacity deciding direction and controlling execution; worked at [Board](/view.html?p=notes/social/actor/board.md). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution | Grouping: stabilized configurations of roles and rules hosted by the organization. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance | Decision rights and coordination mechanisms: control, audit, and policy. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role | Grouping: expectation-tags binding members to conduct. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role | Expectation-tag binding a member, a context, and an interpretation to behavior. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation | Grouping: shared protocols stabilizing member interaction. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule | Shared protocol stabilizing who may decide, contribute, and claim. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule `(→ Component)` Right / Obligation | Grouping: deontic positions of the rule. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule `(→ Component)` Right / Obligation `(→ Component)` Duty of Public Service | Duty allocating lawful, impartial service to the public. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Part)` `Activity` | Grouping: bundles of situated doings. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Part)` `Activity` `(→ Kind)` Coordinating Activity | Coarse bundle reproducing the organization: meeting, reporting, rostering. |
+
+  ### Which Canonical Characterization System Should We Use?
+
+  > See in [Public Organization Comparative System Representation — Model-Derived Set](/corpus/notes/social/representation/public-organization-characterization-systems.html#model-derived).
+
+  ### How to evaluation and monitor them?
+
+  - https://www.gov.scot/publications/progress-review-scottish-government-relationships-public-bodies/pages/7/
+  - https://www.scottish-enterprise.com/insights-and-events/research-evaluation-and-insight/2023/evaluation-of-innovation-centre-programme-2023-summary
+  - https://www.treasury.govt.nz/publications/guide/agency-level-performance-reporting-intervention-logic-based-practices
+  - https://www.gao.gov/products/gao-24-106786
+  - https://www.fma.govt.nz/library/corporate-publications/statement-of-performance-expectations/
+  - https://www.efk.admin.ch/en/
+  - https://www.performancereports.gov.sg/
+  - https://www.ago.gov.sg/publications/annual-reports/
+END
 ---
 
 # Public Actor
@@ -17,72 +84,7 @@ This is the shelf master. It defines the type, carries the decomposition, and in
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Public Organization belongs to the `Collective / Organization` social element type — a compound Interaction Unit with identity, membership, and rules, carrying its own agencies, roles, and practices.**
-
-It is the government subtype of Organization: what individuates it is not its internal machinery (shared with every organization) but its constitutive relation to public authority — created or chartered under law, directed toward public purposes, and answerable through political oversight. Its layer is **Ontic**: ministries, agencies, and municipal bodies exist extra-mentally, with staff, premises, budgets, and address. Its facet is **political** — its dominant causal mechanism is authoritative rule-execution. Legal-instrument readings (statutes, charters) and economic readings (fees, commercial revenue) are prose here, not separate trees.
-
-### What is this social instance?
-
-> A public organization fixes *who exercises public authority and how*: the legal charter, the political principal to whom it answers, the agencies that form intention and select action, the internal governance stabilizing coordination, and the recurrent practices through which it serves, regulates, or trades. Canonical instances: ministry, council, implementation organization, policy research organization, task group, public agency, state-owned enterprise, municipal organization, nonprofit public-private organization.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one generic Public Organization — direct subtypes plus the governance chain, at shallow depth, with the agency forms expanded under Public Agency and the Crown Corporation under State-Owned Enterprise. This note is the single home of the government decomposition; the parent [Organization](/view.html?p=notes/social/actor/organization.md) carries only the stub row.
->
-> Stopping rule: a row is terminal when it names a subtype, an agency, a role, a norm, an obligation, or a practice.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization | Organization wielding delegated public authority under law. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Ministry | Central department of state directing a policy domain — the policy organization: decides courses, holds the budget vote, answers to the executive. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council | Deliberative and advisory body of appointed members issuing opinions, coordination, or oversight without executive command. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Legislature | Assembly of a polity that deliberates and enacts binding rules and holds the executive to account — the rule-making organ, worked at [Legislature](/view.html?p=notes/social/actor/legislature.md). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee | Body of members drawn from a larger assembly, charged with preparing matters in a domain and reporting to that assembly — delegated rather than original authority, worked at [Committee](/view.html?p=notes/social/actor/committee.md). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Implementation Organization | Delivery body executing bounded programs and projects on the ground, distinct from the standing arm's-length operator. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Policy Research Organization | In-house institute or lab producing evidence, evaluation, and foresight for policy, constituted inside public authority. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Task Group | Temporary cross-unit team for a bounded mandate — task force, reform committee, [royal commission](/view.html?p=notes/social/collective/governance/actor/type/royal-commission.md) — dissolving on delivery. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Task Group `(→ Kind)` Public Inquiry | Temporary body appointed to investigate a matter of public concern and report; worked at [Public Inquiry](/view.html?p=notes/social/collective/governance/actor/type/public-inquiry.md). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency | Operational arm executing mandated functions at arm's length. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Autonomous Statutory Public Agency | Operating agency created by its own statute, with legal personality and arm's-length autonomy. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` (Japan) Incorporated Administrative Agency | Incorporated body (*dokuritsu gyōsei hōjin*) working to minister-set medium-term objectives with managerial autonomy. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Swedish Government Agency | Autonomous operating agency (*förvaltningsmyndighet*) under collective government decision, without ministerial rule. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` UK Executive Agency | Next-Steps executive arm working under a framework document with operational autonomy. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` State-Owned Enterprise | Commercial organization under controlling public ownership. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` State-Owned Enterprise `(→ Kind)` Crown Corporation | Commercially operating Crown-owned organization with board governance. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Municipal Organization | Local organization governing a bounded territory and its services — the wielding body of a [Municipal Government](/view.html?p=notes/social/collective/governance/actor/type/municipal-government.md). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Nonprofit Public–Private Organization | Mission-driven hybrid organization under mixed public-private control and funding. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Part)` Agency | Grouping: structured capacities forming intention and selecting action. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Part)` Agency `(→ Part)` Governing Board | Structured capacity deciding direction and controlling execution; worked at [Board](/view.html?p=notes/social/actor/board.md). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution | Grouping: stabilized configurations of roles and rules hosted by the organization. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance | Decision rights and coordination mechanisms: control, audit, and policy. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role | Grouping: expectation-tags binding members to conduct. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role | Expectation-tag binding a member, a context, and an interpretation to behavior. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation | Grouping: shared protocols stabilizing member interaction. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule | Shared protocol stabilizing who may decide, contribute, and claim. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule `(→ Component)` Right / Obligation | Grouping: deontic positions of the rule. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Component)` Institution `(→ Component)` Internal Governance `(→ Component)` Social Role `(→ Kind)` Membership Role `(→ Component)` Norm / Regulation `(→ Component)` Membership Rule `(→ Component)` Right / Obligation `(→ Component)` Duty of Public Service | Duty allocating lawful, impartial service to the public. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Part)` `Activity` | Grouping: bundles of situated doings. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Part)` `Activity` `(→ Kind)` Coordinating Activity | Coarse bundle reproducing the organization: meeting, reporting, rostering. |
-
-### Which Canonical Characterization System Should We Use?
-
-> See in [Public Organization Comparative System Representation — Model-Derived Set](/corpus/notes/social/representation/public-organization-characterization-systems.html#model-derived).
-
-### How to evaluation and monitor them?
-
-- https://www.gov.scot/publications/progress-review-scottish-government-relationships-public-bodies/pages/7/
-- https://www.scottish-enterprise.com/insights-and-events/research-evaluation-and-insight/2023/evaluation-of-innovation-centre-programme-2023-summary
-- https://www.treasury.govt.nz/publications/guide/agency-level-performance-reporting-intervention-logic-based-practices
-- https://www.gao.gov/products/gao-24-106786
-- https://www.fma.govt.nz/library/corporate-publications/statement-of-performance-expectations/
-- https://www.efk.admin.ch/en/
-- https://www.performancereports.gov.sg/
-- https://www.ago.gov.sg/publications/annual-reports/
-
+(TBD)
 
 ## QA
 

@@ -1,5 +1,29 @@
 ---
 tags: [note, gan, wide-bandgap, semiconductor]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Gallium Nitride belongs to the `Constitutive Technical Object` technical element type — a compound constituting devices beyond silicon.**
+
+  ### What is this technical instance?
+
+  > GaN FETs and converters for power supplies, RF amplifiers and phased arrays for 5G, radar, and satellites, GaN consumer chargers, and blue and UV LEDs and lasers — switching 10–100x faster than silicon at high efficiency.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one compound, decomposed at shallow depth — root plus device applications only.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Gallium Nitride | Wide-bandgap device compound. |
+  | `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` | Grouping: device applications. |
+  | `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → GaN Power FET | Fast-switching conversion object. |
+  | `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → RF Amplifier Module | High-frequency transmission object. |
+  | `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → GaN Charger | Compact consumer power object. |
+  | `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → Blue LED Emitter | Solid-state lighting object. |
+END
 ---
 
 # Gallium Nitride
@@ -8,28 +32,7 @@ tags: [note, gan, wide-bandgap, semiconductor]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Gallium Nitride belongs to the `Constitutive Technical Object` technical element type — a compound constituting devices beyond silicon.**
-
-### What is this technical instance?
-
-> GaN FETs and converters for power supplies, RF amplifiers and phased arrays for 5G, radar, and satellites, GaN consumer chargers, and blue and UV LEDs and lasers — switching 10–100x faster than silicon at high efficiency.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one compound, decomposed at shallow depth — root plus device applications only.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Gallium Nitride | Wide-bandgap device compound. |
-| `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` | Grouping: device applications. |
-| `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → GaN Power FET | Fast-switching conversion object. |
-| `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → RF Amplifier Module | High-frequency transmission object. |
-| `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → GaN Charger | Compact consumer power object. |
-| `Constitutive Technical Object` → Gallium Nitride → `Constitutive Technical Object` → Blue LED Emitter | Solid-state lighting object. |
+(TBD)
 
 ## Gallium Nitride as a Compound
 

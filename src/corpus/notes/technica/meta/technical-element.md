@@ -1,5 +1,24 @@
 ---
 tags: [note, meta, technical]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  > The question turns back on itself: the instance *is* the type. `Technical Element` is not one kind among the licensed types but the root from which every kind descends, and the guide that owns the typing — [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — binds it once, at the head of every decomposition path.
+
+  The reflexivity is not a trick. It fixes two rules that the rest of the corpus depends on: no decomposition may begin anywhere but at this root, and no type may terminate a branch — a leaf is always an instance.
+
+  ### What is this technical instance?
+
+  > The type covers material objects, the techniques and operations that act on them, the knowledge, standards and parameters that constrain them, and the agents, institutions and resources that carry them. Its unity is functional rather than material: the test is whether the thing occupies a role in a purposeful transformation, not what it is made of.
+
+  That broadness is deliberate. It is what lets a bridge, a protocol, a tolerance, a furnace and a maintenance crew be decomposed in the same grammar, and it is what makes the corpus's cross-references between the technical and the social readable rather than metaphorical.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > No table is given here, and that is a decision rather than an omission. A decomposition table rooted at `Technical Element` would either duplicate the entire forest or degenerate into a list of kinds; the corpus already carries the forest, built from the decomposition tables of the notes that own each instance. The kinds themselves are mapped in §The fundamental results; what is not given here is a decomposition tree.
+
+  Read the [Technica Atlas](/view.html?p=notes/technica/atlas.html) for the merged instance tree, the [Technical-Object Taxonomy](/view.html?p=notes/technica/technical-object-taxonomy.html) for the classification of objects, and [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) for the vocabulary in which the decomposition is stated.
+END
 ---
 
 # Technical Element
@@ -18,23 +37,7 @@ tags: [note, meta, technical]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-> The question turns back on itself: the instance *is* the type. `Technical Element` is not one kind among the licensed types but the root from which every kind descends, and the guide that owns the typing — [Philosophia Artium Technicarum et Operis](/view.html?p=notes/philosophia-artium-technicarum-et-operis.md) — binds it once, at the head of every decomposition path.
-
-The reflexivity is not a trick. It fixes two rules that the rest of the corpus depends on: no decomposition may begin anywhere but at this root, and no type may terminate a branch — a leaf is always an instance.
-
-### What is this technical instance?
-
-> The type covers material objects, the techniques and operations that act on them, the knowledge, standards and parameters that constrain them, and the agents, institutions and resources that carry them. Its unity is functional rather than material: the test is whether the thing occupies a role in a purposeful transformation, not what it is made of.
-
-That broadness is deliberate. It is what lets a bridge, a protocol, a tolerance, a furnace and a maintenance crew be decomposed in the same grammar, and it is what makes the corpus's cross-references between the technical and the social readable rather than metaphorical.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> No table is given here, and that is a decision rather than an omission. A decomposition table rooted at `Technical Element` would either duplicate the entire forest or degenerate into a list of kinds; the corpus already carries the forest, built from the decomposition tables of the notes that own each instance. The kinds themselves are mapped in §The fundamental results; what is not given here is a decomposition tree.
-
-Read the [Technica Atlas](/view.html?p=notes/technica/atlas.html) for the merged instance tree, the [Technical-Object Taxonomy](/view.html?p=notes/technica/technical-object-taxonomy.html) for the classification of objects, and [Meta Tecnica](/view.html?p=notes/technica/meta/tecnica.md) for the vocabulary in which the decomposition is stated.
+(TBD)
 
 ## The fundamental results
 

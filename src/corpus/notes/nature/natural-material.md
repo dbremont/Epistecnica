@@ -1,5 +1,66 @@
 ---
 tags: [note]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Substance / Matter` at macro level of organization: the most abstract stuff-kind — all
+  matter individuated by not having been intentionally transformed, recurring across every
+  crustal, aqueous, atmospheric, and living system. It binds `(root) := <<Natural Element>>`
+  as the generic substance all other material notes specialize. Same name at micro scale (a
+  grain, a molecule) and meso scale (a bed, a seam) denotes distinct nodes — record the level
+  per instance; full expansion lives in the child notes, not here.
+
+  ### What is this natural instance?
+
+  **Natural material**: any matter as found, grown, secreted, or deposited without purposeful
+  working — **mineral** kinds, **earth materials** (rock, sediment, soil), **waters**, **air**,
+  and **biogenic substances** (tissues, secretions, metabolites, organic sediments, biogenic
+  rocks). The cut includes every untransformed substance at every level of organization; it
+  excludes all intentionally transformed matter — smelted metal, fired ceramic, sawn lumber,
+  synthesized polymer — which is the technical reading ([Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md)),
+  each with its own tree. The biogenic/abiogenic split below is by origin (made by life or
+  not), never by use or price.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
+  natural instance; prefixes are valid paths (recursion rule). The root binds the placeholder;
+  detail expands in the child notes.
+
+  | Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | **natural material** | All untransformed matter under study. | Constituent | `(root) := Substance` |
+  | **natural material** > **natural biogenic** | All matter made by or of life forms, at every level and era. | Constituent | `(root) := Substance -> Substance` |
+  | **natural material** > **natural biogenic** > **wood** | Living-tissue exemplar of the biogenic branch. | Living | `(root) := Substance -> Substance -> Organism` |
+  | **natural material** > **natural biogenic** > **peat** | Organic-sediment exemplar of the biogenic branch. | Constituent | `(root) := Substance -> Substance -> Substance` |
+  | **natural material** > **natural abiogenic** | All physical matter not made by life: minerals, rocks, sediments, soils, waters, air. | Constituent | `(root) := Substance -> Substance` |
+  | **natural material** > **natural abiogenic** > **mineral** | Crystalline solid kinds; micro-scale exemplar of the abiogenic branch. | Constituent | `(root) := Substance -> Substance -> Substance` |
+  | **natural material** > **natural abiogenic** > **limestone bed** | Carbonate aggregate; meso-scale exemplar of the abiogenic branch. | Constituent | `(root) := Substance -> Substance -> Building Block` |
+  | **natural material** > **groundwater** | Subsurface water body; fluid exemplar. | Constituent | `(root) := Substance -> Natural Object` |
+  | **natural material** > **diagenesis** | Ordered transformation sequence from sediment toward rock. | Manifestation | `(root) := Substance -> Natural Process -> Trajectory` |
+  | **natural material** > `Property` > **organic carbon content** | Measurable attribute marking the biogenic fraction. | Quantity | `(root) := Substance -> Property` |
+  | **natural material** > `Constraint` > **phase stability field** | Law- and scale-imposed bound on what persists where. | Constraint | `(root) := Substance -> Natural Constraint` |
+
+  Limitation checklist (ontic properties of the segment, not method failures): Complexity
+  (mineral-fluid-biota coupling across all matter), Scale (molecule to formation), Partial
+  Observability (subsurface, deep time), Non-Repeatability (one depositional history each),
+  Data Availability (sparse deep-time proxies), Many-Body coupling (grains, fluids, biota).
+  Nonlinearity, Uncertainty, Chaos, Emergence, Irreducibility, Measurement Disturbance, and
+  Computational Complexity apply only where the concrete body shows them — record per child
+  instance, do not assume.
+
+  Secondary readings (kept as prose, never merged into the tree above): readable as technique —
+  every working of this matter (quarrying, smelting, sawing, synthesis) with its products
+  ([Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md),
+  [Technical Biogenic Material](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md),
+  [Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md))
+  decomposes under the technicarum grammar; readable as social — tenures, grades, firms, and
+  prices drawn around materials (decompose under the socialium grammar; production-role nodes
+  are Social nodes tagged `production-view`); readable as epistemic — assay standards and
+  classification scales (decompose under the epistemicarum grammar). The instrument
+  technically, the formation naturally
+  (`guideline/ambiguity_resolution.md`).
+END
 ---
 
 # Natural Material
@@ -17,65 +78,7 @@ tags: [note]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Substance / Matter` at macro level of organization: the most abstract stuff-kind — all
-matter individuated by not having been intentionally transformed, recurring across every
-crustal, aqueous, atmospheric, and living system. It binds `(root) := <<Natural Element>>`
-as the generic substance all other material notes specialize. Same name at micro scale (a
-grain, a molecule) and meso scale (a bed, a seam) denotes distinct nodes — record the level
-per instance; full expansion lives in the child notes, not here.
-
-### What is this natural instance?
-
-**Natural material**: any matter as found, grown, secreted, or deposited without purposeful
-working — **mineral** kinds, **earth materials** (rock, sediment, soil), **waters**, **air**,
-and **biogenic substances** (tissues, secretions, metabolites, organic sediments, biogenic
-rocks). The cut includes every untransformed substance at every level of organization; it
-excludes all intentionally transformed matter — smelted metal, fired ceramic, sawn lumber,
-synthesized polymer — which is the technical reading ([Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md)),
-each with its own tree. The biogenic/abiogenic split below is by origin (made by life or
-not), never by use or price.
-
-### What is the recursive instance decomposition of this natural instance?
-
-Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
-natural instance; prefixes are valid paths (recursion rule). The root binds the placeholder;
-detail expands in the child notes.
-
-| Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
-| --- | --- | --- | --- |
-| **natural material** | All untransformed matter under study. | Constituent | `(root) := Substance` |
-| **natural material** > **natural biogenic** | All matter made by or of life forms, at every level and era. | Constituent | `(root) := Substance -> Substance` |
-| **natural material** > **natural biogenic** > **wood** | Living-tissue exemplar of the biogenic branch. | Living | `(root) := Substance -> Substance -> Organism` |
-| **natural material** > **natural biogenic** > **peat** | Organic-sediment exemplar of the biogenic branch. | Constituent | `(root) := Substance -> Substance -> Substance` |
-| **natural material** > **natural abiogenic** | All physical matter not made by life: minerals, rocks, sediments, soils, waters, air. | Constituent | `(root) := Substance -> Substance` |
-| **natural material** > **natural abiogenic** > **mineral** | Crystalline solid kinds; micro-scale exemplar of the abiogenic branch. | Constituent | `(root) := Substance -> Substance -> Substance` |
-| **natural material** > **natural abiogenic** > **limestone bed** | Carbonate aggregate; meso-scale exemplar of the abiogenic branch. | Constituent | `(root) := Substance -> Substance -> Building Block` |
-| **natural material** > **groundwater** | Subsurface water body; fluid exemplar. | Constituent | `(root) := Substance -> Natural Object` |
-| **natural material** > **diagenesis** | Ordered transformation sequence from sediment toward rock. | Manifestation | `(root) := Substance -> Natural Process -> Trajectory` |
-| **natural material** > `Property` > **organic carbon content** | Measurable attribute marking the biogenic fraction. | Quantity | `(root) := Substance -> Property` |
-| **natural material** > `Constraint` > **phase stability field** | Law- and scale-imposed bound on what persists where. | Constraint | `(root) := Substance -> Natural Constraint` |
-
-Limitation checklist (ontic properties of the segment, not method failures): Complexity
-(mineral-fluid-biota coupling across all matter), Scale (molecule to formation), Partial
-Observability (subsurface, deep time), Non-Repeatability (one depositional history each),
-Data Availability (sparse deep-time proxies), Many-Body coupling (grains, fluids, biota).
-Nonlinearity, Uncertainty, Chaos, Emergence, Irreducibility, Measurement Disturbance, and
-Computational Complexity apply only where the concrete body shows them — record per child
-instance, do not assume.
-
-Secondary readings (kept as prose, never merged into the tree above): readable as technique —
-every working of this matter (quarrying, smelting, sawing, synthesis) with its products
-([Technical Material](/view.html?p=notes/technica/production/industry/material/technical-material.md),
-[Technical Biogenic Material](/view.html?p=notes/technica/production/industry/material/technical-biogenic-material.md),
-[Technical Abiogenic Material](/view.html?p=notes/technica/production/industry/material/technical-abiogenic-material.md))
-decomposes under the technicarum grammar; readable as social — tenures, grades, firms, and
-prices drawn around materials (decompose under the socialium grammar; production-role nodes
-are Social nodes tagged `production-view`); readable as epistemic — assay standards and
-classification scales (decompose under the epistemicarum grammar). The instrument
-technically, the formation naturally
-(`guideline/ambiguity_resolution.md`).
+(TBD)
 
 ## QA
 

@@ -4,6 +4,58 @@ qa:
  - Is a scientific council an advisory body or a funding body, and does the difference change its authority?
  - Who appoints the scientists, and how does the appointment rule shape the advice?
  - When scientific advice and political choice conflict, which body is accountable for the outcome?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Scientific Council belongs to the `Public Organization` social element type, Kind of `Council`** — a deliberative and advisory body of appointed members issuing opinions, coordination or oversight without executive command. Its layer is **Ontic** where the members, the secretariat, the meetings and the reports exist extra-mentally, and **Synontic** where its authority rests on the recognition of scientific standing and the mandate conferred. Its facet is **political first, research second**: it is constituted by public authority to bring scientific judgement into policy, not to produce research itself.
+
+  Readable secondarily as a `Research Actor` where it allocates research resources or governs a research system — the funding-council form. That is a reading, not a second root; the tree below is typed once as the public organization it is.
+
+  It is not an **Academy** — the academy is a self-governing learned society, its membership an honour, its authority collegial and independent of government appointment. Not a **Research Council** — the funding council is an arm's-length agency with a budget and grant programmes; the advisory council has no budget to allocate. Not a **Committee** — a committee is drawn from a parent assembly and reports into a decision that assembly will take; a scientific council is a standing advisory body appointed from outside the assembly. Not a **Ministry** — it holds no executive authority and no programme.
+
+  ### What is this social instance?
+
+  > A scientific council fixes *who advises on science and how*: the appointing authority and mandate, the appointed scientists and ex officio officials, the chair and secretariat, the plenary and working groups, the peer-review and priority-setting practices, the opinions and reports it issues, and the relations to government, academies and agencies.
+
+  > Its mandate is the whole constitution of the body. A council asked to set research priorities, a council asked to assess scientific quality, a council asked to advise on ethics, and a council asked to allocate grants are different institutions with the same name; the first three advise, the fourth decides.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one scientific-council type, decomposed at middle depth — its warrant, membership, activity, products, relations and the forms the council takes. Particular councils are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council | Collegial body of appointed scientists advising public authority on scientific matters. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant | The instrument that constitutes the council and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Mandate | The subject on which the council is asked to advise: priorities, quality, ethics, evidence, or resource allocation. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Appointing Authority | The government, minister, academy or peer body that appoints the members and receives the advice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting obligations of the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership | Grouping: who sits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Appointed Scientist | The scientist appointed for disciplinary standing and judgement. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Ex Officio Official | The official who sits by office, connecting the council to the administration. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Chair | The member who convenes, frames the agenda and speaks for the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, evidence and drafts. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` | Grouping: the work of the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Plenary Deliberation | The full council's discussion and decision on its advice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Working Group | A smaller group preparing a question for the plenary. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Priority Setting | The ranking of research fields, questions or infrastructure. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Peer Review | The assessment of scientific quality and proposals. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Advice Drafting | The conversion of deliberation into an opinion or report. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product | Grouping: what the council issues. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Opinion | Formal advice on a question, with reasons. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Priority Report | A ranked agenda for research or infrastructure. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Evaluation Report | An assessment of scientific quality or programme performance. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Funding Decision | The allocation of research resources, where the council is also a funding body. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation | Grouping: the ties that give the advice force and limits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Government | The receiving authority: adoption, rejection or silence. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Academy | The learned societies whose standing overlaps and sometimes competes with the council's. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Agency | The ministries and agencies that use the advice or run the programmes. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` International Body | The cross-border scientific and policy bodies that set standards or compare practice. |
+END
 ---
 
 # Scientific Council
@@ -14,56 +66,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Scientific Council belongs to the `Public Organization` social element type, Kind of `Council`** — a deliberative and advisory body of appointed members issuing opinions, coordination or oversight without executive command. Its layer is **Ontic** where the members, the secretariat, the meetings and the reports exist extra-mentally, and **Synontic** where its authority rests on the recognition of scientific standing and the mandate conferred. Its facet is **political first, research second**: it is constituted by public authority to bring scientific judgement into policy, not to produce research itself.
-
-Readable secondarily as a `Research Actor` where it allocates research resources or governs a research system — the funding-council form. That is a reading, not a second root; the tree below is typed once as the public organization it is.
-
-It is not an **Academy** — the academy is a self-governing learned society, its membership an honour, its authority collegial and independent of government appointment. Not a **Research Council** — the funding council is an arm's-length agency with a budget and grant programmes; the advisory council has no budget to allocate. Not a **Committee** — a committee is drawn from a parent assembly and reports into a decision that assembly will take; a scientific council is a standing advisory body appointed from outside the assembly. Not a **Ministry** — it holds no executive authority and no programme.
-
-### What is this social instance?
-
-> A scientific council fixes *who advises on science and how*: the appointing authority and mandate, the appointed scientists and ex officio officials, the chair and secretariat, the plenary and working groups, the peer-review and priority-setting practices, the opinions and reports it issues, and the relations to government, academies and agencies.
-
-> Its mandate is the whole constitution of the body. A council asked to set research priorities, a council asked to assess scientific quality, a council asked to advise on ethics, and a council asked to allocate grants are different institutions with the same name; the first three advise, the fourth decides.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one scientific-council type, decomposed at middle depth — its warrant, membership, activity, products, relations and the forms the council takes. Particular councils are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council | Collegial body of appointed scientists advising public authority on scientific matters. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant | The instrument that constitutes the council and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Mandate | The subject on which the council is asked to advise: priorities, quality, ethics, evidence, or resource allocation. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Appointing Authority | The government, minister, academy or peer body that appoints the members and receives the advice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting obligations of the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership | Grouping: who sits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Appointed Scientist | The scientist appointed for disciplinary standing and judgement. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Ex Officio Official | The official who sits by office, connecting the council to the administration. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Chair | The member who convenes, frames the agenda and speaks for the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, evidence and drafts. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` | Grouping: the work of the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Plenary Deliberation | The full council's discussion and decision on its advice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Working Group | A smaller group preparing a question for the plenary. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Priority Setting | The ranking of research fields, questions or infrastructure. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Peer Review | The assessment of scientific quality and proposals. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` `Activity` `(→ Kind)` Advice Drafting | The conversion of deliberation into an opinion or report. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product | Grouping: what the council issues. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Opinion | Formal advice on a question, with reasons. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Priority Report | A ranked agenda for research or infrastructure. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Evaluation Report | An assessment of scientific quality or programme performance. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Product `(→ Part)` Funding Decision | The allocation of research resources, where the council is also a funding body. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation | Grouping: the ties that give the advice force and limits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Government | The receiving authority: adoption, rejection or silence. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Academy | The learned societies whose standing overlaps and sometimes competes with the council's. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` Agency | The ministries and agencies that use the advice or run the programmes. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Scientific Council `(→ Part)` Relation `(→ Part)` International Body | The cross-border scientific and policy bodies that set standards or compare practice. |
+(TBD)
 
 ## Forms
 

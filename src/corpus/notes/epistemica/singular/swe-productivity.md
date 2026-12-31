@@ -1,5 +1,25 @@
 ---
 tags: [note, swe, productivity, method]
+decomposition: BEGIN
+  ### What epistemic element type does this epistemic instance belong to?
+
+  **SWE Productivity belongs to the `Epistemic Activity (Process)` epistemic element type — ordered tool applications forming a measurement-and-improvement process.**
+
+  ### What is this epistemic instance?
+
+  > Methods and tools measuring and lifting software throughput: what to count, which tools observe it, and how teams convert observations into faster delivery.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: one method set, decomposed at shallow depth — the process plus metric, tool, and loop constituents. Instance Tree Path holds instances only.
+
+  | Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | SWE Productivity | Throughput measurement-and-improvement process. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process)` |
+  | SWE Productivity → Throughput Metric | Counted delivery signal. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
+  | SWE Productivity → Observation Tooling | Tooling rendering work visible. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+  | SWE Productivity → Improvement Loop | Re-application of lessons to delivery. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Iteration Loop` |
+END
 ---
 
 # SWE Productivity
@@ -8,24 +28,7 @@ tags: [note, swe, productivity, method]
 
 ## Formulation
 
-### What epistemic element type does this epistemic instance belong to?
-
-**SWE Productivity belongs to the `Epistemic Activity (Process)` epistemic element type — ordered tool applications forming a measurement-and-improvement process.**
-
-### What is this epistemic instance?
-
-> Methods and tools measuring and lifting software throughput: what to count, which tools observe it, and how teams convert observations into faster delivery.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: one method set, decomposed at shallow depth — the process plus metric, tool, and loop constituents. Instance Tree Path holds instances only.
-
-| Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
-| --- | --- | --- | --- |
-| SWE Productivity | Throughput measurement-and-improvement process. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process)` |
-| SWE Productivity → Throughput Metric | Counted delivery signal. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
-| SWE Productivity → Observation Tooling | Tooling rendering work visible. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
-| SWE Productivity → Improvement Loop | Re-application of lessons to delivery. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Iteration Loop` |
+(TBD)
 
 ## References
 

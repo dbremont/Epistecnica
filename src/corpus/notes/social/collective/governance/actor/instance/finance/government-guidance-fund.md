@@ -1,5 +1,35 @@
 ---
 tags: [note, social, actor, guidance-fund, china, industrial-policy, capital]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Government Guidance Fund belongs to the `Capital / Labor` social element type — a multi-layer economic operator pooling resources and directing productive capacity.**
+
+  It is a capital pool with a policy compass: governments (central and local) commit seed capital that leverages a multiple of social capital, managed with private venture partners toward sectors the state prioritizes. Its layer is read twice — **Ontic** as the committed pool and legal entity, **Synontic** as the recognized claim and sector signal markets act upon — which is why it types as a Multi operator rather than a plain fund. Its facet is economic. A guidance fund is not a `Firm` (it guides rather than operates) and not a `Policy` (it is the capitalized instrument, not the rule itself).
+
+  ### What is this social instance?
+
+  > A guidance fund fixes *where directed capital goes*: the state commits seed money, private partners multiply it, and the combined pool is steered into priority sectors — semiconductors, emerging industries, small enterprises — that struggle to secure market funding. Deployed by China from 2005 to accelerate technological catch-up; by 2021 more than 1,800 GGFs carried an estimated $1.52 trillion in target capital, though only about 26 per cent had met their targets — the ambition/implementation gap (Wei/Ang/Jia).
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one generic Government Guidance Fund — mechanism plus exemplar funds only.
+  >
+  > Stopping rule: a row is terminal when it names a mechanism component or an exemplar fund.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Capital / Labor `(→ Part)` Government Guidance Fund | State-seeded fund guiding private capital into priority sectors. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset | Grouping: capital components of the fund. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset `(→ Part)` Seed Capital | Fiscal commitment anchoring the fund and signaling state priority. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset `(→ Part)` Leveraged Social Capital | Private multiple raised on the seed through fund-of-funds structures. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Component)` Institution | Grouping: rules stabilizing the fund's operation. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Component)` Institution `(→ Component)` Sector Mandate | Policy rule bounding which sectors the fund may enter. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Social Relation / Network | Grouping: ties binding the fund to its partners. |
+  | Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Social Relation / Network `(→ Part)` Venture Partnership Web | Ties to private VC managers executing the investments. |
+END
 ---
 
 # Government Guidance Fund
@@ -8,34 +38,7 @@ tags: [note, social, actor, guidance-fund, china, industrial-policy, capital]
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Government Guidance Fund belongs to the `Capital / Labor` social element type — a multi-layer economic operator pooling resources and directing productive capacity.**
-
-It is a capital pool with a policy compass: governments (central and local) commit seed capital that leverages a multiple of social capital, managed with private venture partners toward sectors the state prioritizes. Its layer is read twice — **Ontic** as the committed pool and legal entity, **Synontic** as the recognized claim and sector signal markets act upon — which is why it types as a Multi operator rather than a plain fund. Its facet is economic. A guidance fund is not a `Firm` (it guides rather than operates) and not a `Policy` (it is the capitalized instrument, not the rule itself).
-
-### What is this social instance?
-
-> A guidance fund fixes *where directed capital goes*: the state commits seed money, private partners multiply it, and the combined pool is steered into priority sectors — semiconductors, emerging industries, small enterprises — that struggle to secure market funding. Deployed by China from 2005 to accelerate technological catch-up; by 2021 more than 1,800 GGFs carried an estimated $1.52 trillion in target capital, though only about 26 per cent had met their targets — the ambition/implementation gap (Wei/Ang/Jia).
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one generic Government Guidance Fund — mechanism plus exemplar funds only.
->
-> Stopping rule: a row is terminal when it names a mechanism component or an exemplar fund.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Capital / Labor `(→ Part)` Government Guidance Fund | State-seeded fund guiding private capital into priority sectors. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset | Grouping: capital components of the fund. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset `(→ Part)` Seed Capital | Fiscal commitment anchoring the fund and signaling state priority. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Price / Asset `(→ Part)` Leveraged Social Capital | Private multiple raised on the seed through fund-of-funds structures. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Component)` Institution | Grouping: rules stabilizing the fund's operation. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Component)` Institution `(→ Component)` Sector Mandate | Policy rule bounding which sectors the fund may enter. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Social Relation / Network | Grouping: ties binding the fund to its partners. |
-| Capital / Labor `(→ Part)` Government Guidance Fund `(→ Part)` Social Relation / Network `(→ Part)` Venture Partnership Web | Ties to private VC managers executing the investments. |
+(TBD)
 
 ## QA
 

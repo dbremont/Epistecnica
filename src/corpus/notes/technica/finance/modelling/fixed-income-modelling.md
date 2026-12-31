@@ -12,6 +12,62 @@ qa:
  - What is the scope of fixed-income modelling against stock-market modelling?
  - Who receives the coupon when a bond is sold between coupon dates, and how is accrued interest settled?
  - How is volatility modelled, and what are the limits of the models?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Fixed-income modelling belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work integrating tasks, techniques, models, standards and evaluations.**
+
+  It is a practice because it is a standing way of working — schedule, discount, curve, measure, aggregate, stress — not a single model or a single calculation. It is readable as a `Technical Element Set` because the layers it runs are different technical and epistemic element types held together by one purpose: a valued position.
+
+  The boundary against the **asset** is the object: [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) is the contract; this note is the work done on it. The boundary against the **epistemic model** is the warrant: a term-structure model is an inquiry artefact (a fit, a calibration), while the practice is the sequence that chooses it, feeds it and reads it.
+
+  ### What is this technical instance?
+
+  > An analyst, a pricing library and a risk engine working one security from the indenture to the report: reading the cash-flow terms, building the schedule, discounting at a curve, computing the yield and the sensitivities, deciding which model applies to the option or the credit, aggregating the position, and producing the stress and VaR that the desk and the regulator consume.
+
+  ### What are the layers of this technical instance?
+
+  > The modelling stack is a chain of dependencies, not a list of alternatives. Each layer consumes what the layer below produces, and each adds one state variable or one friction.
+
+  | Group | Layers | What the group fixes |
+  | --- | --- | --- |
+  | **Instrument** | cash flow, pricing, embedded option, prepayment | What the contract pays and when, and what it is worth |
+  | **Market** | yield, term structure, interest-rate dynamics, spread, liquidity | The coordinates and the state variables the value depends on |
+  | **Price behaviour** | duration, convexity | How the price responds to those variables |
+  | **Credit** | credit and spread models | The default and the compensation for it |
+  | **Portfolio and risk** | portfolio, risk, valuation under uncertainty | The aggregate exposure and its distribution |
+
+  ### The layers
+
+  **Instrument**
+
+  | Layer | Kind | What is modelled | Typical models |
+  | --- | --- | --- | --- |
+  | **Cash-flow model** | Technical operation | Coupons, principal, maturity, amortisation, day-count and payment dates | Bond cash-flow schedule; amortisation and sinking-fund schedules |
+  | **Pricing model** | Technical operation | Present value / fair value | Discounted cash flow; clean and dirty price with accrued interest |
+  | **Yield model** | Technical operation | Yield-to-maturity, spot rates, forward rates | YTM; bootstrapped spot and forward curves |
+  | **Embedded-option model** | Mixed — practice over an epistemic model | Callable, putable and convertible features | Binomial and trinomial trees, Hull–White trees, Monte Carlo with OAS |
+  | **Prepayment model** | Mixed — practice over an epistemic model | Early repayment of mortgage-backed and consumer debt | CPR/CDR, PSA, econometric prepayment models |
+
+  **Market**
+
+  | Layer | Kind | What is modelled | Typical models |
+  | --- | --- | --- | --- |
+  | **Term-structure model** | Epistemic model | The evolution of rates across maturities | Nelson–Siegel, Svensson, spline fits, bootstrapping |
+  | **Interest-rate dynamics** | Epistemic model | How rates change over time | Vasicek, CIR, Hull–White, HJM, LIBOR market model |
+  | **Credit model** | Epistemic model | Default probability and credit spread | Reduced-form intensity (Jarrow–Turnbull), structural (Merton, Black–Cox) |
+  | **Spread model** | Epistemic model | Corporate and sovereign spread behaviour | Spread curves, hazard-rate models, z-spread and OAS, CDS basis |
+  | **Liquidity model** | Mixed | Ability and cost to sell the security | Bid–ask spread, market-impact models, liquidity premium |
+
+  **Price behaviour, portfolio and risk**
+
+  | Layer | Kind | What is modelled | Typical models |
+  | --- | --- | --- | --- |
+  | **Bond-price dynamics** | Technical operation | Price sensitivity to rates | Macaulay and modified duration, convexity, DV01, key-rate durations |
+  | **Portfolio model** | Technical operation | Aggregate fixed-income exposure | Factor models, duration matching, immunisation, optimisation |
+  | **Risk model** | Mixed — practice over simulation | VaR, stress, duration and spread risk | Scenario analysis, historical and Monte Carlo VaR, CS01 |
+  | **Valuation under uncertainty** | Epistemic model, executed as a practice | Future rate and credit scenarios | Monte Carlo simulation, scenario generation, path-dependent pricing |
+END
 ---
 
 # Fixed-Income Modelling
@@ -22,60 +78,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Fixed-income modelling belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work integrating tasks, techniques, models, standards and evaluations.**
-
-It is a practice because it is a standing way of working — schedule, discount, curve, measure, aggregate, stress — not a single model or a single calculation. It is readable as a `Technical Element Set` because the layers it runs are different technical and epistemic element types held together by one purpose: a valued position.
-
-The boundary against the **asset** is the object: [Bond](/view.html?p=notes/technica/production/industry/finance/asset/bond.md) is the contract; this note is the work done on it. The boundary against the **epistemic model** is the warrant: a term-structure model is an inquiry artefact (a fit, a calibration), while the practice is the sequence that chooses it, feeds it and reads it.
-
-### What is this technical instance?
-
-> An analyst, a pricing library and a risk engine working one security from the indenture to the report: reading the cash-flow terms, building the schedule, discounting at a curve, computing the yield and the sensitivities, deciding which model applies to the option or the credit, aggregating the position, and producing the stress and VaR that the desk and the regulator consume.
-
-### What are the layers of this technical instance?
-
-> The modelling stack is a chain of dependencies, not a list of alternatives. Each layer consumes what the layer below produces, and each adds one state variable or one friction.
-
-| Group | Layers | What the group fixes |
-| --- | --- | --- |
-| **Instrument** | cash flow, pricing, embedded option, prepayment | What the contract pays and when, and what it is worth |
-| **Market** | yield, term structure, interest-rate dynamics, spread, liquidity | The coordinates and the state variables the value depends on |
-| **Price behaviour** | duration, convexity | How the price responds to those variables |
-| **Credit** | credit and spread models | The default and the compensation for it |
-| **Portfolio and risk** | portfolio, risk, valuation under uncertainty | The aggregate exposure and its distribution |
-
-### The layers
-
-**Instrument**
-
-| Layer | Kind | What is modelled | Typical models |
-| --- | --- | --- | --- |
-| **Cash-flow model** | Technical operation | Coupons, principal, maturity, amortisation, day-count and payment dates | Bond cash-flow schedule; amortisation and sinking-fund schedules |
-| **Pricing model** | Technical operation | Present value / fair value | Discounted cash flow; clean and dirty price with accrued interest |
-| **Yield model** | Technical operation | Yield-to-maturity, spot rates, forward rates | YTM; bootstrapped spot and forward curves |
-| **Embedded-option model** | Mixed — practice over an epistemic model | Callable, putable and convertible features | Binomial and trinomial trees, Hull–White trees, Monte Carlo with OAS |
-| **Prepayment model** | Mixed — practice over an epistemic model | Early repayment of mortgage-backed and consumer debt | CPR/CDR, PSA, econometric prepayment models |
-
-**Market**
-
-| Layer | Kind | What is modelled | Typical models |
-| --- | --- | --- | --- |
-| **Term-structure model** | Epistemic model | The evolution of rates across maturities | Nelson–Siegel, Svensson, spline fits, bootstrapping |
-| **Interest-rate dynamics** | Epistemic model | How rates change over time | Vasicek, CIR, Hull–White, HJM, LIBOR market model |
-| **Credit model** | Epistemic model | Default probability and credit spread | Reduced-form intensity (Jarrow–Turnbull), structural (Merton, Black–Cox) |
-| **Spread model** | Epistemic model | Corporate and sovereign spread behaviour | Spread curves, hazard-rate models, z-spread and OAS, CDS basis |
-| **Liquidity model** | Mixed | Ability and cost to sell the security | Bid–ask spread, market-impact models, liquidity premium |
-
-**Price behaviour, portfolio and risk**
-
-| Layer | Kind | What is modelled | Typical models |
-| --- | --- | --- | --- |
-| **Bond-price dynamics** | Technical operation | Price sensitivity to rates | Macaulay and modified duration, convexity, DV01, key-rate durations |
-| **Portfolio model** | Technical operation | Aggregate fixed-income exposure | Factor models, duration matching, immunisation, optimisation |
-| **Risk model** | Mixed — practice over simulation | VaR, stress, duration and spread risk | Scenario analysis, historical and Monte Carlo VaR, CS01 |
-| **Valuation under uncertainty** | Epistemic model, executed as a practice | Future rate and credit scenarios | Monte Carlo simulation, scenario generation, path-dependent pricing |
+(TBD)
 
 ## The stack
 

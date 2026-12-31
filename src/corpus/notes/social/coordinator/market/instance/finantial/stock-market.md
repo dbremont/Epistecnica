@@ -19,6 +19,45 @@ qa:
  - How do equity markets interact with macroeconomic variables such as monetary policy, interest rates, credit conditions, and global capital flows?
  - What are the fundamental limits of modeling stock markets given their adaptive, reflexive, and multi-agent structure?
  - What epistemic limits arise from reflexivity, where models influence the system they describe?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Stock Market belongs to the `Synontic Element` social element type — a recognition-constituted coordinator persisting through shared interpretation.** Its layer is **Synontic**: listings, prices, and clearing exist through recursive shared recognition. Its facet is economic.
+
+  Readable secondarily as a `Market` instance (the equity arena, at the instance level of the type) and as a `Social Compound` (market-as-ensemble of listed firms, venues, and rules); those readings are prose here, not a second tree.
+
+  ### What is this social instance?
+
+  > Firms list shares, buyers and sellers meet in trading sessions, and clearing houses settle claims — the coordinator reading of a market whose ensemble reading would add member firms and venues.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one market-as-coordinator, decomposed at shallow depth — root plus admitted units, the traded claim, the session, the coordinators and the institutional parts.
+  >
+  > Stopping rule: a row is terminal when it names a coordinator, claim, unit, or rule.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Synontic Element `(→ Part)` Stock Market | Recognition-constituted equity coordinator. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` | Grouping: admitted participants. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Retail Investor | Individual participant trading for savings. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Institutional Investor | Fund, pension, insurer or hedge fund trading at size. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Market Maker | Unit quoting both sides to provide liquidity. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Corporate Issuer | Firm issuing equity claims. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset | Grouping: the claim-object traded and its scalars. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset `(→ Part)` Listed Share | Claim-object traded in sessions. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset `(→ Part)` Clearing Price | Scalar at which orders meet. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Process / Event | Grouping: punctual occurrences. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Process / Event `(→ Part)` Trading Session | Punctual occurrence matching orders. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Synontic Element | Grouping: recognition-constituted coordinators. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract | Coordinator recognizing agreed terms. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution | Grouping: venues and rule configuration. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Exchange / Trading Platform | Venue listing and matching securities. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Clearing House | Settlement-rule configuration. |
+  | Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Regulator | Rule-enforcing body. |
+END
 ---
 
 # Stock Market
@@ -27,43 +66,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Stock Market belongs to the `Synontic Element` social element type — a recognition-constituted coordinator persisting through shared interpretation.** Its layer is **Synontic**: listings, prices, and clearing exist through recursive shared recognition. Its facet is economic.
-
-Readable secondarily as a `Market` instance (the equity arena, at the instance level of the type) and as a `Social Compound` (market-as-ensemble of listed firms, venues, and rules); those readings are prose here, not a second tree.
-
-### What is this social instance?
-
-> Firms list shares, buyers and sellers meet in trading sessions, and clearing houses settle claims — the coordinator reading of a market whose ensemble reading would add member firms and venues.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one market-as-coordinator, decomposed at shallow depth — root plus admitted units, the traded claim, the session, the coordinators and the institutional parts.
->
-> Stopping rule: a row is terminal when it names a coordinator, claim, unit, or rule.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Synontic Element `(→ Part)` Stock Market | Recognition-constituted equity coordinator. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` | Grouping: admitted participants. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Retail Investor | Individual participant trading for savings. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Institutional Investor | Fund, pension, insurer or hedge fund trading at size. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Market Maker | Unit quoting both sides to provide liquidity. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` `Interaction Unit` `(→ Kind)` Corporate Issuer | Firm issuing equity claims. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset | Grouping: the claim-object traded and its scalars. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset `(→ Part)` Listed Share | Claim-object traded in sessions. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Price / Asset `(→ Part)` Clearing Price | Scalar at which orders meet. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Process / Event | Grouping: punctual occurrences. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Process / Event `(→ Part)` Trading Session | Punctual occurrence matching orders. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Synontic Element | Grouping: recognition-constituted coordinators. |
-| Synontic Element `(→ Part)` Stock Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract | Coordinator recognizing agreed terms. |
-| Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution | Grouping: venues and rule configuration. |
-| Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Exchange / Trading Platform | Venue listing and matching securities. |
-| Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Clearing House | Settlement-rule configuration. |
-| Synontic Element `(→ Part)` Stock Market `(→ Component)` Institution `(→ Component)` Regulator | Rule-enforcing body. |
+(TBD)
 
 ## Stock Market Structure
 

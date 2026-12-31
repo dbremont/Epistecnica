@@ -4,6 +4,50 @@ qa:
  - Is bioenergy a kind of energy, a kind of fuel, or a relation between the two?
  - Photosynthesis stores a small fraction of the sunlight it receives. What happens to the rest, and what does that say about the scale of bioenergy?
  - Why is a fuel molecule better described as an energy carrier than as an energy?
+decomposition: BEGIN
+  ### What natural element type does this bioenergy instance belong to?
+
+  **Bioenergy belongs to `Ontic Element (→ Kind) Property (→ Kind) Interaction-Derived Quantity` — it is a quantity of a system, not a substance and not a mechanism.**
+
+  It is interaction-derived because it is not a thing the biomass contains like a part; it is the potential of a configuration of atoms and bonds, defined relative to the reactions that can release it. The same kilogram of wood has one chemical energy, a different useful energy when burned in a stove and a different one again when digested, because the quantity is a property of the material *and* of the conversion path.
+
+  Readable secondarily as an `Aspect` — biomass considered under the dimension *what energy can it yield* — and as a `Natural Process` when the release is read as the process rather than the quantity. Those readings are prose here, not second roots.
+
+  The boundary against **fossil fuel** is geological age: both are photosynthetic energy stored in organic matter, and the difference is whether the carbon was fixed recently or millions of years ago. The boundary against **food** is the use: the same molecule is food when eaten and fuel when burned.
+
+  ### What is this natural instance?
+
+  > The organic matter of the biosphere read as an energy store: wood and crop residues, energy crops, animal and municipal organic waste, the sugars and starches that ferment to ethanol, the lipids that become biodiesel, and the methane produced when organic matter decays without oxygen. Its quantity is fixed by the feedstock's composition — the calorific value, the moisture, the ash, the carbon-to-oxygen ratio — and its usefulness by the conversion route available.
+
+  ### What is the recursive instance decomposition of this bioenergy instance?
+
+  > Boundary: the quantity and the material forms that carry it, with the attributes that determine how much is released and the mechanisms that release it. The ecosystems that produce the biomass and the industries that convert it are associated systems, not parts of the instance.
+  >
+  > Stopping rule: a row is terminal when it names a carrier form, a measured attribute, a conversion mechanism or a named bound.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the bond and the molecule are **micro**; the feedstock and the biomass stock are **meso**; the biosphere's net primary production and the bioenergy industry are **macro**. Limitation checklist for the segment: **Uncertainty** (calorific value varies with moisture, composition and species), **Scale** (the energy is defined per unit mass, per hectare or per year, and the numbers change with the unit), **Measurement Disturbance** (drying and sampling change the value being measured), **Complexity** (the feedstock, the conversion path and the end use are three different systems).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy | Bound root instance: the chemical energy stored in biological molecules. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form | Grouping: the material forms that carry the quantity. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Woody and Agricultural Biomass | Wood, straw, husks and crop residues — the solid feedstock burned or gasified. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Energy Crops | Plants grown for their energy content — grasses, short-rotation coppice, sugar and oil crops. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Biogas | Methane and carbon dioxide from anaerobic digestion or landfill — a gaseous carrier. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Liquid Biofuel | Ethanol from fermentation, biodiesel from transesterification — the transport carriers. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Organic Waste and Residue | Manure, food waste, sewage sludge — the carrier with a disposal problem attached. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Energy Content | Calorific value per unit mass — higher and lower heating value, dry basis or as received. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Moisture Content | Water in the feedstock: it lowers the useful energy and must be evaporated first. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Carbon-to-Oxygen Ratio | The oxidation state of the carbon — the reason wood burns and methane ignites. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Ash and Contaminant Content | The mineral residue and the elements that limit combustion or digestion. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` | Grouping: the mechanisms that release the stored energy. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Combustion | The carbon is oxidised to CO₂ and the bond energy leaves as heat. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Anaerobic Digestion | Microbes convert organic matter to methane and CO₂ without oxygen. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Fermentation | Microbes convert sugars to ethanol, releasing the rest as heat and CO₂. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Gasification and Pyrolysis | Heat converts the feedstock to a combustible gas, oil or char without full oxidation. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Cellular Respiration | The biological release: the same oxidation, at body temperature, through enzymes. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Bound)` `Environment` | The feedstock supply, the conversion technology and the competing land and water use that bound what the quantity can deliver. |
+END
 ---
 
 # Bioenergy
@@ -14,48 +58,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this bioenergy instance belong to?
-
-**Bioenergy belongs to `Ontic Element (→ Kind) Property (→ Kind) Interaction-Derived Quantity` — it is a quantity of a system, not a substance and not a mechanism.**
-
-It is interaction-derived because it is not a thing the biomass contains like a part; it is the potential of a configuration of atoms and bonds, defined relative to the reactions that can release it. The same kilogram of wood has one chemical energy, a different useful energy when burned in a stove and a different one again when digested, because the quantity is a property of the material *and* of the conversion path.
-
-Readable secondarily as an `Aspect` — biomass considered under the dimension *what energy can it yield* — and as a `Natural Process` when the release is read as the process rather than the quantity. Those readings are prose here, not second roots.
-
-The boundary against **fossil fuel** is geological age: both are photosynthetic energy stored in organic matter, and the difference is whether the carbon was fixed recently or millions of years ago. The boundary against **food** is the use: the same molecule is food when eaten and fuel when burned.
-
-### What is this natural instance?
-
-> The organic matter of the biosphere read as an energy store: wood and crop residues, energy crops, animal and municipal organic waste, the sugars and starches that ferment to ethanol, the lipids that become biodiesel, and the methane produced when organic matter decays without oxygen. Its quantity is fixed by the feedstock's composition — the calorific value, the moisture, the ash, the carbon-to-oxygen ratio — and its usefulness by the conversion route available.
-
-### What is the recursive instance decomposition of this bioenergy instance?
-
-> Boundary: the quantity and the material forms that carry it, with the attributes that determine how much is released and the mechanisms that release it. The ecosystems that produce the biomass and the industries that convert it are associated systems, not parts of the instance.
->
-> Stopping rule: a row is terminal when it names a carrier form, a measured attribute, a conversion mechanism or a named bound.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the bond and the molecule are **micro**; the feedstock and the biomass stock are **meso**; the biosphere's net primary production and the bioenergy industry are **macro**. Limitation checklist for the segment: **Uncertainty** (calorific value varies with moisture, composition and species), **Scale** (the energy is defined per unit mass, per hectare or per year, and the numbers change with the unit), **Measurement Disturbance** (drying and sampling change the value being measured), **Complexity** (the feedstock, the conversion path and the end use are three different systems).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy | Bound root instance: the chemical energy stored in biological molecules. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form | Grouping: the material forms that carry the quantity. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Woody and Agricultural Biomass | Wood, straw, husks and crop residues — the solid feedstock burned or gasified. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Energy Crops | Plants grown for their energy content — grasses, short-rotation coppice, sugar and oil crops. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Biogas | Methane and carbon dioxide from anaerobic digestion or landfill — a gaseous carrier. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Liquid Biofuel | Ethanol from fermentation, biodiesel from transesterification — the transport carriers. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Kind)` Carrier Form `(→ Instance)` Organic Waste and Residue | Manure, food waste, sewage sludge — the carrier with a disposal problem attached. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Energy Content | Calorific value per unit mass — higher and lower heating value, dry basis or as received. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Moisture Content | Water in the feedstock: it lowers the useful energy and must be evaporated first. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Carbon-to-Oxygen Ratio | The oxidation state of the carbon — the reason wood burns and methane ignites. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Attribute)` Ash and Contaminant Content | The mineral residue and the elements that limit combustion or digestion. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` | Grouping: the mechanisms that release the stored energy. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Combustion | The carbon is oxidised to CO₂ and the bond energy leaves as heat. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Anaerobic Digestion | Microbes convert organic matter to methane and CO₂ without oxygen. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Fermentation | Microbes convert sugars to ethanol, releasing the rest as heat and CO₂. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Gasification and Pyrolysis | Heat converts the feedstock to a combustible gas, oil or char without full oxidation. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Component)` `Mechanism` `(→ Instance)` Cellular Respiration | The biological release: the same oxidation, at body temperature, through enzymes. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Bioenergy `(→ Bound)` `Environment` | The feedstock supply, the conversion technology and the competing land and water use that bound what the quantity can deliver. |
+(TBD)
 
 ## Forms
 

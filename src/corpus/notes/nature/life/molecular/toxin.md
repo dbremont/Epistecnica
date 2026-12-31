@@ -1,5 +1,103 @@
 ---
 tags: [note, nature, natural-system, biology, system, unfinished]
+decomposition: BEGIN
+  ### What is this ontic instance?
+
+  A toxin is a substance produced by a living organism that is harmful to another living organism at a dose the latter may actually encounter. Three clauses carry the whole definition, and each one does work. *Produced by a living organism* separates the toxin from the synthetic toxicant and from the mineral poison: arsenic is toxic and is not a toxin, and neither is dioxin. *Substance* keeps the term at the material level — a toxin is a molecule or a mixture of molecules, not a behaviour, a radiation, or an infection. *Harmful at an encountered dose* keeps the term functional and therefore dose-dependent: the same molecule is a toxin to a fish, a drug to a patient, and a reagent to a pharmacologist, and no compositional analysis decides which of those it is.
+
+  The consequence is that a toxin is not individuated by its chemistry. Two toxins with the same mechanism may share no structural feature, and a single structural family may contain toxins of ten different mechanisms. What individuates a toxin is the pair (molecule, target-in-context): the substance plus the living system it acts on. That is why the same compound appears under several headings in the literature — as a bacterial virulence factor, as a food contaminant, as a research tool, as a licensed drug — without contradiction.
+
+  ### What ontic element type does this ontic instance belong to?
+
+  A toxin is a **Substance**: a continuous portion of matter individuated by its composition and its dispositions. Read against the natural-element taxonomy, the chain is `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin. The third step is a *kind* step, not a species step: the toxin kind is fixed by a disposition — the capacity to injure a living system — rather than by a composition class such as protein or alkaloid.
+
+  Readable as, but not primary:
+
+  - **readable as** a *Property* of matter — toxicity is a disposition, and a disposition is not a substance. This reading is true but too thin: it cannot carry the source, chemistry or mechanism of any particular toxin, and the whole comparative literature would disappear into it.
+  - **readable as** a *Natural Process* — poisoning, toxication, detoxification. This reading names what happens, not what is there; it belongs to the process branch of the decomposition, not to the root.
+  - **readable as** a *Technical Object* — a toxin purified, assayed, weaponised or licensed as a drug is a produced object. This is the technica reading of the same molecule and is filed in the technica corpus, not here.
+
+  ### Is the type of this `ontic element instance` ambiguous?
+
+  Yes, in three places, and each ambiguity is resolvable by a decision rather than by a definition.
+
+  - **Toxin / toxicant / poison.** *Toxin* requires biological origin; *toxicant* does not; *poison* is the ordinary-language term covering both, and also covers the act of administering. The decision here: the note covers biologically produced substances, and admits a synthetic compound only where the literature treats it as the same substance class (for example, a synthetic analogue of a phycotoxin in a monitoring method).
+  - **Kind / instance.** "Toxin" names a kind; "botulinum neurotoxin serotype A" names an instance. The decomposition below is a kind-level tree whose leaves bind reference compounds; the full decomposition of one compound — its gene, fold, active site, pharmacokinetics — is the business of that compound's own note.
+  - **Substance / mixture.** Venoms and crude extracts are mixtures of substances; a single molecule is not. The tree keeps the substance as the unit and treats the mixture as an aggregation of substances plus a delivery system, which is why *venom* is a delivery term and does not appear as a toxin kind.
+
+  Unresolved and left open: whether prions and other non-replicating proteinaceous infectious agents belong to the kind. They are biologically produced, they are harmful, and they are not substances in the chemical sense the rest of the tree uses. The tree excludes them and records the exclusion here rather than widening the kind silently.
+
+  ### Which limitation factors bound this description?
+
+  - **Complexity.** One molecule, many targets, several dose regimes. A toxin's identity is insufficient to predict its effect: the same compound acts differently by route, by species, by metabolic state.
+  - **Nonlinearity.** The dose–response is not reliably monotonic. Hormesis, thresholds, and cumulative effects under repeated exposure mean that a single acute LD₅₀ summarises almost nothing about chronic risk.
+  - **Partial observability.** Exposure in vivo is inferred, not observed: from biomarkers, from residues in a matrix, from symptoms. The parent compound in a sample may be the least toxic thing in it, because bioactivation happens in the host.
+  - **Uncertainty.** Species extrapolation, mixture effects, matrix effects and analogue blind spots in analytical methods each add error that no single study quantifies.
+  - **Many-body coupling.** Real exposure is to mixtures in a matrix — food, water, venom, dust — and the components interact pharmacokinetically and pharmacodynamically.
+  - **Scale.** The kind spans the molecule (binding site), the organ (target tissue), the organism (dose and route), the population (food chain, outbreak) and the ecosystem (algal bloom, crop contamination).
+
+  ### What is the recursive instance decomposition of this ontic instance?
+
+  > Boundary: the toxin read as a functional kind of substance — the kind itself, the source classes, the chemical classes, the mechanism classes with their reference compounds, the properties by which toxins are compared, and the processes through which the harm is carried. The organism that makes a toxin, the organism it harms and the exposure pathway are related elements with their own notes, not parts of the kind. The molecular biology of a single toxin belongs to that toxin's own note; [nicotine](/view.html?p=notes/nature/life/molecular/nicotine.md) is the worked case of one compound decomposed in full.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a reference compound, a measurable property, or a process.
+  >
+  > Identity: `Instance Tree Path` is the stable identifier of each row, and every path is unique. Level of organization: the molecule and its target site are **micro**; the organ, the organism and its defence are **meso**; the exposure route, the food chain and the population risk are **macro**. Limitation checklist exhibited by the kind: Complexity, Nonlinearity, Partial Observability, Uncertainty, Many-Body coupling, Scale.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin | Bound kind: stuff individuated by the capacity to harm a living system, not by composition. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class | Grouping: the organism that makes it — the axis that fixes the ecology. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Bacterial Toxin | Exotoxins secreted or injected by bacteria, and endotoxins released from their membranes. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Fungal Toxin | Mycotoxins of moulds — aflatoxins, ochratoxins, trichothecenes, ergot alkaloids — the food-chain class. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Plant Toxin | Phytotoxins made as defence: alkaloids, lectins, cyanogenic glycosides, terpenes. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Animal Toxin | Zootoxins, delivered as venom by a bite or sting apparatus or carried in the tissues as a poison. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Algal Toxin | Phycotoxins of dinoflagellates and cyanobacteria, concentrated up the food chain in shellfish and fish. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class | Grouping: what it is made of — the axis that fixes stability and synthesis. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Protein Toxin | Folded-chain toxins: pore formers, A–B toxins, ribosome inactivators, proteases. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Peptide Toxin | Short disulfide-constrained peptides — conotoxins, microcystins — often more stable than proteins and more selective. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Alkaloid Toxin | Nitrogen heterocycles that mimic or block neurotransmitters: tetrodotoxin, saxitoxin, nicotine, atropine. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Polyketide Toxin | Polyketide-derived small molecules — aflatoxins, ochratoxins, okadaic acid — often requiring bioactivation. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Glycolipid Toxin | Membrane glycolipids, of which lipid A of lipopolysaccharide is the reference case. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class | Grouping: what it does on reaching its target — the axis that fixes potency. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin | Inserts into membranes and assembles a channel; harm by osmotic and ionic collapse. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin `(→ Instance)` Alpha-Hemolysin | *Staphylococcus aureus* β-barrel heptamer; the reference pore former. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin `(→ Instance)` Anthrax Toxin | Protective antigen forms the pore through which lethal factor and edema factor enter. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker | Occupies the pore of a channel and stops conduction without damaging the membrane. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker `(→ Instance)` Tetrodotoxin | Site 1 of the voltage-gated sodium channel; the archetype of the class. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker `(→ Instance)` Saxitoxin | The same channel site reached from an algal source and concentrated by shellfish. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Opener | Holds the channel open so the gradient runs down; persistent depolarisation. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Opener `(→ Instance)` Batrachotoxin | Site 2 of the sodium channel; the poison-dart frog case. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Agonist | Mimics the endogenous ligand and keeps the receptor signalling. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Agonist `(→ Instance)` Nicotine | The plant alkaloid that opened the nicotinic receptor; a defence against insects and a drug in mammals. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Antagonist | Occupies the site without activating it; paralysis without excitation. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Antagonist `(→ Instance)` Alpha-Conotoxin | Subtype-selective blocker of nicotinic receptors; the scaffold that ziconotide's pharmacology descends from. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor | Disables the ribosome or an elongation factor; translation stops and the cell dies by attrition. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor `(→ Instance)` Ricin | Depurinates 28S rRNA; one A chain inactivates ribosomes catalytically. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor `(→ Instance)` Diphtheria Toxin | ADP-ribosylates elongation factor 2; the gene is carried by a lysogenic phage. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin | Cleaves one host protein and stops the pathway that protein carries. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin `(→ Instance)` Botulinum Neurotoxin | Cleaves SNAP-25, VAMP or syntaxin, blocking vesicle fusion; the most potent toxin known. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin `(→ Instance)` Tetanus Toxin | The same family, carried retrogradely to inhibitory interneurons: spastic rather than flaccid paralysis. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Enzyme Inhibitor | Binds the catalytic site of a phosphatase or kinase, so the modification it should remove accumulates. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Enzyme Inhibitor `(→ Instance)` Microcystin-LR | Inhibits protein phosphatases 1 and 2A; hepatotoxic and a tumour promoter. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Genotoxic Toxin | Unreactive until host metabolism converts it into a DNA-reactive electrophile. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Genotoxic Toxin `(→ Instance)` Aflatoxin B1 | CYP epoxidation gives the guanine adduct behind the TP53 hotspot mutation. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Immune Activator | The response itself is the injury: innate receptor engagement or superantigen bridging. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Immune Activator `(→ Instance)` Lipopolysaccharide | Lipid A engages TLR4/MD-2; the driver of septic shock and the target of pyrogen testing. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property | Grouping: the attributes by which toxins are compared. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Potency | The dose at which the effect appears, spanning ten orders of magnitude across the kind. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Target Selectivity | Which channel, receptor or enzyme subtype is engaged; the property that makes a toxin a tool. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Route Dependence | The same substance is lethal by one route and inert by another; inhalation and injection bypass the gut barrier. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Environmental Persistence | Heat stability and resistance to digestion decide whether cooking, storage or passage through the gut disarms it. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Dose-Response Shape | Monotonic, thresholded, non-monotonic or cumulative: the form of the curve is a property of the substance in its context. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process | Grouping: the processes through which the harm is carried. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Toxication | Metabolic conversion of a pro-toxin into the reactive species — the step that leaves the parent compound innocent on a label. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Detoxification | Conjugation, oxidation or excretion that clears the agent, and the genetic variation that makes it fast or slow. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Target Binding | Occupation of the channel, receptor or enzyme site: the step whose affinity sets the potency. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Membrane Damage | Pore assembly and lipid disruption, with osmotic collapse and calcium entry downstream. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Cell Death | Apoptosis or necrosis following the primary lesion, at a delay set by the mechanism. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Immune Activation | Cytokine release, complement and inflammatory recruitment: the process by which the response becomes the disease. |
+END
 ---
 
 # Toxin
@@ -8,102 +106,7 @@ tags: [note, nature, natural-system, biology, system, unfinished]
 
 ## Formulation
 
-### What is this ontic instance?
-
-A toxin is a substance produced by a living organism that is harmful to another living organism at a dose the latter may actually encounter. Three clauses carry the whole definition, and each one does work. *Produced by a living organism* separates the toxin from the synthetic toxicant and from the mineral poison: arsenic is toxic and is not a toxin, and neither is dioxin. *Substance* keeps the term at the material level — a toxin is a molecule or a mixture of molecules, not a behaviour, a radiation, or an infection. *Harmful at an encountered dose* keeps the term functional and therefore dose-dependent: the same molecule is a toxin to a fish, a drug to a patient, and a reagent to a pharmacologist, and no compositional analysis decides which of those it is.
-
-The consequence is that a toxin is not individuated by its chemistry. Two toxins with the same mechanism may share no structural feature, and a single structural family may contain toxins of ten different mechanisms. What individuates a toxin is the pair (molecule, target-in-context): the substance plus the living system it acts on. That is why the same compound appears under several headings in the literature — as a bacterial virulence factor, as a food contaminant, as a research tool, as a licensed drug — without contradiction.
-
-### What ontic element type does this ontic instance belong to?
-
-A toxin is a **Substance**: a continuous portion of matter individuated by its composition and its dispositions. Read against the natural-element taxonomy, the chain is `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin. The third step is a *kind* step, not a species step: the toxin kind is fixed by a disposition — the capacity to injure a living system — rather than by a composition class such as protein or alkaloid.
-
-Readable as, but not primary:
-
-- **readable as** a *Property* of matter — toxicity is a disposition, and a disposition is not a substance. This reading is true but too thin: it cannot carry the source, chemistry or mechanism of any particular toxin, and the whole comparative literature would disappear into it.
-- **readable as** a *Natural Process* — poisoning, toxication, detoxification. This reading names what happens, not what is there; it belongs to the process branch of the decomposition, not to the root.
-- **readable as** a *Technical Object* — a toxin purified, assayed, weaponised or licensed as a drug is a produced object. This is the technica reading of the same molecule and is filed in the technica corpus, not here.
-
-### Is the type of this `ontic element instance` ambiguous?
-
-Yes, in three places, and each ambiguity is resolvable by a decision rather than by a definition.
-
-- **Toxin / toxicant / poison.** *Toxin* requires biological origin; *toxicant* does not; *poison* is the ordinary-language term covering both, and also covers the act of administering. The decision here: the note covers biologically produced substances, and admits a synthetic compound only where the literature treats it as the same substance class (for example, a synthetic analogue of a phycotoxin in a monitoring method).
-- **Kind / instance.** "Toxin" names a kind; "botulinum neurotoxin serotype A" names an instance. The decomposition below is a kind-level tree whose leaves bind reference compounds; the full decomposition of one compound — its gene, fold, active site, pharmacokinetics — is the business of that compound's own note.
-- **Substance / mixture.** Venoms and crude extracts are mixtures of substances; a single molecule is not. The tree keeps the substance as the unit and treats the mixture as an aggregation of substances plus a delivery system, which is why *venom* is a delivery term and does not appear as a toxin kind.
-
-Unresolved and left open: whether prions and other non-replicating proteinaceous infectious agents belong to the kind. They are biologically produced, they are harmful, and they are not substances in the chemical sense the rest of the tree uses. The tree excludes them and records the exclusion here rather than widening the kind silently.
-
-### Which limitation factors bound this description?
-
-- **Complexity.** One molecule, many targets, several dose regimes. A toxin's identity is insufficient to predict its effect: the same compound acts differently by route, by species, by metabolic state.
-- **Nonlinearity.** The dose–response is not reliably monotonic. Hormesis, thresholds, and cumulative effects under repeated exposure mean that a single acute LD₅₀ summarises almost nothing about chronic risk.
-- **Partial observability.** Exposure in vivo is inferred, not observed: from biomarkers, from residues in a matrix, from symptoms. The parent compound in a sample may be the least toxic thing in it, because bioactivation happens in the host.
-- **Uncertainty.** Species extrapolation, mixture effects, matrix effects and analogue blind spots in analytical methods each add error that no single study quantifies.
-- **Many-body coupling.** Real exposure is to mixtures in a matrix — food, water, venom, dust — and the components interact pharmacokinetically and pharmacodynamically.
-- **Scale.** The kind spans the molecule (binding site), the organ (target tissue), the organism (dose and route), the population (food chain, outbreak) and the ecosystem (algal bloom, crop contamination).
-
-### What is the recursive instance decomposition of this ontic instance?
-
-> Boundary: the toxin read as a functional kind of substance — the kind itself, the source classes, the chemical classes, the mechanism classes with their reference compounds, the properties by which toxins are compared, and the processes through which the harm is carried. The organism that makes a toxin, the organism it harms and the exposure pathway are related elements with their own notes, not parts of the kind. The molecular biology of a single toxin belongs to that toxin's own note; [nicotine](/view.html?p=notes/nature/life/molecular/nicotine.md) is the worked case of one compound decomposed in full.
->
-> Stopping rule: a row is terminal when it names a kind, a reference compound, a measurable property, or a process.
->
-> Identity: `Instance Tree Path` is the stable identifier of each row, and every path is unique. Level of organization: the molecule and its target site are **micro**; the organ, the organism and its defence are **meso**; the exposure route, the food chain and the population risk are **macro**. Limitation checklist exhibited by the kind: Complexity, Nonlinearity, Partial Observability, Uncertainty, Many-Body coupling, Scale.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin | Bound kind: stuff individuated by the capacity to harm a living system, not by composition. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class | Grouping: the organism that makes it — the axis that fixes the ecology. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Bacterial Toxin | Exotoxins secreted or injected by bacteria, and endotoxins released from their membranes. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Fungal Toxin | Mycotoxins of moulds — aflatoxins, ochratoxins, trichothecenes, ergot alkaloids — the food-chain class. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Plant Toxin | Phytotoxins made as defence: alkaloids, lectins, cyanogenic glycosides, terpenes. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Animal Toxin | Zootoxins, delivered as venom by a bite or sting apparatus or carried in the tissues as a poison. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Source Class `(→ Kind)` Algal Toxin | Phycotoxins of dinoflagellates and cyanobacteria, concentrated up the food chain in shellfish and fish. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class | Grouping: what it is made of — the axis that fixes stability and synthesis. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Protein Toxin | Folded-chain toxins: pore formers, A–B toxins, ribosome inactivators, proteases. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Peptide Toxin | Short disulfide-constrained peptides — conotoxins, microcystins — often more stable than proteins and more selective. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Alkaloid Toxin | Nitrogen heterocycles that mimic or block neurotransmitters: tetrodotoxin, saxitoxin, nicotine, atropine. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Polyketide Toxin | Polyketide-derived small molecules — aflatoxins, ochratoxins, okadaic acid — often requiring bioactivation. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Chemical Class `(→ Kind)` Glycolipid Toxin | Membrane glycolipids, of which lipid A of lipopolysaccharide is the reference case. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class | Grouping: what it does on reaching its target — the axis that fixes potency. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin | Inserts into membranes and assembles a channel; harm by osmotic and ionic collapse. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin `(→ Instance)` Alpha-Hemolysin | *Staphylococcus aureus* β-barrel heptamer; the reference pore former. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Pore-Forming Toxin `(→ Instance)` Anthrax Toxin | Protective antigen forms the pore through which lethal factor and edema factor enter. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker | Occupies the pore of a channel and stops conduction without damaging the membrane. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker `(→ Instance)` Tetrodotoxin | Site 1 of the voltage-gated sodium channel; the archetype of the class. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Blocker `(→ Instance)` Saxitoxin | The same channel site reached from an algal source and concentrated by shellfish. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Opener | Holds the channel open so the gradient runs down; persistent depolarisation. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Ion-Channel Opener `(→ Instance)` Batrachotoxin | Site 2 of the sodium channel; the poison-dart frog case. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Agonist | Mimics the endogenous ligand and keeps the receptor signalling. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Agonist `(→ Instance)` Nicotine | The plant alkaloid that opened the nicotinic receptor; a defence against insects and a drug in mammals. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Antagonist | Occupies the site without activating it; paralysis without excitation. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Receptor Antagonist `(→ Instance)` Alpha-Conotoxin | Subtype-selective blocker of nicotinic receptors; the scaffold that ziconotide's pharmacology descends from. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor | Disables the ribosome or an elongation factor; translation stops and the cell dies by attrition. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor `(→ Instance)` Ricin | Depurinates 28S rRNA; one A chain inactivates ribosomes catalytically. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protein-Synthesis Inhibitor `(→ Instance)` Diphtheria Toxin | ADP-ribosylates elongation factor 2; the gene is carried by a lysogenic phage. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin | Cleaves one host protein and stops the pathway that protein carries. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin `(→ Instance)` Botulinum Neurotoxin | Cleaves SNAP-25, VAMP or syntaxin, blocking vesicle fusion; the most potent toxin known. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Protease Toxin `(→ Instance)` Tetanus Toxin | The same family, carried retrogradely to inhibitory interneurons: spastic rather than flaccid paralysis. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Enzyme Inhibitor | Binds the catalytic site of a phosphatase or kinase, so the modification it should remove accumulates. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Enzyme Inhibitor `(→ Instance)` Microcystin-LR | Inhibits protein phosphatases 1 and 2A; hepatotoxic and a tumour promoter. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Genotoxic Toxin | Unreactive until host metabolism converts it into a DNA-reactive electrophile. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Genotoxic Toxin `(→ Instance)` Aflatoxin B1 | CYP epoxidation gives the guanine adduct behind the TP53 hotspot mutation. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Immune Activator | The response itself is the injury: innate receptor engagement or superantigen bridging. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Kind)` Mechanism Class `(→ Kind)` Immune Activator `(→ Instance)` Lipopolysaccharide | Lipid A engages TLR4/MD-2; the driver of septic shock and the target of pyrogen testing. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property | Grouping: the attributes by which toxins are compared. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Potency | The dose at which the effect appears, spanning ten orders of magnitude across the kind. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Target Selectivity | Which channel, receptor or enzyme subtype is engaged; the property that makes a toxin a tool. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Route Dependence | The same substance is lethal by one route and inert by another; inhalation and injection bypass the gut barrier. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Environmental Persistence | Heat stability and resistance to digestion decide whether cooking, storage or passage through the gut disarms it. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Attribute)` Property `(→ Instance)` Dose-Response Shape | Monotonic, thresholded, non-monotonic or cumulative: the form of the curve is a property of the substance in its context. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process | Grouping: the processes through which the harm is carried. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Toxication | Metabolic conversion of a pro-toxin into the reactive species — the step that leaves the parent compound innocent on a label. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Detoxification | Conjugation, oxidation or excretion that clears the agent, and the genetic variation that makes it fast or slow. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Target Binding | Occupation of the channel, receptor or enzyme site: the step whose affinity sets the potency. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Membrane Damage | Pore assembly and lipid disruption, with osmotic collapse and calcium entry downstream. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Cell Death | Apoptosis or necrosis following the primary lesion, at a delay set by the mechanism. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Kind)` Toxin `(→ Occurrence)` Natural Process `(→ Instance)` Immune Activation | Cytokine release, complement and inflammatory recruitment: the process by which the response becomes the disease. |
+(TBD)
 
 ## What is th estructure of the toxin space?
 

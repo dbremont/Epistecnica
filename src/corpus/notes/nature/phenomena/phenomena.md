@@ -4,6 +4,50 @@ qa:
  - Is a phenomenon a pattern in the world or a pattern in the observation — and does the shelf change if the answer is that the pattern is what makes the observation possible?
  - The same event can be read as a process, a property or a phenomenon; what does the phenomenon reading add that the other two cannot carry?
  - If cosmological redshift is not a Doppler effect, how many other "effects" named after a mechanism are really statements about a different one?
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Phenomenon` at **meso** level of organization (Ontic; Dynamical), per the Tabular view — a *higher-order property of a state-trajectory*: a pattern or regularity predicated over a sequence of states.
+
+  The boundary matters, because the same event can be read three ways and only one of them is this shelf:
+
+  - **Not a `Process`.** A process is a bounded causal sequence in one system — this pulse travelling, this vessel boiling. A phenomenon is the pattern that many such sequences share, and it is why the same name serves a sound, a light wave and a water ripple.
+  - **Not a `Property`.** Frequency, amplitude and wavelength are properties carried by a state. Interference is not carried by either wave alone: it exists only in their superposition, which is exactly what a phenomenon adds to a property.
+  - **Not a `Constraint`.** A constraint bounds what may happen; a phenomenon is what does happen, regularly, when nothing forbids it. Resonance is not a law that says responses must be large — it is the pattern that they are, at a frequency.
+
+  The guide's `Phenomenon` also admits `(→ Predication) State` and `(→ Predication) Trajectory`, which is the structural statement of the same point: the phenomenon is predicated *of* a trajectory, not located inside it.
+
+  ### What is this natural instance?
+
+  > Two sound waves meeting and cancelling at one point; a passing siren dropping in pitch; a wave bending around a doorway it cannot pass through; a glass breaking at one particular note; a prism spreading white light; the sky polarised at ninety degrees from the sun; water climbing a narrow tube; a pump impeller eaten away by bubbles; a quartz crystal humming at a voltage.
+
+  Each is a pattern that any sufficiently similar system will exhibit, and each is *named* rather than derived because the name is what lets the same reasoning travel between sound, light and matter.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the general phenomena that recur across domains — the wave-shape patterns, the surface and phase patterns, and the coupling patterns — one level per family, each leaf naming the note that decomposes it further. Particular phenomena bound to one system stay with that system.
+  >
+  > Identity: paths begin at `Ontic Element`, one labelled link per row; grouping types are `` `code` ``, instances Title Case; no type terminates a branch.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` | Meso. A regularity predicated over a state-trajectory. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon | Grouping: patterns produced by a wave meeting a boundary, a medium or another wave. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Interference | The pattern of superposition: two waves add to a larger or smaller amplitude, systematically. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Diffraction | The pattern of a wave spreading into the region its geometric path excludes. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Dispersion | The pattern of speed becoming a function of frequency, so a composite wave separates. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Polarisation | The pattern of the transverse orientation of a wave becoming observable and selectable. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Doppler Effect | The pattern of observed frequency shifting with relative motion between source and observer. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Resonance Phenomenon | Grouping: patterns of a system responding at its own frequency. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Resonance Phenomenon `(→ Instance)` Resonance | Energy stored and returned in step with a periodic drive: a small drive, a large response. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon | Grouping: patterns at an interface or a phase change. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon `(→ Instance)` Capillary Action | A liquid rising or falling in a narrow passage because surface tension and adhesion disagree. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon `(→ Instance)` Cavitation | Vapour bubbles forming in a liquid whose pressure has fallen below its vapour pressure, then collapsing. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Coupling Phenomenon | Grouping: patterns converting one form of energy into another. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Coupling Phenomenon `(→ Instance)` Piezoelectric Effect | Strain producing charge, and charge producing strain, in the same crystal. |
+
+  **Limitations.** *Scale* — a pattern at the scale of a wave is one thing; at the scale of the medium's particles it is a different node, and the same name then denotes two. *Nonlinearity* — most of these phenomena are described linearly and depart from the description at large amplitude (shock formation, harmonic generation). *Partial Observability* — a phenomenon is inferred from a series of measurements, and the pattern is only as good as the sampling. *Many-Body coupling* — in a real medium several of these occur at once and cannot be attributed separately without an experiment designed for it.
+END
 ---
 
 # Phenomena
@@ -14,48 +58,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Phenomenon` at **meso** level of organization (Ontic; Dynamical), per the Tabular view — a *higher-order property of a state-trajectory*: a pattern or regularity predicated over a sequence of states.
-
-The boundary matters, because the same event can be read three ways and only one of them is this shelf:
-
-- **Not a `Process`.** A process is a bounded causal sequence in one system — this pulse travelling, this vessel boiling. A phenomenon is the pattern that many such sequences share, and it is why the same name serves a sound, a light wave and a water ripple.
-- **Not a `Property`.** Frequency, amplitude and wavelength are properties carried by a state. Interference is not carried by either wave alone: it exists only in their superposition, which is exactly what a phenomenon adds to a property.
-- **Not a `Constraint`.** A constraint bounds what may happen; a phenomenon is what does happen, regularly, when nothing forbids it. Resonance is not a law that says responses must be large — it is the pattern that they are, at a frequency.
-
-The guide's `Phenomenon` also admits `(→ Predication) State` and `(→ Predication) Trajectory`, which is the structural statement of the same point: the phenomenon is predicated *of* a trajectory, not located inside it.
-
-### What is this natural instance?
-
-> Two sound waves meeting and cancelling at one point; a passing siren dropping in pitch; a wave bending around a doorway it cannot pass through; a glass breaking at one particular note; a prism spreading white light; the sky polarised at ninety degrees from the sun; water climbing a narrow tube; a pump impeller eaten away by bubbles; a quartz crystal humming at a voltage.
-
-Each is a pattern that any sufficiently similar system will exhibit, and each is *named* rather than derived because the name is what lets the same reasoning travel between sound, light and matter.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the general phenomena that recur across domains — the wave-shape patterns, the surface and phase patterns, and the coupling patterns — one level per family, each leaf naming the note that decomposes it further. Particular phenomena bound to one system stay with that system.
->
-> Identity: paths begin at `Ontic Element`, one labelled link per row; grouping types are `` `code` ``, instances Title Case; no type terminates a branch.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Phenomenon` | Meso. A regularity predicated over a state-trajectory. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon | Grouping: patterns produced by a wave meeting a boundary, a medium or another wave. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Interference | The pattern of superposition: two waves add to a larger or smaller amplitude, systematically. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Diffraction | The pattern of a wave spreading into the region its geometric path excludes. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Dispersion | The pattern of speed becoming a function of frequency, so a composite wave separates. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Polarisation | The pattern of the transverse orientation of a wave becoming observable and selectable. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Propagation Phenomenon `(→ Instance)` Doppler Effect | The pattern of observed frequency shifting with relative motion between source and observer. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Resonance Phenomenon | Grouping: patterns of a system responding at its own frequency. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Resonance Phenomenon `(→ Instance)` Resonance | Energy stored and returned in step with a periodic drive: a small drive, a large response. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon | Grouping: patterns at an interface or a phase change. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon `(→ Instance)` Capillary Action | A liquid rising or falling in a narrow passage because surface tension and adhesion disagree. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Surface and Phase Phenomenon `(→ Instance)` Cavitation | Vapour bubbles forming in a liquid whose pressure has fallen below its vapour pressure, then collapsing. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Coupling Phenomenon | Grouping: patterns converting one form of energy into another. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Kind)` Coupling Phenomenon `(→ Instance)` Piezoelectric Effect | Strain producing charge, and charge producing strain, in the same crystal. |
-
-**Limitations.** *Scale* — a pattern at the scale of a wave is one thing; at the scale of the medium's particles it is a different node, and the same name then denotes two. *Nonlinearity* — most of these phenomena are described linearly and depart from the description at large amplitude (shock formation, harmonic generation). *Partial Observability* — a phenomenon is inferred from a series of measurements, and the pattern is only as good as the sampling. *Many-Body coupling* — in a real medium several of these occur at once and cannot be attributed separately without an experiment designed for it.
+(TBD)
 
 ## How the shelf is cut
 

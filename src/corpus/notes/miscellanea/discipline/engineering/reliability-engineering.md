@@ -1,5 +1,87 @@
 ---
 tags: [note, reliability-engineering, systems-engineering, quality, maintenance, discipline, technica]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Reliability engineering belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work integrating tasks, techniques, standards, instruments and evaluations.**
+
+  It is a practice because it is a standing way of working — set the requirement, model the system, analyse the failure modes, test the design, monitor the field — not a single analysis or a single test. It is readable as a `Technical Element Set` because with the practice come the analysis methods, the test facilities, the standards and the failure-reporting system.
+
+  The root type is not ambiguous. **Quality engineering** owns conformance at the point of manufacture; **safety engineering** owns harm to people and the environment; **maintenance** owns the restoration of the item in service; **dependability** is the property the computational corpus attributes to a system, and reliability is one of its components. Reliability engineering owns the *lifetime distribution* and the programme that improves it.
+
+  ### What is this technical instance?
+
+  > The practice that turns a product's required life into design constraints and evidence: it allocates a reliability requirement, models the system as blocks or trees, analyses how each part can fail and what that failure does, derates and margin the stresses, adds redundancy where a single failure is intolerable, tests the design until it fails so that the mechanism is learned, and follows the field to catch what the analyses missed. Its outputs are a reliability programme plan, a failure-mode record, an demonstrated life or failure rate, and a corrective-action log; its warrant is the field record, not the prediction.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: this table decomposes one practice instance — reliability engineering as organized technical work — into its purposes, problems, tasks, technique chain, instruments, standards, agents, constraints and evaluations. The product it acts on is decomposed in its own note; the statistics it uses belong to the mathematical domain.
+  >
+  > Stopping rule: a row is terminal when it names a concrete technique, standard, instrument, role, criterion or measured quantity.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a standard *implements* the technique it carries; a test facility *realizes* the test; the practice *produces* the requirement, the analysis record and the demonstrated life.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Practice` → Reliability Engineering | The practice that prevents, finds, tolerates and estimates failure over a stated life. |
+  | `Technical Practice` → Reliability Engineering → `Technical Purpose` | Grouping: the purposes the practice is constituted to serve. |
+  | `Technical Practice` → Reliability Engineering → `Technical Purpose` → Prevent Failure | Remove or reduce the likelihood of a failure before it can occur — the first priority, because it is the cheapest. |
+  | `Technical Practice` → Reliability Engineering → `Technical Purpose` → Find and Correct Causes | Diagnose the failures that still occur and remove their root cause. |
+  | `Technical Practice` → Reliability Engineering → `Technical Purpose` → Tolerate Residual Failures | Keep service when a failure happens whose cause cannot be removed. |
+  | `Technical Practice` → Reliability Engineering → `Technical Purpose` → Estimate Reliability | Put a number and a confidence on the life of a new or existing design. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` | Grouping: the discrepancies between the required and the realized life. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` → Random Failure | A failure whose time is not predictable from age — the constant-rate regime. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` → Wear-Out | Degradation that accumulates until the item can no longer perform — the increasing-rate regime. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` → Common-Cause Failure | One event defeats several redundant channels at once, so redundancy does not buy what it promised. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` → Latent Failure | A failure present but undetected until a demand reveals it, so neither redundancy nor maintenance can act on it. |
+  | `Technical Practice` → Reliability Engineering → `Technical Problem` → Human Error | A failure introduced by design, manufacture, maintenance or operation rather than by the item's physics. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` | Grouping: the tasks the practice runs. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` → Specify the Reliability Requirement | Turn the availability need into design constraints a designer can design to and a test can verify. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` → Model the System | Represent the system as success paths or failure paths before any number is estimated. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` → Analyse Failure Modes | Enumerate how each part can fail, what it does, and how it is detected. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` → Test the Design | Run the design to failure under accelerated or representative stress to learn the mechanism and the life. |
+  | `Technical Practice` → Reliability Engineering → `Technical Task` → Monitor the Field | Collect field failures, classify their causes and feed the corrections back. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` | Grouping: the generalized methods the tasks draw on. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → FMEA and FMECA | Enumerate failure modes, their effects and their severity, and rank them for action. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Fault Tree Analysis | Decompose an undesired top event into the combinations of basic events that produce it. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Reliability Block Diagram | Represent the system as series and parallel success paths and compute its reliability from the parts'. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Life-Data and Weibull Analysis | Fit a life distribution to failure times to read the shape of the hazard — decreasing, constant or increasing. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Accelerated Life Testing | Raise stress to compress time, then extrapolate to service conditions through a life–stress model. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Derating | Operate a part below its rated stress so that the margin absorbs variation and degradation. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Redundancy | Add parallel channels, and decide the detection and switching that make them real. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → Reliability-Centred Maintenance | Choose the maintenance task by the failure consequence and the detectable condition, not by the calendar. |
+  | `Technical Practice` → Reliability Engineering → `General Technique` → FRACAS | Failure reporting, analysis and corrective action: the loop that turns field data into design change. |
+  | `Technical Practice` → Reliability Engineering → `Constitutive Technique` | Grouping: the techniques embodied in the design itself. |
+  | `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Fault-Tolerant Architecture | Redundancy, voting, isolation and fail-safe states built into the system's structure. |
+  | `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Physics-of-Failure Margin | Design against the actual mechanism — fatigue, corrosion, creep, electromigration — with measured margin. |
+  | `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Condition Monitoring | Sensors and inspection that make a latent failure detectable before it becomes functional. |
+  | `Technical Practice` → Reliability Engineering → `Production Instrument` | Grouping: the facilities the evidence is produced with. |
+  | `Technical Practice` → Reliability Engineering → `Production Instrument` → Environmental Chamber | Temperature, humidity and thermal-cycling stress at controlled and repeatable conditions. |
+  | `Technical Practice` → Reliability Engineering → `Production Instrument` → Vibration Table | Mechanical stress representative of transport and service vibration. |
+  | `Technical Practice` → Reliability Engineering → `Production Instrument` → HALT Rig | Highly accelerated life test: step stress until the design's operating and destruct limits are found. |
+  | `Technical Practice` → Reliability Engineering → `Production Instrument` → Burn-In Rack | Screens early-life failures out of a production lot before shipment. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` | Grouping: the norms the practice works to. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 60300 | Dependability management — the programme-level standard for reliability, maintainability and availability. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 60812 | Failure modes and effects analysis procedure. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 61025 | Fault tree analysis procedure. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 61078 | Reliability block diagram procedure. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → MIL-STD-785 | The reliability programme for systems and equipment: tasks, evidence and reporting. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → IEEE 1332 | Reliability programme for electronic systems. |
+  | `Technical Practice` → Reliability Engineering → `Technical Standard` → ARP4761 | Aerospace guidelines for safety assessment — the reliability evidence a safety case consumes. |
+  | `Technical Practice` → Reliability Engineering → `Technical Agent` | Grouping: who runs the practice. |
+  | `Technical Practice` → Reliability Engineering → `Technical Agent` → Reliability Engineer | The agent who allocates the requirement, runs the analyses, designs the test and signs the demonstrated life. |
+  | `Technical Practice` → Reliability Engineering → `Technical Constraint` | Grouping: the bounds the practice works inside. |
+  | `Technical Practice` → Reliability Engineering → `Technical Constraint` → Failure-Data Scarcity | Few failures, inconsistent classification and censored lives bound what any estimate can claim. |
+  | `Technical Practice` → Reliability Engineering → `Technical Constraint` → Prediction Uncertainty | The failure rate is the most uncertain parameter in the design, and a small design change can move it by decades. |
+  | `Technical Practice` → Reliability Engineering → `Technical Constraint` → Cost of Over-Specification | Every margin, redundancy and test is bought; a requirement above the need is a cost with no benefit. |
+  | `Technical Practice` → Reliability Engineering → `Technical Evaluation` | Grouping: how the practice is judged. |
+  | `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Verification` | Grouping: conformance to the stated reliability requirement. |
+  | `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Verification` → Life-Test Demonstration | A test of stated duration and confidence that shows the required life or failure rate is met. |
+  | `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Validation` | Grouping: fitness of the achieved reliability in service. |
+  | `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Validation` → Field Reliability | The observed failure record in the actual duty, environment and maintenance regime. |
+END
 ---
 
 # Reliability Engineering
@@ -10,86 +92,7 @@ tags: [note, reliability-engineering, systems-engineering, quality, maintenance,
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Reliability engineering belongs to the `Technical Practice` technical element type — a repeatable, organized pattern of technical work integrating tasks, techniques, standards, instruments and evaluations.**
-
-It is a practice because it is a standing way of working — set the requirement, model the system, analyse the failure modes, test the design, monitor the field — not a single analysis or a single test. It is readable as a `Technical Element Set` because with the practice come the analysis methods, the test facilities, the standards and the failure-reporting system.
-
-The root type is not ambiguous. **Quality engineering** owns conformance at the point of manufacture; **safety engineering** owns harm to people and the environment; **maintenance** owns the restoration of the item in service; **dependability** is the property the computational corpus attributes to a system, and reliability is one of its components. Reliability engineering owns the *lifetime distribution* and the programme that improves it.
-
-### What is this technical instance?
-
-> The practice that turns a product's required life into design constraints and evidence: it allocates a reliability requirement, models the system as blocks or trees, analyses how each part can fail and what that failure does, derates and margin the stresses, adds redundancy where a single failure is intolerable, tests the design until it fails so that the mechanism is learned, and follows the field to catch what the analyses missed. Its outputs are a reliability programme plan, a failure-mode record, an demonstrated life or failure rate, and a corrective-action log; its warrant is the field record, not the prediction.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: this table decomposes one practice instance — reliability engineering as organized technical work — into its purposes, problems, tasks, technique chain, instruments, standards, agents, constraints and evaluations. The product it acts on is decomposed in its own note; the statistics it uses belong to the mathematical domain.
->
-> Stopping rule: a row is terminal when it names a concrete technique, standard, instrument, role, criterion or measured quantity.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a standard *implements* the technique it carries; a test facility *realizes* the test; the practice *produces* the requirement, the analysis record and the demonstrated life.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Practice` → Reliability Engineering | The practice that prevents, finds, tolerates and estimates failure over a stated life. |
-| `Technical Practice` → Reliability Engineering → `Technical Purpose` | Grouping: the purposes the practice is constituted to serve. |
-| `Technical Practice` → Reliability Engineering → `Technical Purpose` → Prevent Failure | Remove or reduce the likelihood of a failure before it can occur — the first priority, because it is the cheapest. |
-| `Technical Practice` → Reliability Engineering → `Technical Purpose` → Find and Correct Causes | Diagnose the failures that still occur and remove their root cause. |
-| `Technical Practice` → Reliability Engineering → `Technical Purpose` → Tolerate Residual Failures | Keep service when a failure happens whose cause cannot be removed. |
-| `Technical Practice` → Reliability Engineering → `Technical Purpose` → Estimate Reliability | Put a number and a confidence on the life of a new or existing design. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` | Grouping: the discrepancies between the required and the realized life. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` → Random Failure | A failure whose time is not predictable from age — the constant-rate regime. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` → Wear-Out | Degradation that accumulates until the item can no longer perform — the increasing-rate regime. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` → Common-Cause Failure | One event defeats several redundant channels at once, so redundancy does not buy what it promised. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` → Latent Failure | A failure present but undetected until a demand reveals it, so neither redundancy nor maintenance can act on it. |
-| `Technical Practice` → Reliability Engineering → `Technical Problem` → Human Error | A failure introduced by design, manufacture, maintenance or operation rather than by the item's physics. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` | Grouping: the tasks the practice runs. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` → Specify the Reliability Requirement | Turn the availability need into design constraints a designer can design to and a test can verify. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` → Model the System | Represent the system as success paths or failure paths before any number is estimated. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` → Analyse Failure Modes | Enumerate how each part can fail, what it does, and how it is detected. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` → Test the Design | Run the design to failure under accelerated or representative stress to learn the mechanism and the life. |
-| `Technical Practice` → Reliability Engineering → `Technical Task` → Monitor the Field | Collect field failures, classify their causes and feed the corrections back. |
-| `Technical Practice` → Reliability Engineering → `General Technique` | Grouping: the generalized methods the tasks draw on. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → FMEA and FMECA | Enumerate failure modes, their effects and their severity, and rank them for action. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Fault Tree Analysis | Decompose an undesired top event into the combinations of basic events that produce it. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Reliability Block Diagram | Represent the system as series and parallel success paths and compute its reliability from the parts'. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Life-Data and Weibull Analysis | Fit a life distribution to failure times to read the shape of the hazard — decreasing, constant or increasing. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Accelerated Life Testing | Raise stress to compress time, then extrapolate to service conditions through a life–stress model. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Derating | Operate a part below its rated stress so that the margin absorbs variation and degradation. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Redundancy | Add parallel channels, and decide the detection and switching that make them real. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → Reliability-Centred Maintenance | Choose the maintenance task by the failure consequence and the detectable condition, not by the calendar. |
-| `Technical Practice` → Reliability Engineering → `General Technique` → FRACAS | Failure reporting, analysis and corrective action: the loop that turns field data into design change. |
-| `Technical Practice` → Reliability Engineering → `Constitutive Technique` | Grouping: the techniques embodied in the design itself. |
-| `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Fault-Tolerant Architecture | Redundancy, voting, isolation and fail-safe states built into the system's structure. |
-| `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Physics-of-Failure Margin | Design against the actual mechanism — fatigue, corrosion, creep, electromigration — with measured margin. |
-| `Technical Practice` → Reliability Engineering → `Constitutive Technique` → Condition Monitoring | Sensors and inspection that make a latent failure detectable before it becomes functional. |
-| `Technical Practice` → Reliability Engineering → `Production Instrument` | Grouping: the facilities the evidence is produced with. |
-| `Technical Practice` → Reliability Engineering → `Production Instrument` → Environmental Chamber | Temperature, humidity and thermal-cycling stress at controlled and repeatable conditions. |
-| `Technical Practice` → Reliability Engineering → `Production Instrument` → Vibration Table | Mechanical stress representative of transport and service vibration. |
-| `Technical Practice` → Reliability Engineering → `Production Instrument` → HALT Rig | Highly accelerated life test: step stress until the design's operating and destruct limits are found. |
-| `Technical Practice` → Reliability Engineering → `Production Instrument` → Burn-In Rack | Screens early-life failures out of a production lot before shipment. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` | Grouping: the norms the practice works to. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 60300 | Dependability management — the programme-level standard for reliability, maintainability and availability. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 60812 | Failure modes and effects analysis procedure. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 61025 | Fault tree analysis procedure. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → IEC 61078 | Reliability block diagram procedure. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → MIL-STD-785 | The reliability programme for systems and equipment: tasks, evidence and reporting. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → IEEE 1332 | Reliability programme for electronic systems. |
-| `Technical Practice` → Reliability Engineering → `Technical Standard` → ARP4761 | Aerospace guidelines for safety assessment — the reliability evidence a safety case consumes. |
-| `Technical Practice` → Reliability Engineering → `Technical Agent` | Grouping: who runs the practice. |
-| `Technical Practice` → Reliability Engineering → `Technical Agent` → Reliability Engineer | The agent who allocates the requirement, runs the analyses, designs the test and signs the demonstrated life. |
-| `Technical Practice` → Reliability Engineering → `Technical Constraint` | Grouping: the bounds the practice works inside. |
-| `Technical Practice` → Reliability Engineering → `Technical Constraint` → Failure-Data Scarcity | Few failures, inconsistent classification and censored lives bound what any estimate can claim. |
-| `Technical Practice` → Reliability Engineering → `Technical Constraint` → Prediction Uncertainty | The failure rate is the most uncertain parameter in the design, and a small design change can move it by decades. |
-| `Technical Practice` → Reliability Engineering → `Technical Constraint` → Cost of Over-Specification | Every margin, redundancy and test is bought; a requirement above the need is a cost with no benefit. |
-| `Technical Practice` → Reliability Engineering → `Technical Evaluation` | Grouping: how the practice is judged. |
-| `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Verification` | Grouping: conformance to the stated reliability requirement. |
-| `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Verification` → Life-Test Demonstration | A test of stated duration and confidence that shows the required life or failure rate is met. |
-| `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Validation` | Grouping: fitness of the achieved reliability in service. |
-| `Technical Practice` → Reliability Engineering → `Technical Evaluation` → `Validation` → Field Reliability | The observed failure record in the actual duty, environment and maintenance regime. |
+(TBD)
 
 ## Reliability Measures
 

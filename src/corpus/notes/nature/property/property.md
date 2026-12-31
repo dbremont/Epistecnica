@@ -1,5 +1,45 @@
 ---
 tags: [note, nature, property, ontology, unfinished]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Property` (Ontic; Qualitative), per the Tabular view — read as *parsed reality*, never as inquiry. It is one of the qualitative kinds of `Ontic Element`, alongside `Aspect` (a dimension under which an element is considered) and `State` (the configuration an element is in at a moment). A property is carried: it appears in a tree as the child of `<<Ontic Element>> (→ Attribute) Property`, and its bearer is the note that carries it.
+
+  Two specializations matter here. `Property (→ Kind) Interaction-Derived Quantity` covers quantities defined only over two or more elements or variables — momentum, force, energy — and `Property (→ Kind) Adaptation` covers the heritable fit of a lineage. It is **not** a `Constraint` (a bound imposed on behaviour) and **not** an `Aspect` (a way of considering an element, not a feature it has).
+
+  ### What is this natural instance?
+
+  > The features a body carries, taken at the level at which they are quantified: resistance to a change of motion, inertia's measure, the capacity to do work, the push a field exerts. The family's question is **what makes a property the same property across bearers** — whether a quantity is defined by the bearer alone (an intrinsic property) or only by a joint state of several elements (an interaction-derived quantity) — and where the line between a property and a constraint falls when the property is read as a law.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the property family only, one level per type, each leaf naming the note that decomposes it further. Types introduced by specialization carry the links licensed on `Property`; no branch is closed here.
+  >
+  > Identity: instance tree paths begin at `Ontic Element` and step down through one labelled link per row. Grouping types are `` `code` ``, instances are Title Case, and no type terminates a branch.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Property` | A determinable feature instantiated by an element or state, intrinsically or relationally. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property | Grouping: a property a body carries by itself, quantified without reference to any other element. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Inertia | The resistance a body offers to a change of its state of motion. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Mass | The measure of a body's inertia, and the source of the gravitational field it carries. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Electric Charge | The quantity a body carries that couples it to the electromagnetic field. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Spin | The intrinsic angular momentum a particle carries, with no classical rotation behind it. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Temperature | The statistical measure of the motion a body's constituents carry. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity | Grouping: a quantity defined only over two or more elements or variables — a joint state, not a bearer's own feature. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Weight | The gravitational force a field exerts on a mass — defined only where field and bearer are both given. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Force | The influence one body or field exerts on another's state of motion. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Momentum | Mass in motion, quantified relative to a frame; conserved in the absence of external force. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Angular Momentum | The rotational analogue of momentum, defined over a body's configuration and its motion. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Energy | The bookkeeping quantity a system carries, conserved across its transformations. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Work | The energy transferred when a force acts through a displacement. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Power | The rate at which work is done or energy is transferred. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Acceleration | The rate of change of velocity, defined only relative to a frame. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Pressure | The force a medium exerts per unit area — a property of a continuum, not of its molecules. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Volume | The extent a body occupies, read at the resolution the description is written at. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Heat | The energy transferred between bodies by virtue of their temperature difference. |
+  | `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Entropy | The state function counting the configurations a system's macrostate admits. |
+END
 ---
 
 # Property
@@ -10,44 +50,7 @@ This note is the directory index of the property family under `nature/property/`
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Property` (Ontic; Qualitative), per the Tabular view — read as *parsed reality*, never as inquiry. It is one of the qualitative kinds of `Ontic Element`, alongside `Aspect` (a dimension under which an element is considered) and `State` (the configuration an element is in at a moment). A property is carried: it appears in a tree as the child of `<<Ontic Element>> (→ Attribute) Property`, and its bearer is the note that carries it.
-
-Two specializations matter here. `Property (→ Kind) Interaction-Derived Quantity` covers quantities defined only over two or more elements or variables — momentum, force, energy — and `Property (→ Kind) Adaptation` covers the heritable fit of a lineage. It is **not** a `Constraint` (a bound imposed on behaviour) and **not** an `Aspect` (a way of considering an element, not a feature it has).
-
-### What is this natural instance?
-
-> The features a body carries, taken at the level at which they are quantified: resistance to a change of motion, inertia's measure, the capacity to do work, the push a field exerts. The family's question is **what makes a property the same property across bearers** — whether a quantity is defined by the bearer alone (an intrinsic property) or only by a joint state of several elements (an interaction-derived quantity) — and where the line between a property and a constraint falls when the property is read as a law.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the property family only, one level per type, each leaf naming the note that decomposes it further. Types introduced by specialization carry the links licensed on `Property`; no branch is closed here.
->
-> Identity: instance tree paths begin at `Ontic Element` and step down through one labelled link per row. Grouping types are `` `code` ``, instances are Title Case, and no type terminates a branch.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Property` | A determinable feature instantiated by an element or state, intrinsically or relationally. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property | Grouping: a property a body carries by itself, quantified without reference to any other element. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Inertia | The resistance a body offers to a change of its state of motion. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Mass | The measure of a body's inertia, and the source of the gravitational field it carries. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Electric Charge | The quantity a body carries that couples it to the electromagnetic field. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Spin | The intrinsic angular momentum a particle carries, with no classical rotation behind it. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Intrinsic Property `(→ Instance)` Temperature | The statistical measure of the motion a body's constituents carry. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity | Grouping: a quantity defined only over two or more elements or variables — a joint state, not a bearer's own feature. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Weight | The gravitational force a field exerts on a mass — defined only where field and bearer are both given. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Force | The influence one body or field exerts on another's state of motion. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Momentum | Mass in motion, quantified relative to a frame; conserved in the absence of external force. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Angular Momentum | The rotational analogue of momentum, defined over a body's configuration and its motion. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Energy | The bookkeeping quantity a system carries, conserved across its transformations. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Work | The energy transferred when a force acts through a displacement. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Power | The rate at which work is done or energy is transferred. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Acceleration | The rate of change of velocity, defined only relative to a frame. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Pressure | The force a medium exerts per unit area — a property of a continuum, not of its molecules. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Volume | The extent a body occupies, read at the resolution the description is written at. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Heat | The energy transferred between bodies by virtue of their temperature difference. |
-| `Ontic Element` `(→ Kind)` `Property` `(→ Kind)` Interaction-Derived Quantity `(→ Instance)` Entropy | The state function counting the configurations a system's macrostate admits. |
+(TBD)
 
 ## Taxonomy of properties
 

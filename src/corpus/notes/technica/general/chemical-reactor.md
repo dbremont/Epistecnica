@@ -1,5 +1,65 @@
 ---
 tags: [note, production, chemical-engineering, process-engineering]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Chemical Reactor belongs to the `Production Technical Object` technical element type, with kind `Material Good Producer` — the physical object in which matter is transformed into the delivered good.**
+
+  It is a producer because the transformation happens inside it: feedstock crosses the boundary, leaves as product, and the reaction is the plant's operation. The shell, the jacket and the agitator are its `Constitutive Technical Object`s, and its instruments and relief equipment are `Production Support`s.
+
+  It is readable as `Production Equipment` when the reaction is incidental — a holding tank where a slow hydrolysis proceeds while the tank mainly stores — because then the vessel holds another producer's material and transforms nothing the plant sells. That reading is prose, not a second root: this note decomposes the reactor as the site of the transformation.
+
+  ### What is this technical instance?
+
+  > A stirred tank or a tube, with the surfaces and internals that fix its mixing and its heat duty: a pressure shell, a jacket, half-coil or internal exchanger, an impeller or a packed bed, feed and product nozzles, a relief device and the probes that hold the operating point. It runs a batch, semibatch or continuous regime, catalytic or homogeneous, and delivers an intermediate or a finished chemical — ammonia, sulfuric acid, a polymer, an active pharmaceutical ingredient.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one reactor instance, decomposed at shallow depth — the vessel and its parts, the supports it relies on, and the parameters that fix its operating point. The train or plant it sits in is a `Production Technical System` decomposed in its own note.
+  >
+  > Stopping rule: a row is terminal when it names a concrete part, instrument, support or measured variable.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a jacket or a coil *removes* heat; an impeller *mixes*; a relief device *protects*; the reactor *produces* the converted material.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Production Technical Object` → Chemical Reactor | The enclosed reaction volume and everything that fixes its operating point. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` | Grouping: the parts that constitute the reactor. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Vessel Shell | The pressure boundary that contains the reacting mixture at its temperature and pressure. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Heat-Transfer Surface | Jacket, half-coil, internal coil or tube bundle: the area that adds or removes the heat of reaction. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Agitator Assembly | Shaft, impeller and baffles that fix the mixing time and the homogeneity of the contents. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Reactor Internals | Packing, trays, catalyst bed, membrane or static mixer: what the flow crosses inside the vessel. |
+  | `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Nozzle and Manway Set | The openings for feed, product, sampling, cleaning and inspection. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` | Grouping: the supports the reactor relies on to run. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` | Grouping: the measurement layer that holds the operating point. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Temperature Probe | Thermocouple or resistance probe reading the reaction temperature. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Pressure Transmitter | Signal that keeps the shell inside its design pressure. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Level and Flow Meter | Feed, product and inventory measurement for the mass balance. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` | Grouping: the containment and transfer layer around the vessel. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` → Pressure-Relief Assembly | Relief valve, rupture disc and vent: the last barrier against overpressure. |
+  | `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` → Feed and Product Piping | Lines and valves that carry material in and out at the specified rates. |
+  | `Production Technical Object` → Chemical Reactor → `Technical Parameter` | Grouping: the variables that fix the operating point. |
+  | `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Residence Time | Space time — volume divided by volumetric flow — the contact time the conversion is bought with. |
+  | `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Operating Temperature and Pressure | The window the shell, the reaction and the selectivity allow. |
+  | `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Conversion and Selectivity | Fraction of limiting reactant converted, and fraction of that conversion that reaches the desired product. |
+
+  ### What is a critical conceptual evaluation of this technical element instance?
+
+  The concept under evaluation is **Chemical Reactor**, defined above as *the enclosed volume in which a chemical reaction is carried out, together with the surfaces, internals and instruments that fix its operating point*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
+
+  **Verdicts.** Conceptual Identification — **pass**: the reactor is separated from the train it belongs to (a `Production Technical System`), from the separation equipment that follows it, and from the storage vessel that merely holds its product. Definitional Clarity — **pass**: the defining terms — enclosed volume, reaction, residence time, conversion — are operational and measurable. Conceptual Determinacy — **pass with qualification**: the boundary against a plain tank is whether a reaction the plant relies on occurs inside, and that rule admits borderline holding vessels where a slow reaction proceeds; the note states the rule and records the reading rather than hiding it. Internal Consistency — **pass**: the vessel, the supports and the parameters are distinct branches, and no row mixes the reactor with the plant. Representational Adequacy — **qualified**: complete for the vessel and its operating window; the reaction kinetics, the control system and the plant-level integration are linked rather than grown. Purpose Adequacy — **pass**: shaped for design review — every leaf is a part, a support, a parameter or a selection criterion.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | pass | Distinguished from the reactor train, the downstream separation and the storage tank; typed as a production technical object, readable as equipment. |
+  | Definitional Clarity | pass | The definition names the operation (enclosed reaction volume) and the design variables (mixing, residence time, heat duty) in measurable terms. |
+  | Conceptual Determinacy | pass (qualified) | The rule against a plain tank is the reliance on an in-vessel reaction; slow holding reactions make the boundary a judgement, stated rather than assumed. |
+  | Internal Consistency | pass | Vessel, supports and parameters are separate branches; the producer and equipment readings do not coexist as roots. |
+  | Representational Adequacy | qualified | Complete for the object and its operating point; kinetics, control and plant integration are links, not branches. |
+  | Purpose Adequacy | pass | Every leaf serves specification, operation or selection; the type table and the rules are the design-review surface. |
+END
 ---
 
 # Chemical Reactor
@@ -10,64 +70,7 @@ tags: [note, production, chemical-engineering, process-engineering]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Chemical Reactor belongs to the `Production Technical Object` technical element type, with kind `Material Good Producer` — the physical object in which matter is transformed into the delivered good.**
-
-It is a producer because the transformation happens inside it: feedstock crosses the boundary, leaves as product, and the reaction is the plant's operation. The shell, the jacket and the agitator are its `Constitutive Technical Object`s, and its instruments and relief equipment are `Production Support`s.
-
-It is readable as `Production Equipment` when the reaction is incidental — a holding tank where a slow hydrolysis proceeds while the tank mainly stores — because then the vessel holds another producer's material and transforms nothing the plant sells. That reading is prose, not a second root: this note decomposes the reactor as the site of the transformation.
-
-### What is this technical instance?
-
-> A stirred tank or a tube, with the surfaces and internals that fix its mixing and its heat duty: a pressure shell, a jacket, half-coil or internal exchanger, an impeller or a packed bed, feed and product nozzles, a relief device and the probes that hold the operating point. It runs a batch, semibatch or continuous regime, catalytic or homogeneous, and delivers an intermediate or a finished chemical — ammonia, sulfuric acid, a polymer, an active pharmaceutical ingredient.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one reactor instance, decomposed at shallow depth — the vessel and its parts, the supports it relies on, and the parameters that fix its operating point. The train or plant it sits in is a `Production Technical System` decomposed in its own note.
->
-> Stopping rule: a row is terminal when it names a concrete part, instrument, support or measured variable.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a jacket or a coil *removes* heat; an impeller *mixes*; a relief device *protects*; the reactor *produces* the converted material.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Production Technical Object` → Chemical Reactor | The enclosed reaction volume and everything that fixes its operating point. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` | Grouping: the parts that constitute the reactor. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Vessel Shell | The pressure boundary that contains the reacting mixture at its temperature and pressure. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Heat-Transfer Surface | Jacket, half-coil, internal coil or tube bundle: the area that adds or removes the heat of reaction. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Agitator Assembly | Shaft, impeller and baffles that fix the mixing time and the homogeneity of the contents. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Reactor Internals | Packing, trays, catalyst bed, membrane or static mixer: what the flow crosses inside the vessel. |
-| `Production Technical Object` → Chemical Reactor → `Constitutive Technical Object` → Nozzle and Manway Set | The openings for feed, product, sampling, cleaning and inspection. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` | Grouping: the supports the reactor relies on to run. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` | Grouping: the measurement layer that holds the operating point. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Temperature Probe | Thermocouple or resistance probe reading the reaction temperature. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Pressure Transmitter | Signal that keeps the shell inside its design pressure. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Instrument` → Level and Flow Meter | Feed, product and inventory measurement for the mass balance. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` | Grouping: the containment and transfer layer around the vessel. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` → Pressure-Relief Assembly | Relief valve, rupture disc and vent: the last barrier against overpressure. |
-| `Production Technical Object` → Chemical Reactor → `Production Support` → `Production Equipment` → Feed and Product Piping | Lines and valves that carry material in and out at the specified rates. |
-| `Production Technical Object` → Chemical Reactor → `Technical Parameter` | Grouping: the variables that fix the operating point. |
-| `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Residence Time | Space time — volume divided by volumetric flow — the contact time the conversion is bought with. |
-| `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Operating Temperature and Pressure | The window the shell, the reaction and the selectivity allow. |
-| `Production Technical Object` → Chemical Reactor → `Technical Parameter` → Conversion and Selectivity | Fraction of limiting reactant converted, and fraction of that conversion that reaches the desired product. |
-
-### What is a critical conceptual evaluation of this technical element instance?
-
-The concept under evaluation is **Chemical Reactor**, defined above as *the enclosed volume in which a chemical reaction is carried out, together with the surfaces, internals and instruments that fix its operating point*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
-
-**Verdicts.** Conceptual Identification — **pass**: the reactor is separated from the train it belongs to (a `Production Technical System`), from the separation equipment that follows it, and from the storage vessel that merely holds its product. Definitional Clarity — **pass**: the defining terms — enclosed volume, reaction, residence time, conversion — are operational and measurable. Conceptual Determinacy — **pass with qualification**: the boundary against a plain tank is whether a reaction the plant relies on occurs inside, and that rule admits borderline holding vessels where a slow reaction proceeds; the note states the rule and records the reading rather than hiding it. Internal Consistency — **pass**: the vessel, the supports and the parameters are distinct branches, and no row mixes the reactor with the plant. Representational Adequacy — **qualified**: complete for the vessel and its operating window; the reaction kinetics, the control system and the plant-level integration are linked rather than grown. Purpose Adequacy — **pass**: shaped for design review — every leaf is a part, a support, a parameter or a selection criterion.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | pass | Distinguished from the reactor train, the downstream separation and the storage tank; typed as a production technical object, readable as equipment. |
-| Definitional Clarity | pass | The definition names the operation (enclosed reaction volume) and the design variables (mixing, residence time, heat duty) in measurable terms. |
-| Conceptual Determinacy | pass (qualified) | The rule against a plain tank is the reliance on an in-vessel reaction; slow holding reactions make the boundary a judgement, stated rather than assumed. |
-| Internal Consistency | pass | Vessel, supports and parameters are separate branches; the producer and equipment readings do not coexist as roots. |
-| Representational Adequacy | qualified | Complete for the object and its operating point; kinetics, control and plant integration are links, not branches. |
-| Purpose Adequacy | pass | Every leaf serves specification, operation or selection; the type table and the rules are the design-review surface. |
+(TBD)
 
 ## Reactor Types
 

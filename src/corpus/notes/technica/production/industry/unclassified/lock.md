@@ -4,6 +4,29 @@ qa:
  - Is a lock a good or a service? The buyer purchases the object, but what is consumed is the security it provides.
  - The security quality of a lock is hard for a buyer to observe. Do standards and brands solve the information problem, or merely displace it?
  - When a lock becomes electronic and networked, does the good become a system — and who is then responsible for the security?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Lock belongs to the `Product` social element type** — the exchangeable outcome of production offered into a market; a good. Readable secondarily as a `Constitutive Technical Object` — the component of a door, container or access system. Its layer is **Multi**: ontic in the metal and the mechanism, synontic in the graded security, the brand and the standard. Its facet is **economic first, technical second**.
+
+  It is not a service: the article is sold, owned and installed. It is not a system: the access-control system is the assembly of lock, key, door, frame, controller and policy around it. The good is the lock itself.
+
+  ### What is this social instance?
+
+  > A lock fixes *what is exchanged*: the article, its class, the security rating it is sold against, and the complementary key. The buyer purchases the object and the promise of exclusion; the installer integrates it into a door; the locksmith sustains it and duplicates its keys.
+
+  ### What is the good classification?
+
+  | Dimension | Classification |
+  |---|---|
+  | **Excludability and rivalry** | Private: excludable and rival |
+  | **Durability** | Durable: long-lived, repeated use |
+  | **Tangibility** | Tangible |
+  | **Production process** | Secondary/manufactured; capital good for builders, consumer good for households |
+  | **Use** | Final for households; intermediate for builders, OEMs, furniture and vehicles |
+  | **Complementarity** | Keys, doors, frames, access-control systems, installation and key duplication |
+  | **Customs heading** | HS 8301 — padlocks and locks of base metal; keys; parts |
+END
 ---
 
 # Lock
@@ -14,27 +37,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Lock belongs to the `Product` social element type** — the exchangeable outcome of production offered into a market; a good. Readable secondarily as a `Constitutive Technical Object` — the component of a door, container or access system. Its layer is **Multi**: ontic in the metal and the mechanism, synontic in the graded security, the brand and the standard. Its facet is **economic first, technical second**.
-
-It is not a service: the article is sold, owned and installed. It is not a system: the access-control system is the assembly of lock, key, door, frame, controller and policy around it. The good is the lock itself.
-
-### What is this social instance?
-
-> A lock fixes *what is exchanged*: the article, its class, the security rating it is sold against, and the complementary key. The buyer purchases the object and the promise of exclusion; the installer integrates it into a door; the locksmith sustains it and duplicates its keys.
-
-### What is the good classification?
-
-| Dimension | Classification |
-|---|---|
-| **Excludability and rivalry** | Private: excludable and rival |
-| **Durability** | Durable: long-lived, repeated use |
-| **Tangibility** | Tangible |
-| **Production process** | Secondary/manufactured; capital good for builders, consumer good for households |
-| **Use** | Final for households; intermediate for builders, OEMs, furniture and vehicles |
-| **Complementarity** | Keys, doors, frames, access-control systems, installation and key duplication |
-| **Customs heading** | HS 8301 — padlocks and locks of base metal; keys; parts |
+(TBD)
 
 ## Classes and parts
 

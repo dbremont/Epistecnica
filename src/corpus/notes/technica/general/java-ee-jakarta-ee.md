@@ -1,5 +1,106 @@
 ---
 tags: [note]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Jakarta EE belongs to the `Technical Standard` technical element type — a set of specs.**
+
+  More specifically:
+
+  ```text
+  Technical Standard
+  └── Jakarta EE (umbrella standard — set of member specs)
+  ```
+
+  Jakarta EE is a standard because it is a normative specification governing form, function, interoperability, and behavior of enterprise Java artifacts. It is itself a set: member specs (Servlet, JPA, CDI, …) are nested standards grouped in families (Web Tier, Persistence, …). An implementation (e.g. Weld, Hibernate) *implements* a spec; a compatible server (e.g. WildFly, Payara, Tomcat with extensions) *realizes* the set. As a coherent body of standards + objects + techniques + institutions it can also be read as a `Technical Element Set`; the Standard typing is kept primary here.
+
+  ### What is this technical instance?
+
+  > Jakarta EE is a specification-driven, enterprise-grade Java platform instance defining a set of standardized APIs, runtime environments, and container-managed services for building distributed, scalable, and transactional applications — implemented by providers (Hibernate, Weld, RESTEasy, Mojarra, …) and realized by compatible application/web servers (WildFly, Payara, GlassFish, Open Liberty, Tomcat with EE extensions).
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: this table decomposes the Jakarta EE standard set — member specs under Specification (spec documents, API surfaces, standard-enabled practices), plus conformance control, governance, and realizing servers; vendor implementations are documented in the Implementation matrix below, not here. Deployment-specific values appear only in rows marked exemplar.
+  >
+  > Stopping rule: a row is terminal when it names a concrete spec document version, a `jakarta.*` API package, a TCK result, a config file, or a named server distribution.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a compatible server *realizes* the standard set.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Standard` → Jakarta EE | Umbrella standard: set of enterprise Java specs + their API surfaces and realizing servers (vendor implementations live in the Implementation matrix below, not in this decomposition). |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification | The member-specification set: all Jakarta EE member specs grouped by family. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier | Nested standard group for HTTP/web presentation. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet | Core HTTP request/response programming model and lifecycle. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet → `Technical Interface` → jakarta.servlet API | Defined boundary through which web components exchange requests/responses. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Faces (JSF) | Component-based UI framework for server-rendered interfaces (skeleton row; see Faces section below). |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services | Nested standard group for REST/SOAP/JSON interop. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) | Standard API for RESTful HTTP services. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) → `Technical Interface` → jakarta.ws.rs API | Interface boundary for resources, providers, filters. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence | Nested standard group for data access. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) | Standard ORM API for entity-based relational mapping. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) → `Technical Interface` → jakarta.persistence API | Interface boundary (entities, `EntityManager`, JPQL). |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration | Nested standard group for messaging/batch/mail/concurrency. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) | Messaging standard for async, reliable, decoupled communication. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) → `Technical Interface` → jakarta.jms API | Interface boundary for queues, topics, listeners. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic | Nested standard group for transactional components and injection. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) | Component model for transactional, secure, distributed logic. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) → `Technical Interface` → jakarta.ejb API | Interface boundary (session/message-driven beans, timers). |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI | Context-aware dependency injection with scopes, lifecycle, events. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI → `Technical Interface` → jakarta.enterprise + jakarta.inject API | Interface boundary for beans, scopes, events, interceptors. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Practice` | Grouping: Technical Practice elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Practice` → Dependency injection practice | Repeatable pattern: constructor/field injection, scopes, producers applied by agents across projects. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security | Nested standard group for authN/authZ and identity integration. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Standard` → Jakarta Security | Standardized authentication, authorization, identity-store integration. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Practice` | Grouping: Technical Practice elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Practice` → Declarative security practice | Repeatable pattern: annotations + roles + identity stores enforced by the container. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management | Nested standard group for distributed transaction coordination. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) | Standard for demarcating and coordinating distributed transactions. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) → `Technical Interface` → jakarta.transaction API | Interface boundary (`UserTransaction`, XA enlistment). |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Mechanism` → Transaction coordination mechanism | Arrangement through which atomic commit/rollback across resources is produced. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Configuration & Naming | Nested standard group for metadata, injection contracts, lookup. |
+  | `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Validation & MVC | Nested standard group: Bean Validation (constraints) + MVC (optional action-based framework). |
+  | `Technical Standard` → Jakarta EE → `Technical Architecture` | Grouping: Technical Architecture elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Architecture` → Coherence (portable application architecture) | Organizing structure: portable enterprise applications via standard APIs + container-managed services (DI, transactions, security, concurrency). |
+  | `Technical Standard` → Jakarta EE → `Technical Capability` | Grouping: Technical Capability elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Capability` → Realized capability | Capability realized: distributed, scalable, transactional component-based applications on compatible servers. |
+  | `Technical Standard` → Jakarta EE → `Technical Institution` | Grouping: Technical Institution elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Institution` → Governance (Eclipse Foundation stewardship) | Eclipse Foundation stewardship of the spec set; JCP heritage; compatibility/TCK process. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` | Grouping: Technical Evaluation elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation | Grouping: conformance evaluations of the standard set. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` | Grouping: Verification elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) | Conformance evaluation deciding whether an implementation/server may claim compatibility. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) → `Constitutive Technical Object` → Technology Compatibility Kit (TCK) | The executable test suite, harness, and documentation artifacts against which implementations and servers are certified; passing it licenses a compatibility claim. |
+  | `Technical Standard` → Jakarta EE → `Technical Evolution` | Grouping: Technical Evolution elements. |
+  | `Technical Standard` → Jakarta EE → `Technical Evolution` → Evolution javax-to-jakarta | Historical rename `(root) > Technical Element Set > Technical Evolution` → `jakarta.*` (EE 8 → 9) after the 2017 Eclipse transfer; platform versions 8/9/10/11. |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` | Grouping: Production Technical System elements. |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers | Compatible servers realizing the standard set (links only; decomposed in their own notes). |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` | Grouping: Production Technical System elements. |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` → WildFly | Full-profile production system realizing EJB/JMS/JCA and the core set. |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` → Payara/GlassFish/Open Liberty | Compatible production systems realizing the set (profiles vary). |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical Object` | Grouping: Production Technical Object elements. |
+  | `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical Object` → Tomcat (+ EE extensions) | Servlet-container production object realizing the web subset; full EE only with added impls (Mojarra, Weld, Hibernate Validator). |
+END
 ---
 
 # Java EE (Jakarta EE)
@@ -8,105 +109,7 @@ tags: [note]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Jakarta EE belongs to the `Technical Standard` technical element type — a set of specs.**
-
-More specifically:
-
-```text
-Technical Standard
-└── Jakarta EE (umbrella standard — set of member specs)
-```
-
-Jakarta EE is a standard because it is a normative specification governing form, function, interoperability, and behavior of enterprise Java artifacts. It is itself a set: member specs (Servlet, JPA, CDI, …) are nested standards grouped in families (Web Tier, Persistence, …). An implementation (e.g. Weld, Hibernate) *implements* a spec; a compatible server (e.g. WildFly, Payara, Tomcat with extensions) *realizes* the set. As a coherent body of standards + objects + techniques + institutions it can also be read as a `Technical Element Set`; the Standard typing is kept primary here.
-
-### What is this technical instance?
-
-> Jakarta EE is a specification-driven, enterprise-grade Java platform instance defining a set of standardized APIs, runtime environments, and container-managed services for building distributed, scalable, and transactional applications — implemented by providers (Hibernate, Weld, RESTEasy, Mojarra, …) and realized by compatible application/web servers (WildFly, Payara, GlassFish, Open Liberty, Tomcat with EE extensions).
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: this table decomposes the Jakarta EE standard set — member specs under Specification (spec documents, API surfaces, standard-enabled practices), plus conformance control, governance, and realizing servers; vendor implementations are documented in the Implementation matrix below, not here. Deployment-specific values appear only in rows marked exemplar.
->
-> Stopping rule: a row is terminal when it names a concrete spec document version, a `jakarta.*` API package, a TCK result, a config file, or a named server distribution.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a compatible server *realizes* the standard set.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Standard` → Jakarta EE | Umbrella standard: set of enterprise Java specs + their API surfaces and realizing servers (vendor implementations live in the Implementation matrix below, not in this decomposition). |
-| `Technical Standard` → Jakarta EE → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification | The member-specification set: all Jakarta EE member specs grouped by family. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier | Nested standard group for HTTP/web presentation. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet | Core HTTP request/response programming model and lifecycle. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Servlet → `Technical Interface` → jakarta.servlet API | Defined boundary through which web components exchange requests/responses. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Tier → `Technical Standard` → Jakarta Faces (JSF) | Component-based UI framework for server-rendered interfaces (skeleton row; see Faces section below). |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services | Nested standard group for REST/SOAP/JSON interop. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) | Standard API for RESTful HTTP services. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Web Services → `Technical Standard` → Jakarta REST (JAX-RS) → `Technical Interface` → jakarta.ws.rs API | Interface boundary for resources, providers, filters. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence | Nested standard group for data access. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) | Standard ORM API for entity-based relational mapping. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Persistence → `Technical Standard` → Jakarta Persistence (JPA) → `Technical Interface` → jakarta.persistence API | Interface boundary (entities, `EntityManager`, JPQL). |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration | Nested standard group for messaging/batch/mail/concurrency. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) | Messaging standard for async, reliable, decoupled communication. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Enterprise Integration → `Technical Standard` → Jakarta Messaging (JMS) → `Technical Interface` → jakarta.jms API | Interface boundary for queues, topics, listeners. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic | Nested standard group for transactional components and injection. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) | Component model for transactional, secure, distributed logic. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta Enterprise Beans (EJB) → `Technical Interface` → jakarta.ejb API | Interface boundary (session/message-driven beans, timers). |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI | Context-aware dependency injection with scopes, lifecycle, events. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Standard` → Jakarta CDI → `Technical Interface` → jakarta.enterprise + jakarta.inject API | Interface boundary for beans, scopes, events, interceptors. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Practice` | Grouping: Technical Practice elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Business Logic → `Technical Practice` → Dependency injection practice | Repeatable pattern: constructor/field injection, scopes, producers applied by agents across projects. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security | Nested standard group for authN/authZ and identity integration. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Standard` → Jakarta Security | Standardized authentication, authorization, identity-store integration. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Practice` | Grouping: Technical Practice elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Security → `Technical Practice` → Declarative security practice | Repeatable pattern: annotations + roles + identity stores enforced by the container. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management | Nested standard group for distributed transaction coordination. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) | Standard for demarcating and coordinating distributed transactions. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Standard` → Jakarta Transactions (JTA) → `Technical Interface` → jakarta.transaction API | Interface boundary (`UserTransaction`, XA enlistment). |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Transaction Management → `Technical Mechanism` → Transaction coordination mechanism | Arrangement through which atomic commit/rollback across resources is produced. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Configuration & Naming | Nested standard group for metadata, injection contracts, lookup. |
-| `Technical Standard` → Jakarta EE → `Technical Standard` → Specification → `Technical Standard` → Validation & MVC | Nested standard group: Bean Validation (constraints) + MVC (optional action-based framework). |
-| `Technical Standard` → Jakarta EE → `Technical Architecture` | Grouping: Technical Architecture elements. |
-| `Technical Standard` → Jakarta EE → `Technical Architecture` → Coherence (portable application architecture) | Organizing structure: portable enterprise applications via standard APIs + container-managed services (DI, transactions, security, concurrency). |
-| `Technical Standard` → Jakarta EE → `Technical Capability` | Grouping: Technical Capability elements. |
-| `Technical Standard` → Jakarta EE → `Technical Capability` → Realized capability | Capability realized: distributed, scalable, transactional component-based applications on compatible servers. |
-| `Technical Standard` → Jakarta EE → `Technical Institution` | Grouping: Technical Institution elements. |
-| `Technical Standard` → Jakarta EE → `Technical Institution` → Governance (Eclipse Foundation stewardship) | Eclipse Foundation stewardship of the spec set; JCP heritage; compatibility/TCK process. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` | Grouping: Technical Evaluation elements. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation | Grouping: conformance evaluations of the standard set. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` | Grouping: Verification elements. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) | Conformance evaluation deciding whether an implementation/server may claim compatibility. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → Jakarta EE → `Technical Evaluation` → Evaluation → `Verification` → Compatibility (TCK) → `Constitutive Technical Object` → Technology Compatibility Kit (TCK) | The executable test suite, harness, and documentation artifacts against which implementations and servers are certified; passing it licenses a compatibility claim. |
-| `Technical Standard` → Jakarta EE → `Technical Evolution` | Grouping: Technical Evolution elements. |
-| `Technical Standard` → Jakarta EE → `Technical Evolution` → Evolution javax-to-jakarta | Historical rename `(root) > Technical Element Set > Technical Evolution` → `jakarta.*` (EE 8 → 9) after the 2017 Eclipse transfer; platform versions 8/9/10/11. |
-| `Technical Standard` → Jakarta EE → `Production Technical System` | Grouping: Production Technical System elements. |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers | Compatible servers realizing the standard set (links only; decomposed in their own notes). |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` | Grouping: Production Technical System elements. |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` → WildFly | Full-profile production system realizing EJB/JMS/JCA and the core set. |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical System` → Payara/GlassFish/Open Liberty | Compatible production systems realizing the set (profiles vary). |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical Object` | Grouping: Production Technical Object elements. |
-| `Technical Standard` → Jakarta EE → `Production Technical System` → Realizing servers → `Production Technical Object` → Tomcat (+ EE extensions) | Servlet-container production object realizing the web subset; full EE only with added impls (Mojarra, Weld, Hibernate Validator). |
+(TBD)
 
 ## Specification Set
 

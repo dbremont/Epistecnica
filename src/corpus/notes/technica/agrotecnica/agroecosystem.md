@@ -4,6 +4,38 @@ qa:
  - Is the agroecosystem the field itself or the model of the field — and what changes when the boundary is drawn at the farm rather than at the watershed?
  - Intensification simplifies the system and subsidises its flows. At what point does the subsidy become the system?
  - If the model is built to be operated on, which parts of the real field does it deliberately leave out?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **The agroecosystem belongs to `Technical Element (→ Kind) Technical Domain Reality Model` — the operative model of the domain in which technical practice is embedded, and which grounds its operations.**
+
+  It is not the `Technical Domain` itself. The domain is the field of technique — [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md), and above it the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) — the aggregate of practices, objects, standards and constraints organised around producing from plants and animals. The agroecosystem is the model of the reality those practices act on. One is the field of work; the other is what the work assumes about the field.
+
+  ### What is this technical instance?
+
+  > A farmer deciding whether to sow, a agronomist recommending a lime rate, an extension agent scouting for a pest, a modeller projecting a yield: each is operating on the same tuple — the water in the soil, the nutrients available, the stand of the crop, the weeds competing with it, the insects eating it, the pollinators visiting it, the temperature and the season, and the slope that decides where the water goes.
+
+  The instance is bounded **functionally, not by the fence**. It includes the farm and the region its flows reach: the nutrients that leave in drainage, the sediment that leaves in runoff, the pests that arrive from the margin, the pollinators that nest outside the field. A model that stops at the property line is a model of a farm, not of an agroecosystem; the two are useful for different questions.
+
+  Its contents are the standard tuple:
+
+  | Element | What the model carries | Instances |
+  | --- | --- | --- |
+  | **Entity** | The bodies the practice acts on or with | Soil Body, Water Body, Atmosphere, Crop Stand, Livestock Herd, Weed Community, Soil Biota, Arthropod Community, Pollinator Community |
+  | **Structure** | The arrangements that organise the field | Field Block, Field Margin, Hedgerow, Terrace, Riparian Strip, Drainage Network |
+  | **Medium** | The phases through which matter moves | Soil Solution, Soil Air, Surface Water, Groundwater |
+  | **Path** | The routes a flow takes | Nutrient Flow, Water Flow, Sediment Path, Spray Drift, Pollen Flow |
+  | **Interface** | The boundaries where exchanges are controlled | Root Zone, Canopy–Atmosphere Interface, Field Boundary, Channel Bank |
+  | **Process** | The transformations that run inside the model | Photosynthesis, Decomposition, Nitrogen Fixation, Nutrient Uptake, Pest Regulation, Pollination, Leaching, Erosion |
+  | **State** | The variables a decision reads | Soil Moisture State, Nutrient Status, Phenological Stage, Infestation Level, Canopy Cover |
+  | **Constraint** | The bounds on what is possible this season | Water Availability, Nutrient Limitation, Growing Season, Pest Pressure, Slope, Soil Depth |
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  The model is a tuple rather than a tree of technical parts: its contents are the ontic elements above, and its technical decomposition is the decomposition of the **practices that consume it** — the cultivation regime, the fertility programme, the protection programme, the irrigation design. Those are decomposed in their own notes under [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) and the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md); repeating them here would be a second copy, not a decomposition.
+
+  What the model adds is the *coupling*: the reason a lime recommendation, a phosphorus budget, a cultivar choice and a no-till decision cannot be evaluated one at a time. Each acts on a different element of the tuple, and the tuple is what makes the effects interact.
+END
 ---
 
 # Agroecosystem
@@ -14,36 +46,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**The agroecosystem belongs to `Technical Element (→ Kind) Technical Domain Reality Model` — the operative model of the domain in which technical practice is embedded, and which grounds its operations.**
-
-It is not the `Technical Domain` itself. The domain is the field of technique — [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md), and above it the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md) — the aggregate of practices, objects, standards and constraints organised around producing from plants and animals. The agroecosystem is the model of the reality those practices act on. One is the field of work; the other is what the work assumes about the field.
-
-### What is this technical instance?
-
-> A farmer deciding whether to sow, a agronomist recommending a lime rate, an extension agent scouting for a pest, a modeller projecting a yield: each is operating on the same tuple — the water in the soil, the nutrients available, the stand of the crop, the weeds competing with it, the insects eating it, the pollinators visiting it, the temperature and the season, and the slope that decides where the water goes.
-
-The instance is bounded **functionally, not by the fence**. It includes the farm and the region its flows reach: the nutrients that leave in drainage, the sediment that leaves in runoff, the pests that arrive from the margin, the pollinators that nest outside the field. A model that stops at the property line is a model of a farm, not of an agroecosystem; the two are useful for different questions.
-
-Its contents are the standard tuple:
-
-| Element | What the model carries | Instances |
-| --- | --- | --- |
-| **Entity** | The bodies the practice acts on or with | Soil Body, Water Body, Atmosphere, Crop Stand, Livestock Herd, Weed Community, Soil Biota, Arthropod Community, Pollinator Community |
-| **Structure** | The arrangements that organise the field | Field Block, Field Margin, Hedgerow, Terrace, Riparian Strip, Drainage Network |
-| **Medium** | The phases through which matter moves | Soil Solution, Soil Air, Surface Water, Groundwater |
-| **Path** | The routes a flow takes | Nutrient Flow, Water Flow, Sediment Path, Spray Drift, Pollen Flow |
-| **Interface** | The boundaries where exchanges are controlled | Root Zone, Canopy–Atmosphere Interface, Field Boundary, Channel Bank |
-| **Process** | The transformations that run inside the model | Photosynthesis, Decomposition, Nitrogen Fixation, Nutrient Uptake, Pest Regulation, Pollination, Leaching, Erosion |
-| **State** | The variables a decision reads | Soil Moisture State, Nutrient Status, Phenological Stage, Infestation Level, Canopy Cover |
-| **Constraint** | The bounds on what is possible this season | Water Availability, Nutrient Limitation, Growing Season, Pest Pressure, Slope, Soil Depth |
-
-### What is the recursive instance decomposition of this technical instance?
-
-The model is a tuple rather than a tree of technical parts: its contents are the ontic elements above, and its technical decomposition is the decomposition of the **practices that consume it** — the cultivation regime, the fertility programme, the protection programme, the irrigation design. Those are decomposed in their own notes under [Plant Cultivation](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) and the [Food Production Technical Domain](/view.html?p=notes/technica/agrotecnica/food-production-technical-domain.md); repeating them here would be a second copy, not a decomposition.
-
-What the model adds is the *coupling*: the reason a lime recommendation, a phosphorus budget, a cultivar choice and a no-till decision cannot be evaluated one at a time. Each acts on a different element of the tuple, and the tuple is what makes the effects interact.
+(TBD)
 
 ## The Simplification Thesis
 

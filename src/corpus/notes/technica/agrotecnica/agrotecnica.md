@@ -1,5 +1,43 @@
 ---
 tags: [note, agrotecnica, agriculture, production, domain]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Agrotecnica belongs to the `Technical Element Set` technical element type — a coherent ensemble of technical elements held together by one bounded field: the cultivated production of biological yield.**
+
+  It is a set and not a single practice because cultivation, protection, breeding, irrigation, fertilization, harvesting and the input industries are different technical element types that co-operate inside one domain. It is not a `Production Technical System` in the narrow sense — that type belongs to a particular organized system (a farm, a plant, a line), and agro is the family of systems and practices, not one of them.
+
+  The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agrotecnica is the technical work in between — the practices a grower or a herd manager actually runs.
+
+  ### What is this technical instance?
+
+  > The domain of the field and the herd: preparing land, selecting and propagating material, supplying water and nutrients, protecting the standing crop, harvesting and handling the product, and breeding the next generation — with the input industries (fertilizer, agrochemicals, seed, machinery) and the measures (yield, efficiency, quality) that judge the result. Its scope runs from a garden bed to an industrial monoculture, and from a herd of cattle to a pond of shrimp.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > This is an entry note, so it does not grow a second instance tree. The decomposition of each branch lives in the note that owns it; the table below is the routing map, and the boundaries above say what belongs to which grammar.
+
+  | Branch | Note | What it owns |
+  | --- | --- | --- |
+  | **Plant cultivation** | [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
+  | **Plant health** | [Plant Health Technical Set](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) | Diagnosis, surveillance, forecasting, control measures, clean stock, quarantine |
+  | **Genetic improvement** | [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) | Selection, crossing, phenotyping, genomic selection, variety release |
+  | **Animal husbandry** | [Animal Husbandry Technical Set](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) | Feeding, housing, reproduction and daily management of the herd |
+  | **Animal health** | [Animal Health Technical Set](/view.html?p=notes/technica/agrotecnica/animal-health-technical-set.md) | Disease surveillance, biosecurity, vaccination and treatment in the herd |
+  | **Cattle production** | [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) | The cow herd: reproduction, feeding, outputs and production systems |
+  | **Livestock breeding** | [Livestock Breeding and Genetics](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) | Breeding objectives, selection indices, genetic evaluation |
+  | **Fertilizer** | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) | The nitrogen, phosphorus and potassium supply, and the grades it delivers |
+  | **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/agrotecnica/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
+  | **The yield** | [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) | The measured output per unit land, and the levers that move it |
+  | **Soil health** | [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) | The capacity of the soil to function: indicators, assessment and management |
+  | **Crop rotation** | [Crop Rotation](/view.html?p=notes/technica/agrotecnica/crop-rotation.md) | The temporal sequence of crops as a technique: diversity, break crops and their effects |
+  | **Functional vegetation** | [Functional Vegetation](/view.html?p=notes/technica/agrotecnica/functional-vegetation.md) | Vegetation managed for function rather than yield: service crops, covers, buffers |
+  | **Pasture** | [Pasture](/view.html?p=notes/technica/agrotecnica/pasture.md) | The grazed grassland as a production system: sward, stocking rate, grazing method |
+  | **The field model** | [Agroecosystem](/view.html?p=notes/technica/agrotecnica/agroecosystem.md) | The operative model of the field, and its management cycle |
+  | **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) | Sub-sectors, industries, land terms and the market organisation |
+  | **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) | The harvested and processed products as goods |
+  | **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
+END
 ---
 
 # Agrotecnica
@@ -10,42 +48,7 @@ tags: [note, agrotecnica, agriculture, production, domain]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Agrotecnica belongs to the `Technical Element Set` technical element type — a coherent ensemble of technical elements held together by one bounded field: the cultivated production of biological yield.**
-
-It is a set and not a single practice because cultivation, protection, breeding, irrigation, fertilization, harvesting and the input industries are different technical element types that co-operate inside one domain. It is not a `Production Technical System` in the narrow sense — that type belongs to a particular organized system (a farm, a plant, a line), and agro is the family of systems and practices, not one of them.
-
-The boundaries are worth stating. **Agricultural science** is the epistemic discipline that explains soils, plants, pathogens and populations; it lives in [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md). **Agriculture** as an industry and a market is the sector master in the production shelf. **The agricultural product space** is the goods that leave the farm. Agrotecnica is the technical work in between — the practices a grower or a herd manager actually runs.
-
-### What is this technical instance?
-
-> The domain of the field and the herd: preparing land, selecting and propagating material, supplying water and nutrients, protecting the standing crop, harvesting and handling the product, and breeding the next generation — with the input industries (fertilizer, agrochemicals, seed, machinery) and the measures (yield, efficiency, quality) that judge the result. Its scope runs from a garden bed to an industrial monoculture, and from a herd of cattle to a pond of shrimp.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> This is an entry note, so it does not grow a second instance tree. The decomposition of each branch lives in the note that owns it; the table below is the routing map, and the boundaries above say what belongs to which grammar.
-
-| Branch | Note | What it owns |
-| --- | --- | --- |
-| **Plant cultivation** | [Plant Cultivation Technical Domain](/view.html?p=notes/technica/agrotecnica/plant-cultivation-technical-domain.md) | Propagule, nursery, substrate, water, nutrient and protection regimes, harvest and post-harvest handling |
-| **Plant health** | [Plant Health Technical Set](/view.html?p=notes/technica/agrotecnica/plant-health-technical-set.md) | Diagnosis, surveillance, forecasting, control measures, clean stock, quarantine |
-| **Genetic improvement** | [Plant Genetic Improvement](/view.html?p=notes/technica/agrotecnica/plant-genetic-improvement.md) | Selection, crossing, phenotyping, genomic selection, variety release |
-| **Animal husbandry** | [Animal Husbandry Technical Set](/view.html?p=notes/technica/agrotecnica/animal-husbandry-technical-set.md) | Feeding, housing, reproduction and daily management of the herd |
-| **Animal health** | [Animal Health Technical Set](/view.html?p=notes/technica/agrotecnica/animal-health-technical-set.md) | Disease surveillance, biosecurity, vaccination and treatment in the herd |
-| **Cattle production** | [Cow Production](/view.html?p=notes/technica/production/industry/agrifood/animal/cow-production.md) | The cow herd: reproduction, feeding, outputs and production systems |
-| **Livestock breeding** | [Livestock Breeding and Genetics](/view.html?p=notes/technica/agrotecnica/livestock-breeding-and-genetics.md) | Breeding objectives, selection indices, genetic evaluation |
-| **Fertilizer** | [Fertilizer Industry](/view.html?p=notes/technica/production/industry/chemical/fertilizer.md) | The nitrogen, phosphorus and potassium supply, and the grades it delivers |
-| **Crop protection chemistry** | [Glyphosate](/view.html?p=notes/technica/agrotecnica/glyphosate.md) | The herbicide case: mechanism, tolerant crops, resistance, fate and regulation |
-| **The yield** | [Crop Productivity](/view.html?p=notes/technica/agrotecnica/crop-productivity.md) | The measured output per unit land, and the levers that move it |
-| **Soil health** | [Soil Health](/view.html?p=notes/technica/agrotecnica/soil-health.md) | The capacity of the soil to function: indicators, assessment and management |
-| **Crop rotation** | [Crop Rotation](/view.html?p=notes/technica/agrotecnica/crop-rotation.md) | The temporal sequence of crops as a technique: diversity, break crops and their effects |
-| **Functional vegetation** | [Functional Vegetation](/view.html?p=notes/technica/agrotecnica/functional-vegetation.md) | Vegetation managed for function rather than yield: service crops, covers, buffers |
-| **Pasture** | [Pasture](/view.html?p=notes/technica/agrotecnica/pasture.md) | The grazed grassland as a production system: sward, stocking rate, grazing method |
-| **The field model** | [Agroecosystem](/view.html?p=notes/technica/agrotecnica/agroecosystem.md) | The operative model of the field, and its management cycle |
-| **The sector** | [Agriculture](/view.html?p=notes/technica/production/industry/agrifood/readme.md) | Sub-sectors, industries, land terms and the market organisation |
-| **The goods** | [Agricultural Product Space](/view.html?p=notes/technica/production/industry/agrifood/good/readme.md) | The harvested and processed products as goods |
-| **The science** | [Agricultural Science](/view.html?p=notes/miscellanea/discipline/engineering/agricultural-science.md) | Soils, plants, pathogens and populations as objects of inquiry |
+(TBD)
 
 ## Reading Order
 

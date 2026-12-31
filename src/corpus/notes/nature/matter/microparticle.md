@@ -1,5 +1,24 @@
 ---
 tags: [note, nature, substance-matter]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Substance / Matter` at meso level of organization (Constituent category), per the [Tabular view](/view.html?p=notes/philosophia-naturalis-et-operis.md) — a size class above nanoparticle and below bulk matter.
+
+  ### What is this natural instance?
+
+  > A matter particle between 100 nanometers and 100 micrometers in its largest dimension: the regime where the interior behaves bulk-like, but the surface-to-volume ratio remains large enough to set transport, settling and reactivity — the regime of powders, aerosols and dispersions. Note the boundary conventions: the biological literature's "microparticle" (platelet-derived microvesicles, typically ≥100 nm) sits at the class's very bottom, and the IUPAC micro/nano lower limit is expressly unsettled.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the size class as a category, not one particle instance.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Substance / Matter` → **Microparticle** | Bound root: the 0.1–100 µm size class of matter, identity by size with bulk-dominated interior. |
+
+  Limitation checklist: **Scale** (the class spans four orders of magnitude) applies.
+END
 ---
 
 # Microparticle
@@ -10,23 +29,7 @@ tags: [note, nature, substance-matter]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Substance / Matter` at meso level of organization (Constituent category), per the [Tabular view](/view.html?p=notes/philosophia-naturalis-et-operis.md) — a size class above nanoparticle and below bulk matter.
-
-### What is this natural instance?
-
-> A matter particle between 100 nanometers and 100 micrometers in its largest dimension: the regime where the interior behaves bulk-like, but the surface-to-volume ratio remains large enough to set transport, settling and reactivity — the regime of powders, aerosols and dispersions. Note the boundary conventions: the biological literature's "microparticle" (platelet-derived microvesicles, typically ≥100 nm) sits at the class's very bottom, and the IUPAC micro/nano lower limit is expressly unsettled.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the size class as a category, not one particle instance.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Substance / Matter` → **Microparticle** | Bound root: the 0.1–100 µm size class of matter, identity by size with bulk-dominated interior. |
-
-Limitation checklist: **Scale** (the class spans four orders of magnitude) applies.
+(TBD)
 
 ## Related
 

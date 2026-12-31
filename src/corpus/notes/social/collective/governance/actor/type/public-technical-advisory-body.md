@@ -4,6 +4,52 @@ qa:
   - A ministry can list fifty technical committees with seven hundred members. At what point does the advisory network become a substitute for deciding?
   - The Permanent Commission of the Navy Department had three members. The Ministry of Technology had fifty bodies. What does scale do to the quality of technical advice?
   - A technical advisory body has no executive power. What makes a minister take its advice when the operational bureau disagrees?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **A PTAB belongs to the `Public Organization` social element type, Kind of `Council`** — a collegial body of appointed members issuing advice and coordination without executive command. Its layer is **Ontic** where the committee, its members and its reports exist extra-mentally, and **Synontic** where its authority rests on the mandate and the standing of its members. Its facet is **technical and political**: it is constituted by public authority to bring domain technique into a decision.
+
+  Readable secondarily as a **Government Policy Advisory Body** (it advises the executive), a **Scientific Council** (it applies scientific judgement) and a **Committee** (it prepares matters for a decision). Those are readings, not second roots; the tree below types it once as the technical advisory body it is.
+
+  ### What is this social instance?
+
+  > A committee or council attached to a ministry or agency, with a domain mandate and a technical membership. It reviews proposals, assesses technologies, recommends standards and tests, and reports. It does not run programmes, own facilities or allocate grants: its instrument is the opinion, the assessment and the recommendation.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one technical advisory body type, decomposed at middle depth — its warrant, its membership, its activity, its products and its relations. Particular committees are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a function, a role, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body | Public body giving technical advice in a domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Domain Mandate | The technical domain on which the body advises: a technology, a standard, a safety question, a sector. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Sponsoring Authority | The ministry, agency or service that appoints it and receives the advice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting duty fixed by the instrument. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership | Grouping: who sits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Technical Expert | The engineer or scientist appointed for domain judgement. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Industry Practitioner | The firm or association representative who knows the practice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Official | The ministry or service official who connects the body to the decision. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, evidence and drafts. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` | Grouping: the work of the body. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Technology Assessment | What a technology can do, at what cost, with what risk. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Standards Review | Whether a standard or test method is adequate for the domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Safety Assessment | The hazards, failure modes and controls of a technique or installation. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Programme Review | The technical judgement of a proposed programme or project. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product | Grouping: what the body issues. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Opinion | Formal technical advice on a question. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Assessment Report | The evidence and judgement behind the advice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Standards Recommendation | A proposed standard, test method or specification. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation | Grouping: the ties that give the advice force and limits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Ministry | The receiving authority: adoption, rejection or silence. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Operational Bureau | The delivery side whose programmes and standards the advice concerns. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Industry | The firms whose practice the advice must be usable by. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Research Body | The laboratory or establishment that supplies the evidence. |
+END
 ---
 
 # Public Technical Advisory Body (PTAB)
@@ -14,50 +60,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**A PTAB belongs to the `Public Organization` social element type, Kind of `Council`** — a collegial body of appointed members issuing advice and coordination without executive command. Its layer is **Ontic** where the committee, its members and its reports exist extra-mentally, and **Synontic** where its authority rests on the mandate and the standing of its members. Its facet is **technical and political**: it is constituted by public authority to bring domain technique into a decision.
-
-Readable secondarily as a **Government Policy Advisory Body** (it advises the executive), a **Scientific Council** (it applies scientific judgement) and a **Committee** (it prepares matters for a decision). Those are readings, not second roots; the tree below types it once as the technical advisory body it is.
-
-### What is this social instance?
-
-> A committee or council attached to a ministry or agency, with a domain mandate and a technical membership. It reviews proposals, assesses technologies, recommends standards and tests, and reports. It does not run programmes, own facilities or allocate grants: its instrument is the opinion, the assessment and the recommendation.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one technical advisory body type, decomposed at middle depth — its warrant, its membership, its activity, its products and its relations. Particular committees are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a function, a role, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body | Public body giving technical advice in a domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Domain Mandate | The technical domain on which the body advises: a technology, a standard, a safety question, a sector. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Sponsoring Authority | The ministry, agency or service that appoints it and receives the advice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting duty fixed by the instrument. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership | Grouping: who sits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Technical Expert | The engineer or scientist appointed for domain judgement. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Industry Practitioner | The firm or association representative who knows the practice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Official | The ministry or service official who connects the body to the decision. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, evidence and drafts. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` | Grouping: the work of the body. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Technology Assessment | What a technology can do, at what cost, with what risk. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Standards Review | Whether a standard or test method is adequate for the domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Safety Assessment | The hazards, failure modes and controls of a technique or installation. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` `Activity` `(→ Kind)` Programme Review | The technical judgement of a proposed programme or project. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product | Grouping: what the body issues. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Opinion | Formal technical advice on a question. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Assessment Report | The evidence and judgement behind the advice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Product `(→ Part)` Standards Recommendation | A proposed standard, test method or specification. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation | Grouping: the ties that give the advice force and limits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Ministry | The receiving authority: adoption, rejection or silence. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Operational Bureau | The delivery side whose programmes and standards the advice concerns. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Industry | The firms whose practice the advice must be usable by. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Advisory Body `(→ Part)` Relation `(→ Part)` Research Body | The laboratory or establishment that supplies the evidence. |
+(TBD)
 
 ## Forms
 

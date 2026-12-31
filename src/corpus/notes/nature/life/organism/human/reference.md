@@ -1,5 +1,36 @@
 ---
 tags: [note, nature, substance-matter, human, cognition, representation]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Substance / Matter` at meso level of organization (Constituent category), per the Tabular view.
+
+  ### What is this natural instance?
+
+  > In **cognitive science**, *reference* generally refers to the mental mechanism or process by which symbols, words, or representations relate to the objects, concepts, or states they stand for. It plays a crucial role in **language, perception, memory, and reasoning**.
+  >
+
+  > The **theory of reference** in philosophy addresses how **words, names, or symbols** relate to the **things they stand for**—how language "hooks onto" the world.
+  >
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
+  natural instance. Root row below binds the placeholder; expansion not yet worked.
+
+  | Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | **Reference** | Imported instance; decomposition pending. | Constituent | `(root) := Substance / Matter` |
+
+  Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
+  Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
+  Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
+
+  Secondary readings (kept as prose, never merged into the tree): readable as technique —
+  methods transforming or measuring this instance decompose under the technicarum grammar;
+  readable as social — actors and institutions drawn around it under the socialium grammar;
+  readable as epistemic — models and warrants about it under the epistemicarum grammar.
+END
 ---
 
 # Reference
@@ -8,35 +39,7 @@ tags: [note, nature, substance-matter, human, cognition, representation]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Substance / Matter` at meso level of organization (Constituent category), per the Tabular view.
-
-### What is this natural instance?
-
-> In **cognitive science**, *reference* generally refers to the mental mechanism or process by which symbols, words, or representations relate to the objects, concepts, or states they stand for. It plays a crucial role in **language, perception, memory, and reasoning**.
->
-
-> The **theory of reference** in philosophy addresses how **words, names, or symbols** relate to the **things they stand for**—how language "hooks onto" the world.
->
-
-### What is the recursive instance decomposition of this natural instance?
-
-Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
-natural instance. Root row below binds the placeholder; expansion not yet worked.
-
-| Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
-| --- | --- | --- | --- |
-| **Reference** | Imported instance; decomposition pending. | Constituent | `(root) := Substance / Matter` |
-
-Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
-Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
-Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
-
-Secondary readings (kept as prose, never merged into the tree): readable as technique —
-methods transforming or measuring this instance decompose under the technicarum grammar;
-readable as social — actors and institutions drawn around it under the socialium grammar;
-readable as epistemic — models and warrants about it under the epistemicarum grammar.
+(TBD)
 
 ## Taxonomy
 

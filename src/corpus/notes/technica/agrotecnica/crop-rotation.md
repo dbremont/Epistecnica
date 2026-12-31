@@ -4,6 +4,39 @@ qa:
  - Is crop rotation a technique in its own right, or a constraint on the crops the market wants?
  - Which rotation effect is strongest — the pest break, the nutrient contribution, or the soil-structure effect — and does the answer change with the system?
  - How long does a rotation have to be before it stops being a rotation and becomes a pasture phase?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Crop rotation belongs to `Technical Element (→ Kind) General Technique` — the level of technique that names a method without yet fixing the implements and the local schedule.**
+
+  It is not an `Operative Technique` (that would be a specific rotation for a specific farm and year) and not a `Technical Practice` (the whole pattern of cultivation work). It is the general rule that the operative rotation instantiates.
+
+  ### What is this technical instance?
+
+  > A sequence — wheat, then a legume, then a root crop, then back to wheat; or maize, soybean, maize, wheat; or several years of pasture followed by several years of crop. The sequence may be fixed or flexible, short or long, and it may include a fallow or a cover crop. What makes it a rotation is the *order*, and the fact that the order is chosen rather than left to the market.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  The technique decomposes into the principles that generate a sequence and the effects the sequence is chosen for:
+
+  | Element | What it does |
+  | --- | --- |
+  | **Diversity** | More crop species in the sequence means more root exudates, residues and canopy architectures, and fewer host-specific pathogens |
+  | **Family alternation** | Crops of the same family share pests and diseases; alternating families breaks the cycle |
+  | **Legume insertion** | A legume fixes nitrogen and breaks cereal pathogen cycles; its value depends on the inoculant, the soil and the termination |
+  | **Break crop** | A non-host crop that interrupts a pathogen or weed cycle, even without a direct nutrient contribution |
+  | **Rooting depth** | Deep-rooted crops explore and dry different layers, and leave different channels |
+  | **Residue and cover** | The residue the sequence leaves is the input to the next crop and to soil organic matter |
+  | **Temporal scale** | The rotation length is a design variable: short rotations capture the main breaks, long ones add diversity at a cost in flexibility |
+
+  The effects are the reason the sequence exists:
+
+  - **Pests and diseases** — the host break is the strongest and best-documented effect; a susceptible crop planted after itself multiplies the inoculum.
+  - **Weeds** — different sowing dates, canopies and herbicide options change the weed flora and interrupt its cycle.
+  - **Nutrients** — legumes contribute nitrogen; deep-rooted crops recycle nutrients from below the cereal root zone; the sequence changes the balance of removal.
+  - **Soil structure and organic matter** — root architecture and residue quantity determine aggregation and carbon inputs.
+  - **Water** — the sequence changes the water balance, and a fallow or a cover crop is a deliberate decision about storing or spending it.
+END
 ---
 
 # Crop Rotation
@@ -14,37 +47,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Crop rotation belongs to `Technical Element (→ Kind) General Technique` — the level of technique that names a method without yet fixing the implements and the local schedule.**
-
-It is not an `Operative Technique` (that would be a specific rotation for a specific farm and year) and not a `Technical Practice` (the whole pattern of cultivation work). It is the general rule that the operative rotation instantiates.
-
-### What is this technical instance?
-
-> A sequence — wheat, then a legume, then a root crop, then back to wheat; or maize, soybean, maize, wheat; or several years of pasture followed by several years of crop. The sequence may be fixed or flexible, short or long, and it may include a fallow or a cover crop. What makes it a rotation is the *order*, and the fact that the order is chosen rather than left to the market.
-
-### What is the recursive instance decomposition of this technical instance?
-
-The technique decomposes into the principles that generate a sequence and the effects the sequence is chosen for:
-
-| Element | What it does |
-| --- | --- |
-| **Diversity** | More crop species in the sequence means more root exudates, residues and canopy architectures, and fewer host-specific pathogens |
-| **Family alternation** | Crops of the same family share pests and diseases; alternating families breaks the cycle |
-| **Legume insertion** | A legume fixes nitrogen and breaks cereal pathogen cycles; its value depends on the inoculant, the soil and the termination |
-| **Break crop** | A non-host crop that interrupts a pathogen or weed cycle, even without a direct nutrient contribution |
-| **Rooting depth** | Deep-rooted crops explore and dry different layers, and leave different channels |
-| **Residue and cover** | The residue the sequence leaves is the input to the next crop and to soil organic matter |
-| **Temporal scale** | The rotation length is a design variable: short rotations capture the main breaks, long ones add diversity at a cost in flexibility |
-
-The effects are the reason the sequence exists:
-
-- **Pests and diseases** — the host break is the strongest and best-documented effect; a susceptible crop planted after itself multiplies the inoculum.
-- **Weeds** — different sowing dates, canopies and herbicide options change the weed flora and interrupt its cycle.
-- **Nutrients** — legumes contribute nitrogen; deep-rooted crops recycle nutrients from below the cereal root zone; the sequence changes the balance of removal.
-- **Soil structure and organic matter** — root architecture and residue quantity determine aggregation and carbon inputs.
-- **Water** — the sequence changes the water balance, and a fallow or a cover crop is a deliberate decision about storing or spending it.
+(TBD)
 
 ## Design
 

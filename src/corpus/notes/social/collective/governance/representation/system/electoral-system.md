@@ -1,5 +1,56 @@
 ---
 tags: [note, social, governance, representation, electoral-system, institution]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Electoral System belongs to the `Institution` social element type** — a stabilized configuration of roles and rules hosted by a polity. Its layer is **Synontic**: the rules exist through legal recognition and are applied by officials, even though every vote and every seat is an ontic event.
+
+  Readable secondarily as a **`Rule` regime** (the Action Guidance branch of the social grammar) — an electoral system is a set of codified constraints composing a regime that binds candidates, parties and electors — and as an `Activity` — the election itself, the situated doing the rules govern. Those are prose readings, not second roots.
+
+  It is **not the electoral commission** (an `Organization` that administers the rules), **not the franchise** (a `Right` that determines who may vote), and **not the party system** (an outcome the rules influence but do not constitute). It is also not the [Representation System](/view.html?p=notes/social/collective/governance/representation/system/system.md) as a whole: the electoral system translates votes into seats, while the representation system also fixes the constituency, the selection authority, the mandate and the accountability chain.
+
+  ### What is this social instance?
+
+  > An electoral system fixes *how preference becomes a seat*. It answers six questions: how many seats a district chooses (district magnitude), where the district boundaries fall (apportionment and boundary rules), what the ballot allows the voter to say (categorical, ordinal or list), which formula converts votes into allocations (plurality, majority, proportional, mixed), what entry threshold applies, and at which tier the seats are finally assigned.
+
+  > The design space is large because the questions are separable: one can hold single-member districts and change the ballot, or hold a proportional formula and change the district magnitude, and each change produces a different accountability structure.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one electoral system, decomposed at the depth of its rule components — the districts, the ballot, the formula, the threshold, the tier, the franchise and the calendar — with the families named as kinds.
+  >
+  > Stopping rule: a row is terminal when it names a component, a kind of component, or a rule element.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Institution` `(→ Part)` Electoral System | The rule set translating votes into seats. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure | Grouping: the units in which votes are cast and seats allocated. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Kind)` Single-Member District | One seat per district; the constituency is a person-sized territory. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Kind)` Multi-Member District | Several seats per district; magnitude is the master variable for proportionality. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` District Magnitude | The number of seats a district elects. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` Apportionment Rule | How seats are distributed across districts — population, registered voters, fixed quotas. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` Boundary Rule | Who draws the district lines, and on what criteria. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot | Grouping: what the voter is allowed to express. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` Categorical Ballot | One mark for one candidate or party; no ranking. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` Ordinal Ballot | A ranking of candidates; the basis of alternative vote and STV. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` List Ballot | A vote for a party list, with or without preference for candidates on it. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Component)` List Openness | Whether the voter can reorder the list (open), cannot (closed), or can strike names (free). |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula | Grouping: the rule that turns counts into allocations. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Plurality Formula | The largest share wins, whether or not it is a majority. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Majority Formula | A majority is required; a runoff or an alternative-vote transfer supplies it. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Proportional Formula | Seats are allocated in proportion to support, by quota or by divisor. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Mixed Formula | Constituency seats plus list seats, compensatory or parallel. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Component)` Quota Rule | The votes-per-seat quota (Hare, Droop) and the treatment of remainders. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Component)` Divisor Rule | The sequence of divisors (D'Hondt, Sainte-Laguë) that allocates seats by highest average. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Threshold | The minimum support required for a party to enter the allocation. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier | Grouping: the level at which the final allocation is made. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier `(→ Kind)` Compensatory Tier | List seats correct the proportionality lost in the districts (MMP). |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier `(→ Kind)` Parallel Tier | District and list seats are allocated separately, without correction (MMM). |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Suffrage Rule | Who is entitled to vote, and whether voting is compulsory. |
+  | `Institution` `(→ Part)` Electoral System `(→ Part)` Electoral Calendar | Fixed terms, dissolutions, and the timing of the vote. |
+END
 ---
 
 # Electoral System
@@ -10,55 +61,7 @@ tags: [note, social, governance, representation, electoral-system, institution]
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Electoral System belongs to the `Institution` social element type** — a stabilized configuration of roles and rules hosted by a polity. Its layer is **Synontic**: the rules exist through legal recognition and are applied by officials, even though every vote and every seat is an ontic event.
-
-Readable secondarily as a **`Rule` regime** (the Action Guidance branch of the social grammar) — an electoral system is a set of codified constraints composing a regime that binds candidates, parties and electors — and as an `Activity` — the election itself, the situated doing the rules govern. Those are prose readings, not second roots.
-
-It is **not the electoral commission** (an `Organization` that administers the rules), **not the franchise** (a `Right` that determines who may vote), and **not the party system** (an outcome the rules influence but do not constitute). It is also not the [Representation System](/view.html?p=notes/social/collective/governance/representation/system/system.md) as a whole: the electoral system translates votes into seats, while the representation system also fixes the constituency, the selection authority, the mandate and the accountability chain.
-
-### What is this social instance?
-
-> An electoral system fixes *how preference becomes a seat*. It answers six questions: how many seats a district chooses (district magnitude), where the district boundaries fall (apportionment and boundary rules), what the ballot allows the voter to say (categorical, ordinal or list), which formula converts votes into allocations (plurality, majority, proportional, mixed), what entry threshold applies, and at which tier the seats are finally assigned.
-
-> The design space is large because the questions are separable: one can hold single-member districts and change the ballot, or hold a proportional formula and change the district magnitude, and each change produces a different accountability structure.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one electoral system, decomposed at the depth of its rule components — the districts, the ballot, the formula, the threshold, the tier, the franchise and the calendar — with the families named as kinds.
->
-> Stopping rule: a row is terminal when it names a component, a kind of component, or a rule element.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Institution` `(→ Part)` Electoral System | The rule set translating votes into seats. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure | Grouping: the units in which votes are cast and seats allocated. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Kind)` Single-Member District | One seat per district; the constituency is a person-sized territory. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Kind)` Multi-Member District | Several seats per district; magnitude is the master variable for proportionality. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` District Magnitude | The number of seats a district elects. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` Apportionment Rule | How seats are distributed across districts — population, registered voters, fixed quotas. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` District Structure `(→ Component)` Boundary Rule | Who draws the district lines, and on what criteria. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot | Grouping: what the voter is allowed to express. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` Categorical Ballot | One mark for one candidate or party; no ranking. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` Ordinal Ballot | A ranking of candidates; the basis of alternative vote and STV. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Kind)` List Ballot | A vote for a party list, with or without preference for candidates on it. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Ballot `(→ Component)` List Openness | Whether the voter can reorder the list (open), cannot (closed), or can strike names (free). |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula | Grouping: the rule that turns counts into allocations. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Plurality Formula | The largest share wins, whether or not it is a majority. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Majority Formula | A majority is required; a runoff or an alternative-vote transfer supplies it. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Proportional Formula | Seats are allocated in proportion to support, by quota or by divisor. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Kind)` Mixed Formula | Constituency seats plus list seats, compensatory or parallel. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Component)` Quota Rule | The votes-per-seat quota (Hare, Droop) and the treatment of remainders. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Formula `(→ Component)` Divisor Rule | The sequence of divisors (D'Hondt, Sainte-Laguë) that allocates seats by highest average. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Threshold | The minimum support required for a party to enter the allocation. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier | Grouping: the level at which the final allocation is made. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier `(→ Kind)` Compensatory Tier | List seats correct the proportionality lost in the districts (MMP). |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Aggregation Tier `(→ Kind)` Parallel Tier | District and list seats are allocated separately, without correction (MMM). |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Suffrage Rule | Who is entitled to vote, and whether voting is compulsory. |
-| `Institution` `(→ Part)` Electoral System `(→ Part)` Electoral Calendar | Fixed terms, dissolutions, and the timing of the vote. |
+(TBD)
 
 ## The six decisions
 

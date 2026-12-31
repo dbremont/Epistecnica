@@ -4,6 +4,58 @@ qa:
   - A shingikai is appointed by the minister it advises. What makes its consensus bind a ministry that could ignore it?
   - The 1995–1998 reform opened the councils and cut the share chaired by former officials. Did it democratise advice or destroy the forum where expertise was synthesised?
   - The council produces reports faster than policy can absorb them. When does deliberation become performance?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Shingikai belongs to the `Public Organization` social element type, Kind of `Council`** — a deliberative and advisory body of appointed members issuing opinions without executive command. Its layer is **Ontic** where the members, the secretariat, the meetings and the *tōshin* exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and on the recognition that its consensus carries. Its facet is **political and administrative**, with the economic or sectoral facet varying by the ministry that hosts it.
+
+  Readable secondarily as a `Government Policy Advisory Body` — the general type it instantiates — and as a `Government–Business Deliberation Council` where industry members deliberate jointly with officials. Those are readings, not second roots; the tree below types the body once as the council it is.
+
+  ### What is this social instance?
+
+  > A council system rather than a single body: the establishing instrument, the minister's consultation, the appointed members and chair, the secretariat, the *bukai* and *bunkakai* working groups, the hearings and deliberations, and the formal reply. The system is replicated across ministries and policy fields, and its instances differ mostly by mandate, composition and the ministry that owns them.
+
+  > Its whole constitution is its mandate and its composition. A council asked to deliberate a long-term industrial structure, a council asked to review a draft regulation, a council asked to set safety standards, and a council asked to hear appeals are different institutions with the same legal form; the first two advise on direction, the third on rules, the fourth adjudicates.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one shingikai type, decomposed at middle depth — its warrant, membership, activity, products and relations. Particular councils are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai | Statutory advisory council attached to a national administrative organ. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant | The instrument that constitutes the council and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Legal Basis | Article 8 of the National Administrative Organization Act, or an individual law or cabinet order. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Establishing Organ | The ministry or agency to which the council is attached and whose head consults it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Consultation | The formal reference (*shimon*) by which the minister puts a question to the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting duty fixed by the establishing instrument. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership | Grouping: who sits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Chair | The member who convenes, frames the question and speaks for the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Appointed Member | The member appointed by the minister for expertise or standing (*gakushiki keikensha*). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Ex Officio Official | The official who sits by office, connecting the council to the ministry's files and budget. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Industry Member | The firm, association or peak-federation representative whose consent the policy needs. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Academic Member | The university or research representative who supplies evidence and judgement. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Secretariat | The ministry staff that prepares the agenda, evidence and drafts. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` | Grouping: the work of the council. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Plenary Deliberation | The full council's discussion and adoption of its reply. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Bukai Working Group | A sub-council preparing a question for the plenary, where most technical work happens. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Hearing | The structured taking of evidence from firms, associations, experts and the public. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Drafting | The conversion of deliberation into a formal reply, usually by the secretariat. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product | Grouping: what the council issues. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Tōshin | The formal reply to the minister's consultation: the council's opinion with reasons. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Report | An interim or working report feeding the reply or the ministry's process. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Recommendation | A proposal on a question the council was not formally asked but chose to address. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Minutes | The published record of members, agenda and deliberation. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation | Grouping: the ties that give the reply force and limits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Minister | The consulting authority: it frames the question and receives the reply. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Ministry | The administration whose budget, draft bills and files the council's work enters. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Industry Association | The organised private counterpart that supplies members, data and positions. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Public | The transparency relation: published membership, agenda and minutes. |
+END
 ---
 
 # Shingikai
@@ -16,56 +68,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Shingikai belongs to the `Public Organization` social element type, Kind of `Council`** — a deliberative and advisory body of appointed members issuing opinions without executive command. Its layer is **Ontic** where the members, the secretariat, the meetings and the *tōshin* exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and on the recognition that its consensus carries. Its facet is **political and administrative**, with the economic or sectoral facet varying by the ministry that hosts it.
-
-Readable secondarily as a `Government Policy Advisory Body` — the general type it instantiates — and as a `Government–Business Deliberation Council` where industry members deliberate jointly with officials. Those are readings, not second roots; the tree below types the body once as the council it is.
-
-### What is this social instance?
-
-> A council system rather than a single body: the establishing instrument, the minister's consultation, the appointed members and chair, the secretariat, the *bukai* and *bunkakai* working groups, the hearings and deliberations, and the formal reply. The system is replicated across ministries and policy fields, and its instances differ mostly by mandate, composition and the ministry that owns them.
-
-> Its whole constitution is its mandate and its composition. A council asked to deliberate a long-term industrial structure, a council asked to review a draft regulation, a council asked to set safety standards, and a council asked to hear appeals are different institutions with the same legal form; the first two advise on direction, the third on rules, the fourth adjudicates.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one shingikai type, decomposed at middle depth — its warrant, membership, activity, products and relations. Particular councils are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai | Statutory advisory council attached to a national administrative organ. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant | The instrument that constitutes the council and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Legal Basis | Article 8 of the National Administrative Organization Act, or an individual law or cabinet order. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Establishing Organ | The ministry or agency to which the council is attached and whose head consults it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Consultation | The formal reference (*shimon*) by which the minister puts a question to the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration and reporting duty fixed by the establishing instrument. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership | Grouping: who sits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Chair | The member who convenes, frames the question and speaks for the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Appointed Member | The member appointed by the minister for expertise or standing (*gakushiki keikensha*). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Ex Officio Official | The official who sits by office, connecting the council to the ministry's files and budget. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Industry Member | The firm, association or peak-federation representative whose consent the policy needs. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Academic Member | The university or research representative who supplies evidence and judgement. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Membership `(→ Part)` Secretariat | The ministry staff that prepares the agenda, evidence and drafts. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` | Grouping: the work of the council. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Plenary Deliberation | The full council's discussion and adoption of its reply. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Bukai Working Group | A sub-council preparing a question for the plenary, where most technical work happens. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Hearing | The structured taking of evidence from firms, associations, experts and the public. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` `Activity` `(→ Kind)` Drafting | The conversion of deliberation into a formal reply, usually by the secretariat. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product | Grouping: what the council issues. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Tōshin | The formal reply to the minister's consultation: the council's opinion with reasons. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Report | An interim or working report feeding the reply or the ministry's process. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Recommendation | A proposal on a question the council was not formally asked but chose to address. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Product `(→ Part)` Minutes | The published record of members, agenda and deliberation. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation | Grouping: the ties that give the reply force and limits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Minister | The consulting authority: it frames the question and receives the reply. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Ministry | The administration whose budget, draft bills and files the council's work enters. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Industry Association | The organised private counterpart that supplies members, data and positions. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Shingikai `(→ Part)` Relation `(→ Part)` Public | The transparency relation: published membership, agenda and minutes. |
+(TBD)
 
 ## Forms
 

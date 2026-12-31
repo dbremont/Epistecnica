@@ -5,6 +5,32 @@ qa:
  - Which indicators actually predict function, and which are only easy to measure?
  - Can soil health be improved without adding organic matter, and can it be maintained without removing land from production?
  - If crop rotation builds soil health, how should pasture be read — a system with almost no rotation by definition that nonetheless maintains soil?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Soil health belongs to `Technical Element (→ Kind) Technical Quality` — the degree to which desirable technical properties are possessed under relevant conditions.**
+
+  It is not a `Technical Property` in the narrow sense: a property is something the soil has (clay content, pH), while a quality is a judgement about how well the soil performs against a purpose. The distinction matters because every indicator of soil health is a property, and the step from the indicators to the judgement is where the concept earns or loses its keep.
+
+  ### What is this technical instance?
+
+  > A soil that holds structure when it rains, takes water in rather than shedding it, cycles nutrients without leaking them, supports a diverse microbial community, and yields a crop without degrading under the next season — that soil is healthy in the agronomic sense. A compacted, crusted, acidified soil with a thin biological community and a low organic-matter reserve is not, even if its chemical analysis shows adequate nutrients.
+
+  The concept is deliberately integrative. It says that the physical, chemical and biological condition of the soil cannot be managed separately: compaction reduces root exploration, which reduces nutrient uptake, which shows up as a chemical deficiency; loss of organic matter reduces aggregate stability, which increases erosion, which removes the nutrient-rich topsoil. Each indicator is a window on the same system.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  The quality is assessed through three indicator families, and managed through the practices that move them:
+
+  | Family | What it measures | Indicators |
+  | --- | --- | --- |
+  | **Physical** | The architecture of the soil | aggregate stability, bulk density, compaction, infiltration, water-holding capacity, crusting |
+  | **Chemical** | The supply and retention of nutrients | pH, organic carbon, cation-exchange capacity, available P and K, salinity, aluminium saturation |
+  | **Biological** | The living component | microbial biomass and respiration, earthworm counts, mycorrhizal colonisation, enzyme activity, organic-matter fractions |
+  | **Management** | The practices that move the indicators | organic amendments, cover crops, reduced tillage, rotation, liming, nutrient balance, drainage |
+
+  The indicators are not independent, and a minimum dataset has to be chosen for the purpose: a laboratory fertility test, a farmer's field assessment, and a monitoring programme for a watershed each need a different set. The [soil-analysis manual](/view.html?p=documents/books/oliveira-1979-manual-metodos-analise-solo.md) fixes the chemical conventions; the physical and biological indicators are far less standardised, which is one reason the concept is contested.
+END
 ---
 
 # Soil Health
@@ -15,30 +41,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Soil health belongs to `Technical Element (→ Kind) Technical Quality` — the degree to which desirable technical properties are possessed under relevant conditions.**
-
-It is not a `Technical Property` in the narrow sense: a property is something the soil has (clay content, pH), while a quality is a judgement about how well the soil performs against a purpose. The distinction matters because every indicator of soil health is a property, and the step from the indicators to the judgement is where the concept earns or loses its keep.
-
-### What is this technical instance?
-
-> A soil that holds structure when it rains, takes water in rather than shedding it, cycles nutrients without leaking them, supports a diverse microbial community, and yields a crop without degrading under the next season — that soil is healthy in the agronomic sense. A compacted, crusted, acidified soil with a thin biological community and a low organic-matter reserve is not, even if its chemical analysis shows adequate nutrients.
-
-The concept is deliberately integrative. It says that the physical, chemical and biological condition of the soil cannot be managed separately: compaction reduces root exploration, which reduces nutrient uptake, which shows up as a chemical deficiency; loss of organic matter reduces aggregate stability, which increases erosion, which removes the nutrient-rich topsoil. Each indicator is a window on the same system.
-
-### What is the recursive instance decomposition of this technical instance?
-
-The quality is assessed through three indicator families, and managed through the practices that move them:
-
-| Family | What it measures | Indicators |
-| --- | --- | --- |
-| **Physical** | The architecture of the soil | aggregate stability, bulk density, compaction, infiltration, water-holding capacity, crusting |
-| **Chemical** | The supply and retention of nutrients | pH, organic carbon, cation-exchange capacity, available P and K, salinity, aluminium saturation |
-| **Biological** | The living component | microbial biomass and respiration, earthworm counts, mycorrhizal colonisation, enzyme activity, organic-matter fractions |
-| **Management** | The practices that move the indicators | organic amendments, cover crops, reduced tillage, rotation, liming, nutrient balance, drainage |
-
-The indicators are not independent, and a minimum dataset has to be chosen for the purpose: a laboratory fertility test, a farmer's field assessment, and a monitoring programme for a watershed each need a different set. The [soil-analysis manual](/view.html?p=documents/books/oliveira-1979-manual-metodos-analise-solo.md) fixes the chemical conventions; the physical and biological indicators are far less standardised, which is one reason the concept is contested.
+(TBD)
 
 ## Assessment
 

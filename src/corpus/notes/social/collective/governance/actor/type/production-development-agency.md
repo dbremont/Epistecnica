@@ -4,6 +4,53 @@ qa:
   - ARP finances firms, restructures them and supervises sixty-two companies. At what point does a light development agency become a holding company?
   - The agency manages two special economic zones as well as its loan book. Is zone administration a development instrument, or a residual property portfolio nobody else wanted?
   - A light-horizontal agency can lend to any sector. What stops it from becoming the lender of last resort for every firm the market refuses?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **A PDA belongs to the `Public Organization` social element type, Kind of `Public Agency`** — the operational arm executing a mandated function at arm's length from the ministry that owns the policy. Its layer is **Ontic** where the agency, its capital, its loan book and its land exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and the state's ownership. Its facet is **political and economic**: the state constitutes it to make productive investment happen.
+
+  The **legal form** varies and does not change the type: an agency, a statutory body or a wholly state-owned joint-stock company (ARP S.A.) are all shells for the same arm's-length operational mandate.
+
+  Readable secondarily as a **State-Owned Enterprise** (it may hold shares), a **Development Finance Institution** (it lends and guarantees) and a **Holding Company** (it may supervise a group). Those are readings, not second roots; the tree below types it once as the public agency it is.
+
+  ### What is this social instance?
+
+  > An agency with a mixed portfolio: loans and guarantees for firms, restructuring strategies for companies in difficulty, equity and venture instruments, industrial land and production halls in special economic zones, administration of investment incentives, and support for innovation and cluster projects. It is the residual instrument of productive policy — whatever the ministry and the bank do not carry — held together by a mandate to make investment happen in firms the market will not finance alone.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one production development agency type, decomposed at middle depth — its warrant, its instruments, its portfolio and its relations. Particular agencies are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names an instrument, a portfolio class or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency | Public or state-owned agency supporting productive development across sectors. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant | The instrument that constitutes the agency and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Mandate | The productive-development purpose and the territory or sectors it covers. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Ownership | The state's ownership or control, and the ministry that exercises it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Legal Form | The agency, statutory body or wholly state-owned company through which the mandate is exercised. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Supervision | The reporting, audit and board-appointment regime that holds the agency to its mandate. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument | Grouping: the means the agency uses. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Loan | Direct lending to firms, usually on policy terms and for investment, working capital or contracts. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Guarantee | Credit enhancement for firms the market will not finance alone. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Equity | Capital participation, usually without operational control. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Restructuring | Turnaround strategies and their implementation for firms in difficulty. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Industrial Land | Investment areas, production halls and the sites the agency develops or leases. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Incentive Administration | The award and monitoring of tax relief and other investment incentives. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio | Grouping: what the agency holds as a result of its instruments. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Client Firm | The firm financed, guaranteed or restructured. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Holding | The equity stakes the agency retains, and the group supervision they require. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Special Economic Zone | The zone the agency manages, and the land and incentives inside it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation | Grouping: the bodies it works with. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Ministry | The supervisor that sets the mandate and the budget. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Development Bank | The wholesale financier that funds or co-finances the agency's lending. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Firm | The client: the firm financed, restructured or housed. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Zone Authority | The special-economic-zone or investment-zone administration the agency works with. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Regional Authority | The local and regional bodies that host the land, the zones and the firms. |
+END
 ---
 
 # Production Development Agency (PDA)
@@ -16,51 +63,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**A PDA belongs to the `Public Organization` social element type, Kind of `Public Agency`** — the operational arm executing a mandated function at arm's length from the ministry that owns the policy. Its layer is **Ontic** where the agency, its capital, its loan book and its land exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and the state's ownership. Its facet is **political and economic**: the state constitutes it to make productive investment happen.
-
-The **legal form** varies and does not change the type: an agency, a statutory body or a wholly state-owned joint-stock company (ARP S.A.) are all shells for the same arm's-length operational mandate.
-
-Readable secondarily as a **State-Owned Enterprise** (it may hold shares), a **Development Finance Institution** (it lends and guarantees) and a **Holding Company** (it may supervise a group). Those are readings, not second roots; the tree below types it once as the public agency it is.
-
-### What is this social instance?
-
-> An agency with a mixed portfolio: loans and guarantees for firms, restructuring strategies for companies in difficulty, equity and venture instruments, industrial land and production halls in special economic zones, administration of investment incentives, and support for innovation and cluster projects. It is the residual instrument of productive policy — whatever the ministry and the bank do not carry — held together by a mandate to make investment happen in firms the market will not finance alone.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one production development agency type, decomposed at middle depth — its warrant, its instruments, its portfolio and its relations. Particular agencies are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names an instrument, a portfolio class or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency | Public or state-owned agency supporting productive development across sectors. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant | The instrument that constitutes the agency and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Mandate | The productive-development purpose and the territory or sectors it covers. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Ownership | The state's ownership or control, and the ministry that exercises it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Legal Form | The agency, statutory body or wholly state-owned company through which the mandate is exercised. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Warrant `(→ Part)` Supervision | The reporting, audit and board-appointment regime that holds the agency to its mandate. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument | Grouping: the means the agency uses. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Loan | Direct lending to firms, usually on policy terms and for investment, working capital or contracts. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Guarantee | Credit enhancement for firms the market will not finance alone. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Equity | Capital participation, usually without operational control. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Restructuring | Turnaround strategies and their implementation for firms in difficulty. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Industrial Land | Investment areas, production halls and the sites the agency develops or leases. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Instrument `(→ Part)` Incentive Administration | The award and monitoring of tax relief and other investment incentives. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio | Grouping: what the agency holds as a result of its instruments. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Client Firm | The firm financed, guaranteed or restructured. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Holding | The equity stakes the agency retains, and the group supervision they require. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Portfolio `(→ Part)` Special Economic Zone | The zone the agency manages, and the land and incentives inside it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation | Grouping: the bodies it works with. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Ministry | The supervisor that sets the mandate and the budget. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Development Bank | The wholesale financier that funds or co-finances the agency's lending. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Firm | The client: the firm financed, restructured or housed. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Zone Authority | The special-economic-zone or investment-zone administration the agency works with. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Production Development Agency `(→ Part)` Relation `(→ Part)` Regional Authority | The local and regional bodies that host the land, the zones and the firms. |
+(TBD)
 
 ## The light-horizontal form
 

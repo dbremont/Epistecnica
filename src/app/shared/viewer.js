@@ -154,17 +154,46 @@
         return p.split('/').map(encodeURIComponent).join('/');
     }
 
-    /* Split optional `---` front matter off; read `tags: [...]` and `qa:`. */
+    /* Split optional `---` front matter off; read `tags: [...]`, `qa:` and the
+       hidden formulation block — either `decomposition: BEGIN ... END` or the
+       older `formulation: |` block scalar — shown behind the reader's
+       formulation button. */
     function stripFrontMatter(md) {
         var tags = [];
         var qa = [];
+        var formulation = null;
         var body = md;
         var fm = md.match(/^---\n([\s\S]*?)\n---\n/);
         if (fm) {
             var lines = fm[1].split('\n');
             var inQa = false;
+            var inFormulation = false;
+            var inDecomp = false;
+            var fmLines = [];
+            var decompLines = [];
             for (var i = 0; i < lines.length; i++) {
-                var line = lines[i].trim();
+                var rawLine = lines[i];
+                if (inDecomp) {
+                    if (rawLine.trim() === 'END') {
+                        var indents = decompLines.filter(function (l) { return l.trim() !== ''; })
+                            .map(function (l) { return l.match(/^\s*/)[0].length; });
+                        var cut = indents.length ? Math.min.apply(null, indents) : 0;
+                        formulation = decompLines.map(function (l) {
+                            return l.slice(Math.min(cut, l.match(/^\s*/)[0].length));
+                        }).join('\n').replace(/\s+$/, '');
+                        inDecomp = false;
+                        continue;
+                    }
+                    decompLines.push(rawLine);
+                    continue;
+                }
+                if (inFormulation) {
+                    if (rawLine.trim() === '') { fmLines.push(''); continue; }
+                    if (/^  /.test(rawLine)) { fmLines.push(rawLine.slice(2)); continue; }
+                    formulation = fmLines.join('\n').replace(/\s+$/, '');
+                    inFormulation = false;
+                }
+                var line = rawLine.trim();
                 if (inQa) {
                     var qm = line.match(/^-\s+(.+)$/);
                     if (qm) {
@@ -175,6 +204,16 @@
                     if (!line) continue;
                     inQa = false;
                 }
+                if (/^decomposition:\s*BEGIN\s*$/.test(line)) {
+                    inDecomp = true;
+                    decompLines = [];
+                    continue;
+                }
+                if (/^formulation:\s*\|\s*$/.test(line)) {
+                    inFormulation = true;
+                    fmLines = [];
+                    continue;
+                }
                 if (/^qa:\s*$/.test(line)) { inQa = true; continue; }
                 var tm = line.match(/^tags:\s*\[(.*)\]\s*$/);
                 if (tm) {
@@ -184,9 +223,10 @@
                     });
                 }
             }
+            if (inFormulation) formulation = fmLines.join('\n').replace(/\s+$/, '');
             body = md.slice(fm[0].length);
         }
-        return { body: body, tags: tags, qa: qa };
+        return { body: body, tags: tags, qa: qa, formulation: formulation };
     }
 
     /* Notes typeset corpus `$…$` math: stash TeX regions before marked so
@@ -219,21 +259,20 @@
         });
     }
 
-    /* ---------- QA list (front-matter `qa:` metadata) ---------- */
+    /* ---------- metadata modal: QA list and front-matter formulation ---------- */
 
-    function openQa(title, qa) {
-        var list = document.getElementById('qa-list');
-        if (window.MathJax && MathJax.typesetClear) MathJax.typesetClear([list]);
+    function openModal(eyebrow, title, html) {
+        var body = document.getElementById('qa-body');
+        if (window.MathJax && MathJax.typesetClear) MathJax.typesetClear([body]);
+        document.getElementById('qa-eyebrow').textContent = eyebrow || 'Questions';
         document.getElementById('qa-title').textContent = title;
-        list.innerHTML = qa.map(function (q) {
-            return '<li>' + esc(q) + '</li>';
-        }).join('');
-        if (window.renderTeX) renderTeX(list);
+        body.innerHTML = html;
+        if (window.renderTeX) renderTeX(body);
         document.getElementById('qa-overlay').classList.add('open');
         document.getElementById('qa-modal').classList.add('open');
     }
 
-    function closeQa() {
+    function closeModal() {
         document.getElementById('qa-overlay').classList.remove('open');
         document.getElementById('qa-modal').classList.remove('open');
     }
@@ -243,13 +282,28 @@
         var btn = document.getElementById('meta-qa');
         btn.hidden = false;
         btn.textContent = 'QA · ' + qa.length;
-        btn.onclick = function () { openQa(title, qa); };
+        btn.onclick = function () {
+            openModal('QA', title, '<ul class="qa-list">' + qa.map(function (q) {
+                return '<li>' + esc(q) + '</li>';
+            }).join('') + '</ul>');
+        };
     }
 
-    document.getElementById('qa-overlay').addEventListener('click', closeQa);
-    document.getElementById('qa-close').addEventListener('click', closeQa);
+    function wireFormulation(title, formulation) {
+        if (!formulation) return;
+        var btn = document.getElementById('meta-formulation');
+        if (!btn) return;
+        btn.hidden = false;
+        btn.textContent = 'formulation';
+        btn.onclick = function () {
+            openModal('Formulation', title, '<div class="markdown-body formulation-body">' + renderMd(formulation) + '</div>');
+        };
+    }
+
+    document.getElementById('qa-overlay').addEventListener('click', closeModal);
+    document.getElementById('qa-close').addEventListener('click', closeModal);
     document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closeQa();
+        if (e.key === 'Escape') closeModal();
     });
 
     /* ---------- per-file changelog history ---------- */
@@ -597,6 +651,7 @@
                 document.getElementById('meta-raw').setAttribute('href', kind.fetchUrl(name));
                 renderTags(fm.tags);
                 wireQa(title, fm.qa);
+                wireFormulation(title, fm.formulation);
                 getChangelog(name).then(function (list) { wireHistory(kind, kind.historyPath(name), list); });
 
                 document.getElementById('note-body').innerHTML = kind.tex ? renderMd(md) : marked.parse(md);

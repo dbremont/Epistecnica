@@ -4,6 +4,54 @@ qa:
  - Is a pathogen a kind of organism or a role an organism plays?
  - A virus is not autopoietic and a prion is not alive. What do they share with a fungus that makes the same word fit?
  - Does virulence belong to the pathogen or to the interaction?
+decomposition: BEGIN
+  ### What natural element type does this pathogen instance belong to?
+
+  **Pathogen belongs to `Ontic Element (→ Kind) Entity` — a unit treated as a thing that can be counted, referred to and related — readable as an `Agent`, the entity that acts on the host.**
+
+  The role reading is the precise one: a pathogen is an organism (or virus, or prion) **considered under its capacity to cause disease**. It is not a `Substance` (the pathogen is the entity, not the stuff it is made of), not a `Natural System` (it can be a single cell), and not a taxonomic kind — the classes below are the taxa that most often play the role, not the role itself.
+
+  The boundary against a **parasite** is convention and degree: parasitism is the general way of life, pathogenicity is the subset that damages the host enough to produce disease. The boundary against a **saprophyte** is the host's state: the same organism decomposes dead tissue and attacks living tissue when the plant is wounded or stressed.
+
+  ### What is this natural instance?
+
+  > Viruses, viroids and prions at the non-cellular edge; bacteria, fungi and oomycetes, protozoa, and helminths at the cellular one — plus the phytoplasmas and nematodes that specialise on plants. What they share is not a body plan but an operation: they multiply in or on a host, obtain resources from it, and damage it — by consuming it, by killing its cells, by producing toxins, by blocking its transport, or by provoking a response that harms the host itself.
+
+  ### What is the recursive instance decomposition of this pathogen instance?
+
+  > Boundary: the role and the entities that play it — the classes, the attributes that decide whether an encounter becomes a disease, and the mechanisms by which damage is done, with the host and environment as the bound. The host's own defence belongs to the plant or animal note; the disease as a process is read as the causal chain in the Plant Health section of the host note.
+  >
+  > Stopping rule: a row is terminal when it names a class of agent, a measured attribute, a named mechanism or a named bound.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the virion, spore or cell is **micro**; the infection and the host population are **meso**; the epidemic and the reservoir landscape are **macro**. Limitation checklist for the segment: **Complexity** (host, agent and environment interacting), **Nonlinearity** (a threshold dose and an immune response), **Uncertainty** (strain variation and imperfect diagnosis), **Partial Observability** (latent and asymptomatic carriage), **Scale** (the same agent is a cell, an infection and an epidemic), **Measurement Disturbance** (sampling and isolation select the organisms they detect).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen | The disease-causing role, read across the entities that play it. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class | Grouping: the kinds of entity that play the role. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Virus | Obligate intracellular replicator; not autopoietic, filed at the organism borderline by convention. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Viroid | A naked circular RNA that replicates in the host — smaller than a virus, and a plant pathogen. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Prion | A misfolded protein that propagates its conformation — the non-living edge of the class. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Bacterium | Prokaryotic cell: the wound, food and respiratory pathogen of the class. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Fungus and Oomycete | Filamentous or single-celled eukaryotes: the largest share of plant disease. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Protozoan | Single-celled eukaryote, including the vector-borne parasites of humans and animals. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Helminth | Parasitic worm: a multicellular animal pathogen, and a crop pest at the nematode end. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Phytoplasma | Wall-less bacterium restricted to phloem and insect vectors — a plant pathogen class of its own. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` | Grouping: the properties that decide whether an encounter becomes disease. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Host Range | The set of hosts the agent can infect — narrow specialists and broad generalists. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Virulence | The degree of damage the agent produces in a given host — a property of the interaction, not of the agent alone. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Transmission Route | Contact, airborne, water, food, vector, seed or wound — the route fixes the control. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Infectious Dose | The number of agents needed to establish infection — the reason exposure is a variable. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Environmental Survival | How long the agent persists outside the host — the reservoir's memory. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` | Grouping: how the agent produces damage. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Adhesion and Colonisation | Attachment to the host surface and establishment in its tissue. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Toxin Production | Molecules that damage host cells, block transport or disrupt membranes. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Immune Evasion | Concealment, suppression or subversion of the host's defence. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Nutrient Extraction | Withdrawal of water, sugars or minerals through a feeding structure. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` | Grouping: the conditions that decide whether the encounter becomes disease. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` `(→ Instance)` Susceptible Host | The host state — genetics, age, wounds, stress — that admits the agent. |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` `(→ Instance)` Favourable Conditions | Temperature, moisture and vectors that let the agent reach and establish. |
+END
 ---
 
 # Pathogen
@@ -14,52 +62,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this pathogen instance belong to?
-
-**Pathogen belongs to `Ontic Element (→ Kind) Entity` — a unit treated as a thing that can be counted, referred to and related — readable as an `Agent`, the entity that acts on the host.**
-
-The role reading is the precise one: a pathogen is an organism (or virus, or prion) **considered under its capacity to cause disease**. It is not a `Substance` (the pathogen is the entity, not the stuff it is made of), not a `Natural System` (it can be a single cell), and not a taxonomic kind — the classes below are the taxa that most often play the role, not the role itself.
-
-The boundary against a **parasite** is convention and degree: parasitism is the general way of life, pathogenicity is the subset that damages the host enough to produce disease. The boundary against a **saprophyte** is the host's state: the same organism decomposes dead tissue and attacks living tissue when the plant is wounded or stressed.
-
-### What is this natural instance?
-
-> Viruses, viroids and prions at the non-cellular edge; bacteria, fungi and oomycetes, protozoa, and helminths at the cellular one — plus the phytoplasmas and nematodes that specialise on plants. What they share is not a body plan but an operation: they multiply in or on a host, obtain resources from it, and damage it — by consuming it, by killing its cells, by producing toxins, by blocking its transport, or by provoking a response that harms the host itself.
-
-### What is the recursive instance decomposition of this pathogen instance?
-
-> Boundary: the role and the entities that play it — the classes, the attributes that decide whether an encounter becomes a disease, and the mechanisms by which damage is done, with the host and environment as the bound. The host's own defence belongs to the plant or animal note; the disease as a process is read as the causal chain in the Plant Health section of the host note.
->
-> Stopping rule: a row is terminal when it names a class of agent, a measured attribute, a named mechanism or a named bound.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the virion, spore or cell is **micro**; the infection and the host population are **meso**; the epidemic and the reservoir landscape are **macro**. Limitation checklist for the segment: **Complexity** (host, agent and environment interacting), **Nonlinearity** (a threshold dose and an immune response), **Uncertainty** (strain variation and imperfect diagnosis), **Partial Observability** (latent and asymptomatic carriage), **Scale** (the same agent is a cell, an infection and an epidemic), **Measurement Disturbance** (sampling and isolation select the organisms they detect).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen | The disease-causing role, read across the entities that play it. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class | Grouping: the kinds of entity that play the role. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Virus | Obligate intracellular replicator; not autopoietic, filed at the organism borderline by convention. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Viroid | A naked circular RNA that replicates in the host — smaller than a virus, and a plant pathogen. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Prion | A misfolded protein that propagates its conformation — the non-living edge of the class. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Bacterium | Prokaryotic cell: the wound, food and respiratory pathogen of the class. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Fungus and Oomycete | Filamentous or single-celled eukaryotes: the largest share of plant disease. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Protozoan | Single-celled eukaryote, including the vector-borne parasites of humans and animals. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Helminth | Parasitic worm: a multicellular animal pathogen, and a crop pest at the nematode end. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Kind)` Pathogen Class `(→ Instance)` Phytoplasma | Wall-less bacterium restricted to phloem and insect vectors — a plant pathogen class of its own. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` | Grouping: the properties that decide whether an encounter becomes disease. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Host Range | The set of hosts the agent can infect — narrow specialists and broad generalists. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Virulence | The degree of damage the agent produces in a given host — a property of the interaction, not of the agent alone. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Transmission Route | Contact, airborne, water, food, vector, seed or wound — the route fixes the control. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Infectious Dose | The number of agents needed to establish infection — the reason exposure is a variable. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Attribute)` `(→ Instance)` Environmental Survival | How long the agent persists outside the host — the reservoir's memory. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` | Grouping: how the agent produces damage. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Adhesion and Colonisation | Attachment to the host surface and establishment in its tissue. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Toxin Production | Molecules that damage host cells, block transport or disrupt membranes. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Immune Evasion | Concealment, suppression or subversion of the host's defence. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Component)` `Mechanism` `(→ Instance)` Nutrient Extraction | Withdrawal of water, sugars or minerals through a feeding structure. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` | Grouping: the conditions that decide whether the encounter becomes disease. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` `(→ Instance)` Susceptible Host | The host state — genetics, age, wounds, stress — that admits the agent. |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Instance)` Pathogen `(→ Bound)` `Environment` `(→ Instance)` Favourable Conditions | Temperature, moisture and vectors that let the agent reach and establish. |
+(TBD)
 
 ## The Classes
 

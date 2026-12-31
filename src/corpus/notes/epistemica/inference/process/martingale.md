@@ -1,5 +1,98 @@
 ---
 tags: [note, probability, stochastic-process]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > The **martingale instance** is the probability-theoretic concept that discriminates adapted integrable processes by a conditional-expectation invariance. On a filtered probability space $(\Omega,\mathcal{F},P,\{\mathcal{F}_n\}_{n\ge 0})$, a process $\{X_n\}_{n\ge 0}$ is a martingale when three conditions hold:
+  >
+  > 1. **Integrability** — $\mathbb{E}[|X_n|]<\infty$ for every $n$.
+  > 2. **Adaptedness** — $X_n$ is $\mathcal{F}_n$-measurable: its value is known by time $n$, with no look-ahead.
+  > 3. **Martingale property** — $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$ almost surely.
+  >
+  > The third condition is the concept's core: the best forecast of the next value, given everything observed so far, is the present value. The first two make that forecast well defined and honest.
+
+  > The compact statement is:
+  >
+  > **Martingale: Adapted Integrable Process × Filtration → Conditional-Expectation Invariance → No Predictable Drift.**
+  >
+  > - **Adapted integrable process** — the bearer of the property.
+  > - **Filtration** — the information relative to which the forecast is taken.
+  > - **Conditional-expectation invariance** — $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$.
+  > - **No predictable drift** — the operational reading: no strategy using the available information can expect a gain from the process alone.
+
+  > The continuous-time form replaces the index $n$ by $t\in[0,\infty)$ and requires a right-continuous filtration with the usual conditions and path regularity; the defining equality is the same. The concept is closely tied to the **random walk** but is not one: a symmetric random walk is a martingale, while a random walk is a process.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: **`Epistemic Construction` → `Concept`** — a constructed discriminator of aspects of the segment. Martingale is a concept in the probability framework: it singles out a class of processes by an invariance of their conditional expectations, and it is used to describe, compare, and reason about them.
+
+  > `readable as` a **`Description`** — the formal conditional-expectation statement is a structured affirmation about the process. `readable as` an **`Epistemic Criterion`** — the same statement functions as a test of fairness, a standard a process must satisfy before it is treated as driftless. `readable as` an **`Epistemic Standard`** when the property is imposed on a model (for example, discounted prices under a risk-neutral measure).
+
+  > It is not a process type. A martingale is a **property** of a stochastic process relative to a filtration; the process is the bearer. The note therefore decomposes the concept, not a class of processes.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > Yes, in five ways the decomposition keeps apart.
+
+  > **One — property or process.** "Martingale" is routinely used as a noun for a process ("a martingale"), but the definiendum is a property: adaptedness, integrability, and the conditional-expectation equality. A random walk is a process; being a martingale is a property that process may have. The note types the concept and keeps the process as the bearer.
+
+  > **Two — concept, description, or criterion.** The concept is the discriminator; the formal statement is a description; the fairness test is a criterion. The three are the same content read at different epistemic roles. The note declares `Concept` primary and keeps the other readings as prose.
+
+  > **Three — discrete or continuous time.** Discrete-time martingales are indexed by $n\in\mathbb{N}$; continuous-time martingales by $t\in[0,\infty)$ with a right-continuous filtration and path regularity conditions. These are two realizations of one concept, not two concepts; the note states the discrete-time definition and notes the continuous-time extension.
+
+  > **Four — martingale, submartingale, supermartingale.** The three differ only in the direction of the inequality: equality, $\ge$, and $\le$. They are variants of one family, not rival definitions.
+
+  > **Five — the gambling false friend.** The "martingale" betting strategy (double the stake after a loss) is not a martingale in the probability sense. It is a staking rule whose unbounded stakes can violate integrability and the conditions of optional stopping. The note excludes it from the concept and treats it in QA.
+
+  > The ambiguity is resolved by declaration: `Concept` primary, the property reading as the bearer's relation, the discrete/continuous and sub/super variants as realizations, and the betting strategy as a false friend.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > **Boundary.** This table decomposes one epistemic instance — the martingale concept — into its defining property, its information structure, its fair-game interpretation, its taxonomy of variants, the representational system it is stated in, the aspect it represents, the evaluation that tests it, and the standard that governs it. Adjacent concepts — random walk, Markov process, submartingale, supermartingale, optional stopping — are named but not decomposed here; they carry their own notes or their own QA.
+  >
+  > **Stopping rule.** A row is terminal when it names a concrete condition, concept, representation element, observable, check, or standard. The defining conditions are expanded one level further — into what each condition requires — and no further.
+  >
+  > **Identity.** Instance Tree Path holds instances only — never epistemic element types; every path is unique, and no type segment terminates a branch.
+  >
+  > **Typing.** The root type is `Concept`, reached through `Epistemic Construction`; the grouping segments name types licensed by the guide's permitted link forms. The defining property, the filtration, the fair-game interpretation, and the taxonomy are constituent concepts; the probability space, conditional expectation, and stochastic process are representation elements; the fair-game behavior is the represented observable; the fairness check and the measure-theoretic standard are the evaluation and the governing standard.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale | The concept: an adapted integrable process whose conditional expectation of the next value equals the current value. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` | Grouping: the constituent constructions of the concept. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property | The defining property: the conditional-expectation invariance that discriminates martingales from other processes. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Integrability Condition | The requirement that $\mathbb{E}[|X_n|]<\infty$ for every $n$, so the conditional expectation is defined. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Adaptedness Condition | The requirement that $X_n$ is $\mathcal{F}_n$-measurable: the value is known by time $n$, with no look-ahead. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Conditional-Expectation Equality | The requirement that $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$ almost surely. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Filtration | The increasing family of $\sigma$-algebras that encodes the information available at each time. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Fair-Game Interpretation | The reading of the property as the absence of a predictable gain: the game is fair when the expected next fortune equals the present fortune. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy | Grouping: the variants of the property. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Submartingale | The variant with $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]\ge X_n$: a favorable game, expected value non-decreasing. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Supermartingale | The variant with $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]\le X_n$: an unfavorable game, expected value non-increasing. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` | Grouping: the sign system in which the concept is stated. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Probability Space | The triple $(\Omega,\mathcal{F},P)$ on which the process and its conditional expectations are defined. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Conditional Expectation | The operator $\mathbb{E}[\cdot\mid\mathcal{F}_n]$ that formalizes the forecast given the past. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Stochastic Process | The indexed family $\{X_n\}$ that carries the property. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Represents) `Observable` (→ Instance) Fair-Game Process Behavior | The represented feature: the absence of a predictable drift in the process's conditional mean. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Evaluated By) `Validation` (→ Instance) Fairness Check | The check that the conditional-expectation equality, integrability, and adaptedness hold for the declared filtration. |
+  | `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Governed By) `Epistemic Standard` (→ Instance) Measure-Theoretic Probability Standard | The Kolmogorov axiomatization and the measure-theoretic definition of conditional expectation that govern the concept. |
+
+  ### What is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > **Verdicts.** The concept is formally precise and inferentially productive: it passes Conceptual Identification, Definitional Clarity, Conceptual Determinacy, Internal Consistency, and Purpose Adequacy when the filtered probability space is declared. Its reach is partial in two respects — it represents the conditional mean but not the process's volatility, dependence, or tail behaviour, and it is usually imposed as a model assumption rather than measured from data. The ordinary-language "fair game" gloss is intuitive but hides the filtration-relativity that the definition makes explicit.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | **Conceptual Identification** | Pass | The note distinguishes the martingale from a random walk (a process), a Markov process (a memory property), the sub/supermartingale variants (inequality direction), and the gambling betting strategy (a false friend). |
+  | **Definitional Clarity** | Pass | The three conditions — integrability, adaptedness, conditional-expectation equality — are stated formally; the informal "fair game" gloss is suggestive but is not used as the definition. |
+  | **Conceptual Determinacy** | Pass | Once the filtration and the integrability condition are declared, the concept has exact boundary rules; without them the equality is undefined or vacuous. The note makes that dependence explicit. |
+  | **Internal Consistency** | Pass | Integrability and adaptedness make the conditional expectation well defined; the sub/super variants differ only by the inequality direction; the continuous-time extension preserves the same defining equality. |
+  | **Representational Adequacy** | Partial | The concept represents the conditional mean, not the full law: volatility, dependence, tails, and path behaviour are outside it. Two processes with the same martingale property can differ in every other respect. |
+  | **Purpose Adequacy** | Pass | For fair-game modelling, optional stopping, risk-neutral pricing, and sequential inference the concept is exactly the right discriminator; it is inadequate as a standalone model of asset prices or of real-world gambles. |
+  | **Boundary Differentiation** | Pass | The boundary with the random walk, the Markov process, the sub/supermartingale, and the betting strategy is stated explicitly in the ambiguity section. |
+  | **Inferential Productivity** | Pass | The property supports optional stopping, Doob's convergence theorems, martingale representation, and concentration inequalities — a substantial inferential yield from three defining conditions. |
+  | **Operationalizability** | Partial | The property is difficult to test empirically: it requires the filtration and conditional expectations, so it is usually assumed in a model rather than estimated from observations. |
+END
 ---
 
 # Martingale
@@ -10,97 +103,7 @@ tags: [note, probability, stochastic-process]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> The **martingale instance** is the probability-theoretic concept that discriminates adapted integrable processes by a conditional-expectation invariance. On a filtered probability space $(\Omega,\mathcal{F},P,\{\mathcal{F}_n\}_{n\ge 0})$, a process $\{X_n\}_{n\ge 0}$ is a martingale when three conditions hold:
->
-> 1. **Integrability** — $\mathbb{E}[|X_n|]<\infty$ for every $n$.
-> 2. **Adaptedness** — $X_n$ is $\mathcal{F}_n$-measurable: its value is known by time $n$, with no look-ahead.
-> 3. **Martingale property** — $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$ almost surely.
->
-> The third condition is the concept's core: the best forecast of the next value, given everything observed so far, is the present value. The first two make that forecast well defined and honest.
-
-> The compact statement is:
->
-> **Martingale: Adapted Integrable Process × Filtration → Conditional-Expectation Invariance → No Predictable Drift.**
->
-> - **Adapted integrable process** — the bearer of the property.
-> - **Filtration** — the information relative to which the forecast is taken.
-> - **Conditional-expectation invariance** — $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$.
-> - **No predictable drift** — the operational reading: no strategy using the available information can expect a gain from the process alone.
-
-> The continuous-time form replaces the index $n$ by $t\in[0,\infty)$ and requires a right-continuous filtration with the usual conditions and path regularity; the defining equality is the same. The concept is closely tied to the **random walk** but is not one: a symmetric random walk is a martingale, while a random walk is a process.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: **`Epistemic Construction` → `Concept`** — a constructed discriminator of aspects of the segment. Martingale is a concept in the probability framework: it singles out a class of processes by an invariance of their conditional expectations, and it is used to describe, compare, and reason about them.
-
-> `readable as` a **`Description`** — the formal conditional-expectation statement is a structured affirmation about the process. `readable as` an **`Epistemic Criterion`** — the same statement functions as a test of fairness, a standard a process must satisfy before it is treated as driftless. `readable as` an **`Epistemic Standard`** when the property is imposed on a model (for example, discounted prices under a risk-neutral measure).
-
-> It is not a process type. A martingale is a **property** of a stochastic process relative to a filtration; the process is the bearer. The note therefore decomposes the concept, not a class of processes.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> Yes, in five ways the decomposition keeps apart.
-
-> **One — property or process.** "Martingale" is routinely used as a noun for a process ("a martingale"), but the definiendum is a property: adaptedness, integrability, and the conditional-expectation equality. A random walk is a process; being a martingale is a property that process may have. The note types the concept and keeps the process as the bearer.
-
-> **Two — concept, description, or criterion.** The concept is the discriminator; the formal statement is a description; the fairness test is a criterion. The three are the same content read at different epistemic roles. The note declares `Concept` primary and keeps the other readings as prose.
-
-> **Three — discrete or continuous time.** Discrete-time martingales are indexed by $n\in\mathbb{N}$; continuous-time martingales by $t\in[0,\infty)$ with a right-continuous filtration and path regularity conditions. These are two realizations of one concept, not two concepts; the note states the discrete-time definition and notes the continuous-time extension.
-
-> **Four — martingale, submartingale, supermartingale.** The three differ only in the direction of the inequality: equality, $\ge$, and $\le$. They are variants of one family, not rival definitions.
-
-> **Five — the gambling false friend.** The "martingale" betting strategy (double the stake after a loss) is not a martingale in the probability sense. It is a staking rule whose unbounded stakes can violate integrability and the conditions of optional stopping. The note excludes it from the concept and treats it in QA.
-
-> The ambiguity is resolved by declaration: `Concept` primary, the property reading as the bearer's relation, the discrete/continuous and sub/super variants as realizations, and the betting strategy as a false friend.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> **Boundary.** This table decomposes one epistemic instance — the martingale concept — into its defining property, its information structure, its fair-game interpretation, its taxonomy of variants, the representational system it is stated in, the aspect it represents, the evaluation that tests it, and the standard that governs it. Adjacent concepts — random walk, Markov process, submartingale, supermartingale, optional stopping — are named but not decomposed here; they carry their own notes or their own QA.
->
-> **Stopping rule.** A row is terminal when it names a concrete condition, concept, representation element, observable, check, or standard. The defining conditions are expanded one level further — into what each condition requires — and no further.
->
-> **Identity.** Instance Tree Path holds instances only — never epistemic element types; every path is unique, and no type segment terminates a branch.
->
-> **Typing.** The root type is `Concept`, reached through `Epistemic Construction`; the grouping segments name types licensed by the guide's permitted link forms. The defining property, the filtration, the fair-game interpretation, and the taxonomy are constituent concepts; the probability space, conditional expectation, and stochastic process are representation elements; the fair-game behavior is the represented observable; the fairness check and the measure-theoretic standard are the evaluation and the governing standard.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale | The concept: an adapted integrable process whose conditional expectation of the next value equals the current value. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` | Grouping: the constituent constructions of the concept. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property | The defining property: the conditional-expectation invariance that discriminates martingales from other processes. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Integrability Condition | The requirement that $\mathbb{E}[|X_n|]<\infty$ for every $n$, so the conditional expectation is defined. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Adaptedness Condition | The requirement that $X_n$ is $\mathcal{F}_n$-measurable: the value is known by time $n$, with no look-ahead. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Property (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Conditional-Expectation Equality | The requirement that $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$ almost surely. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Filtration | The increasing family of $\sigma$-algebras that encodes the information available at each time. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Fair-Game Interpretation | The reading of the property as the absence of a predictable gain: the game is fair when the expected next fortune equals the present fortune. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy | Grouping: the variants of the property. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Submartingale | The variant with $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]\ge X_n$: a favorable game, expected value non-decreasing. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale Taxonomy (→ Part) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Supermartingale | The variant with $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]\le X_n$: an unfavorable game, expected value non-increasing. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` | Grouping: the sign system in which the concept is stated. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Probability Space | The triple $(\Omega,\mathcal{F},P)$ on which the process and its conditional expectations are defined. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Conditional Expectation | The operator $\mathbb{E}[\cdot\mid\mathcal{F}_n]$ that formalizes the forecast given the past. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Stochastic Process | The indexed family $\{X_n\}$ that carries the property. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Represents) `Observable` (→ Instance) Fair-Game Process Behavior | The represented feature: the absence of a predictable drift in the process's conditional mean. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Evaluated By) `Validation` (→ Instance) Fairness Check | The check that the conditional-expectation equality, integrability, and adaptedness hold for the declared filtration. |
-| `Epistemic Element` (→ Kind) `Epistemic Construction` (→ Kind) `Concept` (→ Instance) Martingale (→ Governed By) `Epistemic Standard` (→ Instance) Measure-Theoretic Probability Standard | The Kolmogorov axiomatization and the measure-theoretic definition of conditional expectation that govern the concept. |
-
-### What is a critical conceptual evaluation of this `epistemic element instance`?
-
-> **Verdicts.** The concept is formally precise and inferentially productive: it passes Conceptual Identification, Definitional Clarity, Conceptual Determinacy, Internal Consistency, and Purpose Adequacy when the filtered probability space is declared. Its reach is partial in two respects — it represents the conditional mean but not the process's volatility, dependence, or tail behaviour, and it is usually imposed as a model assumption rather than measured from data. The ordinary-language "fair game" gloss is intuitive but hides the filtration-relativity that the definition makes explicit.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| **Conceptual Identification** | Pass | The note distinguishes the martingale from a random walk (a process), a Markov process (a memory property), the sub/supermartingale variants (inequality direction), and the gambling betting strategy (a false friend). |
-| **Definitional Clarity** | Pass | The three conditions — integrability, adaptedness, conditional-expectation equality — are stated formally; the informal "fair game" gloss is suggestive but is not used as the definition. |
-| **Conceptual Determinacy** | Pass | Once the filtration and the integrability condition are declared, the concept has exact boundary rules; without them the equality is undefined or vacuous. The note makes that dependence explicit. |
-| **Internal Consistency** | Pass | Integrability and adaptedness make the conditional expectation well defined; the sub/super variants differ only by the inequality direction; the continuous-time extension preserves the same defining equality. |
-| **Representational Adequacy** | Partial | The concept represents the conditional mean, not the full law: volatility, dependence, tails, and path behaviour are outside it. Two processes with the same martingale property can differ in every other respect. |
-| **Purpose Adequacy** | Pass | For fair-game modelling, optional stopping, risk-neutral pricing, and sequential inference the concept is exactly the right discriminator; it is inadequate as a standalone model of asset prices or of real-world gambles. |
-| **Boundary Differentiation** | Pass | The boundary with the random walk, the Markov process, the sub/supermartingale, and the betting strategy is stated explicitly in the ambiguity section. |
-| **Inferential Productivity** | Pass | The property supports optional stopping, Doob's convergence theorems, martingale representation, and concentration inequalities — a substantial inferential yield from three defining conditions. |
-| **Operationalizability** | Partial | The property is difficult to test empirically: it requires the filtration and conditional expectations, so it is usually assumed in a model rather than estimated from observations. |
+(TBD)
 
 ## QA
 

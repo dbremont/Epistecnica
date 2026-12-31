@@ -1,5 +1,51 @@
 ---
 tags: [note, nature, natural-system, human, behavior]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Natural System` at meso level of organization (System category), per the Tabular view.
+
+  ### What is this natural instance?
+
+  > Surface level study of the brain outputs.
+  >
+
+  > **Behavioral Science** is the interdisciplinary empirical and theoretical investigation of the principles governing the **observable and inferable behaviors of agents**, primarily biological, under various internal and external constraints. It integrates methods from experimental psychology, cognitive science, economics, sociology, anthropology, and neuroscience, employing formal modeling, statistical inference, and controlled experimentation to construct predictive and explanatory frameworks.
+  >
+
+  > **Behavioral Science** aims to identify lawful regularities, optimize interventions, and characterize decision-making, learning, adaptation, and social interaction within and across system levels (individual, dyadic, collective).
+  >
+
+  > **Behavioral Science** ≈ (Empirical Measurement + Theoretical Modeling) ∘ (Agent Behavior under Constraint)
+  >
+
+  > **Behavior**: Observable actions or responses of an organism that reflect underlying cognitive processes such as perception, decision-making, attention, learning, and motor planning. In cognitive science, behavior is both an output of internal processes and a source of data for inferring those processes.
+  >
+
+  > **Behavior** is the observable output or set of responses of a system or agent over time as a function of its internal state and external inputs or environment.
+  >
+
+  > Note: Behavior is both (one time output) and many times (pattern like habit, etc.).
+  >
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
+  natural instance. Root row below binds the placeholder; expansion not yet worked.
+
+  | Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | **Behavioral** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
+
+  Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
+  Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
+  Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
+
+  Secondary readings (kept as prose, never merged into the tree): readable as technique —
+  methods transforming or measuring this instance decompose under the technicarum grammar;
+  readable as social — actors and institutions drawn around it under the socialium grammar;
+  readable as epistemic — models and warrants about it under the epistemicarum grammar.
+END
 ---
 
 # Behavioral
@@ -8,50 +54,7 @@ tags: [note, nature, natural-system, human, behavior]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Natural System` at meso level of organization (System category), per the Tabular view.
-
-### What is this natural instance?
-
-> Surface level study of the brain outputs.
->
-
-> **Behavioral Science** is the interdisciplinary empirical and theoretical investigation of the principles governing the **observable and inferable behaviors of agents**, primarily biological, under various internal and external constraints. It integrates methods from experimental psychology, cognitive science, economics, sociology, anthropology, and neuroscience, employing formal modeling, statistical inference, and controlled experimentation to construct predictive and explanatory frameworks.
->
-
-> **Behavioral Science** aims to identify lawful regularities, optimize interventions, and characterize decision-making, learning, adaptation, and social interaction within and across system levels (individual, dyadic, collective).
->
-
-> **Behavioral Science** ≈ (Empirical Measurement + Theoretical Modeling) ∘ (Agent Behavior under Constraint)
->
-
-> **Behavior**: Observable actions or responses of an organism that reflect underlying cognitive processes such as perception, decision-making, attention, learning, and motor planning. In cognitive science, behavior is both an output of internal processes and a source of data for inferring those processes.
->
-
-> **Behavior** is the observable output or set of responses of a system or agent over time as a function of its internal state and external inputs or environment.
->
-
-> Note: Behavior is both (one time output) and many times (pattern like habit, etc.).
->
-
-### What is the recursive instance decomposition of this natural instance?
-
-Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
-natural instance. Root row below binds the placeholder; expansion not yet worked.
-
-| Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
-| --- | --- | --- | --- |
-| **Behavioral** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
-
-Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
-Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
-Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
-
-Secondary readings (kept as prose, never merged into the tree): readable as technique —
-methods transforming or measuring this instance decompose under the technicarum grammar;
-readable as social — actors and institutions drawn around it under the socialium grammar;
-readable as epistemic — models and warrants about it under the epistemicarum grammar.
+(TBD)
 
 ## Index Qaestionum
 

@@ -3,6 +3,117 @@ tags: [note, information]
 qa: 
  - What is the nature of the term `theory`  on 'Shannon Information Theory'?
  - ...
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  Shannon information theory is the mathematical theory of the representation, transmission, and compression of messages. It abstracts away meaning and implementation: a source is a probability distribution over an alphabet of symbols, a channel is a conditional distribution over received symbols, and information is the reduction of uncertainty that an outcome or a message produces. From those two distributions it builds a tower of quantities — self-information, entropy, joint and conditional entropy, mutual information, channel capacity — and derives from them the limits that make the theory operational: the shortest average code a source admits, and the fastest rate a noisy channel carries reliably.
+
+  This note develops the theory and its atom together. The atom — Shannon information content, the surprisal of a single outcome — is developed in [Shannon Information Content](#sec-shannon-information); its type, decomposition, and evaluation are answered here, in the shared formulation. The [Information Theory Atlas](/corpus/notes/epistemica/inference/information/atlas/atlas.html) makes every quantity in the tower playable.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  An **Aggregate**: an organized inquiry whose orientation, target, representation, constructions, and coding operations form a coherent epistemic whole.
+
+  Its atom, Shannon information content, is an **Epistemic Construction** — a concept that operationalises a target (the surprisal of an outcome) into a computable quantity. Read as the value it produces, the same atom is an **Epistemic Representation**: the quantity $I(x)$ inside a quantitative probability representation. The theory's models and theorems are constructions; its coding practice is an operation.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  The theory's reading as an `Aggregate` is not in doubt: it is an organized inquiry, not a single model. Two boundaries are genuinely ambiguous and are handled explicitly.
+
+  Its **outer boundary**: probability theory supplies the distributions the theory consumes, and algorithmic information theory (Kolmogorov) supplies a competing, representation-relative notion of content. Shannon's theory is neither, and it must not be read as a theory of meaning — the ambiguity is resolved by the `Limitations` section and by the meaning-independence property in the decomposition.
+
+  Its **atom's type**: Shannon information content is a construction when read as a concept and a representation when read as a quantity. Both readings are legitimate, so the decomposition carries both — the concept under `Epistemic Construction`, the value under `Epistemic Representation` — instead of choosing one and losing the other.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: this table decomposes one epistemic instance — Shannon information theory — as an organized inquiry: its orientation, target, quantitative representation, constructions, and coding operations. Agency, access, communication, infrastructure, context, worked applications, and the two coding theorems' proofs are outside its scope.
+  >
+  > Stopping rule: a row is terminal when it names a concrete purpose, question, quantity, unit, model, assumption, property, act, practice, or theorem; the branches are not decomposed further here.
+  >
+  > Identity: every path is unique and complete from the root; instance rows are Title Case; type groupings are backticked; no type terminates a branch.
+  >
+  > Typing: the root type is `Aggregate` — the declared epistemic element type of the theory read as an organized inquiry. The concept `Shannon Information Content` is an `Epistemic Construction` inside it; its value is read as an `Epistemic Representation`; coding is the `Epistemic Operation`.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Aggregate` → Shannon Information Theory | The organized inquiry into uncertainty, compression, and reliable transmission independent of meaning: its questions, target, representation, constructions, and coding operations. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` | Grouping: the purposes and questions that direct the theory. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: what the theory is for. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Purpose` → Communication Limit Purpose | Telos: the minimum description length for a source and the maximum reliable rate over a channel. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` | Grouping: the questions the theory answers. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Outcome Information Question | How much information does a single outcome carry? |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Compression Question | What is the shortest code for a source? |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Reliable Transmission Question | At what rate can a noisy channel carry a message reliably? |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` | Grouping: what the theory ranges over. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` | Grouping: the units of the target. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Event | The outcome whose occurrence the theory prices. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Source Alphabet | The finite set of symbols a source emits. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Noisy Channel | The medium modeled by the conditional probability $P(M' \mid M)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Observable` | Grouping: what is registered from the target. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Observable` → Emitted Symbol | The symbol occurrence registered from the source. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` | Grouping: the theory read as a quantitative representation. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` | Grouping: the sign system in which information is expressed. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation | Probabilities on a logarithmic scale — the system the theory works in. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` | Grouping: the combinable constituents of the representation. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Outcome Probability | $P(x)$: the measure the source assigns to an outcome. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Shannon Information Quantity | $I(x) = -\log_b P(x)$: the surprisal the outcome carries, read as a quantity. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Bit | The unit fixed by base 2; nats at base $e$, hartleys at base 10. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` | Grouping: the structures and rules constituting the representation. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Probability Model | The distribution over outcomes that supplies $P(x)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Independence Assumption | $P(x,y) = P(x)P(y)$ for independent events — what makes information additive. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Logarithmic Scale Convention | The base choice that fixes the unit. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the representation. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` → Additivity Property | Independent events add their information: $I(x,y) = I(x) + I(y)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` → Meaning Independence Property | The measure is defined over probabilities alone and is silent about significance. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` | Grouping: the theory's constructions. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content | The atom concept: a map from an outcome's probability to the surprisal it carries. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content → Self-Information Definition | The identity $I(x) = -\log_b P(x)$ that fixes the concept. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content → Surprisal Measure | The graded reading of the negative logarithm with a chosen base. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Entropy Model | The averaged model: $H(X) = \mathbb{E}[I(x)]$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Joint Entropy Model | Uncertainty over pairs: $H(X,Y) = -\sum_{x,y} P(x,y) \log P(x,y)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Conditional Entropy Model | Residual uncertainty after conditioning: $H(X \mid Y) = H(X,Y) - H(Y)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Mutual Information Model | Information shared by two variables: $I(X;Y) = H(X) - H(X \mid Y)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Channel Capacity Model | The maximum mutual information over input distributions: $C = \max_{P(X)} I(X;Y)$. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Source Coding Theorem | Entropy as the compression limit of a source. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Channel Coding Theorem | Capacity as the reliable-rate limit of a noisy channel. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` | Grouping: the theory read as coding operation. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` | Grouping: the primitive acts of transmission. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` → Encoding Act | Mapping source symbols to code words. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` → Decoding Act | Recovering source symbols from code words. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` | Grouping: the organized practices of coding. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` → Source Coding Practice | Compression practice that approaches the entropy limit. |
+  | `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` → Channel Coding Practice | Error-correction practice that approaches capacity. |
+
+  ### What Is a critical conceptual evaluation of Shannon Information Theory?
+
+  The theory is precised as the one that assigns to each outcome $x$ of a probabilistic source the information $I(x) = -\log_b P(x)$ and derives entropy, mutual information, channel capacity, and the coding limits from it.
+
+  Verdicts: Conceptual Identification **strong**; Definitional Clarity **strong**; Conceptual Determinacy **strong** within the probabilistic setting and **weak** at the theory's outer boundary; Internal Consistency **strong**; Representational Adequacy **strong** for the quantities and the limits; Purpose Adequacy **strong** for communication engineering and **inadequate** for semantic or pragmatic content.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | Strong | The theory is distinguished from probability theory, which supplies the distributions, and from algorithmic information theory, which relativizes content to a description language. |
+  | Definitional Clarity | Strong | Source, channel, event, entropy, mutual information, and capacity each carry an explicit probabilistic definition. |
+  | Conceptual Determinacy | Strong within scope, weak at the boundary | Every quantity is determined by the distributions; what counts as "information" outside a probabilistic source is not. |
+  | Internal Consistency | Strong | Event → Self-Information → Entropy → Mutual Information → Capacity derive in one framework; no quantity contradicts another. |
+  | Representational Adequacy | Strong | The quantities capture uncertainty, its reduction, and the exponential limits of coding; they do not capture semantic content, and do not claim to. |
+  | Purpose Adequacy | Strong for engineering, inadequate for meaning | The theory is fit for compression and reliable transmission; it is silent about significance, relevance, and knowledge. |
+
+  ### What Is a critical conceptual evaluation of Shannon Information Content?
+
+  The concept is precised as the map $I(x) = -\log_b P(x)$ from an outcome's probability to the surprisal its occurrence carries.
+
+  Verdicts: Conceptual Identification **strong**; Definitional Clarity **strong**; Conceptual Determinacy **strong**; Internal Consistency **strong**; Representational Adequacy **strong** under a known model and **weak** when the model is contested; Purpose Adequacy **strong** for coding and **inadequate** for meaning.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | Strong | Distinguished from entropy, its average, and from mutual information, its recombination over two variables. |
+  | Definitional Clarity | Strong | One input $P(x)$, one operation $-\log_b$, one unit choice; no hidden parameter. |
+  | Conceptual Determinacy | Strong | Defined for every outcome with $P(x) > 0$; impossible events are excluded rather than assigned a value. |
+  | Internal Consistency | Strong | Additivity over independent events follows from $P(x,y) = P(x)P(y)$ and makes entropy a sum. |
+  | Representational Adequacy | Strong under a known model, weak under a contested one | The value is exact given the model; it inherits every defect of the probabilities fed to it. |
+  | Purpose Adequacy | Strong for coding, inadequate for meaning | It measures surprise, not significance; reading it as semantic content is a category error. |
+END
 ---
 
 # Shannon Information Theory
@@ -41,115 +152,7 @@ Doing:
 
 ## Formulation
 
-### What is this epistemic instance?
-
-Shannon information theory is the mathematical theory of the representation, transmission, and compression of messages. It abstracts away meaning and implementation: a source is a probability distribution over an alphabet of symbols, a channel is a conditional distribution over received symbols, and information is the reduction of uncertainty that an outcome or a message produces. From those two distributions it builds a tower of quantities — self-information, entropy, joint and conditional entropy, mutual information, channel capacity — and derives from them the limits that make the theory operational: the shortest average code a source admits, and the fastest rate a noisy channel carries reliably.
-
-This note develops the theory and its atom together. The atom — Shannon information content, the surprisal of a single outcome — is developed in [Shannon Information Content](#sec-shannon-information); its type, decomposition, and evaluation are answered here, in the shared formulation. The [Information Theory Atlas](/corpus/notes/epistemica/inference/information/atlas/atlas.html) makes every quantity in the tower playable.
-
-### What epistemic element type does this epistemic instance belong to?
-
-An **Aggregate**: an organized inquiry whose orientation, target, representation, constructions, and coding operations form a coherent epistemic whole.
-
-Its atom, Shannon information content, is an **Epistemic Construction** — a concept that operationalises a target (the surprisal of an outcome) into a computable quantity. Read as the value it produces, the same atom is an **Epistemic Representation**: the quantity $I(x)$ inside a quantitative probability representation. The theory's models and theorems are constructions; its coding practice is an operation.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-The theory's reading as an `Aggregate` is not in doubt: it is an organized inquiry, not a single model. Two boundaries are genuinely ambiguous and are handled explicitly.
-
-Its **outer boundary**: probability theory supplies the distributions the theory consumes, and algorithmic information theory (Kolmogorov) supplies a competing, representation-relative notion of content. Shannon's theory is neither, and it must not be read as a theory of meaning — the ambiguity is resolved by the `Limitations` section and by the meaning-independence property in the decomposition.
-
-Its **atom's type**: Shannon information content is a construction when read as a concept and a representation when read as a quantity. Both readings are legitimate, so the decomposition carries both — the concept under `Epistemic Construction`, the value under `Epistemic Representation` — instead of choosing one and losing the other.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: this table decomposes one epistemic instance — Shannon information theory — as an organized inquiry: its orientation, target, quantitative representation, constructions, and coding operations. Agency, access, communication, infrastructure, context, worked applications, and the two coding theorems' proofs are outside its scope.
->
-> Stopping rule: a row is terminal when it names a concrete purpose, question, quantity, unit, model, assumption, property, act, practice, or theorem; the branches are not decomposed further here.
->
-> Identity: every path is unique and complete from the root; instance rows are Title Case; type groupings are backticked; no type terminates a branch.
->
-> Typing: the root type is `Aggregate` — the declared epistemic element type of the theory read as an organized inquiry. The concept `Shannon Information Content` is an `Epistemic Construction` inside it; its value is read as an `Epistemic Representation`; coding is the `Epistemic Operation`.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Aggregate` → Shannon Information Theory | The organized inquiry into uncertainty, compression, and reliable transmission independent of meaning: its questions, target, representation, constructions, and coding operations. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` | Grouping: the purposes and questions that direct the theory. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: what the theory is for. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Purpose` → Communication Limit Purpose | Telos: the minimum description length for a source and the maximum reliable rate over a channel. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` | Grouping: the questions the theory answers. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Outcome Information Question | How much information does a single outcome carry? |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Compression Question | What is the shortest code for a source? |
-| `Aggregate` → Shannon Information Theory → `Epistemic Orientation` → `Epistemic Question` → Reliable Transmission Question | At what rate can a noisy channel carry a message reliably? |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` | Grouping: what the theory ranges over. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` | Grouping: the units of the target. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Event | The outcome whose occurrence the theory prices. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Source Alphabet | The finite set of symbols a source emits. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Target Element` → Noisy Channel | The medium modeled by the conditional probability $P(M' \mid M)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Observable` | Grouping: what is registered from the target. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Target` → `Observable` → Emitted Symbol | The symbol occurrence registered from the source. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` | Grouping: the theory read as a quantitative representation. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` | Grouping: the sign system in which information is expressed. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation | Probabilities on a logarithmic scale — the system the theory works in. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` | Grouping: the combinable constituents of the representation. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Outcome Probability | $P(x)$: the measure the source assigns to an outcome. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Shannon Information Quantity | $I(x) = -\log_b P(x)$: the surprisal the outcome carries, read as a quantity. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Representation Element` → Bit | The unit fixed by base 2; nats at base $e$, hartleys at base 10. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` | Grouping: the structures and rules constituting the representation. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Probability Model | The distribution over outcomes that supplies $P(x)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Independence Assumption | $P(x,y) = P(x)P(y)$ for independent events — what makes information additive. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → Logarithmic Scale Convention | The base choice that fixes the unit. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the representation. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` → Additivity Property | Independent events add their information: $I(x,y) = I(x) + I(y)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Representation` → `Representational System` → Quantitative Probability Representation → `Constitutive Substrate` → `Property` → Meaning Independence Property | The measure is defined over probabilities alone and is silent about significance. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` | Grouping: the theory's constructions. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content | The atom concept: a map from an outcome's probability to the surprisal it carries. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content → Self-Information Definition | The identity $I(x) = -\log_b P(x)$ that fixes the concept. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Information Content → Surprisal Measure | The graded reading of the negative logarithm with a chosen base. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Shannon Entropy Model | The averaged model: $H(X) = \mathbb{E}[I(x)]$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Joint Entropy Model | Uncertainty over pairs: $H(X,Y) = -\sum_{x,y} P(x,y) \log P(x,y)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Conditional Entropy Model | Residual uncertainty after conditioning: $H(X \mid Y) = H(X,Y) - H(Y)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Mutual Information Model | Information shared by two variables: $I(X;Y) = H(X) - H(X \mid Y)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Channel Capacity Model | The maximum mutual information over input distributions: $C = \max_{P(X)} I(X;Y)$. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Source Coding Theorem | Entropy as the compression limit of a source. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Construction` → Channel Coding Theorem | Capacity as the reliable-rate limit of a noisy channel. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` | Grouping: the theory read as coding operation. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` | Grouping: the primitive acts of transmission. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` → Encoding Act | Mapping source symbols to code words. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Action` → Decoding Act | Recovering source symbols from code words. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` | Grouping: the organized practices of coding. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` → Source Coding Practice | Compression practice that approaches the entropy limit. |
-| `Aggregate` → Shannon Information Theory → `Epistemic Operation` → `Organization` → Channel Coding Practice | Error-correction practice that approaches capacity. |
-
-### What Is a critical conceptual evaluation of Shannon Information Theory?
-
-The theory is precised as the one that assigns to each outcome $x$ of a probabilistic source the information $I(x) = -\log_b P(x)$ and derives entropy, mutual information, channel capacity, and the coding limits from it.
-
-Verdicts: Conceptual Identification **strong**; Definitional Clarity **strong**; Conceptual Determinacy **strong** within the probabilistic setting and **weak** at the theory's outer boundary; Internal Consistency **strong**; Representational Adequacy **strong** for the quantities and the limits; Purpose Adequacy **strong** for communication engineering and **inadequate** for semantic or pragmatic content.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | Strong | The theory is distinguished from probability theory, which supplies the distributions, and from algorithmic information theory, which relativizes content to a description language. |
-| Definitional Clarity | Strong | Source, channel, event, entropy, mutual information, and capacity each carry an explicit probabilistic definition. |
-| Conceptual Determinacy | Strong within scope, weak at the boundary | Every quantity is determined by the distributions; what counts as "information" outside a probabilistic source is not. |
-| Internal Consistency | Strong | Event → Self-Information → Entropy → Mutual Information → Capacity derive in one framework; no quantity contradicts another. |
-| Representational Adequacy | Strong | The quantities capture uncertainty, its reduction, and the exponential limits of coding; they do not capture semantic content, and do not claim to. |
-| Purpose Adequacy | Strong for engineering, inadequate for meaning | The theory is fit for compression and reliable transmission; it is silent about significance, relevance, and knowledge. |
-
-### What Is a critical conceptual evaluation of Shannon Information Content?
-
-The concept is precised as the map $I(x) = -\log_b P(x)$ from an outcome's probability to the surprisal its occurrence carries.
-
-Verdicts: Conceptual Identification **strong**; Definitional Clarity **strong**; Conceptual Determinacy **strong**; Internal Consistency **strong**; Representational Adequacy **strong** under a known model and **weak** when the model is contested; Purpose Adequacy **strong** for coding and **inadequate** for meaning.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | Strong | Distinguished from entropy, its average, and from mutual information, its recombination over two variables. |
-| Definitional Clarity | Strong | One input $P(x)$, one operation $-\log_b$, one unit choice; no hidden parameter. |
-| Conceptual Determinacy | Strong | Defined for every outcome with $P(x) > 0$; impossible events are excluded rather than assigned a value. |
-| Internal Consistency | Strong | Additivity over independent events follows from $P(x,y) = P(x)P(y)$ and makes entropy a sum. |
-| Representational Adequacy | Strong under a known model, weak under a contested one | The value is exact given the model; it inherits every defect of the probabilities fed to it. |
-| Purpose Adequacy | Strong for coding, inadequate for meaning | It measures surprise, not significance; reading it as semantic content is a category error. |
+(TBD)
 
 ## Shannon Theory Toolbox
 

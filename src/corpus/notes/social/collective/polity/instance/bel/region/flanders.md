@@ -7,6 +7,48 @@ qa:
  - Is the Antwerp chemical cluster an asset or a stranded asset?
  - Does a region with tax autonomy but no macroeconomic policy have real economic agency?
  - What holds the Flemish coalition together when the parties disagree on confederalism?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Flanders belongs to the `Polity` social element type — `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` — and within it to the `Federated Unit` sub-kind: a constituent polity of a federation holding constitutionally guaranteed authority over its own territory.** Its layer is **Ontic** where it exists extra-mentally (territory administered, institutions ruling) and **Synontic** where it exists through shared recognition (a Flemish community that recognises itself as one, and that does not exactly coincide with the territory).
+
+  It is not a `State`: Flanders claims no sovereignty and no monopoly of supreme authority — that remains with the Belgian federal state, however contested the boundary. It is not a `Nation`: the Flemish nation extends to Brussels, where the Flemish Community exercises competences but the Flemish Region does not, so nation and region are deliberately non-coextensive. And it is not a `Government`: the Flemish Government is the incumbent administration, while Flanders the polity persists across coalitions.
+
+  Readable secondarily as an `Interaction Unit` — a bounded entity that negotiates with the federal state and the other regions — and as an `Institution`, where the merged Community–Region arrangement just is its stabilised governing rules. Those are prose readings, not second trees.
+
+  ### What is this social instance?
+
+  > Flanders fixes *who rules whom, where, over what*: a **territory** (the five provinces of Antwerp, East Flanders, West Flanders, Flemish Brabant and Limburg), a **political community** (the Dutch-speaking population, plus the Flemish institutions in Brussels), a **governing apparatus** (parliament, government, administration), and a **bundle of competences** transferred by six successive state reforms between 1970 and 2014.
+  >
+  > The merger is the thing to understand first, because everything else follows from it. Belgium created two kinds of sub-state entity in 1980: **Regions**, which own territory-bound matters (economy, employment, infrastructure, environment, spatial planning), and **Communities**, which own person-bound matters (language, culture, education, welfare). Wallonia and the French Community kept them separate; Flanders merged its Region and its Community into one parliament and one government at once. The result is a polity that can run an industrial policy and a school system from the same cabinet — a coherence no other Belgian entity has.
+  >
+  > The asymmetry between nation and territory is the second thing. Brussels is the capital of Flanders and the seat of its parliament and government, but Brussels is a separate region; the Flemish Community operates there, the Flemish Region does not. This is not an administrative detail — it is the constitutional expression of the unresolved question of what Flanders is a polity *of*.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: the polity as an institutional body — its territory, community, governing organs, administration and constitutional relations. The economic sectors it governs, the firms in them and the research institutions it funds are associated, not parts.
+  >
+  > Stopping rule: a row is terminal when it names a governing organ, a constitutional relation or a competence whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: **macro** throughout — a federated unit of a state is a macro-scale polity. Limitation checklist for the segment: **Scale** (the same institution is macro for the region and meso for the federation), **Partial Observability** (competence boundaries are settled in constitutional text and in practice that diverges from it), **Non-Repeatability** (each state reform is a unique political settlement), **Uncertainty** (the direction of further devolution is contested by the governing parties themselves).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders | Bound root instance: the northern Belgian region, governed from Brussels, exercising merged regional and community competences. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Territory | The 13,522 km² of the Flemish Region, organised into five provinces and 300 municipalities. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Political Community | The Dutch-speaking community the polity governs — larger than the territory, since it includes the Flemish institutions in Brussels. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Parliament | The 124-member legislature, 118 elected in Flanders and 6 in Brussels; directly elected since 1995. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Parliament `(→ Component)` Community Commission | The component through which the parliament acts on community competences for Brussels. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Government | The executive: a Minister-President and up to ten ministers, drawn from and accountable to the parliament. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Administration | The departments and agencies that execute policy — EWI, VLAIO, PMV, FIT, VITO and the rest. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Component)` Regional Competences | The territory-bound bundle: economy, employment, infrastructure, environment, spatial planning, housing, energy, agriculture. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Component)` Community Competences | The person-bound bundle: education, culture, language, welfare, health and family policy. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Association)` Belgian Federal State | The federation of which it is a unit; holds sovereignty, currency, foreign policy, social security and the constitutional power to devolve more. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Association)` Walloon Region and Brussels-Capital Region | The sibling units; partners through the inter-regional and inter-ministerial bodies, competitors for investment and for federal transfers. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Intention` Coalition Agreement | The five-year governing programme negotiated by the parties that form the government — the polity's operative intention. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Action Organization` Merged Region–Community Structure | The single-parliament, single-government arrangement adopted in 1980, which no other Belgian entity has. |
+  | `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Action Instrument` Fiscal and Funding Instruments | The Flemish tax base and the federal transfers that finance it — autonomy over spending, limited autonomy over revenue. |
+END
 ---
 
 # Flanders
@@ -17,46 +59,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Flanders belongs to the `Polity` social element type — `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` — and within it to the `Federated Unit` sub-kind: a constituent polity of a federation holding constitutionally guaranteed authority over its own territory.** Its layer is **Ontic** where it exists extra-mentally (territory administered, institutions ruling) and **Synontic** where it exists through shared recognition (a Flemish community that recognises itself as one, and that does not exactly coincide with the territory).
-
-It is not a `State`: Flanders claims no sovereignty and no monopoly of supreme authority — that remains with the Belgian federal state, however contested the boundary. It is not a `Nation`: the Flemish nation extends to Brussels, where the Flemish Community exercises competences but the Flemish Region does not, so nation and region are deliberately non-coextensive. And it is not a `Government`: the Flemish Government is the incumbent administration, while Flanders the polity persists across coalitions.
-
-Readable secondarily as an `Interaction Unit` — a bounded entity that negotiates with the federal state and the other regions — and as an `Institution`, where the merged Community–Region arrangement just is its stabilised governing rules. Those are prose readings, not second trees.
-
-### What is this social instance?
-
-> Flanders fixes *who rules whom, where, over what*: a **territory** (the five provinces of Antwerp, East Flanders, West Flanders, Flemish Brabant and Limburg), a **political community** (the Dutch-speaking population, plus the Flemish institutions in Brussels), a **governing apparatus** (parliament, government, administration), and a **bundle of competences** transferred by six successive state reforms between 1970 and 2014.
->
-> The merger is the thing to understand first, because everything else follows from it. Belgium created two kinds of sub-state entity in 1980: **Regions**, which own territory-bound matters (economy, employment, infrastructure, environment, spatial planning), and **Communities**, which own person-bound matters (language, culture, education, welfare). Wallonia and the French Community kept them separate; Flanders merged its Region and its Community into one parliament and one government at once. The result is a polity that can run an industrial policy and a school system from the same cabinet — a coherence no other Belgian entity has.
->
-> The asymmetry between nation and territory is the second thing. Brussels is the capital of Flanders and the seat of its parliament and government, but Brussels is a separate region; the Flemish Community operates there, the Flemish Region does not. This is not an administrative detail — it is the constitutional expression of the unresolved question of what Flanders is a polity *of*.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: the polity as an institutional body — its territory, community, governing organs, administration and constitutional relations. The economic sectors it governs, the firms in them and the research institutions it funds are associated, not parts.
->
-> Stopping rule: a row is terminal when it names a governing organ, a constitutional relation or a competence whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: **macro** throughout — a federated unit of a state is a macro-scale polity. Limitation checklist for the segment: **Scale** (the same institution is macro for the region and meso for the federation), **Partial Observability** (competence boundaries are settled in constitutional text and in practice that diverges from it), **Non-Repeatability** (each state reform is a unique political settlement), **Uncertainty** (the direction of further devolution is contested by the governing parties themselves).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders | Bound root instance: the northern Belgian region, governed from Brussels, exercising merged regional and community competences. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Territory | The 13,522 km² of the Flemish Region, organised into five provinces and 300 municipalities. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Political Community | The Dutch-speaking community the polity governs — larger than the territory, since it includes the Flemish institutions in Brussels. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Parliament | The 124-member legislature, 118 elected in Flanders and 6 in Brussels; directly elected since 1995. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Parliament `(→ Component)` Community Commission | The component through which the parliament acts on community competences for Brussels. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Government | The executive: a Minister-President and up to ten ministers, drawn from and accountable to the parliament. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Part)` Flemish Administration | The departments and agencies that execute policy — EWI, VLAIO, PMV, FIT, VITO and the rest. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Component)` Regional Competences | The territory-bound bundle: economy, employment, infrastructure, environment, spatial planning, housing, energy, agriculture. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Component)` Community Competences | The person-bound bundle: education, culture, language, welfare, health and family policy. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Association)` Belgian Federal State | The federation of which it is a unit; holds sovereignty, currency, foreign policy, social security and the constitutional power to devolve more. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Association)` Walloon Region and Brussels-Capital Region | The sibling units; partners through the inter-regional and inter-ministerial bodies, competitors for investment and for federal transfers. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Intention` Coalition Agreement | The five-year governing programme negotiated by the parties that form the government — the polity's operative intention. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Action Organization` Merged Region–Community Structure | The single-parliament, single-government arrangement adopted in 1980, which no other Belgian entity has. |
-| `Social Compound` `(→ Part)` `Collective` `(→ Kind)` `Political Collective` `(→ Kind)` `Polity` `(→ Kind)` `Federated Unit` `(→ Instance)` Flanders `(→ Has) Action Instrument` Fiscal and Funding Instruments | The Flemish tax base and the federal transfers that finance it — autonomy over spending, limited autonomy over revenue. |
+(TBD)
 
 ## Meta
 

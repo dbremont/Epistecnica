@@ -4,6 +4,34 @@ qa:
  - Is "service crop" a kind of plant, a role a plant plays, or a way of managing a plant?
  - If a farmer grows a cover crop for fodder, is it still a service crop — and who decides?
  - Which service is actually delivered, and to whom, when the field-scale and landscape-scale effects point in different directions?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Functional vegetation belongs to `Technical Element (→ Kind) Technical Element Set` — a coherent ensemble of plants, selected and arranged to perform a set of functions inside the cropping system.**
+
+  It is not a single technique: the set is composed of species, and the techniques are the establishment, the termination and the integration with the rotation. The distinction matters because the *functions* are properties of the set in place, not of the seed.
+
+  ### What is this technical instance?
+
+  > A cereal field undersown with a clover living mulch; a maize field followed by a radish catch crop that captures the residual nitrogen; a vineyard with a resident cover between the rows; a stream bank planted with a grass buffer; a field margin sown with insectary flowers; an orchard with shade trees. In each case the vegetation is there for a function — nitrogen capture, erosion control, pest regulation, pollination, microclimate — and the management is organised around that function.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  The set decomposes by the function it is selected for, and by the place in the system where it operates:
+
+  | Function | Plants used | Where it operates |
+  | --- | --- | --- |
+  | **Erosion control** | grasses, cereals, deep-rooted covers | soil surface, field margin, stream bank |
+  | **Nutrient capture and cycling** | catch crops (radish, rye, vetch), deep-rooted species | root zone below the cash crop |
+  | **Nitrogen fixation** | legumes (clover, vetch, lupin, lablab) | root zone, in symbiosis with rhizobia |
+  | **Weed suppression** | fast-establishing covers, living mulches, smother crops | canopy and soil surface |
+  | **Pest and disease regulation** | trap crops, insectary plants, non-host breaks | field and margin |
+  | **Pollination** | flower strips, hedgerow species | field margin and landscape |
+  | **Microclimate and shelter** | hedgerows, shade trees, windbreaks | field boundary and canopy |
+  | **Soil structure and organic matter** | deep-rooted and high-residue species | root zone and surface residue |
+
+  The same plant can serve several functions, and the mix is usually chosen for a bundle rather than one. That is also the source of the design trade-off: a cover that establishes fast enough to suppress weeds may compete too hard with the cash crop, and a legume that fixes nitrogen may be the same species that hosts the pathogen the rotation was meant to break.
+END
 ---
 
 # Functional Vegetation
@@ -14,32 +42,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Functional vegetation belongs to `Technical Element (→ Kind) Technical Element Set` — a coherent ensemble of plants, selected and arranged to perform a set of functions inside the cropping system.**
-
-It is not a single technique: the set is composed of species, and the techniques are the establishment, the termination and the integration with the rotation. The distinction matters because the *functions* are properties of the set in place, not of the seed.
-
-### What is this technical instance?
-
-> A cereal field undersown with a clover living mulch; a maize field followed by a radish catch crop that captures the residual nitrogen; a vineyard with a resident cover between the rows; a stream bank planted with a grass buffer; a field margin sown with insectary flowers; an orchard with shade trees. In each case the vegetation is there for a function — nitrogen capture, erosion control, pest regulation, pollination, microclimate — and the management is organised around that function.
-
-### What is the recursive instance decomposition of this technical instance?
-
-The set decomposes by the function it is selected for, and by the place in the system where it operates:
-
-| Function | Plants used | Where it operates |
-| --- | --- | --- |
-| **Erosion control** | grasses, cereals, deep-rooted covers | soil surface, field margin, stream bank |
-| **Nutrient capture and cycling** | catch crops (radish, rye, vetch), deep-rooted species | root zone below the cash crop |
-| **Nitrogen fixation** | legumes (clover, vetch, lupin, lablab) | root zone, in symbiosis with rhizobia |
-| **Weed suppression** | fast-establishing covers, living mulches, smother crops | canopy and soil surface |
-| **Pest and disease regulation** | trap crops, insectary plants, non-host breaks | field and margin |
-| **Pollination** | flower strips, hedgerow species | field margin and landscape |
-| **Microclimate and shelter** | hedgerows, shade trees, windbreaks | field boundary and canopy |
-| **Soil structure and organic matter** | deep-rooted and high-residue species | root zone and surface residue |
-
-The same plant can serve several functions, and the mix is usually chosen for a bundle rather than one. That is also the source of the design trade-off: a cover that establishes fast enough to suppress weeds may compete too hard with the cash crop, and a legume that fixes nitrogen may be the same species that hosts the pathogen the rotation was meant to break.
+(TBD)
 
 ## Definitions
 

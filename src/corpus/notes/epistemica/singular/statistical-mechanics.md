@@ -1,5 +1,173 @@
 ---
 tags: [note, epistemology, physics, probability]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  Statistical Mechanics is the general mathematical theory linking the microscopic states of a large assembly to its macroscopic observables. Its whole frame is compact:
+
+  > Statistical Mechanics: **Problem** × **Toolbox** → **Inference**.
+
+  - **Problem**: A physical system with a huge number of microscopic degrees of freedom (e.g., particles, spins, fields).
+  - **Toolbox**: Ensembles, partition functions, entropy, correlation functions, fluctuations, etc.
+  - **Inference**: From these tools, one infers macroscopic properties (pressure, temperature, phase transitions, transport laws) from microscopic models.
+
+  Its essence is compression under warrant: an ensemble compresses the astronomical set of microstates consistent with the stated constraints into a probability weight; the partition function compresses that weight into one scalar from which thermodynamic potentials follow by differentiation; correlations and order parameters compress collective behavior without tracking every particle. Probabilities encode incomplete knowledge of the microstate — not objective ignorance of the system — and the macroscopic laws emerge statistically from that disciplined ignorance. The theory is stated once, generically, and instantiated per system: *statistical mechanics* is the general theory, *a statistical mechanics* is a particular formulation, ensemble, or application.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: `Epistemic Construction` — specifically a `Theory` of the **`Theory Family`** kind: the general theory whose instances are particular formulations, ensembles, or applications ("a statistical mechanics").
+
+  The decomposition is inquiry-relative; the root type is `Epistemic Construction`, the theory's own constituents — cores, ensembles, distributions, concepts, predictions — hang under the `Statistical Mechanics` instance as `Epistemic Construction`s, and its tool routines under `Epistemic Operation` → `Organization` → `Method`. Two `readable as …` readings are legitimate and kept as prose, not as second trees: `readable as` an **`Aggregate`** when attention falls on the practiced field — its tools, paradigms, evaluations, and institutions (the reading under which the catalogue entry in [EES](/view.html?p=notes/epistemica/ees.md) files this note among the operation & construction catalogues), and `readable as` an **`Epistemic Representation`** (a `Representational System`) when the probability-measure formalism itself is in focus — the calculus of weights, expectations, and cumulants over microstates.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  The primary reading is unambiguous: the note documents the general theory — the theory family — not any one of its instances. What is *not* licensed is collapsing the theory into its neighbours: **Thermodynamics** is its phenomenological ancestor and target-supplier (it states the macroscopic regularities the theory must explain, and supplies the observables — temperature, pressure, heat capacity — but contains no micro account); **Probability** is the epistemic scaffolding tool the theory wields, not the theory itself; and any single **paradigm or ensemble** — classical, quantum, non-equilibrium, microcanonical, canonical — is an instance *within* the family, never the family itself. The field-scale reading (Aggregate) and the formalism reading (Representational System) above are defensible secondary readings; they are resolved by declaration, not by collapsing them into the primary type.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: this table decomposes one epistemic instance — the general theory family of statistical mechanics — into the aspects its formulations, representations, and operations attach to: orientation, agency, target, representation, construction, operation, evaluation, infrastructure, communication, and context.
+  >
+  > Stopping rule: a row is terminal when it names a concrete formulation, ensemble, distribution, method, standard, tool, or publication; the aspects are not decomposed further here.
+  >
+  > Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
+  >
+  > Typing: the decomposition is inquiry-relative; the root type is `Epistemic Construction`, the theory's own constituents hang under the `Statistical Mechanics` instance as `Epistemic Construction`s (cores as `Theory`, systems as `Model`, distributions as `Description`, concepts as `Concept`, forecasts as `Prediction`), and the tool routines under `Epistemic Operation` → `Organization` → `Method`.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Construction` → Statistical Mechanics | The general theory family linking microscopic states of a large assembly to macroscopic observables: its questions, agents, targets, representations, formulations, operations, evaluations, tools, and conditions. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` | Grouping: the questions and purposes that direct the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Micro-to-Macro Explanation Purpose | Telos: explain macroscopic thermodynamics as the emergent statistical behavior of microscopic constituents. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Macroscopic Prediction Purpose | Telos: predict phase transitions, response coefficients, and transport laws from a microscopic model. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Inference Compression Purpose | Telos: compress the astronomical microstate space into a handful of computable ensemble quantities. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Ensemble Selection Question | Formulated question: which ensemble matches the constraints — isolated, thermal, or open — of the system? |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Ergodicity Question | Formulated question: when may time averages stand in for ensemble averages? |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Universality Question | Formulated question: which macroscopic critical behavior is independent of microscopic detail? |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Gap` | Grouping: gaps motivating the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Gap` → Micro-Macro Explanatory Gap | Deficiency: thermodynamics predicts macroscopic regularities with no account of why microscopic mechanics yields them. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` | Grouping: agents constructing and checking the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` | Grouping: agents performing the theory's epistemic acts. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician | Agent deriving ensembles, evaluating observables, and testing the theory against matter; physicists, chemists, and data scientists realize this agent. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician → Ludwig Boltzmann | Exemplar agent: the statistical interpretation of entropy and the H-theorem. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician → Josiah Willard Gibbs | Exemplar agent: ensemble theory and the canonical formalism. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` | Grouping: what the theory addresses. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` | Grouping: delimited domains of matter addressed. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System | Bounded domain: a large assembly of interacting particles, spins, or fields. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Spin Lattice | Exemplar domain: Ising- and Potts-type spins on a lattice with local coupling. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Quantum Gas | Exemplar domain: indistinguishable particles obeying Fermi-Dirac or Bose-Einstein statistics. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Classical Fluid | Exemplar domain: interacting molecules in gas or liquid phases. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Temperature | Registrable macroscopic feature: the intensive thermodynamic parameter of the ensemble. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Pressure | Registrable macroscopic feature: the intensive response of energy to volume. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Magnetization | Registrable macroscopic feature: the net magnetic moment per degree of freedom. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Heat Capacity | Registrable macroscopic feature: the response of energy to temperature change. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` | Grouping: constituted elements of the target. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` → Microstate | One complete configuration specifying positions, momenta, and internal state of every constituent. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` → Macrostate | The few-parameter thermodynamic state corresponding to many microstates. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` | Grouping: how the theory encodes its content. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` | Grouping: the formal systems in which the theory is expressed. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism | The system of coordinates and momenta with a measure over all microstates. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` | Grouping: constituents of the phase-space representation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` → Microstate Point | One location in phase space fixing every degree of freedom. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` → Hamiltonian Function | The energy function mapping a microstate $s$ to its energy $E(s)$. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Constitutive Substrate` | Grouping: rules constituting the phase-space representation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Constitutive Substrate` → Liouville Measure | The conserved phase-volume measure under Hamiltonian dynamics. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus | The system of weights, expectations, and cumulants over microstates. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Representation Element` | Grouping: constituents of the probability-calculus representation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Representation Element` → Ensemble Weight | The probability weight $P(s)$ assigned to each microstate. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Constitutive Substrate` | Grouping: rules constituting the probability-calculus representation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Constitutive Substrate` → Normalization Rule | The requirement $\sum_{s} P(s) = 1$ fixing the partition function as denominator. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` | Grouping: the theory's own constituents. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` | Grouping: theoretical cores of the family. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Boltzmann-Gibbs Statistical Mechanics | The equilibrium core: microstate counting, ensemble theory, and the entropy $S = k \ln \Omega$. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Landau Theory of Phase Transitions | The order-parameter theory: free-energy expansion near a symmetry-breaking transition. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Non-Equilibrium Statistical Mechanics | The theory of relaxation, transport, and irreversible evolution toward equilibrium. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Renormalization Group Theory | The theory of scale dependence and universality near critical points. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` | Grouping: representations of systems. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble | The ensemble family fixing a thermodynamic constraint set — isolated, thermal, or open. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Microcanonical Ensemble | Exemplar realization: fixed energy, volume, and particle number. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Canonical Ensemble | Exemplar realization: fixed temperature in contact with a heat bath. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Grand Canonical Ensemble | Exemplar realization: fixed chemical potential with exchanged particles. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Lattice Model | Discrete variables on a lattice with local interactions. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Lattice Model → Ising Model | Exemplar realization: $\pm 1$ spins with nearest-neighbour coupling. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Mean-Field Model | Interactions replaced by an average effective field. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Mean-Field Model → Curie-Weiss Model | Exemplar realization: all-to-all Ising coupling with self-consistent magnetization. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Master-Equation Model | Stochastic evolution of state probabilities under transition rates. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` | Grouping: distributions and laws stated by the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Boltzmann Distribution | The equilibrium weight $P(s) = e^{-\beta E(s)}/Z$ over microstates. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Maxwell Velocity Distribution | The classical single-particle momentum distribution of an ideal gas. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Fermi-Dirac Distribution | The quantum equilibrium distribution for fermions. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Bose-Einstein Distribution | The quantum equilibrium distribution for bosons. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` | Grouping: descriptive concepts of the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Entropy Concept | The count of accessible microstates — and, in the information reading, missing information about the microstate. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Free Energy Concept | The potential $F = -kT \ln Z$ trading energy against entropy at fixed temperature. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Phase Transition Concept | A non-analytic change of macroscopic state organized by an order parameter. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` | Grouping: forecasts the theory licenses. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` → Equipartition Prediction | Each quadratic degree of freedom contributes $\tfrac{1}{2} kT$ to the mean energy. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` → Critical Scaling Prediction | Power-law divergence of response and correlation length near a critical point, with universal exponents. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` | Grouping: procedures transforming epistemic content. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` | Grouping: direct transformations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → Ensemble Average Act | Primitive act computing $\langle A \rangle = \sum_{s} P(s)\, A(s)$ over the ensemble. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → Coarse-Graining Act | Primitive act eliminating fast or short-scale degrees of freedom to expose effective ones. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` | Grouping: derivations from the ensemble formalism. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` → `Deduction` | Grouping: necessary derivations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` → `Deduction` → Partition-Function Derivation | Derivation of $F$, $S$, and $C$ from $Z$ by logarithms and Legendre transforms. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` | Grouping: coordinated routines of the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized methods of the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Monte Carlo Sampling | The method generating microstates distributed by the ensemble weight. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Monte Carlo Sampling → Metropolis Algorithm | Exemplar realization: accept/reject sampling with Boltzmann-weighted moves. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Molecular Dynamics Integration | The method integrating Hamiltonian trajectories to sample and evolve the system. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Mean-Field Approximation | The method replacing many-body interactions with a self-consistent average field. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Saddle-Point Approximation | The method estimating integrals by their dominant stationary contribution. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the operations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` → Ergodic Hypothesis | The rule: over long times, trajectories visit microstates in proportion to the ensemble weight. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` → Maximum-Entropy Principle | The rule: the least-biased distribution subject to stated constraints maximizes Shannon entropy. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` | Grouping: assessments of the theory's outputs. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging a result. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` → Thermodynamic Consistency Standard | A derived quantity stands only if it satisfies the thermodynamic identities — $\partial F/\partial T = -S$, the Maxwell relations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` → Ensemble Equivalence Standard | Microcanonical and canonical descriptions must agree in the thermodynamic limit. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` → Ergodicity Criterion | Time averages may stand in for ensemble averages only when the dynamics is ergodic. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` → Finite-Size Criterion | Fluctuations and singularities are judged at fixed large $N$ before the thermodynamic limit is taken. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` → Calorimetry Check | Comparing the predicted heat capacity against measured temperature scans. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` → Magnetization-Curve Check | Comparing the predicted order parameter against measured susceptibility and hysteresis. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` | Grouping: deviations from warranted results. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` → Mean-Field Overestimation Error | Mean-field theory overestimates critical temperatures by neglecting fluctuations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` → Finite-Size Rounding Error | Near-critical singularities appear as smooth crossovers on finite lattices. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` | Grouping: evaluations returned to the theory's operations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` → Add Fluctuation Correction | Prompted by mean-field error: restore fluctuations beyond the average field. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` → Scale Up Lattice | Prompted by rounding error: enlarge the system before reading the limit. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` | Grouping: structures enabling the computation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: tools performing the calculations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` → Partition-Function Solver | Tool evaluating $Z$ and its derivatives for a stated model. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` → Transfer-Matrix Solver | Tool diagonalizing the lattice transfer matrix to obtain exact partition functions. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Computational Substrate` | Grouping: computational means of the simulations. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Computational Substrate` → Compute Cluster | Hardware running large-scale Monte Carlo and molecular-dynamics workloads. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` | Grouping: transmission of the theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Inscription` | Grouping: persistent renderings. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Inscription` → Board Ensemble Derivation | A worked ensemble derivation kept on the board for checking and teaching. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` | Grouping: published expositions. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise | A sustained exposition transmitting the theory and its formalism. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise → Gibbs Elementary in Statistical Mechanics | Exemplar treatise: the 1902 formulation of ensemble theory. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise → Boltzmann Lectures on Gas Theory | Exemplar treatise: the classical mechanico-statistical exposition. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` | Grouping: conditions surrounding the theory's application. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` | Grouping: conditions under which results hold. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` → Thermodynamic-Limit Condition | Ensembles become equivalent and singularities sharpen only as $N \to \infty$ at fixed density. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` → Equilibration Condition | The system must be coupled long enough for the sampled distribution to be the ensemble one. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Historical Condition` | Grouping: historical conditions of the theory's formation. |
+  | `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Historical Condition` → Energetics Debate | The 19th-century resistance to atomism that framed the theory's validation and interpretation. |
+
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+
+  The theory's strength is that it turns an intractable enumeration into a warranted compression. A macroscopic system has more microstates than can ever be listed; the ensemble, the partition function, and the correlation function replace that enumeration with a small number of computable objects from which temperature, pressure, capacity, and the entire response structure follow by differentiation and averaging. The warrant is doubly held: every derived quantity is checked against thermodynamic identities — a standard no ad hoc curve-fitting can meet — and against measurement, from calibrimetry to magnetization curves. The same machinery proved portable: the ensembles, entropy functionals, and correlation structures built for matter were carried back into probability, information theory, and machine learning, where Boltzmann weights, free energies, and maximum-entropy inference are now working vocabulary.
+
+  Its limits follow from the same source as its strength. The interpretation of the probability weight is contested ground — an objective propensity, a measure of the observer's ignorance, or a device of prediction — and the theory's results do not settle the metaphysics, only the thermodynamics. Ergodicity, the bridge between time and ensemble averages, is an assumption, not a theorem: it fails in the glasses and disordered systems the theory most wants to explain. Finite systems have no true singularities — every phase transition is rounded, every divergence capped — so the sharpest predictions live in a limit ($N \to \infty$) no system attains. Mean-field and saddle-point methods, the workhorse approximations, systematically overestimate critical temperatures by discarding exactly the fluctuations that organize the critical region; the renormalization group is in large part the repair. And far from equilibrium, the equilibrium formalism simply does not apply — non-equilibrium statistical mechanics remains a patchwork of special-purpose theories (kinetic equations, stochastic processes, large-deviation methods), not a single frame.
+
+  Overall the instance is mature and doubly validated, and its transfer record into statistics and learning is genuine rather than metaphorical. What its warrant is conditional on is the ensemble's fit to the system's constraints, the ergodicity or mixing that licenses the sampling, the size that licenses the thermodynamic limit, and the practitioner's acceptance that a statistical account explains *why* the macroscopic laws hold, not merely that it predicts them.
+END
 ---
 
 # Statistical Mechanics
@@ -14,172 +182,7 @@ tags: [note, epistemology, physics, probability]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-Statistical Mechanics is the general mathematical theory linking the microscopic states of a large assembly to its macroscopic observables. Its whole frame is compact:
-
-> Statistical Mechanics: **Problem** × **Toolbox** → **Inference**.
-
-- **Problem**: A physical system with a huge number of microscopic degrees of freedom (e.g., particles, spins, fields).
-- **Toolbox**: Ensembles, partition functions, entropy, correlation functions, fluctuations, etc.
-- **Inference**: From these tools, one infers macroscopic properties (pressure, temperature, phase transitions, transport laws) from microscopic models.
-
-Its essence is compression under warrant: an ensemble compresses the astronomical set of microstates consistent with the stated constraints into a probability weight; the partition function compresses that weight into one scalar from which thermodynamic potentials follow by differentiation; correlations and order parameters compress collective behavior without tracking every particle. Probabilities encode incomplete knowledge of the microstate — not objective ignorance of the system — and the macroscopic laws emerge statistically from that disciplined ignorance. The theory is stated once, generically, and instantiated per system: *statistical mechanics* is the general theory, *a statistical mechanics* is a particular formulation, ensemble, or application.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: `Epistemic Construction` — specifically a `Theory` of the **`Theory Family`** kind: the general theory whose instances are particular formulations, ensembles, or applications ("a statistical mechanics").
-
-The decomposition is inquiry-relative; the root type is `Epistemic Construction`, the theory's own constituents — cores, ensembles, distributions, concepts, predictions — hang under the `Statistical Mechanics` instance as `Epistemic Construction`s, and its tool routines under `Epistemic Operation` → `Organization` → `Method`. Two `readable as …` readings are legitimate and kept as prose, not as second trees: `readable as` an **`Aggregate`** when attention falls on the practiced field — its tools, paradigms, evaluations, and institutions (the reading under which the catalogue entry in [EES](/view.html?p=notes/epistemica/ees.md) files this note among the operation & construction catalogues), and `readable as` an **`Epistemic Representation`** (a `Representational System`) when the probability-measure formalism itself is in focus — the calculus of weights, expectations, and cumulants over microstates.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-The primary reading is unambiguous: the note documents the general theory — the theory family — not any one of its instances. What is *not* licensed is collapsing the theory into its neighbours: **Thermodynamics** is its phenomenological ancestor and target-supplier (it states the macroscopic regularities the theory must explain, and supplies the observables — temperature, pressure, heat capacity — but contains no micro account); **Probability** is the epistemic scaffolding tool the theory wields, not the theory itself; and any single **paradigm or ensemble** — classical, quantum, non-equilibrium, microcanonical, canonical — is an instance *within* the family, never the family itself. The field-scale reading (Aggregate) and the formalism reading (Representational System) above are defensible secondary readings; they are resolved by declaration, not by collapsing them into the primary type.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: this table decomposes one epistemic instance — the general theory family of statistical mechanics — into the aspects its formulations, representations, and operations attach to: orientation, agency, target, representation, construction, operation, evaluation, infrastructure, communication, and context.
->
-> Stopping rule: a row is terminal when it names a concrete formulation, ensemble, distribution, method, standard, tool, or publication; the aspects are not decomposed further here.
->
-> Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
->
-> Typing: the decomposition is inquiry-relative; the root type is `Epistemic Construction`, the theory's own constituents hang under the `Statistical Mechanics` instance as `Epistemic Construction`s (cores as `Theory`, systems as `Model`, distributions as `Description`, concepts as `Concept`, forecasts as `Prediction`), and the tool routines under `Epistemic Operation` → `Organization` → `Method`.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Construction` → Statistical Mechanics | The general theory family linking microscopic states of a large assembly to macroscopic observables: its questions, agents, targets, representations, formulations, operations, evaluations, tools, and conditions. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` | Grouping: the questions and purposes that direct the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Micro-to-Macro Explanation Purpose | Telos: explain macroscopic thermodynamics as the emergent statistical behavior of microscopic constituents. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Macroscopic Prediction Purpose | Telos: predict phase transitions, response coefficients, and transport laws from a microscopic model. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Purpose` → Inference Compression Purpose | Telos: compress the astronomical microstate space into a handful of computable ensemble quantities. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Ensemble Selection Question | Formulated question: which ensemble matches the constraints — isolated, thermal, or open — of the system? |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Ergodicity Question | Formulated question: when may time averages stand in for ensemble averages? |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Question` → Universality Question | Formulated question: which macroscopic critical behavior is independent of microscopic detail? |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Gap` | Grouping: gaps motivating the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Orientation` → `Epistemic Gap` → Micro-Macro Explanatory Gap | Deficiency: thermodynamics predicts macroscopic regularities with no account of why microscopic mechanics yields them. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` | Grouping: agents constructing and checking the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` | Grouping: agents performing the theory's epistemic acts. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician | Agent deriving ensembles, evaluating observables, and testing the theory against matter; physicists, chemists, and data scientists realize this agent. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician → Ludwig Boltzmann | Exemplar agent: the statistical interpretation of entropy and the H-theorem. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Agency` → `Epistemic Agent` → Statistical Mechanician → Josiah Willard Gibbs | Exemplar agent: ensemble theory and the canonical formalism. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` | Grouping: what the theory addresses. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` | Grouping: delimited domains of matter addressed. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System | Bounded domain: a large assembly of interacting particles, spins, or fields. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Spin Lattice | Exemplar domain: Ising- and Potts-type spins on a lattice with local coupling. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Quantum Gas | Exemplar domain: indistinguishable particles obeying Fermi-Dirac or Bose-Einstein statistics. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Segment` → Many-Body System → Classical Fluid | Exemplar domain: interacting molecules in gas or liquid phases. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Temperature | Registrable macroscopic feature: the intensive thermodynamic parameter of the ensemble. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Pressure | Registrable macroscopic feature: the intensive response of energy to volume. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Magnetization | Registrable macroscopic feature: the net magnetic moment per degree of freedom. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Observable` → Heat Capacity | Registrable macroscopic feature: the response of energy to temperature change. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` | Grouping: constituted elements of the target. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` → Microstate | One complete configuration specifying positions, momenta, and internal state of every constituent. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Target` → `Target Element` → Macrostate | The few-parameter thermodynamic state corresponding to many microstates. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` | Grouping: how the theory encodes its content. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` | Grouping: the formal systems in which the theory is expressed. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism | The system of coordinates and momenta with a measure over all microstates. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` | Grouping: constituents of the phase-space representation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` → Microstate Point | One location in phase space fixing every degree of freedom. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Representation Element` → Hamiltonian Function | The energy function mapping a microstate $s$ to its energy $E(s)$. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Constitutive Substrate` | Grouping: rules constituting the phase-space representation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Phase-Space Formalism → `Constitutive Substrate` → Liouville Measure | The conserved phase-volume measure under Hamiltonian dynamics. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus | The system of weights, expectations, and cumulants over microstates. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Representation Element` | Grouping: constituents of the probability-calculus representation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Representation Element` → Ensemble Weight | The probability weight $P(s)$ assigned to each microstate. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Constitutive Substrate` | Grouping: rules constituting the probability-calculus representation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Representation` → `Representational System` → Probability Calculus → `Constitutive Substrate` → Normalization Rule | The requirement $\sum_{s} P(s) = 1$ fixing the partition function as denominator. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` | Grouping: the theory's own constituents. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` | Grouping: theoretical cores of the family. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Boltzmann-Gibbs Statistical Mechanics | The equilibrium core: microstate counting, ensemble theory, and the entropy $S = k \ln \Omega$. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Landau Theory of Phase Transitions | The order-parameter theory: free-energy expansion near a symmetry-breaking transition. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Non-Equilibrium Statistical Mechanics | The theory of relaxation, transport, and irreversible evolution toward equilibrium. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Theory` → Renormalization Group Theory | The theory of scale dependence and universality near critical points. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` | Grouping: representations of systems. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble | The ensemble family fixing a thermodynamic constraint set — isolated, thermal, or open. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Microcanonical Ensemble | Exemplar realization: fixed energy, volume, and particle number. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Canonical Ensemble | Exemplar realization: fixed temperature in contact with a heat bath. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Equilibrium Ensemble → Grand Canonical Ensemble | Exemplar realization: fixed chemical potential with exchanged particles. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Lattice Model | Discrete variables on a lattice with local interactions. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Lattice Model → Ising Model | Exemplar realization: $\pm 1$ spins with nearest-neighbour coupling. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Mean-Field Model | Interactions replaced by an average effective field. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Mean-Field Model → Curie-Weiss Model | Exemplar realization: all-to-all Ising coupling with self-consistent magnetization. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Model` → Master-Equation Model | Stochastic evolution of state probabilities under transition rates. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` | Grouping: distributions and laws stated by the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Boltzmann Distribution | The equilibrium weight $P(s) = e^{-\beta E(s)}/Z$ over microstates. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Maxwell Velocity Distribution | The classical single-particle momentum distribution of an ideal gas. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Fermi-Dirac Distribution | The quantum equilibrium distribution for fermions. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Description` → Bose-Einstein Distribution | The quantum equilibrium distribution for bosons. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` | Grouping: descriptive concepts of the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Entropy Concept | The count of accessible microstates — and, in the information reading, missing information about the microstate. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Free Energy Concept | The potential $F = -kT \ln Z$ trading energy against entropy at fixed temperature. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Concept` → Phase Transition Concept | A non-analytic change of macroscopic state organized by an order parameter. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` | Grouping: forecasts the theory licenses. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` → Equipartition Prediction | Each quadratic degree of freedom contributes $\tfrac{1}{2} kT$ to the mean energy. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Construction` → `Prediction` → Critical Scaling Prediction | Power-law divergence of response and correlation length near a critical point, with universal exponents. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` | Grouping: procedures transforming epistemic content. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` | Grouping: direct transformations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → Ensemble Average Act | Primitive act computing $\langle A \rangle = \sum_{s} P(s)\, A(s)$ over the ensemble. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → Coarse-Graining Act | Primitive act eliminating fast or short-scale degrees of freedom to expose effective ones. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` | Grouping: derivations from the ensemble formalism. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` → `Deduction` | Grouping: necessary derivations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Action` → `Inference` → `Deduction` → Partition-Function Derivation | Derivation of $F$, $S$, and $C$ from $Z$ by logarithms and Legendre transforms. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` | Grouping: coordinated routines of the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized methods of the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Monte Carlo Sampling | The method generating microstates distributed by the ensemble weight. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Monte Carlo Sampling → Metropolis Algorithm | Exemplar realization: accept/reject sampling with Boltzmann-weighted moves. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Molecular Dynamics Integration | The method integrating Hamiltonian trajectories to sample and evolve the system. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Mean-Field Approximation | The method replacing many-body interactions with a self-consistent average field. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Method` → Saddle-Point Approximation | The method estimating integrals by their dominant stationary contribution. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the operations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` → Ergodic Hypothesis | The rule: over long times, trajectories visit microstates in proportion to the ensemble weight. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Operation` → `Organization` → `Principle` → Maximum-Entropy Principle | The rule: the least-biased distribution subject to stated constraints maximizes Shannon entropy. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` | Grouping: assessments of the theory's outputs. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging a result. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` → Thermodynamic Consistency Standard | A derived quantity stands only if it satisfies the thermodynamic identities — $\partial F/\partial T = -S$, the Maxwell relations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Standard` → Ensemble Equivalence Standard | Microcanonical and canonical descriptions must agree in the thermodynamic limit. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` → Ergodicity Criterion | Time averages may stand in for ensemble averages only when the dynamics is ergodic. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Epistemic Criterion` → Finite-Size Criterion | Fluctuations and singularities are judged at fixed large $N$ before the thermodynamic limit is taken. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` → Calorimetry Check | Comparing the predicted heat capacity against measured temperature scans. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Validation` → Magnetization-Curve Check | Comparing the predicted order parameter against measured susceptibility and hysteresis. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` | Grouping: deviations from warranted results. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` → Mean-Field Overestimation Error | Mean-field theory overestimates critical temperatures by neglecting fluctuations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Error` → Finite-Size Rounding Error | Near-critical singularities appear as smooth crossovers on finite lattices. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` | Grouping: evaluations returned to the theory's operations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` → Add Fluctuation Correction | Prompted by mean-field error: restore fluctuations beyond the average field. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Evaluation` → `Feedback` → Scale Up Lattice | Prompted by rounding error: enlarge the system before reading the limit. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` | Grouping: structures enabling the computation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: tools performing the calculations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` → Partition-Function Solver | Tool evaluating $Z$ and its derivatives for a stated model. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Epistemic Tool` → Transfer-Matrix Solver | Tool diagonalizing the lattice transfer matrix to obtain exact partition functions. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Computational Substrate` | Grouping: computational means of the simulations. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Infrastructure` → `Computational Substrate` → Compute Cluster | Hardware running large-scale Monte Carlo and molecular-dynamics workloads. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` | Grouping: transmission of the theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Inscription` | Grouping: persistent renderings. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Inscription` → Board Ensemble Derivation | A worked ensemble derivation kept on the board for checking and teaching. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` | Grouping: published expositions. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise | A sustained exposition transmitting the theory and its formalism. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise → Gibbs Elementary in Statistical Mechanics | Exemplar treatise: the 1902 formulation of ensemble theory. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Communication` → `Epistemic Publication` → Statistical Mechanics Treatise → Boltzmann Lectures on Gas Theory | Exemplar treatise: the classical mechanico-statistical exposition. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` | Grouping: conditions surrounding the theory's application. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` | Grouping: conditions under which results hold. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` → Thermodynamic-Limit Condition | Ensembles become equivalent and singularities sharpen only as $N \to \infty$ at fixed density. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Epistemic Condition` → Equilibration Condition | The system must be coupled long enough for the sampled distribution to be the ensemble one. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Historical Condition` | Grouping: historical conditions of the theory's formation. |
-| `Epistemic Construction` → Statistical Mechanics → `Epistemic Context` → `Historical Condition` → Energetics Debate | The 19th-century resistance to atomism that framed the theory's validation and interpretation. |
-
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
-
-The theory's strength is that it turns an intractable enumeration into a warranted compression. A macroscopic system has more microstates than can ever be listed; the ensemble, the partition function, and the correlation function replace that enumeration with a small number of computable objects from which temperature, pressure, capacity, and the entire response structure follow by differentiation and averaging. The warrant is doubly held: every derived quantity is checked against thermodynamic identities — a standard no ad hoc curve-fitting can meet — and against measurement, from calibrimetry to magnetization curves. The same machinery proved portable: the ensembles, entropy functionals, and correlation structures built for matter were carried back into probability, information theory, and machine learning, where Boltzmann weights, free energies, and maximum-entropy inference are now working vocabulary.
-
-Its limits follow from the same source as its strength. The interpretation of the probability weight is contested ground — an objective propensity, a measure of the observer's ignorance, or a device of prediction — and the theory's results do not settle the metaphysics, only the thermodynamics. Ergodicity, the bridge between time and ensemble averages, is an assumption, not a theorem: it fails in the glasses and disordered systems the theory most wants to explain. Finite systems have no true singularities — every phase transition is rounded, every divergence capped — so the sharpest predictions live in a limit ($N \to \infty$) no system attains. Mean-field and saddle-point methods, the workhorse approximations, systematically overestimate critical temperatures by discarding exactly the fluctuations that organize the critical region; the renormalization group is in large part the repair. And far from equilibrium, the equilibrium formalism simply does not apply — non-equilibrium statistical mechanics remains a patchwork of special-purpose theories (kinetic equations, stochastic processes, large-deviation methods), not a single frame.
-
-Overall the instance is mature and doubly validated, and its transfer record into statistics and learning is genuine rather than metaphorical. What its warrant is conditional on is the ensemble's fit to the system's constraints, the ergodicity or mixing that licenses the sampling, the size that licenses the thermodynamic limit, and the practitioner's acceptance that a statistical account explains *why* the macroscopic laws hold, not merely that it predicts them.
+(TBD)
 
 ## Meta
 

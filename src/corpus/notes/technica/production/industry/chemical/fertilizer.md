@@ -1,5 +1,49 @@
 ---
 tags: [note, production, fertilizer, agrochemical, chemical-industry]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Fertilizer Industry belongs to the `Production Technical System` technical element type — an organized set of objects realizing nutrient-supply capability.**
+
+  It is a system because it is a set of plants and resources whose interaction delivers a product: the ammonia plant, the acid plants, the potash refinery, the granulation line and the blending operation do not each make fertilizer — together they do. It is readable as a `Production Technical Object` when a single product is considered, and as a `Technical Element Set` when the industry's standards and institutions are included.
+
+  The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
+
+  ### What is this technical instance?
+
+  > Ammonia synthesis from natural gas, steam and air; nitric acid from ammonia; phosphoric acid from phosphate rock and sulphuric acid, with gypsum as its by-product; potash refining from sylvinite and carnallite ores; and the granulation, prilling or bulk blending that turns the intermediates into a product a spreader can apply. Its outputs are urea, ammonium nitrate, ammonium phosphates, superphosphates, potassium chloride and sulphate, and compound NPK grades; its warrant is the nutrient analysis and the agronomic response.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one fertilizer system, decomposed at shallow depth — the plants, the feedstocks, and the parameters that define the product. The farm that applies it and the crop that responds are separate elements.
+  >
+  > Stopping rule: a row is terminal when it names a concrete plant, a feedstock, a measured parameter or a product grade.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the ammonia plant *fixes* nitrogen; the acid plants *dissolve* the nutrient; the granulation line *grades* the product.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Production Technical System` → Fertilizer Industry | The nutrient-supply production system. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` | Grouping: the plants of the system. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Ammonia Plant | Steam reforming of natural gas, water-gas shift, and Haber–Bosch synthesis of ammonia. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Nitric Acid Plant | Catalytic oxidation of ammonia to nitric acid, the precursor of ammonium nitrate. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Phosphoric Acid Plant | Wet-process digestion of phosphate rock with sulphuric acid, or thermal reduction in an electric furnace. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Potash Refinery | Froth flotation, heavy-media separation or crystallisation of sylvinite into potassium chloride. |
+  | `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Granulation and Blending Line | Steam, drum or fluid-bed granulation, prilling and bulk blending into the saleable grade. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` | Grouping: what the system consumes. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` → Natural Gas Feedstock | The hydrogen source and the fuel of the ammonia plant — the industry's largest single cost. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` → Phosphate Rock | The phosphorite that the acid plant dissolves; its cadmium content is a product constraint. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` → Potash Ore | Sylvinite and carnallite, the mined salts refined into potassium chloride and sulphate. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` → Sulphur | The acid input that dissolves phosphate rock and the source of the sulphate grades. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Resource` → Atmospheric Nitrogen | The air the ammonia plant fixes, separated cryogenically or by membrane. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Parameter` | Grouping: the variables that define the product and the process. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Parameter` → N-P-K Grade | The nutrient analysis that names the product — 46-0-0 for urea, 18-46-0 for DAP. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Nutrient Use Efficiency | The fraction of applied nutrient the crop takes up — the industry's agronomic performance. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Ammonia Energy Intensity | Energy per tonne of ammonia, the plant's efficiency and emission signature. |
+  | `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Cadmium and Contaminant Content | The trace constituents that decide whether a phosphate product meets the fertilizer regulation. |
+END
 ---
 
 # Fertilizer Industry
@@ -10,48 +54,7 @@ tags: [note, production, fertilizer, agrochemical, chemical-industry]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Fertilizer Industry belongs to the `Production Technical System` technical element type — an organized set of objects realizing nutrient-supply capability.**
-
-It is a system because it is a set of plants and resources whose interaction delivers a product: the ammonia plant, the acid plants, the potash refinery, the granulation line and the blending operation do not each make fertilizer — together they do. It is readable as a `Production Technical Object` when a single product is considered, and as a `Technical Element Set` when the industry's standards and institutions are included.
-
-The boundary against [Basic Chemicals Production](/view.html?p=notes/technica/production/industry/chemical/chemical-basics.md) is one of purpose: the same ammonia plant can feed a caprolactam line or a urea granulator, and the fertilizer industry owns the branch that ends in a nutrient grade.
-
-### What is this technical instance?
-
-> Ammonia synthesis from natural gas, steam and air; nitric acid from ammonia; phosphoric acid from phosphate rock and sulphuric acid, with gypsum as its by-product; potash refining from sylvinite and carnallite ores; and the granulation, prilling or bulk blending that turns the intermediates into a product a spreader can apply. Its outputs are urea, ammonium nitrate, ammonium phosphates, superphosphates, potassium chloride and sulphate, and compound NPK grades; its warrant is the nutrient analysis and the agronomic response.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one fertilizer system, decomposed at shallow depth — the plants, the feedstocks, and the parameters that define the product. The farm that applies it and the crop that responds are separate elements.
->
-> Stopping rule: a row is terminal when it names a concrete plant, a feedstock, a measured parameter or a product grade.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the ammonia plant *fixes* nitrogen; the acid plants *dissolve* the nutrient; the granulation line *grades* the product.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Production Technical System` → Fertilizer Industry | The nutrient-supply production system. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` | Grouping: the plants of the system. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Ammonia Plant | Steam reforming of natural gas, water-gas shift, and Haber–Bosch synthesis of ammonia. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Nitric Acid Plant | Catalytic oxidation of ammonia to nitric acid, the precursor of ammonium nitrate. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Phosphoric Acid Plant | Wet-process digestion of phosphate rock with sulphuric acid, or thermal reduction in an electric furnace. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Potash Refinery | Froth flotation, heavy-media separation or crystallisation of sylvinite into potassium chloride. |
-| `Production Technical System` → Fertilizer Industry → `Production Technical Object` → Granulation and Blending Line | Steam, drum or fluid-bed granulation, prilling and bulk blending into the saleable grade. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` | Grouping: what the system consumes. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` → Natural Gas Feedstock | The hydrogen source and the fuel of the ammonia plant — the industry's largest single cost. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` → Phosphate Rock | The phosphorite that the acid plant dissolves; its cadmium content is a product constraint. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` → Potash Ore | Sylvinite and carnallite, the mined salts refined into potassium chloride and sulphate. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` → Sulphur | The acid input that dissolves phosphate rock and the source of the sulphate grades. |
-| `Production Technical System` → Fertilizer Industry → `Technical Resource` → Atmospheric Nitrogen | The air the ammonia plant fixes, separated cryogenically or by membrane. |
-| `Production Technical System` → Fertilizer Industry → `Technical Parameter` | Grouping: the variables that define the product and the process. |
-| `Production Technical System` → Fertilizer Industry → `Technical Parameter` → N-P-K Grade | The nutrient analysis that names the product — 46-0-0 for urea, 18-46-0 for DAP. |
-| `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Nutrient Use Efficiency | The fraction of applied nutrient the crop takes up — the industry's agronomic performance. |
-| `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Ammonia Energy Intensity | Energy per tonne of ammonia, the plant's efficiency and emission signature. |
-| `Production Technical System` → Fertilizer Industry → `Technical Parameter` → Cadmium and Contaminant Content | The trace constituents that decide whether a phosphate product meets the fertilizer regulation. |
+(TBD)
 
 ## Nutrient Families
 

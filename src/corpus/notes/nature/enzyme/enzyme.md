@@ -7,6 +7,57 @@ qa:
  - Does the active site fit the substrate, or does it fit the transition state?
  - What does the EC number classify — the enzyme, or the reaction?
  - What survives of "vital force" after Buchner ground up yeast?
+decomposition: BEGIN
+  ### What natural element type does this enzyme instance belong to?
+
+  **An enzyme, read as a natural instance, belongs to `Ontic Element (→ Kind) Substance (→ Kind) Substance / Matter` — a stuff-kind individuated by composition, and by the arrangement of that composition in a pocket that catalyses.**
+
+  It is also an instance of `Entity` when a single molecule is counted or tracked, which is what "one enzyme molecule" names. Readable secondarily as a `Building Block` — the unit a metabolic pathway or a regulatory network is assembled from, which is how the [Human Biomolecular Architecture](/view.html?p=notes/nature/life/organism/human/biomolecular-architecture.md) note meets it. Readable again as a `Mechanism`, since an enzyme *causes* conversion; but the enzyme is the bearer of the causing, not the causing itself, so the mechanism reading stays prose. Those readings are prose here, not second roots.
+
+  ### What is this natural instance?
+
+  > An enzyme is a folded polypeptide — or, in the ribozymes, a folded RNA — whose tertiary structure brings a small set of residues into a specific spatial arrangement, the **active site**, such that a particular reaction proceeds there far faster than it would in solution. Everything else about the enzyme follows from that: the specificity is the shape of the pocket, the rate is the stabilisation of the transition state inside it, and the regulation is the ability of other molecules to change that pocket's shape or accessibility from a distance.
+  >
+  > The enzyme is a **substance, not a process**. It persists between turnovers, it can be purified, crystallised and weighed, and it can be present in a cell while being catalytically silent. The catalysis it performs is a process the substance participates in — which is exactly why this note's decomposition attributes the conversion to an `(→ Occurrence)` row while the enzyme itself is decomposed as a thing.
+  >
+  > One boundary of the type is worth stating because the classification section below gets mistaken for it. **The seven EC classes are a taxonomy over enzymes, not parts of an enzyme.** No enzyme contains a "hydrolase part"; a hydrolase *is* an enzyme whose catalytic arrangement happens to cleave a bond with water. The classes therefore belong in the taxonomy, not in the decomposition — this note's tree decomposes one enzyme, and the section that follows classifies the family.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: one enzyme — its chain or chains, the active site and what is in it, the catalytic chemistry those produce, the regulation interfaces on its surface, the turnover cycle it runs, and the properties that follow. The substrate, the product, the pathway the enzyme belongs to and the cell that expresses it are associated, not parts.
+  >
+  > Stopping rule: a row is terminal when it names a structural feature, a catalytic mode, a step, or a kinetic parameter whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the residue and the bond are **micro**; the folded chain, the active site and the turnover cycle are **meso**. Limitation checklist for the segment: **Many-Body coupling** (the fold is a property of thousands of coupled interactions), **Partial Observability** (the transition state is inferred, never observed; intermediate states are short-lived), **Non-Repeatability** (a single turnover is a one-off event, only the ensemble is reproducible), **Scale**.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme | Bound root instance: a folded macromolecule that catalyses a reaction at its active site. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` | Grouping: the structural constituents of one enzyme. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain | The folded chain — or chain set, when the enzyme is a multimer. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` | Grouping: the structural levels of the chain. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` `(→ Instance)` Amino Acid Sequence | The primary structure that the fold is determined by. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` `(→ Instance)` Tertiary Fold | The three-dimensional arrangement that brings the catalytic residues together from distant points on the sequence. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site | The pocket in which the reaction is catalysed. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` | Grouping: the components of the site. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Catalytic Residues | The few side chains that perform the chemistry. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Binding Pocket | The geometry that selects and holds the substrate. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Cofactor or Prosthetic Group | Any non-amino-acid species the chemistry needs — a metal ion, a coenzyme, a tightly bound organic group. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Regulation Interface | The surface sites through which other molecules change the enzyme's behaviour. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` | Grouping: the catalytic means the site provides. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Transition-State Stabilisation | Binding the activated complex more tightly than the ground state — the source of the rate acceleration. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Acid–Base Catalysis | Donating and accepting protons at the right moment through ionisable side chains. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Metal-Ion Catalysis | Lewis-acid and redox chemistry supplied by a bound metal. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` | Grouping: the cycle the enzyme runs. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` `(→ Instance)` Catalytic Turnover | One passage of the enzyme through substrate binding, chemical step and product release. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` `(→ Instance)` Induced Fit | The conformational change on binding that lets the site close around the substrate. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` | Grouping: the properties that follow from structure and mechanism. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` k_cat | The catalytic constant — maximum turnovers per second when saturated. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` K_m | The substrate concentration at which the rate is half its maximum. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` Stereospecificity | Discrimination between mirror-image substrates, which the lock-and-key image was coined to explain. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Situation)` `Environment` | The conditions the enzyme works in and is sensitive to. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Situation)` `Environment` `(→ Instance)` Cellular Compartment | Where the enzyme is, which decides what it can meet. |
+END
 ---
 
 # Enzyme
@@ -15,55 +66,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this enzyme instance belong to?
-
-**An enzyme, read as a natural instance, belongs to `Ontic Element (→ Kind) Substance (→ Kind) Substance / Matter` — a stuff-kind individuated by composition, and by the arrangement of that composition in a pocket that catalyses.**
-
-It is also an instance of `Entity` when a single molecule is counted or tracked, which is what "one enzyme molecule" names. Readable secondarily as a `Building Block` — the unit a metabolic pathway or a regulatory network is assembled from, which is how the [Human Biomolecular Architecture](/view.html?p=notes/nature/life/organism/human/biomolecular-architecture.md) note meets it. Readable again as a `Mechanism`, since an enzyme *causes* conversion; but the enzyme is the bearer of the causing, not the causing itself, so the mechanism reading stays prose. Those readings are prose here, not second roots.
-
-### What is this natural instance?
-
-> An enzyme is a folded polypeptide — or, in the ribozymes, a folded RNA — whose tertiary structure brings a small set of residues into a specific spatial arrangement, the **active site**, such that a particular reaction proceeds there far faster than it would in solution. Everything else about the enzyme follows from that: the specificity is the shape of the pocket, the rate is the stabilisation of the transition state inside it, and the regulation is the ability of other molecules to change that pocket's shape or accessibility from a distance.
->
-> The enzyme is a **substance, not a process**. It persists between turnovers, it can be purified, crystallised and weighed, and it can be present in a cell while being catalytically silent. The catalysis it performs is a process the substance participates in — which is exactly why this note's decomposition attributes the conversion to an `(→ Occurrence)` row while the enzyme itself is decomposed as a thing.
->
-> One boundary of the type is worth stating because the classification section below gets mistaken for it. **The seven EC classes are a taxonomy over enzymes, not parts of an enzyme.** No enzyme contains a "hydrolase part"; a hydrolase *is* an enzyme whose catalytic arrangement happens to cleave a bond with water. The classes therefore belong in the taxonomy, not in the decomposition — this note's tree decomposes one enzyme, and the section that follows classifies the family.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: one enzyme — its chain or chains, the active site and what is in it, the catalytic chemistry those produce, the regulation interfaces on its surface, the turnover cycle it runs, and the properties that follow. The substrate, the product, the pathway the enzyme belongs to and the cell that expresses it are associated, not parts.
->
-> Stopping rule: a row is terminal when it names a structural feature, a catalytic mode, a step, or a kinetic parameter whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the residue and the bond are **micro**; the folded chain, the active site and the turnover cycle are **meso**. Limitation checklist for the segment: **Many-Body coupling** (the fold is a property of thousands of coupled interactions), **Partial Observability** (the transition state is inferred, never observed; intermediate states are short-lived), **Non-Repeatability** (a single turnover is a one-off event, only the ensemble is reproducible), **Scale**.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme | Bound root instance: a folded macromolecule that catalyses a reaction at its active site. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` | Grouping: the structural constituents of one enzyme. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain | The folded chain — or chain set, when the enzyme is a multimer. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` | Grouping: the structural levels of the chain. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` `(→ Instance)` Amino Acid Sequence | The primary structure that the fold is determined by. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Polypeptide Chain `(→ Part)` `Building Block` `(→ Instance)` Tertiary Fold | The three-dimensional arrangement that brings the catalytic residues together from distant points on the sequence. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site | The pocket in which the reaction is catalysed. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` | Grouping: the components of the site. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Catalytic Residues | The few side chains that perform the chemistry. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Binding Pocket | The geometry that selects and holds the substrate. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Active Site `(→ Part)` `Building Block` `(→ Instance)` Cofactor or Prosthetic Group | Any non-amino-acid species the chemistry needs — a metal ion, a coenzyme, a tightly bound organic group. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Part)` `Natural Object` `(→ Instance)` Regulation Interface | The surface sites through which other molecules change the enzyme's behaviour. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` | Grouping: the catalytic means the site provides. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Transition-State Stabilisation | Binding the activated complex more tightly than the ground state — the source of the rate acceleration. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Acid–Base Catalysis | Donating and accepting protons at the right moment through ionisable side chains. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Component)` `Mechanism` `(→ Instance)` Metal-Ion Catalysis | Lewis-acid and redox chemistry supplied by a bound metal. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` | Grouping: the cycle the enzyme runs. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` `(→ Instance)` Catalytic Turnover | One passage of the enzyme through substrate binding, chemical step and product release. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Occurrence)` `Natural Process` `(→ Instance)` Induced Fit | The conformational change on binding that lets the site close around the substrate. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` | Grouping: the properties that follow from structure and mechanism. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` k_cat | The catalytic constant — maximum turnovers per second when saturated. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` K_m | The substrate concentration at which the rate is half its maximum. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Attribute)` `Property` `(→ Instance)` Stereospecificity | Discrimination between mirror-image substrates, which the lock-and-key image was coined to explain. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Situation)` `Environment` | The conditions the enzyme works in and is sensitive to. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Kind)` `Substance / Matter` `(→ Instance)` Enzyme `(→ Situation)` `Environment` `(→ Instance)` Cellular Compartment | Where the enzyme is, which decides what it can meet. |
+(TBD)
 
 ## What is an enzyme?
 

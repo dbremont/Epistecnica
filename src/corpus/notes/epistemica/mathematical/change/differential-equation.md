@@ -1,5 +1,138 @@
 ---
 tags: [note, mathematics, equation, dynamical-system]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > The **differential-equation instance** is the written relation that binds an unknown function and its derivatives on a declared domain. It is not the solution, not the problem that adds boundary or initial conditions, and not the method that produces a solution.
+
+  #### Standard Form
+
+  A **differential equation** is an equation of the form:
+
+  $$F\left(x, y(x), \frac{dy}{dx}, \frac{d^2y}{dx^2}, \dots, \frac{d^n y}{dx^n} \right) = 0$$
+
+  where:
+
+  - $F$ is a given (often smooth or analytic) function,
+  - $y(x)$ is the unknown function (scalar or vector-valued),
+  - $x \in D \subseteq \mathbb{R}^n$,
+  - and the derivatives may be ordinary (ODEs) or partial (PDEs), depending on whether $y$ depends on one or multiple independent variables.
+
+  #### Operator Reading
+
+  > This perspective is critical in defining generalized solutions in weak or distributional senses, particularly in infinite-dimensional function spaces (e.g., Sobolev spaces).
+
+  In functional analysis, a differential equation can be represented abstractly as:
+
+  $$\mathcal{D}(y) = f$$
+
+  where:
+
+  - $\mathcal{D}$ is a differential operator (e.g., linear like the Laplacian $\Delta$, or nonlinear),
+  - $y$ is the unknown function,
+  - and $f$ is a known function or distribution.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: **`Epistemic Representation`** — the **differential-equation scheme**: the notational construct through which a relation among a function and its derivatives is written, transformed, and interpreted.
+
+  > `readable as` an **`Epistemic Construction`** (→ Kind `Model`) when the equation models a target system, and as a **`Description`** when it states a relation about that system. `readable as` an **`Epistemic Act`** is refused: the act is the `Computation` that solves or evaluates the equation. `readable as` an **`Epistemic Method`** is refused: the solution techniques are methods, not the equation. `readable as` a **`Transformation Rule`** is refused: the derivative and integral operators are the rules; the equation is the constraint they help state.
+
+  > The change the equation describes is read in the **Ontic Order** when it is applied to a segment of reality; the relation that states it is epistemic.
+
+  ### Is the type of this `epistemic element instance` unambiguous?
+
+  > Yes, in three directions the decomposition keeps apart.
+
+  > **Aspect.** “Differential equation” names the written relation, the solution set, and the problem (equation plus conditions). This note types the written relation; the solution is a function (or a `Trajectory`), and a BVP or IVP is a problem specification, not a second equation.
+
+  > **Kind.** Ordinary, partial, stochastic, delay, integro-differential, fractional, and differential-algebraic equations are instances of the one construct, not separate constructs. Order, linearity, homogeneity, autonomy, and exactness are classification axes over those instances; they are not further kinds.
+
+  > **Reading.** The same equation can be read as a `Model` of a target system or as a `Description` of a relation. Representation is primary because the note is about the formal relation, not about any one target that realizes it.
+
+  > The ambiguity is resolved by declaring `Epistemic Representation` primary, typing the notation and its substrate, and growing the families as `Instance`s. Filing the solution as the equation would erase the difference between the relation and what satisfies it; filing the solution method as the equation would erase the difference between the constraint and the routine that discharges it.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > **Boundary.** This table decomposes one epistemic instance — the differential-equation scheme as a representational construct — into the notation that carries it, the rules and readings constituting that notation, and the main equation families. Solution methods, boundary and initial conditions, and the dynamical systems an equation models are named and linked, never grown here: they are `Epistemic Method`s, problem specifications, and ontic targets respectively.
+
+  > **Stopping rule.** A row is terminal when it names a concrete notation element, axiom, formation rule, transformation rule, convention, interpretation, or equation family. No family is decomposed into its solution theory; the methods are catalogued in `## Technique Space`.
+
+  > **Identity.** Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique, and no type segment terminates a branch. Order, linearity, homogeneity, autonomy, and exactness are classification axes over the families, not further families, so they remain in `## Branch` and `## Taxonomy` rather than becoming sibling paths.
+
+  > **Typing.** The root type is `Epistemic Representation`, declared once: the equation is a representational construct, not the act of solving it, not the method that orders the solving, and not the derivative rule that rewrites expressions. The operator form $\mathcal{D}(y)=f$ is an `Interpretation` of the same notation, not a second root.
+
+  > **Reading.** The tree is read as **representation**: it records how a differential equation is written, constituted, and interpreted, not how a segment of reality is parsed. The families are instances of one construct; the cross-cutting properties are axes, not kinds.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation | The written relation binding an unknown function and its derivatives on a domain — the representational construct this note decomposes. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` | Grouping: the sign system in which the relation is written. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Instance) Differential Equation Notation | The differential-equation notation: functions, derivative terms, independent variables, the equality sign, and the domain. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` | Grouping: combinable constituents of the notation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Unknown Function | The function $y$ whose derivatives appear and whose values the relation constrains. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Independent Variable | The variable or variables $x$ on which $y$ depends; one variable for an ODE, several for a PDE. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Derivative Term | A derivative $y', y'', \ldots, \partial u/\partial x, \ldots$ — the term that makes the relation differential rather than algebraic. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Equality Sign | The sign `=` asserting that the two sides name the same function relation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Domain | The set $D$ on which $y$ is defined and on which the relation is asserted. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Coefficient | A term multiplying the function or a derivative, possibly depending on the independent variables. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Source Term | The term independent of the unknown function; zero for a homogeneous equation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Order | The highest derivative order $n$ appearing in the relation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` | Grouping: the rules, structures, and readings constituting the notation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` | Grouping: the relations and assumptions the notation is founded on. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Equality Relation | The equality that binds the two sides; not identity of symbols, but equality of the function relation on the domain. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Differentiability Assumption | The class of differentiability assumed for $y$ — classical, weak, or distributional — which fixes what counts as a solution. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Existence and Uniqueness Condition | The conditions under which a solution exists and is unique: Picard–Lindelöf for ODEs, Cauchy–Kovalevskaya for analytic PDEs, and their weak counterparts. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` | Grouping: rules of well-formed differential equations. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` (→ Instance) Well-Formed Differential Equation Rule | The function, its derivatives, and the independent variables must be defined on a common domain, with derivative orders matching the differentiability assumed. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` (→ Instance) Standard Form Rule | The rewrite of the relation into a standard form — isolating the highest derivative or writing $F=0$ — without changing its solution set. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` | Grouping: rewrite licences that preserve or transform the relation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Differentiation Rule | The rule that replaces a function by its derivative; the operator that makes the equation differential. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Integration Rule | The inverse-side rule that recovers a function from its derivative, used in solving and in integral formulations. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Equivalence Transformation Rule | A rule that rewrites the equation into an equivalent one — algebraic rearrangement, change of variables, or normalization — preserving the solution set. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` | Grouping: stabilized notational choices. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Derivative Notation Convention | The choice among Leibniz, prime, dot, and subscript notation for derivatives. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Equality Orientation Convention | The choice of which side carries the unknown function and which carries the source term. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Order Convention | The convention fixing the order counted and the standard form used for a family. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` | Grouping: meaning assignments carried by the notation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Solution Reading | Reading a solution as a function that satisfies the relation on the domain. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Operator Reading | Reading the relation as $\mathcal{D}(y)=f$: a differential operator applied to the unknown function equals a source. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Weak Solution Reading | Reading a solution in a weak or distributional sense, where derivatives are taken against test functions. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation | Equations in one independent variable; the derivative terms are ordinary. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) First-Order ODE | An ODE whose highest derivative is first order. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) Second-Order ODE | An ODE whose highest derivative is second order. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) Higher-Order ODE | An ODE whose highest derivative is of order three or more. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) System of ODEs | Several ODEs coupled through their unknown functions. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation | Equations in two or more independent variables; the derivative terms are partial. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) First-Order PDE | A PDE whose highest partial derivatives are first order. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Second-Order PDE | A PDE whose highest partial derivatives are second order. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Elliptic PDE | A second-order PDE of elliptic type: steady-state or equilibrium problems, e.g. Laplace and Poisson. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Parabolic PDE | A second-order PDE of parabolic type: diffusion and heat flow. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Hyperbolic PDE | A second-order PDE of hyperbolic type: wave propagation and transport. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Mixed-Type PDE | A PDE whose type changes with the domain or the solution, e.g. the Tricomi equation. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Stochastic Differential Equation | An equation whose differential term is driven by a stochastic process; the solution is a random function. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Delay Differential Equation | An equation whose derivative at a time depends on past values of the function. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Integro-Differential Equation | An equation combining a derivative with an integral of the unknown function. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Fractional Differential Equation | An equation whose derivative is of non-integer order. |
+  | `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Differential-Algebraic Equation | A coupled system of differential and algebraic equations; the algebraic constraints restrict the state. |
+
+  ### What is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > The evaluation follows the `## Evaluation` criteria and the minimum set of the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
+
+  > **Verdicts.** The concept is strongly identifiable and internally consistent once its domain and differentiability assumptions are fixed. It is definitionally clear at the core but underdetermined at the boundaries, because “differential equation” covers ordinary, partial, stochastic, delay, integro-differential, fractional, and differential-algebraic forms whose solution theories differ. Its representational adequacy is high for continuous, local change and weaker for discrete, nonlocal, and random dynamics unless those are explicitly typed. Its purpose adequacy is high for modelling change, but the concept should not be asked to carry the solution method or the problem specification. It is not redundant with “equation” or “dynamical system”: it adds the derivative relation that makes change stateable.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | **Conceptual Identification** | Strong | The concept is distinguished from equation, dynamical system, solution, and solution method; the derivative relation is the differentia. |
+  | **Definitional Clarity** | Strong at the core, moderate at the boundary | The standard form $F(x,y,y',\ldots,y^{(n)})=0$ is precise once the domain, order, and differentiability class are declared; “differential equation” alone does not declare them. |
+  | **Conceptual Determinacy** | Moderate | The families are determinate, but the umbrella admits ODE, PDE, SDE, DDE, integro-differential, fractional, and differential-algebraic forms without a single boundary rule; the note supplies the family list, not a decision procedure. |
+  | **Internal Consistency** | Strong | The standard, operator, and weak-solution readings are compatible once the function space is fixed; mixing classical and weak differentiability without declaring it is the failure mode. |
+  | **Ontological Adequacy** | Strong | The concept correctly characterizes its target as a representational construct and relation, not as an act, a method, or an ontic process. |
+  | **Representational Adequacy** | High for continuous and local dynamics; moderate for discrete, nonlocal, and random dynamics | The notation captures derivatives and domains; SDEs, DDEs, and fractional equations require additional structure — noise, history, noninteger order — that the base notation does not carry. |
+  | **Discriminative Power** | Strong | It separates ODE from PDE by the number of independent variables, linear from nonlinear by the form of $F$, and the families by the structure of the derivative term. |
+  | **Purpose Adequacy** | Strong for modelling change; weak if used as a solution method | The concept is fit for stating constraints on a function; it is not fit for carrying the algorithm that solves them or the conditions that select a unique solution. |
+END
 ---
 
 # Differential Equation
@@ -8,137 +141,7 @@ tags: [note, mathematics, equation, dynamical-system]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> The **differential-equation instance** is the written relation that binds an unknown function and its derivatives on a declared domain. It is not the solution, not the problem that adds boundary or initial conditions, and not the method that produces a solution.
-
-#### Standard Form
-
-A **differential equation** is an equation of the form:
-
-$$F\left(x, y(x), \frac{dy}{dx}, \frac{d^2y}{dx^2}, \dots, \frac{d^n y}{dx^n} \right) = 0$$
-
-where:
-
-- $F$ is a given (often smooth or analytic) function,
-- $y(x)$ is the unknown function (scalar or vector-valued),
-- $x \in D \subseteq \mathbb{R}^n$,
-- and the derivatives may be ordinary (ODEs) or partial (PDEs), depending on whether $y$ depends on one or multiple independent variables.
-
-#### Operator Reading
-
-> This perspective is critical in defining generalized solutions in weak or distributional senses, particularly in infinite-dimensional function spaces (e.g., Sobolev spaces).
-
-In functional analysis, a differential equation can be represented abstractly as:
-
-$$\mathcal{D}(y) = f$$
-
-where:
-
-- $\mathcal{D}$ is a differential operator (e.g., linear like the Laplacian $\Delta$, or nonlinear),
-- $y$ is the unknown function,
-- and $f$ is a known function or distribution.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: **`Epistemic Representation`** — the **differential-equation scheme**: the notational construct through which a relation among a function and its derivatives is written, transformed, and interpreted.
-
-> `readable as` an **`Epistemic Construction`** (→ Kind `Model`) when the equation models a target system, and as a **`Description`** when it states a relation about that system. `readable as` an **`Epistemic Act`** is refused: the act is the `Computation` that solves or evaluates the equation. `readable as` an **`Epistemic Method`** is refused: the solution techniques are methods, not the equation. `readable as` a **`Transformation Rule`** is refused: the derivative and integral operators are the rules; the equation is the constraint they help state.
-
-> The change the equation describes is read in the **Ontic Order** when it is applied to a segment of reality; the relation that states it is epistemic.
-
-### Is the type of this `epistemic element instance` unambiguous?
-
-> Yes, in three directions the decomposition keeps apart.
-
-> **Aspect.** “Differential equation” names the written relation, the solution set, and the problem (equation plus conditions). This note types the written relation; the solution is a function (or a `Trajectory`), and a BVP or IVP is a problem specification, not a second equation.
-
-> **Kind.** Ordinary, partial, stochastic, delay, integro-differential, fractional, and differential-algebraic equations are instances of the one construct, not separate constructs. Order, linearity, homogeneity, autonomy, and exactness are classification axes over those instances; they are not further kinds.
-
-> **Reading.** The same equation can be read as a `Model` of a target system or as a `Description` of a relation. Representation is primary because the note is about the formal relation, not about any one target that realizes it.
-
-> The ambiguity is resolved by declaring `Epistemic Representation` primary, typing the notation and its substrate, and growing the families as `Instance`s. Filing the solution as the equation would erase the difference between the relation and what satisfies it; filing the solution method as the equation would erase the difference between the constraint and the routine that discharges it.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> **Boundary.** This table decomposes one epistemic instance — the differential-equation scheme as a representational construct — into the notation that carries it, the rules and readings constituting that notation, and the main equation families. Solution methods, boundary and initial conditions, and the dynamical systems an equation models are named and linked, never grown here: they are `Epistemic Method`s, problem specifications, and ontic targets respectively.
-
-> **Stopping rule.** A row is terminal when it names a concrete notation element, axiom, formation rule, transformation rule, convention, interpretation, or equation family. No family is decomposed into its solution theory; the methods are catalogued in `## Technique Space`.
-
-> **Identity.** Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique, and no type segment terminates a branch. Order, linearity, homogeneity, autonomy, and exactness are classification axes over the families, not further families, so they remain in `## Branch` and `## Taxonomy` rather than becoming sibling paths.
-
-> **Typing.** The root type is `Epistemic Representation`, declared once: the equation is a representational construct, not the act of solving it, not the method that orders the solving, and not the derivative rule that rewrites expressions. The operator form $\mathcal{D}(y)=f$ is an `Interpretation` of the same notation, not a second root.
-
-> **Reading.** The tree is read as **representation**: it records how a differential equation is written, constituted, and interpreted, not how a segment of reality is parsed. The families are instances of one construct; the cross-cutting properties are axes, not kinds.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation | The written relation binding an unknown function and its derivatives on a domain — the representational construct this note decomposes. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` | Grouping: the sign system in which the relation is written. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Instance) Differential Equation Notation | The differential-equation notation: functions, derivative terms, independent variables, the equality sign, and the domain. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` | Grouping: combinable constituents of the notation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Unknown Function | The function $y$ whose derivatives appear and whose values the relation constrains. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Independent Variable | The variable or variables $x$ on which $y$ depends; one variable for an ODE, several for a PDE. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Derivative Term | A derivative $y', y'', \ldots, \partial u/\partial x, \ldots$ — the term that makes the relation differential rather than algebraic. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Equality Sign | The sign `=` asserting that the two sides name the same function relation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Domain | The set $D$ on which $y$ is defined and on which the relation is asserted. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Coefficient | A term multiplying the function or a derivative, possibly depending on the independent variables. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Source Term | The term independent of the unknown function; zero for a homogeneous equation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Representation Element` (→ Instance) Order | The highest derivative order $n$ appearing in the relation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` | Grouping: the rules, structures, and readings constituting the notation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` | Grouping: the relations and assumptions the notation is founded on. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Equality Relation | The equality that binds the two sides; not identity of symbols, but equality of the function relation on the domain. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Differentiability Assumption | The class of differentiability assumed for $y$ — classical, weak, or distributional — which fixes what counts as a solution. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Foundation` (→ Instance) Existence and Uniqueness Condition | The conditions under which a solution exists and is unique: Picard–Lindelöf for ODEs, Cauchy–Kovalevskaya for analytic PDEs, and their weak counterparts. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` | Grouping: rules of well-formed differential equations. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` (→ Instance) Well-Formed Differential Equation Rule | The function, its derivatives, and the independent variables must be defined on a common domain, with derivative orders matching the differentiability assumed. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Formation` (→ Instance) Standard Form Rule | The rewrite of the relation into a standard form — isolating the highest derivative or writing $F=0$ — without changing its solution set. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` | Grouping: rewrite licences that preserve or transform the relation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Differentiation Rule | The rule that replaces a function by its derivative; the operator that makes the equation differential. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Integration Rule | The inverse-side rule that recovers a function from its derivative, used in solving and in integral formulations. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Transformation Rule` (→ Instance) Equivalence Transformation Rule | A rule that rewrites the equation into an equivalent one — algebraic rearrangement, change of variables, or normalization — preserving the solution set. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` | Grouping: stabilized notational choices. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Derivative Notation Convention | The choice among Leibniz, prime, dot, and subscript notation for derivatives. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Equality Orientation Convention | The choice of which side carries the unknown function and which carries the source term. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Convention` (→ Instance) Order Convention | The convention fixing the order counted and the standard form used for a family. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` | Grouping: meaning assignments carried by the notation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Solution Reading | Reading a solution as a function that satisfies the relation on the domain. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Operator Reading | Reading the relation as $\mathcal{D}(y)=f$: a differential operator applied to the unknown function equals a source. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Has) `Representational System` (→ Part) `Constitutive Substrate` (→ Part) `Interpretation` (→ Instance) Weak Solution Reading | Reading a solution in a weak or distributional sense, where derivatives are taken against test functions. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation | Equations in one independent variable; the derivative terms are ordinary. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) First-Order ODE | An ODE whose highest derivative is first order. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) Second-Order ODE | An ODE whose highest derivative is second order. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) Higher-Order ODE | An ODE whose highest derivative is of order three or more. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Ordinary Differential Equation (→ Instance) System of ODEs | Several ODEs coupled through their unknown functions. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation | Equations in two or more independent variables; the derivative terms are partial. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) First-Order PDE | A PDE whose highest partial derivatives are first order. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Second-Order PDE | A PDE whose highest partial derivatives are second order. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Elliptic PDE | A second-order PDE of elliptic type: steady-state or equilibrium problems, e.g. Laplace and Poisson. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Parabolic PDE | A second-order PDE of parabolic type: diffusion and heat flow. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Hyperbolic PDE | A second-order PDE of hyperbolic type: wave propagation and transport. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Partial Differential Equation (→ Instance) Mixed-Type PDE | A PDE whose type changes with the domain or the solution, e.g. the Tricomi equation. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Stochastic Differential Equation | An equation whose differential term is driven by a stochastic process; the solution is a random function. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Delay Differential Equation | An equation whose derivative at a time depends on past values of the function. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Integro-Differential Equation | An equation combining a derivative with an integral of the unknown function. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Fractional Differential Equation | An equation whose derivative is of non-integer order. |
-| `Epistemic Element` (→ Kind) `Epistemic Representation` (→ Instance) Differential Equation (→ Instance) Differential-Algebraic Equation | A coupled system of differential and algebraic equations; the algebraic constraints restrict the state. |
-
-### What is a critical conceptual evaluation of this `epistemic element instance`?
-
-> The evaluation follows the `## Evaluation` criteria and the minimum set of the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
-
-> **Verdicts.** The concept is strongly identifiable and internally consistent once its domain and differentiability assumptions are fixed. It is definitionally clear at the core but underdetermined at the boundaries, because “differential equation” covers ordinary, partial, stochastic, delay, integro-differential, fractional, and differential-algebraic forms whose solution theories differ. Its representational adequacy is high for continuous, local change and weaker for discrete, nonlocal, and random dynamics unless those are explicitly typed. Its purpose adequacy is high for modelling change, but the concept should not be asked to carry the solution method or the problem specification. It is not redundant with “equation” or “dynamical system”: it adds the derivative relation that makes change stateable.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| **Conceptual Identification** | Strong | The concept is distinguished from equation, dynamical system, solution, and solution method; the derivative relation is the differentia. |
-| **Definitional Clarity** | Strong at the core, moderate at the boundary | The standard form $F(x,y,y',\ldots,y^{(n)})=0$ is precise once the domain, order, and differentiability class are declared; “differential equation” alone does not declare them. |
-| **Conceptual Determinacy** | Moderate | The families are determinate, but the umbrella admits ODE, PDE, SDE, DDE, integro-differential, fractional, and differential-algebraic forms without a single boundary rule; the note supplies the family list, not a decision procedure. |
-| **Internal Consistency** | Strong | The standard, operator, and weak-solution readings are compatible once the function space is fixed; mixing classical and weak differentiability without declaring it is the failure mode. |
-| **Ontological Adequacy** | Strong | The concept correctly characterizes its target as a representational construct and relation, not as an act, a method, or an ontic process. |
-| **Representational Adequacy** | High for continuous and local dynamics; moderate for discrete, nonlocal, and random dynamics | The notation captures derivatives and domains; SDEs, DDEs, and fractional equations require additional structure — noise, history, noninteger order — that the base notation does not carry. |
-| **Discriminative Power** | Strong | It separates ODE from PDE by the number of independent variables, linear from nonlinear by the form of $F$, and the families by the structure of the derivative term. |
-| **Purpose Adequacy** | Strong for modelling change; weak if used as a solution method | The concept is fit for stating constraints on a function; it is not fit for carrying the algorithm that solves them or the conditions that select a unique solution. |
+(TBD)
 
 ## Branch
 

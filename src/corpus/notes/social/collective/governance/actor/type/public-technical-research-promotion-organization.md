@@ -4,6 +4,47 @@ qa:
   - A promotion organization advises, coordinates and publishes but does not own the laboratories. What gives its programme force when the executing institute can ignore it?
   - The ACA became the Aeronautical Research Committee and then the Aeronautical Research Council. Did the renaming change what it was, or only who it answered to?
   - Promotion organizations are cheap to create and easy to abolish. Why did this one last seventy years?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **A PTRPO belongs to the `Public Organization` social element type, Kind of `Council`** — a collegial body appointed to deliberate, advise and coordinate, without executive command over the bodies it works with. Its layer is **Ontic** where the committee, its subcommittees, its reports and its network exist extra-mentally, and **Synontic** where its authority rests on the mandate and the standing of its members. Its facet is **political, technical and epistemic**: it is constituted by the state to make a technical field's research happen.
+
+  Readable secondarily as a **Government Policy Advisory Body** (it advises the executive), a **Scientific Council** (it brings scientific judgement into policy) and a **Research Organization** (it commissions and publishes research). Those are readings, not second roots; the tree below types it once as the promotion organization it is.
+
+  ### What is this social instance?
+
+  > A committee or council with a field mandate — aeronautics in the archetype — and four instruments: the **programme** (what should be researched), the **commission** (who should do it and with what), the **assessment** (what the results mean), and the **publication** (how the field learns). It works through executing institutions it does not own: the national laboratory, the universities, the services and, later, the industry.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one research-promotion organization type, decomposed at middle depth — its warrant, its instruments, its products and its relations. Particular committees are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a function, an instrument, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization | Public body that promotes, coordinates and institutionalises technical research in a field. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Field Mandate | The technical field whose research the body is to promote. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Appointing Authority | The executive office to which the body reports and which receives its advice. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, the reporting duty and the boundary of what the body may not do (construct, invent, command). |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument | Grouping: how the body makes research happen. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Research Programme | The statement of the problems worth solving and their priority. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Commission | The allocation of work to executing institutions, with terms and resources. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Assessment | The judgement of results, and the decision to continue, redirect or stop. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Coordination | The alignment of laboratories, universities, services and industry around the programme. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product | Grouping: what the body issues. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Annual Report | The public account of the programme and its results. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Technical Memorandum | The working paper that carries a result to the field. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Advice | The recommendation to the executive on policy and research priorities. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation | Grouping: the bodies it works through and for. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Executing Laboratory | The national laboratory or institute that does the work. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` University | The academic partners and the source of members. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Industry | The firms that later use the results and join the committee. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Government | The executive that appoints, funds and receives the advice. |
+END
 ---
 
 # Public Technical Research Promotion Organization (PTRPO)
@@ -16,45 +57,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**A PTRPO belongs to the `Public Organization` social element type, Kind of `Council`** — a collegial body appointed to deliberate, advise and coordinate, without executive command over the bodies it works with. Its layer is **Ontic** where the committee, its subcommittees, its reports and its network exist extra-mentally, and **Synontic** where its authority rests on the mandate and the standing of its members. Its facet is **political, technical and epistemic**: it is constituted by the state to make a technical field's research happen.
-
-Readable secondarily as a **Government Policy Advisory Body** (it advises the executive), a **Scientific Council** (it brings scientific judgement into policy) and a **Research Organization** (it commissions and publishes research). Those are readings, not second roots; the tree below types it once as the promotion organization it is.
-
-### What is this social instance?
-
-> A committee or council with a field mandate — aeronautics in the archetype — and four instruments: the **programme** (what should be researched), the **commission** (who should do it and with what), the **assessment** (what the results mean), and the **publication** (how the field learns). It works through executing institutions it does not own: the national laboratory, the universities, the services and, later, the industry.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one research-promotion organization type, decomposed at middle depth — its warrant, its instruments, its products and its relations. Particular committees are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a function, an instrument, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization | Public body that promotes, coordinates and institutionalises technical research in a field. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Field Mandate | The technical field whose research the body is to promote. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Appointing Authority | The executive office to which the body reports and which receives its advice. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, the reporting duty and the boundary of what the body may not do (construct, invent, command). |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument | Grouping: how the body makes research happen. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Research Programme | The statement of the problems worth solving and their priority. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Commission | The allocation of work to executing institutions, with terms and resources. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Assessment | The judgement of results, and the decision to continue, redirect or stop. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Instrument `(→ Part)` Coordination | The alignment of laboratories, universities, services and industry around the programme. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product | Grouping: what the body issues. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Annual Report | The public account of the programme and its results. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Technical Memorandum | The working paper that carries a result to the field. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Product `(→ Part)` Advice | The recommendation to the executive on policy and research priorities. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation | Grouping: the bodies it works through and for. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Executing Laboratory | The national laboratory or institute that does the work. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` University | The academic partners and the source of members. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Industry | The firms that later use the results and join the committee. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Council `(→ Kind)` Public Technical Research Promotion Organization `(→ Part)` Relation `(→ Part)` Government | The executive that appoints, funds and receives the advice. |
+(TBD)
 
 ## The instruments
 

@@ -1,5 +1,53 @@
 ---
 tags: [note, social, social-element, economic-activity, industry, agriculture, perishable, cold-chain, economic]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **The Perishable Agricultural Products Industry belongs to the `Industry` classification rank read as an `Economic Activity` (Action category)** — a classified aggregate of producers whose recurrent organized doing is to grow, handle, cool, and distribute perishable agricultural output. Its layer is **Ontic**: the growing, cooling, and moving exist extra-mentally. Its facet is economic.
+
+  Readable with its acting side, the `Producer` (grower, packer, shipper, broker, wholesaler, retailer, foodservice buyer), and with its sibling economic-facet types: `Product` (the perishable good), `Market` (the arena where it changes hands), and the underlying technique (cold chain, controlled atmosphere) which is typed in Technique Space, not here. The industry is an aggregate classification, not an actor; its members are.
+
+  ### What is this social instance?
+
+  > One provisioning industry class: the doings that turn a living, decaying agricultural output into a delivered fresh good. The activity is distinct from the actor (the firm), the output (the good), the arena (the market), and the apparatus (the cold chain); a decomposition types each separately and cross-links.
+
+  The industry's distinguishing constraint is **perishability**: value is a function of time and temperature. Unlike durable goods, unsold inventory cannot wait — it decays, and its economic loss (shrink) is realized at the shelf, not carried forward.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one industry, decomposed at middle depth — activity, producers, product groups, problem structure, and the classification rows only. Technique (cold chain, packaging, traceability systems) is cross-linked, not decomposed here.
+  >
+  > Stopping rule: a row is terminal when it names an activity class, a producer role, a product group, a problem component, or a classification rank.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry | Classified aggregate of producers handling fresh, decaying agricultural output. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer | Grouping: the acting side. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Grower | Producer whose doing is cultivation and harvest of the fresh output. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Packer / Cooler | Producer whose doing is grading, packing, and pre-cooling at origin. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Shipper | Producer whose doing is carriage of the cooled good toward market. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Broker / Commission Merchant | Producer whose doing is matching grower supply to buyer demand for a fee or commission. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Wholesaler / Distributor | Producer whose doing is holding and reselling fresh goods to trade buyers. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Retail / Foodservice Buyer | Producer whose doing is final sale into consumption. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group | Grouping: the goods the industry handles. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Fresh Fruit & Vegetable | Harvested horticultural output traded and consumed within its quality window. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Cut Flowers & Ornamentals | Harvested ornamental output whose value is entirely quality- and time-sensitive. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Chilled Fresh Animal Output | Fresh (unfrozen) animal products sold within a short cold window. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure | Grouping: the recurrent problems the industry resolves (worked in detail below). |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Quality-Decay Management | The problem of preserving living quality from harvest to consumption. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Supply–Demand Timing | The problem of matching seasonal, weather-driven supply to continuous demand. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Cold-Chain Continuity | The problem of unbroken temperature control across independent hands. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Traceability & Food Safety | The problem of knowing and proving where the good came from and how it was handled. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution | Grouping: the rules and bodies that stabilize the trade. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Produce Safety & Inspection Regime | Public rules and inspection services governing safety and grading. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Grades & Standards | Standardized quality classes that let a good be traded sight-unseen. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Trust & Credit Regime | Trade rules (prompt-payment, trust protection) sustaining dealing between strangers. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification | Grouping: the Noetic rows that tag the industry. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification `(→ Part)` Industry Classification Scheme | Standardized scheme (ISIC, NAICS, GICS) tagging these producers into industries. |
+  | Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification `(→ Part)` Perishability Attribute | The natural property (shelf life, chill sensitivity, ethylene behavior) that defines the segment. |
+END
 ---
 
 # Perishable Agricultural Products Industry
@@ -8,52 +56,7 @@ tags: [note, social, social-element, economic-activity, industry, agriculture, p
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**The Perishable Agricultural Products Industry belongs to the `Industry` classification rank read as an `Economic Activity` (Action category)** — a classified aggregate of producers whose recurrent organized doing is to grow, handle, cool, and distribute perishable agricultural output. Its layer is **Ontic**: the growing, cooling, and moving exist extra-mentally. Its facet is economic.
-
-Readable with its acting side, the `Producer` (grower, packer, shipper, broker, wholesaler, retailer, foodservice buyer), and with its sibling economic-facet types: `Product` (the perishable good), `Market` (the arena where it changes hands), and the underlying technique (cold chain, controlled atmosphere) which is typed in Technique Space, not here. The industry is an aggregate classification, not an actor; its members are.
-
-### What is this social instance?
-
-> One provisioning industry class: the doings that turn a living, decaying agricultural output into a delivered fresh good. The activity is distinct from the actor (the firm), the output (the good), the arena (the market), and the apparatus (the cold chain); a decomposition types each separately and cross-links.
-
-The industry's distinguishing constraint is **perishability**: value is a function of time and temperature. Unlike durable goods, unsold inventory cannot wait — it decays, and its economic loss (shrink) is realized at the shelf, not carried forward.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one industry, decomposed at middle depth — activity, producers, product groups, problem structure, and the classification rows only. Technique (cold chain, packaging, traceability systems) is cross-linked, not decomposed here.
->
-> Stopping rule: a row is terminal when it names an activity class, a producer role, a product group, a problem component, or a classification rank.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry | Classified aggregate of producers handling fresh, decaying agricultural output. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer | Grouping: the acting side. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Grower | Producer whose doing is cultivation and harvest of the fresh output. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Packer / Cooler | Producer whose doing is grading, packing, and pre-cooling at origin. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Shipper | Producer whose doing is carriage of the cooled good toward market. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Broker / Commission Merchant | Producer whose doing is matching grower supply to buyer demand for a fee or commission. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Wholesaler / Distributor | Producer whose doing is holding and reselling fresh goods to trade buyers. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Producer `(→ Part)` Retail / Foodservice Buyer | Producer whose doing is final sale into consumption. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group | Grouping: the goods the industry handles. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Fresh Fruit & Vegetable | Harvested horticultural output traded and consumed within its quality window. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Cut Flowers & Ornamentals | Harvested ornamental output whose value is entirely quality- and time-sensitive. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Product Group `(→ Part)` Chilled Fresh Animal Output | Fresh (unfrozen) animal products sold within a short cold window. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure | Grouping: the recurrent problems the industry resolves (worked in detail below). |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Quality-Decay Management | The problem of preserving living quality from harvest to consumption. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Supply–Demand Timing | The problem of matching seasonal, weather-driven supply to continuous demand. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Cold-Chain Continuity | The problem of unbroken temperature control across independent hands. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Problem Structure `(→ Part)` Traceability & Food Safety | The problem of knowing and proving where the good came from and how it was handled. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution | Grouping: the rules and bodies that stabilize the trade. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Produce Safety & Inspection Regime | Public rules and inspection services governing safety and grading. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Grades & Standards | Standardized quality classes that let a good be traded sight-unseen. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Component)` Institution `(→ Component)` Trust & Credit Regime | Trade rules (prompt-payment, trust protection) sustaining dealing between strangers. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification | Grouping: the Noetic rows that tag the industry. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification `(→ Part)` Industry Classification Scheme | Standardized scheme (ISIC, NAICS, GICS) tagging these producers into industries. |
-| Economic Activity `(→ Part)` Provisioning Activity `(→ Part)` Industry `(→ Kind)` Perishable Agricultural Products Industry `(→ Part)` Classification `(→ Part)` Perishability Attribute | The natural property (shelf life, chill sensitivity, ethylene behavior) that defines the segment. |
+(TBD)
 
 ## Problem Specification
 

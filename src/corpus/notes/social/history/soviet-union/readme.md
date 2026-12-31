@@ -4,6 +4,53 @@ qa:
  - Is the Soviet economy best described as a plan, a hierarchy, a shortage economy, or a set of informal practices that made the plan operable?
  - If the soft budget constraint is the defining rule, was the system's failure one of incentives or of information?
  - The second economy grew as the first under-delivered. At what point does an informal complement become the real economy?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **The Soviet economic system belongs to the `Institution` social element type — a stabilized configuration of roles, rules and procedures.**
+
+  Its layer is **Ontic** as well as Synontic: the ministries, enterprises and plans existed extra-mentally, while the rules that made them authoritative existed through recognition. Its facet is normative-economic: the dominant mechanism is the administrative allocation of resources under a plan, legitimated by party rule and state ownership.
+
+  It is **not** the state, though the party-state is its owner; it is **not** a firm, though it contains firms; and it is **not** a market with administered prices, because the prices did not clear and were not meant to. The nearest comparative object is the capitalist system as Kornai frames it — the two are configurations, compared as wholes.
+
+  ### What is this social instance?
+
+  > Gosplan's balances, the ministry's annual targets, the director's bonus, the *tolkach*'s supply run, the collective farm's private plot, the second economy's repair work, and the five-year plan announced before it was written. The system is the set of rules that made those roles fit together.
+
+  The core rule was **allocation in physical terms**. Output was planned in units — tonnes, pairs, square metres — and success was measured against the target. Money existed, but it was passive: the enterprise's budget was soft, credit was automatic, and prices were set administratively for accounting rather than for clearing. The result was a system that could mobilise resources toward a priority and could not easily judge whether the resources were being used well.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: the system as a configuration of roles and rules — the planning hierarchy, the enterprise, the incentive structure, the informal complement, and the growth regime it produced. The party and the state as political bodies belong to the polity notes; the branches of industry belong to their own notes.
+  >
+  > Stopping rule: a row is terminal when it names a role, a rule, a procedure, or a named outcome.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Institution` → Soviet Economic System | The command economy as a configuration of ownership, coordination and incentives. |
+  | `Institution` → Soviet Economic System → `Role` | Grouping: the positions the system defines. |
+  | `Institution` → Soviet Economic System → `Role` → Planner | Gosplan and the ministries: the bodies that set targets and allocate inputs. |
+  | `Institution` → Soviet Economic System → `Role` → Enterprise Director | The manager who receives the target and bears the bonus — the agent of the agency problem. |
+  | `Institution` → Soviet Economic System → `Role` → Tolkach | The supply expediter who obtains inputs through informal channels. |
+  | `Institution` → Soviet Economic System → `Role` → Party Official | The political authority that supervises, disciplines and arbitrates between ministries. |
+  | `Institution` → Soviet Economic System → `Rule` | Grouping: the rules that bind the roles. |
+  | `Institution` → Soviet Economic System → `Rule` → State Ownership | The means of production belong to the state; there is no independent capital market. |
+  | `Institution` → Soviet Economic System → `Rule` → Physical Targeting | Output is planned and evaluated in physical units rather than profitability. |
+  | `Institution` → Soviet Economic System → `Rule` → Soft Budget Constraint | Losses are absorbed by the state; survival does not depend on revenue. |
+  | `Institution` → Soviet Economic System → `Rule` → Administered Prices | Prices are set for accounting and control, not to clear markets. |
+  | `Institution` → Soviet Economic System → `Procedure` | Grouping: the recurring operations of the system. |
+  | `Institution` → Soviet Economic System → `Procedure` → Five-Year Planning | The plan cycle: targets, revisions, and the annual plan that replaced the long one. |
+  | `Institution` → Soviet Economic System → `Procedure` → Ratchet | The target is raised after a good year, so the enterprise conceals capacity. |
+  | `Institution` → Soviet Economic System → `Procedure` → Material Balancing | Inputs are balanced against outputs in physical terms, with shortage as the residual. |
+  | `Institution` → Soviet Economic System → `Procedure` → Second Economy | Private-gain production and exchange, illegal in some substantial respect, that complements the plan. |
+  | `Institution` → Soviet Economic System → `Outcome` | Grouping: the regularities the system produced. |
+  | `Institution` → Soviet Economic System → `Outcome` → Chronic Shortage | Persistent excess demand at administered prices, absorbed by queuing and hoarding. |
+  | `Institution` → Soviet Economic System → `Outcome` → Extensive Growth | Growth from mobilising capital and labour, not from productivity. |
+  | `Institution` → Soviet Economic System → `Outcome` → Innovation Failure | Invention without diffusion: the prototype-to-production gap. |
+  | `Institution` → Soviet Economic System → `Outcome` → Postwar Slowdown | The productivity decline once the extensive margins were exhausted. |
+END
 ---
 
 # Soviet Union
@@ -32,51 +79,7 @@ How Should I Approach the study of the Soviet Union?
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**The Soviet economic system belongs to the `Institution` social element type — a stabilized configuration of roles, rules and procedures.**
-
-Its layer is **Ontic** as well as Synontic: the ministries, enterprises and plans existed extra-mentally, while the rules that made them authoritative existed through recognition. Its facet is normative-economic: the dominant mechanism is the administrative allocation of resources under a plan, legitimated by party rule and state ownership.
-
-It is **not** the state, though the party-state is its owner; it is **not** a firm, though it contains firms; and it is **not** a market with administered prices, because the prices did not clear and were not meant to. The nearest comparative object is the capitalist system as Kornai frames it — the two are configurations, compared as wholes.
-
-### What is this social instance?
-
-> Gosplan's balances, the ministry's annual targets, the director's bonus, the *tolkach*'s supply run, the collective farm's private plot, the second economy's repair work, and the five-year plan announced before it was written. The system is the set of rules that made those roles fit together.
-
-The core rule was **allocation in physical terms**. Output was planned in units — tonnes, pairs, square metres — and success was measured against the target. Money existed, but it was passive: the enterprise's budget was soft, credit was automatic, and prices were set administratively for accounting rather than for clearing. The result was a system that could mobilise resources toward a priority and could not easily judge whether the resources were being used well.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: the system as a configuration of roles and rules — the planning hierarchy, the enterprise, the incentive structure, the informal complement, and the growth regime it produced. The party and the state as political bodies belong to the polity notes; the branches of industry belong to their own notes.
->
-> Stopping rule: a row is terminal when it names a role, a rule, a procedure, or a named outcome.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Institution` → Soviet Economic System | The command economy as a configuration of ownership, coordination and incentives. |
-| `Institution` → Soviet Economic System → `Role` | Grouping: the positions the system defines. |
-| `Institution` → Soviet Economic System → `Role` → Planner | Gosplan and the ministries: the bodies that set targets and allocate inputs. |
-| `Institution` → Soviet Economic System → `Role` → Enterprise Director | The manager who receives the target and bears the bonus — the agent of the agency problem. |
-| `Institution` → Soviet Economic System → `Role` → Tolkach | The supply expediter who obtains inputs through informal channels. |
-| `Institution` → Soviet Economic System → `Role` → Party Official | The political authority that supervises, disciplines and arbitrates between ministries. |
-| `Institution` → Soviet Economic System → `Rule` | Grouping: the rules that bind the roles. |
-| `Institution` → Soviet Economic System → `Rule` → State Ownership | The means of production belong to the state; there is no independent capital market. |
-| `Institution` → Soviet Economic System → `Rule` → Physical Targeting | Output is planned and evaluated in physical units rather than profitability. |
-| `Institution` → Soviet Economic System → `Rule` → Soft Budget Constraint | Losses are absorbed by the state; survival does not depend on revenue. |
-| `Institution` → Soviet Economic System → `Rule` → Administered Prices | Prices are set for accounting and control, not to clear markets. |
-| `Institution` → Soviet Economic System → `Procedure` | Grouping: the recurring operations of the system. |
-| `Institution` → Soviet Economic System → `Procedure` → Five-Year Planning | The plan cycle: targets, revisions, and the annual plan that replaced the long one. |
-| `Institution` → Soviet Economic System → `Procedure` → Ratchet | The target is raised after a good year, so the enterprise conceals capacity. |
-| `Institution` → Soviet Economic System → `Procedure` → Material Balancing | Inputs are balanced against outputs in physical terms, with shortage as the residual. |
-| `Institution` → Soviet Economic System → `Procedure` → Second Economy | Private-gain production and exchange, illegal in some substantial respect, that complements the plan. |
-| `Institution` → Soviet Economic System → `Outcome` | Grouping: the regularities the system produced. |
-| `Institution` → Soviet Economic System → `Outcome` → Chronic Shortage | Persistent excess demand at administered prices, absorbed by queuing and hoarding. |
-| `Institution` → Soviet Economic System → `Outcome` → Extensive Growth | Growth from mobilising capital and labour, not from productivity. |
-| `Institution` → Soviet Economic System → `Outcome` → Innovation Failure | Invention without diffusion: the prototype-to-production gap. |
-| `Institution` → Soviet Economic System → `Outcome` → Postwar Slowdown | The productivity decline once the extensive margins were exhausted. |
+(TBD)
 
 ## The planning hierarchy
 

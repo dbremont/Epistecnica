@@ -1,5 +1,46 @@
 ---
 tags: [note, agro, crop, productivity, yield, measure]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Crop Productivity belongs to the `Technical Parameter` technical element type — a variable whose value characterizes and controls a technical process.**
+
+  It is a parameter because it is measured, not made: the grower acts on the levers, and productivity is the resulting reading. Readable secondarily as a `Technical Evaluation` — the criterion against which a practice, a variety or a season is judged — and as a `Technical Purpose` when the object is to raise it. Those readings are prose here, not second roots.
+
+  ### What is this technical instance?
+
+  > Yield per hectare for a named crop in a named environment; the yield gap between the realized and the attainable; the partial productivity of a nutrient, a cubic metre of water or an hour of labour; and total factor productivity, which divides an index of output by an index of all inputs and is the only measure that does not flatter a system by ignoring what it consumed.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: the measure and its components, the resources and constraints that set it, and the levers that move it. The practices themselves are decomposed in their own notes — this note decomposes the reading, not the field work.
+  >
+  > Stopping rule: a row is terminal when it names a measure, a resource, a constraint or a named lever.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the resource *bounds* the yield; the lever *moves* it; the measure *reports* the result.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Parameter` → Crop Productivity | The harvested output per unit resource, and the gap to the attainable. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` | Grouping: the measures the concept is read as. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` → Yield per Hectare | Harvested mass or value per unit area for a named crop and season. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` → Yield Gap | The difference between the realized yield and the attainable yield under the same climate and water. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` → Total Factor Productivity | Output index divided by an index of all inputs — the measure that counts what the system consumed. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` → Water Productivity | Output per cubic metre of water, the decisive ratio in irrigated and dryland systems. |
+  | `Technical Parameter` → Crop Productivity → `Technical Parameter` → Partial Factor Productivity | Output per unit of one input — nitrogen, labour, capital — useful and easy to misread. |
+  | `Technical Parameter` → Crop Productivity → `Technical Resource` | Grouping: the resources that set the ceiling. |
+  | `Technical Parameter` → Crop Productivity → `Technical Resource` → Genetic Potential | The yield the variety can reach in the environment, before management limits it. |
+  | `Technical Parameter` → Crop Productivity → `Technical Resource` → Nutrient Supply | The nitrogen, phosphorus, potassium and micronutrients available from soil and fertilizer. |
+  | `Technical Parameter` → Crop Productivity → `Technical Resource` → Water Supply | Rainfall, irrigation and stored soil water through the season. |
+  | `Technical Parameter` → Crop Productivity → `Technical Resource` → Labour and Machinery | The power and timing available for tillage, sowing, protection and harvest. |
+  | `Technical Parameter` → Crop Productivity → `Technical Constraint` | Grouping: the bounds the environment imposes. |
+  | `Technical Parameter` → Crop Productivity → `Technical Constraint` → Climate | Temperature, radiation and season length — the ceiling no management can exceed. |
+  | `Technical Parameter` → Crop Productivity → `Technical Constraint` → Pest and Disease Pressure | The loss the standing crop suffers before and after protection. |
+  | `Technical Parameter` → Crop Productivity → `Technical Constraint` → Soil Constraint | Depth, texture, pH, salinity and organic matter that limit root growth and nutrient availability. |
+  | `Technical Parameter` → Crop Productivity → `Technical Constraint` → Timing | The sowing and harvest windows that decide whether the resources are used at all. |
+END
 ---
 
 # Crop Productivity
@@ -10,45 +51,7 @@ tags: [note, agro, crop, productivity, yield, measure]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Crop Productivity belongs to the `Technical Parameter` technical element type — a variable whose value characterizes and controls a technical process.**
-
-It is a parameter because it is measured, not made: the grower acts on the levers, and productivity is the resulting reading. Readable secondarily as a `Technical Evaluation` — the criterion against which a practice, a variety or a season is judged — and as a `Technical Purpose` when the object is to raise it. Those readings are prose here, not second roots.
-
-### What is this technical instance?
-
-> Yield per hectare for a named crop in a named environment; the yield gap between the realized and the attainable; the partial productivity of a nutrient, a cubic metre of water or an hour of labour; and total factor productivity, which divides an index of output by an index of all inputs and is the only measure that does not flatter a system by ignoring what it consumed.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: the measure and its components, the resources and constraints that set it, and the levers that move it. The practices themselves are decomposed in their own notes — this note decomposes the reading, not the field work.
->
-> Stopping rule: a row is terminal when it names a measure, a resource, a constraint or a named lever.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the resource *bounds* the yield; the lever *moves* it; the measure *reports* the result.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Parameter` → Crop Productivity | The harvested output per unit resource, and the gap to the attainable. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` | Grouping: the measures the concept is read as. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` → Yield per Hectare | Harvested mass or value per unit area for a named crop and season. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` → Yield Gap | The difference between the realized yield and the attainable yield under the same climate and water. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` → Total Factor Productivity | Output index divided by an index of all inputs — the measure that counts what the system consumed. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` → Water Productivity | Output per cubic metre of water, the decisive ratio in irrigated and dryland systems. |
-| `Technical Parameter` → Crop Productivity → `Technical Parameter` → Partial Factor Productivity | Output per unit of one input — nitrogen, labour, capital — useful and easy to misread. |
-| `Technical Parameter` → Crop Productivity → `Technical Resource` | Grouping: the resources that set the ceiling. |
-| `Technical Parameter` → Crop Productivity → `Technical Resource` → Genetic Potential | The yield the variety can reach in the environment, before management limits it. |
-| `Technical Parameter` → Crop Productivity → `Technical Resource` → Nutrient Supply | The nitrogen, phosphorus, potassium and micronutrients available from soil and fertilizer. |
-| `Technical Parameter` → Crop Productivity → `Technical Resource` → Water Supply | Rainfall, irrigation and stored soil water through the season. |
-| `Technical Parameter` → Crop Productivity → `Technical Resource` → Labour and Machinery | The power and timing available for tillage, sowing, protection and harvest. |
-| `Technical Parameter` → Crop Productivity → `Technical Constraint` | Grouping: the bounds the environment imposes. |
-| `Technical Parameter` → Crop Productivity → `Technical Constraint` → Climate | Temperature, radiation and season length — the ceiling no management can exceed. |
-| `Technical Parameter` → Crop Productivity → `Technical Constraint` → Pest and Disease Pressure | The loss the standing crop suffers before and after protection. |
-| `Technical Parameter` → Crop Productivity → `Technical Constraint` → Soil Constraint | Depth, texture, pH, salinity and organic matter that limit root growth and nutrient availability. |
-| `Technical Parameter` → Crop Productivity → `Technical Constraint` → Timing | The sowing and harvest windows that decide whether the resources are used at all. |
+(TBD)
 
 ## Measures
 

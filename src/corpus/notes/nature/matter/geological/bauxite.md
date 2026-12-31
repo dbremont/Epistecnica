@@ -4,6 +4,55 @@ qa:
  - Is bauxite a rock, a mineral or a grade — and what happens to the category when the available alumina falls below the cut-off?
  - The name comes from a French village, not from a mineral. Does the rock have a natural kind at all?
  - Laterite and bauxite are the same weathering process at different intensities. Where is the boundary, and who draws it?
+decomposition: BEGIN
+  ### What natural element type does this bauxite instance belong to?
+
+  **Bauxite belongs to `Ontic Element (→ Kind) Substance` — a material body individuated by its composition, and specifically a rock: an aggregate of aluminium hydroxide minerals with iron oxide and clay gangue.**
+
+  The boundary against `Mineral` is the first one. Gibbsite is the mineral; bauxite is the rock that carries it. No single lattice defines bauxite, and the same name covers rocks whose dominant hydroxide differs — gibbsitic in the tropics, boehmitic in the Mediterranean and the Caribbean, diasporic in China and Greece. The boundary against `Ore` is the second: bauxite ore is bauxite read under a cut-off, classified by available alumina, reactive silica and the cost of refining. The rock is the root here; the economic reading belongs to [Ore](/view.html?p=notes/nature/matter/geological/ore.md).
+
+  Readable secondarily as a `Substance / Matter` at the province scale — a bauxitic weathering blanket as one stuff-kind. Not a second root.
+
+  The choice matters because bauxite is a rock name that has become an industrial specification. What the geologist describes as a lateritic weathering profile, the refiner describes by two numbers, and the two descriptions are of the same body.
+
+  ### What is this natural instance?
+
+  > A red, pink, grey or white earthy rock, pisolitic or oolitic in texture, soft to hard depending on the hydroxide: gibbsite (Al(OH)₃) in tropical deposits, boehmite (γ-AlO(OH)) in European and Caribbean ones, diaspore (α-AlO(OH)) in Chinese and Greek ones. Iron oxides give the colour and the iron content; kaolinite and quartz are the main diluents; anatase, rutile and zircon are the trace heavies.
+  >
+  > Its decisive properties are not the total aluminium but the **available alumina** — the fraction the Bayer digest can dissolve — and the **reactive silica**, which dissolves too and consumes caustic soda in an unrecoverable side reaction. A rock with high alumina and high reactive silica can be less valuable than a leaner, cleaner one.
+
+  ### What is the recursive instance decomposition of this bauxite instance?
+
+  > Boundary: the bauxite body as host material plus the mineral assemblage it carries, with available alumina, reactive silica and texture as its decisive attributes. The mine, the refinery and the smelter are associated systems, not parts of the instance.
+  >
+  > Stopping rule: a row is terminal when it names a constituent mineral group, a deposit class, a measured attribute or a named economic condition whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the hydroxide crystallite and its degree of order are **micro**; the bauxite horizon and its pisolitic texture are **meso**; the lateritic weathering province is **macro**. Limitation checklist for the segment: **Uncertainty** (grade and reactive silica vary laterally and are estimated from sparse drilling), **Partial Observability** (the profile is known only where it is exposed or drilled), **Non-Repeatability** (a weathering profile forms once and is mined once), **Scale** (grade is defined over a volume whose size changes the number), **Measurement Disturbance** (sampling and beneficiation select the material they measure).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite | Bound root instance: the aluminium-rich residual rock. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set | Grouping: the minerals that carry the aluminium. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Gibbsite | Al(OH)₃: the trihydrate of tropical deposits, the easiest to digest. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Boehmite | γ-AlO(OH): the monohydrate of Mediterranean and Caribbean deposits. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Diaspore | α-AlO(OH): the monohydrate of Chinese and Greek deposits, the hardest to digest. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set | Grouping: the iron minerals that colour the rock and report to the red mud. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set `(→ Instance)` Hematite | Fe₂O₃, the red pigment of the rock and the main iron carrier. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set `(→ Instance)` Goethite | FeO(OH), the hydrated iron oxide of the wetter profiles. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set | Grouping: the non-aluminium minerals the process must tolerate or discard. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Kaolinite | Clay that carries the reactive silica which consumes caustic in the digest. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Quartz | Free silica, abrasive and reactive in the same digest. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Titanium Minerals | Anatase, rutile and zircon, in trace amounts that affect the mud and the product. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Available Alumina | The fraction of the aluminium the Bayer digest can dissolve — the number that makes the rock ore. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Reactive Silica | The silica that dissolves with the alumina and consumes caustic soda irrecoverably. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Texture | Pisolitic, oolitic, nodular or earthy — the record of how the profile formed and a control on crushing. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Colour and Iron Content | Red, pink, grey or white, following the iron oxide content and the drainage history. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class | Grouping: the geological process that concentrated the aluminium. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Lateritic Bauxite | Intense tropical weathering leaches silica and alkalis and leaves the aluminium hydroxides behind. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Karst Bauxite | Residual clay on limestone, enriched and hardened in the karst depressions of the Mediterranean. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Sedimentary Bauxite | Detrital or chemically precipitated bauxite reworked into a sedimentary bed. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Bound)` Economic and Regulatory Condition | The alumina price, the caustic and energy cost, the reactive-silica penalty and the residue rules that fix what counts as ore. |
+END
 ---
 
 # Bauxite
@@ -14,53 +63,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this bauxite instance belong to?
-
-**Bauxite belongs to `Ontic Element (→ Kind) Substance` — a material body individuated by its composition, and specifically a rock: an aggregate of aluminium hydroxide minerals with iron oxide and clay gangue.**
-
-The boundary against `Mineral` is the first one. Gibbsite is the mineral; bauxite is the rock that carries it. No single lattice defines bauxite, and the same name covers rocks whose dominant hydroxide differs — gibbsitic in the tropics, boehmitic in the Mediterranean and the Caribbean, diasporic in China and Greece. The boundary against `Ore` is the second: bauxite ore is bauxite read under a cut-off, classified by available alumina, reactive silica and the cost of refining. The rock is the root here; the economic reading belongs to [Ore](/view.html?p=notes/nature/matter/geological/ore.md).
-
-Readable secondarily as a `Substance / Matter` at the province scale — a bauxitic weathering blanket as one stuff-kind. Not a second root.
-
-The choice matters because bauxite is a rock name that has become an industrial specification. What the geologist describes as a lateritic weathering profile, the refiner describes by two numbers, and the two descriptions are of the same body.
-
-### What is this natural instance?
-
-> A red, pink, grey or white earthy rock, pisolitic or oolitic in texture, soft to hard depending on the hydroxide: gibbsite (Al(OH)₃) in tropical deposits, boehmite (γ-AlO(OH)) in European and Caribbean ones, diaspore (α-AlO(OH)) in Chinese and Greek ones. Iron oxides give the colour and the iron content; kaolinite and quartz are the main diluents; anatase, rutile and zircon are the trace heavies.
->
-> Its decisive properties are not the total aluminium but the **available alumina** — the fraction the Bayer digest can dissolve — and the **reactive silica**, which dissolves too and consumes caustic soda in an unrecoverable side reaction. A rock with high alumina and high reactive silica can be less valuable than a leaner, cleaner one.
-
-### What is the recursive instance decomposition of this bauxite instance?
-
-> Boundary: the bauxite body as host material plus the mineral assemblage it carries, with available alumina, reactive silica and texture as its decisive attributes. The mine, the refinery and the smelter are associated systems, not parts of the instance.
->
-> Stopping rule: a row is terminal when it names a constituent mineral group, a deposit class, a measured attribute or a named economic condition whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the hydroxide crystallite and its degree of order are **micro**; the bauxite horizon and its pisolitic texture are **meso**; the lateritic weathering province is **macro**. Limitation checklist for the segment: **Uncertainty** (grade and reactive silica vary laterally and are estimated from sparse drilling), **Partial Observability** (the profile is known only where it is exposed or drilled), **Non-Repeatability** (a weathering profile forms once and is mined once), **Scale** (grade is defined over a volume whose size changes the number), **Measurement Disturbance** (sampling and beneficiation select the material they measure).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite | Bound root instance: the aluminium-rich residual rock. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set | Grouping: the minerals that carry the aluminium. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Gibbsite | Al(OH)₃: the trihydrate of tropical deposits, the easiest to digest. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Boehmite | γ-AlO(OH): the monohydrate of Mediterranean and Caribbean deposits. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Aluminium Hydroxide Mineral Set `(→ Instance)` Diaspore | α-AlO(OH): the monohydrate of Chinese and Greek deposits, the hardest to digest. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set | Grouping: the iron minerals that colour the rock and report to the red mud. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set `(→ Instance)` Hematite | Fe₂O₃, the red pigment of the rock and the main iron carrier. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Iron Oxide Set `(→ Instance)` Goethite | FeO(OH), the hydrated iron oxide of the wetter profiles. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set | Grouping: the non-aluminium minerals the process must tolerate or discard. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Kaolinite | Clay that carries the reactive silica which consumes caustic in the digest. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Quartz | Free silica, abrasive and reactive in the same digest. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Part)` Gangue Mineral Set `(→ Instance)` Titanium Minerals | Anatase, rutile and zircon, in trace amounts that affect the mud and the product. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Available Alumina | The fraction of the aluminium the Bayer digest can dissolve — the number that makes the rock ore. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Reactive Silica | The silica that dissolves with the alumina and consumes caustic soda irrecoverably. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Texture | Pisolitic, oolitic, nodular or earthy — the record of how the profile formed and a control on crushing. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Attribute)` Colour and Iron Content | Red, pink, grey or white, following the iron oxide content and the drainage history. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class | Grouping: the geological process that concentrated the aluminium. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Lateritic Bauxite | Intense tropical weathering leaches silica and alkalis and leaves the aluminium hydroxides behind. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Karst Bauxite | Residual clay on limestone, enriched and hardened in the karst depressions of the Mediterranean. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Kind)` Deposit Class `(→ Instance)` Sedimentary Bauxite | Detrital or chemically precipitated bauxite reworked into a sedimentary bed. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Bauxite `(→ Bound)` Economic and Regulatory Condition | The alumina price, the caustic and energy cost, the reactive-silica penalty and the residue rules that fix what counts as ore. |
+(TBD)
 
 ## Composition and Grade
 

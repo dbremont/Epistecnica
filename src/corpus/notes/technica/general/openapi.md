@@ -1,5 +1,135 @@
 ---
 tags: [note]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **OpenAPI belongs to the `Technical Standard` technical element type — a set of versioned specs — readable as a `Technical Element Set`.**
+
+  More specifically:
+
+  ```text
+  Technical Standard
+  └── OpenAPI (umbrella standard — OAS 2.0 / 3.0 / 3.1)
+      readable as Technical Element Set (spec + documents + tooling + practices)
+  ```
+
+  OpenAPI is a standard because it is a normative specification governing the form, function, interoperability, and behavior of API description documents. It is itself a set: versioned spec documents (Swagger 2.0, OAS 3.0, OAS 3.1) grouped under one umbrella. A tool (validator, generator, renderer) *implements* the spec; a running server, gateway, or generated client *realizes* a described interface. As a coherent body of standard + blueprint documents + objects + techniques + institutions organized around one capability — specify, produce, validate, document, and consume API interfaces — it can also be read as a `Technical Element Set`.
+
+  ### What is this technical instance?
+
+  > OpenAPI is a versioned, serialization-independent standard instance for machine-readable HTTP API contracts — describing paths, operations, parameters, request/response bodies, schemas, and security in JSON or YAML — together with the document format, tooling, and contract-first/code-first practices that generate code, validation, documentation, and gateway enforcement from a single source.
+
+  Lineage: Swagger 2.0 (Wordnik/SmartBear) donated to the OpenAPI Initiative (Linux Foundation, 2015) → OAS 3.0 (2017) → OAS 3.1 (2021, full JSON Schema alignment).
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: this table decomposes one OAS 3.x ecosystem instance (standard, document format, spec objects, tooling, practices, control, governance); deployment-specific values appear only in rows marked exemplar.
+  >
+  > Stopping rule: a row is terminal when it names a concrete spec version, a named OAS object field, a file, a named tool, a config attribute, or a named actor.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a tool *implements* the standard; a server, gateway, or generated client *realizes* a described interface.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Standard` → OpenAPI | Umbrella standard plus its document format, tooling, and practices for API contracts. |
+  | `Technical Standard` → OpenAPI → `Technical Architecture` | Grouping: Technical Architecture elements. |
+  | `Technical Standard` → OpenAPI → `Technical Architecture` → Coherence (one contract, many artifacts) | Organizing structure: a single machine-readable contract drives code, docs, validation, mocks, and gateway policy. |
+  | `Technical Standard` → OpenAPI → `Technical Capability` | Grouping: Technical Capability elements. |
+  | `Technical Standard` → OpenAPI → `Technical Capability` → Realized capability | Capability realized: specify, produce, validate, document, and consume HTTP API interfaces from one source. |
+  | `Technical Standard` → OpenAPI → `Technical Institution` | Grouping: Technical Institution elements. |
+  | `Technical Standard` → OpenAPI → `Technical Institution` → Governance (OpenAPI Initiative) | Linux Foundation stewardship of the spec set; versioning and conformance process. |
+  | `Technical Standard` → OpenAPI → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → OpenAPI → `Technical Standard` → Specification | The versioned spec set: Swagger 2.0, OAS 3.0, OAS 3.1 documents. |
+  | `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` | Grouping: Technical Standard elements. |
+  | `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → OAS 3.1 document | Current spec version, aligned with JSON Schema (2021). |
+  | `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → OAS 3.0 document | Prior spec version still widely deployed. |
+  | `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → Swagger 2.0 document | Donated predecessor format (2015 heritage). |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` | Grouping: Technical Blueprint elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document | A concrete API contract file (`(root) > Technical Element Set > Technical Blueprint` / `openapi.yaml`) conforming to the spec. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` | Grouping: Technical Specification elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → Info | Title, version, description of the described API. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → RequestBody | Declared request payload shape and media types. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → Responses | Declared response shapes per status code. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → ExternalDocs | Pointer to out-of-band documentation. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Configuration` | Grouping: Technical Configuration elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Configuration` → Servers | Base URLs and variables where the described API is realized (exemplar values per deployment). |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths | Route table mapping URL templates to operations. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` | Grouping: Technical Interface elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation | One HTTP method + path entry: parameters, bodies, responses, security. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Parameter` | Grouping: Technical Parameter elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Parameter` → operationId | Stable identifier linking an operation to generated code and tooling. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Specification` | Grouping: Technical Specification elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Specification` → Tags | Grouping label organizing operations in renderers. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Parameter` | Grouping: Technical Parameter elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Parameter` → Parameter | Typed input bound from query, path, header, or cookie. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components | Reusable section: schemas, security schemes, headers, examples. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Specification` | Grouping: Technical Specification elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Specification` → Schema | Data-model definition (OAS 3.1: plain JSON Schema). |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Security` | Grouping: Technical Security elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Security` → SecurityScheme | Declared auth mechanism (HTTP, apiKey, OAuth2, OpenID Connect). |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Security` | Grouping: Technical Security elements. |
+  | `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Security` → Security Requirement | Which security schemes guard an operation or the whole API. |
+  | `Technical Standard` → OpenAPI → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Annotation libraries | Code annotations that emit OpenAPI documents (e.g. Swashbuckle attributes in ASP.NET — see Documentation below). |
+  | `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Editors | Authoring tools producing and previewing OpenAPI documents (e.g. Swagger Editor). |
+  | `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Renderers | Documentation UIs realizing a document for humans (e.g. Swagger UI, ReDoc — see Configuration below). |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` | Grouping: Technical Evaluation elements. |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation | Grouping: evaluations of the standard and of documents against it. |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Verification` | Grouping: Verification elements. |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Verification` → Validators | Tools checking a document against the spec schema (spec conformance). |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Validation` | Grouping: Validation elements. |
+  | `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Validation` → Contract testing | Tools checking an implementation against its document (interface conformance). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators | Family of build-time tools *implementing* the standard in two directions: docs-from-code (emit the document from annotated code) and code-from-docs (emit code from the document). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Capability` | Grouping: Technical Capability elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Capability` → Generator direction (docs-from-code vs code-from-docs) | Typology: docs-from-code scans code and emits `(root) > Technical Element Set > Technical Capability`; code-from-docs reads the document and emits clients, servers, and stubs. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators (docs-from-code) | Tools that scan annotated code and emit the OpenAPI document; the code-first practice path. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators |  |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → swagger-maven-plugin (io.swagger.core.v3) | Maven plugin *implementing* OAS resolution from JAX-RS code (javax and `-jakarta` artifacts); scans annotations and writes the document at build time. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → springdoc-openapi-maven-plugin (org.springdoc) | Spring Boot sibling: `generate` goal fetching the live `v3/api-docs` from a test-phase Boot app (with `spring-boot-maven-plugin` start/stop) and saving it (`apiDocsUrl`, `outputDir`, `outputFileName`). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → smallrye-openapi-maven-plugin (MicroProfile) | MicroProfile/Jakarta EE sibling emitting the document from SmallRye OpenAPI annotations at build time. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin |  |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Act` | Grouping: Technical Act elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Act` → resolve goal | Build goal resolving the OpenAPI model from code, bound by default to the `compile` phase. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` | Grouping: Technical Parameter elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → resourcePackages / resourceClasses | Scan scope: which JAX-RS packages or classes are introspected for paths and operations. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → outputFileName / outputPath / outputFormat | Emission coordinates: base file name, target directory, and format (`JSON`, `YAML`, `JSONANDYAML`). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → prettyPrint / sortOutput | Serialization flags controlling human-readable output and deterministic key ordering. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` | Grouping: Technical Specification elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` → configurationFilePath / openAPI Info input | Optional seed: YAML config file and/or `openAPI` Info block (title, version, description, license) merged with the scanned model. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` → Emitted openapi.yaml / openapi.json | Build output: the resolved OpenAPI document file (one OAS 3.x contract instance). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Constitutive Technical Object` → Annotation inputs | JAX-RS plus `swagger-annotations` / `swagger-jaxrs2` markers (`@OpenAPIDefinition`, `@Operation`, `@Parameter`, `@Schema`) consumed by the scan. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators (code-from-docs) | Tools that read one OpenAPI document and emit clients, server stubs, and config; the contract-first practice path. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators |  |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` → openapi-generator-maven-plugin (org.openapitools) | Maven plugin *implementing* code generation (`generate` goal, default `generate-sources` phase; `inputSpec`, `generatorName`, `configOptions`, `output`). |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` → swagger-codegen-maven-plugin (io.swagger) | Predecessor code generator (Swagger Codegen lineage) with the same contract-first direction; superseded by OpenAPI Generator for OAS 3.x. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin |  |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin → `Technical Parameter` | Grouping: Technical Parameter elements. |
+  | `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin → `Technical Parameter` → inputSpec / generatorName | Entry contract plus target selector: the source document path and the named generator (e.g. `java`, `spring`, `python`). |
+  | `Technical Standard` → OpenAPI → `Production Technical System` | Grouping: Production Technical System elements. |
+  | `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system | Production system whose objects are the artifacts generated from a document. |
+  | `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` | Grouping: Production Technical Object elements. |
+  | `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` → Generated client | Client code realizing the described interface for a deployment (exemplar). |
+  | `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` → Generated server stub | Server skeleton realizing the described interface for a deployment (exemplar). |
+  | `Technical Standard` → OpenAPI → `Production Technical System` → Gateway import | Gateway or mock realizing enforcement/mocking from the document (exemplar). |
+  | `Technical Standard` → OpenAPI → `Technical Practice` | Grouping: Technical Practice elements. |
+  | `Technical Standard` → OpenAPI → `Technical Practice` → Contract-first practice | Repeatable pattern: write the document, then generate/validate against it. |
+  | `Technical Standard` → OpenAPI → `Technical Practice` → Code-first practice | Repeatable pattern: annotate code, then emit the document. |
+  | `Technical Standard` → OpenAPI → `Technical Practice` → Linting practice | Repeatable pattern: enforce style and rules on documents (e.g. Spectral). |
+  | `Technical Standard` → OpenAPI → `Technical Evolution` | Grouping: Technical Evolution elements. |
+  | `Technical Standard` → OpenAPI → `Technical Evolution` → Versioning practice | Repeatable pattern: evolve the contract without breaking consumers. |
+  | `Technical Standard` → OpenAPI → `Technical Evolution` → Evolution Swagger-2.0-to-OAS-3.1 | Historical trajectory: Swagger 2.0 → OAS 3.0 → OAS 3.1 (JSON Schema alignment). |
+END
 ---
 
 # OpenAPI Specification (OAS)
@@ -14,134 +144,7 @@ tags: [note]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**OpenAPI belongs to the `Technical Standard` technical element type — a set of versioned specs — readable as a `Technical Element Set`.**
-
-More specifically:
-
-```text
-Technical Standard
-└── OpenAPI (umbrella standard — OAS 2.0 / 3.0 / 3.1)
-    readable as Technical Element Set (spec + documents + tooling + practices)
-```
-
-OpenAPI is a standard because it is a normative specification governing the form, function, interoperability, and behavior of API description documents. It is itself a set: versioned spec documents (Swagger 2.0, OAS 3.0, OAS 3.1) grouped under one umbrella. A tool (validator, generator, renderer) *implements* the spec; a running server, gateway, or generated client *realizes* a described interface. As a coherent body of standard + blueprint documents + objects + techniques + institutions organized around one capability — specify, produce, validate, document, and consume API interfaces — it can also be read as a `Technical Element Set`.
-
-### What is this technical instance?
-
-> OpenAPI is a versioned, serialization-independent standard instance for machine-readable HTTP API contracts — describing paths, operations, parameters, request/response bodies, schemas, and security in JSON or YAML — together with the document format, tooling, and contract-first/code-first practices that generate code, validation, documentation, and gateway enforcement from a single source.
-
-Lineage: Swagger 2.0 (Wordnik/SmartBear) donated to the OpenAPI Initiative (Linux Foundation, 2015) → OAS 3.0 (2017) → OAS 3.1 (2021, full JSON Schema alignment).
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: this table decomposes one OAS 3.x ecosystem instance (standard, document format, spec objects, tooling, practices, control, governance); deployment-specific values appear only in rows marked exemplar.
->
-> Stopping rule: a row is terminal when it names a concrete spec version, a named OAS object field, a file, a named tool, a config attribute, or a named actor.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a tool *implements* the standard; a server, gateway, or generated client *realizes* a described interface.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Standard` → OpenAPI | Umbrella standard plus its document format, tooling, and practices for API contracts. |
-| `Technical Standard` → OpenAPI → `Technical Architecture` | Grouping: Technical Architecture elements. |
-| `Technical Standard` → OpenAPI → `Technical Architecture` → Coherence (one contract, many artifacts) | Organizing structure: a single machine-readable contract drives code, docs, validation, mocks, and gateway policy. |
-| `Technical Standard` → OpenAPI → `Technical Capability` | Grouping: Technical Capability elements. |
-| `Technical Standard` → OpenAPI → `Technical Capability` → Realized capability | Capability realized: specify, produce, validate, document, and consume HTTP API interfaces from one source. |
-| `Technical Standard` → OpenAPI → `Technical Institution` | Grouping: Technical Institution elements. |
-| `Technical Standard` → OpenAPI → `Technical Institution` → Governance (OpenAPI Initiative) | Linux Foundation stewardship of the spec set; versioning and conformance process. |
-| `Technical Standard` → OpenAPI → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → OpenAPI → `Technical Standard` → Specification | The versioned spec set: Swagger 2.0, OAS 3.0, OAS 3.1 documents. |
-| `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` | Grouping: Technical Standard elements. |
-| `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → OAS 3.1 document | Current spec version, aligned with JSON Schema (2021). |
-| `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → OAS 3.0 document | Prior spec version still widely deployed. |
-| `Technical Standard` → OpenAPI → `Technical Standard` → Specification → `Technical Standard` → Swagger 2.0 document | Donated predecessor format (2015 heritage). |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` | Grouping: Technical Blueprint elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document | A concrete API contract file (`(root) > Technical Element Set > Technical Blueprint` / `openapi.yaml`) conforming to the spec. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` | Grouping: Technical Specification elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → Info | Title, version, description of the described API. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → RequestBody | Declared request payload shape and media types. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → Responses | Declared response shapes per status code. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Specification` → ExternalDocs | Pointer to out-of-band documentation. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Configuration` | Grouping: Technical Configuration elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Configuration` → Servers | Base URLs and variables where the described API is realized (exemplar values per deployment). |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths | Route table mapping URL templates to operations. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` | Grouping: Technical Interface elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation | One HTTP method + path entry: parameters, bodies, responses, security. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Parameter` | Grouping: Technical Parameter elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Parameter` → operationId | Stable identifier linking an operation to generated code and tooling. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Specification` | Grouping: Technical Specification elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Interface` → Paths → `Technical Interface` → Operation → `Technical Specification` → Tags | Grouping label organizing operations in renderers. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Parameter` | Grouping: Technical Parameter elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Parameter` → Parameter | Typed input bound from query, path, header, or cookie. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components | Reusable section: schemas, security schemes, headers, examples. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Specification` | Grouping: Technical Specification elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Specification` → Schema | Data-model definition (OAS 3.1: plain JSON Schema). |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Security` | Grouping: Technical Security elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Constitutive Technical Object` → Components → `Technical Security` → SecurityScheme | Declared auth mechanism (HTTP, apiKey, OAuth2, OpenID Connect). |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Security` | Grouping: Technical Security elements. |
-| `Technical Standard` → OpenAPI → `Technical Blueprint` → OpenAPI Document → `Technical Security` → Security Requirement | Which security schemes guard an operation or the whole API. |
-| `Technical Standard` → OpenAPI → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Annotation libraries | Code annotations that emit OpenAPI documents (e.g. Swashbuckle attributes in ASP.NET — see Documentation below). |
-| `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Editors | Authoring tools producing and previewing OpenAPI documents (e.g. Swagger Editor). |
-| `Technical Standard` → OpenAPI → `Constitutive Technical Object` → Renderers | Documentation UIs realizing a document for humans (e.g. Swagger UI, ReDoc — see Configuration below). |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` | Grouping: Technical Evaluation elements. |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation | Grouping: evaluations of the standard and of documents against it. |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Verification` | Grouping: Verification elements. |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Verification` → Validators | Tools checking a document against the spec schema (spec conformance). |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Validation` | Grouping: Validation elements. |
-| `Technical Standard` → OpenAPI → `Technical Evaluation` → Evaluation → `Validation` → Contract testing | Tools checking an implementation against its document (interface conformance). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators | Family of build-time tools *implementing* the standard in two directions: docs-from-code (emit the document from annotated code) and code-from-docs (emit code from the document). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Capability` | Grouping: Technical Capability elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Capability` → Generator direction (docs-from-code vs code-from-docs) | Typology: docs-from-code scans code and emits `(root) > Technical Element Set > Technical Capability`; code-from-docs reads the document and emits clients, servers, and stubs. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators (docs-from-code) | Tools that scan annotated code and emit the OpenAPI document; the code-first practice path. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators |  |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → swagger-maven-plugin (io.swagger.core.v3) | Maven plugin *implementing* OAS resolution from JAX-RS code (javax and `-jakarta` artifacts); scans annotations and writes the document at build time. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → springdoc-openapi-maven-plugin (org.springdoc) | Spring Boot sibling: `generate` goal fetching the live `v3/api-docs` from a test-phase Boot app (with `spring-boot-maven-plugin` start/stop) and saving it (`apiDocsUrl`, `outputDir`, `outputFileName`). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Constitutive Technical Object` → smallrye-openapi-maven-plugin (MicroProfile) | MicroProfile/Jakarta EE sibling emitting the document from SmallRye OpenAPI annotations at build time. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin |  |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Act` | Grouping: Technical Act elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Act` → resolve goal | Build goal resolving the OpenAPI model from code, bound by default to the `compile` phase. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` | Grouping: Technical Parameter elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → resourcePackages / resourceClasses | Scan scope: which JAX-RS packages or classes are introspected for paths and operations. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → outputFileName / outputPath / outputFormat | Emission coordinates: base file name, target directory, and format (`JSON`, `YAML`, `JSONANDYAML`). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Parameter` → prettyPrint / sortOutput | Serialization flags controlling human-readable output and deterministic key ordering. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` | Grouping: Technical Specification elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` → configurationFilePath / openAPI Info input | Optional seed: YAML config file and/or `openAPI` Info block (title, version, description, license) merged with the scanned model. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Technical Specification` → Emitted openapi.yaml / openapi.json | Build output: the resolved OpenAPI document file (one OAS 3.x contract instance). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Document generators → `Technical Mechanism` → swagger-maven-plugin → `Constitutive Technical Object` → Annotation inputs | JAX-RS plus `swagger-annotations` / `swagger-jaxrs2` markers (`@OpenAPIDefinition`, `@Operation`, `@Parameter`, `@Schema`) consumed by the scan. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators (code-from-docs) | Tools that read one OpenAPI document and emit clients, server stubs, and config; the contract-first practice path. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators |  |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` | Grouping: Constitutive Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` → openapi-generator-maven-plugin (org.openapitools) | Maven plugin *implementing* code generation (`generate` goal, default `generate-sources` phase; `inputSpec`, `generatorName`, `configOptions`, `output`). |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Constitutive Technical Object` → swagger-codegen-maven-plugin (io.swagger) | Predecessor code generator (Swagger Codegen lineage) with the same contract-first direction; superseded by OpenAPI Generator for OAS 3.x. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` | Grouping: Technical Mechanism elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin |  |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin → `Technical Parameter` | Grouping: Technical Parameter elements. |
-| `Technical Standard` → OpenAPI → `Technical Mechanism` → Generators → `Technical Mechanism` → Code generators → `Technical Mechanism` → openapi-generator-maven-plugin → `Technical Parameter` → inputSpec / generatorName | Entry contract plus target selector: the source document path and the named generator (e.g. `java`, `spring`, `python`). |
-| `Technical Standard` → OpenAPI → `Production Technical System` | Grouping: Production Technical System elements. |
-| `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system | Production system whose objects are the artifacts generated from a document. |
-| `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` | Grouping: Production Technical Object elements. |
-| `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` → Generated client | Client code realizing the described interface for a deployment (exemplar). |
-| `Technical Standard` → OpenAPI → `Production Technical System` → Generated artifacts system → `Production Technical Object` → Generated server stub | Server skeleton realizing the described interface for a deployment (exemplar). |
-| `Technical Standard` → OpenAPI → `Production Technical System` → Gateway import | Gateway or mock realizing enforcement/mocking from the document (exemplar). |
-| `Technical Standard` → OpenAPI → `Technical Practice` | Grouping: Technical Practice elements. |
-| `Technical Standard` → OpenAPI → `Technical Practice` → Contract-first practice | Repeatable pattern: write the document, then generate/validate against it. |
-| `Technical Standard` → OpenAPI → `Technical Practice` → Code-first practice | Repeatable pattern: annotate code, then emit the document. |
-| `Technical Standard` → OpenAPI → `Technical Practice` → Linting practice | Repeatable pattern: enforce style and rules on documents (e.g. Spectral). |
-| `Technical Standard` → OpenAPI → `Technical Evolution` | Grouping: Technical Evolution elements. |
-| `Technical Standard` → OpenAPI → `Technical Evolution` → Versioning practice | Repeatable pattern: evolve the contract without breaking consumers. |
-| `Technical Standard` → OpenAPI → `Technical Evolution` → Evolution Swagger-2.0-to-OAS-3.1 | Historical trajectory: Swagger 2.0 → OAS 3.0 → OAS 3.1 (JSON Schema alignment). |
+(TBD)
 
 ## Documentation
 

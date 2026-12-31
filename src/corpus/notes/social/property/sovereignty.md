@@ -4,6 +4,53 @@ qa:
  - Is sovereignty divisible? Every federation says no in principle and divides it in practice — so is indivisibility a mark of the concept or a claim about it?
  - Does recognition constitute sovereignty or merely record it? The gap between de facto and de jure is where the answer has consequences.
  - If popular sovereignty is the doctrine that authority comes from the people, what does it add to an order whose government is already elected?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Sovereignty belongs to `Social Property`** — `Social Element (→ Kind)` `Ontic (→ Kind)` `Social Property` — a characteristic predicated of a polity, instantiated by it and not existing apart from it.
+
+  Read as **Ontic** where it is effective supreme power: who can in fact command, tax, judge and be obeyed. Read as **Synontic** where it exists through mutual recognition: the standing an order holds because other orders treat it as standing. Both readings are needed; a claim no one anywhere honours is not sovereignty, and a bare capacity no one recognises is occupation or despotism wearing the word.
+
+  It is **not a kind of polity** — a sovereignty is not a political order anyone can rule — and **not a part of one** — it has no separate existence to be located. It is also not its neighbours: [Authority](/view.html?p=notes/social/normative/authority.md) is the entitlement to decide within an order, [Legitimacy](/view.html?p=notes/social/normative/legitimacy.md) the rightness of exercising it, and sovereignty is the further claim that the order's authority has no superior at all. An order can hold one of the three without the others, which is why the concepts are constantly confused with one another.
+
+  ### What is this social instance?
+
+  The word enters political thought with Bodin's problem: a kingdom torn by religious war needs an answer to *who decides when the ordinary rules run out*, and the answer cannot be "whoever is strongest", or the order is only a truce. Sovereignty was the name of the seat that answer points to — supreme, perpetual, and not held at another's pleasure.
+
+  Two centuries later the seat was emptied of the person. Hobbes made the sovereign an artificial one, an office authorised by those it rules; the state, not the monarch, became the bearer. That move is what allows the modern vocabulary: orders are sovereign, governments are not, and a government can fall without the sovereignty of the order falling with it.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: sovereignty as a property of a polity — where it is said to sit, over what it is claimed, the attributes that define it, and how much of it an order holds.
+  >
+  > Stopping rule: a row is terminal when it names a locus, a domain, an attribute or a standing grade.
+  >
+  > Identity: paths begin at `Social Element`, one labelled link per row, type segments backticked, instances Title Case.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty | The claim to supreme authority inside the order and to independence outside it. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus | A sovereignty kind distinguished by where supreme authority is said to sit. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Personal Sovereignty | In the ruler's person: the prince holds it and dies, so it must be distinguished from the office that survives him. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Legal Sovereignty | In the legal order itself: the highest norm, or the rule of recognition, decides what counts as law. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Parliamentary Sovereignty | In the legislature, which may make or unmake any law and binds neither its successor nor itself. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Popular Sovereignty | In the people, who are said to hold it and to lend it to government. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` National Sovereignty | In the nation: the identity community is the rightful holder, and the state its instrument. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension | A sovereignty kind distinguished by the domain over which supremacy is claimed. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Territorial Sovereignty | Over a territory and everything within it: the original domain, and the one the modern system generalised. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Economic Sovereignty | Over the terms on which the economy is inserted into a wider division of labour — a claim that formal independence can coexist with substantive dependence. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Technological Sovereignty | Over the capacity to produce, repair and control the technologies the order depends on. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Absoluteness | No appeal above the sovereign's decision: whatever the ordinary rules say, the highest authority may displace them. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Indivisibility | The claim that it cannot be shared without being destroyed — the mark Bodin made definitional and every federation violates in practice. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Perpetuity | It outlives the officeholder: the sovereign dies, the sovereignty does not. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Inalienability | It cannot be given away while the order persists; it may be delegated, never transferred. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing | A sovereignty kind distinguished by how much of it an order actually holds. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Full Sovereignty | Neither bounded from outside nor divided within: the limiting case, approximated by no order and claimed by many. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Pooled Sovereignty | Held jointly and exercised through common institutions while the constituent units keep defined competences — the federal solution to the indivisibility claim. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Bounded Sovereignty | Held internally while an external power controls defence and foreign affairs: the protectorate, the dominion, the mandate. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Absent Sovereignty | Held by no one inside: the colony, whose governing authority is appointed from outside. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Has)` Recognition | The standing other orders confer: the hinge between the claim and the fact, and the reason de jure and de facto diverge. |
+END
 ---
 
 # Sovereignty
@@ -14,51 +61,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Sovereignty belongs to `Social Property`** — `Social Element (→ Kind)` `Ontic (→ Kind)` `Social Property` — a characteristic predicated of a polity, instantiated by it and not existing apart from it.
-
-Read as **Ontic** where it is effective supreme power: who can in fact command, tax, judge and be obeyed. Read as **Synontic** where it exists through mutual recognition: the standing an order holds because other orders treat it as standing. Both readings are needed; a claim no one anywhere honours is not sovereignty, and a bare capacity no one recognises is occupation or despotism wearing the word.
-
-It is **not a kind of polity** — a sovereignty is not a political order anyone can rule — and **not a part of one** — it has no separate existence to be located. It is also not its neighbours: [Authority](/view.html?p=notes/social/normative/authority.md) is the entitlement to decide within an order, [Legitimacy](/view.html?p=notes/social/normative/legitimacy.md) the rightness of exercising it, and sovereignty is the further claim that the order's authority has no superior at all. An order can hold one of the three without the others, which is why the concepts are constantly confused with one another.
-
-### What is this social instance?
-
-The word enters political thought with Bodin's problem: a kingdom torn by religious war needs an answer to *who decides when the ordinary rules run out*, and the answer cannot be "whoever is strongest", or the order is only a truce. Sovereignty was the name of the seat that answer points to — supreme, perpetual, and not held at another's pleasure.
-
-Two centuries later the seat was emptied of the person. Hobbes made the sovereign an artificial one, an office authorised by those it rules; the state, not the monarch, became the bearer. That move is what allows the modern vocabulary: orders are sovereign, governments are not, and a government can fall without the sovereignty of the order falling with it.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: sovereignty as a property of a polity — where it is said to sit, over what it is claimed, the attributes that define it, and how much of it an order holds.
->
-> Stopping rule: a row is terminal when it names a locus, a domain, an attribute or a standing grade.
->
-> Identity: paths begin at `Social Element`, one labelled link per row, type segments backticked, instances Title Case.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty | The claim to supreme authority inside the order and to independence outside it. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus | A sovereignty kind distinguished by where supreme authority is said to sit. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Personal Sovereignty | In the ruler's person: the prince holds it and dies, so it must be distinguished from the office that survives him. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Legal Sovereignty | In the legal order itself: the highest norm, or the rule of recognition, decides what counts as law. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Parliamentary Sovereignty | In the legislature, which may make or unmake any law and binds neither its successor nor itself. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` Popular Sovereignty | In the people, who are said to hold it and to lend it to government. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Locus `(→ Kind)` National Sovereignty | In the nation: the identity community is the rightful holder, and the state its instrument. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension | A sovereignty kind distinguished by the domain over which supremacy is claimed. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Territorial Sovereignty | Over a territory and everything within it: the original domain, and the one the modern system generalised. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Economic Sovereignty | Over the terms on which the economy is inserted into a wider division of labour — a claim that formal independence can coexist with substantive dependence. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Extension `(→ Kind)` Technological Sovereignty | Over the capacity to produce, repair and control the technologies the order depends on. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Absoluteness | No appeal above the sovereign's decision: whatever the ordinary rules say, the highest authority may displace them. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Indivisibility | The claim that it cannot be shared without being destroyed — the mark Bodin made definitional and every federation violates in practice. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Perpetuity | It outlives the officeholder: the sovereign dies, the sovereignty does not. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Attribute)` `Social Property` `(→ Instance)` Inalienability | It cannot be given away while the order persists; it may be delegated, never transferred. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing | A sovereignty kind distinguished by how much of it an order actually holds. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Full Sovereignty | Neither bounded from outside nor divided within: the limiting case, approximated by no order and claimed by many. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Pooled Sovereignty | Held jointly and exercised through common institutions while the constituent units keep defined competences — the federal solution to the indivisibility claim. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Bounded Sovereignty | Held internally while an external power controls defence and foreign affairs: the protectorate, the dominion, the mandate. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Kind)` Standing `(→ Kind)` Absent Sovereignty | Held by no one inside: the colony, whose governing authority is appointed from outside. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Property` `(→ Instance)` Sovereignty `(→ Has)` Recognition | The standing other orders confer: the hinge between the claim and the fact, and the reason de jure and de facto diverge. |
+(TBD)
 
 ## Locus
 

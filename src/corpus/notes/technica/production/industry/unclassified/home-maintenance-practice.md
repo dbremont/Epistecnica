@@ -1,5 +1,29 @@
 ---
 tags: [note, bricolage, diy, maintenance]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Home Maintenance Practice belongs to the `Operative Technique` technical element type — situated applications of repair techniques to particular home situations.**
+
+  ### What is this technical instance?
+
+  > Bricolage repair logic with safe drill operation, helical-fastener (screw) theory, wall-mounting attachment frames, home-wiring practice, ceiling-fan maintenance, and washer-dryer performance care.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one technique family, decomposed at shallow depth — root plus operation constituents only.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Operative Technique` → Home Maintenance Practice | Situated home-repair technique family. |
+  | `Operative Technique` → Home Maintenance Practice → `Technical Act` | Grouping: primitive acts of the family. |
+  | `Operative Technique` → Home Maintenance Practice → `Technical Act` → Drilling Operation | Safe hole-making act. |
+  | `Operative Technique` → Home Maintenance Practice → `Technical Act` → Fastening Operation | Screw-driven joining act. |
+  | `Operative Technique` → Home Maintenance Practice → `Technical Act` → Wiring Repair | Home-circuit restoration act. |
+  | `Operative Technique` → Home Maintenance Practice → `Technical Act` → Mounting Operation | Safe wall-attachment act. |
+END
 ---
 
 # Home Maintenance Practice
@@ -8,28 +32,7 @@ tags: [note, bricolage, diy, maintenance]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Home Maintenance Practice belongs to the `Operative Technique` technical element type — situated applications of repair techniques to particular home situations.**
-
-### What is this technical instance?
-
-> Bricolage repair logic with safe drill operation, helical-fastener (screw) theory, wall-mounting attachment frames, home-wiring practice, ceiling-fan maintenance, and washer-dryer performance care.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one technique family, decomposed at shallow depth — root plus operation constituents only.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Operative Technique` → Home Maintenance Practice | Situated home-repair technique family. |
-| `Operative Technique` → Home Maintenance Practice → `Technical Act` | Grouping: primitive acts of the family. |
-| `Operative Technique` → Home Maintenance Practice → `Technical Act` → Drilling Operation | Safe hole-making act. |
-| `Operative Technique` → Home Maintenance Practice → `Technical Act` → Fastening Operation | Screw-driven joining act. |
-| `Operative Technique` → Home Maintenance Practice → `Technical Act` → Wiring Repair | Home-circuit restoration act. |
-| `Operative Technique` → Home Maintenance Practice → `Technical Act` → Mounting Operation | Safe wall-attachment act. |
+(TBD)
 
 ## References
 

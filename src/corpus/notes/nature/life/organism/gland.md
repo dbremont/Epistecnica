@@ -1,5 +1,49 @@
 ---
 tags: [note, nature, natural-system, biology, system, organ, secretion]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  **A gland, read as a natural instance, belongs to `Ontic Element (→ Kind) Substantive (→ Kind) Natural System`** — a bounded set of interacting parts with a defined input, a product and a route out, at the meso level of organization.
+
+  Readable secondarily as a `Natural Object`: the same gland treated as one discrete anatomical particular, named and counted. That reading is prose here, not a second root. It is not a `Substance / Matter` (a gland is not made of one stuff), not a `Process` (secretion is what happens in it), and not an `Organism` (it does not maintain or reproduce itself).
+
+  ### What is this natural instance?
+
+  > Every gland is read through the same slots: the **secretory unit** that makes the product, the **secretion** itself, the **route** (duct or blood), the **target** the secretion reaches, the **control** that sets the rate, and the **support** — connective capsule, septa, blood supply — that holds the units together and carries what they need.
+
+  > Two divisions do most of the work. By **route**: exocrine (duct), endocrine (ductless, vascular), mixed (both at once). By **mode of release**: merocrine (the cell secretes without losing itself), apocrine (the apical cytoplasm goes with the product), holocrine (the whole cell disintegrates into the secretion). The mode is a property of the secretory cell; the route is a property of the gland's architecture. They vary independently, which is why "gland" names a functional class and not a shape.
+
+  > A gland is also an **organ** in the corpus's sense, and often a part of a larger system: the thyroid is an organ of the endocrine system, the pancreas belongs to both the digestive and the endocrine systems, and the sweat glands are distributed components of the skin rather than organs in their own right.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: one gland as a natural system — its parts, the mechanism that produces the secretion, the process that releases it, the quantities that characterise it, and the conditions that bound it. The particular gland instances are decomposed in their own notes (`thyroid`, `pancreas`, `pituitary`, …) and linked from Related; the hormones a gland releases are molecules, filed in the human corpus. The systems a gland belongs to are associated, not parts.
+
+  > Stopping rule: a row is terminal when it names a structural part, a mechanism, a quantity, or a governing condition whose own decomposition lives elsewhere.
+
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the secretory cell is **micro**; one gland is **meso**. Limitation checklist for the segment: **Scale** (the same gland appears as an organ in one system and as a component of another), **Partial Observability** (secretion rate is measured from samples, not watched continuously), **Nonlinearity** (feedback makes the rate a function of the response, not of the stimulus alone), **Many-Body coupling** (a gland's output is read against the other glands of its axis).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland | Bound root instance: a bounded secretory system — units that make a product, a route out, and a control that sets the rate. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` | Grouping: the material particulars constituting the gland. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Secretory Unit | The acinus or tubule of epithelial cells that synthesizes, stores and releases the product. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Duct | The channel that carries an exocrine secretion to a surface — absent in the endocrine gland, which is what makes it endocrine. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Capsule and Septa | The connective envelope and its partitions, which divide the gland into lobes and lobules and carry vessels and nerves. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Component)` `Mechanism` | Grouping: the mechanism operating within the gland. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Component)` `Mechanism` `(→ Instance)` Secretion Mechanism | Synthesis, packaging, and release: the cellular machinery that turns raw material into the secreted product. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Occurrence)` `Natural Process` | Grouping: the processes occurring in the gland. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Occurrence)` `Natural Process` `(→ Instance)` Secretion Cycle | The repeated sequence of production, storage, release, and rest by which the gland delivers its product at a rate. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` | Grouping: the quantities that characterise a gland. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Secretion Product | What the gland makes — serous, mucous, oily, or hormonal — which fixes what the secretion can do at the target. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Secretion Rate | How much product leaves per unit time; the quantity the control loop actually sets. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Release Mode | Merocrine, apocrine, or holocrine — whether the cell survives the act of secretion. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Route | Exocrine, endocrine, or mixed — where the secretion goes, and therefore what it can reach. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` | Grouping: what bounds the gland's behaviour. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Duct Continuity | An exocrine gland secretes only while its duct is open; obstruction converts the product into a retained, damaging load. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Vascular Supply | An endocrine gland needs a blood flow to carry the product away; without it the hormone has no route. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Feedback Loop | The rate is bounded by the response it produces — the target's state feeds back on the gland that acts on it. |
+END
 ---
 
 # Gland
@@ -12,48 +56,7 @@ tags: [note, nature, natural-system, biology, system, organ, secretion]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-**A gland, read as a natural instance, belongs to `Ontic Element (→ Kind) Substantive (→ Kind) Natural System`** — a bounded set of interacting parts with a defined input, a product and a route out, at the meso level of organization.
-
-Readable secondarily as a `Natural Object`: the same gland treated as one discrete anatomical particular, named and counted. That reading is prose here, not a second root. It is not a `Substance / Matter` (a gland is not made of one stuff), not a `Process` (secretion is what happens in it), and not an `Organism` (it does not maintain or reproduce itself).
-
-### What is this natural instance?
-
-> Every gland is read through the same slots: the **secretory unit** that makes the product, the **secretion** itself, the **route** (duct or blood), the **target** the secretion reaches, the **control** that sets the rate, and the **support** — connective capsule, septa, blood supply — that holds the units together and carries what they need.
-
-> Two divisions do most of the work. By **route**: exocrine (duct), endocrine (ductless, vascular), mixed (both at once). By **mode of release**: merocrine (the cell secretes without losing itself), apocrine (the apical cytoplasm goes with the product), holocrine (the whole cell disintegrates into the secretion). The mode is a property of the secretory cell; the route is a property of the gland's architecture. They vary independently, which is why "gland" names a functional class and not a shape.
-
-> A gland is also an **organ** in the corpus's sense, and often a part of a larger system: the thyroid is an organ of the endocrine system, the pancreas belongs to both the digestive and the endocrine systems, and the sweat glands are distributed components of the skin rather than organs in their own right.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: one gland as a natural system — its parts, the mechanism that produces the secretion, the process that releases it, the quantities that characterise it, and the conditions that bound it. The particular gland instances are decomposed in their own notes (`thyroid`, `pancreas`, `pituitary`, …) and linked from Related; the hormones a gland releases are molecules, filed in the human corpus. The systems a gland belongs to are associated, not parts.
-
-> Stopping rule: a row is terminal when it names a structural part, a mechanism, a quantity, or a governing condition whose own decomposition lives elsewhere.
-
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the secretory cell is **micro**; one gland is **meso**. Limitation checklist for the segment: **Scale** (the same gland appears as an organ in one system and as a component of another), **Partial Observability** (secretion rate is measured from samples, not watched continuously), **Nonlinearity** (feedback makes the rate a function of the response, not of the stimulus alone), **Many-Body coupling** (a gland's output is read against the other glands of its axis).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland | Bound root instance: a bounded secretory system — units that make a product, a route out, and a control that sets the rate. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` | Grouping: the material particulars constituting the gland. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Secretory Unit | The acinus or tubule of epithelial cells that synthesizes, stores and releases the product. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Duct | The channel that carries an exocrine secretion to a surface — absent in the endocrine gland, which is what makes it endocrine. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Part)` `Natural Object` `(→ Instance)` Capsule and Septa | The connective envelope and its partitions, which divide the gland into lobes and lobules and carry vessels and nerves. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Component)` `Mechanism` | Grouping: the mechanism operating within the gland. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Component)` `Mechanism` `(→ Instance)` Secretion Mechanism | Synthesis, packaging, and release: the cellular machinery that turns raw material into the secreted product. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Occurrence)` `Natural Process` | Grouping: the processes occurring in the gland. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Occurrence)` `Natural Process` `(→ Instance)` Secretion Cycle | The repeated sequence of production, storage, release, and rest by which the gland delivers its product at a rate. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` | Grouping: the quantities that characterise a gland. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Secretion Product | What the gland makes — serous, mucous, oily, or hormonal — which fixes what the secretion can do at the target. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Secretion Rate | How much product leaves per unit time; the quantity the control loop actually sets. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Release Mode | Merocrine, apocrine, or holocrine — whether the cell survives the act of secretion. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Attribute)` `Property` `(→ Instance)` Route | Exocrine, endocrine, or mixed — where the secretion goes, and therefore what it can reach. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` | Grouping: what bounds the gland's behaviour. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Duct Continuity | An exocrine gland secretes only while its duct is open; obstruction converts the product into a retained, damaging load. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Vascular Supply | An endocrine gland needs a blood flow to carry the product away; without it the hormone has no route. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Gland `(→ Bound)` `Constraint` `(→ Instance)` Feedback Loop | The rate is bounded by the response it produces — the target's state feeds back on the gland that acts on it. |
+(TBD)
 
 ## Which are the kinds of gland?
 

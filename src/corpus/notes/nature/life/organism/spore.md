@@ -4,6 +4,47 @@ qa:
  - Is a spore a cell, a stage of a life cycle, or a role — and does the endospore (a survival structure, not a reproductive one) belong in the same category?
  - A fungal spore and a fern spore both germinate into a new individual, but one is haploid and one is a meiospore in an alternation of generations. What is shared beyond the word?
  - If a spore can remain viable for decades, is the organism that produced it still the same individual when it germinates?
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Entity` at **micro** level of organization (Existential) — a bounded unit that can be counted, dispersed and germinated, treated as a thing in modelling. It is **not** an `Organism`: a spore does not maintain itself or reproduce while dormant; it is the *vehicle* by which an organism's lineage crosses a gap. It is **not** a `Substance`: it is a structured cell, not a stuff. And it is **not** a `Process`: germination is the process, the spore is what the process acts on.
+
+  The three readings are kept apart deliberately: the bacterial endospore is a **survival** unit (the cell as a resistant state), the fungal conidium is a **dispersal** unit (the colony's reproduction at a distance), and the fern spore is a **life-cycle** unit (the meiospore that opens the gametophyte generation). One word, three operations.
+
+  ### What is this natural instance?
+
+  > The green dust on a bread crust, the cloud of rust released when a puffball is stepped on, the powdery line under a fern frond, the endospore that survives boiling and germinates when the pressure drops. Each is a genome in a coat, waiting.
+
+  The coat is the technology. A spore carries a thickened wall — sporopollenin in plant and algal spores, a proteinaceous coat in endospores, a melanised wall in many fungi — that resists desiccation, ultraviolet radiation, heat, and digestion. The endospore goes further: it dehydrates its core, accumulates calcium dipicolinate, and can remain viable for years to centuries, which is why it is the reference case for sterilisation. Dispersal is passive in most cases (wind, water, animal transport) and the numbers are the compensation: a single fruiting body can release millions to billions of spores, of which a vanishing fraction land somewhere survivable.
+
+  Germination is the reverse operation: the spore senses a permissive condition — water, a carbon source, a host surface, a temperature shift — and breaks dormancy. The trigger is the interesting part, because it is where the spore's evolution is legible: the conditions that end dormancy are the conditions the organism has learned are worth waking for.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the spore as a unit — its kinds across the groups that produce it, the properties that make it a spore, and the bound on its persistence. The parent organism's reproduction and the disease it may cause are read in those notes, not here.
+  >
+  > Stopping rule: a row is terminal when it names a class of spore, a measured property, or a named bound.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the spore itself is **micro**; its dispersal and the population it seeds are **meso**.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Entity` `(→ Kind)` Spore | A coated, quiescent unit that disperses or survives, then germinates. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` Bacterial Endospore | A dormant, highly resistant cell formed inside a vegetative bacterium (*Bacillus*, *Clostridium*); a survival structure, not reproduction. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` | Grouping: the dispersal and reproductive units of fungi. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Conidium | An asexual spore borne on a conidiophore, released without a enclosing sac — the common mould spore. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Ascospore | A sexual spore formed in an ascus, eight to a sac, in the ascomycetes. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Basidiospore | A sexual spore borne on a basidium, four to a basidium, in the basidiomycetes — the mushroom's rain of spores. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` | Grouping: the meiospores of the plant life cycle. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` `(→ Kind)` Microspore | The smaller meiospore of heterosporous plants; in seed plants it becomes the pollen grain. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` `(→ Kind)` Megaspore | The larger meiospore, which opens the female gametophyte in heterosporous plants. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Dormancy | The reversible suspension of metabolism that lets the spore outlast unfavourable conditions. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Desiccation Resistance | The coat's capacity to keep the genome intact without water — the property that makes spores the standard biological dust. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Dispersal Range | The distance the unit can travel before germinating, set by size, coat and vector. |
+  | `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Bound)` `Constraint` `(→ Kind)` `Natural Constraint` `(→ Instance)` Germination Condition | The permissive state — water, substrate, host, temperature — below which the spore stays dormant; the bound on its persistence. |
+
+  **Limitations.** *Scale* — a spore is a cell, but its consequences are a population and an epidemic; the same unit is read at two levels. *Partial Observability* — dormant spores are invisible to culture until they germinate, so a viable population is systematically undercounted. *Non-Repeatability* — germination depends on a trigger that field conditions rarely reproduce. *Uncertainty* — viability is a distribution over years, not a fixed shelf life.
+END
 ---
 
 # Spore
@@ -14,45 +55,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Entity` at **micro** level of organization (Existential) — a bounded unit that can be counted, dispersed and germinated, treated as a thing in modelling. It is **not** an `Organism`: a spore does not maintain itself or reproduce while dormant; it is the *vehicle* by which an organism's lineage crosses a gap. It is **not** a `Substance`: it is a structured cell, not a stuff. And it is **not** a `Process`: germination is the process, the spore is what the process acts on.
-
-The three readings are kept apart deliberately: the bacterial endospore is a **survival** unit (the cell as a resistant state), the fungal conidium is a **dispersal** unit (the colony's reproduction at a distance), and the fern spore is a **life-cycle** unit (the meiospore that opens the gametophyte generation). One word, three operations.
-
-### What is this natural instance?
-
-> The green dust on a bread crust, the cloud of rust released when a puffball is stepped on, the powdery line under a fern frond, the endospore that survives boiling and germinates when the pressure drops. Each is a genome in a coat, waiting.
-
-The coat is the technology. A spore carries a thickened wall — sporopollenin in plant and algal spores, a proteinaceous coat in endospores, a melanised wall in many fungi — that resists desiccation, ultraviolet radiation, heat, and digestion. The endospore goes further: it dehydrates its core, accumulates calcium dipicolinate, and can remain viable for years to centuries, which is why it is the reference case for sterilisation. Dispersal is passive in most cases (wind, water, animal transport) and the numbers are the compensation: a single fruiting body can release millions to billions of spores, of which a vanishing fraction land somewhere survivable.
-
-Germination is the reverse operation: the spore senses a permissive condition — water, a carbon source, a host surface, a temperature shift — and breaks dormancy. The trigger is the interesting part, because it is where the spore's evolution is legible: the conditions that end dormancy are the conditions the organism has learned are worth waking for.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the spore as a unit — its kinds across the groups that produce it, the properties that make it a spore, and the bound on its persistence. The parent organism's reproduction and the disease it may cause are read in those notes, not here.
->
-> Stopping rule: a row is terminal when it names a class of spore, a measured property, or a named bound.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the spore itself is **micro**; its dispersal and the population it seeds are **meso**.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Entity` `(→ Kind)` Spore | A coated, quiescent unit that disperses or survives, then germinates. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` Bacterial Endospore | A dormant, highly resistant cell formed inside a vegetative bacterium (*Bacillus*, *Clostridium*); a survival structure, not reproduction. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` | Grouping: the dispersal and reproductive units of fungi. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Conidium | An asexual spore borne on a conidiophore, released without a enclosing sac — the common mould spore. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Ascospore | A sexual spore formed in an ascus, eight to a sac, in the ascomycetes. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Fungal Spore` `(→ Kind)` Basidiospore | A sexual spore borne on a basidium, four to a basidium, in the basidiomycetes — the mushroom's rain of spores. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` | Grouping: the meiospores of the plant life cycle. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` `(→ Kind)` Microspore | The smaller meiospore of heterosporous plants; in seed plants it becomes the pollen grain. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` `Plant Spore` `(→ Kind)` Megaspore | The larger meiospore, which opens the female gametophyte in heterosporous plants. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Dormancy | The reversible suspension of metabolism that lets the spore outlast unfavourable conditions. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Desiccation Resistance | The coat's capacity to keep the genome intact without water — the property that makes spores the standard biological dust. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Attribute)` `Property` `(→ Instance)` Dispersal Range | The distance the unit can travel before germinating, set by size, coat and vector. |
-| `Entity` `(→ Kind)` Spore `(→ Kind)` Spore `(→ Bound)` `Constraint` `(→ Kind)` `Natural Constraint` `(→ Instance)` Germination Condition | The permissive state — water, substrate, host, temperature — below which the spore stays dormant; the bound on its persistence. |
-
-**Limitations.** *Scale* — a spore is a cell, but its consequences are a population and an epidemic; the same unit is read at two levels. *Partial Observability* — dormant spores are invisible to culture until they germinate, so a viable population is systematically undercounted. *Non-Repeatability* — germination depends on a trigger that field conditions rarely reproduce. *Uncertainty* — viability is a distribution over years, not a fixed shelf life.
+(TBD)
 
 ## References
 

@@ -1,5 +1,54 @@
 ---
 tags: [note, production, materials-science, metallurgy]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Alloy belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
+
+  It is a constitutive object because it does not act: it is the material a component is made of, and its properties are the constraints the designer works inside. It is read beside [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md), which is the dominant alloy family and carries the composition, microstructure and grade tables; this note owns the concept that Steel is one case of.
+
+  ### What is this technical instance?
+
+  > Substitutional solid solutions such as brass and bronze; interstitial solutions such as carbon steel; precipitation-hardened systems such as the nickel superalloys and the aluminium 2xxx and 7xxx series; ordered intermetallics such as the titanium aluminides; and the special classes — shape-memory alloys, high-entropy alloys, metallic glasses and solder — each fixed by a composition, a phase diagram and a heat treatment.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one alloy concept, decomposed at shallow depth — the families and the exemplar systems that show what an alloy is for. The full grade tables of steel belong to the steel note.
+  >
+  > Stopping rule: a row is terminal when it names a concrete alloy family or a named commercial system.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a phase diagram *bounds* the composition; a heat treatment *fixes* the microstructure; the alloy *constitutes* the component.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Alloy | A metal-based material whose composition and treatment are chosen for a property. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` | Grouping: the alloy families. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Steel | The iron–carbon family: the largest alloy family, decomposed in its own note. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Brass and Bronze | Copper alloyed with zinc or tin: the classical substitutional alloys. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Solder | Low-melting tin, lead, silver or copper alloys joining metals by wetting. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Nickel Superalloy | Nickel with chromium, cobalt, aluminium and titanium, holding strength at turbine temperatures. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Titanium Alloy | Titanium with aluminium and vanadium, trading density for strength and corrosion resistance. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Aluminium Alloy | Aluminium with copper, magnesium, zinc or silicon, hardened by precipitation or by work. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Shape-Memory Alloy | Nickel–titanium and copper-based alloys that recover a trained shape on a phase change. |
+  | `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → High-Entropy Alloy | Several principal elements in near-equal proportion, stabilising a simple solid solution. |
+
+  ### What is a critical conceptual evaluation of this technical element instance?
+
+  The concept under evaluation is **Alloy**, defined above as *a metal-based material whose composition and treatment are chosen to give properties the pure metal does not have*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
+
+  **Verdicts.** Conceptual Identification — **pass**: the alloy is separated from the pure element, from the compound (a definite stoichiometry, not a composition range) and from the composite (a mixture of phases at a larger scale). Definitional Clarity — **pass**: metal base, alloying element, homogeneous mixture and property purpose are all operational, and the phase diagram supplies the boundary. Conceptual Determinacy — **pass with qualification**: the line against an intermetallic compound and against a heavily doped or micro-alloyed metal is set by convention and by the phase diagram, not by a sharp natural discontinuity; the note states the rule rather than pretending the boundary is given. Internal Consistency — **pass**: the families are kinds of alloy, and steel is one family rather than a competing root. Representational Adequacy — **qualified**: complete for the material families and the property trade; processing routes, standards and the economics of alloying are linked rather than grown. Purpose Adequacy — **pass**: shaped for material selection — every leaf is a family, a mechanism or a property the designer trades.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | pass | Distinguished from the pure element, the intermetallic compound and the composite; typed as a constitutive object, not a producer. |
+  | Definitional Clarity | pass | Metal base, alloying element, homogeneity and property purpose are operational; the phase diagram fixes the admissible compositions. |
+  | Conceptual Determinacy | pass (qualified) | The compound and micro-alloy boundaries are conventions on a continuous composition range; stated, not assumed. |
+  | Internal Consistency | pass | All families are kinds of alloy; steel is a family with its own note, not a second root. |
+  | Representational Adequacy | qualified | Complete for families and properties; processing, standards and cost are links. |
+  | Purpose Adequacy | pass | Every leaf serves material selection or the property trade the selection makes. |
+END
 ---
 
 # Alloy
@@ -10,53 +59,7 @@ tags: [note, production, materials-science, metallurgy]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Alloy belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
-
-It is a constitutive object because it does not act: it is the material a component is made of, and its properties are the constraints the designer works inside. It is read beside [Steel](/view.html?p=notes/technica/production/industry/metal/steel.md), which is the dominant alloy family and carries the composition, microstructure and grade tables; this note owns the concept that Steel is one case of.
-
-### What is this technical instance?
-
-> Substitutional solid solutions such as brass and bronze; interstitial solutions such as carbon steel; precipitation-hardened systems such as the nickel superalloys and the aluminium 2xxx and 7xxx series; ordered intermetallics such as the titanium aluminides; and the special classes — shape-memory alloys, high-entropy alloys, metallic glasses and solder — each fixed by a composition, a phase diagram and a heat treatment.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one alloy concept, decomposed at shallow depth — the families and the exemplar systems that show what an alloy is for. The full grade tables of steel belong to the steel note.
->
-> Stopping rule: a row is terminal when it names a concrete alloy family or a named commercial system.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a phase diagram *bounds* the composition; a heat treatment *fixes* the microstructure; the alloy *constitutes* the component.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Alloy | A metal-based material whose composition and treatment are chosen for a property. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` | Grouping: the alloy families. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Steel | The iron–carbon family: the largest alloy family, decomposed in its own note. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Brass and Bronze | Copper alloyed with zinc or tin: the classical substitutional alloys. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Solder | Low-melting tin, lead, silver or copper alloys joining metals by wetting. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Nickel Superalloy | Nickel with chromium, cobalt, aluminium and titanium, holding strength at turbine temperatures. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Titanium Alloy | Titanium with aluminium and vanadium, trading density for strength and corrosion resistance. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Aluminium Alloy | Aluminium with copper, magnesium, zinc or silicon, hardened by precipitation or by work. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → Shape-Memory Alloy | Nickel–titanium and copper-based alloys that recover a trained shape on a phase change. |
-| `Constitutive Technical Object` → Alloy → `Constitutive Technical Object` → High-Entropy Alloy | Several principal elements in near-equal proportion, stabilising a simple solid solution. |
-
-### What is a critical conceptual evaluation of this technical element instance?
-
-The concept under evaluation is **Alloy**, defined above as *a metal-based material whose composition and treatment are chosen to give properties the pure metal does not have*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
-
-**Verdicts.** Conceptual Identification — **pass**: the alloy is separated from the pure element, from the compound (a definite stoichiometry, not a composition range) and from the composite (a mixture of phases at a larger scale). Definitional Clarity — **pass**: metal base, alloying element, homogeneous mixture and property purpose are all operational, and the phase diagram supplies the boundary. Conceptual Determinacy — **pass with qualification**: the line against an intermetallic compound and against a heavily doped or micro-alloyed metal is set by convention and by the phase diagram, not by a sharp natural discontinuity; the note states the rule rather than pretending the boundary is given. Internal Consistency — **pass**: the families are kinds of alloy, and steel is one family rather than a competing root. Representational Adequacy — **qualified**: complete for the material families and the property trade; processing routes, standards and the economics of alloying are linked rather than grown. Purpose Adequacy — **pass**: shaped for material selection — every leaf is a family, a mechanism or a property the designer trades.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | pass | Distinguished from the pure element, the intermetallic compound and the composite; typed as a constitutive object, not a producer. |
-| Definitional Clarity | pass | Metal base, alloying element, homogeneity and property purpose are operational; the phase diagram fixes the admissible compositions. |
-| Conceptual Determinacy | pass (qualified) | The compound and micro-alloy boundaries are conventions on a continuous composition range; stated, not assumed. |
-| Internal Consistency | pass | All families are kinds of alloy; steel is a family with its own note, not a second root. |
-| Representational Adequacy | qualified | Complete for families and properties; processing, standards and cost are links. |
-| Purpose Adequacy | pass | Every leaf serves material selection or the property trade the selection makes. |
+(TBD)
 
 ## Alloy Families
 

@@ -1,6 +1,62 @@
 ---
 type: person
 tags: [note, social, actor, person, philosophy, metaphysics, political-philosophy]
+decomposition: BEGIN
+  ### What is this social instance?
+
+  > This instance is the person Baruch Spinoza as a participant in social reality: an individual whose embodied existence, commitments, occupations, activities, affiliations, and recognized standing compose his social existence. Scope: his constitution and identity, his individual agency (intention and goals), the guidance, organization, and instrument of his action, the activities he performs, the associations he keeps, and the attributes by which others place him. His philosophical works are epistemic artifacts and are linked by reference (see [Works](#works)), not integrated here as social constituents.
+
+  ### What type of social element does this instance belong to?
+
+  > A **Person**, typed through `Interaction Unit (→ Kind) Social Actor (→ Kind) Societal Actor`: an individual actor constituted outside public authority. It is an `Interaction Unit` — a unit that can act and participate in social interactions; a Social Actor — an acting unit recognized within social reality; and a Societal Actor — constituted outside public authority (persons, households, firms, associations), as against a `State Actor`. See [Actor](/view.html?p=notes/social/actor/private-actor.md) and [Human](/view.html?p=notes/social/actor/human.md).
+
+  > Its dominant layer is **Agentic** where his agency, intention, and action are at issue, with **Ontic** aspects (his body, labor, workshop, printed books) and **Synontic/Noetic** aspects (his standing, and the classifications — philosopher, heretic, Jew — through which he is recognized). It is not a `State Actor` (he held no public office) and not an `Organization` or `Collective` (he is a single, non-compound unit).
+
+  ### Is the type of this `social element instance` unambiguous?
+
+  > Yes. The person as a societal actor is the unambiguous root. Two neighboring readings are secondary aspects, not rival roots, and are recorded here as prose: (1) Spinoza as an *author* whose *books* are epistemic artifacts — these are constructed and validated by an observer, so per the guide's rule on epistemic elements they belong to Epistemic Space and are linked by reference, never integrated as social constituents; and (2) the state-actor reading does not arise, since he held no public office. A single tree is grown; a second root would use unlicensed types.
+
+  ### Which facet does this element belong to, if applicable?
+
+  > Ideational first — worldviews, cognitive schemas, and the meaning-making his philosophy elaborates are the dominant causal mechanism; scientific where his inquiry and method operate; economic where lens-grinding provisioned his life. See [Facet](/view.html?p=notes/social/meta/facet.md).
+
+  ### What is the recursive instance decomposition of Baruch Spinoza?
+
+  > Boundary: one person — the kind route, his constitution, agency, action arrangements, activities, associations, and attributes, at a depth sufficient to locate him socially. His works are epistemic artifacts and are listed separately in [Works](#works) rather than as social constituents.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a constituent, an activity, an association, or an attribute.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Interaction Unit` | Root type: a unit that can act and participate in social interactions. |
+  | `Interaction Unit` `(→ Kind)` Social Actor | Acting unit recognized within social reality. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor | Actor constituted outside public authority. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Instance)` Baruch Spinoza | The particular person, born Amsterdam 1632, died The Hague 1677. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution | The constituents through which the person is identified and persists across time. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution `(→ Part)` Embodied Person | The living human being — body and mind — the substrate of his agency and labor. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution `(→ Part)` Social Identity | The recognized identity through which others place him: Dutch, of Portuguese-Jewish descent, philosopher, lens grinder. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency | Agency exercised by a single interaction unit. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency `(→ Has)` Intention | His directed commitment toward ends held prior to and through action. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency `(→ Has)` Intention `(→ Goal)` Freedom and Adequate Understanding | The end organizing his philosophical work: liberation from passive affects through true knowledge (*blessedness*). |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Guidance | Guidance informing his action; here his own philosophical principles — to live according to reason and to read Scripture historically. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Organization | The arrangement of his working life: a frugal regimen limiting commerce so as to protect the freedom to think. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Instrument | The means by which he executes: lens-grinding tools and workshop, the press and its clandestine circuits, and the correspondence network. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Philosophical Writing Activity | The activity of composing and revising treatises and letters toward his ends. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Lens-Grinding Activity | His trade, producing optical lenses for microscopes and telescopes. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Correspondence Activity | His exchange of letters with scholars, scientists, and correspondents. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` Amsterdam Talmud Torah Community | The Sephardic congregation of Amsterdam that raised him and, in 1656, expelled him. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` Collegiant Circle | The liberal Protestant circle in Rijnsburg and Amsterdam within which he moved. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` De Witt Circle | The republican political circle around Johan de Witt. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Philosopher | The standing by which his thought is recognized and received. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Optical Lens Grinder | His occupation and trade, the economic basis of his independence. |
+  | `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Excommunicated | Status imposed by the *herem* of 1656, cutting him from the Amsterdam congregation. |
+
+  ### What is a critical conceptual evaluation of this `social element instance`?
+
+  > Evaluating the person-concept applied to Spinoza: it identifies and locates him cleanly (embodied individual, societal actor, no state mandate), and the tree's rows discriminate sharply among constitution, agency, activity, association, and attribute. The concept strains where the person and his *works* are conflated — the books are epistemic artifacts received and validated by an observer, so reading them as parts of the person would type an epistemic object as a social constituent and invite the hagiographic fusion of man and corpus. The disciplined cut is to decompose the actor here and cite the artifacts by reference.
+END
 ---
 
 # Baruch Spinoza
@@ -9,60 +65,7 @@ tags: [note, social, actor, person, philosophy, metaphysics, political-philosoph
 
 ## Formulation
 
-### What is this social instance?
-
-> This instance is the person Baruch Spinoza as a participant in social reality: an individual whose embodied existence, commitments, occupations, activities, affiliations, and recognized standing compose his social existence. Scope: his constitution and identity, his individual agency (intention and goals), the guidance, organization, and instrument of his action, the activities he performs, the associations he keeps, and the attributes by which others place him. His philosophical works are epistemic artifacts and are linked by reference (see [Works](#works)), not integrated here as social constituents.
-
-### What type of social element does this instance belong to?
-
-> A **Person**, typed through `Interaction Unit (→ Kind) Social Actor (→ Kind) Societal Actor`: an individual actor constituted outside public authority. It is an `Interaction Unit` — a unit that can act and participate in social interactions; a Social Actor — an acting unit recognized within social reality; and a Societal Actor — constituted outside public authority (persons, households, firms, associations), as against a `State Actor`. See [Actor](/view.html?p=notes/social/actor/private-actor.md) and [Human](/view.html?p=notes/social/actor/human.md).
-
-> Its dominant layer is **Agentic** where his agency, intention, and action are at issue, with **Ontic** aspects (his body, labor, workshop, printed books) and **Synontic/Noetic** aspects (his standing, and the classifications — philosopher, heretic, Jew — through which he is recognized). It is not a `State Actor` (he held no public office) and not an `Organization` or `Collective` (he is a single, non-compound unit).
-
-### Is the type of this `social element instance` unambiguous?
-
-> Yes. The person as a societal actor is the unambiguous root. Two neighboring readings are secondary aspects, not rival roots, and are recorded here as prose: (1) Spinoza as an *author* whose *books* are epistemic artifacts — these are constructed and validated by an observer, so per the guide's rule on epistemic elements they belong to Epistemic Space and are linked by reference, never integrated as social constituents; and (2) the state-actor reading does not arise, since he held no public office. A single tree is grown; a second root would use unlicensed types.
-
-### Which facet does this element belong to, if applicable?
-
-> Ideational first — worldviews, cognitive schemas, and the meaning-making his philosophy elaborates are the dominant causal mechanism; scientific where his inquiry and method operate; economic where lens-grinding provisioned his life. See [Facet](/view.html?p=notes/social/meta/facet.md).
-
-### What is the recursive instance decomposition of Baruch Spinoza?
-
-> Boundary: one person — the kind route, his constitution, agency, action arrangements, activities, associations, and attributes, at a depth sufficient to locate him socially. His works are epistemic artifacts and are listed separately in [Works](#works) rather than as social constituents.
->
-> Stopping rule: a row is terminal when it names a kind, a constituent, an activity, an association, or an attribute.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Interaction Unit` | Root type: a unit that can act and participate in social interactions. |
-| `Interaction Unit` `(→ Kind)` Social Actor | Acting unit recognized within social reality. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor | Actor constituted outside public authority. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Instance)` Baruch Spinoza | The particular person, born Amsterdam 1632, died The Hague 1677. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution | The constituents through which the person is identified and persists across time. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution `(→ Part)` Embodied Person | The living human being — body and mind — the substrate of his agency and labor. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Part)` Constitution `(→ Part)` Social Identity | The recognized identity through which others place him: Dutch, of Portuguese-Jewish descent, philosopher, lens grinder. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency | Agency exercised by a single interaction unit. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency `(→ Has)` Intention | His directed commitment toward ends held prior to and through action. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Individual Agency `(→ Has)` Intention `(→ Goal)` Freedom and Adequate Understanding | The end organizing his philosophical work: liberation from passive affects through true knowledge (*blessedness*). |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Guidance | Guidance informing his action; here his own philosophical principles — to live according to reason and to read Scripture historically. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Organization | The arrangement of his working life: a frugal regimen limiting commerce so as to protect the freedom to think. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Has)` Action Instrument | The means by which he executes: lens-grinding tools and workshop, the press and its clandestine circuits, and the correspondence network. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Philosophical Writing Activity | The activity of composing and revising treatises and letters toward his ends. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Lens-Grinding Activity | His trade, producing optical lenses for microscopes and telescopes. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Participation)` Correspondence Activity | His exchange of letters with scholars, scientists, and correspondents. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` Amsterdam Talmud Torah Community | The Sephardic congregation of Amsterdam that raised him and, in 1656, expelled him. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` Collegiant Circle | The liberal Protestant circle in Rijnsburg and Amsterdam within which he moved. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Association)` De Witt Circle | The republican political circle around Johan de Witt. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Philosopher | The standing by which his thought is recognized and received. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Optical Lens Grinder | His occupation and trade, the economic basis of his independence. |
-| `Interaction Unit` `(→ Kind)` Social Actor `(→ Kind)` Societal Actor `(→ Attribute)` Excommunicated | Status imposed by the *herem* of 1656, cutting him from the Amsterdam congregation. |
-
-### What is a critical conceptual evaluation of this `social element instance`?
-
-> Evaluating the person-concept applied to Spinoza: it identifies and locates him cleanly (embodied individual, societal actor, no state mandate), and the tree's rows discriminate sharply among constitution, agency, activity, association, and attribute. The concept strains where the person and his *works* are conflated — the books are epistemic artifacts received and validated by an observer, so reading them as parts of the person would type an epistemic object as a social constituent and invite the hagiographic fusion of man and corpus. The disciplined cut is to decompose the actor here and cite the artifacts by reference.
+(TBD)
 
 ## Works
 

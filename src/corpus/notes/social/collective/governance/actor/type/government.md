@@ -1,5 +1,111 @@
 ---
 tags: [note, social, collective, social-element, actor, government]
+decomposition: BEGIN
+  ### What is this social instance?
+
+  > A government fixes *who governs and how*: the mandate that warrants rule, the office-holders and organizations that compose it, the decision arrangements through which it acts as one, and the jurisdiction — persons, places, matters — over which it claims authority. Canonical instances: a national government (cabinet and ministries), a regional government of a federal unit or autonomous region, a local or municipal government.
+
+  ### What type of social element does this instance belong to?
+
+  **Government belongs to `Social Compound` as its primary kind** — an organized political collective (`Collective (→ Kind) Political Collective`); see [Collective](/view.html?p=notes/social/collective/collective.md). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology, and specialized organizationally under [Organization](/view.html?p=notes/social/actor/organization.md); its operating units are [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) instances.
+
+  Its layer is **Ontic** where the government exists extra-mentally (office-holders, ministries, premises, budgets) with **Synontic** aspects (authority, legitimacy, and jurisdiction exist through shared recognition and constitutional warrant).
+
+  It is not the `State` (the political organization that persists across successive governments), not the `Regime` (the rules by which power is acquired, exercised, and transferred), not the `Political System` (the broader configuration of institutions, actors, and processes), not `Public Administration` (the machinery through which it operates), and not the governing leadership (the persons — decompose the office, where the mandate lives, not the person).
+
+  ### Is the type of this `social element instance` unambiguous?
+
+  > Yes, as a compound kind: the mandate-bound governing collective is unambiguous, while the state-actor reading (an `Interaction Unit` wielding delegated sovereign power) and the office/role readings (minister, head of government as `Social Role`s) are secondary aspects of the same instance, not rival roots. They are recorded here as prose, not second trees; the tree below is typed once. A second tree is not grown because the state-actor grammar (`Social Actor` / `State Actor`) is not established as a subtype branch in [Actor](/view.html?p=notes/social/actor/private-actor.md), so it would use unlicensed types.
+
+  ### Which facet does this element belong to, if applicable?
+
+  > Political first (authoritative rule-execution is the dominant causal mechanism); administrative where it operates through agencies and the civil service; legal-constitutional where its mandate, competencies, and limits are defined. See [Facet](/view.html?p=notes/social/meta/facet.md).
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one generic Government — its jurisdictional kinds plus its constitutive constituents at middle depth, following the `Collective` groupings (Constitution, Membership, Organization, Territoriality, Agency, Governance, Resources, Activities, Persistence). Detail worked in a linked entry (administration, civil service, policy, public organization) is not duplicated here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a constituent, a norm, a role, an activity, or a linked entry.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Compound` | Root type: the generic bounded collective. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government | Institutions and authorities constituted to exercise public power within a state under a constitutional order. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` National Government | Government exercising public power at the level of the state as a whole. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Regional Government | Government exercising public power within a constituent region, federal unit, or autonomous territory. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Local Government | Government exercising public power over a bounded locality and its services. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Local Government `(→ Kind)` Municipal Government | Local Government kind governing a bounded urban locality and its services; worked in [Municipal Government](/view.html?p=notes/social/collective/governance/actor/type/municipal-government.md). |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution | The constituents and constitutive relations through which a plurality constitutes an identifiable government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set | The persons, agents, and organizations that constitute the government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Agent Set | Office-holders — head of government, ministers, junior ministers — who constitute the government directly. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Collective Set | Ministries, departments, and agencies composing the government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constitutive Instrument Set | Constitution, organic laws, investiture acts, and coalition agreements specifying constitutive arrangements. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Government Mandate | The warrant to govern: election, legislative confidence, constitutional appointment, or legal succession. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership | The conditions, relations, and practices through which office-holders belong to the government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Criterion Set | Eligibility criteria: citizenship, legislative confidence, coalition agreement, constitutional requirements. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Admission | Appointment, election, investiture, or coalition formation through which office is acquired. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Termination | Resignation, dismissal, no-confidence, term end, or succession through which office-holding ends. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization | The arrangements through which the government's constituents, positions, functions, and activities are organized. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Organizational Unit Set | Ministries, departments, offices, and agencies into which the government is differentiated. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Position Set | Head of government, minister, junior minister, and delegated offices through which authority is assigned. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Functional Differentiation | Direction of policy, execution of laws, initiation of legislation, regulation, oversight-answerability, and appointment. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Authority and Reporting Relations | Cabinet collective responsibility, ministerial hierarchy, and delegation to agencies. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Territoriality `(→ Part)` Jurisdictional Scope | The persons, places, matters, and activities over which the government's authority is claimed to apply. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Collective Agency | The capacity of the government to act as one through its decision-making and coordination arrangements. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Collective Decision Capacity | Cabinet decision, delegated ministerial decision, and decree within competence. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Accountability Arrangement | Answerability to the legislature, the courts, and the electorate for decisions and actions. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Governance Structure | The distribution and organization of governing positions, powers, and responsibilities. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Collective Decision Mechanism Set | Cabinet vote, consensus, and delegated decision procedures. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Legitimacy Basis | Election, legislative confidence, constitutional appointment, and performance as grounds of rightful rule. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Succession and Leadership Selection | Election, appointment, coalition negotiation, and succession rules for office-holders. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Resources `(→ Part)` Financial Resource Set | Budget appropriations and revenues available to the government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Resources `(→ Part)` Human Capacity Set | Ministers, advisers, and the civil servants staffing its organizations. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Activities `(→ Part)` Core Activity Set | Governing: directing policy, executing laws, budgeting, regulating, appointing. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Activities `(→ Part)` Intercollective Activity Set | Conduct toward the legislature, the judiciary, other governments, and international bodies. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Persistence `(→ Part)` Identity Continuity | Continuity of the government's identity across reshuffles until the mandate ends. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` State | The political organization persisting across successive governments. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Regime | The rules determining how power is acquired, exercised, and transferred. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Political System | The broader configuration of institutions, actors, and processes making binding decisions. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Territory | The geographical domain over which jurisdiction is claimed; claim and effective control may diverge. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Population | The people subject to the jurisdiction; population, citizenship, and electorate are distinct. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Public Administration | The administrative institutions and activities through which the government operates. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Civil Service | The personnel system staffing governmental organizations. |
+
+  ### What is a critical conceptual evaluation of this `social element instance`?
+
+  > Evaluated with the concept-assessment criteria of [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md), covering its minimum set (identification, clarity, determinacy, consistency, representational and purpose adequacy) plus the criteria where this concept scores notably high or low:
+
+  > Verdict: the concept passes clarity, distinctiveness, leverage, fluidity, and operationalizability, and strains at parsimony, measurement validity, and misuse resistance. The government/state/administration conflation reads here as parsimony plus fidelity failures: a persisting state is not its transient government, and neither is its operating machinery — merging the three rows would type three different jobs as one.
+
+  | **Category** | **Criteria** | **Government** |
+  | --- | --- | --- |
+  | Conceptual Specification | **Conceptual Identification** | Moderate (boundary work against state, regime, administration, and leadership constantly required) |
+  | Conceptual Specification | **Definitional Clarity** | Moderate–High (institutions and authorities constituted to exercise public power) |
+  | Conceptual Specification | **Conceptual Determinacy** | Moderate (caretaker, regional, and delegated-agency edges underspecified) |
+  | Conceptual Specification | **Internal Consistency** | Moderate–High (mandate, composition, and jurisdiction cohere under one kind) |
+  | Conceptual Specification | **Structural Coherence** | Moderate (branch functions and administrative machinery blur without the Association discipline) |
+  | Representational Adequacy | **Extensional Fidelity** | Moderate–High (covers national, regional, and local governments across regime contexts) |
+  | Representational Adequacy | **Intensional Adequacy** | High (mandate-bound exercise of public power captures the relevant property) |
+  | Representational Adequacy | **Discriminative Power** | High (the government/state/regime/administration cuts discriminate sharply) |
+  | Representational Adequacy | **Granularity Adequacy** | Moderate (three jurisdictional kinds; finer variation carried by tags) |
+  | Conceptual Economy | **Ontological Parsimony** | Moderate (overlaps state, regime, and administration without the boundary table) |
+  | Conceptual Economy | **Conceptual Distinctiveness** | High (mandate-bound governing collective vs persisting state vs transfer rules vs machinery) |
+  | Conceptual Economy | **Redundancy Control** | Moderate (public-service and civil-service material belongs in linked entries by reference) |
+  | Conceptual Economy | **Boundary Differentiation** | High (separable from state, regime, system, administration, and leadership by explicit criteria) |
+  | Epistemic Performance | **Epistemic Leverage** | High (mandate, composition, and capacity explain governing performance and country comparison) |
+  | Epistemic Performance | **Inferential Productivity** | Moderate–High (formation and mandate predict stability, direction, and answerability) |
+  | Epistemic Performance | **Explanatory Power** | Moderate–High (collective responsibility, delegation, and jurisdiction mechanisms) |
+  | Integration and Generality | **Contextual Robustness** | High (applies across unitary/federal and parliamentary/presidential contexts) |
+  | Integration and Generality | **Temporal Stability** | Moderate–High (mandate-bounded identity; persists across reshuffles, ends with the mandate) |
+  | Integration and Generality | **Combinatorial Fluidity** | High (couples with policy, law, finance, administration, and territory) |
+  | Operational and Methodological Validity | **Operationalizability** | High (office-holders, units, budgets, and decisions are enumerable) |
+  | Operational and Methodological Validity | **Measurement Validity** | Moderate (formal charts misalign with effective distributions of power) |
+  | Normative and Strategic Adequacy | **Purpose Adequacy** | High (as an analytical kind for characterizing and comparing governments) |
+  | Normative and Strategic Adequacy | **Performative Effects** | Notable (naming the government allocates responsibility and answerability) |
+  | Normative and Strategic Adequacy | **Misuse Resistance** | Moderate (government/state conflation invites opportunistic redefinition) |
+END
 ---
 
 # Government
@@ -10,110 +116,7 @@ tags: [note, social, collective, social-element, actor, government]
 
 ## Formulation
 
-### What is this social instance?
-
-> A government fixes *who governs and how*: the mandate that warrants rule, the office-holders and organizations that compose it, the decision arrangements through which it acts as one, and the jurisdiction — persons, places, matters — over which it claims authority. Canonical instances: a national government (cabinet and ministries), a regional government of a federal unit or autonomous region, a local or municipal government.
-
-### What type of social element does this instance belong to?
-
-**Government belongs to `Social Compound` as its primary kind** — an organized political collective (`Collective (→ Kind) Political Collective`); see [Collective](/view.html?p=notes/social/collective/collective.md). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology, and specialized organizationally under [Organization](/view.html?p=notes/social/actor/organization.md); its operating units are [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) instances.
-
-Its layer is **Ontic** where the government exists extra-mentally (office-holders, ministries, premises, budgets) with **Synontic** aspects (authority, legitimacy, and jurisdiction exist through shared recognition and constitutional warrant).
-
-It is not the `State` (the political organization that persists across successive governments), not the `Regime` (the rules by which power is acquired, exercised, and transferred), not the `Political System` (the broader configuration of institutions, actors, and processes), not `Public Administration` (the machinery through which it operates), and not the governing leadership (the persons — decompose the office, where the mandate lives, not the person).
-
-### Is the type of this `social element instance` unambiguous?
-
-> Yes, as a compound kind: the mandate-bound governing collective is unambiguous, while the state-actor reading (an `Interaction Unit` wielding delegated sovereign power) and the office/role readings (minister, head of government as `Social Role`s) are secondary aspects of the same instance, not rival roots. They are recorded here as prose, not second trees; the tree below is typed once. A second tree is not grown because the state-actor grammar (`Social Actor` / `State Actor`) is not established as a subtype branch in [Actor](/view.html?p=notes/social/actor/private-actor.md), so it would use unlicensed types.
-
-### Which facet does this element belong to, if applicable?
-
-> Political first (authoritative rule-execution is the dominant causal mechanism); administrative where it operates through agencies and the civil service; legal-constitutional where its mandate, competencies, and limits are defined. See [Facet](/view.html?p=notes/social/meta/facet.md).
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one generic Government — its jurisdictional kinds plus its constitutive constituents at middle depth, following the `Collective` groupings (Constitution, Membership, Organization, Territoriality, Agency, Governance, Resources, Activities, Persistence). Detail worked in a linked entry (administration, civil service, policy, public organization) is not duplicated here.
->
-> Stopping rule: a row is terminal when it names a kind, a constituent, a norm, a role, an activity, or a linked entry.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Compound` | Root type: the generic bounded collective. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government | Institutions and authorities constituted to exercise public power within a state under a constitutional order. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` National Government | Government exercising public power at the level of the state as a whole. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Regional Government | Government exercising public power within a constituent region, federal unit, or autonomous territory. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Local Government | Government exercising public power over a bounded locality and its services. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Kind)` Local Government `(→ Kind)` Municipal Government | Local Government kind governing a bounded urban locality and its services; worked in [Municipal Government](/view.html?p=notes/social/collective/governance/actor/type/municipal-government.md). |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution | The constituents and constitutive relations through which a plurality constitutes an identifiable government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set | The persons, agents, and organizations that constitute the government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Agent Set | Office-holders — head of government, ministers, junior ministers — who constitute the government directly. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Collective Set | Ministries, departments, and agencies composing the government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Constitutive Instrument Set | Constitution, organic laws, investiture acts, and coalition agreements specifying constitutive arrangements. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Constitution `(→ Part)` Government Mandate | The warrant to govern: election, legislative confidence, constitutional appointment, or legal succession. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership | The conditions, relations, and practices through which office-holders belong to the government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Criterion Set | Eligibility criteria: citizenship, legislative confidence, coalition agreement, constitutional requirements. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Admission | Appointment, election, investiture, or coalition formation through which office is acquired. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Membership `(→ Part)` Membership Termination | Resignation, dismissal, no-confidence, term end, or succession through which office-holding ends. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization | The arrangements through which the government's constituents, positions, functions, and activities are organized. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Organizational Unit Set | Ministries, departments, offices, and agencies into which the government is differentiated. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Position Set | Head of government, minister, junior minister, and delegated offices through which authority is assigned. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Functional Differentiation | Direction of policy, execution of laws, initiation of legislation, regulation, oversight-answerability, and appointment. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Organization `(→ Part)` Authority and Reporting Relations | Cabinet collective responsibility, ministerial hierarchy, and delegation to agencies. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Territoriality `(→ Part)` Jurisdictional Scope | The persons, places, matters, and activities over which the government's authority is claimed to apply. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Collective Agency | The capacity of the government to act as one through its decision-making and coordination arrangements. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Collective Decision Capacity | Cabinet decision, delegated ministerial decision, and decree within competence. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Agency `(→ Part)` Accountability Arrangement | Answerability to the legislature, the courts, and the electorate for decisions and actions. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Governance Structure | The distribution and organization of governing positions, powers, and responsibilities. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Collective Decision Mechanism Set | Cabinet vote, consensus, and delegated decision procedures. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Legitimacy Basis | Election, legislative confidence, constitutional appointment, and performance as grounds of rightful rule. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Governance `(→ Part)` Succession and Leadership Selection | Election, appointment, coalition negotiation, and succession rules for office-holders. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Resources `(→ Part)` Financial Resource Set | Budget appropriations and revenues available to the government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Resources `(→ Part)` Human Capacity Set | Ministers, advisers, and the civil servants staffing its organizations. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Activities `(→ Part)` Core Activity Set | Governing: directing policy, executing laws, budgeting, regulating, appointing. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Activities `(→ Part)` Intercollective Activity Set | Conduct toward the legislature, the judiciary, other governments, and international bodies. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Part)` Persistence `(→ Part)` Identity Continuity | Continuity of the government's identity across reshuffles until the mandate ends. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` State | The political organization persisting across successive governments. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Regime | The rules determining how power is acquired, exercised, and transferred. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Political System | The broader configuration of institutions, actors, and processes making binding decisions. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Territory | The geographical domain over which jurisdiction is claimed; claim and effective control may diverge. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Population | The people subject to the jurisdiction; population, citizenship, and electorate are distinct. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Public Administration | The administrative institutions and activities through which the government operates. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Political Collective `(→ Kind)` Government `(→ Association)` Civil Service | The personnel system staffing governmental organizations. |
-
-### What is a critical conceptual evaluation of this `social element instance`?
-
-> Evaluated with the concept-assessment criteria of [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md), covering its minimum set (identification, clarity, determinacy, consistency, representational and purpose adequacy) plus the criteria where this concept scores notably high or low:
-
-> Verdict: the concept passes clarity, distinctiveness, leverage, fluidity, and operationalizability, and strains at parsimony, measurement validity, and misuse resistance. The government/state/administration conflation reads here as parsimony plus fidelity failures: a persisting state is not its transient government, and neither is its operating machinery — merging the three rows would type three different jobs as one.
-
-| **Category** | **Criteria** | **Government** |
-| --- | --- | --- |
-| Conceptual Specification | **Conceptual Identification** | Moderate (boundary work against state, regime, administration, and leadership constantly required) |
-| Conceptual Specification | **Definitional Clarity** | Moderate–High (institutions and authorities constituted to exercise public power) |
-| Conceptual Specification | **Conceptual Determinacy** | Moderate (caretaker, regional, and delegated-agency edges underspecified) |
-| Conceptual Specification | **Internal Consistency** | Moderate–High (mandate, composition, and jurisdiction cohere under one kind) |
-| Conceptual Specification | **Structural Coherence** | Moderate (branch functions and administrative machinery blur without the Association discipline) |
-| Representational Adequacy | **Extensional Fidelity** | Moderate–High (covers national, regional, and local governments across regime contexts) |
-| Representational Adequacy | **Intensional Adequacy** | High (mandate-bound exercise of public power captures the relevant property) |
-| Representational Adequacy | **Discriminative Power** | High (the government/state/regime/administration cuts discriminate sharply) |
-| Representational Adequacy | **Granularity Adequacy** | Moderate (three jurisdictional kinds; finer variation carried by tags) |
-| Conceptual Economy | **Ontological Parsimony** | Moderate (overlaps state, regime, and administration without the boundary table) |
-| Conceptual Economy | **Conceptual Distinctiveness** | High (mandate-bound governing collective vs persisting state vs transfer rules vs machinery) |
-| Conceptual Economy | **Redundancy Control** | Moderate (public-service and civil-service material belongs in linked entries by reference) |
-| Conceptual Economy | **Boundary Differentiation** | High (separable from state, regime, system, administration, and leadership by explicit criteria) |
-| Epistemic Performance | **Epistemic Leverage** | High (mandate, composition, and capacity explain governing performance and country comparison) |
-| Epistemic Performance | **Inferential Productivity** | Moderate–High (formation and mandate predict stability, direction, and answerability) |
-| Epistemic Performance | **Explanatory Power** | Moderate–High (collective responsibility, delegation, and jurisdiction mechanisms) |
-| Integration and Generality | **Contextual Robustness** | High (applies across unitary/federal and parliamentary/presidential contexts) |
-| Integration and Generality | **Temporal Stability** | Moderate–High (mandate-bounded identity; persists across reshuffles, ends with the mandate) |
-| Integration and Generality | **Combinatorial Fluidity** | High (couples with policy, law, finance, administration, and territory) |
-| Operational and Methodological Validity | **Operationalizability** | High (office-holders, units, budgets, and decisions are enumerable) |
-| Operational and Methodological Validity | **Measurement Validity** | Moderate (formal charts misalign with effective distributions of power) |
-| Normative and Strategic Adequacy | **Purpose Adequacy** | High (as an analytical kind for characterizing and comparing governments) |
-| Normative and Strategic Adequacy | **Performative Effects** | Notable (naming the government allocates responsibility and answerability) |
-| Normative and Strategic Adequacy | **Misuse Resistance** | Moderate (government/state conflation invites opportunistic redefinition) |
+(TBD)
 
 ## Government Model
 

@@ -1,5 +1,63 @@
 ---
 tags: [note, production, materials-science, polymer, plastics, thermoplastic]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Thermoplastic belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
+
+  It is a constitutive object because it does not act: it is the material a part is made of, and its properties are the constraints the designer works inside. It is read beside [Polymer](/view.html?p=notes/technica/materiotecnia/polymer.md), which owns the general polymer concept; this note owns the meltable class and its boundary against thermosets.
+
+  ### What is this technical instance?
+
+  > Polyethylene, polypropylene, PVC, polystyrene and PET for packaging and consumer goods; polyamide, polycarbonate, POM and ABS for engineering parts; PEEK, PEI, PPS and PTFE where temperature, wear or chemical resistance is the constraint. Each is a chain chemistry with a molecular-weight distribution, a crystallinity, and a processing window — and the window, not the formula, is what the processor buys.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: the material class — its families, the structural features that decide its behaviour, the forms it is supplied in, the properties that select it, the processes that shape it and the recycling route. The parts made from it are separate elements.
+  >
+  > Stopping rule: a row is terminal when it names a polymer family, a structural attribute, a supplied form, a process or a measured property.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the material *softens* on heating; the process *shapes* the melt; the recycler *re-melts* it.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Thermoplastic | A polymer that can be repeatedly melted and reshaped. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` | Grouping: the polymer families. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polyethylene | PE: the largest-volume commodity polymer, from film to pipe. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polypropylene | PP: stiff, fatigue-resistant, the packaging and automotive workhorse. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PVC | Rigid or plasticised, the pipe and cable material. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polystyrene and ABS | Amorphous commodity and rubber-toughened engineering grades. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PET and Polyester | The bottle, fibre and film polymer. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polyamide | Nylon: the engineering thermoplastic of gears, bearings and fibres. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polycarbonate | Transparent, tough, dimensionally stable — the optical and housing grade. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PEEK and PPS | High-temperature, chemically resistant semi-crystalline grades. |
+  | `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PTFE | Fluoropolymer: the lowest friction and the highest chemical inertness. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` | Grouping: the properties that select the material. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Glass Transition Temperature | Tg: where the amorphous fraction softens, the service ceiling for amorphous grades. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Melting Temperature | Tm: where the crystalline fraction melts, the processing floor for semi-crystalline grades. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Crystallinity | The semi-crystalline fraction, fixing stiffness, opacity, barrier and shrinkage. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Melt Flow Index | The flow at a stated temperature and load — the processor's first specification. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Molecular Weight | Chain length, trading toughness against processability. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Service Temperature | The continuous-use ceiling, set by Tg, Tm and oxidation. |
+  | `Constitutive Technical Object` → Thermoplastic → `Attribute` | Grouping: the behavioural attributes of the class. |
+  | `Constitutive Technical Object` → Thermoplastic → `Attribute` → Re-meltability | The defining property: no cross-links, so heat reverses the shaping. |
+  | `Constitutive Technical Object` → Thermoplastic → `Attribute` → Weldability | The ability to join by melting the interface — hot plate, ultrasonic, laser, friction. |
+  | `Constitutive Technical Object` → Thermoplastic → `Attribute` → Recyclability | Mechanical re-processing, and the degradation that limits the number of cycles. |
+  | `Constitutive Technical Object` → Thermoplastic → `Attribute` → Anisotropy | The chain orientation that processing induces, and the shrinkage it causes. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` | Grouping: the processes that shape it. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Extrude | Melt and push through a die — film, sheet, pipe, profile, fibre. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Inject | Fill a closed mould — the discrete-part process. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Blow Mould | Inflate a parison against a mould — bottles and hollow parts. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Thermoform | Heat a sheet and draw it over a mould — packaging and panels. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Additive Manufacture | Deposit or sinter the melt layer by layer. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` | Grouping: the bounds the material imposes. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Processing Window | The temperature and shear range between degradation and incomplete melting. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Shrinkage | Crystalline grades shrink on cooling, so the mould is cut oversize. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Creep and Ageing | Sustained load and environmental attack limit the service life. |
+  | `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Recyclate Quality | Each melt cycle shortens the chains and narrows the usable grades. |
+END
 ---
 
 # Thermoplastic
@@ -10,62 +68,7 @@ tags: [note, production, materials-science, polymer, plastics, thermoplastic]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Thermoplastic belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
-
-It is a constitutive object because it does not act: it is the material a part is made of, and its properties are the constraints the designer works inside. It is read beside [Polymer](/view.html?p=notes/technica/materiotecnia/polymer.md), which owns the general polymer concept; this note owns the meltable class and its boundary against thermosets.
-
-### What is this technical instance?
-
-> Polyethylene, polypropylene, PVC, polystyrene and PET for packaging and consumer goods; polyamide, polycarbonate, POM and ABS for engineering parts; PEEK, PEI, PPS and PTFE where temperature, wear or chemical resistance is the constraint. Each is a chain chemistry with a molecular-weight distribution, a crystallinity, and a processing window — and the window, not the formula, is what the processor buys.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: the material class — its families, the structural features that decide its behaviour, the forms it is supplied in, the properties that select it, the processes that shape it and the recycling route. The parts made from it are separate elements.
->
-> Stopping rule: a row is terminal when it names a polymer family, a structural attribute, a supplied form, a process or a measured property.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the material *softens* on heating; the process *shapes* the melt; the recycler *re-melts* it.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Thermoplastic | A polymer that can be repeatedly melted and reshaped. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` | Grouping: the polymer families. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polyethylene | PE: the largest-volume commodity polymer, from film to pipe. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polypropylene | PP: stiff, fatigue-resistant, the packaging and automotive workhorse. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PVC | Rigid or plasticised, the pipe and cable material. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polystyrene and ABS | Amorphous commodity and rubber-toughened engineering grades. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PET and Polyester | The bottle, fibre and film polymer. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polyamide | Nylon: the engineering thermoplastic of gears, bearings and fibres. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → Polycarbonate | Transparent, tough, dimensionally stable — the optical and housing grade. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PEEK and PPS | High-temperature, chemically resistant semi-crystalline grades. |
-| `Constitutive Technical Object` → Thermoplastic → `Constitutive Technical Object` → PTFE | Fluoropolymer: the lowest friction and the highest chemical inertness. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` | Grouping: the properties that select the material. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Glass Transition Temperature | Tg: where the amorphous fraction softens, the service ceiling for amorphous grades. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Melting Temperature | Tm: where the crystalline fraction melts, the processing floor for semi-crystalline grades. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Crystallinity | The semi-crystalline fraction, fixing stiffness, opacity, barrier and shrinkage. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Melt Flow Index | The flow at a stated temperature and load — the processor's first specification. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Molecular Weight | Chain length, trading toughness against processability. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Parameter` → Service Temperature | The continuous-use ceiling, set by Tg, Tm and oxidation. |
-| `Constitutive Technical Object` → Thermoplastic → `Attribute` | Grouping: the behavioural attributes of the class. |
-| `Constitutive Technical Object` → Thermoplastic → `Attribute` → Re-meltability | The defining property: no cross-links, so heat reverses the shaping. |
-| `Constitutive Technical Object` → Thermoplastic → `Attribute` → Weldability | The ability to join by melting the interface — hot plate, ultrasonic, laser, friction. |
-| `Constitutive Technical Object` → Thermoplastic → `Attribute` → Recyclability | Mechanical re-processing, and the degradation that limits the number of cycles. |
-| `Constitutive Technical Object` → Thermoplastic → `Attribute` → Anisotropy | The chain orientation that processing induces, and the shrinkage it causes. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` | Grouping: the processes that shape it. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Extrude | Melt and push through a die — film, sheet, pipe, profile, fibre. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Inject | Fill a closed mould — the discrete-part process. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Blow Mould | Inflate a parison against a mould — bottles and hollow parts. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Thermoform | Heat a sheet and draw it over a mould — packaging and panels. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Task` → Additive Manufacture | Deposit or sinter the melt layer by layer. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` | Grouping: the bounds the material imposes. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Processing Window | The temperature and shear range between degradation and incomplete melting. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Shrinkage | Crystalline grades shrink on cooling, so the mould is cut oversize. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Creep and Ageing | Sustained load and environmental attack limit the service life. |
-| `Constitutive Technical Object` → Thermoplastic → `Technical Constraint` → Recyclate Quality | Each melt cycle shortens the chains and narrows the usable grades. |
+(TBD)
 
 ## Amorphous and Semi-Crystalline
 

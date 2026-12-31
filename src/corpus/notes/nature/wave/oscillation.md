@@ -1,5 +1,62 @@
 ---
 tags: [note, nature, phenomenon, oscillation, wave]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  **An oscillation, read as a natural instance, belongs to `Ontic Element (→ Kind) Phenomenon` — a regularity predicated over the trajectory of a system that repeatedly returns toward an equilibrium state.**
+
+  Readable secondarily as a `Property`: the oscillatory character of a system, considered as a feature the system bears. Readable again as a `Process` when one particular oscillation is bound to one system and one interval — "this swing" — whereas this note is the general pattern. Those readings are prose here, not second roots.
+
+  The choice matters, and the other readings fail for reasons worth stating. An oscillation is not a `Substance`: nothing in the world is made of it. It is not one `Process`: a process is a bounded causal sequence in one system, while the same pattern holds for every system that repeats. It is not a `State`: a state is a configuration at a moment, and an oscillation is what a *sequence* of configurations does. What it is, is the **pattern those sequences share** — a stable point, a restoring tendency, a repeated crossing, a period — and that is a phenomenon in the guide's sense.
+
+  ### What is this natural instance?
+
+  > Every oscillation is read through the same slots: the **oscillating system**, its **equilibrium state**, the **restoring tendency** that drives displacement back, the **inertia** (or the accumulating quantity) that carries it past equilibrium, the **energy** the two forms trade, the **amplitude** it reaches, and the **period or frequency** at which it returns.
+
+  > Three terms are worth separating, because they are used loosely and they name different things. **Oscillation** is the temporal pattern — repetition about an equilibrium. **Vibration** is the mechanical case, where the repeating quantity is the displacement of matter. **Wave** is the propagating case, where the pattern moves through space and the medium does not travel with it. **Periodicity** is weaker than all three: a rotating body is periodic without oscillating, because it never reverses direction.
+
+  > Damping and driving are not decorations — they decide which regime the phenomenon is in. The **undamped** case conserves its energy and repeats indefinitely. The **damped** case loses amplitude each cycle and either settles toward equilibrium while still crossing it, or crosses into a non-oscillatory decay. The **driven** case can be made to repeat at the driver's frequency, and at **resonance** a small drive builds a large amplitude. The **self-sustained** case — a clock escapement, a heartbeat, a limit cycle — repeats from its own internal source of energy, with an amplitude set by the system rather than by the initial condition, which is why it is robust to perturbation in a way a free oscillation is not.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the pattern itself — the states it is predicated over, the cycle it generates, the quantities that characterise it, and the conditions that bound it. The particular systems that oscillate, their histories, and the instruments that observe them are associated, not parts. The wave reading is a different instance — the propagation of a disturbance through space — and is linked from Related, never nested here.
+
+  > Stopping rule: a row is terminal when it names a modelling slot, a characteristic quantity, or a governing condition whose own decomposition lives elsewhere.
+
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: a single cycle of one oscillator is **micro**; the pattern shared by a population of coupled oscillators is **meso** — synchronization is a property of the ensemble, not of any one member. Limitation checklist for the segment: **Nonlinearity** (past small amplitudes the restoring tendency stops being proportional to the displacement), **Chaos** (a driven nonlinear oscillator can be sensitive to its initial condition), **Partial Observability** (the cycle is read from samples at a finite rate, so the phase is inferred rather than seen), **Measurement Disturbance** (measuring a small oscillator loads it), **Many-Body coupling** (coupled oscillators cannot be read one at a time).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation | Bound root instance: the regularity that a system's state repeatedly returns toward and away from an equilibrium. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` | Grouping: the states the regularity is predicated over. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Equilibrium State | The configuration the pattern is organised around — the state the restoring tendency points to. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Extreme Displacement State | A turning point: maximum displacement, where the velocity vanishes and the direction reverses. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Crossing State | Passage through equilibrium, where the restoring tendency vanishes and the speed is greatest. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` | Grouping: the ordered sequence of states the pattern generates. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle | One complete sequence from a state back to the same state at the same phase. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle `(→ Part)` `State` | Grouping: the states constituting one cycle. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle `(→ Part)` `State` `(→ Instance)` Successive State Set | The ordered states of one period, each one step further in phase than the last. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` | Grouping: the quantities that characterise an oscillation. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Amplitude | The greatest displacement from equilibrium reached in a cycle. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Period | The duration of one complete cycle. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Frequency | Cycles per unit time — the reciprocal of the period, in hertz. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Phase | The position within the cycle, as an angle or a fraction of a period — what makes two oscillations comparable point by point. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Damping Ratio | How strongly the amplitude is dissipated per cycle; it decides whether the decay crosses equilibrium or not. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Quality Factor | Stored energy over energy lost per cycle — how many cycles the oscillator rings before it is spent. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Resonance Frequency | The drive frequency at which a driven oscillator responds with the largest amplitude. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Oscillation Energy | The energy traded between the two forms — conserved when undamped, dissipated when damped. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` | Grouping: the aspects whose value varies across the cycle. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` `(→ Instance)` Displacement | The departure from the equilibrium configuration — the quantity that is reversed twice per cycle. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` `(→ Instance)` Momentum | The quantity that carries the system past equilibrium — the reason the return overshoots. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` | Grouping: the external conditions that act on the oscillator. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` `(→ Instance)` Dissipative Environment | The surroundings that remove energy each cycle, through friction, viscosity, resistance or radiation. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` `(→ Instance)` Driving Environment | The external source that supplies energy at a stated frequency, and so can set the rhythm. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` | Grouping: what decides which regime the oscillation is in. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Restoring Law | The relation between displacement and the tendency to return; its linearity is what makes the oscillation harmonic. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Energy Dissipation | What removes energy per cycle, and so bounds how long the oscillation lasts. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Resonance Condition | The match between drive frequency and natural frequency at which the response is greatest. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Synchronization Condition | The coupling strength and frequency detuning at which coupled oscillators adopt one shared rhythm. |
+END
 ---
 
 # Oscillation
@@ -12,61 +69,7 @@ tags: [note, nature, phenomenon, oscillation, wave]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-**An oscillation, read as a natural instance, belongs to `Ontic Element (→ Kind) Phenomenon` — a regularity predicated over the trajectory of a system that repeatedly returns toward an equilibrium state.**
-
-Readable secondarily as a `Property`: the oscillatory character of a system, considered as a feature the system bears. Readable again as a `Process` when one particular oscillation is bound to one system and one interval — "this swing" — whereas this note is the general pattern. Those readings are prose here, not second roots.
-
-The choice matters, and the other readings fail for reasons worth stating. An oscillation is not a `Substance`: nothing in the world is made of it. It is not one `Process`: a process is a bounded causal sequence in one system, while the same pattern holds for every system that repeats. It is not a `State`: a state is a configuration at a moment, and an oscillation is what a *sequence* of configurations does. What it is, is the **pattern those sequences share** — a stable point, a restoring tendency, a repeated crossing, a period — and that is a phenomenon in the guide's sense.
-
-### What is this natural instance?
-
-> Every oscillation is read through the same slots: the **oscillating system**, its **equilibrium state**, the **restoring tendency** that drives displacement back, the **inertia** (or the accumulating quantity) that carries it past equilibrium, the **energy** the two forms trade, the **amplitude** it reaches, and the **period or frequency** at which it returns.
-
-> Three terms are worth separating, because they are used loosely and they name different things. **Oscillation** is the temporal pattern — repetition about an equilibrium. **Vibration** is the mechanical case, where the repeating quantity is the displacement of matter. **Wave** is the propagating case, where the pattern moves through space and the medium does not travel with it. **Periodicity** is weaker than all three: a rotating body is periodic without oscillating, because it never reverses direction.
-
-> Damping and driving are not decorations — they decide which regime the phenomenon is in. The **undamped** case conserves its energy and repeats indefinitely. The **damped** case loses amplitude each cycle and either settles toward equilibrium while still crossing it, or crosses into a non-oscillatory decay. The **driven** case can be made to repeat at the driver's frequency, and at **resonance** a small drive builds a large amplitude. The **self-sustained** case — a clock escapement, a heartbeat, a limit cycle — repeats from its own internal source of energy, with an amplitude set by the system rather than by the initial condition, which is why it is robust to perturbation in a way a free oscillation is not.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the pattern itself — the states it is predicated over, the cycle it generates, the quantities that characterise it, and the conditions that bound it. The particular systems that oscillate, their histories, and the instruments that observe them are associated, not parts. The wave reading is a different instance — the propagation of a disturbance through space — and is linked from Related, never nested here.
-
-> Stopping rule: a row is terminal when it names a modelling slot, a characteristic quantity, or a governing condition whose own decomposition lives elsewhere.
-
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: a single cycle of one oscillator is **micro**; the pattern shared by a population of coupled oscillators is **meso** — synchronization is a property of the ensemble, not of any one member. Limitation checklist for the segment: **Nonlinearity** (past small amplitudes the restoring tendency stops being proportional to the displacement), **Chaos** (a driven nonlinear oscillator can be sensitive to its initial condition), **Partial Observability** (the cycle is read from samples at a finite rate, so the phase is inferred rather than seen), **Measurement Disturbance** (measuring a small oscillator loads it), **Many-Body coupling** (coupled oscillators cannot be read one at a time).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation | Bound root instance: the regularity that a system's state repeatedly returns toward and away from an equilibrium. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` | Grouping: the states the regularity is predicated over. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Equilibrium State | The configuration the pattern is organised around — the state the restoring tendency points to. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Extreme Displacement State | A turning point: maximum displacement, where the velocity vanishes and the direction reverses. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `State` `(→ Instance)` Crossing State | Passage through equilibrium, where the restoring tendency vanishes and the speed is greatest. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` | Grouping: the ordered sequence of states the pattern generates. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle | One complete sequence from a state back to the same state at the same phase. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle `(→ Part)` `State` | Grouping: the states constituting one cycle. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Predication)` `Trajectory` `(→ Instance)` Oscillation Cycle `(→ Part)` `State` `(→ Instance)` Successive State Set | The ordered states of one period, each one step further in phase than the last. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` | Grouping: the quantities that characterise an oscillation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Amplitude | The greatest displacement from equilibrium reached in a cycle. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Period | The duration of one complete cycle. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Frequency | Cycles per unit time — the reciprocal of the period, in hertz. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Phase | The position within the cycle, as an angle or a fraction of a period — what makes two oscillations comparable point by point. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Damping Ratio | How strongly the amplitude is dissipated per cycle; it decides whether the decay crosses equilibrium or not. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Quality Factor | Stored energy over energy lost per cycle — how many cycles the oscillator rings before it is spent. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Resonance Frequency | The drive frequency at which a driven oscillator responds with the largest amplitude. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Property` `(→ Instance)` Oscillation Energy | The energy traded between the two forms — conserved when undamped, dissipated when damped. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` | Grouping: the aspects whose value varies across the cycle. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` `(→ Instance)` Displacement | The departure from the equilibrium configuration — the quantity that is reversed twice per cycle. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Attribute)` `Variable Aspect` `(→ Instance)` Momentum | The quantity that carries the system past equilibrium — the reason the return overshoots. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` | Grouping: the external conditions that act on the oscillator. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` `(→ Instance)` Dissipative Environment | The surroundings that remove energy each cycle, through friction, viscosity, resistance or radiation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Situation)` `Environment` `(→ Instance)` Driving Environment | The external source that supplies energy at a stated frequency, and so can set the rhythm. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` | Grouping: what decides which regime the oscillation is in. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Restoring Law | The relation between displacement and the tendency to return; its linearity is what makes the oscillation harmonic. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Energy Dissipation | What removes energy per cycle, and so bounds how long the oscillation lasts. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Resonance Condition | The match between drive frequency and natural frequency at which the response is greatest. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Oscillation `(→ Bound)` `Constraint` `(→ Instance)` Synchronization Condition | The coupling strength and frequency detuning at which coupled oscillators adopt one shared rhythm. |
+(TBD)
 
 ## Which are the kinds of oscillation?
 

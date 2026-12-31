@@ -5,6 +5,335 @@ qa:
   - At which level of organization does meaning exist — the episode, the organism, or the community?
   - How a mental entity related, it’s interpreted, refers to things (internal, external) to the mind, etc?
   - What is the meaning of a 'referent chair' for a martian?
+decomposition: BEGIN
+  > What is meaning? What is the structure of the **phenomenon of meaning**? What is the ontological status of meaning?
+
+  > Meaning is **the content, sense, or significance that a symbol, expression, action, or mental representation conveys**. It is the aspect that allows humans (or cognitive systems) to interpret, communicate, reason about, and act upon information.
+
+  >  Meaning is closely related to concepts such as reference, sense, intention, and understanding.
+
+  | Aspect | Description |
+  | --- | --- |
+  | **Relational** | Meaning arises from relationships between **signs, objects, and interpretants** (Peirce), or between **words and references** (Frege). Meaning is not isolated but depends on context and connections. |
+  | **As a “thing” (entity)** | Words, symbols, or signs can be treated as **discrete carriers of meaning** — tangible or conceptual units that hold semantic content. |
+  | **As a process** | Meaning is **dynamic**, emerging in interpretation, communication, and mental representation. It evolves as contexts, signs, and cognitive effects interact. |
+  | **As a structured system** | Meaning involves **networks of concepts, properties, relations, and categories** that combine according to linguistic, cognitive, and social rules. |
+  | **Contextual and pragmatic** | Meaning is **shaped by situational context, speaker intention, and cultural conventions**, making it flexible and interpretive. |
+  | **Mental (Cognitive)** | Meaning exists in the **mind as mental representations, schemas, or interpretants**, linking signs to objects and experiences. |
+
+  ### What is this ontic instance?
+
+  > It's hard to define this instance. Perhaps the best approach is a functional account of meaning: meaning is something a bearer is related to, or something it entails.
+
+  ### What ontic element type does this ontic instance belong to?
+
+  > Its nearest upper type is a `phenomenon`.
+
+  ### Which limitation factors bound this description?
+
+  1. **The ontic substrate of meaning** — It is difficult to identify the natural entities, properties, or processes that constitute meaning, rather than merely correlate with it.
+  2. **The level of organization** — It is unclear whether meaning exists at the level of individual signs, cognitive episodes, organisms, or social communities, or whether it emerges from relations across these levels.
+  3. **The bearer of meaning** — It is unclear what kinds of entities can bear meaning: physical signs, linguistic expressions, mental representations, actions, or entire cognitive systems.
+  4. **The relational structure** — A functional account characterizes meaning through the relations a bearer participates in and the effects it produces. However, it does not fully specify which relations are constitutive of meaning and which are merely causal or correlational.
+  5. **The distinction between meaning and reference** — Meaning is closely related to what an expression refers to, but these are not necessarily identical. Different expressions can refer to the same object while differing in sense, and an expression can be meaningful without having an actual referent.
+  6. **The distinction between meaning and interpretation** — It is unclear whether meaning is an intrinsic property of a representation, a relation between a representation and something else, or a phenomenon that arises through interpretation.
+  7. **Context dependence** — Meaning depends, to varying degrees, on context, intention, background knowledge, and social conventions. Consequently, it may not be possible to characterize meaning independently of the conditions under which it is interpreted.
+  8. **The distinction between semantics and pragmatics** — It is difficult to separate what an expression means from what a speaker intends, what an interpreter infers, and what an expression accomplishes in a particular situation.
+  9. **The epistemic limitation** — Our descriptions of meaning are themselves conceptual and theoretical representations. We must distinguish the phenomenon being described from the epistemic frameworks through which we identify and characterize it.
+  10. **The problem of artificial meaning** — It remains an open question whether an artificial system's use of symbols constitutes meaning in the same natural sense as human or animal cognition, or whether it exhibits only some of the functional and relational properties associated with meaning.
+
+  ###  Which are the definitions of the term meaning?
+
+  | **Source** | **Definition** |
+  |---|---|
+  | General English | The sense, content, or idea conveyed by a word, expression, sign, symbol, action, or phenomenon. |
+  | Lexicography | The sense or concept associated with a word or expression, as recorded in a dictionary. |
+  | Linguistics | The content conventionally associated with a linguistic expression. |
+  | Lexical semantics | The semantic content associated with a lexical item, such as a word or morpheme. |
+  | Compositional semantics | The semantic content of a complex expression determined by the meanings of its constituent parts and the rules by which they combine. |
+  | Sentence semantics | The semantic content expressed by a sentence, independently of particular circumstances of its utterance. |
+  | Formal semantics | The semantic interpretation of linguistic expressions, characterized using formal structures, mathematical models, or interpretation functions. |
+  | Truth-conditional semantics | The content of an expression characterized by the conditions under which it is true or false. |
+  | Referential semantics | The relation between a linguistic expression and the entity, object, or state of affairs to which it refers. |
+  | Fregean semantics | Meaning distinguished into *sense* (Sinn), the mode of presentation of a referent, and *reference* (Bedeutung), the entity or truth value associated with an expression. |
+  | Millian semantics | The meaning or semantic contribution of a proper name is its referent, rather than a distinct descriptive sense. |
+  | Intensional semantics | The content of an expression characterized in terms of its extension across possible worlds or circumstances of evaluation. |
+  | Possible-worlds semantics | Semantic content analyzed through the possible worlds in which an expression is true or the entities it designates in those worlds. |
+  | Structuralist linguistics | The value of a linguistic expression determined by its differences and relationships with other expressions within a linguistic system. |
+  | Saussurean semiology | The linguistic sign understood through the association of a signifier (sound-image) with a signified (concept). |
+  | Semiotics | Meaning understood through the relations among signs, what they signify, and their interpretation. |
+  | Charles Sanders Peirce's semiotics | Signification understood through a triadic relation among a sign, its object, and its interpretant. |
+  | Charles Morris's semiotics | Signification examined through relations among signs, their designata, and interpreters, with distinctions among syntactics, semantics, and pragmatics. |
+  | Pragmatics | The content communicated by an utterance as determined by linguistic conventions and the context in which it is used. |
+  | Paul Grice's theory of speaker meaning | The content a speaker intends an audience to recognize through the speaker's communicative intention. |
+  | Gricean implicature | Additional content communicated through an utterance that is inferred from context, conversational principles, and the speaker's presumed intentions rather than encoded literally. |
+  | Speech-act theory | The communicative force or action performed in uttering an expression, such as asserting, promising, requesting, or declaring. |
+  | Use theory of meaning | The meaning of an expression understood in terms of how it is used within linguistic practices. |
+  | Later Wittgenstein | Meaning understood through the use of an expression within language-games and forms of life. |
+  | Inferentialism | The meaning of an expression determined by its role in inferential relations, including the commitments and consequences associated with using it. |
+  | Conceptual-role semantics | Meaning determined by the role a representation plays within a system of concepts, beliefs, and cognitive processes. |
+  | Cognitive semantics | Meaning understood through conceptualization, mental structures, embodied experience, and cognitive processes. |
+  | Mentalist theories | Meaning associated with mental representations, concepts, or other cognitive states underlying linguistic expressions. |
+  | Representational theories | Meaning understood in terms of what a representation represents, depicts, or stands for. |
+  | Information-based theories | Meaning analyzed in terms of the information conveyed by a signal or representation relative to a receiver, system, or context. |
+  | Shannon information theory | Information quantified as uncertainty reduction or the information content of possible signals; this is a technical notion of information, not a general theory of semantic meaning. |
+  | Causal theories of reference | The reference of an expression explained through causal-historical chains connecting its use to the entity it designates. |
+  | Referential theories of mental content | The content of a mental state understood partly in terms of the objects, properties, or states of affairs to which it relates. |
+  | Verificationism | The meaning of a statement connected to the conditions or methods through which its truth could be verified or empirically confirmed. |
+  | Logical positivism | The cognitive significance of a statement associated with its logical or empirical conditions of verification, subject to differences among individual formulations of the view. |
+  | Inferential theories of logical meaning | The meaning of logical expressions characterized through the rules governing valid inferences involving them. |
+  | Model-theoretic semantics | The interpretation of expressions specified relative to a mathematical structure or model. |
+  | Dynamic semantics | Meaning characterized in terms of the potential of an expression to update a context or information state. |
+  | Discourse representation theory | Discourse meaning represented through structures that track entities, conditions, and relations introduced or established across discourse. |
+  | Contextualism | The content expressed by an utterance depends, in relevant cases, on contextual features that help determine what is said. |
+  | Semantic minimalism | The proposition expressed by a sentence is determined by its linguistic meaning and relatively limited contextual contributions. |
+  | Relativism about meaning or truth | The truth or interpretation of certain expressions or propositions is evaluated relative to a context, perspective, or parameter of assessment. |
+  | Hermeneutics | Meaning understood as the content or significance disclosed through the interpretation of texts, actions, and other expressions within historical and cultural contexts. |
+  | Literary criticism | Meaning understood as the significance or interpretation of a literary work, potentially involving authorial intention, textual structure, historical context, and reader response. |
+  | Authorial intentionalism | The meaning of a text understood primarily through the author's communicative intentions. |
+  | Reader-response theory | Meaning understood in terms of the interpretive activity through which readers engage with and make sense of a text. |
+  | Social constructivism | Meaning understood as shaped or established through social practices, shared conventions, and collective processes of interpretation. |
+  | Cultural anthropology | Meaning understood through the symbols, practices, values, and interpretive systems through which members of a culture make sense of their world. |
+  | Psychological theories | Meaning understood as the significance, associations, or representations that a stimulus, word, event, or experience has for an individual. |
+  | Developmental psychology | Meaning understood in terms of how individuals acquire, construct, and develop representations and interpretations of objects, words, events, and experiences. |
+  | Neuroscience of semantics | Meaning investigated through the neural processes associated with semantic representation, retrieval, integration, and comprehension. |
+  | Embodied cognition | Meaning understood partly through the perceptual, motor, bodily, and experiential systems involved in cognition. |
+  | Connectionist theories | Meaning represented through patterns of activation and relationships within distributed networks of processing units. |
+  | Pragmatism | Meaning or intellectual content understood through practical consequences, conceivable effects, or the role an idea plays in inquiry and action, depending on the particular theory. |
+  | Charles Sanders Peirce's pragmatic maxim | The meaning of a conception is clarified by identifying the conceivable practical effects that its object could have. |
+  | William James's pragmatism | The meaning or significance of an idea is examined through its practical bearings and consequences within experience. |
+  | Existential philosophy | Meaning understood as purpose, significance, or value in human existence, often in relation to freedom, responsibility, and the construction or discovery of purpose. |
+  | Philosophy of life | Meaning understood as the purpose, significance, or intelligible direction of an individual's life or existence. |
+  | Ethics | The significance or moral meaning of an action, intention, practice, or state of affairs, including its moral implications and value. |
+  | Axiology | Meaning related to the value or importance attributed to an object, action, experience, or state of affairs. |
+  | Teleology | Meaning understood in terms of the purpose, end, or goal toward which an entity, process, or action is directed. |
+  | Functional explanation | The significance of an element understood through the function it performs within a larger system. |
+  | Biological teleosemantics | The semantic content of a representation explained partly through its biological function, evolutionary history, or role in an organism's regulatory systems. |
+  | Biosemiotics | Meaning and sign processes studied in living systems, including communication, recognition, and the interpretation of biological signals. |
+  | Organizational theory | Meaning understood as the significance assigned to events, actions, roles, and practices within an organization through interpretation and shared understandings. |
+  | Sensemaking theory | Meaning understood as the interpretation and construction of a plausible account of events that enables people to orient themselves and act. |
+  | Information systems research | Meaning understood as the interpretation or significance of information for users within particular tasks, organizational contexts, and decision processes. |
+  | Communication theory | Meaning understood as the content, interpretation, or intended significance transmitted or negotiated through communication. |
+  | Media studies | Meaning understood as the significance produced through the interaction of media texts, representational conventions, audiences, and social contexts. |
+  | Information science | Meaning understood as the semantic content or interpreted significance of information in relation to a conceptual system, user, or task. |
+  | Semiotic approaches to computation | Meaning understood through the interpretation of symbols or representations relative to a system's rules, operations, or interpreting agents. |
+  | Artificial intelligence | Meaning understood, depending on the approach, as semantic content represented computationally, the interpretation of symbols, or the role representations play in inference and action. |
+  | Database semantics | The interpretation of data in terms of the entities, properties, relationships, and constraints that the data represents within a specified domain. |
+  | Ontology and knowledge representation | Meaning understood through the entities, properties, relations, and conceptual commitments associated with a term or representation in a specified domain. |
+  | Mathematical semantics | The interpretation assigned to mathematical expressions, symbols, and formal languages under specified rules and structures. |
+  | Legal interpretation | The meaning of a legal text or provision as determined through interpretive methods, linguistic conventions, legal context, institutional practices, and applicable doctrines. |
+  | Religious studies | Meaning understood as the significance, purpose, or sacred interpretation attributed to texts, symbols, rituals, experiences, and existence within religious traditions. |
+  | Music theory | Meaning understood as the expressive, structural, affective, or culturally interpreted significance of musical sounds and compositions. |
+  | Art theory | Meaning understood as the significance or interpretation of an artwork in relation to its formal properties, production, context, and reception. |
+  | General philosophical usage | The content, significance, or import of an expression, action, object, event, or experience. |
+  | General usage: significance | The importance, consequence, or relevance of something. |
+  | General usage: purpose | The end, aim, or objective that an action, activity, object, or process is intended to achieve. |
+  | General usage: intention | The idea, message, or purpose that someone intends to convey or accomplish. |
+  | General usage: implication | A consequence, inference, or additional proposition suggested or entailed by something. |
+  | General usage: explanation | The underlying idea, rationale, or interpretation that makes an expression, action, or event intelligible. |
+  | General usage: symbolization | The person, object, idea, or concept represented by a sign, symbol, image, or other representational form. |
+  | General usage: interpretation | The understanding or account assigned to an expression, action, event, or object. |
+
+  ### Is the type of this natural element instance ambiguous?
+
+  > Capturing meaning is elusive, but treating meaning as a phenomenon is not a bad starting point.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > The bound bearer sits at the meso level; the standing is held over one utterance.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning | The element under study: the content-bearing standing a cognitive system comes to hold when a token is taken up — in the worked binding, the listener's system in the cave utterance. Held by the system, not a constituent of it. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` | The state sequence the standing is predicated over. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain | *House* → cave → *beautiful*: the states through which the standing is held while the utterance unfolds. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` | The states constituting the chain. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` House Uptake State | First state: the token is held as a dwelling word awaiting its referent. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Cave Identification State | Second state: the dwelling is bound to the remembered cave, which is absent from the scene. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Beauty Predication State | Third state: *beautiful* is predicated of the bound cave. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Cave Expectation State | Closing state: an expectation of a dwelling with the cave as its object. Not directly observable; inferred from what the listener says and does next. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` | What is measurable about the standing. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Content Determinacy | How sharply the state fixes one referent rather than a class of them — the natural counterpart of "the meaning is specific". |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Sign Discriminability | d′: how reliably the bearer separates the token class from neighbouring classes — the floor under "grasping the meaning". |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Content Stability | Recurrence of the same standing across episodes: the property that licenses talk of *the* meaning of a word, without positing a stored value. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Kind)` `Interaction-Derived Quantity` | Quantities realized jointly by two or more variables. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Sign–Interpretant Mutual Information | Covariance between the bearer's state and the referent class: the measurable core of "the state is about the cave", estimable from behaviour. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` | Dimensions under which the standing can be considered — where Frege's distinction lands on the ontic side. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` `(→ Instance)` Reference | The standing considered under which particular it tracks: the cave, and not another dwelling. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` `(→ Instance)` Sense | The standing considered under its mode of presentation: the cave as a remembered dwelling, not as a rock volume. An aspect, not an entity beside it. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` | The external particulars the standing relates, **not** constituents of it. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` `(→ Instance)` Sign Token | The acoustic token *house*: the vehicle that carries the standing, produced by the speaker and consumed by the listener. Carried by, not made of. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` `(→ Instance)` Referent Particular | The cave the speaker lived in: what the standing tracks, absent from the scene and carried by the bearer's memory. About, not made of. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Substrate)` `Substrate` | The material the standing is borne on. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Substrate)` `Substrate` `(→ Instance)` Neural Tissue | The bearer of the content-bearing states: the system's interpretive work depends on it. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Situation)` `Environment` | External conditions affecting the standing. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Situation)` `Environment` `(→ Instance)` Utterance Scene | The speaker's presence, the daylight, the bodily orientation: without them the token is never delivered. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` | Bounds that keep the standing from being noise. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` `(→ Instance)` Sign–Referent Coupling | The token class covaries with the referent class because the speaker stood in causal contact with it, or because the class was selected for that covariance. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` `(→ Instance)` Discrimination Threshold | Below the threshold there is no standing at all: the bound sits on the bearer, not on the sign. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` | Description-bounding properties of the segment. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Partial Observability | The content-bearing states are not directly observable; they are inferred from behaviour and report, and report is itself a sign. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Non-Repeatability | No two comprehension episodes are identical: the stability of a standing is statistical, never a repetition. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Emergence | The standing is in no single state; it appears only when the states are coupled along the chain. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Irreducibility | The token's standing meaning does not reduce to this chain, and the chain is not explained by the standing meaning alone. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Uncertainty | Referent identification is probabilistic whenever the referent is absent, ambiguous, or fictional. |
+  | `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Measurement Disturbance | Eliciting an interpretation — asking what a word means — changes the state it reports. |
+
+  ### What is table of epistemic elements instances useful in the study of this ontic instance?
+
+  > The table types the epistemic elements this note uses to study the ontic instance above. They are cross-linked to its rows, never merged into its tree: the Layer Gate keeps the epistemic grammar out of the ontic decomposition.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry | The organized inquiry into meaning: its questions, targets, instruments, constructions, and evaluations. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` | The directing structure of the inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Question` | The questions that direct inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Question` `(→ Instance)` Meaning Question | "What does this token carry here, and for whom?" — directs inquiry to the standing, not to a dictionary entry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Gap` | The gaps that motivate inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Gap` `(→ Instance)` Stored-Value Gap | The deficiency the note addresses: no inner dictionary to inspect, so the standing must be inferred from episodes. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` | The reality the inquiry addresses. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` | The segment cut for inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` `(→ Instance)` Meaning Segment | The content-bearing standing itself, cut as the segment under inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` `(→ Instance)` Comprehension Episode Segment | The bounded episode in which a token is taken up and bound; the unit that makes the standing observable. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` | The features that make the segment registrable. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Listener Interpretation Report | What the listener says the token meant, with its context; the primary observable of the standing. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Context-Dependence | The standing varies with situation, speaker, and listener. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Interpretive Nature | The standing arises in interpretation, not in the token alone. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Abstractness | The standing can denote a category rather than a particular. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Polysemy | One token class carries several related standings. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Referential Flexibility | The same sign tracks different particulars across uses. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Cultural/Conventional Grounding | The standing is shaped by shared conventions and norms. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Dynamic/Evolving Meaning | The standing shifts across episodes and generations. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Compositionality | Complex standings arise from simpler ones and combination rules. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Idiomatic/Figurative Usage | The standing is not deducible from the parts alone. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Prototype-Based Understanding | Uptake is graded around typical instances. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Target Element` | The constituent objects of the target. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Target Element` `(→ Instance)` Sign–Referent Pair | The token and the particular as the target's constituent objects, not as parts of meaning. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` | The means by which the target becomes registrable. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` | The boundary mechanisms coupling target to record. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` `(→ Instance)` Comprehension Probe | An elicitation task coupling the content-bearing state to a record. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` `(→ Instance)` Neural Recording Interface | ERP or imaging coupling to the substrate, used when report is unavailable or suspect. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` | The registered traces of the target. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` `(→ Instance)` Elicited Interpretation Record | The recorded response, with the scene and the token that elicited it. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` `(→ Instance)` Response-Latency Trace | Time to bind token to referent; a behavioural proxy for Sign Discriminability. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` | The sign systems and structures through which content is encoded. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` | The sign system under study. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Instance)` Natural Language | The sign system whose content is at issue; the system the note's signs belong to. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Instance)` Formal Logic | A precise language for propositions, relations, and truth conditions. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` | The rules and structures constituting the system. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` `(→ Instance)` Sense–Reference Distinction | Separates mode of presentation from tracked particular; the substrate the Sense and Reference aspects are read through. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` `(→ Instance)` Composition Rule | The rule licensing complex content from parts; the substrate of the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Representation Element` | The combinable constituents of the system. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Representation Element` `(→ Instance)` Semantic Feature | A feature encoding an aspect under which the referent is presented; the unit of a frame or feature representation. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` | The artifacts the inquiry builds about meaning. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` | The concepts the inquiry constructs. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Meaning | The construction under test: content as a content-bearing standing of system states. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Reference | The tracking relation between the standing and the particular it is about. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Sense | The mode of presentation under which the referent is given. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Sign (Representamen) | The form of the expression that carries the standing. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Peircean Object | The entity or concept the sign refers to, concrete or abstract. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Interpretant | The understanding or mental effect generated in the receiver. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` | The theories the inquiry constructs. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Reference Theory | Content as the object referred to; serves the Reference aspect. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Sense/Fregean Theory | Content split into mode of presentation and tracked particular; serves Sense and Reference. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Use/Wittgenstein's Theory | Content as use in a practice; explains Content Stability without stored values. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Truth-Conditional Semantics | Content as truth conditions; useful as an ideal reconstruction, not as a description of the natural standing. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Structuralist/Saussurean Theory | Content from differences within the sign system; serves Sign Discriminability and Content Stability. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Cognitive/Conceptual Semantics | Content grounded in conceptual structures; serves Sense and the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Prototype Theory | Content organized around typical instances; serves Content Determinacy. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Frame Semantics | Content as a structured situation frame; supplies the aspects the Sense row carries. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Compositional/Formal Semantics | Complex content from parts and rules; serves the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Distributional Semantics | Content from co-occurrence; operationalizes Content Stability as a measurable structure. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Pragmatic/Speech-Act Theory | Content as the action performed in utterance; serves the Utterance Scene and the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Prototype/Conceptual Metaphor Theory | Abstract content understood through concrete experiential mappings; serves the Sense aspect. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Peircean Semiotics | Signification as a triadic relation among sign, object, and interpretant. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Model` | The models the inquiry constructs. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Model` `(→ Instance)` Comprehension Model | Predicts uptake from sign, memory, and context; the model the decomposition's trajectory and states support. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Explanation` | The explanations the inquiry constructs. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Explanation` `(→ Instance)` Reference-Resolution Explanation | Cites the coupling by which an absent referent is bound. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Dataset` | The datasets the inquiry constructs. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Dataset` `(→ Instance)` Elicited-Interpretation Dataset | Episodes and responses against which models and explanations are checked. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` | The operations that produce and transform content. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` | The organization of operations into routines. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` | The principles guiding the operations. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Compositionality Principle | Complex content arises from parts and combination rules; constrains the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Context Principle | Content is determined in context, not in isolation; constrains the Sense aspect. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Cooperative Principle | Content is inferred from conversational expectations; constrains the Interpretant Chain. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` | The generalized ways of operating. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Distributional Analysis | Estimates stability from co-occurrence across a corpus. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Model-Theoretic Analysis | Interprets expressions relative to a mathematical model. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Corpus Analysis | Samples real texts to estimate usage, frequency, and context. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` FrameNet Annotation | Maps words to conceptual frames and their roles. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Semantic Role Labeling | Assigns agent, patient, instrument, and other roles. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Pragmatic Analysis | Reads speaker intention, implicature, and indirect speech. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Prototype Analysis | Tests graded membership around typical instances. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Computational Semantics | Parses, represents, and infers meaning with NLP tools. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Psycholinguistic Experiment | Eye-tracking, reaction times, and ERP as access to processing. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Philosophical Analysis | Thought experiments (Kripke, Putnam) that test the concept's boundaries. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Etymological Analysis | Traces semantic shifts through a word's history. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Action` | The direct transformations of content. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Action` `(→ Instance)` Semantic Annotation | Assigns senses, roles, and referents to tokens in a corpus. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` | The assessments that discipline the inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Standard` | The standards judging the inquiry. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Standard` `(→ Instance)` Inter-Coder Agreement Standard | Decides when two annotators have recorded the same sense. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Criterion` | The criteria the inquiry is judged by. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Criterion` `(→ Instance)` Content Determinacy Criterion | Grades how sharply the state fixes a referent rather than a class. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Validation` | The checks that discharge doubt. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Validation` `(→ Instance)` Mutual-Information Validation | Tests the sign–interpretant covariance claim against behaviour. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Error` | The deviations the inquiry tracks. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Error` `(→ Instance)` Referent Misidentification Error | Tracks failures of binding; the observable face of Uncertainty. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` | The material and informational supports. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` | The stored resources the inquiry consults. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` WordNet | Lexical database of senses and relations; a baseline for the Sense aspect. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` Annotated Corpus | Repository of episodes and annotations; the empirical base for stability claims. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` BabelNet | Multilingual lexical database of senses and relations. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` FrameNet | Frame inventory mapping words to situations and roles. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` | The instruments the inquiry uses. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` `(→ Instance)` Distributional Embedding | Word2Vec/GloVe/BERT vectors; a computable stand-in for Content Stability. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` `(→ Instance)` Semantic Network Diagram | Concept maps and frame diagrams that visualize relations. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` | The conditions under which the inquiry is situated. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` `(→ Has)` `Epistemic Condition` | The conditions that must be held fixed. |
+  | `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` `(→ Has)` `Epistemic Condition` `(→ Instance)` Utterance Scene Condition | The setting that must be held fixed for episodes to be comparable. |
+
+  ### What is a critical conceptual evaluation of this ontic element instance?
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | **Conceptual Identification** | Weak | The term lacks a well-associated concept. It is defined only by contrast with Frege's sense/reference, truth-conditional semantics, Saussurean value and technical token use. |
+  | **Definitional Clarity** | Strong | Multiple definitions of meaning are stated, and each is clear on its own terms: relata, bearer, sign, referent, interpretant and trajectory are explicitly specified. The weakness is not clarity but selection — no single definition is adopted across them. |
+  | **Conceptual Determinacy** | Weak | No boundary rule follows from the definition. The lower boundary (system-level bearer, discrimination threshold) and the upper boundary (deferral to the system reading) are stipulated; quorum sensing and institutional cognition are settled by fiat. |
+  | **Internal Consistency** | Weak | The definition does not fix its commitments: meaning is a part of the system yet typed as a phenomenon, and sense returns as an aspect after being excluded. Both conflicts follow from the absence of a single adopted definition. |
+  | **Representational Adequacy** | Weak | It covers the cave utterance only by stipulating the bearer. Quorum sensing and institutional records require changing the root, and information is separated from meaning by cross-link, not by structure. |
+  | **Purpose Adequacy** | Weak | Without a single adopted definition of the bearer, the concept cannot decide which systems carry meaning. Mutual information measures covariance and d′ measures discriminability; neither is meaning. |
+  | **Ontological Parsimony** | Moderate | No explanatory entities are posited beyond the types, properties, aspects, constraints and limitation factors the tree already uses. The cost is two unlicensed bindings: the cognitive-system kind and meaning-as-part. |
+  | **Discriminative Power** | Weak | It separates meaning from reference, sense, sign token, convention and information, but not from belief, expectation or uptake. Without a definition, the distinctions are stipulated rather than derived. |
+
+  ### How can we compare the space of theories of meaning?
+
+  > Let's use a table in which each row represents a theory of meaning and each column represents a characteristic element.
+
+  | **Theory** | **Ontological Status** | **Bearer of Meaning** | **Relation to Referent** | **Role of Interpretation** | **Role of Context** | **Source of Meaning** |
+  |---|---|---|---|---|---|---|
+  | Reference Theory | Referential relation | Expression or sign | Constitutive | Secondary | Variable | Referent |
+  | Sense / Fregean Theory | Sense and reference | Expression | Distinguishes sense from reference | Relevant to grasping sense | Limited or variable | Mode of presentation and reference |
+  | Use / Wittgenstein's Theory | Linguistic practice | Expression in use | Not necessarily central | Embedded in practice | Essential | Use within language-games |
+  | Truth-Conditional Semantics | Semantic content characterized by truth conditions | Sentence or expression | Specified through an interpretation | Formal interpretation | Depends on the framework | Conditions under which a sentence is true |
+  | Structuralist / Saussurean Theory | Relational structure within a sign system | Linguistic sign | Not necessarily tied to an external referent | Depends on the sign system | Linguistic and systemic | Differences and relations among signs |
+  | Cognitive / Conceptual Semantics | Cognitive representation and conceptual structure | Concept or linguistic expression | Mediated by conceptualization | Central | Important | Conceptual structures and experience |
+  | Prototype Theory | Graded conceptual categorization | Concept or category | Organized around typical instances | Involves graded categorization | May influence categorization | Prototypes and degrees of category membership |
+  | Distributional Semantics | Statistical structure of representations | Word or linguistic representation | Indirectly modeled through linguistic usage | Operationalized computationally | Encoded through contextual distributions | Patterns of co-occurrence |
+  | Pragmatic / Speech-Act Theory | Communicative action | Utterance in a communicative situation | Depends on the act and its circumstances | Involves recognizing communicative force | Essential | Communicative acts, intentions, and conventions |
+  | Peircean Semiotics | Triadic sign relation | Sign within a sign relation | Mediated by the object and interpretant | Constitutive of signification | Relevant to interpretation | Relations among sign, object, and interpretant |
+
+  ### Which types of characteristics can be used to compare theories of meaning?
+
+  | **Type** | **Description** |
+  |---|---|
+  | **Ontological** | The ontological status and nature of meaning. |
+  | **Relational** | The relations that constitute meaning, such as those between signs, concepts, referents, and interpreters. |
+  | **Mechanistic** | The mechanisms through which meaning arises or is established. |
+  | **Contextual** | The influence of context, situation, and social practices on meaning. |
+END
 ---
 
 # Meaning
@@ -13,333 +342,7 @@ qa:
 
 ## Formulation
 
-> What is meaning? What is the structure of the **phenomenon of meaning**? What is the ontological status of meaning?
-
-> Meaning is **the content, sense, or significance that a symbol, expression, action, or mental representation conveys**. It is the aspect that allows humans (or cognitive systems) to interpret, communicate, reason about, and act upon information.
-
->  Meaning is closely related to concepts such as reference, sense, intention, and understanding.
-
-| Aspect | Description |
-| --- | --- |
-| **Relational** | Meaning arises from relationships between **signs, objects, and interpretants** (Peirce), or between **words and references** (Frege). Meaning is not isolated but depends on context and connections. |
-| **As a “thing” (entity)** | Words, symbols, or signs can be treated as **discrete carriers of meaning** — tangible or conceptual units that hold semantic content. |
-| **As a process** | Meaning is **dynamic**, emerging in interpretation, communication, and mental representation. It evolves as contexts, signs, and cognitive effects interact. |
-| **As a structured system** | Meaning involves **networks of concepts, properties, relations, and categories** that combine according to linguistic, cognitive, and social rules. |
-| **Contextual and pragmatic** | Meaning is **shaped by situational context, speaker intention, and cultural conventions**, making it flexible and interpretive. |
-| **Mental (Cognitive)** | Meaning exists in the **mind as mental representations, schemas, or interpretants**, linking signs to objects and experiences. |
-
-### What is this ontic instance?
-
-> It's hard to define this instance. Perhaps the best approach is a functional account of meaning: meaning is something a bearer is related to, or something it entails.
-
-### What ontic element type does this ontic instance belong to?
-
-> Its nearest upper type is a `phenomenon`.
-
-### Which limitation factors bound this description?
-
-1. **The ontic substrate of meaning** — It is difficult to identify the natural entities, properties, or processes that constitute meaning, rather than merely correlate with it.
-2. **The level of organization** — It is unclear whether meaning exists at the level of individual signs, cognitive episodes, organisms, or social communities, or whether it emerges from relations across these levels.
-3. **The bearer of meaning** — It is unclear what kinds of entities can bear meaning: physical signs, linguistic expressions, mental representations, actions, or entire cognitive systems.
-4. **The relational structure** — A functional account characterizes meaning through the relations a bearer participates in and the effects it produces. However, it does not fully specify which relations are constitutive of meaning and which are merely causal or correlational.
-5. **The distinction between meaning and reference** — Meaning is closely related to what an expression refers to, but these are not necessarily identical. Different expressions can refer to the same object while differing in sense, and an expression can be meaningful without having an actual referent.
-6. **The distinction between meaning and interpretation** — It is unclear whether meaning is an intrinsic property of a representation, a relation between a representation and something else, or a phenomenon that arises through interpretation.
-7. **Context dependence** — Meaning depends, to varying degrees, on context, intention, background knowledge, and social conventions. Consequently, it may not be possible to characterize meaning independently of the conditions under which it is interpreted.
-8. **The distinction between semantics and pragmatics** — It is difficult to separate what an expression means from what a speaker intends, what an interpreter infers, and what an expression accomplishes in a particular situation.
-9. **The epistemic limitation** — Our descriptions of meaning are themselves conceptual and theoretical representations. We must distinguish the phenomenon being described from the epistemic frameworks through which we identify and characterize it.
-10. **The problem of artificial meaning** — It remains an open question whether an artificial system's use of symbols constitutes meaning in the same natural sense as human or animal cognition, or whether it exhibits only some of the functional and relational properties associated with meaning.
-
-###  Which are the definitions of the term meaning?
-
-| **Source** | **Definition** |
-|---|---|
-| General English | The sense, content, or idea conveyed by a word, expression, sign, symbol, action, or phenomenon. |
-| Lexicography | The sense or concept associated with a word or expression, as recorded in a dictionary. |
-| Linguistics | The content conventionally associated with a linguistic expression. |
-| Lexical semantics | The semantic content associated with a lexical item, such as a word or morpheme. |
-| Compositional semantics | The semantic content of a complex expression determined by the meanings of its constituent parts and the rules by which they combine. |
-| Sentence semantics | The semantic content expressed by a sentence, independently of particular circumstances of its utterance. |
-| Formal semantics | The semantic interpretation of linguistic expressions, characterized using formal structures, mathematical models, or interpretation functions. |
-| Truth-conditional semantics | The content of an expression characterized by the conditions under which it is true or false. |
-| Referential semantics | The relation between a linguistic expression and the entity, object, or state of affairs to which it refers. |
-| Fregean semantics | Meaning distinguished into *sense* (Sinn), the mode of presentation of a referent, and *reference* (Bedeutung), the entity or truth value associated with an expression. |
-| Millian semantics | The meaning or semantic contribution of a proper name is its referent, rather than a distinct descriptive sense. |
-| Intensional semantics | The content of an expression characterized in terms of its extension across possible worlds or circumstances of evaluation. |
-| Possible-worlds semantics | Semantic content analyzed through the possible worlds in which an expression is true or the entities it designates in those worlds. |
-| Structuralist linguistics | The value of a linguistic expression determined by its differences and relationships with other expressions within a linguistic system. |
-| Saussurean semiology | The linguistic sign understood through the association of a signifier (sound-image) with a signified (concept). |
-| Semiotics | Meaning understood through the relations among signs, what they signify, and their interpretation. |
-| Charles Sanders Peirce's semiotics | Signification understood through a triadic relation among a sign, its object, and its interpretant. |
-| Charles Morris's semiotics | Signification examined through relations among signs, their designata, and interpreters, with distinctions among syntactics, semantics, and pragmatics. |
-| Pragmatics | The content communicated by an utterance as determined by linguistic conventions and the context in which it is used. |
-| Paul Grice's theory of speaker meaning | The content a speaker intends an audience to recognize through the speaker's communicative intention. |
-| Gricean implicature | Additional content communicated through an utterance that is inferred from context, conversational principles, and the speaker's presumed intentions rather than encoded literally. |
-| Speech-act theory | The communicative force or action performed in uttering an expression, such as asserting, promising, requesting, or declaring. |
-| Use theory of meaning | The meaning of an expression understood in terms of how it is used within linguistic practices. |
-| Later Wittgenstein | Meaning understood through the use of an expression within language-games and forms of life. |
-| Inferentialism | The meaning of an expression determined by its role in inferential relations, including the commitments and consequences associated with using it. |
-| Conceptual-role semantics | Meaning determined by the role a representation plays within a system of concepts, beliefs, and cognitive processes. |
-| Cognitive semantics | Meaning understood through conceptualization, mental structures, embodied experience, and cognitive processes. |
-| Mentalist theories | Meaning associated with mental representations, concepts, or other cognitive states underlying linguistic expressions. |
-| Representational theories | Meaning understood in terms of what a representation represents, depicts, or stands for. |
-| Information-based theories | Meaning analyzed in terms of the information conveyed by a signal or representation relative to a receiver, system, or context. |
-| Shannon information theory | Information quantified as uncertainty reduction or the information content of possible signals; this is a technical notion of information, not a general theory of semantic meaning. |
-| Causal theories of reference | The reference of an expression explained through causal-historical chains connecting its use to the entity it designates. |
-| Referential theories of mental content | The content of a mental state understood partly in terms of the objects, properties, or states of affairs to which it relates. |
-| Verificationism | The meaning of a statement connected to the conditions or methods through which its truth could be verified or empirically confirmed. |
-| Logical positivism | The cognitive significance of a statement associated with its logical or empirical conditions of verification, subject to differences among individual formulations of the view. |
-| Inferential theories of logical meaning | The meaning of logical expressions characterized through the rules governing valid inferences involving them. |
-| Model-theoretic semantics | The interpretation of expressions specified relative to a mathematical structure or model. |
-| Dynamic semantics | Meaning characterized in terms of the potential of an expression to update a context or information state. |
-| Discourse representation theory | Discourse meaning represented through structures that track entities, conditions, and relations introduced or established across discourse. |
-| Contextualism | The content expressed by an utterance depends, in relevant cases, on contextual features that help determine what is said. |
-| Semantic minimalism | The proposition expressed by a sentence is determined by its linguistic meaning and relatively limited contextual contributions. |
-| Relativism about meaning or truth | The truth or interpretation of certain expressions or propositions is evaluated relative to a context, perspective, or parameter of assessment. |
-| Hermeneutics | Meaning understood as the content or significance disclosed through the interpretation of texts, actions, and other expressions within historical and cultural contexts. |
-| Literary criticism | Meaning understood as the significance or interpretation of a literary work, potentially involving authorial intention, textual structure, historical context, and reader response. |
-| Authorial intentionalism | The meaning of a text understood primarily through the author's communicative intentions. |
-| Reader-response theory | Meaning understood in terms of the interpretive activity through which readers engage with and make sense of a text. |
-| Social constructivism | Meaning understood as shaped or established through social practices, shared conventions, and collective processes of interpretation. |
-| Cultural anthropology | Meaning understood through the symbols, practices, values, and interpretive systems through which members of a culture make sense of their world. |
-| Psychological theories | Meaning understood as the significance, associations, or representations that a stimulus, word, event, or experience has for an individual. |
-| Developmental psychology | Meaning understood in terms of how individuals acquire, construct, and develop representations and interpretations of objects, words, events, and experiences. |
-| Neuroscience of semantics | Meaning investigated through the neural processes associated with semantic representation, retrieval, integration, and comprehension. |
-| Embodied cognition | Meaning understood partly through the perceptual, motor, bodily, and experiential systems involved in cognition. |
-| Connectionist theories | Meaning represented through patterns of activation and relationships within distributed networks of processing units. |
-| Pragmatism | Meaning or intellectual content understood through practical consequences, conceivable effects, or the role an idea plays in inquiry and action, depending on the particular theory. |
-| Charles Sanders Peirce's pragmatic maxim | The meaning of a conception is clarified by identifying the conceivable practical effects that its object could have. |
-| William James's pragmatism | The meaning or significance of an idea is examined through its practical bearings and consequences within experience. |
-| Existential philosophy | Meaning understood as purpose, significance, or value in human existence, often in relation to freedom, responsibility, and the construction or discovery of purpose. |
-| Philosophy of life | Meaning understood as the purpose, significance, or intelligible direction of an individual's life or existence. |
-| Ethics | The significance or moral meaning of an action, intention, practice, or state of affairs, including its moral implications and value. |
-| Axiology | Meaning related to the value or importance attributed to an object, action, experience, or state of affairs. |
-| Teleology | Meaning understood in terms of the purpose, end, or goal toward which an entity, process, or action is directed. |
-| Functional explanation | The significance of an element understood through the function it performs within a larger system. |
-| Biological teleosemantics | The semantic content of a representation explained partly through its biological function, evolutionary history, or role in an organism's regulatory systems. |
-| Biosemiotics | Meaning and sign processes studied in living systems, including communication, recognition, and the interpretation of biological signals. |
-| Organizational theory | Meaning understood as the significance assigned to events, actions, roles, and practices within an organization through interpretation and shared understandings. |
-| Sensemaking theory | Meaning understood as the interpretation and construction of a plausible account of events that enables people to orient themselves and act. |
-| Information systems research | Meaning understood as the interpretation or significance of information for users within particular tasks, organizational contexts, and decision processes. |
-| Communication theory | Meaning understood as the content, interpretation, or intended significance transmitted or negotiated through communication. |
-| Media studies | Meaning understood as the significance produced through the interaction of media texts, representational conventions, audiences, and social contexts. |
-| Information science | Meaning understood as the semantic content or interpreted significance of information in relation to a conceptual system, user, or task. |
-| Semiotic approaches to computation | Meaning understood through the interpretation of symbols or representations relative to a system's rules, operations, or interpreting agents. |
-| Artificial intelligence | Meaning understood, depending on the approach, as semantic content represented computationally, the interpretation of symbols, or the role representations play in inference and action. |
-| Database semantics | The interpretation of data in terms of the entities, properties, relationships, and constraints that the data represents within a specified domain. |
-| Ontology and knowledge representation | Meaning understood through the entities, properties, relations, and conceptual commitments associated with a term or representation in a specified domain. |
-| Mathematical semantics | The interpretation assigned to mathematical expressions, symbols, and formal languages under specified rules and structures. |
-| Legal interpretation | The meaning of a legal text or provision as determined through interpretive methods, linguistic conventions, legal context, institutional practices, and applicable doctrines. |
-| Religious studies | Meaning understood as the significance, purpose, or sacred interpretation attributed to texts, symbols, rituals, experiences, and existence within religious traditions. |
-| Music theory | Meaning understood as the expressive, structural, affective, or culturally interpreted significance of musical sounds and compositions. |
-| Art theory | Meaning understood as the significance or interpretation of an artwork in relation to its formal properties, production, context, and reception. |
-| General philosophical usage | The content, significance, or import of an expression, action, object, event, or experience. |
-| General usage: significance | The importance, consequence, or relevance of something. |
-| General usage: purpose | The end, aim, or objective that an action, activity, object, or process is intended to achieve. |
-| General usage: intention | The idea, message, or purpose that someone intends to convey or accomplish. |
-| General usage: implication | A consequence, inference, or additional proposition suggested or entailed by something. |
-| General usage: explanation | The underlying idea, rationale, or interpretation that makes an expression, action, or event intelligible. |
-| General usage: symbolization | The person, object, idea, or concept represented by a sign, symbol, image, or other representational form. |
-| General usage: interpretation | The understanding or account assigned to an expression, action, event, or object. |
-
-### Is the type of this natural element instance ambiguous?
-
-> Capturing meaning is elusive, but treating meaning as a phenomenon is not a bad starting point.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> The bound bearer sits at the meso level; the standing is held over one utterance.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning | The element under study: the content-bearing standing a cognitive system comes to hold when a token is taken up — in the worked binding, the listener's system in the cave utterance. Held by the system, not a constituent of it. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` | The state sequence the standing is predicated over. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain | *House* → cave → *beautiful*: the states through which the standing is held while the utterance unfolds. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` | The states constituting the chain. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` House Uptake State | First state: the token is held as a dwelling word awaiting its referent. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Cave Identification State | Second state: the dwelling is bound to the remembered cave, which is absent from the scene. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Beauty Predication State | Third state: *beautiful* is predicated of the bound cave. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Predication)` `Trajectory` `(→ Instance)` Interpretant Chain `(→ Part)` `State` `(→ Instance)` Cave Expectation State | Closing state: an expectation of a dwelling with the cave as its object. Not directly observable; inferred from what the listener says and does next. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` | What is measurable about the standing. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Content Determinacy | How sharply the state fixes one referent rather than a class of them — the natural counterpart of "the meaning is specific". |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Sign Discriminability | d′: how reliably the bearer separates the token class from neighbouring classes — the floor under "grasping the meaning". |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Instance)` Content Stability | Recurrence of the same standing across episodes: the property that licenses talk of *the* meaning of a word, without positing a stored value. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Kind)` `Interaction-Derived Quantity` | Quantities realized jointly by two or more variables. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Property` `(→ Kind)` `Interaction-Derived Quantity` `(→ Instance)` Sign–Interpretant Mutual Information | Covariance between the bearer's state and the referent class: the measurable core of "the state is about the cave", estimable from behaviour. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` | Dimensions under which the standing can be considered — where Frege's distinction lands on the ontic side. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` `(→ Instance)` Reference | The standing considered under which particular it tracks: the cave, and not another dwelling. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Attribute)` `Aspect` `(→ Instance)` Sense | The standing considered under its mode of presentation: the cave as a remembered dwelling, not as a rock volume. An aspect, not an entity beside it. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` | The external particulars the standing relates, **not** constituents of it. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` `(→ Instance)` Sign Token | The acoustic token *house*: the vehicle that carries the standing, produced by the speaker and consumed by the listener. Carried by, not made of. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Association)` `Natural Object` `(→ Instance)` Referent Particular | The cave the speaker lived in: what the standing tracks, absent from the scene and carried by the bearer's memory. About, not made of. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Substrate)` `Substrate` | The material the standing is borne on. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Substrate)` `Substrate` `(→ Instance)` Neural Tissue | The bearer of the content-bearing states: the system's interpretive work depends on it. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Situation)` `Environment` | External conditions affecting the standing. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Situation)` `Environment` `(→ Instance)` Utterance Scene | The speaker's presence, the daylight, the bodily orientation: without them the token is never delivered. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` | Bounds that keep the standing from being noise. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` `(→ Instance)` Sign–Referent Coupling | The token class covaries with the referent class because the speaker stood in causal contact with it, or because the class was selected for that covariance. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Natural Constraint` `(→ Instance)` Discrimination Threshold | Below the threshold there is no standing at all: the bound sits on the bearer, not on the sign. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` | Description-bounding properties of the segment. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Partial Observability | The content-bearing states are not directly observable; they are inferred from behaviour and report, and report is itself a sign. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Non-Repeatability | No two comprehension episodes are identical: the stability of a standing is statistical, never a repetition. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Emergence | The standing is in no single state; it appears only when the states are coupled along the chain. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Irreducibility | The token's standing meaning does not reduce to this chain, and the chain is not explained by the standing meaning alone. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Uncertainty | Referent identification is probabilistic whenever the referent is absent, ambiguous, or fictional. |
-| `Ontic Element` `(→ Kind)` `Cognitive System` `(→ Has)` `Phenomenon` `(→ Instance)` Meaning `(→ Bound)` `Limitation Factor` `(→ Instance)` Measurement Disturbance | Eliciting an interpretation — asking what a word means — changes the state it reports. |
-
-### What is table of epistemic elements instances useful in the study of this ontic instance?
-
-> The table types the epistemic elements this note uses to study the ontic instance above. They are cross-linked to its rows, never merged into its tree: the Layer Gate keeps the epistemic grammar out of the ontic decomposition.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry | The organized inquiry into meaning: its questions, targets, instruments, constructions, and evaluations. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` | The directing structure of the inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Question` | The questions that direct inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Question` `(→ Instance)` Meaning Question | "What does this token carry here, and for whom?" — directs inquiry to the standing, not to a dictionary entry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Gap` | The gaps that motivate inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Orientation` `(→ Has)` `Epistemic Gap` `(→ Instance)` Stored-Value Gap | The deficiency the note addresses: no inner dictionary to inspect, so the standing must be inferred from episodes. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` | The reality the inquiry addresses. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` | The segment cut for inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` `(→ Instance)` Meaning Segment | The content-bearing standing itself, cut as the segment under inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Segment of Reality` `(→ Instance)` Comprehension Episode Segment | The bounded episode in which a token is taken up and bound; the unit that makes the standing observable. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` | The features that make the segment registrable. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Listener Interpretation Report | What the listener says the token meant, with its context; the primary observable of the standing. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Context-Dependence | The standing varies with situation, speaker, and listener. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Interpretive Nature | The standing arises in interpretation, not in the token alone. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Abstractness | The standing can denote a category rather than a particular. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Polysemy | One token class carries several related standings. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Referential Flexibility | The same sign tracks different particulars across uses. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Cultural/Conventional Grounding | The standing is shaped by shared conventions and norms. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Dynamic/Evolving Meaning | The standing shifts across episodes and generations. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Compositionality | Complex standings arise from simpler ones and combination rules. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Idiomatic/Figurative Usage | The standing is not deducible from the parts alone. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Observable` `(→ Instance)` Prototype-Based Understanding | Uptake is graded around typical instances. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Target Element` | The constituent objects of the target. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Target` `(→ Has)` `Target Element` `(→ Instance)` Sign–Referent Pair | The token and the particular as the target's constituent objects, not as parts of meaning. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` | The means by which the target becomes registrable. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` | The boundary mechanisms coupling target to record. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` `(→ Instance)` Comprehension Probe | An elicitation task coupling the content-bearing state to a record. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Interface` `(→ Instance)` Neural Recording Interface | ERP or imaging coupling to the substrate, used when report is unavailable or suspect. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` | The registered traces of the target. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` `(→ Instance)` Elicited Interpretation Record | The recorded response, with the scene and the token that elicited it. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Access` `(→ Has)` `Observation Record` `(→ Instance)` Response-Latency Trace | Time to bind token to referent; a behavioural proxy for Sign Discriminability. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` | The sign systems and structures through which content is encoded. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` | The sign system under study. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Instance)` Natural Language | The sign system whose content is at issue; the system the note's signs belong to. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Instance)` Formal Logic | A precise language for propositions, relations, and truth conditions. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` | The rules and structures constituting the system. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` `(→ Instance)` Sense–Reference Distinction | Separates mode of presentation from tracked particular; the substrate the Sense and Reference aspects are read through. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Constitutive Substrate` `(→ Instance)` Composition Rule | The rule licensing complex content from parts; the substrate of the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Representation Element` | The combinable constituents of the system. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Representation` `(→ Has)` `Representational System` `(→ Part)` `Representation Element` `(→ Instance)` Semantic Feature | A feature encoding an aspect under which the referent is presented; the unit of a frame or feature representation. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` | The artifacts the inquiry builds about meaning. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` | The concepts the inquiry constructs. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Meaning | The construction under test: content as a content-bearing standing of system states. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Reference | The tracking relation between the standing and the particular it is about. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Concept of Sense | The mode of presentation under which the referent is given. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Sign (Representamen) | The form of the expression that carries the standing. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Peircean Object | The entity or concept the sign refers to, concrete or abstract. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Concept` `(→ Instance)` Interpretant | The understanding or mental effect generated in the receiver. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` | The theories the inquiry constructs. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Reference Theory | Content as the object referred to; serves the Reference aspect. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Sense/Fregean Theory | Content split into mode of presentation and tracked particular; serves Sense and Reference. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Use/Wittgenstein's Theory | Content as use in a practice; explains Content Stability without stored values. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Truth-Conditional Semantics | Content as truth conditions; useful as an ideal reconstruction, not as a description of the natural standing. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Structuralist/Saussurean Theory | Content from differences within the sign system; serves Sign Discriminability and Content Stability. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Cognitive/Conceptual Semantics | Content grounded in conceptual structures; serves Sense and the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Prototype Theory | Content organized around typical instances; serves Content Determinacy. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Frame Semantics | Content as a structured situation frame; supplies the aspects the Sense row carries. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Compositional/Formal Semantics | Complex content from parts and rules; serves the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Distributional Semantics | Content from co-occurrence; operationalizes Content Stability as a measurable structure. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Pragmatic/Speech-Act Theory | Content as the action performed in utterance; serves the Utterance Scene and the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Prototype/Conceptual Metaphor Theory | Abstract content understood through concrete experiential mappings; serves the Sense aspect. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Theory` `(→ Instance)` Peircean Semiotics | Signification as a triadic relation among sign, object, and interpretant. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Model` | The models the inquiry constructs. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Model` `(→ Instance)` Comprehension Model | Predicts uptake from sign, memory, and context; the model the decomposition's trajectory and states support. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Explanation` | The explanations the inquiry constructs. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Explanation` `(→ Instance)` Reference-Resolution Explanation | Cites the coupling by which an absent referent is bound. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Dataset` | The datasets the inquiry constructs. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Construction` `(→ Kind)` `Dataset` `(→ Instance)` Elicited-Interpretation Dataset | Episodes and responses against which models and explanations are checked. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` | The operations that produce and transform content. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` | The organization of operations into routines. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` | The principles guiding the operations. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Compositionality Principle | Complex content arises from parts and combination rules; constrains the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Context Principle | Content is determined in context, not in isolation; constrains the Sense aspect. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Principle` `(→ Instance)` Cooperative Principle | Content is inferred from conversational expectations; constrains the Interpretant Chain. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` | The generalized ways of operating. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Distributional Analysis | Estimates stability from co-occurrence across a corpus. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Model-Theoretic Analysis | Interprets expressions relative to a mathematical model. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Corpus Analysis | Samples real texts to estimate usage, frequency, and context. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` FrameNet Annotation | Maps words to conceptual frames and their roles. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Semantic Role Labeling | Assigns agent, patient, instrument, and other roles. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Pragmatic Analysis | Reads speaker intention, implicature, and indirect speech. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Prototype Analysis | Tests graded membership around typical instances. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Computational Semantics | Parses, represents, and infers meaning with NLP tools. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Psycholinguistic Experiment | Eye-tracking, reaction times, and ERP as access to processing. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Philosophical Analysis | Thought experiments (Kripke, Putnam) that test the concept's boundaries. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Organization` `(→ Kind)` `Method` `(→ Instance)` Etymological Analysis | Traces semantic shifts through a word's history. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Action` | The direct transformations of content. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Operation` `(→ Kind)` `Action` `(→ Instance)` Semantic Annotation | Assigns senses, roles, and referents to tokens in a corpus. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` | The assessments that discipline the inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Standard` | The standards judging the inquiry. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Standard` `(→ Instance)` Inter-Coder Agreement Standard | Decides when two annotators have recorded the same sense. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Criterion` | The criteria the inquiry is judged by. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Epistemic Criterion` `(→ Instance)` Content Determinacy Criterion | Grades how sharply the state fixes a referent rather than a class. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Validation` | The checks that discharge doubt. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Validation` `(→ Instance)` Mutual-Information Validation | Tests the sign–interpretant covariance claim against behaviour. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Error` | The deviations the inquiry tracks. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Evaluation` `(→ Has)` `Error` `(→ Instance)` Referent Misidentification Error | Tracks failures of binding; the observable face of Uncertainty. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` | The material and informational supports. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` | The stored resources the inquiry consults. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` WordNet | Lexical database of senses and relations; a baseline for the Sense aspect. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` Annotated Corpus | Repository of episodes and annotations; the empirical base for stability claims. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` BabelNet | Multilingual lexical database of senses and relations. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Information Repository` `(→ Instance)` FrameNet | Frame inventory mapping words to situations and roles. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` | The instruments the inquiry uses. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` `(→ Instance)` Distributional Embedding | Word2Vec/GloVe/BERT vectors; a computable stand-in for Content Stability. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Infrastructure` `(→ Has)` `Epistemic Tool` `(→ Instance)` Semantic Network Diagram | Concept maps and frame diagrams that visualize relations. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` | The conditions under which the inquiry is situated. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` `(→ Has)` `Epistemic Condition` | The conditions that must be held fixed. |
-| `Epistemic Element` `(→ Kind)` `Aggregate` `(→ Instance)` Meaning Inquiry `(→ Kind)` `Epistemic Context` `(→ Has)` `Epistemic Condition` `(→ Instance)` Utterance Scene Condition | The setting that must be held fixed for episodes to be comparable. |
-
-### What is a critical conceptual evaluation of this ontic element instance?
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| **Conceptual Identification** | Weak | The term lacks a well-associated concept. It is defined only by contrast with Frege's sense/reference, truth-conditional semantics, Saussurean value and technical token use. |
-| **Definitional Clarity** | Strong | Multiple definitions of meaning are stated, and each is clear on its own terms: relata, bearer, sign, referent, interpretant and trajectory are explicitly specified. The weakness is not clarity but selection — no single definition is adopted across them. |
-| **Conceptual Determinacy** | Weak | No boundary rule follows from the definition. The lower boundary (system-level bearer, discrimination threshold) and the upper boundary (deferral to the system reading) are stipulated; quorum sensing and institutional cognition are settled by fiat. |
-| **Internal Consistency** | Weak | The definition does not fix its commitments: meaning is a part of the system yet typed as a phenomenon, and sense returns as an aspect after being excluded. Both conflicts follow from the absence of a single adopted definition. |
-| **Representational Adequacy** | Weak | It covers the cave utterance only by stipulating the bearer. Quorum sensing and institutional records require changing the root, and information is separated from meaning by cross-link, not by structure. |
-| **Purpose Adequacy** | Weak | Without a single adopted definition of the bearer, the concept cannot decide which systems carry meaning. Mutual information measures covariance and d′ measures discriminability; neither is meaning. |
-| **Ontological Parsimony** | Moderate | No explanatory entities are posited beyond the types, properties, aspects, constraints and limitation factors the tree already uses. The cost is two unlicensed bindings: the cognitive-system kind and meaning-as-part. |
-| **Discriminative Power** | Weak | It separates meaning from reference, sense, sign token, convention and information, but not from belief, expectation or uptake. Without a definition, the distinctions are stipulated rather than derived. |
-
-### How can we compare the space of theories of meaning?
-
-> Let's use a table in which each row represents a theory of meaning and each column represents a characteristic element.
-
-| **Theory** | **Ontological Status** | **Bearer of Meaning** | **Relation to Referent** | **Role of Interpretation** | **Role of Context** | **Source of Meaning** |
-|---|---|---|---|---|---|---|
-| Reference Theory | Referential relation | Expression or sign | Constitutive | Secondary | Variable | Referent |
-| Sense / Fregean Theory | Sense and reference | Expression | Distinguishes sense from reference | Relevant to grasping sense | Limited or variable | Mode of presentation and reference |
-| Use / Wittgenstein's Theory | Linguistic practice | Expression in use | Not necessarily central | Embedded in practice | Essential | Use within language-games |
-| Truth-Conditional Semantics | Semantic content characterized by truth conditions | Sentence or expression | Specified through an interpretation | Formal interpretation | Depends on the framework | Conditions under which a sentence is true |
-| Structuralist / Saussurean Theory | Relational structure within a sign system | Linguistic sign | Not necessarily tied to an external referent | Depends on the sign system | Linguistic and systemic | Differences and relations among signs |
-| Cognitive / Conceptual Semantics | Cognitive representation and conceptual structure | Concept or linguistic expression | Mediated by conceptualization | Central | Important | Conceptual structures and experience |
-| Prototype Theory | Graded conceptual categorization | Concept or category | Organized around typical instances | Involves graded categorization | May influence categorization | Prototypes and degrees of category membership |
-| Distributional Semantics | Statistical structure of representations | Word or linguistic representation | Indirectly modeled through linguistic usage | Operationalized computationally | Encoded through contextual distributions | Patterns of co-occurrence |
-| Pragmatic / Speech-Act Theory | Communicative action | Utterance in a communicative situation | Depends on the act and its circumstances | Involves recognizing communicative force | Essential | Communicative acts, intentions, and conventions |
-| Peircean Semiotics | Triadic sign relation | Sign within a sign relation | Mediated by the object and interpretant | Constitutive of signification | Relevant to interpretation | Relations among sign, object, and interpretant |
-
-### Which types of characteristics can be used to compare theories of meaning?
-
-| **Type** | **Description** |
-|---|---|
-| **Ontological** | The ontological status and nature of meaning. |
-| **Relational** | The relations that constitute meaning, such as those between signs, concepts, referents, and interpreters. |
-| **Mechanistic** | The mechanisms through which meaning arises or is established. |
-| **Contextual** | The influence of context, situation, and social practices on meaning. |
+(TBD)
 
 ## QA
 

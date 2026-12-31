@@ -1,5 +1,43 @@
 ---
 tags: [note, social, market, market-instance, technology-transfer, coordination]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Technology Transfer Market belongs to the `Market` social element type, at its instance level** — it is not a new type and it does not re-declare the schema. [Market](/view.html?p=notes/social/coordinator/market/market.md) owns the arena, the units, the coordinators and the segments; this note is one arena in which those parts are realized. Its layer is **Multi** (contracts, capital goods and the people who carry the capability on the ontic side; rights, recognition and price on the synontic side) and its facet is economic.
+
+  Readable secondarily as a `Social Compound` (the market as the ensemble of licence relations, service contracts and investment ties that make it up); that reading is prose here, not a second tree.
+
+  ### What is this social instance?
+
+  > A technology transfer market is a market whose product is technology, and whose peculiarity is that the product is a right, a capability, or the access through which a capability is built — not an object that can be inspected before it is bought. The product fixes the identity; the channel — licence, service, capital good, investment — only locates it.
+
+  ### How does the instance level decompose?
+
+  > Boundary: one market-as-coordinator, decomposed at shallow depth — root plus the parties, the contract, the assets and the channels.
+  >
+  > Stopping rule: a row is terminal when it names a coordinator, a claim-object, a channel, or a rule.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Market `(→ Part)` Technology Transfer Market | Recognition-constituted arena in which technology rights, capabilities and access change hands. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` | Grouping: the sides of the exchange. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Holder | Seller: multinational firm, research institute, university, engineering company or inventor holding the technology. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Buyer | Firm, state agency, university or joint-venture partner acquiring it. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Intermediary | Broker, licensing agent, transfer office or development agency matching the two sides. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element | Grouping: recognition-constituted coordinators. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract | Coordinator recognizing the agreed terms of the transfer. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract `(→ Kind)` Licence | Right granted over a patent, design, software or trademark, with field-of-use limits and royalties. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset | Grouping: the traded claim-object and its scalars. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset `(→ Part)` Know-how | Uncodified capability that travels only with the people who hold it, if it travels at all. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset `(→ Part)` Royalty | Scalar paid as a negotiated share of the future the technology is expected to produce. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment | Grouping: channels through which the product moves. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Licensing Channel | Patents, designs, software rights and trademarks exchanged as rights. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Technical-Service Channel | Training, engineering support, process documentation and certification. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Capital-Goods Channel | Machines, instruments, components and turnkey plants carrying the technology. |
+  | Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Investment Channel | FDI, joint ventures and cross-licensing that bundle technology with capital, management and access. |
+END
 ---
 
 # Technology Transfer Market
@@ -10,42 +48,7 @@ tags: [note, social, market, market-instance, technology-transfer, coordination]
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Technology Transfer Market belongs to the `Market` social element type, at its instance level** — it is not a new type and it does not re-declare the schema. [Market](/view.html?p=notes/social/coordinator/market/market.md) owns the arena, the units, the coordinators and the segments; this note is one arena in which those parts are realized. Its layer is **Multi** (contracts, capital goods and the people who carry the capability on the ontic side; rights, recognition and price on the synontic side) and its facet is economic.
-
-Readable secondarily as a `Social Compound` (the market as the ensemble of licence relations, service contracts and investment ties that make it up); that reading is prose here, not a second tree.
-
-### What is this social instance?
-
-> A technology transfer market is a market whose product is technology, and whose peculiarity is that the product is a right, a capability, or the access through which a capability is built — not an object that can be inspected before it is bought. The product fixes the identity; the channel — licence, service, capital good, investment — only locates it.
-
-### How does the instance level decompose?
-
-> Boundary: one market-as-coordinator, decomposed at shallow depth — root plus the parties, the contract, the assets and the channels.
->
-> Stopping rule: a row is terminal when it names a coordinator, a claim-object, a channel, or a rule.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Market `(→ Part)` Technology Transfer Market | Recognition-constituted arena in which technology rights, capabilities and access change hands. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` | Grouping: the sides of the exchange. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Holder | Seller: multinational firm, research institute, university, engineering company or inventor holding the technology. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Buyer | Firm, state agency, university or joint-venture partner acquiring it. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` `Interaction Unit` `(→ Kind)` Technology Intermediary | Broker, licensing agent, transfer office or development agency matching the two sides. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element | Grouping: recognition-constituted coordinators. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract | Coordinator recognizing the agreed terms of the transfer. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Synontic Element `(→ Part)` Exchange Contract `(→ Kind)` Licence | Right granted over a patent, design, software or trademark, with field-of-use limits and royalties. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset | Grouping: the traded claim-object and its scalars. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset `(→ Part)` Know-how | Uncodified capability that travels only with the people who hold it, if it travels at all. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Price / Asset `(→ Part)` Royalty | Scalar paid as a negotiated share of the future the technology is expected to produce. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment | Grouping: channels through which the product moves. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Licensing Channel | Patents, designs, software rights and trademarks exchanged as rights. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Technical-Service Channel | Training, engineering support, process documentation and certification. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Capital-Goods Channel | Machines, instruments, components and turnkey plants carrying the technology. |
-| Market `(→ Part)` Technology Transfer Market `(→ Part)` Market Segment `(→ Kind)` Investment Channel | FDI, joint ventures and cross-licensing that bundle technology with capital, management and access. |
+(TBD)
 
 ## What is traded
 

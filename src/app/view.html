@@ -368,6 +368,31 @@
         }
         .qa-list li:last-child { border-bottom: 0; }
 
+        .formulation-body {
+            font-size: 0.92rem;
+            padding: 0.4rem 0 0.8rem;
+        }
+        .formulation-body h3 {
+            font-size: 1.05rem;
+            margin-top: 1.4rem;
+        }
+        .formulation-body h3:first-child { margin-top: 0; }
+        .formulation-body blockquote { margin: 0 0 0.9rem; }
+        .formulation-body table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0.6rem 0 1rem;
+            font-size: 0.82rem;
+        }
+        .formulation-body th,
+        .formulation-body td {
+            text-align: left;
+            padding: 0.45rem 0.6rem;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: top;
+        }
+        .formulation-body th { color: var(--text-primary); font-weight: 500; }
+
         .note-card {
             background: var(--card-bg);
             border: 1px solid var(--border-subtle);
@@ -510,6 +535,7 @@
                         <span class="chip" id="meta-time"></span>
                         <a class="chip" id="meta-raw" href="#">view raw</a>
                         <button class="chip" id="meta-qa" hidden>QA</button>
+                        <button class="chip" id="meta-formulation" hidden>formulation</button>
                         <button class="chip" id="meta-history" hidden>history</button>
                     </div>
                 </div>
@@ -537,13 +563,13 @@
     </div>
 
     <div class="hist-overlay" id="qa-overlay"></div>
-    <div class="hist-modal" id="qa-modal" role="dialog" aria-modal="true" aria-label="Questions">
+    <div class="hist-modal" id="qa-modal" role="dialog" aria-modal="true" aria-label="Metadata">
         <div class="hist-header">
-            <span class="hist-eyebrow">QA</span>
+            <span class="hist-eyebrow" id="qa-eyebrow">QA</span>
             <h3 class="hist-title" id="qa-title">Questions</h3>
-            <button class="hist-close" id="qa-close" aria-label="Close questions">&times;</button>
+            <button class="hist-close" id="qa-close" aria-label="Close">&times;</button>
         </div>
-        <div class="hist-body"><ul class="qa-list" id="qa-list"></ul></div>
+        <div class="hist-body"><div id="qa-body"></div></div>
     </div>
 
     <div class="hist-overlay" id="hist-overlay"></div>

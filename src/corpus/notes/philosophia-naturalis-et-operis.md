@@ -391,31 +391,42 @@ Case:
 
 ### Which note schema used - in order to document an ontic element?
 
-```bash
+> A natural note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the ontic formulation questions hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this ontic instance?
+  ...
+  ### What ontic element type does this ontic instance belong to?
+  ...
+  ### Is the type of this `ontic element instance` ambiguous?
+  ...
+  ### Which limitation factors bound this description?
+  ...
+  ### What is the recursive instance decomposition of this ontic instance?
+  ...
+  ### What Is a critical conceptual evaluation of this `ontic element instance`?
+  ...
+END
+---
+
 # (Ontic Element)
 
 > (Intro)
 
 ## Formulation
 
-### What is this ontic instance?
-### What ontic element type does this ontic instance belong to?
-### Is the type of this `ontic element instance` ambiguous?
-### Which limitation factors bound this description?
-### What is the recursive instance decomposition of this ontic instance?
-### What Is a critical conceptual evaluation of this `ontic element instance`?
+...
+
+## QA
+
+> ...
 
 ## Appendix
 
-> Note: Ontic Element Type is recursive. The type of order of every ontic element is the **Ontic Order**. The `Permitted Link Forms` table below licenses how an element of one type decomposes into elements of another, and the **relationship table** names the connector that states each licensed relation. Template slots (`<<…>>`), where used, are bound with `:=` instead of instances. Relationships use `(→ Relationship Type)` throughout.
-
-> **Note on layers:** the template of reality divides into **Ontic** (elements that exist independently of observers), **Synontic** (elements that exist through distributed cognition and interaction), and **Meta Ontic** (information). This guide licenses the **Ontic** layer only: a norm, institution, protocol, or affordance decomposes under the socialium guide, and information decomposes under the epistemicarum guide. No row carries two layers.
-
-> **Note on levels:** every ontic element carries its level of organization (micro: elements and local interactions; meso: subsystems and modules; macro: emergent patterns and systemic behavior). The same name at two levels denotes two nodes, decomposed separately and linked. Level is a gate on every decomposition, not a type.
-
-> **Note on generic composites:** Different names may be used to refer to generic composites of ontic elements, such as *biome*, *catchment*, *reef system*, or similar concepts. Each carries its own semantics. For simplicity we use **`Ontic Element Set`** as the generic type; ensemble scopes (biomes, catchments, reef systems) bind the placeholder as `Ontic Element Set`. `Substantive` heads the existential spine, with `Natural System` and `Organism` among its natural kinds.
-
-> Recursion is introduced by allowing a composite to have another composite as an instance: an `Ontic Element Set` may contain `Ontic Element Set`s (a reef within a catchment); a `Natural System` may contain further systems and whole sets besides its objects. Nesting composites in composites is what makes the type tree recursive.
+> ...
 
 ## References
 

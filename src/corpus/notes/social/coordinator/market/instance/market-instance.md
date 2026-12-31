@@ -3,6 +3,47 @@ tags: [note, social, market, market-instance]
 qa:
  - Is "the stock market" one instance or a family of exchanges? The shelf files it as one note; whether that is a product relation or a venue is still the open question.
  - Two exchanges trading the same product — one market with two venues, or two markets? The product fixes the market here, but clearing, regulation and arbitrage keep the venues apart.
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Market Instance belongs to the `Market` social element type, at its instance level** — it is not a new type and it does not re-declare the schema. `Market` owns the arena, the units, the coordinators and the segments; an instance is one arena in which those parts are realized. Its layer is **Multi** (venues, goods and ledgers on the ontic side; prices, contracts and recognition on the synontic side) and its facet is economic, exactly as the type note has it.
+
+  The four levels are kept apart:
+
+  | Level | Note | Question |
+  | --- | --- | --- |
+  | Type | [Market](/view.html?p=notes/social/coordinator/market/market.md) | What is a market? |
+  | Instance | this note | Which market? |
+  | System | [Market System](/view.html?p=notes/social/coordinator/market/market-system.md) | How do markets coordinate together? |
+  | State | [State Space](/view.html?p=notes/social/coordinator/market/state/state-space.md) | In what state is a market? |
+
+  ### What is this social instance?
+
+  > A market instance is identified by five things: the **product** that changes hands, the **arena** in which it is offered and demanded, the **participants** admitted, the **rules** that bind them, and the **price mechanism** that clears the exchange. Change the product and it is another market; change the venue and it may still be the same market.
+
+  The product fixes the identity; the venue only locates it. The wheat market is one market whether it clears in Chicago, Rouen or on a screen; the Chicago Board of Trade is a venue where several markets clear. Scope — national, city, segment — is a choice of the observer, not a property of the market, which is why the same note can speak of "the housing market" and of "the Madrid housing market" without contradiction.
+
+  ### How does the instance level decompose?
+
+  By **product family**, the way the shelf files it. The `market/` root holds the market type notes and the auction mechanism; the `instance/` root holds the cross-family instances; each subfolder holds one family.
+
+  | Instance | Product traded | Filed under |
+  | --- | --- | --- |
+  | [Auction](/view.html?p=notes/social/coordinator/market/auction.md) | any good or contract, allocated by competitive bidding (a mechanism, not a product) | `market/` |
+  | [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) | technology licences, know-how, technical services, capital goods, investment and joint ventures | `market/instance/` |
+  | [Commodity Trading System](/view.html?p=notes/social/coordinator/market/instance/commodity/commodity-trading-system.md) | commodities — energy, metals, agricultural — on exchanges | `market/instance/commodity/` |
+  | [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) | financial assets and claims | `market/instance/finantial/` |
+  | [Consumer Credit Market](/view.html?p=notes/social/coordinator/market/instance/finantial/consumer.md) | consumer loans and revolving credit | `market/instance/finantial/` |
+  | [International Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/international.md) | cross-border borrowing, lending and currency mismatch | `market/instance/finantial/` |
+  | [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) | short-term liquidity instruments | `market/instance/finantial/` |
+  | [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) | equity securities: issuance and exchange, read as a family of exchanges | `market/instance/finantial/` |
+  | [Forex](/view.html?p=notes/social/coordinator/market/instance/forex/forex.md) | currencies | `market/instance/forex/` |
+  | [Housing Market](/view.html?p=notes/social/coordinator/market/instance/housing/housing.md) | housing | `market/instance/housing/` |
+  | [Labor Market](/view.html?p=notes/social/coordinator/market/instance/labor/labor-market.md) | labor | `market/instance/labor/` |
+  | [Prediction Market](/view.html?p=notes/social/coordinator/market/instance/prediction/prediction-market.md) | event-contingent contracts | `market/instance/prediction/` |
+  | [Land Market](/view.html?p=notes/social/coordinator/market/instance/property/land.md) | land | `market/instance/property/` |
+  | [Real Estate Market](/view.html?p=notes/social/coordinator/market/instance/property/real-state-market.md) | real property — land and the buildings on it | `market/instance/property/` |
+END
 ---
 
 # Market Instance
@@ -11,45 +52,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Market Instance belongs to the `Market` social element type, at its instance level** — it is not a new type and it does not re-declare the schema. `Market` owns the arena, the units, the coordinators and the segments; an instance is one arena in which those parts are realized. Its layer is **Multi** (venues, goods and ledgers on the ontic side; prices, contracts and recognition on the synontic side) and its facet is economic, exactly as the type note has it.
-
-The four levels are kept apart:
-
-| Level | Note | Question |
-| --- | --- | --- |
-| Type | [Market](/view.html?p=notes/social/coordinator/market/market.md) | What is a market? |
-| Instance | this note | Which market? |
-| System | [Market System](/view.html?p=notes/social/coordinator/market/market-system.md) | How do markets coordinate together? |
-| State | [State Space](/view.html?p=notes/social/coordinator/market/state/state-space.md) | In what state is a market? |
-
-### What is this social instance?
-
-> A market instance is identified by five things: the **product** that changes hands, the **arena** in which it is offered and demanded, the **participants** admitted, the **rules** that bind them, and the **price mechanism** that clears the exchange. Change the product and it is another market; change the venue and it may still be the same market.
-
-The product fixes the identity; the venue only locates it. The wheat market is one market whether it clears in Chicago, Rouen or on a screen; the Chicago Board of Trade is a venue where several markets clear. Scope — national, city, segment — is a choice of the observer, not a property of the market, which is why the same note can speak of "the housing market" and of "the Madrid housing market" without contradiction.
-
-### How does the instance level decompose?
-
-By **product family**, the way the shelf files it. The `market/` root holds the market type notes and the auction mechanism; the `instance/` root holds the cross-family instances; each subfolder holds one family.
-
-| Instance | Product traded | Filed under |
-| --- | --- | --- |
-| [Auction](/view.html?p=notes/social/coordinator/market/auction.md) | any good or contract, allocated by competitive bidding (a mechanism, not a product) | `market/` |
-| [Technology Transfer Market](/view.html?p=notes/social/coordinator/market/instance/technology-transfer-market.md) | technology licences, know-how, technical services, capital goods, investment and joint ventures | `market/instance/` |
-| [Commodity Trading System](/view.html?p=notes/social/coordinator/market/instance/commodity/commodity-trading-system.md) | commodities — energy, metals, agricultural — on exchanges | `market/instance/commodity/` |
-| [Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/financial-market.md) | financial assets and claims | `market/instance/finantial/` |
-| [Consumer Credit Market](/view.html?p=notes/social/coordinator/market/instance/finantial/consumer.md) | consumer loans and revolving credit | `market/instance/finantial/` |
-| [International Financial Market](/view.html?p=notes/social/coordinator/market/instance/finantial/international.md) | cross-border borrowing, lending and currency mismatch | `market/instance/finantial/` |
-| [Money Market](/view.html?p=notes/social/coordinator/market/instance/finantial/money-market.md) | short-term liquidity instruments | `market/instance/finantial/` |
-| [Stock Market](/view.html?p=notes/social/coordinator/market/instance/finantial/stock-market.md) | equity securities: issuance and exchange, read as a family of exchanges | `market/instance/finantial/` |
-| [Forex](/view.html?p=notes/social/coordinator/market/instance/forex/forex.md) | currencies | `market/instance/forex/` |
-| [Housing Market](/view.html?p=notes/social/coordinator/market/instance/housing/housing.md) | housing | `market/instance/housing/` |
-| [Labor Market](/view.html?p=notes/social/coordinator/market/instance/labor/labor-market.md) | labor | `market/instance/labor/` |
-| [Prediction Market](/view.html?p=notes/social/coordinator/market/instance/prediction/prediction-market.md) | event-contingent contracts | `market/instance/prediction/` |
-| [Land Market](/view.html?p=notes/social/coordinator/market/instance/property/land.md) | land | `market/instance/property/` |
-| [Real Estate Market](/view.html?p=notes/social/coordinator/market/instance/property/real-state-market.md) | real property — land and the buildings on it | `market/instance/property/` |
+(TBD)
 
 ## Forms and mechanisms
 

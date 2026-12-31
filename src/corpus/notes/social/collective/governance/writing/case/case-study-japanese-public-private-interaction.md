@@ -4,6 +4,48 @@ qa:
   - Ministry-led coordination produced both the high-growth miracle and the bubble. Which mechanism carried the success, and which carried the failure?
   - The shingikai bind by consensus, not law. What happens to that consensus when the firms it represents stop being the firms that matter?
   - Administrative guidance has no statutory force. Why do firms comply, and what does that say about where the power actually sits?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Japanese Public–Private Interaction belongs to the `Social Compound` social element type** — a compound constituted by multiple social elements and their organised relations. Its parts are `Interaction Unit`s (ministries, councils, associations, federations, financiers, consortia), `Social Relation`s (consultation, guidance, personnel exchange, joint research, finance) and the norms that hold them together.
+
+  Readable secondarily as an `Activity` when the coordination work is the subject, and as a `Social Process` when the policy cycle is the subject. Those readings take their own notes; this one decomposes the compound.
+
+  ### What is this social instance?
+
+  > The working arrangement of Japanese industrial governance: the ministry and its council, the sector association and the peak federation, the public financial institutions and the joint research consortium, the personnel who rotate between them, and the norms of consultation and consensus that make the arrangement predictable. It operates from the ministry's policy bureau down to the firm's planning department, and it is replicated across sectors.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: the Japanese arrangement, decomposed at middle depth — the bodies, the mechanisms, the properties and the policy process. Particular ministries, councils and consortia are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a body class, a mechanism, a property, or a process stage.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction | The ministry-led coordination arrangement between the Japanese state and industry. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` | Grouping: the bodies that compose the arrangement. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Ministry | The policy ministry that frames the question, holds the budget and staffs the council. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Shingikai | The statutory advisory council that deliberates the question and replies with a *tōshin*. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Industry Association | The sector association that aggregates its firms' positions and carries the ministry's frame back to them. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Peak Federation | The cross-sector peak body (Keidanren and its peers) that speaks for big business as a whole. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Public Financial Institution | The policy bank or development financier that supplies long-term capital on policy terms. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Joint Research Consortium | The industry-wide vehicle that pools resources for a programme no single firm can carry. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` | Grouping: the mechanisms through which the bodies deal with each other. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Consultation | The formal reference of a question to a council, and the hearings that follow. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Administrative Guidance | The ministry's non-statutory direction to a firm or sector, backed by licenses, finance and standing. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Personnel Exchange | The rotation of officials into firms, associations and public bodies, and of private people into councils. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Joint Research | The shared programme in which firms and the state co-fund and co-staff a technology. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Policy Finance | The allocation of long-term credit on industrial-policy criteria rather than market price alone. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` | Grouping: the norms that make the arrangement work. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Consensus Norm | The expectation that a position is agreed before it is announced, and that open conflict is a last resort. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Information Asymmetry | The ministry's access to the firms' data and the firms' access to the ministry's intentions. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Rotational Mobility | The career movement between state and industry that makes the arrangement personal as well as institutional. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Process` | Grouping: the cycle the arrangement carries. |
+  | `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Process` `(→ Kind)` Policy Cycle | Question → council → *tōshin* → budget and instruments → implementation → review. |
+END
 ---
 
 # Case Study: Japanese Public–Private Interaction
@@ -16,46 +58,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Japanese Public–Private Interaction belongs to the `Social Compound` social element type** — a compound constituted by multiple social elements and their organised relations. Its parts are `Interaction Unit`s (ministries, councils, associations, federations, financiers, consortia), `Social Relation`s (consultation, guidance, personnel exchange, joint research, finance) and the norms that hold them together.
-
-Readable secondarily as an `Activity` when the coordination work is the subject, and as a `Social Process` when the policy cycle is the subject. Those readings take their own notes; this one decomposes the compound.
-
-### What is this social instance?
-
-> The working arrangement of Japanese industrial governance: the ministry and its council, the sector association and the peak federation, the public financial institutions and the joint research consortium, the personnel who rotate between them, and the norms of consultation and consensus that make the arrangement predictable. It operates from the ministry's policy bureau down to the firm's planning department, and it is replicated across sectors.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: the Japanese arrangement, decomposed at middle depth — the bodies, the mechanisms, the properties and the policy process. Particular ministries, councils and consortia are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a body class, a mechanism, a property, or a process stage.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction | The ministry-led coordination arrangement between the Japanese state and industry. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` | Grouping: the bodies that compose the arrangement. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Ministry | The policy ministry that frames the question, holds the budget and staffs the council. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Shingikai | The statutory advisory council that deliberates the question and replies with a *tōshin*. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Industry Association | The sector association that aggregates its firms' positions and carries the ministry's frame back to them. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Peak Federation | The cross-sector peak body (Keidanren and its peers) that speaks for big business as a whole. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Public Financial Institution | The policy bank or development financier that supplies long-term capital on policy terms. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Interaction Unit` `(→ Kind)` Joint Research Consortium | The industry-wide vehicle that pools resources for a programme no single firm can carry. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` | Grouping: the mechanisms through which the bodies deal with each other. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Consultation | The formal reference of a question to a council, and the hearings that follow. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Administrative Guidance | The ministry's non-statutory direction to a firm or sector, backed by licenses, finance and standing. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Personnel Exchange | The rotation of officials into firms, associations and public bodies, and of private people into councils. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Joint Research | The shared programme in which firms and the state co-fund and co-staff a technology. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Relation` `(→ Kind)` Policy Finance | The allocation of long-term credit on industrial-policy criteria rather than market price alone. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` | Grouping: the norms that make the arrangement work. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Consensus Norm | The expectation that a position is agreed before it is announced, and that open conflict is a last resort. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Information Asymmetry | The ministry's access to the firms' data and the firms' access to the ministry's intentions. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Property` `(→ Kind)` Rotational Mobility | The career movement between state and industry that makes the arrangement personal as well as institutional. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Process` | Grouping: the cycle the arrangement carries. |
-| `Social Compound` `(→ Instance)` Japanese Public–Private Interaction `(→ Part)` `Social Process` `(→ Kind)` Policy Cycle | Question → council → *tōshin* → budget and instruments → implementation → review. |
+(TBD)
 
 ## The architecture
 

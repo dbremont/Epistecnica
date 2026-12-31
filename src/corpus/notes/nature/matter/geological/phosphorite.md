@@ -4,6 +4,54 @@ qa:
  - Is phosphorite a rock or a grade — and what happens to the category when the P₂O₅ falls below the cut-off?
  - The name is chemical, the body is sedimentary. Which of the two individuates the instance?
  - Cadmium and uranium sit in the apatite lattice. Are they impurities of the rock or constituents of it?
+decomposition: BEGIN
+  ### What natural element type does this phosphorite instance belong to?
+
+  **Phosphorite belongs to `Ontic Element (→ Kind) Substance` — a material body individuated by its composition, and specifically a rock: an aggregate of apatite and gangue, not a single lattice.**
+
+  The boundary that matters is the one against `Mineral`. Apatite is the mineral; phosphorite is the rock that carries it, and its grade is a property of the aggregate — the same apatite at 8 % or 32 % P₂O₅ is the same mineral in a different rock. The boundary against `Ore` is the other side: phosphate rock is phosphorite read under a cut-off, classified by what can be recovered at a price. The rock is the root here; the economic reading belongs to the [Ore](/view.html?p=notes/nature/matter/geological/ore.md) note, which owns grade, recovery and cut-off.
+
+  Readable secondarily as a `Substance / Matter` at the province scale — the phosphogenic province as one stuff-kind. That reading is not a second root.
+
+  The choice is not cosmetic. A mineral is individuated by its lattice; a rock by its genesis and its aggregate composition. Phosphorite is named chemically because one mineral dominates it, but it is individuated sedimentologically — by the upwelling, the replacement and the reworking that concentrated the phosphate.
+
+  ### What is this natural instance?
+
+  > A bed, nodule or concretion of carbonate-fluorapatite (francolite) with carbonate, silica and clay: P₂O₅ from a few percent to more than 35 %, fluorine in the lattice, and cadmium, uranium and thorium carried as trace substitutes for calcium. Its textures record how it formed — peloids and coated grains in a high-energy shelf, laminated cryptalgal crusts, nodules and hardgrounds, or the massive replacement of a limestone. Its deposits are the world's phosphate provinces: the Moroccan and Western Saharan basins, Florida and North Carolina, Yunnan and Guizhou, the Kola Peninsula, Senegal and Togo, Jordan and Syria.
+  >
+  > The decisive property is not grade but *reactivity* — how readily the apatite dissolves in acid — because that is what decides whether the rock can be processed into phosphoric acid economically. The second decisive property is contamination: cadmium above the regulatory limit makes a high-grade rock unusable in fertilizer regardless of its P₂O₅.
+
+  ### What is the recursive instance decomposition of this phosphorite instance?
+
+  > Boundary: the phosphorite body as host sediment plus the mineral assemblage it carries, with grade, texture, contamination and reactivity as its decisive attributes. The mine, the beneficiation plant and the fertilizer market are associated systems, not parts of the instance — though grade and contamination are defined against them.
+  >
+  > Stopping rule: a row is terminal when it names a constituent mineral group, a deposit class, a measured attribute or a named economic condition whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the apatite crystallite and its carbonate substitution are **micro**; the phosphate bed and its texture are **meso**; the phosphogenic province is **macro**. Limitation checklist for the segment: **Uncertainty** (grade and contamination are estimated from sparse assays), **Partial Observability** (the bed is known only where it has been drilled or exposed), **Non-Repeatability** (a deposit forms once and is mined once), **Scale** (grade is defined over a volume whose size changes the number), **Measurement Disturbance** (sampling and beneficiation select the material they measure).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite | Bound root instance: the sedimentary body composed largely of calcium phosphate. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set | Grouping: the phosphate minerals that carry the instance. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set `(→ Instance)` Carbonate-Fluorapatite | Francolite: the dominant mineral, with carbonate substituting for phosphate in the lattice. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set `(→ Instance)` Fluorapatite | The fluorine end-member, more ordered and less reactive than francolite. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set | Grouping: the non-phosphate minerals the process must separate and discard. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Calcite and Dolomite | Carbonate gangue, the main consumer of acid in the wet process. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Chert and Quartz | Silica gangue, abrasive in milling and troublesome in the acid circuit. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Clay Minerals | Fine aluminosilicates that raise the slime load and the reagent demand. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Organic Matter | Bituminous and sapropelic residue from the upwelling that fed the deposit. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` P₂O₅ Grade | The phosphate content of the rock, the first number in its specification. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Texture and Bedding | Peloidal, nodular, concretionary, laminated or massive — the record of how the phosphate was deposited. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Cadmium Content | The trace metal that decides whether a fertilizer use is lawful, independent of grade. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Uranium and Thorium Content | Natural radioactivity carried in the apatite lattice, a processing and regulatory constraint. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Reactivity | How readily the apatite dissolves in acid — the property that makes a rock a usable phosphate source. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class | Grouping: the geological process that concentrated the phosphate. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Marine Upwelling Phosphorite | Phosphate precipitated from cold, nutrient-rich water where upwelling drives biological productivity, then reworked on the shelf. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Guano-Derived Phosphorite | Leached guano reprecipitated as calcium phosphate on carbonate islands and karst. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Carbonatite-Associated Phosphorite | Apatite concentrated in and around alkaline igneous complexes, then weathered. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Residual-Weathered Phosphorite | Weathering removes carbonate and leaves the phosphate enriched at the surface. |
+  | `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Bound)` Economic and Regulatory Condition | The fertilizer market, the acid process and the cadmium limit that fix what counts as usable phosphate rock. |
+END
 ---
 
 # Phosphorite
@@ -14,52 +62,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this phosphorite instance belong to?
-
-**Phosphorite belongs to `Ontic Element (→ Kind) Substance` — a material body individuated by its composition, and specifically a rock: an aggregate of apatite and gangue, not a single lattice.**
-
-The boundary that matters is the one against `Mineral`. Apatite is the mineral; phosphorite is the rock that carries it, and its grade is a property of the aggregate — the same apatite at 8 % or 32 % P₂O₅ is the same mineral in a different rock. The boundary against `Ore` is the other side: phosphate rock is phosphorite read under a cut-off, classified by what can be recovered at a price. The rock is the root here; the economic reading belongs to the [Ore](/view.html?p=notes/nature/matter/geological/ore.md) note, which owns grade, recovery and cut-off.
-
-Readable secondarily as a `Substance / Matter` at the province scale — the phosphogenic province as one stuff-kind. That reading is not a second root.
-
-The choice is not cosmetic. A mineral is individuated by its lattice; a rock by its genesis and its aggregate composition. Phosphorite is named chemically because one mineral dominates it, but it is individuated sedimentologically — by the upwelling, the replacement and the reworking that concentrated the phosphate.
-
-### What is this natural instance?
-
-> A bed, nodule or concretion of carbonate-fluorapatite (francolite) with carbonate, silica and clay: P₂O₅ from a few percent to more than 35 %, fluorine in the lattice, and cadmium, uranium and thorium carried as trace substitutes for calcium. Its textures record how it formed — peloids and coated grains in a high-energy shelf, laminated cryptalgal crusts, nodules and hardgrounds, or the massive replacement of a limestone. Its deposits are the world's phosphate provinces: the Moroccan and Western Saharan basins, Florida and North Carolina, Yunnan and Guizhou, the Kola Peninsula, Senegal and Togo, Jordan and Syria.
->
-> The decisive property is not grade but *reactivity* — how readily the apatite dissolves in acid — because that is what decides whether the rock can be processed into phosphoric acid economically. The second decisive property is contamination: cadmium above the regulatory limit makes a high-grade rock unusable in fertilizer regardless of its P₂O₅.
-
-### What is the recursive instance decomposition of this phosphorite instance?
-
-> Boundary: the phosphorite body as host sediment plus the mineral assemblage it carries, with grade, texture, contamination and reactivity as its decisive attributes. The mine, the beneficiation plant and the fertilizer market are associated systems, not parts of the instance — though grade and contamination are defined against them.
->
-> Stopping rule: a row is terminal when it names a constituent mineral group, a deposit class, a measured attribute or a named economic condition whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the apatite crystallite and its carbonate substitution are **micro**; the phosphate bed and its texture are **meso**; the phosphogenic province is **macro**. Limitation checklist for the segment: **Uncertainty** (grade and contamination are estimated from sparse assays), **Partial Observability** (the bed is known only where it has been drilled or exposed), **Non-Repeatability** (a deposit forms once and is mined once), **Scale** (grade is defined over a volume whose size changes the number), **Measurement Disturbance** (sampling and beneficiation select the material they measure).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite | Bound root instance: the sedimentary body composed largely of calcium phosphate. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set | Grouping: the phosphate minerals that carry the instance. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set `(→ Instance)` Carbonate-Fluorapatite | Francolite: the dominant mineral, with carbonate substituting for phosphate in the lattice. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Apatite Mineral Set `(→ Instance)` Fluorapatite | The fluorine end-member, more ordered and less reactive than francolite. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set | Grouping: the non-phosphate minerals the process must separate and discard. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Calcite and Dolomite | Carbonate gangue, the main consumer of acid in the wet process. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Chert and Quartz | Silica gangue, abrasive in milling and troublesome in the acid circuit. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Clay Minerals | Fine aluminosilicates that raise the slime load and the reagent demand. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Part)` Gangue Mineral Set `(→ Instance)` Organic Matter | Bituminous and sapropelic residue from the upwelling that fed the deposit. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` P₂O₅ Grade | The phosphate content of the rock, the first number in its specification. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Texture and Bedding | Peloidal, nodular, concretionary, laminated or massive — the record of how the phosphate was deposited. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Cadmium Content | The trace metal that decides whether a fertilizer use is lawful, independent of grade. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Uranium and Thorium Content | Natural radioactivity carried in the apatite lattice, a processing and regulatory constraint. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Attribute)` Reactivity | How readily the apatite dissolves in acid — the property that makes a rock a usable phosphate source. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class | Grouping: the geological process that concentrated the phosphate. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Marine Upwelling Phosphorite | Phosphate precipitated from cold, nutrient-rich water where upwelling drives biological productivity, then reworked on the shelf. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Guano-Derived Phosphorite | Leached guano reprecipitated as calcium phosphate on carbonate islands and karst. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Carbonatite-Associated Phosphorite | Apatite concentrated in and around alkaline igneous complexes, then weathered. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Kind)` Deposit Class `(→ Instance)` Residual-Weathered Phosphorite | Weathering removes carbonate and leaves the phosphate enriched at the surface. |
-| `Ontic Element` `(→ Kind)` `Substance` `(→ Instance)` Phosphorite `(→ Bound)` Economic and Regulatory Condition | The fertilizer market, the acid process and the cadmium limit that fix what counts as usable phosphate rock. |
+(TBD)
 
 ## Composition and Grade
 

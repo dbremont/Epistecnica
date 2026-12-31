@@ -1,5 +1,34 @@
 ---
 tags: [note, nature, physical-object, ontology, unfinished]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Natural Object` at meso level of organization (Ontic; Existential), per the Tabular view — read as *parsed reality*, never as inquiry.
+
+  A physical object is a `Substantive` specialized to `Natural Object`: "fully specified material particular". Its parts are `Building Block`s and its stuff is `Substance / Matter` — the guide licenses both on `Natural Object` (`→ Part`, `→ Has`). It is **not** a `Substance / Matter` (the stuff-kind, individuated by composition and phase, not by being a particular), **not** a `Natural System` (the system is the members plus their interactions; the body is a member), and **not** a `Property` or `State` (those are carried by it).
+
+  ### What is this natural instance?
+
+  > The material particulars reality is made of, taken at the level at which they are counted and moved: a stone, a planet, a drop of water, a steel beam, a gas volume, a swarm of orbiting planets. The unifying question of the family is **what makes two samples or two bodies the same individual** — bounded persistence, spatial extent, composition — and how far that individuation can be pushed before the object dissolves into a continuum or a mere set of interacting others.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the physical-object family only, one level per type, each leaf naming the note that decomposes it further. No branch is closed here: the body notes decompose themselves.
+  >
+  > Identity: instance tree paths begin at `Ontic Element` and step down through one labelled link per row. Grouping types are `` `code` ``, instances are Title Case, and no type terminates a branch.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural Object` `(→ Kind)` Physical Object | A fully specified material particular: bounded, extended, persistent, countable. |
+  | `Natural Object` `(→ Kind)` Physical Body | Grouping: the physical-object family, split by **identity criterion** — what makes two bodies the same individual. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Discrete Body | Body individuated by its parts: it is one because its parts are held together and can be counted off. Meso. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Discrete Body `(→ Kind)` Structure | Body whose parts are held together by a load path reaching the ground — members, connections and supports. Meso. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Continuous Body | Body individuated by a deformation field rather than by parts: matter treated as continuous, so stress, strain and flow replace particle positions. Meso. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Continuous Body `(→ Kind)` Fluid Body | Continuous body that cannot sustain static shear stress: it takes the shape of its container and flows. Meso. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Multiple Body | Body individuated as a *set*: several discrete bodies whose mutual interaction is the object of description. Meso. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Multiple Body `(→ Kind)` Many-Body System | Set of bodies interacting pairwise (gravity, electromagnetism) whose trajectories are the object — N bodies, no fixed frame. Macro. |
+  | `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Composite Body | Body individuated by heterogeneous content: one volume that holds several substances or phases at once, distinguished by their interfaces. Meso. |
+END
 ---
 
 # Physical Object
@@ -10,33 +39,7 @@ This note is the directory index and the classification of the physical-object f
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Natural Object` at meso level of organization (Ontic; Existential), per the Tabular view — read as *parsed reality*, never as inquiry.
-
-A physical object is a `Substantive` specialized to `Natural Object`: "fully specified material particular". Its parts are `Building Block`s and its stuff is `Substance / Matter` — the guide licenses both on `Natural Object` (`→ Part`, `→ Has`). It is **not** a `Substance / Matter` (the stuff-kind, individuated by composition and phase, not by being a particular), **not** a `Natural System` (the system is the members plus their interactions; the body is a member), and **not** a `Property` or `State` (those are carried by it).
-
-### What is this natural instance?
-
-> The material particulars reality is made of, taken at the level at which they are counted and moved: a stone, a planet, a drop of water, a steel beam, a gas volume, a swarm of orbiting planets. The unifying question of the family is **what makes two samples or two bodies the same individual** — bounded persistence, spatial extent, composition — and how far that individuation can be pushed before the object dissolves into a continuum or a mere set of interacting others.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the physical-object family only, one level per type, each leaf naming the note that decomposes it further. No branch is closed here: the body notes decompose themselves.
->
-> Identity: instance tree paths begin at `Ontic Element` and step down through one labelled link per row. Grouping types are `` `code` ``, instances are Title Case, and no type terminates a branch.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural Object` `(→ Kind)` Physical Object | A fully specified material particular: bounded, extended, persistent, countable. |
-| `Natural Object` `(→ Kind)` Physical Body | Grouping: the physical-object family, split by **identity criterion** — what makes two bodies the same individual. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Discrete Body | Body individuated by its parts: it is one because its parts are held together and can be counted off. Meso. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Discrete Body `(→ Kind)` Structure | Body whose parts are held together by a load path reaching the ground — members, connections and supports. Meso. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Continuous Body | Body individuated by a deformation field rather than by parts: matter treated as continuous, so stress, strain and flow replace particle positions. Meso. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Continuous Body `(→ Kind)` Fluid Body | Continuous body that cannot sustain static shear stress: it takes the shape of its container and flows. Meso. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Multiple Body | Body individuated as a *set*: several discrete bodies whose mutual interaction is the object of description. Meso. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Multiple Body `(→ Kind)` Many-Body System | Set of bodies interacting pairwise (gravity, electromagnetism) whose trajectories are the object — N bodies, no fixed frame. Macro. |
-| `Natural Object` `(→ Kind)` Physical Body `(→ Kind)` Composite Body | Body individuated by heterogeneous content: one volume that holds several substances or phases at once, distinguished by their interfaces. Meso. |
+(TBD)
 
 ## Taxonomy of physical objects
 

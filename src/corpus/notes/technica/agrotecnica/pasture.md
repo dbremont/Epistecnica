@@ -4,6 +4,33 @@ qa:
  - Is pasture a crop, a land use, or a production system — and does the answer change how it should be managed?
  - Which is the right measure of pasture performance: output per hectare, output per animal, or the persistence of the sward?
  - When does grazing become overgrazing — at a stocking rate, at a sward height, or at the point where the regrowth cannot recover?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Pasture belongs to `Technical Element (→ Kind) Production Technical System` — an organized set of objects whose interaction realises a capability, here the production of grazed forage.**
+
+  Read secondarily as a `Technical Element Set` (sward, soil, water, fence, animals), which is the same object described by its parts. The system reading is the root because the management problem is the interaction: a sward without grazing is a meadow, and a herd without a sward is a feedlot.
+
+  ### What is this technical instance?
+
+  > A sown ryegrass–white clover field in a temperate dairy region, rotationally grazed and cut for silage in spring; a native grass pasture in the cerrado, stocked at a rate the rainfall supports; a mountain sheepwalk; a wood pasture with scattered trees; a tropical *Brachiaria* pasture that carries cattle through the dry season. Each is land used for grazing, and each is a different technical system.
+
+  The distinction that matters most is **sown versus native**. A sown pasture is a crop: species are chosen, the seedbed prepared, the soil limed and fertilised, and the sward renewed when it thins. A native pasture or rangeland is an ecosystem managed extensively, by stocking rate, fire and rest, with little or no sowing. The two sit on a continuum of intervention, and the management logic changes along it.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  | Element | What it carries |
+  | --- | --- |
+  | **Sward** | The grass–legume–forb community: species, tiller density, leaf area, root reserves, persistence |
+  | **Soil** | Structure, fertility, organic matter, water-holding capacity; the substrate the sward draws on |
+  | **Grazing animal** | The defoliation regime: species, class, intake, selectivity, trampling |
+  | **Water** | Drinking water and the moisture that drives regrowth |
+  | **Infrastructure** | Fences, paddocks, lanes, shade, handling facilities |
+  | **Management** | Stocking rate, rotation, rest periods, cutting, fertilisation, renewal |
+  | **Environment** | Climate, slope, drainage, the surrounding landscape |
+
+  The interactions are the system: the animal defoliates, the sward regrows from reserves, the soil supplies water and nutrients, and the manager decides how long the recovery lasts.
+END
 ---
 
 # Pasture
@@ -14,31 +41,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Pasture belongs to `Technical Element (→ Kind) Production Technical System` — an organized set of objects whose interaction realises a capability, here the production of grazed forage.**
-
-Read secondarily as a `Technical Element Set` (sward, soil, water, fence, animals), which is the same object described by its parts. The system reading is the root because the management problem is the interaction: a sward without grazing is a meadow, and a herd without a sward is a feedlot.
-
-### What is this technical instance?
-
-> A sown ryegrass–white clover field in a temperate dairy region, rotationally grazed and cut for silage in spring; a native grass pasture in the cerrado, stocked at a rate the rainfall supports; a mountain sheepwalk; a wood pasture with scattered trees; a tropical *Brachiaria* pasture that carries cattle through the dry season. Each is land used for grazing, and each is a different technical system.
-
-The distinction that matters most is **sown versus native**. A sown pasture is a crop: species are chosen, the seedbed prepared, the soil limed and fertilised, and the sward renewed when it thins. A native pasture or rangeland is an ecosystem managed extensively, by stocking rate, fire and rest, with little or no sowing. The two sit on a continuum of intervention, and the management logic changes along it.
-
-### What is the recursive instance decomposition of this technical instance?
-
-| Element | What it carries |
-| --- | --- |
-| **Sward** | The grass–legume–forb community: species, tiller density, leaf area, root reserves, persistence |
-| **Soil** | Structure, fertility, organic matter, water-holding capacity; the substrate the sward draws on |
-| **Grazing animal** | The defoliation regime: species, class, intake, selectivity, trampling |
-| **Water** | Drinking water and the moisture that drives regrowth |
-| **Infrastructure** | Fences, paddocks, lanes, shade, handling facilities |
-| **Management** | Stocking rate, rotation, rest periods, cutting, fertilisation, renewal |
-| **Environment** | Climate, slope, drainage, the surrounding landscape |
-
-The interactions are the system: the animal defoliates, the sward regrows from reserves, the soil supplies water and nutrients, and the manager decides how long the recovery lasts.
+(TBD)
 
 ## Management
 

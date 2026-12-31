@@ -1,5 +1,54 @@
 ---
 tags: [note, mathematics, space]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > The **mathematical-space** instance is the concept and formal construct of a set equipped with structure — topology, metric, order, algebraic operations, measure, or a smooth atlas — used to formalize **“where”**: proximity, continuity, combination, and arrangement. It is the general representational device under which particular spaces (Euclidean, metric, topological, vector, Hilbert, …) are instances.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: `Epistemic Representation` — specifically a `Representational System` through which points, relations, operations, and coordinates are encoded, interpreted, and manipulated.
+
+  > `readable as` an `Epistemic Construction` (a mathematical `Concept`) when attention falls on its status as a constructed artifact, and `readable as` an `Ontic` `Structure` when a modeled target is taken to realize it. Representation is primary because the subject of this note is the formal structure that makes target relations expressible, not any one target that realizes it.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > No. Three readings are defensible: representation (the formal system), construction (the concept or artifact), and ontic structure (the structure a target realizes). The ambiguity is resolved by declaring `Epistemic Representation` primary and keeping the other two as prose readings; it is not resolved by collapsing them into one type.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Representation` → Mathematical Space | The mathematical-space concept as a representational structure for locating, comparing, and relating elements. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` | Grouping: the system of signs, structures, and rules within which a space is expressed. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System | The specific representational system of a space: points, vectors, coordinates, relations, and operations. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` | Grouping: combinable constituents of the space system. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Point | A primitive element located in the space; its identity is fixed by relations, not by coordinates. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Vector | A directed element or displacement combining with points and scalars. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Coordinate | A numerical label assigned by a chart; a representation of a point, not the point itself. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Relation Symbol | A symbol for a structural relation such as distance, order, incidence, or inner product. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` | Grouping: the rules and structures constituting the space system. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure | The specific structure — topology, metric, order, algebra, measure, smoothness — that turns a set into a space. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` | Grouping: properties carried by the space structure and expressed through its representation. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Dimension | The intrinsic number of independent directions; not dependent on an ambient embedding. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Topology | The collection of open sets or neighborhood structure determining continuity and convergence. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Metric | A distance function inducing quantitative closeness and geometry. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Algebraic Structure | Operations and equational laws (addition, scalar multiplication, composition) that let elements combine. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Order | A relation organizing elements by precedence, hierarchy, or comparability. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Measure | An assignment of size, volume, or probability to subsets. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Completeness | The property that every Cauchy sequence converges within the space. |
+  | `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Smoothness | A compatible atlas of charts supporting differentiation. |
+
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > The primary risk is **reification**: treating a representation (coordinates, a metric, a topology) as the space itself. Coordinates are chart-dependent; the invariant content is the structure preserved under the allowed morphisms.
+
+  > **Pluralism.** “Space” names a family of structures, not one essence. Specifying the structure is part of the claim: Euclidean fixation, metric assumption, and visualization dependence are common obstacles to correct understanding.
+
+  > **Value.** Spaces compress target relations into a transportable structure, enabling theorems to travel across domains and making invariance, approximation, and prediction possible.
+
+  > **Limits.** Not every structure is spatial; category theory reframes objects by their morphisms; physical space is one modeled target among many; abstraction can hide target-specific content; and validation remains target-relative (internal consistency plus successful application), not a proof of ontological identity.
+END
 ---
 
 # Space
@@ -15,53 +64,7 @@ tags: [note, mathematics, space]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> The **mathematical-space** instance is the concept and formal construct of a set equipped with structure — topology, metric, order, algebraic operations, measure, or a smooth atlas — used to formalize **“where”**: proximity, continuity, combination, and arrangement. It is the general representational device under which particular spaces (Euclidean, metric, topological, vector, Hilbert, …) are instances.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: `Epistemic Representation` — specifically a `Representational System` through which points, relations, operations, and coordinates are encoded, interpreted, and manipulated.
-
-> `readable as` an `Epistemic Construction` (a mathematical `Concept`) when attention falls on its status as a constructed artifact, and `readable as` an `Ontic` `Structure` when a modeled target is taken to realize it. Representation is primary because the subject of this note is the formal structure that makes target relations expressible, not any one target that realizes it.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> No. Three readings are defensible: representation (the formal system), construction (the concept or artifact), and ontic structure (the structure a target realizes). The ambiguity is resolved by declaring `Epistemic Representation` primary and keeping the other two as prose readings; it is not resolved by collapsing them into one type.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Representation` → Mathematical Space | The mathematical-space concept as a representational structure for locating, comparing, and relating elements. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` | Grouping: the system of signs, structures, and rules within which a space is expressed. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System | The specific representational system of a space: points, vectors, coordinates, relations, and operations. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` | Grouping: combinable constituents of the space system. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Point | A primitive element located in the space; its identity is fixed by relations, not by coordinates. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Vector | A directed element or displacement combining with points and scalars. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Coordinate | A numerical label assigned by a chart; a representation of a point, not the point itself. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Representation Element` → Relation Symbol | A symbol for a structural relation such as distance, order, incidence, or inner product. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` | Grouping: the rules and structures constituting the space system. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure | The specific structure — topology, metric, order, algebra, measure, smoothness — that turns a set into a space. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` | Grouping: properties carried by the space structure and expressed through its representation. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Dimension | The intrinsic number of independent directions; not dependent on an ambient embedding. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Topology | The collection of open sets or neighborhood structure determining continuity and convergence. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Metric | A distance function inducing quantitative closeness and geometry. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Algebraic Structure | Operations and equational laws (addition, scalar multiplication, composition) that let elements combine. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Order | A relation organizing elements by precedence, hierarchy, or comparability. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Measure | An assignment of size, volume, or probability to subsets. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Completeness | The property that every Cauchy sequence converges within the space. |
-| `Epistemic Representation` → Mathematical Space → `Representational System` → Space Representation System → `Constitutive Substrate` → Space Structure → `Property` → Smoothness | A compatible atlas of charts supporting differentiation. |
-
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
-
-> The primary risk is **reification**: treating a representation (coordinates, a metric, a topology) as the space itself. Coordinates are chart-dependent; the invariant content is the structure preserved under the allowed morphisms.
-
-> **Pluralism.** “Space” names a family of structures, not one essence. Specifying the structure is part of the claim: Euclidean fixation, metric assumption, and visualization dependence are common obstacles to correct understanding.
-
-> **Value.** Spaces compress target relations into a transportable structure, enabling theorems to travel across domains and making invariance, approximation, and prediction possible.
-
-> **Limits.** Not every structure is spatial; category theory reframes objects by their morphisms; physical space is one modeled target among many; abstraction can hide target-specific content; and validation remains target-relative (internal consistency plus successful application), not a proof of ontological identity.
+(TBD)
 
 ## Mathematical Formulation
 

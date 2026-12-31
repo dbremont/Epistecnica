@@ -298,6 +298,42 @@ There are several kinds of mental representations beyond concepts, including:
 | Explanatory Circularity | Tautological Reasoning | A concept may be defined through a property and then invoked as an explanation of that same property, producing the appearance of explanation without identifying an independent mechanism. | Defining a group as economically dominant and then explaining its economic dominance by asserting that it belongs to that group. |
 | Model Dependence | Selective Representation | A concept's meaning and usefulness may depend on the wider conceptual framework in which it operates, limiting its adequacy when transferred to other contexts. | A classification of social classes developed for an industrial economy may inadequately represent social stratification in a predominantly agrarian society. |
 
+### Which note schema used - in order to document a concept?
+
+> A concept note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the concept's formulation questions hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this concept?
+  ...
+  ### What is its precising definition?
+  ...
+  ### What are its boundaries, invariances and equivalence classes?
+  ...
+  ### What is the critical conceptual evaluation of this concept?
+  ...
+END
+---
+
+# (Concept)
+
+> (Intro)
+
+## Formulation
+
+...
+
+## QA
+
+> ...
+
+## References
+
+- ...
+```
+
 ## References
 
 - Cognitive

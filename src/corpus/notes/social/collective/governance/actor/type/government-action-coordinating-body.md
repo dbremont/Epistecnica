@@ -4,6 +4,55 @@ qa:
   - A coordinating body has a mandate but no money and no staff of its own. What makes ministries and agencies actually align?
   - The body is the state's single counterpart to a cluster or a sector. What stops it from becoming another layer between the firms and the ministries it was meant to join?
   - Coordination is a process, not an organisation. When is a standing body the right form, and when is a temporary task group enough?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Government Action Coordinating Body belongs to the `Public Organization` social element type, Kind of `Committee`** — a body of members drawn from a larger whole, charged with preparing matters in a domain and reporting into the authority that constituted it. Its layer is **Ontic** where the members, the meetings and the action plans exist extra-mentally, and **Synontic** where its authority rests on the mandate and the recognition of the units it coordinates. Its facet is **political and administrative**: it is constituted to overcome the fragmentation of government action.
+
+  Readable secondarily as a `Task Group` when it is temporary and dissolves on delivery, and as an `Implementation Organization` when it carries its own delivery staff. Those are readings, not second roots; the tree below types the body once as the committee it is.
+
+  ### What is this social instance?
+
+  > A government-constituted coordinating body fixes *who makes the state act as one and how*: the convening authority and mandate, the ministries, agencies and subnational units that sit on it, the chair and secretariat, the working groups, the planning and conflict-resolution practices, the action plans and delivery reports it issues, and the relations to the executive, to the units it coordinates, and to the outside counterpart.
+
+  > Its whole constitution is its mandate and its membership. A body asked to coordinate a national strategy, a body asked to unblock a single project, a body asked to align a cluster's public services, and a body asked to track a cross-ministerial programme are different institutions with the same name; the first sets direction, the second removes a blockage, the third aligns services, the fourth monitors delivery.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one government action coordinating body type, decomposed at middle depth — its warrant, membership, activity, products and relations. Particular bodies are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body | Government body that aligns several public units around one action. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Mandate | The cross-cutting action the body is asked to coordinate: a strategy, a programme, a project, a place or a service. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Convening Authority | The executive office, minister or cabinet that constitutes the body and receives its reports. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration, decision powers and reporting duty of the body. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership | Grouping: which units sit. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Chair | The official who convenes, sets the agenda and speaks for the body; the level of the chair is the body's real authority. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Ministry Representative | The official empowered to commit a ministry's action, not merely to report it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Agency Representative | The official from the delivery or regulatory agency whose action the programme depends on. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Subnational Representative | The regional or municipal official whose jurisdiction carries part of the action. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, tracks commitments and drafts the reports. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` | Grouping: the work of the body. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Joint Planning | Turning the mandate into a shared action plan with owners and dates. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Conflict Resolution | Deciding or escalating when two units' actions collide. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Delivery Tracking | Monitoring commitments against the plan and naming what slipped. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Counterpart Engagement | Hearing the cluster, sector or investor the action serves and feeding it back into the plan. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product | Grouping: what the body issues. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Action Plan | The shared plan: actions, owners, dates and dependencies. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Coordination Decision | A ruling that binds the participating units, where the mandate grants one. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Delivery Report | The account of what was done, what slipped and who is answerable. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation | Grouping: the ties that give coordination force and limits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Executive | The office that constituted it and to which it reports. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Coordinated Units | The ministries, agencies and subnational governments whose action is aligned. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Outside Counterpart | The cluster, sector, firm or investor that deals with one government instead of several. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Legislature | The budget and oversight relation, where the body's programme needs appropriation or answers to a committee. |
+END
 ---
 
 # Government Action Coordinating Body
@@ -16,53 +65,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Government Action Coordinating Body belongs to the `Public Organization` social element type, Kind of `Committee`** — a body of members drawn from a larger whole, charged with preparing matters in a domain and reporting into the authority that constituted it. Its layer is **Ontic** where the members, the meetings and the action plans exist extra-mentally, and **Synontic** where its authority rests on the mandate and the recognition of the units it coordinates. Its facet is **political and administrative**: it is constituted to overcome the fragmentation of government action.
-
-Readable secondarily as a `Task Group` when it is temporary and dissolves on delivery, and as an `Implementation Organization` when it carries its own delivery staff. Those are readings, not second roots; the tree below types the body once as the committee it is.
-
-### What is this social instance?
-
-> A government-constituted coordinating body fixes *who makes the state act as one and how*: the convening authority and mandate, the ministries, agencies and subnational units that sit on it, the chair and secretariat, the working groups, the planning and conflict-resolution practices, the action plans and delivery reports it issues, and the relations to the executive, to the units it coordinates, and to the outside counterpart.
-
-> Its whole constitution is its mandate and its membership. A body asked to coordinate a national strategy, a body asked to unblock a single project, a body asked to align a cluster's public services, and a body asked to track a cross-ministerial programme are different institutions with the same name; the first sets direction, the second removes a blockage, the third aligns services, the fourth monitors delivery.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one government action coordinating body type, decomposed at middle depth — its warrant, membership, activity, products and relations. Particular bodies are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a kind, a part, a role, an activity, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body | Government body that aligns several public units around one action. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant | The instrument that constitutes the body and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Mandate | The cross-cutting action the body is asked to coordinate: a strategy, a programme, a project, a place or a service. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Convening Authority | The executive office, minister or cabinet that constitutes the body and receives its reports. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Warrant `(→ Part)` Terms Of Reference | The scope, duration, decision powers and reporting duty of the body. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership | Grouping: which units sit. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Chair | The official who convenes, sets the agenda and speaks for the body; the level of the chair is the body's real authority. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Ministry Representative | The official empowered to commit a ministry's action, not merely to report it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Agency Representative | The official from the delivery or regulatory agency whose action the programme depends on. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Subnational Representative | The regional or municipal official whose jurisdiction carries part of the action. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Membership `(→ Part)` Secretariat | The staff that prepares the agenda, tracks commitments and drafts the reports. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` | Grouping: the work of the body. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Joint Planning | Turning the mandate into a shared action plan with owners and dates. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Conflict Resolution | Deciding or escalating when two units' actions collide. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Delivery Tracking | Monitoring commitments against the plan and naming what slipped. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` `Activity` `(→ Kind)` Counterpart Engagement | Hearing the cluster, sector or investor the action serves and feeding it back into the plan. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product | Grouping: what the body issues. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Action Plan | The shared plan: actions, owners, dates and dependencies. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Coordination Decision | A ruling that binds the participating units, where the mandate grants one. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Product `(→ Part)` Delivery Report | The account of what was done, what slipped and who is answerable. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation | Grouping: the ties that give coordination force and limits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Executive | The office that constituted it and to which it reports. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Coordinated Units | The ministries, agencies and subnational governments whose action is aligned. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Outside Counterpart | The cluster, sector, firm or investor that deals with one government instead of several. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Committee `(→ Kind)` Government Action Coordinating Body `(→ Part)` Relation `(→ Part)` Legislature | The budget and oversight relation, where the body's programme needs appropriation or answers to a committee. |
+(TBD)
 
 ## Forms
 

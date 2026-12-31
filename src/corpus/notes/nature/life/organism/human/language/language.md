@@ -1,5 +1,54 @@
 ---
 tags: [note, nature, natural-system, human, cognition, linguistics, language]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Natural System` at meso level of organization (System category), per the Tabular view.
+
+  ### What is this natural instance?
+
+  > ¿What is the Language System?  ¿What’s the relation of the **Language System** vs **Communication System (Signal Transmission)**? ¿How **language** get **acquired**?
+  >
+
+  > A **language** is, according to Chomsky, a **state** obtained by a specific **mental computational system** that develops naturally and whose exact parameters are set by the **linguistic environment** that the individual is exposed to as a child.
+  >
+
+  > Language is a good crutch(muletilla) to compensate for a lack of understanding (complete world model).
+  >
+
+  > **Language** is a **horrible way** to describe **our internal model of the world**. Much of our knowledge cannot be accurately expressed in language. If it were, we could learn everything from books. But for most things, we need **practical experience**.
+  >
+
+  > **Language** discretizes knowledge, which makes it easier to store knowledge compactly but also makes it **inaccurate**.
+  >
+
+  > **Communication**: Language's primary function is to allow people to communicate with each other. It enables individuals to express their thoughts, ideas, emotions, and intentions to others, facilitating social interactions and relationships.
+  >
+
+  > Can the idea of  **`reference frames`** be used in **`linguistics`**?
+  >
+
+  > The study of language has, as Chomsky states, three aspects: determining what the system of knowledge a language user has consists of, how that knowledge is acquired, and how that knowledge is used.
+  >
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
+  natural instance. Root row below binds the placeholder; expansion not yet worked.
+
+  | Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | **Language** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
+
+  Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
+  Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
+  Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
+
+  Secondary readings (kept as prose, never merged into the tree): readable as technique —
+  methods transforming or measuring this instance decompose under the technicarum grammar;
+  readable as social — actors and institutions drawn around it under the socialium grammar;
+  readable as epistemic — models and warrants about it under the epistemicarum grammar.
+END
 ---
 
 # Language
@@ -8,53 +57,7 @@ tags: [note, nature, natural-system, human, cognition, linguistics, language]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Natural System` at meso level of organization (System category), per the Tabular view.
-
-### What is this natural instance?
-
-> ¿What is the Language System?  ¿What’s the relation of the **Language System** vs **Communication System (Signal Transmission)**? ¿How **language** get **acquired**?
->
-
-> A **language** is, according to Chomsky, a **state** obtained by a specific **mental computational system** that develops naturally and whose exact parameters are set by the **linguistic environment** that the individual is exposed to as a child.
->
-
-> Language is a good crutch(muletilla) to compensate for a lack of understanding (complete world model).
->
-
-> **Language** is a **horrible way** to describe **our internal model of the world**. Much of our knowledge cannot be accurately expressed in language. If it were, we could learn everything from books. But for most things, we need **practical experience**.
->
-
-> **Language** discretizes knowledge, which makes it easier to store knowledge compactly but also makes it **inaccurate**.
->
-
-> **Communication**: Language's primary function is to allow people to communicate with each other. It enables individuals to express their thoughts, ideas, emotions, and intentions to others, facilitating social interactions and relationships.
->
-
-> Can the idea of  **`reference frames`** be used in **`linguistics`**?
->
-
-> The study of language has, as Chomsky states, three aspects: determining what the system of knowledge a language user has consists of, how that knowledge is acquired, and how that knowledge is used.
->
-
-### What is the recursive instance decomposition of this natural instance?
-
-Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
-natural instance. Root row below binds the placeholder; expansion not yet worked.
-
-| Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
-| --- | --- | --- | --- |
-| **Language** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
-
-Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
-Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
-Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
-
-Secondary readings (kept as prose, never merged into the tree): readable as technique —
-methods transforming or measuring this instance decompose under the technicarum grammar;
-readable as social — actors and institutions drawn around it under the socialium grammar;
-readable as epistemic — models and warrants about it under the epistemicarum grammar.
+(TBD)
 
 ## QA
 

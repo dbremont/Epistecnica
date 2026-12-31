@@ -4,6 +4,51 @@ qa:
   - A GIRE holds facilities and skills that no firm or university will carry alone. Who decides which technology it is for, and how does the establishment avoid becoming one customer's laboratory?
   - The class survives by renaming and merging — RAE into QinetiQ and Dstl, NACA into NASA, NAL into JAXA. What is lost when a national establishment is absorbed into a larger agency?
   - Government research establishments are judged by national capability, not by return. How would anyone know if the capability was not worth its cost?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **A GIRE belongs to the `Public Organization` social element type, Kind of `Public Agency`** — the operational arm executing a mandated function at arm's length from the ministry that owns the policy. Its layer is **Ontic** where the laboratories, wind tunnels, prototypes and staff exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and the standing of its technical judgement. Its facet is **political and technical**: the state constitutes it to hold a capability, and the capability is technical.
+
+  Readable secondarily as a **Research Institute** or a **Research Organization** — the actor kind the corpus uses for institutes — and as an **Implementation Organization** where its programmes are delivered to industry. Those are readings, not second roots; the tree below types it once as the public agency it is.
+
+  ### What is this social instance?
+
+  > A public establishment with a triple mandate: **research** (basic, exploratory and applied), **engineering** (design, development, prototyping and experimentation), and **testing** (laboratories, experimental facilities, wind tunnels and test equipment), joined to industry through research contracts, technical cooperation, technology transfer and support. Its human capital is the specialised scientists, engineers and technicians who operate the facilities and hold the tacit knowledge.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one GIRE type, decomposed at middle depth — its warrant, capabilities, facilities, people and relations. Particular establishments are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a capability, a facility class, a role or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment | Public establishment holding national capability in a strategic technical domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant | The instrument that constitutes the establishment and bounds it. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Mandate | The strategic technical domain and the national capability the establishment is charged with. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Sponsoring Ministry | The ministry that owns the policy, the budget and the appointment. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Legal Form | The statute, agency form or incorporated status under which it operates. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability | Grouping: what the establishment can do. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Research | Basic, exploratory and applied research in the domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Engineering | Design, development, prototyping and experimentation. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Testing | Qualification, certification support and measurement in specialised facilities. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Technology Transfer | Contracts, cooperation and the movement of results into industry. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility | Grouping: the long-lived infrastructure of the capability. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Laboratory | The specialised laboratories of the domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Wind Tunnel | The aerodynamic and propulsion test facilities of the aerospace archetype. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Test Rig | Structural, material, engine and environmental test equipment. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People | Grouping: the human capital the facilities require. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Research Scientist | The scientists who produce and interpret the results. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Engineer | The engineers who design, build and run the experiments. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Technician | The technicians who operate and maintain the facilities. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation | Grouping: the ties that give the capability its use and limits. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Industry | The firms that use the facilities, contract the work and absorb the transfer. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` University | The academic partners that supply research and people. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Ministry | The sponsor that sets the mandate and the budget. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Foreign Counterpart | The establishments abroad with which facilities, data and standards are shared. |
+END
 ---
 
 # Government Industrial Research Establishment (GIRE)
@@ -16,49 +61,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**A GIRE belongs to the `Public Organization` social element type, Kind of `Public Agency`** — the operational arm executing a mandated function at arm's length from the ministry that owns the policy. Its layer is **Ontic** where the laboratories, wind tunnels, prototypes and staff exist extra-mentally, and **Synontic** where its authority rests on the statutory mandate and the standing of its technical judgement. Its facet is **political and technical**: the state constitutes it to hold a capability, and the capability is technical.
-
-Readable secondarily as a **Research Institute** or a **Research Organization** — the actor kind the corpus uses for institutes — and as an **Implementation Organization** where its programmes are delivered to industry. Those are readings, not second roots; the tree below types it once as the public agency it is.
-
-### What is this social instance?
-
-> A public establishment with a triple mandate: **research** (basic, exploratory and applied), **engineering** (design, development, prototyping and experimentation), and **testing** (laboratories, experimental facilities, wind tunnels and test equipment), joined to industry through research contracts, technical cooperation, technology transfer and support. Its human capital is the specialised scientists, engineers and technicians who operate the facilities and hold the tacit knowledge.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one GIRE type, decomposed at middle depth — its warrant, capabilities, facilities, people and relations. Particular establishments are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a kind, a capability, a facility class, a role or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment | Public establishment holding national capability in a strategic technical domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant | The instrument that constitutes the establishment and bounds it. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Mandate | The strategic technical domain and the national capability the establishment is charged with. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Sponsoring Ministry | The ministry that owns the policy, the budget and the appointment. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Warrant `(→ Part)` Legal Form | The statute, agency form or incorporated status under which it operates. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability | Grouping: what the establishment can do. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Research | Basic, exploratory and applied research in the domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Engineering | Design, development, prototyping and experimentation. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Testing | Qualification, certification support and measurement in specialised facilities. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Capability `(→ Part)` Technology Transfer | Contracts, cooperation and the movement of results into industry. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility | Grouping: the long-lived infrastructure of the capability. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Laboratory | The specialised laboratories of the domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Wind Tunnel | The aerodynamic and propulsion test facilities of the aerospace archetype. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Facility `(→ Part)` Test Rig | Structural, material, engine and environmental test equipment. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People | Grouping: the human capital the facilities require. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Research Scientist | The scientists who produce and interpret the results. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Engineer | The engineers who design, build and run the experiments. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` People `(→ Part)` Technician | The technicians who operate and maintain the facilities. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation | Grouping: the ties that give the capability its use and limits. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Industry | The firms that use the facilities, contract the work and absorb the transfer. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` University | The academic partners that supply research and people. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Ministry | The sponsor that sets the mandate and the budget. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Public Agency `(→ Kind)` Government Industrial Research Establishment `(→ Part)` Relation `(→ Part)` Foreign Counterpart | The establishments abroad with which facilities, data and standards are shared. |
+(TBD)
 
 ## Institutional dimensions
 

@@ -4,6 +4,29 @@ qa:
  - Is a string trimmer a consumer good or a capital good? The household buys one article; the landscaper buys a fleet and prices it by the hour. Does the classification change anything beyond the warranty?
  - The two-stroke engine is light and cheap but dirty, while the battery is clean at the point of use but moves the burden to the cell supply chain and the grid. Which accounting settles the comparison?
  - The cutting line is a consumable that wears out against the machine's own value proposition. Does that make the trimmer a razor-and-blades market, or is the line too cheap to lock anyone in?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **String Trimmer belongs to the `Product` social element type** — the exchangeable outcome of production offered into a market; a good. Readable secondarily as a `Machine` — the powered hand-held implement of garden and landscape maintenance. Its layer is **Multi**: ontic in the engine or motor, shaft and cutting head; synontic in the power rating, the brand, the warranty and the safety certification. Its facet is **economic first, technical second**.
+
+  It is not a service: the article is sold, owned, fuelled and repaired. It is not a system: the maintenance system is the assembly of mower, trimmer, blower, edger and the operator around them. The good is the trimmer itself.
+
+  ### What is this social instance?
+
+  > A string trimmer fixes *what is exchanged*: the machine, its power class, the cutting width it is sold against, and the consumables it needs. The household buys it for the edges the mower cannot reach; the landscaper buys it as a capital input and prices it by the hour; the municipality buys it against a noise and emissions specification.
+
+  ### What is the good classification?
+
+  | Dimension | Classification |
+  |---|---|
+  | **Excludability and rivalry** | Private: excludable and rival |
+  | **Durability** | Durable: several seasons of use, with wear parts |
+  | **Tangibility** | Tangible |
+  | **Production process** | Secondary/manufactured; consumer good for households, capital good for landscapers and municipalities |
+  | **Use** | Final for households; intermediate for landscape, horticulture and grounds maintenance |
+  | **Complementarity** | Nylon line, two-stroke fuel and oil, batteries and chargers, blades, PPE, servicing |
+  | **Customs heading** | HS 8467 — hand tools with a self-contained motor; petrol trimmers in 8467.89, electric in 8467.29 |
+END
 ---
 
 # String Trimmer (Motoguadaña)
@@ -14,27 +37,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**String Trimmer belongs to the `Product` social element type** — the exchangeable outcome of production offered into a market; a good. Readable secondarily as a `Machine` — the powered hand-held implement of garden and landscape maintenance. Its layer is **Multi**: ontic in the engine or motor, shaft and cutting head; synontic in the power rating, the brand, the warranty and the safety certification. Its facet is **economic first, technical second**.
-
-It is not a service: the article is sold, owned, fuelled and repaired. It is not a system: the maintenance system is the assembly of mower, trimmer, blower, edger and the operator around them. The good is the trimmer itself.
-
-### What is this social instance?
-
-> A string trimmer fixes *what is exchanged*: the machine, its power class, the cutting width it is sold against, and the consumables it needs. The household buys it for the edges the mower cannot reach; the landscaper buys it as a capital input and prices it by the hour; the municipality buys it against a noise and emissions specification.
-
-### What is the good classification?
-
-| Dimension | Classification |
-|---|---|
-| **Excludability and rivalry** | Private: excludable and rival |
-| **Durability** | Durable: several seasons of use, with wear parts |
-| **Tangibility** | Tangible |
-| **Production process** | Secondary/manufactured; consumer good for households, capital good for landscapers and municipalities |
-| **Use** | Final for households; intermediate for landscape, horticulture and grounds maintenance |
-| **Complementarity** | Nylon line, two-stroke fuel and oil, batteries and chargers, blades, PPE, servicing |
-| **Customs heading** | HS 8467 — hand tools with a self-contained motor; petrol trimmers in 8467.89, electric in 8467.29 |
+(TBD)
 
 ## Classes and parts
 

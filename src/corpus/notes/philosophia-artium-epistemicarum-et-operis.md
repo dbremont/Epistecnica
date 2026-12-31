@@ -634,18 +634,36 @@ Epistemic Element (parent)
 
 ### Which note schema used - in order to document an epistemic element?
 
-```bash
+> An epistemic note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the five-question epistemic formulation hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this epistemic instance?
+  ...
+  ### What epistemic element type does this epistemic instance belong to?
+  ...
+  ### Is the type of this `epistemic element instance` ambiguous?
+  ...
+  ### What is the recursive instance decomposition of this epistemic instance?
+  ...
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+  ...
+END
+---
+
 # (Epistemic Element)
 
 > (Intro)
 
 ## Formulation
 
-### What is this epistemic instance?
-### What epistemic element type does this epistemic instance belong to?
-### Is the type of this `epistemic element instance` ambiguous?
-### What is the recursive instance decomposition of this epistemic instance?
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
+...
+
+## QA
+
+> ...
 
 ## References
 

@@ -4,6 +4,19 @@ qa:
  - Is the equestrian order a class or a status order?
  - Why did the equites become the administrative cadre of the empire rather than a party in the senatorial contest?
  - Did the order disappear in the late empire, or was it absorbed into the senatorial aristocracy?
+decomposition: BEGIN
+  ### What is this social instance?
+
+  > The body of Roman citizens admitted to the equestrian status: an order defined by a property qualification, free birth, public function and — under the Empire — the emperor's recognition. Its members were the *publicani* of the Republic, the procurators and prefects of the Empire, and the municipal elites from whom both were drawn. The order was a career and a legal standing; its economic role was a consequence, not the definition.
+
+  ### What type of social element does this instance belong to?
+
+  **Equites belongs to `Social Compound` as its primary kind** — an aggregate of persons, families and careers constituted by a census, a legal privilege and a public function. See [Collective](/view.html?p=notes/social/collective/readme.md). Its layer is **Ontic** where the census, the ring and the offices exist, and **Synontic** where the standing is a matter of public recognition. Its facet is **legal–constitutional first, economic second**.
+
+  > The **Stratum** reading applies and is stated, not used as a second root: the order ranks its holders above the ordinary citizen and below the senator on a scale of census and standing, but the ranking is a threshold, not a degree — a family held the status or it did not. The `Social Property` is the conferred status itself. The note is typed once as the compound it is; "stratum" is the shelf's reading.
+
+  > It is **not a class** in the production sense: the equites were not defined by owning the means of production or by selling labour. Rich and less rich, financiers and officers, senators' sons and municipal notables all sat inside the order. The boundary was the census and the emperor's favour, not the economy.
+END
 ---
 
 # Equites
@@ -14,17 +27,7 @@ qa:
 
 ## Formulation
 
-### What is this social instance?
-
-> The body of Roman citizens admitted to the equestrian status: an order defined by a property qualification, free birth, public function and — under the Empire — the emperor's recognition. Its members were the *publicani* of the Republic, the procurators and prefects of the Empire, and the municipal elites from whom both were drawn. The order was a career and a legal standing; its economic role was a consequence, not the definition.
-
-### What type of social element does this instance belong to?
-
-**Equites belongs to `Social Compound` as its primary kind** — an aggregate of persons, families and careers constituted by a census, a legal privilege and a public function. See [Collective](/view.html?p=notes/social/collective/readme.md). Its layer is **Ontic** where the census, the ring and the offices exist, and **Synontic** where the standing is a matter of public recognition. Its facet is **legal–constitutional first, economic second**.
-
-> The **Stratum** reading applies and is stated, not used as a second root: the order ranks its holders above the ordinary citizen and below the senator on a scale of census and standing, but the ranking is a threshold, not a degree — a family held the status or it did not. The `Social Property` is the conferred status itself. The note is typed once as the compound it is; "stratum" is the shelf's reading.
-
-> It is **not a class** in the production sense: the equites were not defined by owning the means of production or by selling labour. Rich and less rich, financiers and officers, senators' sons and municipal notables all sat inside the order. The boundary was the census and the emperor's favour, not the economy.
+(TBD)
 
 ## The early order
 

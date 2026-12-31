@@ -5,6 +5,52 @@ qa:
  - Why does selectivity — a target the human cell does not have — matter more for antibiotics than for any other drug class?
  - Is resistance a failure of the drug or a consequence of using it?
  - Why is a broad-spectrum antibiotic not automatically better than a narrow one?
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **An antibiotic belongs to the `Constitutive Technical Object` technical element type — a kind of drug substance, the active principle of an antibacterial pharmaceutical product.**
+
+  It is constitutive because the substance is what carries the action and is never delivered alone: it is formulated, dosed and prescribed, and the product is what the patient receives. Readable secondarily as a `Technical Element Set` when the class is read as an arsenal — the families, the spectrum, the stewardship rule and the resistance surveillance are distinct elements held together by one purpose. Those readings are prose here, not additional roots.
+
+  It is distinct from a **fine chemical** (the same molecule read by its specification), from a **pharmaceutical product** (the formulated article), and from a **disinfectant** (a biocide applied outside the body, with no selective target and no systemic dose).
+
+  ### What is this technical instance?
+
+  > The antibacterial families — natural, semisynthetic and synthetic — read by their mechanism: the β-lactams that stop the cell wall from cross-linking, the glycopeptides that bind its precursor, the aminoglycosides and tetracyclines and macrolides that stop the ribosome at different sites, the quinolones that trap the DNA-enzyme complex, the sulfonamides that block the folate pathway, the polymyxins that disrupt the membrane, and the oxazolidinones and rifamycins that stop transcription. Each family has a spectrum, a route, a toxicity and a resistance profile, and the choice among them is a decision about the pathogen, the site and the patient.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: the drug class — its kinds by mechanism, the properties by which a member is chosen, the mechanism it runs, and the population-and-prescriber bound that makes resistance a property of the class rather than of the molecule. The formulation and the disease are separate elements.
+  >
+  > Stopping rule: a row is terminal when it names a family, a mechanism, a measured property or a named bound.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the drug *inhibits* its target; the prescriber *selects* the family; the population *selects* the resistant variant.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Antibiotic | The antibacterial drug class, defined by a target absent in the human cell. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` | Grouping: the families, read by mechanism. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Cell-Wall Synthesis Inhibitor | β-lactams and glycopeptides: the wall is built, cross-linked or bound, and the cell lyses. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Ribosome Inhibitor | Aminoglycosides, tetracyclines, macrolides, lincosamides and oxazolidinones: protein synthesis stops at a bacterial-specific site. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Nucleic-Acid Synthesis Inhibitor | Quinolones and rifamycins: replication and transcription are blocked. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Folate Pathway Inhibitor | Sulfonamides and trimethoprim: the bacterial folate synthesis route is interrupted. |
+  | `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Membrane Disruptor | Polymyxins and daptomycin: the bacterial membrane is made permeable. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` | Grouping: how the family produces its effect. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Selective Toxicity | The target exists in the bacterium and not in the human cell — the property the whole class depends on. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Bactericidal Action | The drug kills rather than merely arrests growth — required where host defence cannot clear the infection. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Bacteriostatic Action | The drug arrests growth and leaves clearance to the immune system — sufficient, and sometimes preferable, in the right site. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Parameter` | Grouping: the properties by which a member is chosen. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Spectrum | The range of organisms covered — narrow, broad, Gram-positive, Gram-negative, anaerobic, mycobacterial. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Pharmacokinetics | Absorption, distribution, metabolism and excretion — what decides the dose and the interval. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Tissue Penetration | Whether the drug reaches the site of infection — the reason a susceptible organism can still fail to respond. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Toxicity | The adverse effects that limit the dose — renal, hepatic, neurological, haematological. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Constraint` | Grouping: the bounds the class works inside. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Resistance | The heritable loss of susceptibility, selected by use and transferred between organisms. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Resistance Gene Pool | The shared reservoir of resistance determinants that makes one drug's use affect another's usefulness. |
+  | `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Stewardship | The prescribing rule that treats the drug as a common-pool resource rather than a private one. |
+END
 ---
 
 # Antibiotic
@@ -15,50 +61,7 @@ qa:
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**An antibiotic belongs to the `Constitutive Technical Object` technical element type — a kind of drug substance, the active principle of an antibacterial pharmaceutical product.**
-
-It is constitutive because the substance is what carries the action and is never delivered alone: it is formulated, dosed and prescribed, and the product is what the patient receives. Readable secondarily as a `Technical Element Set` when the class is read as an arsenal — the families, the spectrum, the stewardship rule and the resistance surveillance are distinct elements held together by one purpose. Those readings are prose here, not additional roots.
-
-It is distinct from a **fine chemical** (the same molecule read by its specification), from a **pharmaceutical product** (the formulated article), and from a **disinfectant** (a biocide applied outside the body, with no selective target and no systemic dose).
-
-### What is this technical instance?
-
-> The antibacterial families — natural, semisynthetic and synthetic — read by their mechanism: the β-lactams that stop the cell wall from cross-linking, the glycopeptides that bind its precursor, the aminoglycosides and tetracyclines and macrolides that stop the ribosome at different sites, the quinolones that trap the DNA-enzyme complex, the sulfonamides that block the folate pathway, the polymyxins that disrupt the membrane, and the oxazolidinones and rifamycins that stop transcription. Each family has a spectrum, a route, a toxicity and a resistance profile, and the choice among them is a decision about the pathogen, the site and the patient.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: the drug class — its kinds by mechanism, the properties by which a member is chosen, the mechanism it runs, and the population-and-prescriber bound that makes resistance a property of the class rather than of the molecule. The formulation and the disease are separate elements.
->
-> Stopping rule: a row is terminal when it names a family, a mechanism, a measured property or a named bound.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the drug *inhibits* its target; the prescriber *selects* the family; the population *selects* the resistant variant.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Antibiotic | The antibacterial drug class, defined by a target absent in the human cell. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` | Grouping: the families, read by mechanism. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Cell-Wall Synthesis Inhibitor | β-lactams and glycopeptides: the wall is built, cross-linked or bound, and the cell lyses. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Ribosome Inhibitor | Aminoglycosides, tetracyclines, macrolides, lincosamides and oxazolidinones: protein synthesis stops at a bacterial-specific site. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Nucleic-Acid Synthesis Inhibitor | Quinolones and rifamycins: replication and transcription are blocked. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Folate Pathway Inhibitor | Sulfonamides and trimethoprim: the bacterial folate synthesis route is interrupted. |
-| `Constitutive Technical Object` → Antibiotic → `Constitutive Technical Object` → Membrane Disruptor | Polymyxins and daptomycin: the bacterial membrane is made permeable. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` | Grouping: how the family produces its effect. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Selective Toxicity | The target exists in the bacterium and not in the human cell — the property the whole class depends on. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Bactericidal Action | The drug kills rather than merely arrests growth — required where host defence cannot clear the infection. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Mechanism` → Bacteriostatic Action | The drug arrests growth and leaves clearance to the immune system — sufficient, and sometimes preferable, in the right site. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Parameter` | Grouping: the properties by which a member is chosen. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Spectrum | The range of organisms covered — narrow, broad, Gram-positive, Gram-negative, anaerobic, mycobacterial. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Pharmacokinetics | Absorption, distribution, metabolism and excretion — what decides the dose and the interval. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Tissue Penetration | Whether the drug reaches the site of infection — the reason a susceptible organism can still fail to respond. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Parameter` → Toxicity | The adverse effects that limit the dose — renal, hepatic, neurological, haematological. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Constraint` | Grouping: the bounds the class works inside. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Resistance | The heritable loss of susceptibility, selected by use and transferred between organisms. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Resistance Gene Pool | The shared reservoir of resistance determinants that makes one drug's use affect another's usefulness. |
-| `Constitutive Technical Object` → Antibiotic → `Technical Constraint` → Stewardship | The prescribing rule that treats the drug as a common-pool resource rather than a private one. |
+(TBD)
 
 ## The Families
 

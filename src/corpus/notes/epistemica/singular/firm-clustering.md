@@ -1,5 +1,25 @@
 ---
 tags: [note, clustering, firms, 10-k, method]
+decomposition: BEGIN
+  ### What epistemic element type does this epistemic instance belong to?
+
+  **Firm Clustering belongs to the `Epistemic Activity (Process)` epistemic element type — ordered tool applications forming a classification process.**
+
+  ### What is this epistemic instance?
+
+  > SEC filings feed a text pipeline (spaCy config plus notebooks) that clusters firms empirically, testing where official taxonomies hold and where they break. Classification assigns firms to one or more categories — industry, sector, subsector or strategic group — by primary revenue source, input-output relations, production technologies, customer base or strategic behaviour.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: one pipeline, decomposed at shallow depth — the process plus its source, tool, and output constituents. Instance Tree Path holds instances only.
+
+  | Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | Firm Clustering | Empirical firm-classification process. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process)` |
+  | Firm Clustering → SEC Filings Corpus | 10-K evidence artifact feeding the pipeline. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+  | Firm Clustering → Clustering Configuration | spaCy pipeline configuration tool. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+  | Firm Clustering → Cluster Map | Empirical grouping output artifact. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+END
 ---
 
 # Firm Clustering
@@ -8,24 +28,7 @@ tags: [note, clustering, firms, 10-k, method]
 
 ## Formulation
 
-### What epistemic element type does this epistemic instance belong to?
-
-**Firm Clustering belongs to the `Epistemic Activity (Process)` epistemic element type — ordered tool applications forming a classification process.**
-
-### What is this epistemic instance?
-
-> SEC filings feed a text pipeline (spaCy config plus notebooks) that clusters firms empirically, testing where official taxonomies hold and where they break. Classification assigns firms to one or more categories — industry, sector, subsector or strategic group — by primary revenue source, input-output relations, production technologies, customer base or strategic behaviour.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: one pipeline, decomposed at shallow depth — the process plus its source, tool, and output constituents. Instance Tree Path holds instances only.
-
-| Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
-| --- | --- | --- | --- |
-| Firm Clustering | Empirical firm-classification process. | Agency | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process)` |
-| Firm Clustering → SEC Filings Corpus | 10-K evidence artifact feeding the pipeline. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
-| Firm Clustering → Clustering Configuration | spaCy pipeline configuration tool. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
-| Firm Clustering → Cluster Map | Empirical grouping output artifact. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+(TBD)
 
 ## Classification questions
 

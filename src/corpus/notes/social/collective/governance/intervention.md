@@ -1,5 +1,10 @@
 ---
 tags: [note, social, unfinished]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Agentic Intervention belongs to the `Activity` social element type (Action)** — a coarse bundle of granular actions sustained over time to transform a social region. It is organized through Agenda, Program, and Project (Action Organization) and guided by transformation frameworks ([TP-SF-ATF](/view.html?p=notes/social/dynamic/action/guidance/change-framework.md), [Change Toolkit Foundation](/view.html?p=notes/social/dynamic/action/guidance/social-region-change-toolkit-foundation.md)) and intervention principles ([Social Action Principle](/view.html?p=notes/social/dynamic/action/guidance/social-action-principle.md)) — never by a single decision or instrument. Its layer is **Ontic**: the doings exist extra-mentally. See [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) for the grammar.
+END
 ---
 # Agentic Intervention
 
@@ -30,9 +35,7 @@ Actor:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Agentic Intervention belongs to the `Activity` social element type (Action)** — a coarse bundle of granular actions sustained over time to transform a social region. It is organized through Agenda, Program, and Project (Action Organization) and guided by transformation frameworks ([TP-SF-ATF](/view.html?p=notes/social/dynamic/action/guidance/change-framework.md), [Change Toolkit Foundation](/view.html?p=notes/social/dynamic/action/guidance/social-region-change-toolkit-foundation.md)) and intervention principles ([Social Action Principle](/view.html?p=notes/social/dynamic/action/guidance/social-action-principle.md)) — never by a single decision or instrument. Its layer is **Ontic**: the doings exist extra-mentally. See [Philosophia Socialium et Operis](/view.html?p=notes/philosophia-socialium-et-operis.md) for the grammar.
+(TBD)
 
 ## What are the deepest underlying types of principles that guide intervention in a social region?
 

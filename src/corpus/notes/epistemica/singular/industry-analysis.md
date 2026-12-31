@@ -1,5 +1,25 @@
 ---
 tags: [note, industry, analysis, toolkit, swot]
+decomposition: BEGIN
+  ### What epistemic element type does this epistemic instance belong to?
+
+  **Industry Analysis belongs to the `Epistemic Framework` epistemic element type — an abstract system structuring interpretation and reasoning.**
+
+  ### What is this epistemic instance?
+
+  > The framework spaces analysis (market structure, value chain, competition, demand, technology, regulation and macro-geopolitics), method (case, comparison, estimation, clustering, mapping) and framework selection (fit of lens to question) for industry inquiry.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: one framework, decomposed at shallow depth — the framework plus its lens constituents. Instance Tree Path holds instances only.
+
+  | Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | Industry Analysis | Lens system for industry inquiry. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Framework` |
+  | Industry Analysis → SWOT Lens | Strength-weakness-opportunity-threat cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+  | Industry Analysis → Five Forces Lens | Competitive-force cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+  | Industry Analysis → Value Chain Lens | Activity-chain cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+END
 ---
 
 # Industry Analysis
@@ -8,24 +28,7 @@ tags: [note, industry, analysis, toolkit, swot]
 
 ## Formulation
 
-### What epistemic element type does this epistemic instance belong to?
-
-**Industry Analysis belongs to the `Epistemic Framework` epistemic element type — an abstract system structuring interpretation and reasoning.**
-
-### What is this epistemic instance?
-
-> The framework spaces analysis (market structure, value chain, competition, demand, technology, regulation and macro-geopolitics), method (case, comparison, estimation, clustering, mapping) and framework selection (fit of lens to question) for industry inquiry.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: one framework, decomposed at shallow depth — the framework plus its lens constituents. Instance Tree Path holds instances only.
-
-| Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
-| --- | --- | --- | --- |
-| Industry Analysis | Lens system for industry inquiry. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Framework` |
-| Industry Analysis → SWOT Lens | Strength-weakness-opportunity-threat cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
-| Industry Analysis → Five Forces Lens | Competitive-force cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
-| Industry Analysis → Value Chain Lens | Activity-chain cut. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Tool` |
+(TBD)
 
 ## Industry
 

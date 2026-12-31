@@ -1,5 +1,52 @@
 ---
 tags: [note, agro, herbicide, agrochemical, plant-protection, glyphosate]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Glyphosate belongs to the `Constitutive Technical Object` technical element type — a material that constitutes a larger technical object or system, here the crop-protection programme.**
+
+  It is a constitutive object because it does not act by itself: the formulated product, the sprayer and the timing are what operate, and the molecule is the active constituent. Readable as a `Technical Practice` when the weed-control programme is considered, and as a `Technical Constraint` on the cropping system when resistance is the question. Those readings are prose, not second roots.
+
+  The boundary against a **fertilizer** is the purpose: a fertilizer supplies a nutrient the plant needs, a herbicide removes a competitor. The boundary against a **contact herbicide** is the translocation: glyphosate moves to the growing points, which is why it kills a perennial's root and not just its leaf.
+
+  ### What is this technical instance?
+
+  > The acid and its isopropylamine, potassium and ammonium salts, formulated with surfactants that let the droplet wet the leaf and carry the molecule through the cuticle. It is applied to foliage, translocated in the phloem to meristems and roots, and it inhibits EPSP synthase, the enzyme that condenses shikimate-3-phosphate with phosphoenolpyruvate in the pathway that makes the aromatic amino acids. The plant stops growing and dies over one to three weeks.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: the active substance and its formulation, the mechanism it runs, the tolerant crop it enables, the parameters that decide its fate, and the constraints it meets. The sprayer, the farm programme and the regulatory dossier are separate elements.
+  >
+  > Stopping rule: a row is terminal when it names a form, a mechanism, a measured parameter or a named constraint.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+  >
+  > Verbs: the salt *dissolves*; the surfactant *wets*; the molecule *inhibits* the enzyme; the crop trait *tolerates* it.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Glyphosate | The active substance N-(phosphonomethyl)glycine and the products built from it. |
+  | `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` | Grouping: the forms the substance is supplied in. |
+  | `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Glyphosate Acid | The free acid — low solubility, the form whose salts are made for formulation. |
+  | `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Isopropylamine Salt | The classic formulated salt, highly water-soluble. |
+  | `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Potassium Salt | The high-load salt used in concentrated and drift-reduced formulations. |
+  | `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Surfactant System | The wetter and penetrant that carries the molecule through the leaf cuticle. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` | Grouping: how the molecule kills. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → EPSP Synthase Inhibition | Blockade of the enzyme that condenses shikimate-3-phosphate and phosphoenolpyruvate. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → Shikimate Pathway Blockade | Aromatic amino acid synthesis stops, and the plant cannot make proteins or lignins. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → Systemic Translocation | Phloem movement from the treated leaf to meristems and roots — the reason perennials die. |
+  | `Constitutive Technical Object` → Glyphosate → `Production Technical Object` | Grouping: the crop system the molecule enables. |
+  | `Constitutive Technical Object` → Glyphosate → `Production Technical Object` → Glyphosate-Tolerant Crop | A variety carrying a resistant EPSP synthase, so the herbicide can be sprayed over it. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Parameter` | Grouping: the variables that decide behaviour. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Application Rate | Grams of acid equivalent per hectare, the dose the programme is built around. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Soil Adsorption | Strong binding to soil particles, which is why it does not leach to groundwater readily. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Degradation Half-Life | Microbial breakdown to AMPA and further, in weeks to months depending on soil and climate. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Uptake and Translocation Rate | How much enters the leaf and how fast it reaches the growing points. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Constraint` | Grouping: the bounds the use meets. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Weed Resistance | Target-site mutation, enzyme over-expression and reduced translocation in repeated-use populations. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Drift and Non-Target Damage | Spray movement onto sensitive crops and vegetation. |
+  | `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Regulation and Litigation | Residue limits, classification disputes and the liability that follows the product. |
+END
 ---
 
 # Glyphosate
@@ -10,51 +57,7 @@ tags: [note, agro, herbicide, agrochemical, plant-protection, glyphosate]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Glyphosate belongs to the `Constitutive Technical Object` technical element type — a material that constitutes a larger technical object or system, here the crop-protection programme.**
-
-It is a constitutive object because it does not act by itself: the formulated product, the sprayer and the timing are what operate, and the molecule is the active constituent. Readable as a `Technical Practice` when the weed-control programme is considered, and as a `Technical Constraint` on the cropping system when resistance is the question. Those readings are prose, not second roots.
-
-The boundary against a **fertilizer** is the purpose: a fertilizer supplies a nutrient the plant needs, a herbicide removes a competitor. The boundary against a **contact herbicide** is the translocation: glyphosate moves to the growing points, which is why it kills a perennial's root and not just its leaf.
-
-### What is this technical instance?
-
-> The acid and its isopropylamine, potassium and ammonium salts, formulated with surfactants that let the droplet wet the leaf and carry the molecule through the cuticle. It is applied to foliage, translocated in the phloem to meristems and roots, and it inhibits EPSP synthase, the enzyme that condenses shikimate-3-phosphate with phosphoenolpyruvate in the pathway that makes the aromatic amino acids. The plant stops growing and dies over one to three weeks.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: the active substance and its formulation, the mechanism it runs, the tolerant crop it enables, the parameters that decide its fate, and the constraints it meets. The sprayer, the farm programme and the regulatory dossier are separate elements.
->
-> Stopping rule: a row is terminal when it names a form, a mechanism, a measured parameter or a named constraint.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
->
-> Verbs: the salt *dissolves*; the surfactant *wets*; the molecule *inhibits* the enzyme; the crop trait *tolerates* it.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Glyphosate | The active substance N-(phosphonomethyl)glycine and the products built from it. |
-| `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` | Grouping: the forms the substance is supplied in. |
-| `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Glyphosate Acid | The free acid — low solubility, the form whose salts are made for formulation. |
-| `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Isopropylamine Salt | The classic formulated salt, highly water-soluble. |
-| `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Potassium Salt | The high-load salt used in concentrated and drift-reduced formulations. |
-| `Constitutive Technical Object` → Glyphosate → `Constitutive Technical Object` → Surfactant System | The wetter and penetrant that carries the molecule through the leaf cuticle. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` | Grouping: how the molecule kills. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → EPSP Synthase Inhibition | Blockade of the enzyme that condenses shikimate-3-phosphate and phosphoenolpyruvate. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → Shikimate Pathway Blockade | Aromatic amino acid synthesis stops, and the plant cannot make proteins or lignins. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Mechanism` → Systemic Translocation | Phloem movement from the treated leaf to meristems and roots — the reason perennials die. |
-| `Constitutive Technical Object` → Glyphosate → `Production Technical Object` | Grouping: the crop system the molecule enables. |
-| `Constitutive Technical Object` → Glyphosate → `Production Technical Object` → Glyphosate-Tolerant Crop | A variety carrying a resistant EPSP synthase, so the herbicide can be sprayed over it. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Parameter` | Grouping: the variables that decide behaviour. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Application Rate | Grams of acid equivalent per hectare, the dose the programme is built around. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Soil Adsorption | Strong binding to soil particles, which is why it does not leach to groundwater readily. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Degradation Half-Life | Microbial breakdown to AMPA and further, in weeks to months depending on soil and climate. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Parameter` → Uptake and Translocation Rate | How much enters the leaf and how fast it reaches the growing points. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Constraint` | Grouping: the bounds the use meets. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Weed Resistance | Target-site mutation, enzyme over-expression and reduced translocation in repeated-use populations. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Drift and Non-Target Damage | Spray movement onto sensitive crops and vegetation. |
-| `Constitutive Technical Object` → Glyphosate → `Technical Constraint` → Regulation and Litigation | Residue limits, classification disputes and the liability that follows the product. |
+(TBD)
 
 ## Mechanism
 

@@ -426,18 +426,36 @@ Moral Element (parent)
 
 ### Which note schema used - in order to document a moral element?
 
-```bash
+> A moral note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the five-question moral formulation hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this moral instance?
+  ...
+  ### What moral element type does this moral instance belong to?
+  ...
+  ### Is the type of this `moral element instance` ambiguous?
+  ...
+  ### What is the recursive instance decomposition of this moral instance?
+  ...
+  ### What Is a critical conceptual evaluation of this `moral element instance`?
+  ...
+END
+---
+
 # (Moral Element)
 
 > (Intro)
 
 ## Formulation
 
-### What is this moral instance?
-### What moral element type does this moral instance belong to?
-### Is the type of this `moral element instance` ambiguous?
-### What is the recursive instance decomposition of this moral instance?
-### What Is a critical conceptual evaluation of this `moral element instance`?
+...
+
+## QA
+
+> ...
 
 ## References
 

@@ -4,6 +4,43 @@ qa:
  - Is "civilization" salvageable as an analytical unit, or only a family-resemblance word that survives because it flatters the classifier?
  - Can civilizational analysis be done without the ranking the word carries — without a standard against which some societies are more civilized than others?
  - Does the count noun have a referent independent of the classifier, or is every "a civilization" a boundary drawn for a purpose?
+decomposition: BEGIN
+  ### What is this social instance?
+
+  Not an entity but a **concept**: a classificatory idea through which observers group long-run human continuities into units and rank those units on a scale of cultivation. It is used in three registers, which the note must keep apart:
+
+  | Register | What it names | Example |
+  | --- | --- | --- |
+  | **Process** | The historical cultivation of conduct — pacification, manners, letters, law | Elias's civilizing process; the *mission civilisatrice* |
+  | **Condition** | The state of being civilized, as a standard a society may meet or fail | "a civilized country"; the nineteenth-century standard of civilization |
+  | **Unit** | A bounded historical whole treated as an actor with a character | "Western civilization", "Chinese civilization", "Islamic civilization" |
+
+  The third register is the load-bearing one and the late one. The first two are compatible with a single humanity at different degrees; the third cuts humanity into a small number of enduring blocks.
+
+  ### What type of social element does this belong to?
+
+  **Civilization belongs to `Ideational Element`** — `Social Element (→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` — and within that family it is a **meta-concept**, the same register as [Ideology](/view.html?p=notes/social/synontic/ideology.md) and [Belief System](/view.html?p=notes/social/synontic/ideational/belief.md): an idea about how collective historical order is to be conceived, not a particular philosophy of conduct.
+
+  Its layer is **Synontic**: no one can point at a civilization, and its boundaries hold only while enough people recognize them. Its footing is **Ontic**: the things it groups — a language spoken across centuries, a legal order applied, a canon read, a religious complex practised — exist extra-mentally. The concept is the joint between the two, and every dispute about it is a dispute about how much of the boundary is in the world and how much in the observer.
+
+  ### Is the type ambiguous?
+
+  Yes, and the ambiguity is structural:
+
+  - **As a meta-concept** (this note): the idea used to classify and rank. This is the primary typing.
+  - **As a civilizational worldview** (the instances): a particular self-conception — [Romanitas](/view.html?p=notes/social/synontic/ideational/romanitas.md), "the West", "Chinese civilization" — which is an Ideational Element in its own right, with its own history and its own note. The [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md) catalogue lists Civilization under "Civilizational worldview" for that reason.
+  - **As a social compound**: the concrete bundle of institutions, texts, languages and practices that a civilization is said to consist of — a `Social Compound` reading, not a second root.
+
+  The meta-concept reading is primary here because the other two presuppose it: a worldview cannot call itself a civilization, and a compound cannot be bounded, until the classifier's category exists.
+
+  ### Which facet does it belong to?
+
+  **Ideational** — shared ideas about collective historical order. Secondary touch: **Normative**, because the concept carries a standard of conduct and a licence to judge, which is the part the critique below is about.
+
+  ### Why is there no decomposition tree here?
+
+  Because a meta-concept is not a compound and has no parts to recurse into. A decomposition table would type the concept as an entity and then list "components" that are really *uses* of the word. The family's rule is that each ideational element is decomposed on its own note — a religion, a school, a self-conception — and the hub only types the family; see [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md) §QA. The useful structure here is a table of uses (above), not a tree of parts.
+END
 ---
 
 # Civilization
@@ -14,41 +51,7 @@ qa:
 
 ## Formulation
 
-### What is this social instance?
-
-Not an entity but a **concept**: a classificatory idea through which observers group long-run human continuities into units and rank those units on a scale of cultivation. It is used in three registers, which the note must keep apart:
-
-| Register | What it names | Example |
-| --- | --- | --- |
-| **Process** | The historical cultivation of conduct — pacification, manners, letters, law | Elias's civilizing process; the *mission civilisatrice* |
-| **Condition** | The state of being civilized, as a standard a society may meet or fail | "a civilized country"; the nineteenth-century standard of civilization |
-| **Unit** | A bounded historical whole treated as an actor with a character | "Western civilization", "Chinese civilization", "Islamic civilization" |
-
-The third register is the load-bearing one and the late one. The first two are compatible with a single humanity at different degrees; the third cuts humanity into a small number of enduring blocks.
-
-### What type of social element does this belong to?
-
-**Civilization belongs to `Ideational Element`** — `Social Element (→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` — and within that family it is a **meta-concept**, the same register as [Ideology](/view.html?p=notes/social/synontic/ideology.md) and [Belief System](/view.html?p=notes/social/synontic/ideational/belief.md): an idea about how collective historical order is to be conceived, not a particular philosophy of conduct.
-
-Its layer is **Synontic**: no one can point at a civilization, and its boundaries hold only while enough people recognize them. Its footing is **Ontic**: the things it groups — a language spoken across centuries, a legal order applied, a canon read, a religious complex practised — exist extra-mentally. The concept is the joint between the two, and every dispute about it is a dispute about how much of the boundary is in the world and how much in the observer.
-
-### Is the type ambiguous?
-
-Yes, and the ambiguity is structural:
-
-- **As a meta-concept** (this note): the idea used to classify and rank. This is the primary typing.
-- **As a civilizational worldview** (the instances): a particular self-conception — [Romanitas](/view.html?p=notes/social/synontic/ideational/romanitas.md), "the West", "Chinese civilization" — which is an Ideational Element in its own right, with its own history and its own note. The [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md) catalogue lists Civilization under "Civilizational worldview" for that reason.
-- **As a social compound**: the concrete bundle of institutions, texts, languages and practices that a civilization is said to consist of — a `Social Compound` reading, not a second root.
-
-The meta-concept reading is primary here because the other two presuppose it: a worldview cannot call itself a civilization, and a compound cannot be bounded, until the classifier's category exists.
-
-### Which facet does it belong to?
-
-**Ideational** — shared ideas about collective historical order. Secondary touch: **Normative**, because the concept carries a standard of conduct and a licence to judge, which is the part the critique below is about.
-
-### Why is there no decomposition tree here?
-
-Because a meta-concept is not a compound and has no parts to recurse into. A decomposition table would type the concept as an entity and then list "components" that are really *uses* of the word. The family's rule is that each ideational element is decomposed on its own note — a religion, a school, a self-conception — and the hub only types the family; see [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md) §QA. The useful structure here is a table of uses (above), not a tree of parts.
+(TBD)
 
 ## Term
 

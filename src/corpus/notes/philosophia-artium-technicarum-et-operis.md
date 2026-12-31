@@ -524,18 +524,36 @@ Technical Element (parent)
 
 ### Which note schema used - in order to document a technical element?
 
-```bash
+> A technical note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the five-question technical formulation hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this technical instance?
+  ...
+  ### What technical element type does this technical instance belong to?
+  ...
+  ### Is the type of this `technical element instance` ambiguous?
+  ...
+  ### What is the recursive instance decomposition of this technical instance?
+  ...
+  ### What Is a critical conceptual evaluation of this `technical element instance`?
+  ...
+END  
+---
+
 # (Technical Element)
 
 > (Intro)
 
 ## Formulation
 
-### What is this technical instance?
-### What technical element type does this technical instance belong to?
-### Is the type of this `technical element instance` ambiguous?
-### What is the recursive instance decomposition of this technical instance?
-### What Is a critical conceptual evaluation of this `technical element instance`?
+...
+
+## QA
+
+> ...
 
 ## References
 

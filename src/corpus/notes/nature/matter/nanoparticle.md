@@ -1,5 +1,24 @@
 ---
 tags: [note, nature, substance-matter]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Substance / Matter` at meso level of organization (Constituent category), per the [Tabular view](/view.html?p=notes/philosophia-naturalis-et-operis.md) — a size class, read secondarily as a `Phenomenon` where its surface-dominated behavior is the point.
+
+  ### What is this natural instance?
+
+  > A matter particle of 1–100 nm in every dimension, whose identity criterion is the **size-and-surface regime itself**: a surface-area-to-volume ratio enormous compared with bulk, a non-negligible share of atoms at the surface, and — where the dimension is small enough — quantum confinement of the carriers. The lower bound distinguishes from [molecules](/view.html?p=notes/nature/matter/molecule.md) and atomic clusters proper (identity by connectivity); the upper bound distinguishes from [microparticles](/view.html?p=notes/nature/matter/microparticle.md) and bulk matter (identity by regime). The boundaries are conventions, and the nano/micro edge is still under debate.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the size class as a category, not one particle instance; the class is individuated, its members typed by composition under the class.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Substance / Matter` → **Nanoparticle** | Bound root: the 1–100 nm size class of matter, identity by surface regime. |
+
+  Limitation checklist: **Scale** (the regime sits between the molecular and the bulk, owned by neither identity criterion) and **Partial Observability** (several members of the class are characterized indirectly) apply.
+END
 ---
 
 # Nanoparticle
@@ -10,23 +29,7 @@ tags: [note, nature, substance-matter]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Substance / Matter` at meso level of organization (Constituent category), per the [Tabular view](/view.html?p=notes/philosophia-naturalis-et-operis.md) — a size class, read secondarily as a `Phenomenon` where its surface-dominated behavior is the point.
-
-### What is this natural instance?
-
-> A matter particle of 1–100 nm in every dimension, whose identity criterion is the **size-and-surface regime itself**: a surface-area-to-volume ratio enormous compared with bulk, a non-negligible share of atoms at the surface, and — where the dimension is small enough — quantum confinement of the carriers. The lower bound distinguishes from [molecules](/view.html?p=notes/nature/matter/molecule.md) and atomic clusters proper (identity by connectivity); the upper bound distinguishes from [microparticles](/view.html?p=notes/nature/matter/microparticle.md) and bulk matter (identity by regime). The boundaries are conventions, and the nano/micro edge is still under debate.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the size class as a category, not one particle instance; the class is individuated, its members typed by composition under the class.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Substance / Matter` → **Nanoparticle** | Bound root: the 1–100 nm size class of matter, identity by surface regime. |
-
-Limitation checklist: **Scale** (the regime sits between the molecular and the bulk, owned by neither identity criterion) and **Partial Observability** (several members of the class are characterized indirectly) apply.
+(TBD)
 
 ## Related
 

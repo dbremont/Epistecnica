@@ -1,5 +1,113 @@
 ---
 tags: [note, information, decision-making, evaluation, method]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > The **Information Value Score** is a **scoring instrument** for the appraisal of information artifacts. It takes an artifact, a reader, and a purpose, and returns a score in $[0, 100]$ together with the evidence that produced it.
+
+  The instrument has three constituents:
+
+  1. **The artifact appraised** — a bounded, published information object: a news item, a commentary, a report, a press release, a thread. An artifact is not a claim; it is a carrier of claims, frames, and provenance.
+  2. **The evaluation dimensions** — the properties on which the judgment turns: who produced it, what supports it, how much it updates, whether it bears on a decision, whether it holds together, whether it is confirmed independently, whether it is current, whether it is framed to manipulate, and what it costs to consume.
+  3. **The aggregation scheme** — the scale, weights, gate, and bands that turn dimension scores into a single score and a verdict.
+
+  Formally, with dimension scores $s_i \in [0,5]$, weights $w_i$ summing to one, a credibility composite $\hat C \in [0,1]$, and a normalized consumption cost $\hat K \in [0,1]$:
+
+  $$S = 100 \cdot \frac{\sum_i w_i s_i}{5}, \qquad \mathrm{IVS} = \frac{\min\left(S,\; 100\,\hat C\right)}{1 + \tfrac12 \hat K}.$$
+
+  $S$ is the **promise** of the artifact; $\hat C$ is its **credibility ceiling**; the denominator is the **attention cost**. The score is never a property of the artifact alone — it is relative to a reader and a purpose, and two readers with different decisions may legitimately score the same item differently.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > The primary type is **`Epistemic Evaluation`** — a structured, criterion-based judgment of an epistemic artifact. The IVS *is* an evaluation of an artifact's value, carried out against declared criteria and standards.
+
+  Two secondary readings are kept as prose, not as additional trees:
+
+  - **`Epistemic Tool`** — the instrument is an implement that extends what a reader can judge at a glance.
+  - **`Epistemic Method`** — the scoring procedure is a reproducible routine that a competent reader can be taught and can apply to new artifacts.
+
+  The decomposition below reads the primary type, because the criteria, standards, constraints, validations, and errors are what an evaluation *has*.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  No at the root: the IVS is an evaluation, and its neighbours are distinct:
+
+  - **Shannon information** measures the quantity of uncertainty removed and is deliberately meaning-free; the IVS measures *value*, which is not a function of surprisal alone.
+  - **Fisher information** measures how much a sample tells about a parameter; the IVS appraises a published artifact, not an experimental design.
+  - **Expected value of sample information (EVSI)** is the decision-theoretic gold standard; the IVS is a practical proxy computed from observable artifact properties rather than a full posterior.
+  - **Credibility ratings and fact-check scales** judge the truth or sourcing of specific claims; the IVS judges the *value of consuming the artifact*, which includes relevance, novelty, cost, and framing.
+  - **Peer-review and journal scores** rate scientific contribution inside a venue; the IVS is reader- and decision-relative and works on news and commentary.
+
+  The ambiguity that does bite is the **purpose**: the same artifact can be a 20 for a reader deciding nothing and a 78 for a reader deciding a purchase. The score is therefore only meaningful with a declared reader and purpose, and the note requires both.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: this table decomposes one evaluation instance — the scoring of an information artifact — into the criteria it applies, the standards that turn a score into a verdict, the constraints on what it can establish, the checks that test the instrument, the errors it is prone to, and the representation of the score itself.
+  >
+  > Stopping rule: a row is terminal when it names a concrete criterion, standard, constraint, check, error, or representational constituent.
+  >
+  > Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
+  >
+  > Typing: the decomposition is inquiry-relative; the root type is `Epistemic Evaluation`, and the score's representation is an `Epistemic Representation` carried inside it.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Evaluation` → Information Value Evaluation | The scoring instrument: a criterion-based judgment of an information artifact's value to a declared reader and purpose. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` | Grouping: the dimensions the score turns on. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Source Credibility | The standing, incentives, and traceability of the source that produced the artifact. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Evidential Support | How tightly the claims are tied to verifiable evidence rather than assertion. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Information Content | How much the artifact updates a prior — novelty, surprise, and non-redundancy. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Decision Relevance | The artifact's bearing on a stated decision, belief, or action. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Argument Coherence | The internal logical integrity of the claims and the support offered for them. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Corroboration Independence | Whether independent sources confirm the claim, rather than re-reporting one origin. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Temporal Salience | Whether the artifact still bears on the present — its half-life relative to the purpose. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Framing Integrity | Freedom from manipulation, sensationalism, and selective emphasis. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Consumption Cost | The attention, time, and access the artifact demands of the reader. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` | Grouping: the thresholds that turn a score into a verdict. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Noise Threshold | The band at which the artifact does not repay the attention it costs. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Signal Threshold | The band at which the artifact is worth a skim but not a commitment. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Insight Threshold | The band at which the artifact is worth reading, noting, and citing. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Decision-Grade Threshold | The band at which the artifact can ground an action, subject to verification. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` | Grouping: limits on what the score can establish. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Attention Budget | The reader's finite capacity to consume, which the score is meant to allocate. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Access Constraint | Paywalls, language, and secrecy bound the evidence available to the scorer. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Scoring Time | The minutes a fair score may take; beyond it the instrument defeats its purpose. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Validation` | Grouping: the checks that test the instrument. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Criterion Validity Check | Do the dimensions measure value rather than adjacent constructs such as agreeableness or production polish? |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Inter-Rater Reliability Check | Do independent scorers reach comparable scores on the same artifact? |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Calibration Check | Do the bands predict what readers actually do with the artifact? |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` | Grouping: the recurrent ways the score fails. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → False Precision | Treating a coarse judgment as an exact measurement. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Score Gaming | Optimizing artifacts for the rubric instead of for the reader. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Access Bias | Scoring only the sources the scorer can reach. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Novelty-Credibility Failure | Rewarding surprise while ignoring weak sourcing. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` | Grouping: how the score and its aggregation are written. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` | Grouping: the notation of the instrument. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → Score Scale | The anchored 0–5 scale on which each dimension is scored. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` | Grouping: the structure that constitutes the score. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Weight Vector | The declared weights over the dimensions. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Credibility Ceiling | The gate that caps the score at the credibility composite. |
+  | `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Aggregation Rule | The arithmetic that combines the dimension scores into one number. |
+
+  ### What is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > **Verdicts.** The IVS is conceptually identifiable and operationally usable, but it is a **composite indicator**, not a measurement of a natural quantity; its determinacy and its validity are *purpose-relative* and its misuse resistance is **moderate**. It should be read as an ordinal aid to attention allocation, never as a cardinal truth score.
+
+  The concept being evaluated is *information value as scored for a reader and a purpose*, under the precising definition above. The criteria follow the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | Strong | The IVS is distinguished from Shannon information, Fisher information, EVSI, fact-check scales, and peer-review scores. |
+  | Definitional Clarity | Moderate | The dimensions are named and anchored, but "value" requires the declared reader and purpose to be well defined. |
+  | Conceptual Determinacy | Moderate | Each 0–5 anchor gives a boundary rule, yet borderline artifacts still need scorer judgment. |
+  | Internal Consistency | Strong | The gate and the additive score are compatible; the gate only caps, it never raises. |
+  | Representational Adequacy | Moderate | A scalar compresses a multi-dimensional judgment; the score must travel with its dimension vector and rationale. |
+  | Purpose Adequacy | Strong | The instrument is explicitly purpose-relative and cost-aware, which is the job it is built for. |
+  | Operationalizability | Strong | Nine observable dimensions, a fixed scale, a formula, and a five-step procedure. |
+  | Measurement Validity | Weak–Moderate | There is no natural unit of "value"; the score is a proxy whose weights are stipulated, not discovered. |
+  | Reliability | Moderate | Anchors and composites help, but inter-rater agreement must be checked empirically. |
+  | Misuse Resistance | Moderate | The score is easy to quote without its dimensions, its purpose, or its provenance; the note forbids that. |
+END
 ---
 
 # Information Value Score (IVS)
@@ -12,112 +120,7 @@ tags: [note, information, decision-making, evaluation, method]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> The **Information Value Score** is a **scoring instrument** for the appraisal of information artifacts. It takes an artifact, a reader, and a purpose, and returns a score in $[0, 100]$ together with the evidence that produced it.
-
-The instrument has three constituents:
-
-1. **The artifact appraised** — a bounded, published information object: a news item, a commentary, a report, a press release, a thread. An artifact is not a claim; it is a carrier of claims, frames, and provenance.
-2. **The evaluation dimensions** — the properties on which the judgment turns: who produced it, what supports it, how much it updates, whether it bears on a decision, whether it holds together, whether it is confirmed independently, whether it is current, whether it is framed to manipulate, and what it costs to consume.
-3. **The aggregation scheme** — the scale, weights, gate, and bands that turn dimension scores into a single score and a verdict.
-
-Formally, with dimension scores $s_i \in [0,5]$, weights $w_i$ summing to one, a credibility composite $\hat C \in [0,1]$, and a normalized consumption cost $\hat K \in [0,1]$:
-
-$$S = 100 \cdot \frac{\sum_i w_i s_i}{5}, \qquad \mathrm{IVS} = \frac{\min\left(S,\; 100\,\hat C\right)}{1 + \tfrac12 \hat K}.$$
-
-$S$ is the **promise** of the artifact; $\hat C$ is its **credibility ceiling**; the denominator is the **attention cost**. The score is never a property of the artifact alone — it is relative to a reader and a purpose, and two readers with different decisions may legitimately score the same item differently.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> The primary type is **`Epistemic Evaluation`** — a structured, criterion-based judgment of an epistemic artifact. The IVS *is* an evaluation of an artifact's value, carried out against declared criteria and standards.
-
-Two secondary readings are kept as prose, not as additional trees:
-
-- **`Epistemic Tool`** — the instrument is an implement that extends what a reader can judge at a glance.
-- **`Epistemic Method`** — the scoring procedure is a reproducible routine that a competent reader can be taught and can apply to new artifacts.
-
-The decomposition below reads the primary type, because the criteria, standards, constraints, validations, and errors are what an evaluation *has*.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-No at the root: the IVS is an evaluation, and its neighbours are distinct:
-
-- **Shannon information** measures the quantity of uncertainty removed and is deliberately meaning-free; the IVS measures *value*, which is not a function of surprisal alone.
-- **Fisher information** measures how much a sample tells about a parameter; the IVS appraises a published artifact, not an experimental design.
-- **Expected value of sample information (EVSI)** is the decision-theoretic gold standard; the IVS is a practical proxy computed from observable artifact properties rather than a full posterior.
-- **Credibility ratings and fact-check scales** judge the truth or sourcing of specific claims; the IVS judges the *value of consuming the artifact*, which includes relevance, novelty, cost, and framing.
-- **Peer-review and journal scores** rate scientific contribution inside a venue; the IVS is reader- and decision-relative and works on news and commentary.
-
-The ambiguity that does bite is the **purpose**: the same artifact can be a 20 for a reader deciding nothing and a 78 for a reader deciding a purchase. The score is therefore only meaningful with a declared reader and purpose, and the note requires both.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: this table decomposes one evaluation instance — the scoring of an information artifact — into the criteria it applies, the standards that turn a score into a verdict, the constraints on what it can establish, the checks that test the instrument, the errors it is prone to, and the representation of the score itself.
->
-> Stopping rule: a row is terminal when it names a concrete criterion, standard, constraint, check, error, or representational constituent.
->
-> Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
->
-> Typing: the decomposition is inquiry-relative; the root type is `Epistemic Evaluation`, and the score's representation is an `Epistemic Representation` carried inside it.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Evaluation` → Information Value Evaluation | The scoring instrument: a criterion-based judgment of an information artifact's value to a declared reader and purpose. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` | Grouping: the dimensions the score turns on. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Source Credibility | The standing, incentives, and traceability of the source that produced the artifact. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Evidential Support | How tightly the claims are tied to verifiable evidence rather than assertion. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Information Content | How much the artifact updates a prior — novelty, surprise, and non-redundancy. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Decision Relevance | The artifact's bearing on a stated decision, belief, or action. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Argument Coherence | The internal logical integrity of the claims and the support offered for them. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Corroboration Independence | Whether independent sources confirm the claim, rather than re-reporting one origin. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Temporal Salience | Whether the artifact still bears on the present — its half-life relative to the purpose. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Framing Integrity | Freedom from manipulation, sensationalism, and selective emphasis. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Criterion` → Consumption Cost | The attention, time, and access the artifact demands of the reader. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` | Grouping: the thresholds that turn a score into a verdict. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Noise Threshold | The band at which the artifact does not repay the attention it costs. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Signal Threshold | The band at which the artifact is worth a skim but not a commitment. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Insight Threshold | The band at which the artifact is worth reading, noting, and citing. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Standard` → Decision-Grade Threshold | The band at which the artifact can ground an action, subject to verification. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` | Grouping: limits on what the score can establish. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Attention Budget | The reader's finite capacity to consume, which the score is meant to allocate. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Access Constraint | Paywalls, language, and secrecy bound the evidence available to the scorer. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Constraint` → Scoring Time | The minutes a fair score may take; beyond it the instrument defeats its purpose. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Validation` | Grouping: the checks that test the instrument. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Criterion Validity Check | Do the dimensions measure value rather than adjacent constructs such as agreeableness or production polish? |
-| `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Inter-Rater Reliability Check | Do independent scorers reach comparable scores on the same artifact? |
-| `Epistemic Evaluation` → Information Value Evaluation → `Validation` → Calibration Check | Do the bands predict what readers actually do with the artifact? |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` | Grouping: the recurrent ways the score fails. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → False Precision | Treating a coarse judgment as an exact measurement. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Score Gaming | Optimizing artifacts for the rubric instead of for the reader. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Access Bias | Scoring only the sources the scorer can reach. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Error` → Novelty-Credibility Failure | Rewarding surprise while ignoring weak sourcing. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` | Grouping: how the score and its aggregation are written. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` | Grouping: the notation of the instrument. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → Score Scale | The anchored 0–5 scale on which each dimension is scored. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` | Grouping: the structure that constitutes the score. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Weight Vector | The declared weights over the dimensions. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Credibility Ceiling | The gate that caps the score at the credibility composite. |
-| `Epistemic Evaluation` → Information Value Evaluation → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Aggregation Rule | The arithmetic that combines the dimension scores into one number. |
-
-### What is a critical conceptual evaluation of this `epistemic element instance`?
-
-> **Verdicts.** The IVS is conceptually identifiable and operationally usable, but it is a **composite indicator**, not a measurement of a natural quantity; its determinacy and its validity are *purpose-relative* and its misuse resistance is **moderate**. It should be read as an ordinal aid to attention allocation, never as a cardinal truth score.
-
-The concept being evaluated is *information value as scored for a reader and a purpose*, under the precising definition above. The criteria follow the [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | Strong | The IVS is distinguished from Shannon information, Fisher information, EVSI, fact-check scales, and peer-review scores. |
-| Definitional Clarity | Moderate | The dimensions are named and anchored, but "value" requires the declared reader and purpose to be well defined. |
-| Conceptual Determinacy | Moderate | Each 0–5 anchor gives a boundary rule, yet borderline artifacts still need scorer judgment. |
-| Internal Consistency | Strong | The gate and the additive score are compatible; the gate only caps, it never raises. |
-| Representational Adequacy | Moderate | A scalar compresses a multi-dimensional judgment; the score must travel with its dimension vector and rationale. |
-| Purpose Adequacy | Strong | The instrument is explicitly purpose-relative and cost-aware, which is the job it is built for. |
-| Operationalizability | Strong | Nine observable dimensions, a fixed scale, a formula, and a five-step procedure. |
-| Measurement Validity | Weak–Moderate | There is no natural unit of "value"; the score is a proxy whose weights are stipulated, not discovered. |
-| Reliability | Moderate | Anchors and composites help, but inter-rater agreement must be checked empirically. |
-| Misuse Resistance | Moderate | The score is easy to quote without its dimensions, its purpose, or its provenance; the note forbids that. |
+(TBD)
 
 ## The Scoring Model
 

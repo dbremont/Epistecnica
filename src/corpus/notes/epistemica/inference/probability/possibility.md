@@ -1,5 +1,109 @@
 ---
 tags: [note, foundation]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  Possibility is a modal status: a state of affairs $s$ is possible relative to a set of constraints $C$ when $C$ does not exclude $s$,
+
+  $$\mathrm{Poss}_C(s) \;\Longleftrightarrow\; \neg\,\Box_C\,\neg s,$$
+
+  where $\Box_C$ is necessity under the same constraints. The constraints determine a **possibility space**
+
+  $$\Omega_C = \{\, s \;:\; C \text{ does not rule out } s \,\},$$
+
+  which is the domain over which any later probability distribution, information measure, or entropy is defined.
+
+  Possibility is always **relative** to a constraint set, and the constraint set fixes which modality is meant:
+
+  - **Logical possibility** — the constraint is non-contradiction; the widest space.
+  - **Nomological possibility** — the constraint is compatibility with the laws of the relevant science.
+  - **Epistemic possibility** — the constraint is compatibility with what an agent knows or believes; it is possibility *for* an inquirer.
+  - **Technical possibility** — the constraint is feasibility given available means; it is possibility *for* an intervention.
+
+  Beyond the binary reading, possibility admits **degrees**. A possibility measure $\Pi$ on $\Omega$ is maxitive rather than additive:
+
+  $$\Pi(\varnothing)=0,\qquad \Pi(\Omega)=1,\qquad \Pi(A\cup B)=\max\bigl(\Pi(A),\Pi(B)\bigr),$$
+
+  with dual necessity $N(A)=1-\Pi(\neg A)$. This is the precise sense in which possibility is weaker than probability: it records what is not excluded and how strongly, without committing to a full additive weighting.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  An **`Aggregate`** — the organized concept-system of possibility: its questions, target, contexts, representation, constructions, operations, evaluation, and infrastructure. Within that aggregate, the concept **Possibility** is an **Epistemic Construction** (a concept), and its formalizations are models and theories. The decomposition is inquiry-relative.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  The primary reading is unambiguous: the note documents the concept-system of possibility as an **`Aggregate`**, with the concept itself an **Epistemic Construction**. A legitimate secondary reading is **ontic modality** — the modal status belongs to states of affairs in a segment of reality, and the concept is how that status is represented; that reading is kept as `readable as …` prose, not as a second tree. What is *not* licensed is collapsing possibility into its neighbours: probability is a measure *over* a possibility space, uncertainty is the epistemic gap *about* which possibility obtains, and variation is a pattern of differences *among realized states*. Treating any of these as synonyms is a category error, not a refinement.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: this table decomposes one epistemic instance — the concept-system of possibility — into the aspects that later formalizations attach to: orientation, target, context, representation, construction, operation, evaluation, and infrastructure.
+  >
+  > Stopping rule: a row is terminal when it names a concrete construction, operation, standard, tool, or context; the aspects are not decomposed further here.
+  >
+  > Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
+  >
+  > Typing: the decomposition is inquiry-relative; the root type is `Aggregate`, and the concept `Possibility` is an `Epistemic Construction` within it.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Aggregate` → Possibility | The organized concept-system of possibility: the questions, target, contexts, representation, constructions, operations, evaluation, and infrastructure that make the concept usable. |
+  | `Aggregate` → Possibility → `Epistemic Orientation` | Grouping: the questions and purposes that possibility answers. |
+  | `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the formalization of possibility. |
+  | `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Question` → Possibility Question | The question "what is not excluded by the constraints in force?" |
+  | `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the formalization. |
+  | `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Purpose` → Formalization Purpose | The purpose of giving possibility a calculus that later formal systems can implement. |
+  | `Aggregate` → Possibility → `Epistemic Target` | Grouping: what possibility ranges over. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Target Segment` | Grouping: the delimited domain of alternatives. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Target Segment` → Possibility Space | The set of alternatives the constraints leave open. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Observable` → Constraint | The condition that rules an alternative in or out. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Observable` → Accessibility Relation | The relation selecting which alternatives are reachable from the actual state. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Target Element` | Grouping: constituted elements of the modal domain. |
+  | `Aggregate` → Possibility → `Epistemic Target` → `Target Element` → Modal Status | The status of an alternative: possible, impossible, necessary, or contingent. |
+  | `Aggregate` → Possibility → `Epistemic Context` | Grouping: the constraint regime that fixes which possibility is meant. |
+  | `Aggregate` → Possibility → `Epistemic Context` → Logical Context | Non-contradiction; the widest possibility space. |
+  | `Aggregate` → Possibility → `Epistemic Context` → Nomological Context | Compatibility with the laws of the relevant science. |
+  | `Aggregate` → Possibility → `Epistemic Context` → Epistemic Possibility Context | Compatibility with what an agent knows or believes. |
+  | `Aggregate` → Possibility → `Epistemic Context` → Technical Context | Feasibility given the means available to an intervention. |
+  | `Aggregate` → Possibility → `Epistemic Representation` | Grouping: the modal representation of alternatives. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` | Grouping: the formal language of possibility. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System | The system of operators, worlds, frames, and valuations in which possibility is expressed. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` | Grouping: combinable constituents of the modal system. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` → Modal Operator | The operators □ and ◇ expressing necessity and possibility. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` → Possible World | A complete alternative state of affairs. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` | Grouping: the rules and structures constituting the modal system. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` → Possibility Frame | The set of worlds together with the accessibility relation. |
+  | `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` → Valuation | The assignment of propositions to worlds. |
+  | `Aggregate` → Possibility → `Epistemic Construction` | Grouping: the concepts, models, measures, and theories of possibility. |
+  | `Aggregate` → Possibility → `Epistemic Construction` → Possibility Definition | The definition: a state of affairs is possible under a constraint set when the set does not exclude it. |
+  | `Aggregate` → Possibility → `Epistemic Construction` → Possibility Measure | The graded model: a maxitive measure with dual necessity. |
+  | `Aggregate` → Possibility → `Epistemic Construction` → Possibility Theory | The formal theory of graded possibility. |
+  | `Aggregate` → Possibility → `Epistemic Construction` → Modal Logic Theory | The theory of the modal operators over frames. |
+  | `Aggregate` → Possibility → `Epistemic Operation` | Grouping: procedures that compute or explore possibility. |
+  | `Aggregate` → Possibility → `Epistemic Operation` → `Action` | Grouping: direct operations on the modal domain. |
+  | `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Constraint Satisfaction | Finding assignments that satisfy the stated constraints. |
+  | `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Reachability Analysis | Finding states reachable from the actual one under the dynamics. |
+  | `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Scenario Enumeration | Listing coherent bundles of alternatives for planning. |
+  | `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Feasibility Analysis | Filtering alternatives by practical and resource constraints. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` | Grouping: how a possibility claim is judged. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging possibility claims. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` → Consistency Standard | The modal system must be consistent. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` → Non-Emptiness Standard | The possibility space must contain at least one alternative. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties of possibility claims. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Criterion` → Constraint Satisfaction Criterion | The claimed alternative must satisfy the stated constraints. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt about a possibility claim. |
+  | `Aggregate` → Possibility → `Epistemic Evaluation` → `Validation` → Model Check | The claim is checked against the model. |
+  | `Aggregate` → Possibility → `Epistemic Infrastructure` | Grouping: tools that support possibility reasoning. |
+  | `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: instruments of possibility reasoning. |
+  | `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` → Constraint Solver | A solver for constraint satisfaction. |
+  | `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` → Model Checker | A tool that checks modal claims over frames. |
+
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+
+  The concept's strength is its minimal commitment. It says only what cannot be ruled out, so it remains available before a probability model exists and survives when no such model can be justified — in scenario planning, in robust design, and in modal logic. It also makes the dependency order explicit: probability, information, and entropy are all constructions *over* a possibility space, not competitors to it.
+
+  Its limits are equally real. A purely qualitative possibility treats every non-excluded alternative alike, which is too weak for decisions that must weigh consequences. Gradation helps but is non-unique: possibility, plausibility, and probability are different calculi, and choosing one is a modelling decision, not a theorem. The constraint set is context-dependent, so "possible" without a stated constraint is incomplete. And the possible-worlds formalisation, while exact, is representation-heavy and can invite the illusion that every combinatorial alternative is a genuine possibility. The concept earns its keep only when the constraints and the purpose of the inquiry are stated alongside it.
+END
 ---
 
 # Possibility
@@ -12,108 +116,7 @@ tags: [note, foundation]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-Possibility is a modal status: a state of affairs $s$ is possible relative to a set of constraints $C$ when $C$ does not exclude $s$,
-
-$$\mathrm{Poss}_C(s) \;\Longleftrightarrow\; \neg\,\Box_C\,\neg s,$$
-
-where $\Box_C$ is necessity under the same constraints. The constraints determine a **possibility space**
-
-$$\Omega_C = \{\, s \;:\; C \text{ does not rule out } s \,\},$$
-
-which is the domain over which any later probability distribution, information measure, or entropy is defined.
-
-Possibility is always **relative** to a constraint set, and the constraint set fixes which modality is meant:
-
-- **Logical possibility** — the constraint is non-contradiction; the widest space.
-- **Nomological possibility** — the constraint is compatibility with the laws of the relevant science.
-- **Epistemic possibility** — the constraint is compatibility with what an agent knows or believes; it is possibility *for* an inquirer.
-- **Technical possibility** — the constraint is feasibility given available means; it is possibility *for* an intervention.
-
-Beyond the binary reading, possibility admits **degrees**. A possibility measure $\Pi$ on $\Omega$ is maxitive rather than additive:
-
-$$\Pi(\varnothing)=0,\qquad \Pi(\Omega)=1,\qquad \Pi(A\cup B)=\max\bigl(\Pi(A),\Pi(B)\bigr),$$
-
-with dual necessity $N(A)=1-\Pi(\neg A)$. This is the precise sense in which possibility is weaker than probability: it records what is not excluded and how strongly, without committing to a full additive weighting.
-
-### What epistemic element type does this epistemic instance belong to?
-
-An **`Aggregate`** — the organized concept-system of possibility: its questions, target, contexts, representation, constructions, operations, evaluation, and infrastructure. Within that aggregate, the concept **Possibility** is an **Epistemic Construction** (a concept), and its formalizations are models and theories. The decomposition is inquiry-relative.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-The primary reading is unambiguous: the note documents the concept-system of possibility as an **`Aggregate`**, with the concept itself an **Epistemic Construction**. A legitimate secondary reading is **ontic modality** — the modal status belongs to states of affairs in a segment of reality, and the concept is how that status is represented; that reading is kept as `readable as …` prose, not as a second tree. What is *not* licensed is collapsing possibility into its neighbours: probability is a measure *over* a possibility space, uncertainty is the epistemic gap *about* which possibility obtains, and variation is a pattern of differences *among realized states*. Treating any of these as synonyms is a category error, not a refinement.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: this table decomposes one epistemic instance — the concept-system of possibility — into the aspects that later formalizations attach to: orientation, target, context, representation, construction, operation, evaluation, and infrastructure.
->
-> Stopping rule: a row is terminal when it names a concrete construction, operation, standard, tool, or context; the aspects are not decomposed further here.
->
-> Identity: Instance Tree Path holds instances only — never epistemic element types; every path in this table is unique.
->
-> Typing: the decomposition is inquiry-relative; the root type is `Aggregate`, and the concept `Possibility` is an `Epistemic Construction` within it.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Aggregate` → Possibility | The organized concept-system of possibility: the questions, target, contexts, representation, constructions, operations, evaluation, and infrastructure that make the concept usable. |
-| `Aggregate` → Possibility → `Epistemic Orientation` | Grouping: the questions and purposes that possibility answers. |
-| `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the formalization of possibility. |
-| `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Question` → Possibility Question | The question "what is not excluded by the constraints in force?" |
-| `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the formalization. |
-| `Aggregate` → Possibility → `Epistemic Orientation` → `Epistemic Purpose` → Formalization Purpose | The purpose of giving possibility a calculus that later formal systems can implement. |
-| `Aggregate` → Possibility → `Epistemic Target` | Grouping: what possibility ranges over. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Target Segment` | Grouping: the delimited domain of alternatives. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Target Segment` → Possibility Space | The set of alternatives the constraints leave open. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Observable` → Constraint | The condition that rules an alternative in or out. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Observable` → Accessibility Relation | The relation selecting which alternatives are reachable from the actual state. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Target Element` | Grouping: constituted elements of the modal domain. |
-| `Aggregate` → Possibility → `Epistemic Target` → `Target Element` → Modal Status | The status of an alternative: possible, impossible, necessary, or contingent. |
-| `Aggregate` → Possibility → `Epistemic Context` | Grouping: the constraint regime that fixes which possibility is meant. |
-| `Aggregate` → Possibility → `Epistemic Context` → Logical Context | Non-contradiction; the widest possibility space. |
-| `Aggregate` → Possibility → `Epistemic Context` → Nomological Context | Compatibility with the laws of the relevant science. |
-| `Aggregate` → Possibility → `Epistemic Context` → Epistemic Possibility Context | Compatibility with what an agent knows or believes. |
-| `Aggregate` → Possibility → `Epistemic Context` → Technical Context | Feasibility given the means available to an intervention. |
-| `Aggregate` → Possibility → `Epistemic Representation` | Grouping: the modal representation of alternatives. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` | Grouping: the formal language of possibility. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System | The system of operators, worlds, frames, and valuations in which possibility is expressed. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` | Grouping: combinable constituents of the modal system. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` → Modal Operator | The operators □ and ◇ expressing necessity and possibility. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Representation Element` → Possible World | A complete alternative state of affairs. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` | Grouping: the rules and structures constituting the modal system. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` → Possibility Frame | The set of worlds together with the accessibility relation. |
-| `Aggregate` → Possibility → `Epistemic Representation` → `Representational System` → Modal System → `Constitutive Substrate` → Valuation | The assignment of propositions to worlds. |
-| `Aggregate` → Possibility → `Epistemic Construction` | Grouping: the concepts, models, measures, and theories of possibility. |
-| `Aggregate` → Possibility → `Epistemic Construction` → Possibility Definition | The definition: a state of affairs is possible under a constraint set when the set does not exclude it. |
-| `Aggregate` → Possibility → `Epistemic Construction` → Possibility Measure | The graded model: a maxitive measure with dual necessity. |
-| `Aggregate` → Possibility → `Epistemic Construction` → Possibility Theory | The formal theory of graded possibility. |
-| `Aggregate` → Possibility → `Epistemic Construction` → Modal Logic Theory | The theory of the modal operators over frames. |
-| `Aggregate` → Possibility → `Epistemic Operation` | Grouping: procedures that compute or explore possibility. |
-| `Aggregate` → Possibility → `Epistemic Operation` → `Action` | Grouping: direct operations on the modal domain. |
-| `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Constraint Satisfaction | Finding assignments that satisfy the stated constraints. |
-| `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Reachability Analysis | Finding states reachable from the actual one under the dynamics. |
-| `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Scenario Enumeration | Listing coherent bundles of alternatives for planning. |
-| `Aggregate` → Possibility → `Epistemic Operation` → `Action` → Feasibility Analysis | Filtering alternatives by practical and resource constraints. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` | Grouping: how a possibility claim is judged. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging possibility claims. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` → Consistency Standard | The modal system must be consistent. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Standard` → Non-Emptiness Standard | The possibility space must contain at least one alternative. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties of possibility claims. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Epistemic Criterion` → Constraint Satisfaction Criterion | The claimed alternative must satisfy the stated constraints. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt about a possibility claim. |
-| `Aggregate` → Possibility → `Epistemic Evaluation` → `Validation` → Model Check | The claim is checked against the model. |
-| `Aggregate` → Possibility → `Epistemic Infrastructure` | Grouping: tools that support possibility reasoning. |
-| `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: instruments of possibility reasoning. |
-| `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` → Constraint Solver | A solver for constraint satisfaction. |
-| `Aggregate` → Possibility → `Epistemic Infrastructure` → `Epistemic Tool` → Model Checker | A tool that checks modal claims over frames. |
-
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
-
-The concept's strength is its minimal commitment. It says only what cannot be ruled out, so it remains available before a probability model exists and survives when no such model can be justified — in scenario planning, in robust design, and in modal logic. It also makes the dependency order explicit: probability, information, and entropy are all constructions *over* a possibility space, not competitors to it.
-
-Its limits are equally real. A purely qualitative possibility treats every non-excluded alternative alike, which is too weak for decisions that must weigh consequences. Gradation helps but is non-unique: possibility, plausibility, and probability are different calculi, and choosing one is a modelling decision, not a theorem. The constraint set is context-dependent, so "possible" without a stated constraint is incomplete. And the possible-worlds formalisation, while exact, is representation-heavy and can invite the illusion that every combinatorial alternative is a genuine possibility. The concept earns its keep only when the constraints and the purpose of the inquiry are stated alongside it.
+(TBD)
 
 ## Which Formal Systems Formalize the Intuitive Notion of Possibility?
 

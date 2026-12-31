@@ -4,6 +4,49 @@ qa:
   - The patronato holds the endowment and seats the advisory body. What stops the board from becoming a club of the already-represented?
   - Every department exists to serve the members, but only the observatory produces something no member can produce alone. Which departments would survive a budget cut?
   - The model expands the patronato to include chambers, banks and universities. At what point does expansion turn a promotion body into a second government?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **The Multi-Stakeholder Cluster Association Model belongs to the `Social Compound` social element type** — a compound constituted by multiple social elements and their organised relations. Its parts are the patronato (itself a `Social Compound` of member bodies), the departments (`Activity` bundles), and the relations of seat, funding and direction that join them.
+
+  Readable secondarily as an `Interaction Unit` when one association is the subject, and as an `Activity` when the promotion work is the subject. Those readings take their own notes; this one decomposes the compound.
+
+  ### What is this social instance?
+
+  > A cluster association organised as a board of institutional stakeholders plus a working organisation. The patronato seats the public advisory body, the private-sector industry associations, the professionals technical association, the venture-capital association, the research centres and the policy research centres; the departments run events, projects, the observatory, policy research and market research; a secretariat prepares the board, coordinates the departments and speaks for the association.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one multi-stakeholder association, decomposed at middle depth — the patronato and its seats, the departments and their outputs, the properties that hold the arrangement together, and the relations to the cluster and the state.
+  >
+  > Stopping rule: a row is terminal when it names a seated body, a department, a property, or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model | The association as a patronato plus a working organisation of departments. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato | Grouping: the sponsoring board and its seats. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Government Policy Advisory Body | The public seat: the government-led advisory body that carries policy, evidence and the state's voice into the board (e.g. *Consejo de Asuntos Económicos – Empresa*). |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Government Action Coordinating Body | The state's single coordinating counterpart: aligns the ministries and agencies whose action the cluster depends on, so the board deals with one government, not several. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Private Sector Industry Association Set | The sector's trade associations, representing the firms of the cluster's industries. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Professionals Technical Association | The engineering and scientific societies that carry competence, certification and technical standards. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` VC Sector Association | The venture-capital association that carries the early-stage finance layer. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Research Center Set | The universities, public laboratories and technology institutes that carry the knowledge supply. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Policy Research Center Set | The think tanks and policy institutes that carry evidence, strategy and evaluation. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Secretariat | The staff that prepares the board, records its decisions and coordinates the departments. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set | Grouping: the working organisation that executes the association's mandate. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Events Department | Convenes members, government and outsiders: conferences, missions, roundtables and the annual meeting. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Projects Department | Runs joint projects: R&D consortia, pilots, shared infrastructure, training programmes. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Observatory Department | Produces the cluster's data: membership, output, employment, investment, indicators and monitoring. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Policy Research Department | Turns the observatory and the members' experience into policy proposals, white papers and regulatory positions. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Market Research Department | Produces market intelligence: demand, competitors, export opportunities and technology trends. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Membership Rule | Who holds a seat, who votes, who pays dues and who may join the patronato. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Funding Mix | Dues, endowment, project income and public contracts, and the priorities each source imposes. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Seat Balance | The distribution of seats among public, private, professional, finance and knowledge stakeholders. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Relation)` Cluster Firms | The represented constituency: the association speaks for them and is accountable to them. |
+  | `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Relation)` State | The public counterpart: the advisory body, the funding ministry and the regulatory agencies. |
+END
 ---
 
 # Multi-Stakeholder Cluster Association Model
@@ -14,47 +57,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**The Multi-Stakeholder Cluster Association Model belongs to the `Social Compound` social element type** — a compound constituted by multiple social elements and their organised relations. Its parts are the patronato (itself a `Social Compound` of member bodies), the departments (`Activity` bundles), and the relations of seat, funding and direction that join them.
-
-Readable secondarily as an `Interaction Unit` when one association is the subject, and as an `Activity` when the promotion work is the subject. Those readings take their own notes; this one decomposes the compound.
-
-### What is this social instance?
-
-> A cluster association organised as a board of institutional stakeholders plus a working organisation. The patronato seats the public advisory body, the private-sector industry associations, the professionals technical association, the venture-capital association, the research centres and the policy research centres; the departments run events, projects, the observatory, policy research and market research; a secretariat prepares the board, coordinates the departments and speaks for the association.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one multi-stakeholder association, decomposed at middle depth — the patronato and its seats, the departments and their outputs, the properties that hold the arrangement together, and the relations to the cluster and the state.
->
-> Stopping rule: a row is terminal when it names a seated body, a department, a property, or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model | The association as a patronato plus a working organisation of departments. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato | Grouping: the sponsoring board and its seats. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Government Policy Advisory Body | The public seat: the government-led advisory body that carries policy, evidence and the state's voice into the board (e.g. *Consejo de Asuntos Económicos – Empresa*). |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Government Action Coordinating Body | The state's single coordinating counterpart: aligns the ministries and agencies whose action the cluster depends on, so the board deals with one government, not several. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Private Sector Industry Association Set | The sector's trade associations, representing the firms of the cluster's industries. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Professionals Technical Association | The engineering and scientific societies that carry competence, certification and technical standards. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` VC Sector Association | The venture-capital association that carries the early-stage finance layer. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Research Center Set | The universities, public laboratories and technology institutes that carry the knowledge supply. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Policy Research Center Set | The think tanks and policy institutes that carry evidence, strategy and evaluation. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Patronato `(→ Part)` Secretariat | The staff that prepares the board, records its decisions and coordinates the departments. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set | Grouping: the working organisation that executes the association's mandate. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Events Department | Convenes members, government and outsiders: conferences, missions, roundtables and the annual meeting. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Projects Department | Runs joint projects: R&D consortia, pilots, shared infrastructure, training programmes. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Observatory Department | Produces the cluster's data: membership, output, employment, investment, indicators and monitoring. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Policy Research Department | Turns the observatory and the members' experience into policy proposals, white papers and regulatory positions. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Department Set `(→ Part)` Market Research Department | Produces market intelligence: demand, competitors, export opportunities and technology trends. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Membership Rule | Who holds a seat, who votes, who pays dues and who may join the patronato. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Funding Mix | Dues, endowment, project income and public contracts, and the priorities each source imposes. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Part)` Seat Balance | The distribution of seats among public, private, professional, finance and knowledge stakeholders. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Relation)` Cluster Firms | The represented constituency: the association speaks for them and is accountable to them. |
-| `Social Compound` `(→ Instance)` Multi-Stakeholder Cluster Association Model `(→ Relation)` State | The public counterpart: the advisory body, the funding ministry and the regulatory agencies. |
+(TBD)
 
 ## The patronato
 

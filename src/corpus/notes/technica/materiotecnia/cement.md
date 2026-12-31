@@ -1,5 +1,58 @@
 ---
 tags: [note, production, materials-science, cement, binder]
+decomposition: BEGIN
+  ### What technical element type does this technical instance belong to?
+
+  **Cement belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
+
+  It is a constitutive object because it does not act: it is the material a paste, a mortar, a grout or a concrete is made of, and its setting behaviour is a constraint the builder works inside. Read beside [Ceramic](/view.html?p=notes/technica/materiotecnia/ceramic.md), the adjacent inorganic class: ceramics are consolidated by firing a formed body, cements are consolidated by hydrating a ground powder at ambient temperature.
+
+  ### What is this technical instance?
+
+  > A hydraulic binder in powdered form: ordinary Portland cement (clinker plus a few per cent of gypsum); the blended cements that dilute clinker with granulated slag, fly ash, natural pozzolana, limestone or calcined clay; the calcium aluminate cements that harden fast and serve in refractories; the oil-well cements retarded for well completion; and the alkali-activated geopolymer binders that contain no Portland clinker at all.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: one material concept, decomposed at shallow depth — the cement kinds, the clinker they are made from and the phases that do the setting. The mix design that turns cement into concrete belongs to the concrete note; the kiln belongs to nonmetallic production.
+  >
+  > Stopping rule: a row is terminal when it names a concrete cement family or a named clinker phase.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: the kiln *burns* the raw meal; water *hydrates* the clinker phases; the paste *sets* and then *hardens*.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Constitutive Technical Object` → Cement | A ground inorganic powder that sets and hardens by reaction with water. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` | Grouping: the cement kinds. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Portland Cement | Clinker ground with gypsum: the reference family, CEM I. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Blended Cement | Clinker diluted with slag, fly ash, pozzolana, limestone or calcined clay, CEM II–V. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Calcium Aluminate Cement | Aluminous clinker for rapid hardening and refractory service. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Geopolymer Cement | Alkali-activated aluminosilicate binder, made without Portland clinker. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Oil-Well Cement | Retarded, sulfate-resisting cement for well completion. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker | The burned intermediate the kiln delivers, before grinding. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Gypsum | The set regulator ground in at a few per cent. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` | Grouping: the clinker phases. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Alite | Tricalcium silicate, the phase that gives early strength. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Belite | Dicalcium silicate, the phase that gives late strength. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Tricalcium Aluminate | The flux phase that sets fast, and the reason gypsum is added. |
+  | `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Tetracalcium Aluminoferrite | The iron-bearing phase, which darkens the clinker. |
+
+  ### What is a critical conceptual evaluation of this technical element instance?
+
+  The concept under evaluation is **Cement**, defined above as *a finely ground inorganic powder that sets and hardens by chemical reaction with water, under water as well as in air*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
+
+  **Verdicts.** Conceptual Identification — **pass**: cement is separated from lime and gypsum plaster (which need air or a different chemistry), from ceramic (consolidated by firing, not hydration), from the polymer (organic) and from the concrete it binds. Definitional Clarity — **pass**: powder, water, hydraulic set and ambient temperature are operational, and the standard compositions fix the permissible families. Conceptual Determinacy — **qualified**: the boundary against a general *binder* is conventional, and the geopolymer sits at the edge of the class — a clinker-free binder that is called a cement by part of the field and an alkali-activated material by the rest; the note states the edge rather than hiding it. Internal Consistency — **pass**: every family is a kind of cement, and clinker is the intermediate they are made from, not a rival root. Representational Adequacy — **qualified**: complete for the kinds, the clinker phases and the production chain; mix design, conformity testing and the economics of carbon are linked rather than grown. Purpose Adequacy — **pass**: the decomposition serves material selection and process understanding, and every leaf is a kind, a phase or a regulator the builder or the kiln operator acts on.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | pass | Distinguished from lime, plaster, ceramic, polymer and concrete; typed as a constitutive object, not a producer. |
+  | Definitional Clarity | pass | Powder, water, hydraulic set and ambient temperature are operational; EN 197-1 fixes the family compositions. |
+  | Conceptual Determinacy | pass (qualified) | The binder line and the geopolymer edge are conventions on a continuous field; the note states where the edge is drawn. |
+  | Internal Consistency | pass | All families are kinds of cement; clinker is the shared intermediate, not a second root. |
+  | Representational Adequacy | qualified | Complete for kinds, phases and process; mix design, standards and carbon economics are links. |
+  | Purpose Adequacy | pass | Every leaf serves material selection, kiln operation or the setting behaviour the builder must predict. |
+END
 ---
 
 # Cement
@@ -10,57 +63,7 @@ tags: [note, production, materials-science, cement, binder]
 
 ## Formulation
 
-### What technical element type does this technical instance belong to?
-
-**Cement belongs to the `Constitutive Technical Object` technical element type — a stuff-kind that constitutes larger objects and systems.**
-
-It is a constitutive object because it does not act: it is the material a paste, a mortar, a grout or a concrete is made of, and its setting behaviour is a constraint the builder works inside. Read beside [Ceramic](/view.html?p=notes/technica/materiotecnia/ceramic.md), the adjacent inorganic class: ceramics are consolidated by firing a formed body, cements are consolidated by hydrating a ground powder at ambient temperature.
-
-### What is this technical instance?
-
-> A hydraulic binder in powdered form: ordinary Portland cement (clinker plus a few per cent of gypsum); the blended cements that dilute clinker with granulated slag, fly ash, natural pozzolana, limestone or calcined clay; the calcium aluminate cements that harden fast and serve in refractories; the oil-well cements retarded for well completion; and the alkali-activated geopolymer binders that contain no Portland clinker at all.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: one material concept, decomposed at shallow depth — the cement kinds, the clinker they are made from and the phases that do the setting. The mix design that turns cement into concrete belongs to the concrete note; the kiln belongs to nonmetallic production.
->
-> Stopping rule: a row is terminal when it names a concrete cement family or a named clinker phase.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: the kiln *burns* the raw meal; water *hydrates* the clinker phases; the paste *sets* and then *hardens*.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Constitutive Technical Object` → Cement | A ground inorganic powder that sets and hardens by reaction with water. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` | Grouping: the cement kinds. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Portland Cement | Clinker ground with gypsum: the reference family, CEM I. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Blended Cement | Clinker diluted with slag, fly ash, pozzolana, limestone or calcined clay, CEM II–V. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Calcium Aluminate Cement | Aluminous clinker for rapid hardening and refractory service. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Geopolymer Cement | Alkali-activated aluminosilicate binder, made without Portland clinker. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Oil-Well Cement | Retarded, sulfate-resisting cement for well completion. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker | The burned intermediate the kiln delivers, before grinding. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Gypsum | The set regulator ground in at a few per cent. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` | Grouping: the clinker phases. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Alite | Tricalcium silicate, the phase that gives early strength. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Belite | Dicalcium silicate, the phase that gives late strength. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Tricalcium Aluminate | The flux phase that sets fast, and the reason gypsum is added. |
-| `Constitutive Technical Object` → Cement → `Constitutive Technical Object` → Clinker → `Constitutive Technical Object` → Tetracalcium Aluminoferrite | The iron-bearing phase, which darkens the clinker. |
-
-### What is a critical conceptual evaluation of this technical element instance?
-
-The concept under evaluation is **Cement**, defined above as *a finely ground inorganic powder that sets and hardens by chemical reaction with water, under water as well as in air*. The evaluation applies the criteria of [Philosophia Conceptuum et Operis](https://raw.githubusercontent.com/csiglab/Naturgnosis/refs/heads/main/app/note/data/meta/philosophia-conceptuum-et-operis.md).
-
-**Verdicts.** Conceptual Identification — **pass**: cement is separated from lime and gypsum plaster (which need air or a different chemistry), from ceramic (consolidated by firing, not hydration), from the polymer (organic) and from the concrete it binds. Definitional Clarity — **pass**: powder, water, hydraulic set and ambient temperature are operational, and the standard compositions fix the permissible families. Conceptual Determinacy — **qualified**: the boundary against a general *binder* is conventional, and the geopolymer sits at the edge of the class — a clinker-free binder that is called a cement by part of the field and an alkali-activated material by the rest; the note states the edge rather than hiding it. Internal Consistency — **pass**: every family is a kind of cement, and clinker is the intermediate they are made from, not a rival root. Representational Adequacy — **qualified**: complete for the kinds, the clinker phases and the production chain; mix design, conformity testing and the economics of carbon are linked rather than grown. Purpose Adequacy — **pass**: the decomposition serves material selection and process understanding, and every leaf is a kind, a phase or a regulator the builder or the kiln operator acts on.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | pass | Distinguished from lime, plaster, ceramic, polymer and concrete; typed as a constitutive object, not a producer. |
-| Definitional Clarity | pass | Powder, water, hydraulic set and ambient temperature are operational; EN 197-1 fixes the family compositions. |
-| Conceptual Determinacy | pass (qualified) | The binder line and the geopolymer edge are conventions on a continuous field; the note states where the edge is drawn. |
-| Internal Consistency | pass | All families are kinds of cement; clinker is the shared intermediate, not a second root. |
-| Representational Adequacy | qualified | Complete for kinds, phases and process; mix design, standards and carbon economics are links. |
-| Purpose Adequacy | pass | Every leaf serves material selection, kiln operation or the setting behaviour the builder must predict. |
+(TBD)
 
 ## Cement as a hydraulic binder
 

@@ -1,5 +1,62 @@
 ---
 tags: [note, social, city, settlement, urbanism, social-compound]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **City belongs to the `Social Compound` social element type (Ontic branch)** — a compound constituted by social elements and their organized relations: the settled territory, the resident population, the built fabric and its technical networks, the institutions that stabilize conduct, and the relations binding the settlement to its region.
+
+  Its layer is **Ontic**: the ground, the buildings, the people, the pipes and the budgets exist extra-mentally. Its facet is **structural-spatial** — the dominant causal mechanism is co-residence within one bounded territory, which is what makes a city a unit of social life rather than an aggregate of unrelated actors.
+
+  It is not an `Interaction Unit` — a city does not decide as one mind. The [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) that governs it is an actor *inside* the compound; its decisions are one part of the city, never the whole. It is not a `Region` — a [Region](/view.html?p=notes/social/collective/space/region.md) is a field of interaction density, while a city is a settlement with a built fabric and institutions, though every city is a region of a kind and regions are often named after one. It is not a `Polity` — that is the political community organized under a common authority; a city-state is both, and the compound/polity split is how the corpus keeps them apart. And it is not, strictly, a `Production Technical System`: that is the reading of its fabric, carried in the next section, not a second root.
+
+  Readable secondarily as a `Production Technical System` (the technical reading below) and as a `Technical Element Set` — the ensemble of heterogeneous technical members. Those readings are prose and a carried decomposition, not additional roots.
+
+  ### What is this social instance?
+
+  > The settlement at work. A bounded territory holds a resident population and the daily life that population conducts there: households housed in a dwelling stock, organizations trading and employing, institutions — property, planning, policing, schooling — stabilizing conduct, public space where strangers meet, and the technical networks that carry water, power, goods, people and information. What individuates the city is not its size but the closure of that daily life: most of what a resident needs lies within the territory, and the boundary is where that reachability thins out.
+
+  > Its line of descent is a settlement history: the walled or river-crossing settlement whose boundary was a fortification → the industrial city whose boundary became a sanitary and administrative line → the metropolitan city whose built fabric spills across its administrative boundary while its daily life is organized by commuting → the conurbation, where several cities compose one housing and labour market. Each step moves the boundary away from the wall and toward the flow.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one city, decomposed at settlement depth — its territory, population, fabric, institutions, relations and the composite forms the settlement takes. The technical fabric is named here as a grouping and decomposed in the section below, never twice.
+  >
+  > Stopping rule: a row is terminal when it names a part, a kind, an institution, a relation, or a composite form.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City | Bounded settlement whose population, fabric and institutions are organized into one daily life. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory | The bounded ground the settlement occupies and the reach it organizes. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory `(→ Part)` Built-Up Area | The contiguously built ground — the fabric the city is recognized by. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory `(→ Part)` Hinterland | The surrounding ground the city draws food, water, labour and materials from. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population | The people whose daily life is organized within the territory. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` | Grouping: the units the population is made of. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Resident | Individual whose dwelling, work and affiliations lie inside the territory. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Household | Co-resident provisioning unit drawing on the city's housing stock, services and networks. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Resident Organization | Firm, association or public body seated in the city and employing its population. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric | Grouping: what the settlement has built and keeps standing. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Dwelling Stock | The housing the population lives in, by type, tenure and condition. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Civic Premises | The buildings hosting administration, learning, health, worship and commerce. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Public Space | Streets, squares, parks and waterfronts where strangers are brought into co-presence. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Technical Networks | Grouping: the systems carrying water, power, goods, people, waste and information — decomposed in the technical reading below. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` | Grouping: the stabilized configurations of roles and rules hosted by the settlement. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Governance | The governing organization, its competences and the collective choices it makes for the territory. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Property Regime | The holding relations that fix who owns the ground and the buildings, and on what terms. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Planning Regime | The plan, the zoning instrument and the permit that decide what may be built where. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Market | The arenas in which land, housing, labour and goods change hands within the settlement. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Culture and Memory | The meanings, rites, names and monuments through which the settlement recognizes itself. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` | Grouping: the ties binding the settlement to what lies outside it. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Region | The interaction field the city sits in and serves as its densest node. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Supply Relation | The flows of food, water, energy, materials and labour on which the daily life depends. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Network of Cities | The system of settlements through which population, capital and ideas circulate. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure | Grouping: the settlement forms the compound takes. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Town | Small settlement whose daily life is closed within a compact territory. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Metropolitan City | Large settlement whose commuting field extends past its administrative boundary. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Conurbation | Several cities whose built fabrics and labour markets merge into one. |
+  | `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` City-State | Settlement that is also the polity, holding sovereignty over its own territory. |
+END
 ---
 
 # City
@@ -23,61 +80,7 @@ tags: [note, social, city, settlement, urbanism, social-compound]
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**City belongs to the `Social Compound` social element type (Ontic branch)** — a compound constituted by social elements and their organized relations: the settled territory, the resident population, the built fabric and its technical networks, the institutions that stabilize conduct, and the relations binding the settlement to its region.
-
-Its layer is **Ontic**: the ground, the buildings, the people, the pipes and the budgets exist extra-mentally. Its facet is **structural-spatial** — the dominant causal mechanism is co-residence within one bounded territory, which is what makes a city a unit of social life rather than an aggregate of unrelated actors.
-
-It is not an `Interaction Unit` — a city does not decide as one mind. The [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) that governs it is an actor *inside* the compound; its decisions are one part of the city, never the whole. It is not a `Region` — a [Region](/view.html?p=notes/social/collective/space/region.md) is a field of interaction density, while a city is a settlement with a built fabric and institutions, though every city is a region of a kind and regions are often named after one. It is not a `Polity` — that is the political community organized under a common authority; a city-state is both, and the compound/polity split is how the corpus keeps them apart. And it is not, strictly, a `Production Technical System`: that is the reading of its fabric, carried in the next section, not a second root.
-
-Readable secondarily as a `Production Technical System` (the technical reading below) and as a `Technical Element Set` — the ensemble of heterogeneous technical members. Those readings are prose and a carried decomposition, not additional roots.
-
-### What is this social instance?
-
-> The settlement at work. A bounded territory holds a resident population and the daily life that population conducts there: households housed in a dwelling stock, organizations trading and employing, institutions — property, planning, policing, schooling — stabilizing conduct, public space where strangers meet, and the technical networks that carry water, power, goods, people and information. What individuates the city is not its size but the closure of that daily life: most of what a resident needs lies within the territory, and the boundary is where that reachability thins out.
-
-> Its line of descent is a settlement history: the walled or river-crossing settlement whose boundary was a fortification → the industrial city whose boundary became a sanitary and administrative line → the metropolitan city whose built fabric spills across its administrative boundary while its daily life is organized by commuting → the conurbation, where several cities compose one housing and labour market. Each step moves the boundary away from the wall and toward the flow.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one city, decomposed at settlement depth — its territory, population, fabric, institutions, relations and the composite forms the settlement takes. The technical fabric is named here as a grouping and decomposed in the section below, never twice.
->
-> Stopping rule: a row is terminal when it names a part, a kind, an institution, a relation, or a composite form.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City | Bounded settlement whose population, fabric and institutions are organized into one daily life. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory | The bounded ground the settlement occupies and the reach it organizes. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory `(→ Part)` Built-Up Area | The contiguously built ground — the fabric the city is recognized by. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Settled Territory `(→ Part)` Hinterland | The surrounding ground the city draws food, water, labour and materials from. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population | The people whose daily life is organized within the territory. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` | Grouping: the units the population is made of. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Resident | Individual whose dwelling, work and affiliations lie inside the territory. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Household | Co-resident provisioning unit drawing on the city's housing stock, services and networks. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Resident Population `(→ Part)` `Interaction Unit` `(→ Kind)` Resident Organization | Firm, association or public body seated in the city and employing its population. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric | Grouping: what the settlement has built and keeps standing. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Dwelling Stock | The housing the population lives in, by type, tenure and condition. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Civic Premises | The buildings hosting administration, learning, health, worship and commerce. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Public Space | Streets, squares, parks and waterfronts where strangers are brought into co-presence. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Built Fabric `(→ Part)` Technical Networks | Grouping: the systems carrying water, power, goods, people, waste and information — decomposed in the technical reading below. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` | Grouping: the stabilized configurations of roles and rules hosted by the settlement. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Governance | The governing organization, its competences and the collective choices it makes for the territory. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Property Regime | The holding relations that fix who owns the ground and the buildings, and on what terms. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Planning Regime | The plan, the zoning instrument and the permit that decide what may be built where. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Market | The arenas in which land, housing, labour and goods change hands within the settlement. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Institution` `(→ Part)` Culture and Memory | The meanings, rites, names and monuments through which the settlement recognizes itself. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` | Grouping: the ties binding the settlement to what lies outside it. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Region | The interaction field the city sits in and serves as its densest node. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Supply Relation | The flows of food, water, energy, materials and labour on which the daily life depends. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` `Social Relation` `(→ Part)` Network of Cities | The system of settlements through which population, capital and ideas circulate. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure | Grouping: the settlement forms the compound takes. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Town | Small settlement whose daily life is closed within a compact territory. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Metropolitan City | Large settlement whose commuting field extends past its administrative boundary. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` Conurbation | Several cities whose built fabrics and labour markets merge into one. |
-| `Social Element` `(→ Kind)` `Ontic` `(→ Kind)` `Social Compound` `(→ Instance)` City `(→ Part)` Composite Structure `(→ Kind)` City-State | Settlement that is also the polity, holding sovereignty over its own territory. |
+(TBD)
 
 ## The city as a technical system
 

@@ -1,5 +1,44 @@
 ---
 tags: [note, social, social-element, program, education, medicine, research-training, united-states]
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **The Medical Scientist Training Program belongs to the `Program` social element type (Action category, `Action Organization` branch, Ontic layer), kind `Public Program` → `Training Program`.**
+
+  It is a program because it is a coordinated set of projects under one objective: a set of member MD–PhD programs, a training grant, a review cycle, and one workforce goal. It is a **public** program because a federal agency funds it toward a collective good, and a **training** program because its projects produce trained people rather than a service or a product.
+
+  It is distinct from the `Project` (a single student's training is an effort inside it), from the `Policy` (the NIH's course of action it executes), and from the `University` or medical school that hosts a member program (the actor; the MSTP is the funded arrangement around the actor's effort). Readable secondarily as a `Research Program` — the training is research training — and as an `Assistance Program` — it transfers stipend and tuition support. Those readings are prose, not second roots.
+
+  ### What is this social instance?
+
+  > A federal training-grant program: the National Institute of General Medical Sciences designates institutions, each award funds a cohort of students through tuition, stipend and research support, a review cycle renews or ends the designation, and the member programs recruit, teach and graduate. As of 2026 there are 69 funded programs — 64 MD–PhD, 1 DO–PhD and 4 DVM–PhD — supporting more than five thousand students at all stages.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one program instance, decomposed at shallow depth — its objective, its office, its member projects, its budget envelope and its governance. The universities that host the members and the students who compose them are actors and persons, not parts of this decomposition.
+  >
+  > Stopping rule: a row is terminal when it names a goal, an office, a member project, a funding instrument or a governance arrangement.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Program `(→ Part)` Medical Scientist Training Program | The NIH-funded dual-degree training program. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal | Grouping: the objective the set serves. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal `(→ Part)` Physician-Scientist Workforce | A supply of clinicians who can conduct and lead research. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal `(→ Part)` Translational Capability | The ability to carry a finding to the clinic and a clinical problem to the bench. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization | Grouping: the holding of the set. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` NIGMS Training Office | The federal office that designates programs, funds them and reviews renewal. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Member MD–PhD Program | Grouping: the institutional projects the award funds. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Member MD–PhD Program `(→ Kind)` Institutional Training Program | The dual-degree curriculum and advising held by one medical school. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Allied-Institution Arrangement | A member whose research phase runs at a partner institute outside the home university. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor | Grouping: the envelope funding the set. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor `(→ Part)` T32 Training Grant | The institutional training grant that pays tuition, stipend and research costs. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor `(→ Part)` Student Stipend and Tuition | The individual award a matriculant receives for the duration of the training. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure | Grouping: the decisions binding the set. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure `(→ Part)` Grant Review and Renewal | The peer-review cycle that designates, scores and renews a member program. |
+  | Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure `(→ Part)` Admissions Competition | The national pool from which member programs select, and the ranking that allocates it. |
+END
 ---
 
 # Medical Scientist Training Program
@@ -10,43 +49,7 @@ tags: [note, social, social-element, program, education, medicine, research-trai
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**The Medical Scientist Training Program belongs to the `Program` social element type (Action category, `Action Organization` branch, Ontic layer), kind `Public Program` → `Training Program`.**
-
-It is a program because it is a coordinated set of projects under one objective: a set of member MD–PhD programs, a training grant, a review cycle, and one workforce goal. It is a **public** program because a federal agency funds it toward a collective good, and a **training** program because its projects produce trained people rather than a service or a product.
-
-It is distinct from the `Project` (a single student's training is an effort inside it), from the `Policy` (the NIH's course of action it executes), and from the `University` or medical school that hosts a member program (the actor; the MSTP is the funded arrangement around the actor's effort). Readable secondarily as a `Research Program` — the training is research training — and as an `Assistance Program` — it transfers stipend and tuition support. Those readings are prose, not second roots.
-
-### What is this social instance?
-
-> A federal training-grant program: the National Institute of General Medical Sciences designates institutions, each award funds a cohort of students through tuition, stipend and research support, a review cycle renews or ends the designation, and the member programs recruit, teach and graduate. As of 2026 there are 69 funded programs — 64 MD–PhD, 1 DO–PhD and 4 DVM–PhD — supporting more than five thousand students at all stages.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one program instance, decomposed at shallow depth — its objective, its office, its member projects, its budget envelope and its governance. The universities that host the members and the students who compose them are actors and persons, not parts of this decomposition.
->
-> Stopping rule: a row is terminal when it names a goal, an office, a member project, a funding instrument or a governance arrangement.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Program `(→ Part)` Medical Scientist Training Program | The NIH-funded dual-degree training program. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal | Grouping: the objective the set serves. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal `(→ Part)` Physician-Scientist Workforce | A supply of clinicians who can conduct and lead research. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Goal `(→ Part)` Translational Capability | The ability to carry a finding to the clinic and a clinical problem to the bench. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization | Grouping: the holding of the set. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` NIGMS Training Office | The federal office that designates programs, funds them and reviews renewal. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Member MD–PhD Program | Grouping: the institutional projects the award funds. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Member MD–PhD Program `(→ Kind)` Institutional Training Program | The dual-degree curriculum and advising held by one medical school. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Collective / Organization `(→ Part)` Allied-Institution Arrangement | A member whose research phase runs at a partner institute outside the home university. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor | Grouping: the envelope funding the set. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor `(→ Part)` T32 Training Grant | The institutional training grant that pays tuition, stipend and research costs. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Capital / Labor `(→ Part)` Student Stipend and Tuition | The individual award a matriculant receives for the duration of the training. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure | Grouping: the decisions binding the set. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure `(→ Part)` Grant Review and Renewal | The peer-review cycle that designates, scores and renews a member program. |
-| Program `(→ Part)` Medical Scientist Training Program `(→ Part)` Governance Structure `(→ Part)` Admissions Competition | The national pool from which member programs select, and the ranking that allocates it. |
+(TBD)
 
 ## History
 

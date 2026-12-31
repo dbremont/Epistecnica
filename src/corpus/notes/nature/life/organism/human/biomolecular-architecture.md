@@ -7,6 +7,50 @@ qa:
  - Why is water a chemical constituent and a protein a biomolecule, when both are molecules?
  - At what rung does the architecture stop being chemistry and start being control?
  - What are the structural and functional divisions of the human biochemical machinery?
+decomposition: BEGIN
+  ### What natural element type does this human biomolecular architecture instance belong to?
+
+  **The human molecular architecture belongs to `Ontic Element (→ Kind) Substantive (→ Kind) Natural System` — a bounded set of interacting components whose organisation, not the components alone, carries what the system does.**
+
+  Readable secondarily as an `Ontic Element Set`, since the "system" here is primarily a graded composition rather than a network of flows; readable again as a `Substrate` for everything above it — tissues, organs, the organism — which depend on it without being made only of it. Those readings are prose here, not second roots.
+
+  ### What is this natural instance?
+
+  > The architecture is a **hierarchy of composition**, and the levels are distinguished by what kind of thing holds the rung together. At the bottom, the constituents are elements and small ions — carbon, hydrogen, oxygen, nitrogen, calcium, potassium, sodium, and water above all, by mass the largest single component of the body. Above them sit the **biomolecules**: large molecules built from those elements by covalent bonding, of which the four families — proteins, lipids, carbohydrates and nucleic acids — plus the small metabolic intermediates do most of the work. Above them sit the **molecular complexes**, where separate chains bind each other to act as one unit. Above those sit the **molecular assemblies**, where complexes and molecules associate non-covalently into structures the body could not build molecule by molecule — membranes, fibrils, filaments, droplets. Above those sit the **pathways**, the ordered conversion of metabolite into metabolite, and above the pathways sit the **regulatory networks**, where the question stops being *what is converted* and becomes *when, how much, and under whose control*.
+  >
+  > Two consequences follow from reading it this way. The first is that **the interesting properties appear between the rungs, not on them**: a single protein has no enzymatic rate until it is folded, no cooperativity until it is a tetramer, no living function until it sits in a membrane or an assembly. The second is that **mass concentrates at the bottom** — by mass the body is mostly water and then mostly protein, and the higher rungs are small in quantity but decisive in organisation.
+  >
+  > The humanness of this architecture is not in the molecules, which are shared with every other vertebrate and most of them with every other organism. It is in the **proportions, the specific repertoires and regulation** — the human genome's particular protein set, the human hormonal and neural overlay on the regulatory networks. What is described here is a human body's instantiation of a molecular architecture that is mostly not human-specific.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: one living human body, read at and above the molecular level of organisation. The environment that supplies matter and energy, the organs that the architecture constitutes, and the genetic information that specifies it are associated, not parts.
+  >
+  > Stopping rule: a row is terminal when it names a class of molecule or assembly whose own decomposition lives in its own note, or a level at which the next step is no longer molecular.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: chemical constituents and biomolecules are **micro**; complexes and assemblies are **meso**; pathways and regulatory networks are **meso-to-macro**, since their behaviour is a property of the whole set. Limitation checklist for the segment: **Many-Body coupling** (no level is tractable from its components alone), **Emergence** (each rung has properties absent from the one below), **Scale**, **Partial Observability** (assemblies are disrupted by every method that isolates them), **Non-Repeatability**.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture | Bound root instance: the molecular organisation of one human body. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` | Grouping: the levels of composition, from constituents upward. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Chemical Constituent Set | Elements, ions and water — the material the body is built from, water dominant by mass. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set | The four large-molecule families plus the small metabolic intermediates. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` | Grouping: the families that make up the biomolecular rung. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Protein Set | The largest class by dry mass; enzymes, structure, signalling, transport. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Lipid Set | Fats, phospholipids, sterols — membrane material, energy store, signalling molecules. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Carbohydrate Set | Sugars and their polymers — energy currency and recognition marks. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Nucleic Acid Set | DNA and the RNAs — the information carrier and its working copies. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Metabolite Set | Small molecules that are substrates, products and signals of the pathways. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Molecular Complex Set | Chains that bind each other to act as one functional unit. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Molecular Assembly Set | Supramolecular structures built by non-covalent association — membranes, filaments, fibrils, condensates. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` | Grouping: what holds each level together. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` `(→ Instance)` Covalent Bonding | Builds constituents into biomolecules; the chemistry of the lower rungs. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` `(→ Instance)` Non-Covalent Association | Builds complexes and assemblies; weak and reversible, which is what makes them dynamic. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` | Grouping: the processes that run through the architecture. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` `(→ Instance)` Biochemical Pathway | Ordered conversion of metabolite into metabolite, mediated by enzymes. |
+  | `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` `(→ Instance)` Molecular Regulatory Network | Control layer above the pathways: which conversions run, how fast, and when. |
+END
 ---
 
 # Human Biomolecular Architecture
@@ -15,48 +59,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this human biomolecular architecture instance belong to?
-
-**The human molecular architecture belongs to `Ontic Element (→ Kind) Substantive (→ Kind) Natural System` — a bounded set of interacting components whose organisation, not the components alone, carries what the system does.**
-
-Readable secondarily as an `Ontic Element Set`, since the "system" here is primarily a graded composition rather than a network of flows; readable again as a `Substrate` for everything above it — tissues, organs, the organism — which depend on it without being made only of it. Those readings are prose here, not second roots.
-
-### What is this natural instance?
-
-> The architecture is a **hierarchy of composition**, and the levels are distinguished by what kind of thing holds the rung together. At the bottom, the constituents are elements and small ions — carbon, hydrogen, oxygen, nitrogen, calcium, potassium, sodium, and water above all, by mass the largest single component of the body. Above them sit the **biomolecules**: large molecules built from those elements by covalent bonding, of which the four families — proteins, lipids, carbohydrates and nucleic acids — plus the small metabolic intermediates do most of the work. Above them sit the **molecular complexes**, where separate chains bind each other to act as one unit. Above those sit the **molecular assemblies**, where complexes and molecules associate non-covalently into structures the body could not build molecule by molecule — membranes, fibrils, filaments, droplets. Above those sit the **pathways**, the ordered conversion of metabolite into metabolite, and above the pathways sit the **regulatory networks**, where the question stops being *what is converted* and becomes *when, how much, and under whose control*.
->
-> Two consequences follow from reading it this way. The first is that **the interesting properties appear between the rungs, not on them**: a single protein has no enzymatic rate until it is folded, no cooperativity until it is a tetramer, no living function until it sits in a membrane or an assembly. The second is that **mass concentrates at the bottom** — by mass the body is mostly water and then mostly protein, and the higher rungs are small in quantity but decisive in organisation.
->
-> The humanness of this architecture is not in the molecules, which are shared with every other vertebrate and most of them with every other organism. It is in the **proportions, the specific repertoires and regulation** — the human genome's particular protein set, the human hormonal and neural overlay on the regulatory networks. What is described here is a human body's instantiation of a molecular architecture that is mostly not human-specific.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: one living human body, read at and above the molecular level of organisation. The environment that supplies matter and energy, the organs that the architecture constitutes, and the genetic information that specifies it are associated, not parts.
->
-> Stopping rule: a row is terminal when it names a class of molecule or assembly whose own decomposition lives in its own note, or a level at which the next step is no longer molecular.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: chemical constituents and biomolecules are **micro**; complexes and assemblies are **meso**; pathways and regulatory networks are **meso-to-macro**, since their behaviour is a property of the whole set. Limitation checklist for the segment: **Many-Body coupling** (no level is tractable from its components alone), **Emergence** (each rung has properties absent from the one below), **Scale**, **Partial Observability** (assemblies are disrupted by every method that isolates them), **Non-Repeatability**.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture | Bound root instance: the molecular organisation of one human body. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` | Grouping: the levels of composition, from constituents upward. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Chemical Constituent Set | Elements, ions and water — the material the body is built from, water dominant by mass. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set | The four large-molecule families plus the small metabolic intermediates. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` | Grouping: the families that make up the biomolecular rung. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Protein Set | The largest class by dry mass; enzymes, structure, signalling, transport. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Lipid Set | Fats, phospholipids, sterols — membrane material, energy store, signalling molecules. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Carbohydrate Set | Sugars and their polymers — energy currency and recognition marks. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Nucleic Acid Set | DNA and the RNAs — the information carrier and its working copies. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Biomolecule Set `(→ Part)` `Building Block` `(→ Instance)` Metabolite Set | Small molecules that are substrates, products and signals of the pathways. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Molecular Complex Set | Chains that bind each other to act as one functional unit. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Part)` `Substance / Matter` `(→ Instance)` Molecular Assembly Set | Supramolecular structures built by non-covalent association — membranes, filaments, fibrils, condensates. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` | Grouping: what holds each level together. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` `(→ Instance)` Covalent Bonding | Builds constituents into biomolecules; the chemistry of the lower rungs. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Component)` `Mechanism` `(→ Instance)` Non-Covalent Association | Builds complexes and assemblies; weak and reversible, which is what makes them dynamic. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` | Grouping: the processes that run through the architecture. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` `(→ Instance)` Biochemical Pathway | Ordered conversion of metabolite into metabolite, mediated by enzymes. |
-| `Ontic Element` `(→ Kind)` `Substantive` `(→ Kind)` `Natural System` `(→ Instance)` Human Biomolecular Architecture `(→ Occurrence)` `Living Process` `(→ Instance)` Molecular Regulatory Network | Control layer above the pathways: which conversions run, how fast, and when. |
+(TBD)
 
 ## Structural and Functional Organization of the Human Biochemical Machinery
 

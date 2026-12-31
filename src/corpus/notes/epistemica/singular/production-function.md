@@ -1,5 +1,65 @@
 ---
 tags: [note, production-function, epistemic, blueprint, economics, productivity, estimation]
+decomposition: BEGIN
+  ### What epistemic element type does this epistemic instance belong to?
+
+  **Production Function belongs to the `Epistemic Representation Form (Epistemic Blueprint)` epistemic element type — the encoding format constraining how artifacts about production are built, manipulated, and interpreted.**
+
+  It is a form, not an instance: `y = AK^αL^β` with fitted coefficients is a `Concrete Epistemic Artifact`; the Cobb–Douglas family — its functional shape, its elasticity and homogeneity properties, its estimability conditions — is the blueprint. The same blueprint–artifact split holds for every functional form below: the form states what *can* be claimed, the fitted instance states what *is* claimed and is evaluable against reality.
+
+  ### What is this epistemic instance?
+
+  > The mapping from an input vector to an output scalar (or vector) expressing technological feasibility: what combinations of inputs can produce what output, at what substitution cost, and with what returns to scale. Its empirical content lives in three derived objects — input elasticities, the returns-to-scale measure, and the residual (total factor productivity).
+
+  **Layer.** Noetic — the function is a descriptive instrument; the production process it models is Ontic, and the estimated coefficients are validated against observed input–output records.
+
+  **Purpose.** Explanation (why output moves with inputs), prediction (counterfactual input choices), and control (cost minimization, productivity policy).
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: one representation form, decomposed at middle depth — inputs, forms, technology, estimation, and validation branches. Fitted instances appear as exemplars only.
+  >
+  > Stopping rule: a row is terminal when it names a factor, a functional form, an estimator, a standard, or a derived object.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | Production Function | Zero-free-parameter mapping from inputs to output expressing technological feasibility. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Factor Inputs | Grouping: the measured inputs the mapping consumes. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
+  | Production Function → Factor Inputs → **Labor Input** | Hours, bodies, or efficiency units of work entering production. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
+  | Production Function → Factor Inputs → **Capital Input** | Services of the installed stock (structures, equipment, intangibles). | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
+  | Production Function → Factor Inputs → **Land, Materials, Energy Inputs** | Natural and intermediate inputs entering the mapping alongside labor and capital. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
+  | Production Function → Input Substitution | Grouping: what the function says about trading inputs against each other. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
+  | Production Function → Input Substitution → **Elasticity of Substitution** | The curvature measure governing how input ratios respond to price ratios; the parameter that distinguishes the functional families. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
+  | Production Function → Input Substitution → **Isoquant Geometry** | Level sets of the mapping: the shape of equal-output input combinations. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+  | Production Function → Returns to Scale | Grouping: what the function says about scaling all inputs together. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
+  | Production Function → Returns to Scale → **Homogeneity Degree** | The scale elasticity: sum of output elasticities; constant, increasing, or decreasing returns. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
+  | Production Function → Functional Forms | Grouping: the blueprint family — admissible shapes of the mapping. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Functional Forms → **Cobb–Douglas Form** | Log-linear mapping with unit elasticity of substitution; the workhorse exemplar. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Functional Forms → **Leontief Form** | Fixed-proportions mapping with zero substitution; the no-substitution boundary. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Functional Forms → **CES Form** | Constant-elasticity mapping nesting Cobb–Douglas and Leontief as limits. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Functional Forms → **Translog Form** | Flexible second-order approximation admitting variable substitution and non-homotheticity. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
+  | Production Function → Technical Change | Grouping: how the mapping itself moves over time. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
+  | Production Function → Technical Change → **Hicks-Neutral Shift** | Multiplicative shift of the whole mapping, input ratios unchanged. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
+  | Production Function → Technical Change → **Embodied Change** | Change arriving inside new vintages of capital rather than as a free shift. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
+  | Production Function → Technical Change → **Solow Residual** | Output growth unexplained by input growth: the measured ignorance the form exposes. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
+  | Production Function → Estimation | Grouping: the procedures turning the form into fitted artifacts. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
+  | Production Function → Estimation → **Least-Squares Estimator** | The baseline fitting procedure for log-linear forms. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
+  | Production Function → Estimation → **Instrumental-Variable Estimator** | The identification procedure answering simultaneity between inputs and productivity. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
+  | Production Function → Estimation → **Proxy / Control-Function Estimator** | The procedure using intermediate inputs to identify unobserved productivity. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
+  | Production Function → Estimation → **Frontier Estimator** | The procedure separating inefficiency from noise (stochastic frontier, DEA). | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
+  | Production Function → Estimation Standards | Grouping: the criteria judging fitted instances. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
+  | Production Function → Estimation Standards → **Non-Negativity of Elasticities** | Fitted marginal products must not go negative where theory forbids it. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
+  | Production Function → Estimation Standards → **Returns-to-Scale Test** | The statistical verdict on the homogeneity degree. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
+  | Production Function → Estimation Standards → **Overidentification Check** | The verdict on whether the instruments identify what the form claims. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
+  | Production Function → Validation Feedback | Grouping: reality signals steering the form and its instances. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
+  | Production Function → Validation Feedback → **Factor Shares vs. Factor Payments** | The check of whether observed payments match the elasticities the instance claims. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
+  | Production Function → Validation Feedback → **Specification Residual** | The unexplained remainder that either measures our ignorance or indicts the form. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
+  | Production Function → Bridging Artifacts | Grouping: the neighboring artifacts this form feeds. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+  | Production Function → Bridging Artifacts → **Cost and Profit Functions** | The dual objects derived from the mapping under optimizing behavior. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+  | Production Function → Bridging Artifacts → **Productivity Index** | The index-number object measuring output per input bundle over time. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+END
 ---
 
 # Production Function
@@ -8,64 +68,7 @@ tags: [note, production-function, epistemic, blueprint, economics, productivity,
 
 ## Formulation
 
-### What epistemic element type does this epistemic instance belong to?
-
-**Production Function belongs to the `Epistemic Representation Form (Epistemic Blueprint)` epistemic element type — the encoding format constraining how artifacts about production are built, manipulated, and interpreted.**
-
-It is a form, not an instance: `y = AK^αL^β` with fitted coefficients is a `Concrete Epistemic Artifact`; the Cobb–Douglas family — its functional shape, its elasticity and homogeneity properties, its estimability conditions — is the blueprint. The same blueprint–artifact split holds for every functional form below: the form states what *can* be claimed, the fitted instance states what *is* claimed and is evaluable against reality.
-
-### What is this epistemic instance?
-
-> The mapping from an input vector to an output scalar (or vector) expressing technological feasibility: what combinations of inputs can produce what output, at what substitution cost, and with what returns to scale. Its empirical content lives in three derived objects — input elasticities, the returns-to-scale measure, and the residual (total factor productivity).
-
-**Layer.** Noetic — the function is a descriptive instrument; the production process it models is Ontic, and the estimated coefficients are validated against observed input–output records.
-
-**Purpose.** Explanation (why output moves with inputs), prediction (counterfactual input choices), and control (cost minimization, productivity policy).
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: one representation form, decomposed at middle depth — inputs, forms, technology, estimation, and validation branches. Fitted instances appear as exemplars only.
->
-> Stopping rule: a row is terminal when it names a factor, a functional form, an estimator, a standard, or a derived object.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description | Epistemic Category | Epistemic Element Type Tree Path |
-| --- | --- | --- | --- |
-| Production Function | Zero-free-parameter mapping from inputs to output expressing technological feasibility. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Factor Inputs | Grouping: the measured inputs the mapping consumes. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
-| Production Function → Factor Inputs → **Labor Input** | Hours, bodies, or efficiency units of work entering production. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
-| Production Function → Factor Inputs → **Capital Input** | Services of the installed stock (structures, equipment, intangibles). | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
-| Production Function → Factor Inputs → **Land, Materials, Energy Inputs** | Natural and intermediate inputs entering the mapping alongside labor and capital. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Observable` |
-| Production Function → Input Substitution | Grouping: what the function says about trading inputs against each other. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
-| Production Function → Input Substitution → **Elasticity of Substitution** | The curvature measure governing how input ratios respond to price ratios; the parameter that distinguishes the functional families. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
-| Production Function → Input Substitution → **Isoquant Geometry** | Level sets of the mapping: the shape of equal-output input combinations. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
-| Production Function → Returns to Scale | Grouping: what the function says about scaling all inputs together. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
-| Production Function → Returns to Scale → **Homogeneity Degree** | The scale elasticity: sum of output elasticities; constant, increasing, or decreasing returns. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Operator` |
-| Production Function → Functional Forms | Grouping: the blueprint family — admissible shapes of the mapping. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Functional Forms → **Cobb–Douglas Form** | Log-linear mapping with unit elasticity of substitution; the workhorse exemplar. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Functional Forms → **Leontief Form** | Fixed-proportions mapping with zero substitution; the no-substitution boundary. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Functional Forms → **CES Form** | Constant-elasticity mapping nesting Cobb–Douglas and Leontief as limits. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Functional Forms → **Translog Form** | Flexible second-order approximation admitting variable substitution and non-homotheticity. | Representation | `(root) := <<Epistemic Element>> -> Epistemic Representation Form (Epistemic Blueprint)` |
-| Production Function → Technical Change | Grouping: how the mapping itself moves over time. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
-| Production Function → Technical Change → **Hicks-Neutral Shift** | Multiplicative shift of the whole mapping, input ratios unchanged. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
-| Production Function → Technical Change → **Embodied Change** | Change arriving inside new vintages of capital rather than as a free shift. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact -> Process` |
-| Production Function → Technical Change → **Solow Residual** | Output growth unexplained by input growth: the measured ignorance the form exposes. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
-| Production Function → Estimation | Grouping: the procedures turning the form into fitted artifacts. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
-| Production Function → Estimation → **Least-Squares Estimator** | The baseline fitting procedure for log-linear forms. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
-| Production Function → Estimation → **Instrumental-Variable Estimator** | The identification procedure answering simultaneity between inputs and productivity. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
-| Production Function → Estimation → **Proxy / Control-Function Estimator** | The procedure using intermediate inputs to identify unobserved productivity. | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
-| Production Function → Estimation → **Frontier Estimator** | The procedure separating inefficiency from noise (stochastic frontier, DEA). | Methodology | `(root) := <<Epistemic Element>> -> Epistemic Activity (Process) -> Epistemic Tool` |
-| Production Function → Estimation Standards | Grouping: the criteria judging fitted instances. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
-| Production Function → Estimation Standards → **Non-Negativity of Elasticities** | Fitted marginal products must not go negative where theory forbids it. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
-| Production Function → Estimation Standards → **Returns-to-Scale Test** | The statistical verdict on the homogeneity degree. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
-| Production Function → Estimation Standards → **Overidentification Check** | The verdict on whether the instruments identify what the form claims. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Standard` |
-| Production Function → Validation Feedback | Grouping: reality signals steering the form and its instances. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
-| Production Function → Validation Feedback → **Factor Shares vs. Factor Payments** | The check of whether observed payments match the elasticities the instance claims. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
-| Production Function → Validation Feedback → **Specification Residual** | The unexplained remainder that either measures our ignorance or indicts the form. | Validation | `(root) := <<Epistemic Element>> -> Epistemic Feedback` |
-| Production Function → Bridging Artifacts | Grouping: the neighboring artifacts this form feeds. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
-| Production Function → Bridging Artifacts → **Cost and Profit Functions** | The dual objects derived from the mapping under optimizing behavior. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
-| Production Function → Bridging Artifacts → **Productivity Index** | The index-number object measuring output per input bundle over time. | Representation | `(root) := <<Epistemic Element>> -> Concrete Epistemic Artifact` |
+(TBD)
 
 ## Linked Epistemic Nodes
 

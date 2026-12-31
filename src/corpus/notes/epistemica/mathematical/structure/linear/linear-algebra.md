@@ -1,5 +1,223 @@
 ---
 tags: [note, mathematics, linear-algebra]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > Linear Algebra is a mathematical theory and methodological system for representing, analyzing, and reasoning about epistemic targets that exhibit linearity at some level. It develops the concepts, representations, theorems, and computational methods needed to study and solve problems.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > An **`Aggregate`** — the organized inquiry system of linear algebra: one coherent body scoping orientation, target, representations, operations, evaluations, and infrastructure around the study of linear systems.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > ...
+
+  ### How to Organize the Exploration of Linear Algebra?
+
+  One can do it around **several aspects**:
+
+  - **Problem Space:** The set of linear systems, transformations, and configurations that we want to study or solve.
+  - **Representation:** The mathematical structures used to represent and formulate problems, such as vectors, matrices, and linear transformations.
+  - **Theory:** The concepts, definitions, and theorems that establish the properties and relationships of these mathematical structures.
+  - **Computation:** The methods and algorithms used to manipulate representations, analyze systems, and obtain solutions.
+  - **Interpretation:** The meaning of mathematical results in relation to the original problem, including their geometric, algebraic, or applied interpretations.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > This section presents the recursive instance decomposition as a tree of instances, represented in tabular form, with each row identifying an instance, its position in the decomposition, and its description. The goal is to identify and organize all elements associated with Linear Algebra.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Aggregate` → Linear Algebra | The organized inquiry into linear systems: one body of mathematical knowledge with its orientation, target, representations, operations, evaluations, and infrastructure. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` | Grouping: orientation of the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` → Linear System Solution Purpose | Telos: determine the solutions of a linear system — existence, uniqueness, and construction — exactly. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` → Structural Characterization Purpose | Telos: characterize the structures and maps that preserve linearity. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` → System Solvability Question | Formulated question: when does a system of linear equations have a solution, and how is one found? |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` → Representation Choice Question | Formulated question: which representation — equations, matrix, vector space, operator — makes a given linear system tractable? |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Gap` | Grouping: gaps motivating the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Gap` → Unsolved Linear System Gap | Deficiency in available knowledge: the system's solution not yet determined, represented, or warranted. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` | Grouping: targets of the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` | Grouping: domains addressed. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` → Linear System | Bounded domain: coupled equations linear in the unknowns — the problem space the inquiry solves. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` → Linear Configuration | Bounded domain: collections of vectors, spaces, and transformations whose structure is analyzed. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` → Solution Set | Registrable feature: the set of vectors satisfying the system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` → Eigenvector | Registrable feature: the invariant direction itself, scaled by its eigenvalue. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` | Grouping: real elements of the target — the systems drawn from reality and the value sought. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` → Solution Sought | The value constituted as the thing to be found: the vector solving Ax = b, target before computation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` → Case Set | Ensemble of representative target domains — real systems for which linear algebra is the operative machinery; the full case table is in the question "Which is a representative set of targets of linear algebra?" below. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` | Grouping: agencies performing the discipline's work. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Agent` | Grouping: entities performing the operations of linear algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Agent` → Practitioner | Entity formulating, representing, and solving linear systems; students, engineers, and mathematicians realize this agent. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` | Grouping: primitive acts of the practitioner. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Abstraction Act | Primitive act lifting a concrete system — circuit, frame, economy — into vectors, matrices, or maps. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Elimination Act | Primitive act applying one row operation to reduce the system toward triangular form. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Substitution Act | Primitive act solving a variable from a solved equation and back-substituting it into the remaining system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Verification Act | Primitive act substituting the computed solution back into the equations to check the residual. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` | Grouping: organized sequences of acts directed toward an epistemic purpose. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Represent Activity | Constructing a mathematical representation of the target: expressing a system as Ax = b. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Formulate Activity | Defining the problem in a precise form: specifying the unknowns, equations, and constraints. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Transform Activity | Changing a representation while preserving relevant properties: converting a matrix to row-echelon form. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Analyze Activity | Establishing mathematical properties and relationships: determining whether the system has a unique solution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Solve Activity | Determining the object satisfying the conditions: computing x such that Ax = b. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Verify Activity | Checking whether a proposed result satisfies the conditions: substituting the computed solution into the original equations. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Interpret Activity | Establishing the meaning of a result in a particular context: reading the solution as quantities of resources to allocate. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Approximate Activity | Computing an approximate result when an exact result is impractical: applying an iterative solver to a large sparse system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Visualize Activity | Constructing a visual representation of mathematical objects or relationships: two equations as lines whose intersection is the solution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Communicate Activity | Expressing mathematical objects, reasoning, and results to others: presenting the solution and its derivation in notation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Apply Activity | Using mathematical knowledge or results to address another problem: using a linear system to calculate structural forces. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` | Grouping: representations encoding the problem space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` | Grouping: systems of signs and structures in which linear systems are encoded. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix | Rectangular array of scalars encoding a linear map or a linear system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` | Grouping: constituents of a matrix. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Entry | One scalar at a row-column position. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Row | One horizontal sequence of entries constraining the unknowns. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Column | One vertical sequence of entries spanning a vector of the column space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` | Grouping: rules constituting the matrix representation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → Matrix Product Rule | Composition rule turning maps into arrays: entry (AB)ᵢⱼ is the dot product of row i with column j. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → Row-Echelon Formation Rule | Elimination rule constituting the triangular form readable by substitution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` | Grouping: properties of the objects the matrix representation encodes, each expressed through the representation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` | Grouping: properties preserved under the system's allowed transformations — change of basis, similarity, equivalence. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Determinant | The alternating multilinear scalar map det: Mₙ(F) → F; multiplicative, and zero exactly when the matrix is singular. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Trace | Sum of the diagonal entries, invariant under similarity. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Rank | Dimension of the column space; fixes consistency and degrees of freedom. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Eigenvalue | The multiplier under which a direction is invariant under an operator. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Characteristic Polynomial | det(A − λI), whose roots are the eigenvalues. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Minimal Polynomial | Lowest-degree monic polynomial annihilating the operator. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Functional` | Grouping: properties whose value depends on the representation chosen. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Functional` → Condition Number | Ratio of extreme singular values; sensitivity of the solution to perturbations of the input. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations | Collection of linear equations in shared unknowns — the direct statement of the problem. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` | Grouping: constituents of a system of equations. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` → Scalar Equation | One equation linear in the unknowns. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` → Coefficient Scalar | One weight multiplying an unknown in an equation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space | Set of vectors closed under addition and scalar multiplication — the abstract arena of the discipline. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → `Constitutive Substrate` | Grouping: rules constituting the vector space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → `Constitutive Substrate` → Vector Space Axioms | The eight axioms — associativity, commutativity, identity, inverses, distributivity — every space satisfies. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Linear Span | Set of all linear combinations of a generating set. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Basis | Linearly independent generating set whose combinations generate the space and fix coordinates. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Coordinate System | Assignment of numerical values to vectors relative to a chosen basis. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector | Element of a vector space carrying magnitude and direction under the representation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set | Ensemble of representations writing a matrix as a product of simpler matrices. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → LU Decomposition | Lower-upper triangular factorization exposing the structure of elimination. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → QR Decomposition | Orthogonal-triangular factorization preserving lengths. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → Singular Value Decomposition | Factorization by singular vectors and values, canonical for any matrix. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Operator | Mapping from a space to itself, analyzed through its action on vectors. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map | Structure-preserving map between spaces: T(u+v) = T(u) + T(v). |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map → Kernel | Vectors mapped to zero — the map's nullity. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map → Image | Vectors reached by the map — the map's rank. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Tensor | Multilinear object generalizing vectors and matrices to higher order. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Augmented Matrix | Matrix combining the coefficients and constants of a system for elimination. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Dual Space Representation | Representation of linear functionals acting on a vector space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Dual Space Representation → Linear Functional | One element of the dual space: a linear map to the scalar field. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Bilinear Form | Function linear in each of two arguments. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Quadratic Form | Homogeneous degree-two form assigning a scalar to each vector. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Network Representation | Graph encoding of a linear system, where adjacency or incidence matrices capture connections and flows. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Network Representation → Adjacency Matrix | Matrix of the graph's connections read off the network. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Functional Representation | Representation in an infinite-dimensional space where functions themselves are vectors. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Functional Representation → Function as Vector | One function treated as a point of the function space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` | Grouping: rules and structures constituting the representational system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set | Ensemble of algebraic structures the discipline constitutes to encode linear systems. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field | Set of scalars with addition, multiplication, inverses (except zero), and distributivity; the scalar base of every space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field → Real Field | Exemplar field realizing Field: ℝ. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field → Complex Field | Exemplar field realizing Field: ℂ. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Vector Space | Set of vectors over a field closed under addition and scalar multiplication, satisfying the eight axioms. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Subspace | Subset of a vector space that is itself a vector space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Inner Product Space | Vector space with an inner product defining angles and lengths. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Normed Space | Vector space with a norm; complete when it is a Banach space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Matrix Algebra | Vector space of matrices with associative bilinear multiplication. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Matrix Algebra → Full Matrix Algebra | Exemplar realization: Mₙ(ℝ), the n×n matrices. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Tensor Algebra | Algebra of tensors of all orders over a vector space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Symmetric Algebra | Algebra of symmetric tensors. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Exterior Algebra | Algebra of antisymmetric tensors — the Grassmann algebra of differential forms. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → C*-Algebra | Algebra of bounded operators on a Hilbert space, closed under adjoint and norm. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Jordan Algebra | Commutative algebra satisfying the Jordan identity; symmetric matrices under the Jordan product. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Lie Algebra | Algebra with an anti-commutative bracket satisfying the Jacobi identity. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Lie Algebra → Rotation Lie Algebra | Exemplar realization: so(3), the bracket of rotations in 3D space. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra | Algebra in which every nonzero element has an inverse; may be non-commutative. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra → Quaternions | Exemplar realization: ℍ, the four-dimensional non-commutative division algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra → Octonions | Exemplar realization: ℝ⁸, the eight-dimensional non-associative division algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Clifford Algebra | Associative algebra generated by a vector space with a quadratic form. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` | Grouping: canonical structures constituted by the discipline. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set | Ensemble of matrix classes with well-defined properties and canonical techniques. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Vandermonde Matrix | Rows are geometric progressions of variables; used in polynomial interpolation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Diagonal Matrix | Nonzero entries only on the main diagonal; simplifies powers and eigenvalue problems. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Identity Matrix | Diagonal entries 1 and all others 0; neutral element for multiplication and basis reference. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Triangular Matrix | Entries above or below the diagonal are zero; solved by forward or backward substitution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Symmetric Matrix | Equal to its transpose; underlies quadratic forms and spectral decomposition. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Orthogonal Matrix | Columns form an orthonormal basis; preserves lengths and angles. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Permutation Matrix | One 1 per row and column, rest 0; reorders elements and pivots elimination. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Toeplitz Matrix | Constant along each diagonal; recurs in signal processing and convolution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Circulant Matrix | Each row a cyclic shift of the previous; diagonalized by the Fourier transform. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Nilpotent Matrix | Some power of the matrix equals zero; structure of nilpotent operators. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Jordan Matrix | Triangular with eigenvalues on the diagonal and ones on the superdiagonal. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Diagonalizable Matrix | Similar to a diagonal matrix; simplifies powers, differential equations, and dynamical systems. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Augmented Matrix | Canonical reading of coefficients and constants combined for solution via elimination. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Sparse Matrix | Mostly zero entries or a known pattern; enables efficient large-scale computation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Block Matrix | Partitioned into sub-matrices; modularizes computation on large or coupled systems. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` | Grouping: operations transforming representations into solutions. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` | Grouping: direct transformations of the representation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Gaussian Elimination | Row operations systematically eliminating variables until a solution is read off. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Matrix Inversion | Solving Ax = b as x = A⁻¹b through the inverse of the coefficient matrix. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Least Squares Approximation | Minimizing the sum of squared residuals for an overdetermined system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Forward Substitution | Solving a lower-triangular system from the first unknown onward. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Back Substitution | Solving an upper-triangular system from the last unknown backward. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` | Grouping: coordinated routines of operations. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized methods solving families of systems. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method | Method refining an initial guess until the residual is driven to tolerance. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method → Jacobi Method | Exemplar realization: component-wise updates read entirely from the previous iterate. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method → Gauss-Seidel Method | Exemplar realization: uses each newly updated component immediately. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → LU Decomposition | Operational reading: factor A = LU, then solve by forward and backward substitution. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → QR Decomposition | Operational reading: orthogonalize, then solve the triangular least-squares system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Eigenvalue Decomposition | Operational reading: writing A = PDP⁻¹ to analyze the behavior of the system. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Cholesky Decomposition | Operational reading: factoring a symmetric positive definite matrix into a lower triangle and its transpose. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the operations. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Superposition Principle | Responses to combined inputs combine in the same way — linearity's operative consequence. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Rank-Nullity Principle | Kernel dimension plus rank equals the dimension of the domain. |
+  | `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Partial Pivoting Principle | Choose the largest available pivot to control the growth of rounding error. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` | Grouping: assessments of the discipline's outputs. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging results. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` → Consistency Standard | A solution claim stands only if the rank of the augmented matrix matches that of the coefficient matrix. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` → Exactness Standard | An exact solution is right only if it satisfies every equation exactly. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` → Conditioning Criterion | Small input changes must produce small output changes; ill-conditioned systems are distrusted. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` → Numerical Stability Criterion | An algorithm stands only if rounding errors stay controlled through the whole run. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` → Residual Check | Substituting the computed solution back to measure how far b − Ax is from zero. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` → Known-Solution Comparison | Comparing the computed result against a manufactured solution of known answer. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` | Grouping: deviations from the true result. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` → Roundoff Error | Accumulated floating-point deviation produced by elimination and factorization. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` → Zero Pivot Error | Elimination breakdown at a zero pivot, signaling a singular system or a bad ordering. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Feedback` | Grouping: evaluations returned to the operation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Feedback` → Repivot After Breakdown | Reordering prompted by a failed pivot, restarting elimination under a better choice. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` | Grouping: structures enabling the computation. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: tools performing the linear algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` → Dense Matrix Library | Software routines performing factorizations, solves, and eigen-computations on dense matrices. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` → Dense Matrix Library → LAPACK | Exemplar realization: the de facto standard library of dense numerical linear algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Information Repository` | Grouping: stored reckoning and reference results. |
+  | `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Information Repository` → Precomputed Inverse Table | Tabulated inverses consulted instead of recomputing them. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` | Grouping: transmission of linear algebra. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Inscription` | Grouping: persistent renderings. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Inscription` → Board Elimination Derivation | Worked elimination kept on the board for checking and teaching. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` | Grouping: published expositions. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook | Sustained exposition transmitting the discipline's representations and methods. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook → Linear Algebra and Its Applications | Exemplar textbook realizing the genre: Strang's geometric exposition. |
+  | `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook → Linear Algebra Done Right | Exemplar textbook realizing the genre: Axler's operator-first exposition. |
+  | `Aggregate` → Linear Algebra → `Epistemic Context` | Grouping: conditions surrounding the inquiry. |
+  | `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` | Grouping: conditions under which results are interpreted. |
+  | `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` → Finite Precision Condition | Floating-point arithmetic under which exact answers degrade to approximations. |
+  | `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` → Large-Scale Sparsity Condition | Scale at which dense methods become infeasible and known structure must be exploited. |
+
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+
+  Its strengths are exceptional. Linear algebra compresses geometry, algebra, and computation into one apparatus: a single language of vectors and maps carries everything from rotations in the plane to quantum observables, and its algorithms are exact and provably correct — elimination terminates, factorizations rebuild their inputs, and decompositions expose structure that is invisible in the raw system. Its standards of evaluation (consistency, residual, conditioning) are among the sharpest in applied mathematics, which is why it works as scaffolding for so many other disciplines, as the Use table below attests.
+
+  Its limits follow from the same source. Linearity is an idealization: linearizing a nonlinear phenomenon can mislead far from the operating point, and the discipline is silent about the systems that refuse superposition. Exactness is conditional — an ill-conditioned system makes the true solution unreachable in floating point no matter how good the algorithm, so trustworthiness attaches to the conditioning of the instance, not to the method alone. And the discipline holds two cultures apart: the abstract side (arbitrary fields, infinite dimension, pure structure) and the computational side (pivoting, stability, error growth) are usually taught and practiced separately, leaving theorists who cannot compute and practitioners who cannot say why their code works. Its ubiquity is also a risk — the same vocabulary is stretched from genomics to geology without domain constraints ever being imported back into the mathematics.
+
+  Overall the instance is mature and heavily validated; what its warrant is conditional on is the linearity assumption and the conditioning of the particular system in hand.
+END
 ---
 
 # Linear Algebra
@@ -8,222 +226,7 @@ tags: [note, mathematics, linear-algebra]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> Linear Algebra is a mathematical theory and methodological system for representing, analyzing, and reasoning about epistemic targets that exhibit linearity at some level. It develops the concepts, representations, theorems, and computational methods needed to study and solve problems.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> An **`Aggregate`** — the organized inquiry system of linear algebra: one coherent body scoping orientation, target, representations, operations, evaluations, and infrastructure around the study of linear systems.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> ...
-
-### How to Organize the Exploration of Linear Algebra?
-
-One can do it around **several aspects**:
-
-- **Problem Space:** The set of linear systems, transformations, and configurations that we want to study or solve.
-- **Representation:** The mathematical structures used to represent and formulate problems, such as vectors, matrices, and linear transformations.
-- **Theory:** The concepts, definitions, and theorems that establish the properties and relationships of these mathematical structures.
-- **Computation:** The methods and algorithms used to manipulate representations, analyze systems, and obtain solutions.
-- **Interpretation:** The meaning of mathematical results in relation to the original problem, including their geometric, algebraic, or applied interpretations.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> This section presents the recursive instance decomposition as a tree of instances, represented in tabular form, with each row identifying an instance, its position in the decomposition, and its description. The goal is to identify and organize all elements associated with Linear Algebra.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Aggregate` → Linear Algebra | The organized inquiry into linear systems: one body of mathematical knowledge with its orientation, target, representations, operations, evaluations, and infrastructure. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` | Grouping: orientation of the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` | Grouping: purposes of the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` → Linear System Solution Purpose | Telos: determine the solutions of a linear system — existence, uniqueness, and construction — exactly. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Purpose` → Structural Characterization Purpose | Telos: characterize the structures and maps that preserve linearity. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` | Grouping: questions directing the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` → System Solvability Question | Formulated question: when does a system of linear equations have a solution, and how is one found? |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Question` → Representation Choice Question | Formulated question: which representation — equations, matrix, vector space, operator — makes a given linear system tractable? |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Gap` | Grouping: gaps motivating the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Orientation` → `Epistemic Gap` → Unsolved Linear System Gap | Deficiency in available knowledge: the system's solution not yet determined, represented, or warranted. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` | Grouping: targets of the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` | Grouping: domains addressed. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` → Linear System | Bounded domain: coupled equations linear in the unknowns — the problem space the inquiry solves. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Domain` → Linear Configuration | Bounded domain: collections of vectors, spaces, and transformations whose structure is analyzed. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` | Grouping: registrable features of the target. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` → Solution Set | Registrable feature: the set of vectors satisfying the system. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Observable` → Eigenvector | Registrable feature: the invariant direction itself, scaled by its eigenvalue. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` | Grouping: real elements of the target — the systems drawn from reality and the value sought. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` → Solution Sought | The value constituted as the thing to be found: the vector solving Ax = b, target before computation. |
-| `Aggregate` → Linear Algebra → `Epistemic Target` → `Target Element` → Case Set | Ensemble of representative target domains — real systems for which linear algebra is the operative machinery; the full case table is in the question "Which is a representative set of targets of linear algebra?" below. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` | Grouping: agencies performing the discipline's work. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Agent` | Grouping: entities performing the operations of linear algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Agent` → Practitioner | Entity formulating, representing, and solving linear systems; students, engineers, and mathematicians realize this agent. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` | Grouping: primitive acts of the practitioner. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Abstraction Act | Primitive act lifting a concrete system — circuit, frame, economy — into vectors, matrices, or maps. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Elimination Act | Primitive act applying one row operation to reduce the system toward triangular form. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Substitution Act | Primitive act solving a variable from a solved equation and back-substituting it into the remaining system. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Act` → Verification Act | Primitive act substituting the computed solution back into the equations to check the residual. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` | Grouping: organized sequences of acts directed toward an epistemic purpose. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Represent Activity | Constructing a mathematical representation of the target: expressing a system as Ax = b. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Formulate Activity | Defining the problem in a precise form: specifying the unknowns, equations, and constraints. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Transform Activity | Changing a representation while preserving relevant properties: converting a matrix to row-echelon form. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Analyze Activity | Establishing mathematical properties and relationships: determining whether the system has a unique solution. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Solve Activity | Determining the object satisfying the conditions: computing x such that Ax = b. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Verify Activity | Checking whether a proposed result satisfies the conditions: substituting the computed solution into the original equations. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Interpret Activity | Establishing the meaning of a result in a particular context: reading the solution as quantities of resources to allocate. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Approximate Activity | Computing an approximate result when an exact result is impractical: applying an iterative solver to a large sparse system. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Visualize Activity | Constructing a visual representation of mathematical objects or relationships: two equations as lines whose intersection is the solution. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Communicate Activity | Expressing mathematical objects, reasoning, and results to others: presenting the solution and its derivation in notation. |
-| `Aggregate` → Linear Algebra → `Epistemic Agency` → `Epistemic Activity` → Apply Activity | Using mathematical knowledge or results to address another problem: using a linear system to calculate structural forces. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` | Grouping: representations encoding the problem space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` | Grouping: systems of signs and structures in which linear systems are encoded. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix | Rectangular array of scalars encoding a linear map or a linear system. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` | Grouping: constituents of a matrix. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Entry | One scalar at a row-column position. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Row | One horizontal sequence of entries constraining the unknowns. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Representation Element` → Matrix Column | One vertical sequence of entries spanning a vector of the column space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` | Grouping: rules constituting the matrix representation. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → Matrix Product Rule | Composition rule turning maps into arrays: entry (AB)ᵢⱼ is the dot product of row i with column j. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → Row-Echelon Formation Rule | Elimination rule constituting the triangular form readable by substitution. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` | Grouping: properties of the objects the matrix representation encodes, each expressed through the representation. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` | Grouping: properties preserved under the system's allowed transformations — change of basis, similarity, equivalence. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Determinant | The alternating multilinear scalar map det: Mₙ(F) → F; multiplicative, and zero exactly when the matrix is singular. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Trace | Sum of the diagonal entries, invariant under similarity. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Rank | Dimension of the column space; fixes consistency and degrees of freedom. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Eigenvalue | The multiplier under which a direction is invariant under an operator. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Characteristic Polynomial | det(A − λI), whose roots are the eigenvalues. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Invariant` → Minimal Polynomial | Lowest-degree monic polynomial annihilating the operator. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Functional` | Grouping: properties whose value depends on the representation chosen. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix → `Constitutive Substrate` → `Property` → `Functional` → Condition Number | Ratio of extreme singular values; sensitivity of the solution to perturbations of the input. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations | Collection of linear equations in shared unknowns — the direct statement of the problem. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` | Grouping: constituents of a system of equations. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` → Scalar Equation | One equation linear in the unknowns. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → System of Equations → `Representation Element` → Coefficient Scalar | One weight multiplying an unknown in an equation. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space | Set of vectors closed under addition and scalar multiplication — the abstract arena of the discipline. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → `Constitutive Substrate` | Grouping: rules constituting the vector space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → `Constitutive Substrate` → Vector Space Axioms | The eight axioms — associativity, commutativity, identity, inverses, distributivity — every space satisfies. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Linear Span | Set of all linear combinations of a generating set. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Basis | Linearly independent generating set whose combinations generate the space and fix coordinates. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector Space → Coordinate System | Assignment of numerical values to vectors relative to a chosen basis. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Vector | Element of a vector space carrying magnitude and direction under the representation. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set | Ensemble of representations writing a matrix as a product of simpler matrices. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → LU Decomposition | Lower-upper triangular factorization exposing the structure of elimination. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → QR Decomposition | Orthogonal-triangular factorization preserving lengths. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Matrix Decomposition Set → Singular Value Decomposition | Factorization by singular vectors and values, canonical for any matrix. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Operator | Mapping from a space to itself, analyzed through its action on vectors. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map | Structure-preserving map between spaces: T(u+v) = T(u) + T(v). |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map → Kernel | Vectors mapped to zero — the map's nullity. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Linear Map → Image | Vectors reached by the map — the map's rank. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Tensor | Multilinear object generalizing vectors and matrices to higher order. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Augmented Matrix | Matrix combining the coefficients and constants of a system for elimination. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Dual Space Representation | Representation of linear functionals acting on a vector space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Dual Space Representation → Linear Functional | One element of the dual space: a linear map to the scalar field. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Bilinear Form | Function linear in each of two arguments. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Quadratic Form | Homogeneous degree-two form assigning a scalar to each vector. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Network Representation | Graph encoding of a linear system, where adjacency or incidence matrices capture connections and flows. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Network Representation → Adjacency Matrix | Matrix of the graph's connections read off the network. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Functional Representation | Representation in an infinite-dimensional space where functions themselves are vectors. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → Functional Representation → Function as Vector | One function treated as a point of the function space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` | Grouping: rules and structures constituting the representational system. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set | Ensemble of algebraic structures the discipline constitutes to encode linear systems. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field | Set of scalars with addition, multiplication, inverses (except zero), and distributivity; the scalar base of every space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field → Real Field | Exemplar field realizing Field: ℝ. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Field → Complex Field | Exemplar field realizing Field: ℂ. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Vector Space | Set of vectors over a field closed under addition and scalar multiplication, satisfying the eight axioms. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Subspace | Subset of a vector space that is itself a vector space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Inner Product Space | Vector space with an inner product defining angles and lengths. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Normed Space | Vector space with a norm; complete when it is a Banach space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Matrix Algebra | Vector space of matrices with associative bilinear multiplication. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Matrix Algebra → Full Matrix Algebra | Exemplar realization: Mₙ(ℝ), the n×n matrices. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Tensor Algebra | Algebra of tensors of all orders over a vector space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Symmetric Algebra | Algebra of symmetric tensors. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Exterior Algebra | Algebra of antisymmetric tensors — the Grassmann algebra of differential forms. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → C*-Algebra | Algebra of bounded operators on a Hilbert space, closed under adjoint and norm. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Jordan Algebra | Commutative algebra satisfying the Jordan identity; symmetric matrices under the Jordan product. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Lie Algebra | Algebra with an anti-commutative bracket satisfying the Jacobi identity. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Lie Algebra → Rotation Lie Algebra | Exemplar realization: so(3), the bracket of rotations in 3D space. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra | Algebra in which every nonzero element has an inverse; may be non-commutative. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra → Quaternions | Exemplar realization: ℍ, the four-dimensional non-commutative division algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Division Algebra → Octonions | Exemplar realization: ℝ⁸, the eight-dimensional non-associative division algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Representation` → `Representational System` → `Constitutive Substrate` → Algebraic Structure Set → Clifford Algebra | Associative algebra generated by a vector space with a quadratic form. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` | Grouping: canonical structures constituted by the discipline. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set | Ensemble of matrix classes with well-defined properties and canonical techniques. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Vandermonde Matrix | Rows are geometric progressions of variables; used in polynomial interpolation. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Diagonal Matrix | Nonzero entries only on the main diagonal; simplifies powers and eigenvalue problems. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Identity Matrix | Diagonal entries 1 and all others 0; neutral element for multiplication and basis reference. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Triangular Matrix | Entries above or below the diagonal are zero; solved by forward or backward substitution. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Symmetric Matrix | Equal to its transpose; underlies quadratic forms and spectral decomposition. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Orthogonal Matrix | Columns form an orthonormal basis; preserves lengths and angles. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Permutation Matrix | One 1 per row and column, rest 0; reorders elements and pivots elimination. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Toeplitz Matrix | Constant along each diagonal; recurs in signal processing and convolution. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Circulant Matrix | Each row a cyclic shift of the previous; diagonalized by the Fourier transform. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Nilpotent Matrix | Some power of the matrix equals zero; structure of nilpotent operators. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Jordan Matrix | Triangular with eigenvalues on the diagonal and ones on the superdiagonal. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Diagonalizable Matrix | Similar to a diagonal matrix; simplifies powers, differential equations, and dynamical systems. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Augmented Matrix | Canonical reading of coefficients and constants combined for solution via elimination. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Sparse Matrix | Mostly zero entries or a known pattern; enables efficient large-scale computation. |
-| `Aggregate` → Linear Algebra → `Epistemic Construction` → Canonical System Set → Block Matrix | Partitioned into sub-matrices; modularizes computation on large or coupled systems. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` | Grouping: operations transforming representations into solutions. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` | Grouping: direct transformations of the representation. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Gaussian Elimination | Row operations systematically eliminating variables until a solution is read off. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Matrix Inversion | Solving Ax = b as x = A⁻¹b through the inverse of the coefficient matrix. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Least Squares Approximation | Minimizing the sum of squared residuals for an overdetermined system. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Forward Substitution | Solving a lower-triangular system from the first unknown onward. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Action` → Back Substitution | Solving an upper-triangular system from the last unknown backward. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` | Grouping: coordinated routines of operations. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized methods solving families of systems. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method | Method refining an initial guess until the residual is driven to tolerance. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method → Jacobi Method | Exemplar realization: component-wise updates read entirely from the previous iterate. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Iterative Method → Gauss-Seidel Method | Exemplar realization: uses each newly updated component immediately. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → LU Decomposition | Operational reading: factor A = LU, then solve by forward and backward substitution. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → QR Decomposition | Operational reading: orthogonalize, then solve the triangular least-squares system. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Eigenvalue Decomposition | Operational reading: writing A = PDP⁻¹ to analyze the behavior of the system. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Method` → Cholesky Decomposition | Operational reading: factoring a symmetric positive definite matrix into a lower triangle and its transpose. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the operations. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Superposition Principle | Responses to combined inputs combine in the same way — linearity's operative consequence. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Rank-Nullity Principle | Kernel dimension plus rank equals the dimension of the domain. |
-| `Aggregate` → Linear Algebra → `Epistemic Operation` → `Organization` → `Principle` → Partial Pivoting Principle | Choose the largest available pivot to control the growth of rounding error. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` | Grouping: assessments of the discipline's outputs. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` | Grouping: standards judging results. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` → Consistency Standard | A solution claim stands only if the rank of the augmented matrix matches that of the coefficient matrix. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Standard` → Exactness Standard | An exact solution is right only if it satisfies every equation exactly. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` | Grouping: evaluated properties. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` → Conditioning Criterion | Small input changes must produce small output changes; ill-conditioned systems are distrusted. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Epistemic Criterion` → Numerical Stability Criterion | An algorithm stands only if rounding errors stay controlled through the whole run. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` | Grouping: checks discharging doubt. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` → Residual Check | Substituting the computed solution back to measure how far b − Ax is from zero. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Validation` → Known-Solution Comparison | Comparing the computed result against a manufactured solution of known answer. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` | Grouping: deviations from the true result. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` → Roundoff Error | Accumulated floating-point deviation produced by elimination and factorization. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Error` → Zero Pivot Error | Elimination breakdown at a zero pivot, signaling a singular system or a bad ordering. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Feedback` | Grouping: evaluations returned to the operation. |
-| `Aggregate` → Linear Algebra → `Epistemic Evaluation` → `Feedback` → Repivot After Breakdown | Reordering prompted by a failed pivot, restarting elimination under a better choice. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` | Grouping: structures enabling the computation. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` | Grouping: tools performing the linear algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` → Dense Matrix Library | Software routines performing factorizations, solves, and eigen-computations on dense matrices. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Epistemic Tool` → Dense Matrix Library → LAPACK | Exemplar realization: the de facto standard library of dense numerical linear algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Information Repository` | Grouping: stored reckoning and reference results. |
-| `Aggregate` → Linear Algebra → `Epistemic Infrastructure` → `Information Repository` → Precomputed Inverse Table | Tabulated inverses consulted instead of recomputing them. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` | Grouping: transmission of linear algebra. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Inscription` | Grouping: persistent renderings. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Inscription` → Board Elimination Derivation | Worked elimination kept on the board for checking and teaching. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` | Grouping: published expositions. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook | Sustained exposition transmitting the discipline's representations and methods. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook → Linear Algebra and Its Applications | Exemplar textbook realizing the genre: Strang's geometric exposition. |
-| `Aggregate` → Linear Algebra → `Epistemic Communication` → `Epistemic Publication` → Linear Algebra Textbook → Linear Algebra Done Right | Exemplar textbook realizing the genre: Axler's operator-first exposition. |
-| `Aggregate` → Linear Algebra → `Epistemic Context` | Grouping: conditions surrounding the inquiry. |
-| `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` | Grouping: conditions under which results are interpreted. |
-| `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` → Finite Precision Condition | Floating-point arithmetic under which exact answers degrade to approximations. |
-| `Aggregate` → Linear Algebra → `Epistemic Context` → `Epistemic Condition` → Large-Scale Sparsity Condition | Scale at which dense methods become infeasible and known structure must be exploited. |
-
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
-
-Its strengths are exceptional. Linear algebra compresses geometry, algebra, and computation into one apparatus: a single language of vectors and maps carries everything from rotations in the plane to quantum observables, and its algorithms are exact and provably correct — elimination terminates, factorizations rebuild their inputs, and decompositions expose structure that is invisible in the raw system. Its standards of evaluation (consistency, residual, conditioning) are among the sharpest in applied mathematics, which is why it works as scaffolding for so many other disciplines, as the Use table below attests.
-
-Its limits follow from the same source. Linearity is an idealization: linearizing a nonlinear phenomenon can mislead far from the operating point, and the discipline is silent about the systems that refuse superposition. Exactness is conditional — an ill-conditioned system makes the true solution unreachable in floating point no matter how good the algorithm, so trustworthiness attaches to the conditioning of the instance, not to the method alone. And the discipline holds two cultures apart: the abstract side (arbitrary fields, infinite dimension, pure structure) and the computational side (pivoting, stability, error growth) are usually taught and practiced separately, leaving theorists who cannot compute and practitioners who cannot say why their code works. Its ubiquity is also a risk — the same vocabulary is stretched from genomics to geology without domain constraints ever being imported back into the mathematics.
-
-Overall the instance is mature and heavily validated; what its warrant is conditional on is the linearity assumption and the conditioning of the particular system in hand.
+(TBD)
 
 ## Which is a representative set of targets of linear algebra?
 

@@ -17,6 +17,154 @@ qa:
   - What is the **role of training** shaping the `Key, Query and Value`**?**
   - How should I think about the `Key, Query and Value` ?
   - Is attention just kernel smoothing? Sort of - in the functional form - but in ML  the parameters - that underpins the formation o the K,Q,V are learned.
+decomposition: BEGIN
+  ### What is this technical instance?
+
+  > Attention is a differentiable, content-addressed weighted read: each query is scored against every retained key, the scores are normalized into a convex combination, and the answer is the corresponding mixture of the values.
+
+  Given:
+
+  - **Keys** $K \in \mathbb{R}^{m \times d_k}$ — what each position advertises.
+  - **Queries** $Q \in \mathbb{R}^{n \times d_k}$ — what each position is looking for.
+  - **Values** $V \in \mathbb{R}^{m \times d_v}$ — what each position passes forward if it contributes.
+
+  Attention computes:
+
+  $$
+  \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+  $$
+
+  This implements three operations:
+
+  1. **Similarity computation** ($QK^T$) — pairwise compatibility between every query and every key.
+  2. **Normalization** (softmax) — scores become non-negative weights summing to one.
+  3. **Weighted aggregation** — each output is a linear combination of the values.
+
+  $Q$, $K$, and $V$ are learned linear views of the same input representation: $Q = XW_Q$, $K = XW_K$, $V = XW_V$. Nothing in the mechanism assigns them meaning; training fits the projections so that dot products become useful similarities and mixtures become useful context.
+
+  > **Caution.** "Differentiable key–value retrieval" and "kernel smoothing" describe the functional form, not the identity. What makes it *attention* in machine learning is that $W_Q$, $W_K$, and $W_V$ are learned: the metric and the value space are fitted rather than given.
+
+  ### What technical element type does this technical instance belong to?
+
+  **Attention belongs to the `Technical Mechanism` technical element type, readable as a `Constitutive Technique` and as a `Technical Element Set`.**
+
+  ```text
+  Technical Mechanism
+  └── Attention (content-addressed weighted read)
+      readable as Constitutive Technique (embodied in every transformer block)
+      readable as Technical Element Set (the family of attention variants)
+  ```
+
+  It is a mechanism because it is the logical arrangement through which a function — context-conditioned mixing — is produced. A variant *implements* the mechanism; a trained head *realizes* it; a block *embeds* it as a constitutive technique; a paper *specifies* it.
+
+  ### Is the type of this `technical element instance` ambiguous?
+
+  Yes, and the ambiguity is between genuinely different technical elements:
+
+  - **Mechanism** — the weighted read itself: scoring, normalization, aggregation.
+  - **Constitutive Technique** — the technique embodied in the block that makes the architecture operate.
+  - **Element Set** — the family: self, cross, multi-head, sparse, linear, memory-augmented, and their relatives.
+  - **Operator** — the mathematical map, which is a property of the mechanism rather than a separate element.
+
+  The guide's default for a multi-typed instance is multi-root decomposition. This note takes the mechanism root, because the mechanism is what a reader can name, implement, and inspect; the technique and the family appear as branches instead of as rival roots. A reader concerned only with "what counts as attention" can read the `Technical Element Set` branch as a self-contained decomposition root.
+
+  ### What is the recursive instance decomposition of this technical instance?
+
+  > Boundary: this table decomposes one vendor-neutral attention mechanism — its principles, its scoring realizations, the parameters and interfaces that make it concrete, the family it belongs to, the techniques it embodies, and the evaluations that verify and validate it. Named papers and measured configuration values appear only as leaves.
+  >
+  > Stopping rule: a row is terminal when it names a concrete formula term, a measured configuration value, a named paper, or a named mechanism variant.
+  >
+  > Identity: the Instance Tree Path is the stable identifier of each row; every path in this table is unique.
+  >
+  > Verbs: a variant *implements* the mechanism; a trained head *realizes* it; a block *embeds* it as a constitutive technique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Technical Mechanism` → Attention | Content-addressed weighted read: every query is scored against every retained key and answered with a convex mixture of the values. |
+  | `Technical Mechanism` → Attention → `Technical Principle` | Grouping: principles the mechanism obeys. |
+  | `Technical Mechanism` → Attention → `Technical Principle` → Every Retained Position Contributes | No exclusion by default: each key receives a weight. Masking is the only exclusion, and it constrains the read rather than performing it. |
+  | `Technical Mechanism` → Attention → `Technical Principle` → Content-Addressed Scoring | The score depends on the query–key pair, not on position or address. |
+  | `Technical Mechanism` → Attention → `Technical Principle` → Differentiable Aggregation | The output is a smooth function of the parameters, so both the metric and the value space are fitted end to end. |
+  | `Technical Mechanism` → Attention → `Technical Principle` → Order Independence Without Position | Pairwise scoring commutes with input order; sequence order must be injected elsewhere. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention | The reference realization: similarity, scaling, softmax, weighted read. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Similarity Scoring | $QK^T$ — pairwise compatibility between every query and key. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Score Scaling | Divide the scores by $\sqrt{d_k}$ so their variance stays near one as head width grows. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Softmax Normalization | Map scores to non-negative weights summing to one over the retained keys. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Weighted Aggregation | Return $\sum_i w_i v_i$ — always a mixture of values, never the selection of one. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Parameter` | Grouping: parameters of the scoring function. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Parameter` → Scale $\sqrt{d_k}$ | Variance-control factor fixed by the head width. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Interface` | Grouping: boundaries of the mechanism. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Interface` → Query-Key-Value Boundary | The three learned projections through which a position proposes, advertises, and offers content. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` | Grouping: bounds the mechanism operates under. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` → Causal Mask | Upper-triangular exclusion of future keys, so position $t$ reads only its prefix. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` → Quadratic Cost in Sequence Length | $O(n^2 \cdot d)$ time and memory for dense pairwise scoring. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Trade-off` | Grouping: tensions the mechanism resolves. |
+  | `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Trade-off` → Exact Versus Approximate Scoring | Dense scoring preserves retrieval fidelity at quadratic cost; sparse and linear variants buy asymptotics at fidelity risk. |
+  | `Technical Mechanism` → Attention → Additive Attention | A small network scores each pair (Bahdanau). |
+  | `Technical Mechanism` → Attention → Additive Attention → `Technical Parameter` | Grouping: parameters of the alignment network. |
+  | `Technical Mechanism` → Attention → Additive Attention → `Technical Parameter` → Alignment Network Weights | The learned scoring network $W_1$, $W_2$, and $v$. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention | $h$ parallel reads of the same sequence, concatenated and projected. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` | Grouping: parameters of the head split. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` → Head Count $h$ | Number of parallel reads. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` → Per-Head Width $d_k = d_{model} / h$ | Width of each head's query and key projection. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Interface` | Grouping: boundaries of the composition. |
+  | `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Interface` → Head Concatenation and Output Projection | $\text{Concat}(\text{head}_1, \dots, \text{head}_h)W_O$ — rejoins the reads into one width-$d_{model}$ vector. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` | Grouping: the family reading of attention. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set | The mechanisms that count as attention by lineage and function, not only by exact softmax form. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` | Grouping: members of the set, typed as mechanisms. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Self-Attention | Queries, keys, and values drawn from one sequence. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Cross-Attention | Queries from one sequence, keys and values from another. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Multi-Query Attention | One shared key/value projection across all query heads. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Grouped-Query Attention | Query heads partitioned into groups that share a key/value projection. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Sparse Attention | Fixed or learned sparsity patterns reduce the set of scored pairs. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Linear Attention | Kernel feature maps replace the softmax so scoring runs in linear time. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Memory-Augmented Attention | Keys and values stored from earlier context and re-read later. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Axial Attention | Independent attention along each image or tensor axis. |
+  | `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Hierarchical Attention | Attention applied at successive levels, such as word, sentence, and paragraph. |
+  | `Technical Mechanism` → Attention → `Technical Practice` | Grouping: practice embodied in the mechanism. |
+  | `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` | Grouping: techniques the mechanism embodies. |
+  | `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Scaled Dot-Product Scoring | Similarity computation embodied in the mechanism. |
+  | `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Softmax Normalization | Convex weighting across positions embodied in the mechanism. |
+  | `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Convex Aggregation | Returning a mixture rather than a choice, embodied in the mechanism. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` | Grouping: determinations about the mechanism. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` | Grouping: conformance checks. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` → Attention-Mass Check | Every query's weights are non-negative and sum to one over the retained keys. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` → Shape and Mask Parity | Head widths, mask shape, and numerical parity against the reference implementation. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` | Grouping: adequacy checks. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` → Alignment Quality | Whether the weights align the positions they purport to relate, in translation and retrieval. |
+  | `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` → Downstream Task Metric | Whether the read improves the task the block serves. |
+
+  ### What is a critical conceptual evaluation of this technical element instance?
+
+  > **Concept under evaluation:** *Attention*, under the precising definition declared above — a learned, content-addressed weighted read: score every query against every retained key, normalize the scores into a convex combination, and return the corresponding mixture of values. Criteria and ratings follow the *Philosophia Conceptuum et Operis*.
+
+  > **Verdict.** Attention is a mechanism concept with a precise core and a fuzzy perimeter. The formula is exact — score, normalize, mix — and everything inside it is measurable and inspectable. What the definition does not fix is where the concept stops: linear and kernel attention keep the function but change the normalization, sparse attention keeps the softmax but drops most pairs, and hard selection keeps the vocabulary but removes the mixture. Membership is settled by lineage, not by the definition.
+
+  > **Verdict.** The name is the weakest part. In psychology, attending means excluding — the unattended is dropped. Here nothing is dropped: every retained position keeps its key and receives a weight, and masking is a constraint on the read rather than an act of attention. Kernel smoothing is the closer neighbour in functional form, and the real difference is that the kernel is learned rather than given. The term survives because it is vivid, not because it is accurate, and every reader must supply the inversion.
+
+  > **Verdict.** The remedy is precising, not renaming. Take the declared definition — learned $W_Q$, $W_K$, $W_V$, softmax over retained keys, convex mixture of values — as the operative extension. Variants that keep the mixture qualify; hard selection and non-differentiable lookup are routing, close relatives that should be named as such. Under that definition the concept is Purpose-adequate as an implementation primitive and inadequate as an explanation of what a model does, which is why the circuit-level and capability-level questions belong to the transformer note rather than here.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | Conceptual Identification | Weak | One word names the operation, the family, the mathematical map, and the psychological namesake. Only the formula separates them, and the formula is narrower than the usage. |
+  | Definitional Clarity | Strong as an operation | The defining expression fixes the operation exactly: three steps, three projections, one normalization. |
+  | Conceptual Determinacy | Weak | No membership rule. Kernel or linear attention, hard top-k selection, routing by a learned gate, and a plain weighted average are all near the boundary, and lineage decides rather than the definition. |
+  | Definitional Completeness | Moderate | Necessary conditions are explicit; the exclusions are implicit. Nothing in the definition says that hard, non-differentiable selection is not attention. |
+  | Internal Consistency | Strong | The three steps are mutually compatible and jointly sufficient for the formula; no step presupposes a rival account. |
+  | Extensional Fidelity | Moderate | Canonical members are clean; leaks at linear and kernel variants, at hard attention, and at retrieval hybrids that share the functional form but not the softmax. |
+  | Intensional Adequacy | Moderate | The defining properties capture soft content-addressed mixing, but not what the field means by "attention" when it names a head, a block, or an architectural choice. |
+  | Ontological Adequacy | Strong as mechanism; weak when used for the technique or the family | The concept denotes a logical arrangement producing a function. Applied to the technique embodied in a block, or to the variant family, it names the wrong kind of element. |
+  | Discriminative Power | Moderate | Separates attention from convolution and recurrence; does not separate it from kernel smoothing or from soft retrieval, which share the functional form. |
+  | Granularity Adequacy | Moderate | The mechanism level is the right resolution for implementation and inspection; it is too coarse for "what does this head compute", which needs the circuit level. |
+  | Conceptual Distinctiveness | Moderate | Distinct from kernel smoothing by its learned metric and value space; distinct from retrieval by returning a mixture rather than an index; not distinct from psychological attention except by convention. |
+  | Boundary Differentiation | Weak against psychological attention and kernel smoothing | Psychological attention selects by exclusion; this keeps everything and reweights. Kernel smoothing averages, but with a fixed kernel; this learns the kernel through $W_Q$ and $W_K$. |
+  | Epistemic Leverage | High | The query–key–value vocabulary and the softmax read are the working primitives of mechanistic interpretability and of every efficiency technique. |
+  | Explanatory Power | Moderate | Explains how context is mixed and why the operation parallelizes; does not explain what a head computes or why a mixture helps at scale. |
+  | Falsifiability | Moderate | Attention-mass and ablation tests are checkable; "attention is the explanation of model behaviour" is not a claim the concept can carry. |
+  | Temporal Stability | Moderate | The referent widened from a softmax read to any content-addressed mix, and drifted into the name of the block that contains it. |
+  | Operationalizability | Strong | The formula is executable, the weights are inspectable, and membership in the canonical form is decidable mechanically. |
+  | Purpose Adequacy | Split | Adequate as a mechanism description and as an implementation primitive; inadequate as an explanation of capability or of model behaviour. |
+END
 ---
 # Attention
 
@@ -26,152 +174,7 @@ qa:
 
 ## Formulation
 
-### What is this technical instance?
-
-> Attention is a differentiable, content-addressed weighted read: each query is scored against every retained key, the scores are normalized into a convex combination, and the answer is the corresponding mixture of the values.
-
-Given:
-
-- **Keys** $K \in \mathbb{R}^{m \times d_k}$ — what each position advertises.
-- **Queries** $Q \in \mathbb{R}^{n \times d_k}$ — what each position is looking for.
-- **Values** $V \in \mathbb{R}^{m \times d_v}$ — what each position passes forward if it contributes.
-
-Attention computes:
-
-$$
-\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
-$$
-
-This implements three operations:
-
-1. **Similarity computation** ($QK^T$) — pairwise compatibility between every query and every key.
-2. **Normalization** (softmax) — scores become non-negative weights summing to one.
-3. **Weighted aggregation** — each output is a linear combination of the values.
-
-$Q$, $K$, and $V$ are learned linear views of the same input representation: $Q = XW_Q$, $K = XW_K$, $V = XW_V$. Nothing in the mechanism assigns them meaning; training fits the projections so that dot products become useful similarities and mixtures become useful context.
-
-> **Caution.** "Differentiable key–value retrieval" and "kernel smoothing" describe the functional form, not the identity. What makes it *attention* in machine learning is that $W_Q$, $W_K$, and $W_V$ are learned: the metric and the value space are fitted rather than given.
-
-### What technical element type does this technical instance belong to?
-
-**Attention belongs to the `Technical Mechanism` technical element type, readable as a `Constitutive Technique` and as a `Technical Element Set`.**
-
-```text
-Technical Mechanism
-└── Attention (content-addressed weighted read)
-    readable as Constitutive Technique (embodied in every transformer block)
-    readable as Technical Element Set (the family of attention variants)
-```
-
-It is a mechanism because it is the logical arrangement through which a function — context-conditioned mixing — is produced. A variant *implements* the mechanism; a trained head *realizes* it; a block *embeds* it as a constitutive technique; a paper *specifies* it.
-
-### Is the type of this `technical element instance` ambiguous?
-
-Yes, and the ambiguity is between genuinely different technical elements:
-
-- **Mechanism** — the weighted read itself: scoring, normalization, aggregation.
-- **Constitutive Technique** — the technique embodied in the block that makes the architecture operate.
-- **Element Set** — the family: self, cross, multi-head, sparse, linear, memory-augmented, and their relatives.
-- **Operator** — the mathematical map, which is a property of the mechanism rather than a separate element.
-
-The guide's default for a multi-typed instance is multi-root decomposition. This note takes the mechanism root, because the mechanism is what a reader can name, implement, and inspect; the technique and the family appear as branches instead of as rival roots. A reader concerned only with "what counts as attention" can read the `Technical Element Set` branch as a self-contained decomposition root.
-
-### What is the recursive instance decomposition of this technical instance?
-
-> Boundary: this table decomposes one vendor-neutral attention mechanism — its principles, its scoring realizations, the parameters and interfaces that make it concrete, the family it belongs to, the techniques it embodies, and the evaluations that verify and validate it. Named papers and measured configuration values appear only as leaves.
->
-> Stopping rule: a row is terminal when it names a concrete formula term, a measured configuration value, a named paper, or a named mechanism variant.
->
-> Identity: the Instance Tree Path is the stable identifier of each row; every path in this table is unique.
->
-> Verbs: a variant *implements* the mechanism; a trained head *realizes* it; a block *embeds* it as a constitutive technique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Technical Mechanism` → Attention | Content-addressed weighted read: every query is scored against every retained key and answered with a convex mixture of the values. |
-| `Technical Mechanism` → Attention → `Technical Principle` | Grouping: principles the mechanism obeys. |
-| `Technical Mechanism` → Attention → `Technical Principle` → Every Retained Position Contributes | No exclusion by default: each key receives a weight. Masking is the only exclusion, and it constrains the read rather than performing it. |
-| `Technical Mechanism` → Attention → `Technical Principle` → Content-Addressed Scoring | The score depends on the query–key pair, not on position or address. |
-| `Technical Mechanism` → Attention → `Technical Principle` → Differentiable Aggregation | The output is a smooth function of the parameters, so both the metric and the value space are fitted end to end. |
-| `Technical Mechanism` → Attention → `Technical Principle` → Order Independence Without Position | Pairwise scoring commutes with input order; sequence order must be injected elsewhere. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention | The reference realization: similarity, scaling, softmax, weighted read. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Similarity Scoring | $QK^T$ — pairwise compatibility between every query and key. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Score Scaling | Divide the scores by $\sqrt{d_k}$ so their variance stays near one as head width grows. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Softmax Normalization | Map scores to non-negative weights summing to one over the retained keys. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → Weighted Aggregation | Return $\sum_i w_i v_i$ — always a mixture of values, never the selection of one. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Parameter` | Grouping: parameters of the scoring function. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Parameter` → Scale $\sqrt{d_k}$ | Variance-control factor fixed by the head width. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Interface` | Grouping: boundaries of the mechanism. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Interface` → Query-Key-Value Boundary | The three learned projections through which a position proposes, advertises, and offers content. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` | Grouping: bounds the mechanism operates under. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` → Causal Mask | Upper-triangular exclusion of future keys, so position $t$ reads only its prefix. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Constraint` → Quadratic Cost in Sequence Length | $O(n^2 \cdot d)$ time and memory for dense pairwise scoring. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Trade-off` | Grouping: tensions the mechanism resolves. |
-| `Technical Mechanism` → Attention → Scaled Dot-Product Attention → `Technical Trade-off` → Exact Versus Approximate Scoring | Dense scoring preserves retrieval fidelity at quadratic cost; sparse and linear variants buy asymptotics at fidelity risk. |
-| `Technical Mechanism` → Attention → Additive Attention | A small network scores each pair (Bahdanau). |
-| `Technical Mechanism` → Attention → Additive Attention → `Technical Parameter` | Grouping: parameters of the alignment network. |
-| `Technical Mechanism` → Attention → Additive Attention → `Technical Parameter` → Alignment Network Weights | The learned scoring network $W_1$, $W_2$, and $v$. |
-| `Technical Mechanism` → Attention → Multi-Head Attention | $h$ parallel reads of the same sequence, concatenated and projected. |
-| `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` | Grouping: parameters of the head split. |
-| `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` → Head Count $h$ | Number of parallel reads. |
-| `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Parameter` → Per-Head Width $d_k = d_{model} / h$ | Width of each head's query and key projection. |
-| `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Interface` | Grouping: boundaries of the composition. |
-| `Technical Mechanism` → Attention → Multi-Head Attention → `Technical Interface` → Head Concatenation and Output Projection | $\text{Concat}(\text{head}_1, \dots, \text{head}_h)W_O$ — rejoins the reads into one width-$d_{model}$ vector. |
-| `Technical Mechanism` → Attention → `Technical Element Set` | Grouping: the family reading of attention. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set | The mechanisms that count as attention by lineage and function, not only by exact softmax form. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` | Grouping: members of the set, typed as mechanisms. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Self-Attention | Queries, keys, and values drawn from one sequence. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Cross-Attention | Queries from one sequence, keys and values from another. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Multi-Query Attention | One shared key/value projection across all query heads. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Grouped-Query Attention | Query heads partitioned into groups that share a key/value projection. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Sparse Attention | Fixed or learned sparsity patterns reduce the set of scored pairs. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Linear Attention | Kernel feature maps replace the softmax so scoring runs in linear time. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Memory-Augmented Attention | Keys and values stored from earlier context and re-read later. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Axial Attention | Independent attention along each image or tensor axis. |
-| `Technical Mechanism` → Attention → `Technical Element Set` → Attention Variant Set → `Technical Mechanism` → Hierarchical Attention | Attention applied at successive levels, such as word, sentence, and paragraph. |
-| `Technical Mechanism` → Attention → `Technical Practice` | Grouping: practice embodied in the mechanism. |
-| `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` | Grouping: techniques the mechanism embodies. |
-| `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Scaled Dot-Product Scoring | Similarity computation embodied in the mechanism. |
-| `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Softmax Normalization | Convex weighting across positions embodied in the mechanism. |
-| `Technical Mechanism` → Attention → `Technical Practice` → `Constitutive Technique` → Convex Aggregation | Returning a mixture rather than a choice, embodied in the mechanism. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` | Grouping: determinations about the mechanism. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` | Grouping: conformance checks. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` → Attention-Mass Check | Every query's weights are non-negative and sum to one over the retained keys. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Verification` → Shape and Mask Parity | Head widths, mask shape, and numerical parity against the reference implementation. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` | Grouping: adequacy checks. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` → Alignment Quality | Whether the weights align the positions they purport to relate, in translation and retrieval. |
-| `Technical Mechanism` → Attention → `Technical Evaluation` → `Validation` → Downstream Task Metric | Whether the read improves the task the block serves. |
-
-### What is a critical conceptual evaluation of this technical element instance?
-
-> **Concept under evaluation:** *Attention*, under the precising definition declared above — a learned, content-addressed weighted read: score every query against every retained key, normalize the scores into a convex combination, and return the corresponding mixture of values. Criteria and ratings follow the *Philosophia Conceptuum et Operis*.
-
-> **Verdict.** Attention is a mechanism concept with a precise core and a fuzzy perimeter. The formula is exact — score, normalize, mix — and everything inside it is measurable and inspectable. What the definition does not fix is where the concept stops: linear and kernel attention keep the function but change the normalization, sparse attention keeps the softmax but drops most pairs, and hard selection keeps the vocabulary but removes the mixture. Membership is settled by lineage, not by the definition.
-
-> **Verdict.** The name is the weakest part. In psychology, attending means excluding — the unattended is dropped. Here nothing is dropped: every retained position keeps its key and receives a weight, and masking is a constraint on the read rather than an act of attention. Kernel smoothing is the closer neighbour in functional form, and the real difference is that the kernel is learned rather than given. The term survives because it is vivid, not because it is accurate, and every reader must supply the inversion.
-
-> **Verdict.** The remedy is precising, not renaming. Take the declared definition — learned $W_Q$, $W_K$, $W_V$, softmax over retained keys, convex mixture of values — as the operative extension. Variants that keep the mixture qualify; hard selection and non-differentiable lookup are routing, close relatives that should be named as such. Under that definition the concept is Purpose-adequate as an implementation primitive and inadequate as an explanation of what a model does, which is why the circuit-level and capability-level questions belong to the transformer note rather than here.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| Conceptual Identification | Weak | One word names the operation, the family, the mathematical map, and the psychological namesake. Only the formula separates them, and the formula is narrower than the usage. |
-| Definitional Clarity | Strong as an operation | The defining expression fixes the operation exactly: three steps, three projections, one normalization. |
-| Conceptual Determinacy | Weak | No membership rule. Kernel or linear attention, hard top-k selection, routing by a learned gate, and a plain weighted average are all near the boundary, and lineage decides rather than the definition. |
-| Definitional Completeness | Moderate | Necessary conditions are explicit; the exclusions are implicit. Nothing in the definition says that hard, non-differentiable selection is not attention. |
-| Internal Consistency | Strong | The three steps are mutually compatible and jointly sufficient for the formula; no step presupposes a rival account. |
-| Extensional Fidelity | Moderate | Canonical members are clean; leaks at linear and kernel variants, at hard attention, and at retrieval hybrids that share the functional form but not the softmax. |
-| Intensional Adequacy | Moderate | The defining properties capture soft content-addressed mixing, but not what the field means by "attention" when it names a head, a block, or an architectural choice. |
-| Ontological Adequacy | Strong as mechanism; weak when used for the technique or the family | The concept denotes a logical arrangement producing a function. Applied to the technique embodied in a block, or to the variant family, it names the wrong kind of element. |
-| Discriminative Power | Moderate | Separates attention from convolution and recurrence; does not separate it from kernel smoothing or from soft retrieval, which share the functional form. |
-| Granularity Adequacy | Moderate | The mechanism level is the right resolution for implementation and inspection; it is too coarse for "what does this head compute", which needs the circuit level. |
-| Conceptual Distinctiveness | Moderate | Distinct from kernel smoothing by its learned metric and value space; distinct from retrieval by returning a mixture rather than an index; not distinct from psychological attention except by convention. |
-| Boundary Differentiation | Weak against psychological attention and kernel smoothing | Psychological attention selects by exclusion; this keeps everything and reweights. Kernel smoothing averages, but with a fixed kernel; this learns the kernel through $W_Q$ and $W_K$. |
-| Epistemic Leverage | High | The query–key–value vocabulary and the softmax read are the working primitives of mechanistic interpretability and of every efficiency technique. |
-| Explanatory Power | Moderate | Explains how context is mixed and why the operation parallelizes; does not explain what a head computes or why a mixture helps at scale. |
-| Falsifiability | Moderate | Attention-mass and ablation tests are checkable; "attention is the explanation of model behaviour" is not a claim the concept can carry. |
-| Temporal Stability | Moderate | The referent widened from a softmax read to any content-addressed mix, and drifted into the name of the block that contains it. |
-| Operationalizability | Strong | The formula is executable, the weights are inspectable, and membership in the canonical form is decidable mechanically. |
-| Purpose Adequacy | Split | Adequate as a mechanism description and as an implementation primitive; inadequate as an explanation of capability or of model behaviour. |
+(TBD)
 
 ## Type Space
 

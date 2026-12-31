@@ -4,6 +4,53 @@ qa:
   - A department bears a research function because its mission needs knowledge. What stops the research from becoming a justification for the mission rather than a check on it?
   - USDA was founded to acquire and disseminate useful agricultural information. Is dissemination part of research, or a separate mission function that research serves?
   - The National Academy of Sciences advises government without being part of it. Which problems are better served by an embedded research function, and which by an independent academy?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **A Research-Bearing Public Organization belongs to the `Public Organization` social element type** — a public body wielding delegated authority for a defined mission. Its Kind depends on the body: a **`Ministry`** where it is a department (USDA, USGS, the Bureau of Mines), a **`Public Agency`** where it is an arm's-length establishment (NBS/NIST, NACA). What defines the type is not the Kind but the **constitutional position of research**: it is a first-class function of the mission, not a separate institute and not a staff service.
+
+  Its layer is **Ontic** where the department, its laboratories, field stations and publications exist extra-mentally, and **Synontic** where its authority rests on the statutory mission and the standing of its scientific work. Its facet is **political, technical and epistemic at once**: the state constitutes it to deliver a mission, and the mission is delivered through knowledge.
+
+  Readable secondarily as a **Research Organization** or a **Policy Research Organization**, and as an **Implementation Organization** where the mission is delivered. Those are readings, not second roots; the tree below types it once as the public organization it is.
+
+  ### What is this social instance?
+
+  > A department or agency with a dual constitution: the **mission** (a sector, a territory, a standard, a resource) and the **knowledge function** that the mission requires — survey, measurement, experiment, testing, investigation, classification and dissemination. The research function has its own staff, facilities and publications; it reports into the same mandate as the operational side; and its results are used by the operational side, the industry and the public.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: one research-bearing public organization type, decomposed at middle depth — its warrant, its mission and research functions, its organization and its relations. Particular departments are instances, not rows here.
+  >
+  > Stopping rule: a row is terminal when it names a function, an organizational part, a product or a relation.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization | Public organization whose mission carries research as a first-class function. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant | The instrument that constitutes the organization and binds research to the mission. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Mission Mandate | The operational purpose: agriculture, geology, standards, mines, aeronautics. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Research Mandate | The statutory charge to investigate, measure, test, classify or experiment as a means of the mission. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Reporting Line | The minister or office to which the organization answers. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function | Grouping: the operational work the research serves. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Regulation | Rules, standards and enforcement in the mission domain. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Service Delivery | Surveys, maps, forecasts, extension and public services. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Resource Administration | Management of lands, minerals, waters or other mission resources. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function | Grouping: the knowledge work that the mission requires. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Investigation | Systematic inquiry into the mission's problems. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Measurement And Standards | Metrology, testing and the standards the mission depends on. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Classification And Survey | Mapping, classification and the systematic description of the mission's territory or resources. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Dissemination | Publication, extension and the transfer of results to users. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization | Grouping: how the dual function is structured. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Research Division | The bureau, service or laboratory that carries the research function. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Field Station | The dispersed facilities where the mission's conditions are observed. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Operational Bureau | The delivery side the research advises and supplies. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation | Grouping: the ties that make the knowledge usable. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Industry | The firms and producers the mission regulates, serves and supplies with knowledge. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` University | The academic partners and the training ground for the research staff. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Government | The executive, the legislature and the other departments that use the results. |
+  | Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Public | The farmers, miners, consumers and citizens the mission ultimately serves. |
+END
 ---
 
 # Research-Bearing Public Organization (RBPO)
@@ -14,51 +61,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**A Research-Bearing Public Organization belongs to the `Public Organization` social element type** — a public body wielding delegated authority for a defined mission. Its Kind depends on the body: a **`Ministry`** where it is a department (USDA, USGS, the Bureau of Mines), a **`Public Agency`** where it is an arm's-length establishment (NBS/NIST, NACA). What defines the type is not the Kind but the **constitutional position of research**: it is a first-class function of the mission, not a separate institute and not a staff service.
-
-Its layer is **Ontic** where the department, its laboratories, field stations and publications exist extra-mentally, and **Synontic** where its authority rests on the statutory mission and the standing of its scientific work. Its facet is **political, technical and epistemic at once**: the state constitutes it to deliver a mission, and the mission is delivered through knowledge.
-
-Readable secondarily as a **Research Organization** or a **Policy Research Organization**, and as an **Implementation Organization** where the mission is delivered. Those are readings, not second roots; the tree below types it once as the public organization it is.
-
-### What is this social instance?
-
-> A department or agency with a dual constitution: the **mission** (a sector, a territory, a standard, a resource) and the **knowledge function** that the mission requires — survey, measurement, experiment, testing, investigation, classification and dissemination. The research function has its own staff, facilities and publications; it reports into the same mandate as the operational side; and its results are used by the operational side, the industry and the public.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: one research-bearing public organization type, decomposed at middle depth — its warrant, its mission and research functions, its organization and its relations. Particular departments are instances, not rows here.
->
-> Stopping rule: a row is terminal when it names a function, an organizational part, a product or a relation.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization | Public organization whose mission carries research as a first-class function. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant | The instrument that constitutes the organization and binds research to the mission. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Mission Mandate | The operational purpose: agriculture, geology, standards, mines, aeronautics. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Research Mandate | The statutory charge to investigate, measure, test, classify or experiment as a means of the mission. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Warrant `(→ Part)` Reporting Line | The minister or office to which the organization answers. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function | Grouping: the operational work the research serves. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Regulation | Rules, standards and enforcement in the mission domain. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Service Delivery | Surveys, maps, forecasts, extension and public services. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Mission Function `(→ Part)` Resource Administration | Management of lands, minerals, waters or other mission resources. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function | Grouping: the knowledge work that the mission requires. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Investigation | Systematic inquiry into the mission's problems. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Measurement And Standards | Metrology, testing and the standards the mission depends on. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Classification And Survey | Mapping, classification and the systematic description of the mission's territory or resources. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Research Function `(→ Part)` Dissemination | Publication, extension and the transfer of results to users. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization | Grouping: how the dual function is structured. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Research Division | The bureau, service or laboratory that carries the research function. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Field Station | The dispersed facilities where the mission's conditions are observed. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Organization `(→ Part)` Operational Bureau | The delivery side the research advises and supplies. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation | Grouping: the ties that make the knowledge usable. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Industry | The firms and producers the mission regulates, serves and supplies with knowledge. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` University | The academic partners and the training ground for the research staff. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Government | The executive, the legislature and the other departments that use the results. |
-| Collective / Organization `(→ Part)` Public Organization `(→ Kind)` Research-Bearing Public Organization `(→ Part)` Relation `(→ Part)` Public | The farmers, miners, consumers and citizens the mission ultimately serves. |
+(TBD)
 
 ## The principle
 

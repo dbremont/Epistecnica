@@ -243,22 +243,43 @@ Social Element (parent)
 
 ### Which note schema used - in order to document a social element?
 
-```bash
+> A social note is a markdown file whose metadata lives in the `---` block above the title. The front matter carries `tags: [note, …]` (the top-level corpus tag first), an optional `qa:` block list of open questions, and an optional `decomposition: BEGIN … END` block — the social formulation questions hidden behind the reader's `formulation` chip, which opens it in a modal while the body stays clean.
+
+```markdown
+---
+tags: []
+decomposition: BEGIN
+  ### What is this social instance?
+  ...
+  ### What type of social element does this instance belong to?
+  ...
+  ### Is the type of this `social element instance` ambiguous?
+  ...
+  ### Which facet does this element belong to, if applicable?
+  ...
+  ### What is the recursive instance decomposition of <<social element>>?
+  ...
+  ### <<Optional - If Add Value>>  Which are the tags(adjectives) that can be used  to enrich the nodes of the decompsotion?
+  ...
+  ### What Is a critical conceptual evaluation of this `social element instance`?
+  ...
+END
+---
+
 # (Social Element)
 
 > (Intro)
 
 ## Formulation
 
-### What is this social instance?
-### What type of social element does this instance belong to?
-### Is the type of this `social element instance` ambiguous?
-### Which facet does this element belong to, if applicable?
-### What is the recursive instance decomposition of <<social element>>?
-### <<Optional - If Add Value>>  Which are the tags(adjectives) that can be used  to enrich the nodes of the decompsotion?
-### What Is a critical conceptual evaluation of this `social element instance`?
+...
+
+## QA
+
+> ...
 
 ## References
+
 - ...
 ```
 

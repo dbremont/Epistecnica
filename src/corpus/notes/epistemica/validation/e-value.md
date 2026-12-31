@@ -7,6 +7,191 @@ qa:
   - How do e-values combine, and how does e-BH control the false discovery rate?
   - What is e-power/GRO, and why maximize E_Q[log E]?
   - What are the common misinterpretations and limits of e-values?
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > An **e-variable** is a nonnegative random variable $E(Y)$ defined on the sample space of a statistical model, with
+  >
+  > $$\mathbb{E}_P[E] \le 1 \quad \text{for every } P \in H_0.$$
+  >
+  > An **e-value** is a realized value $e = E(y)$ of an e-variable. The term is often used for both the random variable and its realization; the note distinguishes them when the distinction matters. The e-value is allowed to be infinite in the extended-real formulation; in practice it is a finite nonnegative number.
+
+  > **Rejection rule.** For a pre-specified level $\alpha \in (0,1)$, reject $H_0$ when
+  >
+  > $$E \ge \frac{1}{\alpha}.$$
+  >
+  > Markov's inequality gives
+  >
+  > $$\mathbb{P}_{H_0}\left(E \ge \frac{1}{\alpha}\right) \le \alpha\,\mathbb{E}_{H_0}[E] \le \alpha.$$
+  >
+  > The rule is a valid level-$\alpha$ test. It is usually conservative: the null probability of crossing $1/\alpha$ can be much smaller than $\alpha$.
+
+  > **Relation to p-values.** The reciprocal
+  >
+  > $$p' = \min\left(1, \frac{1}{E}\right)$$
+  >
+  > is a p-value, the **e-to-p calibration**. The converse is not the identity: $1/p$ is not generally an e-value. A p-to-e calibrator is a decreasing function $f$ with $\int_0^1 f(p)\,\mathrm{d}p \le 1$; the family $f_\kappa(p) = \kappa p^{\kappa-1}$, $\kappa \in (0,1)$, is a standard example. Calibration from p-values to e-values therefore loses information and can be far from growth-optimal.
+
+  > **Likelihood ratios.** If $H_0 = \{P_0\}$ is simple and $Q$ is an alternative with density $q$ with respect to $P_0$, then
+  >
+  > $$E = \frac{q(Y)}{p_0(Y)}$$
+  >
+  > is an e-value. Conversely, for a simple null, every e-variable is a likelihood ratio for some alternative distribution. A Bayes factor is an e-value when the null is simple and the prior on the alternative is a proper probability distribution; a generalized likelihood ratio is not generally an e-value for a composite null.
+
+  > **E-processes.** A sequence $(E_n)_{n \ge 0}$, adapted to a filtration $(\mathcal{F}_n)$, is an **e-process** for $H_0$ if for every stopping time $\tau$,
+  >
+  > $$\mathbb{E}_P[E_\tau] \le 1 \quad \text{for every } P \in H_0.$$
+  >
+  > Equivalently, it is a nonnegative supermartingale with initial expectation at most one under each null distribution. A **test martingale** is the special case of a nonnegative martingale with expectation one. Ville's inequality gives
+  >
+  > $$\mathbb{P}_{H_0}\left(\sup_{n \ge 0} E_n \ge \frac{1}{\alpha}\right) \le \alpha,$$
+  >
+  > so the e-process controls Type I error uniformly over time, including at data-dependent stopping times. This is the **anytime-valid** property.
+
+  > **Evidence, not truth.** An e-value measures evidence against $H_0$ on a multiplicative scale. It is not the probability that $H_0$ is false, not a posterior odds, not a likelihood of the data, not an effect size, and not a Bayes factor in general. The multiplicative reading is literal: independent e-values combine by multiplication, and arbitrary e-values combine by weighted averaging.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: **`Epistemic Representation`** — the e-value is a `Representation Element` in a **Quantitative Representation** system, read as a **Statistical Quantity**. Secondary type: **`Epistemic Operation`** — the e-value calculation is a **Statistical Operation** under **Statistical Inference** → **Hypothesis Testing**. The decomposition table roots both under the shared `Epistemic Element` genus, as the two hierarchies do.
+
+  > The two kind chains are:
+  >
+  > ```text
+  > Epistemic Element
+  > └── Epistemic Representation
+  >     └── Quantitative Representation
+  >         └── Statistical Quantity
+  >             └── E-Value
+  > ```
+  >
+  > ```text
+  > Epistemic Element
+  > └── Epistemic Operation
+  >     └── Statistical Operation
+  >         └── Statistical Inference
+  >             └── Hypothesis Testing
+  >                 └── E-Value Calculation
+  > ```
+
+  > The table inserts the guide's licensed type groupings between the instance segments — `Representational System`, `Representation Element`, `Constitutive Substrate`, and `Property` on the representation branch; `Organization`, `Method`, `Procedure`, `Action`, and `Principle` on the operation branch. The instance chain is preserved; the groupings are what let each row be typed.
+
+  > Both branches are read as elements of inquiry rather than as elements of reality. The target — population, sample, observable — is ontic and is not part of either branch. The e-value is not a feature of observer-independent reality; it is a representation of a sample relative to a null model and a construction.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > Yes, in five ways that the decomposition keeps apart.
+
+  > **First, aspect.** The e-value is a quantity, the e-value calculation is an operation, the rule $E \ge 1/\alpha$ is a decision rule, and "evidence" is a role the quantity plays relative to a construction. Collapsing them into one type makes "e-value" equivocal.
+
+  > **Second, object.** The e-variable is the random variable; the e-value is its realization; the e-process is a sequence of e-variables; the test martingale is a special e-process; the safe test is a testing method built from them. The note keeps the quantity, the process, and the test apart.
+
+  > **Third, construction.** The same data can yield different e-values from a likelihood ratio, a mixture, universal inference, or a betting strategy. An e-value is determinate relative to a declared null, alternative or prior, construction, and stopping rule — not absolutely.
+
+  > **Fourth, evidence versus decision.** The e-value is a continuous evidence scale; the threshold $1/\alpha$ is a decision convention. A large e-value is evidence against $H_0$ only relative to a construction with a meaningful alternative; a small e-value is not evidence for $H_0$.
+
+  > **Fifth, relation to other evidence scales.** A p-value is a tail probability, a Bayes factor is a ratio of marginal likelihoods, a posterior odds includes a prior odds, and an e-value is an expectation-bounded statistic. The conversions $p = \min(1,1/E)$ and $E = f(P)$ are calibrations, not identities.
+
+  > The ambiguity is resolved by declaring the two branches and keeping the null, alternative or prior, construction, filtration, stopping rule, and decision threshold as separate elements. An e-value is determinate relative to a declared construction, not absolutely.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+  > Boundary: the table decomposes the e-value element under two kind branches — the representation (the quantity) and the operation (its calculation). Stopping rule: a row is terminal when it names a concrete quantity, model component, procedure, act, principle, or test; the branches are not decomposed further here. Identity: every path is unique; instance rows are Title Case; type groupings are backticked; no type terminates a branch. Typing: the root is `Epistemic Element`; the e-value branch is `Epistemic Representation`, the calculation branch is `Epistemic Operation`; both are read as elements of inquiry.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Element` → `Epistemic Representation` | Grouping: the e-value read as a representation. |
+  | `Epistemic Element` → `Epistemic Operation` | Grouping: the e-value calculation read as an operation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` | Grouping: the quantitative sign system in which the e-value is expressed. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation | The system of quantities, scales, and numerical comparison. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` | Grouping: the combinable constituents of the quantitative representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity | A quantity defined by a statistical model and a sampling distribution rather than by direct measurement. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Test Statistic | The statistic whose sampling distribution is used to construct the e-value. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Significance Level | The pre-specified threshold $\alpha$; a convention, not a property of the data. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Rejection Threshold | The rejection threshold $1/\alpha$ on the e-value scale. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` | Grouping: the constituents of the statistical quantity. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` → E-Value | A nonnegative statistic whose expectation under every null distribution is at most one; larger values are evidence against $H_0$. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` | Grouping: the rules and structures constituting the quantitative representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Model | The statistical model with $H_0$ imposed; the distribution under which the e-value has expectation at most one. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Model | The model or prior on $H_1$ used to construct a growth-optimal e-value. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Likelihood Ratio | The ratio of alternative to null densities; an e-value when the null is simple. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Bayes Factor | The ratio of marginal likelihoods; an e-value when the null is simple and the alternative prior is proper. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Test Martingale | A nonnegative martingale with expectation one; the sequential e-value process. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → E-Process | A nonnegative supermartingale with expectation at most one at every stopping time. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Stopping Time | A data-dependent time at which the e-process is evaluated; optional stopping is licensed. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Filtration | The increasing information set to which the e-process is adapted. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Sampling Distribution | The distribution of the data or statistic under the null model. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Hypothesis | The hypothesis $H_0$ whose compatibility the e-value measures. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Hypothesis | The hypothesis $H_1$ that guides the construction and the e-power. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Independence Assumption | The sampling units are independent under the model. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Distributional Assumption | The assumed family of the data or of the test statistic. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Nuisance Parameter | The parameter not fixed by $H_0$, eliminated by a mixture, projection, or supremum. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Prior Distribution | A probability distribution on $H_1$ used by a mixture or Bayes construction. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Betting Strategy | The rule that allocates the betting wealth across outcomes. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the e-value representation. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Nonnegativity | The e-value is nonnegative; negative values are not admissible. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Expectation Bound | Under $H_0$, the expectation of the e-variable is at most one. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Anytime Validity | The e-process controls Type I error uniformly over time, not only at a fixed sample size. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Optional-Stopping Safety | The e-process remains valid when the stopping time is chosen from the data. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Optional Continuation | The product of e-values from independent studies is an e-value even when continuation depends on past results. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Combination by Averaging | A weighted average of e-values is an e-value even under arbitrary dependence. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Unboundedness | The e-value has no finite upper bound; it can be arbitrarily large. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Calibration to P-Value | The e-to-p calibration $\min(1,1/E)$ is a p-value; the converse requires a p-to-e calibrator. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → E-Power | The expected log e-value under the alternative; the analogue of power for e-values. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Growth-Rate Optimality | The construction that maximizes e-power; GRO for a simple alternative, GROW or REGROW for composite alternatives. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Dependence Robustness | The averaging combination and e-BH remain valid under arbitrary dependence. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Stochasticity | The e-value is a random variable before the sample is drawn. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Model Dependence | The e-value depends on the null, the alternative, and the construction, not on the data alone. |
+  | `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → No Evidence Below One | Values below one have no generally accepted evidence-for-$H_0$ interpretation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` | Grouping: the organized operation that produces the e-value. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized ways of performing the statistical operation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation | The organized class of operations that infer from sample to population under a statistical model. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference | Inference from sample to population under a model. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing | The method that evaluates $H_0$ against $H_1$ by a test statistic and a rejection rule. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` | Grouping: ordered routines within hypothesis testing. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation | The procedure that constructs an e-value or e-process from the observed data and the null model. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` | Grouping: the steps and constructions of the e-value calculation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Likelihood Ratio Construction | Form the likelihood ratio of an alternative density to a simple null density. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Mixture Construction | Average likelihood ratios over a prior or mixing distribution on the alternative. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Universal Inference Construction | Divide the alternative likelihood by the supremum of the null likelihood; an automatic e-value. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Betting Construction | Construct a nonnegative betting score with conditional expectation at most one under $H_0$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → E-Process Construction | Multiply conditional e-values into an e-process adapted to the filtration. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Expectation Check | Verify the expectation bound or the supermartingale property under $H_0$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Threshold Comparison | Compare the e-value with the rejection threshold $1/\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → E-Value Report | Report the e-value with the null, alternative, construction, and stopping rule. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` | Grouping: the tests that realize hypothesis testing with e-values. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Safe Test | A test based on an e-value or e-process that preserves Type I error under optional continuation or stopping. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → E-Process Test | A sequential test that rejects when the e-process crosses $1/\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` | Grouping: the primitive acts of the calculation. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Specify Null Act | Fix $H_0$, the model, and the sample space. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Specify Alternative Act | Fix $H_1$ or a prior on $H_1$ that guides the construction. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Choose E-Value Construction Act | Choose a likelihood-ratio, mixture, universal-inference, or betting construction. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Compute E-Value Act | Evaluate the e-variable on the sample. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Check Expectation Bound Act | Check that the construction is an e-value or e-process under $H_0$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Compare To Threshold Act | Apply the rule $E \ge 1/\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Action` → Report E-Value Act | Report the value with its construction and stopping context. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the calculation and its use. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Markov Principle | Markov's inequality bounds the null probability of $E \ge 1/\alpha$ by $\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Ville Principle | Ville's inequality bounds the null probability that an e-process ever crosses $1/\alpha$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Optional-Stopping Principle | Optional stopping of an e-process preserves Type I error control. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Optional-Continuation Principle | Optional continuation with independent e-values preserves Type I error control. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Averaging Principle | Average e-values when dependence is unknown; multiply when independent. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → E-Power Principle | Choose the construction with the largest expected log e-value under $H_1$. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Calibration Principle | Convert e-values to p-values with $\min(1,1/E)$; calibrate p-values to e-values with a p-to-e calibrator. |
+  | `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Multiplicity Principle | Apply e-BH or another e-value multiplicity procedure. |
+
+  ### What is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > **Verdicts.** The e-value is conceptually well identified once the null, the construction, and the stopping rule are declared: pass. Its definition is formally clear but equivocal between the e-variable, the realized value, and the evidence reading: partial. Its determinacy is relative to a declared construction; the same data can yield different e-values: partial. It is internally consistent once the expectation bound, the Markov rule, and the e-process extension are kept apart: pass. Its representational adequacy is high for evidence against $H_0$, low for truth, effect size, posterior probability, and evidence for $H_0$: partial. Its purpose adequacy is high for safe, anytime-valid inference and combination, low as a universal evidence scale: pass.
+
+  | Criterion | Verdict | Diagnostic |
+  | --- | --- | --- |
+  | **Conceptual Identification** | Pass | The note distinguishes the e-value from the p-value, the Bayes factor, the posterior odds, the test statistic, the decision rule, and the effect size. |
+  | **Definitional Clarity** | Partial | The formal definition is precise, but the term "e-value" is used for both the random variable and its realization, and "evidence" is not a probability. The value below one has no settled evidence-for-$H_0$ reading. |
+  | **Conceptual Determinacy** | Partial | The e-value is determinate relative to a declared null, alternative or prior, construction, and stopping rule. Different constructions on the same data can produce different e-values. |
+  | **Internal Consistency** | Pass | The expectation bound, Markov's inequality, the rejection rule, the e-to-p calibration, and the e-process extension are mutually consistent. |
+  | **Representational Adequacy** | Partial | It represents evidence against $H_0$ on a multiplicative scale; it does not represent the truth of $H_0$, the size of an effect, the posterior, or evidence for $H_0$. It is conservative relative to an exact p-value. |
+  | **Purpose Adequacy** | Pass | It serves safe testing, optional stopping, optional continuation, combination, and multiplicity control well. It is not a universal evidence scale and requires a construction with a meaningful alternative. |
+END
 ---
 
 # E-Value
@@ -21,189 +206,7 @@ qa:
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> An **e-variable** is a nonnegative random variable $E(Y)$ defined on the sample space of a statistical model, with
->
-> $$\mathbb{E}_P[E] \le 1 \quad \text{for every } P \in H_0.$$
->
-> An **e-value** is a realized value $e = E(y)$ of an e-variable. The term is often used for both the random variable and its realization; the note distinguishes them when the distinction matters. The e-value is allowed to be infinite in the extended-real formulation; in practice it is a finite nonnegative number.
-
-> **Rejection rule.** For a pre-specified level $\alpha \in (0,1)$, reject $H_0$ when
->
-> $$E \ge \frac{1}{\alpha}.$$
->
-> Markov's inequality gives
->
-> $$\mathbb{P}_{H_0}\left(E \ge \frac{1}{\alpha}\right) \le \alpha\,\mathbb{E}_{H_0}[E] \le \alpha.$$
->
-> The rule is a valid level-$\alpha$ test. It is usually conservative: the null probability of crossing $1/\alpha$ can be much smaller than $\alpha$.
-
-> **Relation to p-values.** The reciprocal
->
-> $$p' = \min\left(1, \frac{1}{E}\right)$$
->
-> is a p-value, the **e-to-p calibration**. The converse is not the identity: $1/p$ is not generally an e-value. A p-to-e calibrator is a decreasing function $f$ with $\int_0^1 f(p)\,\mathrm{d}p \le 1$; the family $f_\kappa(p) = \kappa p^{\kappa-1}$, $\kappa \in (0,1)$, is a standard example. Calibration from p-values to e-values therefore loses information and can be far from growth-optimal.
-
-> **Likelihood ratios.** If $H_0 = \{P_0\}$ is simple and $Q$ is an alternative with density $q$ with respect to $P_0$, then
->
-> $$E = \frac{q(Y)}{p_0(Y)}$$
->
-> is an e-value. Conversely, for a simple null, every e-variable is a likelihood ratio for some alternative distribution. A Bayes factor is an e-value when the null is simple and the prior on the alternative is a proper probability distribution; a generalized likelihood ratio is not generally an e-value for a composite null.
-
-> **E-processes.** A sequence $(E_n)_{n \ge 0}$, adapted to a filtration $(\mathcal{F}_n)$, is an **e-process** for $H_0$ if for every stopping time $\tau$,
->
-> $$\mathbb{E}_P[E_\tau] \le 1 \quad \text{for every } P \in H_0.$$
->
-> Equivalently, it is a nonnegative supermartingale with initial expectation at most one under each null distribution. A **test martingale** is the special case of a nonnegative martingale with expectation one. Ville's inequality gives
->
-> $$\mathbb{P}_{H_0}\left(\sup_{n \ge 0} E_n \ge \frac{1}{\alpha}\right) \le \alpha,$$
->
-> so the e-process controls Type I error uniformly over time, including at data-dependent stopping times. This is the **anytime-valid** property.
-
-> **Evidence, not truth.** An e-value measures evidence against $H_0$ on a multiplicative scale. It is not the probability that $H_0$ is false, not a posterior odds, not a likelihood of the data, not an effect size, and not a Bayes factor in general. The multiplicative reading is literal: independent e-values combine by multiplication, and arbitrary e-values combine by weighted averaging.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: **`Epistemic Representation`** — the e-value is a `Representation Element` in a **Quantitative Representation** system, read as a **Statistical Quantity**. Secondary type: **`Epistemic Operation`** — the e-value calculation is a **Statistical Operation** under **Statistical Inference** → **Hypothesis Testing**. The decomposition table roots both under the shared `Epistemic Element` genus, as the two hierarchies do.
-
-> The two kind chains are:
->
-> ```text
-> Epistemic Element
-> └── Epistemic Representation
->     └── Quantitative Representation
->         └── Statistical Quantity
->             └── E-Value
-> ```
->
-> ```text
-> Epistemic Element
-> └── Epistemic Operation
->     └── Statistical Operation
->         └── Statistical Inference
->             └── Hypothesis Testing
->                 └── E-Value Calculation
-> ```
-
-> The table inserts the guide's licensed type groupings between the instance segments — `Representational System`, `Representation Element`, `Constitutive Substrate`, and `Property` on the representation branch; `Organization`, `Method`, `Procedure`, `Action`, and `Principle` on the operation branch. The instance chain is preserved; the groupings are what let each row be typed.
-
-> Both branches are read as elements of inquiry rather than as elements of reality. The target — population, sample, observable — is ontic and is not part of either branch. The e-value is not a feature of observer-independent reality; it is a representation of a sample relative to a null model and a construction.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> Yes, in five ways that the decomposition keeps apart.
-
-> **First, aspect.** The e-value is a quantity, the e-value calculation is an operation, the rule $E \ge 1/\alpha$ is a decision rule, and "evidence" is a role the quantity plays relative to a construction. Collapsing them into one type makes "e-value" equivocal.
-
-> **Second, object.** The e-variable is the random variable; the e-value is its realization; the e-process is a sequence of e-variables; the test martingale is a special e-process; the safe test is a testing method built from them. The note keeps the quantity, the process, and the test apart.
-
-> **Third, construction.** The same data can yield different e-values from a likelihood ratio, a mixture, universal inference, or a betting strategy. An e-value is determinate relative to a declared null, alternative or prior, construction, and stopping rule — not absolutely.
-
-> **Fourth, evidence versus decision.** The e-value is a continuous evidence scale; the threshold $1/\alpha$ is a decision convention. A large e-value is evidence against $H_0$ only relative to a construction with a meaningful alternative; a small e-value is not evidence for $H_0$.
-
-> **Fifth, relation to other evidence scales.** A p-value is a tail probability, a Bayes factor is a ratio of marginal likelihoods, a posterior odds includes a prior odds, and an e-value is an expectation-bounded statistic. The conversions $p = \min(1,1/E)$ and $E = f(P)$ are calibrations, not identities.
-
-> The ambiguity is resolved by declaring the two branches and keeping the null, alternative or prior, construction, filtration, stopping rule, and decision threshold as separate elements. An e-value is determinate relative to a declared construction, not absolutely.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-> Boundary: the table decomposes the e-value element under two kind branches — the representation (the quantity) and the operation (its calculation). Stopping rule: a row is terminal when it names a concrete quantity, model component, procedure, act, principle, or test; the branches are not decomposed further here. Identity: every path is unique; instance rows are Title Case; type groupings are backticked; no type terminates a branch. Typing: the root is `Epistemic Element`; the e-value branch is `Epistemic Representation`, the calculation branch is `Epistemic Operation`; both are read as elements of inquiry.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Element` → `Epistemic Representation` | Grouping: the e-value read as a representation. |
-| `Epistemic Element` → `Epistemic Operation` | Grouping: the e-value calculation read as an operation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` | Grouping: the quantitative sign system in which the e-value is expressed. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation | The system of quantities, scales, and numerical comparison. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` | Grouping: the combinable constituents of the quantitative representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity | A quantity defined by a statistical model and a sampling distribution rather than by direct measurement. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Test Statistic | The statistic whose sampling distribution is used to construct the e-value. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Significance Level | The pre-specified threshold $\alpha$; a convention, not a property of the data. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Rejection Threshold | The rejection threshold $1/\alpha$ on the e-value scale. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` | Grouping: the constituents of the statistical quantity. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Representation Element` → Statistical Quantity → `Representation Element` → E-Value | A nonnegative statistic whose expectation under every null distribution is at most one; larger values are evidence against $H_0$. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` | Grouping: the rules and structures constituting the quantitative representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Model | The statistical model with $H_0$ imposed; the distribution under which the e-value has expectation at most one. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Model | The model or prior on $H_1$ used to construct a growth-optimal e-value. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Likelihood Ratio | The ratio of alternative to null densities; an e-value when the null is simple. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Bayes Factor | The ratio of marginal likelihoods; an e-value when the null is simple and the alternative prior is proper. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Test Martingale | A nonnegative martingale with expectation one; the sequential e-value process. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → E-Process | A nonnegative supermartingale with expectation at most one at every stopping time. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Stopping Time | A data-dependent time at which the e-process is evaluated; optional stopping is licensed. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Filtration | The increasing information set to which the e-process is adapted. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Sampling Distribution | The distribution of the data or statistic under the null model. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Null Hypothesis | The hypothesis $H_0$ whose compatibility the e-value measures. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Alternative Hypothesis | The hypothesis $H_1$ that guides the construction and the e-power. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Independence Assumption | The sampling units are independent under the model. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Distributional Assumption | The assumed family of the data or of the test statistic. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Nuisance Parameter | The parameter not fixed by $H_0$, eliminated by a mixture, projection, or supremum. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Prior Distribution | A probability distribution on $H_1$ used by a mixture or Bayes construction. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → Betting Strategy | The rule that allocates the betting wealth across outcomes. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` | Grouping: properties of the e-value representation. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Nonnegativity | The e-value is nonnegative; negative values are not admissible. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Expectation Bound | Under $H_0$, the expectation of the e-variable is at most one. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Anytime Validity | The e-process controls Type I error uniformly over time, not only at a fixed sample size. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Optional-Stopping Safety | The e-process remains valid when the stopping time is chosen from the data. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Optional Continuation | The product of e-values from independent studies is an e-value even when continuation depends on past results. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Combination by Averaging | A weighted average of e-values is an e-value even under arbitrary dependence. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Unboundedness | The e-value has no finite upper bound; it can be arbitrarily large. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Calibration to P-Value | The e-to-p calibration $\min(1,1/E)$ is a p-value; the converse requires a p-to-e calibrator. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → E-Power | The expected log e-value under the alternative; the analogue of power for e-values. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Growth-Rate Optimality | The construction that maximizes e-power; GRO for a simple alternative, GROW or REGROW for composite alternatives. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Dependence Robustness | The averaging combination and e-BH remain valid under arbitrary dependence. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Stochasticity | The e-value is a random variable before the sample is drawn. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → Model Dependence | The e-value depends on the null, the alternative, and the construction, not on the data alone. |
-| `Epistemic Element` → `Epistemic Representation` → `Representational System` → Quantitative Representation → `Constitutive Substrate` → `Property` → No Evidence Below One | Values below one have no generally accepted evidence-for-$H_0$ interpretation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` | Grouping: the organized operation that produces the e-value. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` | Grouping: generalized ways of performing the statistical operation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation | The organized class of operations that infer from sample to population under a statistical model. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference | Inference from sample to population under a model. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing | The method that evaluates $H_0$ against $H_1$ by a test statistic and a rejection rule. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` | Grouping: ordered routines within hypothesis testing. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation | The procedure that constructs an e-value or e-process from the observed data and the null model. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` | Grouping: the steps and constructions of the e-value calculation. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Likelihood Ratio Construction | Form the likelihood ratio of an alternative density to a simple null density. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Mixture Construction | Average likelihood ratios over a prior or mixing distribution on the alternative. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Universal Inference Construction | Divide the alternative likelihood by the supremum of the null likelihood; an automatic e-value. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Betting Construction | Construct a nonnegative betting score with conditional expectation at most one under $H_0$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → E-Process Construction | Multiply conditional e-values into an e-process adapted to the filtration. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Expectation Check | Verify the expectation bound or the supermartingale property under $H_0$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → Threshold Comparison | Compare the e-value with the rejection threshold $1/\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Procedure` → E-Value Calculation → `Procedure` → E-Value Report | Report the e-value with the null, alternative, construction, and stopping rule. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` | Grouping: the tests that realize hypothesis testing with e-values. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → Safe Test | A test based on an e-value or e-process that preserves Type I error under optional continuation or stopping. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Method` → Statistical Operation → Statistical Inference → Hypothesis Testing → `Method` → E-Process Test | A sequential test that rejects when the e-process crosses $1/\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` | Grouping: the primitive acts of the calculation. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Specify Null Act | Fix $H_0$, the model, and the sample space. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Specify Alternative Act | Fix $H_1$ or a prior on $H_1$ that guides the construction. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Choose E-Value Construction Act | Choose a likelihood-ratio, mixture, universal-inference, or betting construction. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Compute E-Value Act | Evaluate the e-variable on the sample. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Check Expectation Bound Act | Check that the construction is an e-value or e-process under $H_0$. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Compare To Threshold Act | Apply the rule $E \ge 1/\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Action` → Report E-Value Act | Report the value with its construction and stopping context. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` | Grouping: rules guiding the calculation and its use. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Markov Principle | Markov's inequality bounds the null probability of $E \ge 1/\alpha$ by $\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Ville Principle | Ville's inequality bounds the null probability that an e-process ever crosses $1/\alpha$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Optional-Stopping Principle | Optional stopping of an e-process preserves Type I error control. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Optional-Continuation Principle | Optional continuation with independent e-values preserves Type I error control. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Averaging Principle | Average e-values when dependence is unknown; multiply when independent. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → E-Power Principle | Choose the construction with the largest expected log e-value under $H_1$. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Calibration Principle | Convert e-values to p-values with $\min(1,1/E)$; calibrate p-values to e-values with a p-to-e calibrator. |
-| `Epistemic Element` → `Epistemic Operation` → `Organization` → `Principle` → Multiplicity Principle | Apply e-BH or another e-value multiplicity procedure. |
-
-### What is a critical conceptual evaluation of this `epistemic element instance`?
-
-> **Verdicts.** The e-value is conceptually well identified once the null, the construction, and the stopping rule are declared: pass. Its definition is formally clear but equivocal between the e-variable, the realized value, and the evidence reading: partial. Its determinacy is relative to a declared construction; the same data can yield different e-values: partial. It is internally consistent once the expectation bound, the Markov rule, and the e-process extension are kept apart: pass. Its representational adequacy is high for evidence against $H_0$, low for truth, effect size, posterior probability, and evidence for $H_0$: partial. Its purpose adequacy is high for safe, anytime-valid inference and combination, low as a universal evidence scale: pass.
-
-| Criterion | Verdict | Diagnostic |
-| --- | --- | --- |
-| **Conceptual Identification** | Pass | The note distinguishes the e-value from the p-value, the Bayes factor, the posterior odds, the test statistic, the decision rule, and the effect size. |
-| **Definitional Clarity** | Partial | The formal definition is precise, but the term "e-value" is used for both the random variable and its realization, and "evidence" is not a probability. The value below one has no settled evidence-for-$H_0$ reading. |
-| **Conceptual Determinacy** | Partial | The e-value is determinate relative to a declared null, alternative or prior, construction, and stopping rule. Different constructions on the same data can produce different e-values. |
-| **Internal Consistency** | Pass | The expectation bound, Markov's inequality, the rejection rule, the e-to-p calibration, and the e-process extension are mutually consistent. |
-| **Representational Adequacy** | Partial | It represents evidence against $H_0$ on a multiplicative scale; it does not represent the truth of $H_0$, the size of an effect, the posterior, or evidence for $H_0$. It is conservative relative to an exact p-value. |
-| **Purpose Adequacy** | Pass | It serves safe testing, optional stopping, optional continuation, combination, and multiplicity control well. It is not a universal evidence scale and requires a construction with a meaningful alternative. |
+(TBD)
 
 ## QA
 

@@ -1,5 +1,62 @@
 ---
 tags: [note, nature, natural-system, human, behavior]
+decomposition: BEGIN
+  ### What natural element type does this natural instance belong to?
+
+  `Natural System` at meso level of organization (System category), per the Tabular view.
+
+  ### What is this natural instance?
+
+  > In this note, the study of **`cognitive processes`** will be approached from a **foundational perspective**—we study problems and systems using both **top-down** and **bottom-up** analyses, rather than adopting an **epistemological framework** like that of **Cognitive Science**.
+  >
+
+  > There is no single definitive book in cognitive science that comprehensively covers all foundational systems and concepts. The field is inherently interdisciplinary, and key knowledge is distributed across works in psychology, neuroscience, linguistics, computer science, and philosophy.
+  >
+
+  > In cognitive science, the goal is to construct models of cognitive agents, formally characterize their cognitive processes, and explain how these processes are implemented and supported by underlying neurobiological mechanisms (i.e., the brain's hardware).
+  >
+
+  > Note: There are not great books to study cognitive sciences, so basically do papers.
+  >
+
+  Goals:
+
+  - In our study of cognition, we will examine cognitive processes as faculties of the brain, employing effective abstraction and neurobiological methods.
+  - Another part of our research will focus on the variation of cognition—that is, how different societies develop and use their shared cognitive faculties.
+
+  **Index Qaestionum**:
+
+  - How does the brain **process information**, and what neural **mechanisms underlie cognition**?
+  - How do people **perceive** and **interpret** sensory information, such as visual or auditory **input**?
+  - How do people **attend** to and focus on specific information, and what factors influence attentional processes?
+  - How do people **learn**, **remember**, and **retrieve information**, and what factors affect memory processes?
+  - How do people **understand** and **produce language**, and what neural and cognitive processes are involved?
+  - How do people **reason** and **make decisions**, and what factors influence these processes?
+  - How do people **solve problems**, and what cognitive strategies do they use?
+  - How do individual differences, such as age, personality, and culture, influence cognitive processes?
+  - How can cognitive science research inform the development of artificial intelligence and cognitive technologies?
+  - How to tell apart good and bad(just - so theories) theories that used adaptability arguments?
+  - How to capture the **evolutionary history** of neurobiological systems: neuron, etc?
+  - Is the concept of mind even a Scientific Concept or Just an **Effective Abstraction**?
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
+  natural instance. Root row below binds the placeholder; expansion not yet worked.
+
+  | Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
+  | --- | --- | --- | --- |
+  | **Cognitive** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
+
+  Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
+  Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
+  Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
+
+  Secondary readings (kept as prose, never merged into the tree): readable as technique —
+  methods transforming or measuring this instance decompose under the technicarum grammar;
+  readable as social — actors and institutions drawn around it under the socialium grammar;
+  readable as epistemic — models and warrants about it under the epistemicarum grammar.
+END
 ---
 
 # Cognitive
@@ -8,61 +65,7 @@ tags: [note, nature, natural-system, human, behavior]
 
 ## Formulation
 
-### What natural element type does this natural instance belong to?
-
-`Natural System` at meso level of organization (System category), per the Tabular view.
-
-### What is this natural instance?
-
-> In this note, the study of **`cognitive processes`** will be approached from a **foundational perspective**—we study problems and systems using both **top-down** and **bottom-up** analyses, rather than adopting an **epistemological framework** like that of **Cognitive Science**.
->
-
-> There is no single definitive book in cognitive science that comprehensively covers all foundational systems and concepts. The field is inherently interdisciplinary, and key knowledge is distributed across works in psychology, neuroscience, linguistics, computer science, and philosophy.
->
-
-> In cognitive science, the goal is to construct models of cognitive agents, formally characterize their cognitive processes, and explain how these processes are implemented and supported by underlying neurobiological mechanisms (i.e., the brain's hardware).
->
-
-> Note: There are not great books to study cognitive sciences, so basically do papers.
->
-
-Goals:
-
-- In our study of cognition, we will examine cognitive processes as faculties of the brain, employing effective abstraction and neurobiological methods.
-- Another part of our research will focus on the variation of cognition—that is, how different societies develop and use their shared cognitive faculties.
-
-**Index Qaestionum**:
-
-- How does the brain **process information**, and what neural **mechanisms underlie cognition**?
-- How do people **perceive** and **interpret** sensory information, such as visual or auditory **input**?
-- How do people **attend** to and focus on specific information, and what factors influence attentional processes?
-- How do people **learn**, **remember**, and **retrieve information**, and what factors affect memory processes?
-- How do people **understand** and **produce language**, and what neural and cognitive processes are involved?
-- How do people **reason** and **make decisions**, and what factors influence these processes?
-- How do people **solve problems**, and what cognitive strategies do they use?
-- How do individual differences, such as age, personality, and culture, influence cognitive processes?
-- How can cognitive science research inform the development of artificial intelligence and cognitive technologies?
-- How to tell apart good and bad(just - so theories) theories that used adaptability arguments?
-- How to capture the **evolutionary history** of neurobiological systems: neuron, etc?
-- Is the concept of mind even a Scientific Concept or Just an **Effective Abstraction**?
-
-### What is the recursive instance decomposition of this natural instance?
-
-Instances are styled `**bold**`; bare grouping types `` `code` ``; every leaf resolves to a
-natural instance. Root row below binds the placeholder; expansion not yet worked.
-
-| Instance Tree Path | Description | Natural Category | Natural Element Type Tree Path |
-| --- | --- | --- | --- |
-| **Cognitive** | Imported instance; decomposition pending. | System | `(root) := Natural System` |
-
-Limitation checklist (Complexity, Nonlinearity, Uncertainty, Chaos, Emergence, Scale, Data
-Availability, Computational Complexity, Irreducibility, Partial Observability, Non-Repeatability,
-Measurement Disturbance, Many-Body coupling): not yet worked for this instance.
-
-Secondary readings (kept as prose, never merged into the tree): readable as technique —
-methods transforming or measuring this instance decompose under the technicarum grammar;
-readable as social — actors and institutions drawn around it under the socialium grammar;
-readable as epistemic — models and warrants about it under the epistemicarum grammar.
+(TBD)
 
 ## Ontology
 

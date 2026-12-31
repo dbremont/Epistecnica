@@ -1,5 +1,159 @@
 ---
 tags: [note, social, collective, social-element, actor, administration]
+decomposition: BEGIN
+  ### Which readings does this instance carry?
+
+  | Space | Root type | Tree |
+  | --- | --- | --- |
+  | Social, primary | `Social Compound` | What is the recursive instance decomposition of this instance under collective? |
+  | Social, secondary | `Activity` | What is the recursive instance decomposition of this instance under activity? |
+
+  ### What is this social instance?
+
+  > A public administration fixes *who administers public affairs and how*: the agents composed into an operating unit, the mandate warranting their coordination, the arrangement of positions, functions, and resources, and the recurrent doings — staffing, budgeting, procuring, informing, controlling — through which heterogeneous public organizations are made to act coherently. Canonical instances: one agency's internal administration, the government-wide administrative system spanning agencies.
+
+
+  ### What is administration?
+
+  > Administration is the process by which heterogeneous agents or organizational units are coordinated into a coherent operational system, enabling the execution of tasks and processes toward specified goals within given constraints and governing rules.
+
+  ### What type of social element does this instance belong to?
+
+  **Public Administration belongs primarily to `Social Compound` as an `Administrative Collective`** — an organized political collective (`Collective (→ Kind) Administrative Collective`); see [Collective](/view.html?p=notes/social/collective/readme.md). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology, and its operating units are [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) instances directed by a [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md).
+
+  Its layer is **Ontic** where the administration exists extra-mentally (staff, offices, premises, budgets, systems) with **Synontic** aspects (authority, jurisdiction, legitimacy exist through shared recognition and legal warrant).
+
+  It is not the `Government` (the mandate-bound governing collective), not the `State` (the political organization persisting across governments), not the `Institution` (the stabilized rules an administration hosts and operates within), and not the `Workforce` itself (the agents administered — decompose the person where the capability lives, the office where the mandate lives).
+
+  ### Is the type of this `social element instance` unambiguous?
+
+  > No, and the ambiguity is recorded as two trees, not a compromise type. The collective reading (the body composed to administer) and the activity reading (the administering bundle) are both confirmed, so this note is multi-root per the ambiguity reading. No row carries two types; the trees are cross-linked through participation. A firm is not administered by one scheme but by many concurrent administrative systems, each over a different object domain — that plurality lives in the activity tree, not as extra collective kinds.
+
+  ### Which facet does this element belong to, if applicable?
+
+  > Administrative first (coordination of heterogeneous agents into coherent operation is the dominant causal mechanism); political where it wields delegated public authority; legal-constitutional where mandate, competencies, and limits are defined; economic where it allocates budgets and procures. See [Facet](/view.html?p=notes/social/meta/facet.md).
+
+  ### What is the recursive instance decomposition of this instance under collective?
+
+  > Boundary: one generic Public Administration — its two subtype kinds plus its constitutive constituents at middle depth, following the `Collective` groupings (Constitution, Membership, Organization, Agency, Governance, Resources, Activities, Persistence). Detail worked in a linked entry (government-wide system, civil service, public organization, HR unit) is not duplicated here.
+  >
+  > Stopping rule: a row is terminal when it names a kind, a constituent, a norm, a role, an activity, or a linked entry.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Compound` | Root type: the generic bounded collective. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration | Architecture of public agents composed into a coherent operational unit under public mandate. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Kind)` Organizational Administration | Administration of a specific public organization: its internal units, roles, processes, and resources. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Kind)` Government-Wide Administration | Administration and coordination of public administrations across the entire government. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution | The constituents and constitutive relations through which agents compose an administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set | The agents and organizations composing the administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Agent Set | Administrators, officials, and staff composing the unit directly. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Collective Set | Departments, divisions, and subordinate bodies composing the administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constitutive Instrument Set | Statutes, charters, decrees, and mandates specifying constitutive arrangements. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Administrative Mandate | The warrant to administer: law, delegation, or executive creation. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership | The conditions, relations, and practices through which staff belong to the administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Criterion Set | Eligibility, qualification, and appointment criteria for administrative posts. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Admission | Recruitment, selection, and appointment through which posts are filled. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Termination | Resignation, dismissal, retirement, or transfer through which tenure ends. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization | The arrangements through which constituents, positions, functions, and activities are organized. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Organizational Unit Set | Bureaus, offices, and service units into which the administration is differentiated. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Position Set | Administrative offices and posts through which authority and responsibility are assigned. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Functional Differentiation | Human-resource, financial, core-operational, and asset-resource administration over distinct object domains. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Authority and Reporting Relations | Hierarchy, delegation, and reporting lines coordinating the units. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Collective Agency | The capacity of the administration to act as one through its decision and coordination arrangements. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Collective Decision Capacity | Managerial decision, directive, and internal rule-making within competence. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Accountability Arrangement | Answerability upward to the government, laterally across agencies, and outward to audit and the public. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Governance Structure | The distribution of administrative positions, powers, and responsibilities. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Rule and Norm Set | Administrative principles and standards: merit, legality, transparency, accountability, subsidiarity. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Collective Decision Mechanism Set | Collegial, hierarchical, and delegated administrative decision procedures. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Legitimacy Basis | Legal warrant, merit-based staffing, and performance as grounds of rightful operation. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Financial Resource Set | Budget appropriations and revenues available to the administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Human Capacity Set | The staff and their skills, time, and institutional memory. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Informational Resource Set | Registries, records, data assets, and information systems. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Activities `(→ Part)` Core Activity Set | Administering: staffing, budgeting, procuring, informing, controlling. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Activities `(→ Part)` Intercollective Activity Set | Conduct toward its government, sibling agencies, and the public served. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Persistence `(→ Part)` Identity Continuity | Continuity of the administration across reshuffles and mandate renewals. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Government | The mandate-bound governing collective the administration operates under. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` State | The political organization persisting across successive governments and administrations. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Public Organization | The wielding organization in which an organizational administration lives. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Civil Service | The personnel system staffing the administration. |
+  | `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Public Employee | The individual agent administered as workforce. |
+
+  ### What is the recursive instance decomposition of this instance under activity?
+
+  > Boundary: one generic Administrative Activity — its bundle structure only (guidance, organization, instrument), at shallow depth. Guidance orients action; organization arranges it; instrument steers execution.
+  >
+  > Stopping rule: a row is terminal when it names a bundle, an act, a guidance element, an organizational element, or an instrument.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Activity` | Root type: the coarse bundle of granular administrative doings. |
+  | `Activity` `(→ Kind)` Administrative Activity | Coarse bundle reproducing administration: guiding, enabling, coordinating, evaluating, adapting. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Guiding Activity | Establishing norms, principles, and decision frameworks shaping administrative behavior. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Enabling Activity | Equipping actors with resources, authority, structures, and instruments for performance. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Coordinating Activity | Harmonizing heterogeneous units toward shared objectives while preserving autonomy. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Evaluating Activity | Monitoring and assessing performance, outcomes, and compliance for feedback and accountability. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Adaptive Activity | Learning, innovating, and responding to social, political, and technological change. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` `Interaction Unit` `(→ Participation)` Administering Unit | The administration participating as the performer of the bundle. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Part)` `Interaction Unit` `(→ Participation)` Administered Workforce | Staff participating as the subjects whose coordinated doing is the bundle's object. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance | Grouping: elements orienting subsequent administrative action. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance `(→ Part)` Administrative Principle | Guiding commitment shaping administrative behavior. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance `(→ Part)` Administrative Doctrine | Coherent interpretation of how principles are enacted. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Organization | Grouping: elements arranging administrative action into coordinated wholes. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Organization `(→ Part)` Administrative Process | Repeatable sequence of tasks aimed at administrative objectives. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument | Grouping: operative means steering execution. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument `(→ Part)` Administrative Instrument | Tool or mechanism influencing behavior and outcomes. |
+  | `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument `(→ Part)` Administrative Technique | Concrete method applied by administrators to implement or manage operations. |
+
+  ### Which are the tags(adjectives) that can be used to enrich the nodes of the decomposition?
+
+  > `Tags` qualify nodes; they do not replace the underlying type. An administration stays an administrative collective under any tag below.
+
+  | Category | Tags | Description | Usage |
+  | --- | --- | --- | --- |
+  | Scope | `Organizational`, `Government-Wide` | Covers one organization vs coordination across government | Organizational Administration |
+  | Organizational Form | `Formal`, `Informal` | Explicitly ruled and roled vs uncodified coordination | Formal Administration |
+  | Centralization | `Centralized`, `Decentralized`, `Hybrid` | Concentration of administrative authority | Hybrid Administration |
+  | Duration | `Permanent`, `Temporary` | Enduring body vs episode-bound arrangement | Temporary Administration |
+  | Function | `Regulatory`, `Operational`, `Service`, `Research` | Dominant operational logic of the administered unit | Service Administration |
+
+  ### What is a critical conceptual evaluation of this `social element instance`?
+
+  > Evaluated with the concept-assessment criteria of [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md), covering its minimum set plus the criteria where this concept scores notably high or low:
+
+  > Verdict: the concept passes clarity, distinctiveness, leverage, fluidity, and operationalizability, and strains at parsimony, determinacy, and misuse resistance. The administration/institution conflation reads here as parsimony plus fidelity failures: the architecture composing agents into an operating unit is not the rules it operates within — merging the two rows types the builder and the blueprint as one.
+
+  | **Category** | **Criteria** | **Public Administration** |
+  | --- | --- | --- |
+  | Conceptual Specification | **Conceptual Identification** | Moderate (boundary work against government, institution, organization, and workforce constantly required) |
+  | Conceptual Specification | **Definitional Clarity** | Moderate–High (architecture composing agents into coherent operational capacities) |
+  | Conceptual Specification | **Conceptual Determinacy** | Moderate (meta vs operational edges and multi-scheme plurality underspecified) |
+  | Conceptual Specification | **Internal Consistency** | Moderate–High (mandate, composition, and five functions cohere under one kind) |
+  | Conceptual Specification | **Structural Coherence** | Moderate (branch functions blur without the guidance/organization/instrument discipline) |
+  | Representational Adequacy | **Extensional Fidelity** | Moderate–High (covers organizational and government-wide administrations across regime contexts) |
+  | Representational Adequacy | **Intensional Adequacy** | High (composed-agent architecture captures the relevant property) |
+  | Representational Adequacy | **Discriminative Power** | High (the administration/government/institution/workforce cuts discriminate sharply) |
+  | Representational Adequacy | **Granularity Adequacy** | Moderate (two jurisdictional kinds; finer variation carried by tags) |
+  | Conceptual Economy | **Ontological Parsimony** | Moderate (overlaps government, institution, and organization without the boundary table) |
+  | Conceptual Economy | **Conceptual Distinctiveness** | High (composed operating architecture vs governing collective vs stabilized rules vs staffed agents) |
+  | Conceptual Economy | **Redundancy Control** | Moderate (system tables and workforce material belong in linked entries by reference) |
+  | Conceptual Economy | **Boundary Differentiation** | High (separable from government, state, institution, organization, and workforce by explicit criteria) |
+  | Epistemic Performance | **Epistemic Leverage** | High (mandate, composition, and capacity explain administrative performance and country comparison) |
+  | Epistemic Performance | **Inferential Productivity** | Moderate–High (configuration and authority distribution predict coordination and failure modes) |
+  | Epistemic Performance | **Explanatory Power** | Moderate–High (guiding, enabling, coordinating, evaluating, adaptive mechanisms) |
+  | Integration and Generality | **Contextual Robustness** | High (applies across unitary/federal and parliamentary/presidential contexts) |
+  | Integration and Generality | **Temporal Stability** | Moderate–High (persists across reshuffles; ends with dissolution or reconstitution) |
+  | Integration and Generality | **Combinatorial Fluidity** | High (couples with policy, law, finance, organization, and territory) |
+  | Operational and Methodological Validity | **Operationalizability** | High (units, posts, budgets, and processes are enumerable) |
+  | Operational and Methodological Validity | **Measurement Validity** | Moderate (formal charts misalign with effective distributions of coordination) |
+  | Normative and Strategic Adequacy | **Purpose Adequacy** | High (as an analytical kind for characterizing and comparing administrations) |
+  | Normative and Strategic Adequacy | **Performative Effects** | Notable (naming the administration allocates responsibility for operation) |
+  | Normative and Strategic Adequacy | **Misuse Resistance** | Moderate (administration/institution conflation invites opportunistic redefinition) |
+END
 ---
 
 # Public Administration
@@ -10,158 +164,7 @@ tags: [note, social, collective, social-element, actor, administration]
 
 ## Formulation
 
-### Which readings does this instance carry?
-
-| Space | Root type | Tree |
-| --- | --- | --- |
-| Social, primary | `Social Compound` | What is the recursive instance decomposition of this instance under collective? |
-| Social, secondary | `Activity` | What is the recursive instance decomposition of this instance under activity? |
-
-### What is this social instance?
-
-> A public administration fixes *who administers public affairs and how*: the agents composed into an operating unit, the mandate warranting their coordination, the arrangement of positions, functions, and resources, and the recurrent doings — staffing, budgeting, procuring, informing, controlling — through which heterogeneous public organizations are made to act coherently. Canonical instances: one agency's internal administration, the government-wide administrative system spanning agencies.
-
-
-### What is administration?
-
-> Administration is the process by which heterogeneous agents or organizational units are coordinated into a coherent operational system, enabling the execution of tasks and processes toward specified goals within given constraints and governing rules.
-
-### What type of social element does this instance belong to?
-
-**Public Administration belongs primarily to `Social Compound` as an `Administrative Collective`** — an organized political collective (`Collective (→ Kind) Administrative Collective`); see [Collective](/view.html?p=notes/social/collective/readme.md). It is typed under [Actor](/view.html?p=notes/social/actor/private-actor.md), the root hub of the actor typology, and its operating units are [Public Organization](/view.html?p=notes/social/collective/governance/actor/readme.md) instances directed by a [Government](/view.html?p=notes/social/collective/governance/actor/type/government.md).
-
-Its layer is **Ontic** where the administration exists extra-mentally (staff, offices, premises, budgets, systems) with **Synontic** aspects (authority, jurisdiction, legitimacy exist through shared recognition and legal warrant).
-
-It is not the `Government` (the mandate-bound governing collective), not the `State` (the political organization persisting across governments), not the `Institution` (the stabilized rules an administration hosts and operates within), and not the `Workforce` itself (the agents administered — decompose the person where the capability lives, the office where the mandate lives).
-
-### Is the type of this `social element instance` unambiguous?
-
-> No, and the ambiguity is recorded as two trees, not a compromise type. The collective reading (the body composed to administer) and the activity reading (the administering bundle) are both confirmed, so this note is multi-root per the ambiguity reading. No row carries two types; the trees are cross-linked through participation. A firm is not administered by one scheme but by many concurrent administrative systems, each over a different object domain — that plurality lives in the activity tree, not as extra collective kinds.
-
-### Which facet does this element belong to, if applicable?
-
-> Administrative first (coordination of heterogeneous agents into coherent operation is the dominant causal mechanism); political where it wields delegated public authority; legal-constitutional where mandate, competencies, and limits are defined; economic where it allocates budgets and procures. See [Facet](/view.html?p=notes/social/meta/facet.md).
-
-### What is the recursive instance decomposition of this instance under collective?
-
-> Boundary: one generic Public Administration — its two subtype kinds plus its constitutive constituents at middle depth, following the `Collective` groupings (Constitution, Membership, Organization, Agency, Governance, Resources, Activities, Persistence). Detail worked in a linked entry (government-wide system, civil service, public organization, HR unit) is not duplicated here.
->
-> Stopping rule: a row is terminal when it names a kind, a constituent, a norm, a role, an activity, or a linked entry.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Compound` | Root type: the generic bounded collective. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration | Architecture of public agents composed into a coherent operational unit under public mandate. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Kind)` Organizational Administration | Administration of a specific public organization: its internal units, roles, processes, and resources. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Kind)` Government-Wide Administration | Administration and coordination of public administrations across the entire government. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution | The constituents and constitutive relations through which agents compose an administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set | The agents and organizations composing the administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Agent Set | Administrators, officials, and staff composing the unit directly. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constituent Set `(→ Part)` Constituent Collective Set | Departments, divisions, and subordinate bodies composing the administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Constitutive Instrument Set | Statutes, charters, decrees, and mandates specifying constitutive arrangements. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Constitution `(→ Part)` Administrative Mandate | The warrant to administer: law, delegation, or executive creation. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership | The conditions, relations, and practices through which staff belong to the administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Criterion Set | Eligibility, qualification, and appointment criteria for administrative posts. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Admission | Recruitment, selection, and appointment through which posts are filled. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Membership `(→ Part)` Membership Termination | Resignation, dismissal, retirement, or transfer through which tenure ends. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization | The arrangements through which constituents, positions, functions, and activities are organized. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Organizational Unit Set | Bureaus, offices, and service units into which the administration is differentiated. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Position Set | Administrative offices and posts through which authority and responsibility are assigned. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Functional Differentiation | Human-resource, financial, core-operational, and asset-resource administration over distinct object domains. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Organization `(→ Part)` Authority and Reporting Relations | Hierarchy, delegation, and reporting lines coordinating the units. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Collective Agency | The capacity of the administration to act as one through its decision and coordination arrangements. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Collective Decision Capacity | Managerial decision, directive, and internal rule-making within competence. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Agency `(→ Part)` Accountability Arrangement | Answerability upward to the government, laterally across agencies, and outward to audit and the public. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Governance Structure | The distribution of administrative positions, powers, and responsibilities. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Rule and Norm Set | Administrative principles and standards: merit, legality, transparency, accountability, subsidiarity. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Collective Decision Mechanism Set | Collegial, hierarchical, and delegated administrative decision procedures. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Governance `(→ Part)` Legitimacy Basis | Legal warrant, merit-based staffing, and performance as grounds of rightful operation. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Financial Resource Set | Budget appropriations and revenues available to the administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Human Capacity Set | The staff and their skills, time, and institutional memory. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Resources `(→ Part)` Informational Resource Set | Registries, records, data assets, and information systems. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Activities `(→ Part)` Core Activity Set | Administering: staffing, budgeting, procuring, informing, controlling. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Activities `(→ Part)` Intercollective Activity Set | Conduct toward its government, sibling agencies, and the public served. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Part)` Persistence `(→ Part)` Identity Continuity | Continuity of the administration across reshuffles and mandate renewals. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Government | The mandate-bound governing collective the administration operates under. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` State | The political organization persisting across successive governments and administrations. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Public Organization | The wielding organization in which an organizational administration lives. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Civil Service | The personnel system staffing the administration. |
-| `Social Compound` `(→ Part)` Collective `(→ Kind)` Administrative Collective `(→ Kind)` Public Administration `(→ Association)` Public Employee | The individual agent administered as workforce. |
-
-### What is the recursive instance decomposition of this instance under activity?
-
-> Boundary: one generic Administrative Activity — its bundle structure only (guidance, organization, instrument), at shallow depth. Guidance orients action; organization arranges it; instrument steers execution.
->
-> Stopping rule: a row is terminal when it names a bundle, an act, a guidance element, an organizational element, or an instrument.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Activity` | Root type: the coarse bundle of granular administrative doings. |
-| `Activity` `(→ Kind)` Administrative Activity | Coarse bundle reproducing administration: guiding, enabling, coordinating, evaluating, adapting. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Guiding Activity | Establishing norms, principles, and decision frameworks shaping administrative behavior. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Enabling Activity | Equipping actors with resources, authority, structures, and instruments for performance. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Coordinating Activity | Harmonizing heterogeneous units toward shared objectives while preserving autonomy. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Evaluating Activity | Monitoring and assessing performance, outcomes, and compliance for feedback and accountability. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` Adaptive Activity | Learning, innovating, and responding to social, political, and technological change. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` `Interaction Unit` `(→ Participation)` Administering Unit | The administration participating as the performer of the bundle. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Part)` `Interaction Unit` `(→ Participation)` Administered Workforce | Staff participating as the subjects whose coordinated doing is the bundle's object. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance | Grouping: elements orienting subsequent administrative action. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance `(→ Part)` Administrative Principle | Guiding commitment shaping administrative behavior. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Guidance `(→ Part)` Administrative Doctrine | Coherent interpretation of how principles are enacted. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Organization | Grouping: elements arranging administrative action into coordinated wholes. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Organization `(→ Part)` Administrative Process | Repeatable sequence of tasks aimed at administrative objectives. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument | Grouping: operative means steering execution. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument `(→ Part)` Administrative Instrument | Tool or mechanism influencing behavior and outcomes. |
-| `Activity` `(→ Kind)` Administrative Activity `(→ Component)` Action Instrument `(→ Part)` Administrative Technique | Concrete method applied by administrators to implement or manage operations. |
-
-### Which are the tags(adjectives) that can be used to enrich the nodes of the decomposition?
-
-> `Tags` qualify nodes; they do not replace the underlying type. An administration stays an administrative collective under any tag below.
-
-| Category | Tags | Description | Usage |
-| --- | --- | --- | --- |
-| Scope | `Organizational`, `Government-Wide` | Covers one organization vs coordination across government | Organizational Administration |
-| Organizational Form | `Formal`, `Informal` | Explicitly ruled and roled vs uncodified coordination | Formal Administration |
-| Centralization | `Centralized`, `Decentralized`, `Hybrid` | Concentration of administrative authority | Hybrid Administration |
-| Duration | `Permanent`, `Temporary` | Enduring body vs episode-bound arrangement | Temporary Administration |
-| Function | `Regulatory`, `Operational`, `Service`, `Research` | Dominant operational logic of the administered unit | Service Administration |
-
-### What is a critical conceptual evaluation of this `social element instance`?
-
-> Evaluated with the concept-assessment criteria of [Philosophia Conceptuum et Operis](/view.html?p=notes/philosophia-conceptuum-et-operis.md), covering its minimum set plus the criteria where this concept scores notably high or low:
-
-> Verdict: the concept passes clarity, distinctiveness, leverage, fluidity, and operationalizability, and strains at parsimony, determinacy, and misuse resistance. The administration/institution conflation reads here as parsimony plus fidelity failures: the architecture composing agents into an operating unit is not the rules it operates within — merging the two rows types the builder and the blueprint as one.
-
-| **Category** | **Criteria** | **Public Administration** |
-| --- | --- | --- |
-| Conceptual Specification | **Conceptual Identification** | Moderate (boundary work against government, institution, organization, and workforce constantly required) |
-| Conceptual Specification | **Definitional Clarity** | Moderate–High (architecture composing agents into coherent operational capacities) |
-| Conceptual Specification | **Conceptual Determinacy** | Moderate (meta vs operational edges and multi-scheme plurality underspecified) |
-| Conceptual Specification | **Internal Consistency** | Moderate–High (mandate, composition, and five functions cohere under one kind) |
-| Conceptual Specification | **Structural Coherence** | Moderate (branch functions blur without the guidance/organization/instrument discipline) |
-| Representational Adequacy | **Extensional Fidelity** | Moderate–High (covers organizational and government-wide administrations across regime contexts) |
-| Representational Adequacy | **Intensional Adequacy** | High (composed-agent architecture captures the relevant property) |
-| Representational Adequacy | **Discriminative Power** | High (the administration/government/institution/workforce cuts discriminate sharply) |
-| Representational Adequacy | **Granularity Adequacy** | Moderate (two jurisdictional kinds; finer variation carried by tags) |
-| Conceptual Economy | **Ontological Parsimony** | Moderate (overlaps government, institution, and organization without the boundary table) |
-| Conceptual Economy | **Conceptual Distinctiveness** | High (composed operating architecture vs governing collective vs stabilized rules vs staffed agents) |
-| Conceptual Economy | **Redundancy Control** | Moderate (system tables and workforce material belong in linked entries by reference) |
-| Conceptual Economy | **Boundary Differentiation** | High (separable from government, state, institution, organization, and workforce by explicit criteria) |
-| Epistemic Performance | **Epistemic Leverage** | High (mandate, composition, and capacity explain administrative performance and country comparison) |
-| Epistemic Performance | **Inferential Productivity** | Moderate–High (configuration and authority distribution predict coordination and failure modes) |
-| Epistemic Performance | **Explanatory Power** | Moderate–High (guiding, enabling, coordinating, evaluating, adaptive mechanisms) |
-| Integration and Generality | **Contextual Robustness** | High (applies across unitary/federal and parliamentary/presidential contexts) |
-| Integration and Generality | **Temporal Stability** | Moderate–High (persists across reshuffles; ends with dissolution or reconstitution) |
-| Integration and Generality | **Combinatorial Fluidity** | High (couples with policy, law, finance, organization, and territory) |
-| Operational and Methodological Validity | **Operationalizability** | High (units, posts, budgets, and processes are enumerable) |
-| Operational and Methodological Validity | **Measurement Validity** | Moderate (formal charts misalign with effective distributions of coordination) |
-| Normative and Strategic Adequacy | **Purpose Adequacy** | High (as an analytical kind for characterizing and comparing administrations) |
-| Normative and Strategic Adequacy | **Performative Effects** | Notable (naming the administration allocates responsibility for operation) |
-| Normative and Strategic Adequacy | **Misuse Resistance** | Moderate (administration/institution conflation invites opportunistic redefinition) |
+(TBD)
 
 ## Philosophy of Administration
 

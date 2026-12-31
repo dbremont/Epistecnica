@@ -4,6 +4,48 @@ qa:
  - Was there ever a Romanitas the provincials wanted, or only a bundle of advantages — citizenship, law, tax status, exemption — that the word later dressed up as a culture?
  - The word is late and rare in Latin. Does that mean the Romans had no concept of it, or that they named it with several words we now collapse into one?
  - If Romanitas survived the empire as an ideal (in Byzantium, in the Holy Roman Empire, in the Iberian monarchies), is it a culture or a claim to succession?
+decomposition: BEGIN
+  ### What social element type does this social instance belong to?
+
+  **Romanitas belongs to `Ideational Element`** — `Social Element (→ Kind)` `Synontic (→ Kind)` `Ideational Element` — a philosophy of conduct in the broad sense: a civilizational self-conception that orientates how its bearers live, are governed and judge others.
+
+  Its layer is **Synontic** in that it exists through shared recognition and interpretation — no one can point at it — and **Ontic** in what carries it: a language spoken, a law applied, a citizenship held, a city built. Its facet is **Ideational**; see [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md).
+
+  It is **not** a polity, a nation or a state: the empire is the political order, Romanitas the self-image that order was justified by and reproduced through. It is not a *religion* either, though late Romanitas was fused with one; and it is not reducible to *culture*, which is broader and does not carry the claim to a standard.
+
+  ### What is this social instance?
+
+  At its narrowest, Romanitas is the inheritance a Roman senator claimed: the *mos maiorum*, the ancestral way, and the dignity of the city. At its widest, it is the entire civilizational package that the empire made available to provincials and demanded of its elite — and the reason the empire could be entered rather than only obeyed.
+
+  The distinction that matters is between **a standard and a membership**. Romanitas as a standard says how a cultivated person lives — in Latin, under law, in a city, with *humanitas*. Romanitas as a membership says who is inside: the citizen, the senator, the enfranchised provincial, the Roman by grant rather than birth. The empire ran on the gap between the two: the standard was universal enough to be aspired to, the membership narrow enough to be worth aspiring to.
+
+  ### What is the recursive instance decomposition of this social instance?
+
+  > Boundary: Romanitas as an ideational element — its content, the phases it went through, and the elements it is associated with.
+  >
+  > Stopping rule: a row is terminal when it names a content element, a phase or an associated element.
+  >
+  > Identity: paths begin at `Social Element`, one labelled link per row, type segments backticked, instances Title Case.
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas | The self-conception of being Roman: a standard of life and a claim to membership. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Latinity | The language as the mark of the cultivated person and the medium of law, administration and letters. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Ius | Law as the empire's common language of obligation: the same categories applied from the Euphrates to the Atlantic. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Civitas | Citizenship as the status that made Roman-ness a grantable condition rather than a birthright. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Mos Maiorum | The ancestral custom: the form of the past that authorised conduct in the present. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Humanitas | Cultivated humanity — the Greek *paideia* under a Latin name, and the part of the package the elite prized most. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Cultus | Ritual practice, public and domestic: the correctness of observance as a mark of belonging. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Urbanitas | The city as a form of life: urbane manners, public building, the idea that civilisation has an address. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase | A phase kind distinguished by what the standard was fused with and who could hold it. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` City Romanitas | The Republic's: the community of the city and its allies, with citizenship as a privilege defended against extension. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Imperial Romanitas | The Principate's: a standard the provinces could acquire, a citizenship that spread by grant, and an elite co-opted across the Mediterranean. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Christian Romanitas | The late empire's: the standard fused with the Church, so that being Roman and being orthodox became hard to separate. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Byzantine Romania | The eastern empire's: the name *Romania* for a Greek-speaking Christian order that kept the claim long after it lost the city. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Hellenism | The Greek culture the standard absorbed and then claimed to have inherited — *humanitas* is *paideia* with a Latin passport. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Christianity | The rival that captured the standard: from a persecuted sect to the definition of what a Roman order was for. |
+  | `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Imperial Ideology | The justification of rule: the claim that what is being extended is civilisation, not conquest — the pattern later empires copied. |
+END
 ---
 
 # Romanitas
@@ -14,46 +56,7 @@ qa:
 
 ## Formulation
 
-### What social element type does this social instance belong to?
-
-**Romanitas belongs to `Ideational Element`** — `Social Element (→ Kind)` `Synontic (→ Kind)` `Ideational Element` — a philosophy of conduct in the broad sense: a civilizational self-conception that orientates how its bearers live, are governed and judge others.
-
-Its layer is **Synontic** in that it exists through shared recognition and interpretation — no one can point at it — and **Ontic** in what carries it: a language spoken, a law applied, a citizenship held, a city built. Its facet is **Ideational**; see [Ideational](/view.html?p=notes/social/synontic/ideational/ideational.md).
-
-It is **not** a polity, a nation or a state: the empire is the political order, Romanitas the self-image that order was justified by and reproduced through. It is not a *religion* either, though late Romanitas was fused with one; and it is not reducible to *culture*, which is broader and does not carry the claim to a standard.
-
-### What is this social instance?
-
-At its narrowest, Romanitas is the inheritance a Roman senator claimed: the *mos maiorum*, the ancestral way, and the dignity of the city. At its widest, it is the entire civilizational package that the empire made available to provincials and demanded of its elite — and the reason the empire could be entered rather than only obeyed.
-
-The distinction that matters is between **a standard and a membership**. Romanitas as a standard says how a cultivated person lives — in Latin, under law, in a city, with *humanitas*. Romanitas as a membership says who is inside: the citizen, the senator, the enfranchised provincial, the Roman by grant rather than birth. The empire ran on the gap between the two: the standard was universal enough to be aspired to, the membership narrow enough to be worth aspiring to.
-
-### What is the recursive instance decomposition of this social instance?
-
-> Boundary: Romanitas as an ideational element — its content, the phases it went through, and the elements it is associated with.
->
-> Stopping rule: a row is terminal when it names a content element, a phase or an associated element.
->
-> Identity: paths begin at `Social Element`, one labelled link per row, type segments backticked, instances Title Case.
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas | The self-conception of being Roman: a standard of life and a claim to membership. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Latinity | The language as the mark of the cultivated person and the medium of law, administration and letters. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Ius | Law as the empire's common language of obligation: the same categories applied from the Euphrates to the Atlantic. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Civitas | Citizenship as the status that made Roman-ness a grantable condition rather than a birthright. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Mos Maiorum | The ancestral custom: the form of the past that authorised conduct in the present. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Humanitas | Cultivated humanity — the Greek *paideia* under a Latin name, and the part of the package the elite prized most. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Cultus | Ritual practice, public and domestic: the correctness of observance as a mark of belonging. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Part)` Urbanitas | The city as a form of life: urbane manners, public building, the idea that civilisation has an address. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase | A phase kind distinguished by what the standard was fused with and who could hold it. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` City Romanitas | The Republic's: the community of the city and its allies, with citizenship as a privilege defended against extension. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Imperial Romanitas | The Principate's: a standard the provinces could acquire, a citizenship that spread by grant, and an elite co-opted across the Mediterranean. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Christian Romanitas | The late empire's: the standard fused with the Church, so that being Roman and being orthodox became hard to separate. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Kind)` Phase `(→ Kind)` Byzantine Romania | The eastern empire's: the name *Romania* for a Greek-speaking Christian order that kept the claim long after it lost the city. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Hellenism | The Greek culture the standard absorbed and then claimed to have inherited — *humanitas* is *paideia* with a Latin passport. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Christianity | The rival that captured the standard: from a persecuted sect to the definition of what a Roman order was for. |
-| `Social Element` `(→ Kind)` `Synontic` `(→ Kind)` `Ideational Element` `(→ Instance)` Romanitas `(→ Association)` Imperial Ideology | The justification of rule: the claim that what is being extended is civilisation, not conquest — the pattern later empires copied. |
+(TBD)
 
 ## Extension
 

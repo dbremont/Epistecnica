@@ -6,6 +6,52 @@ qa:
  - Where does a phase transition stop and a chemical reaction begin?
  - How is a nuclear change different in kind from a chemical one?
  - Why does the direction of a transformation need more than its rate?
+decomposition: BEGIN
+  ### What natural element type does this transformation of matter instance belong to?
+
+  **The transformation of matter, read as a natural instance, belongs to `Ontic Element (→ Kind) Phenomenon` — a regularity predicated over the trajectories a material system takes from one state to another.**
+
+  Readable secondarily as an `Aspect`: a dimension under which any material element can be considered — the same substance viewed as *changing* rather than as *being*. Readable again as a `Process` when one particular transformation is bound to one system and one interval; the general concept in this note is not that instance. Those readings are prose here, not second roots.
+
+  The choice matters, and it is worth stating why the other readings fail. The transformation of matter is not a `Substance`: nothing in the world is made of it. It is not one `Process`: a process is a bounded causal sequence in one system, whereas this concept covers every such sequence. What it is, is the **pattern those processes share** — an initial state, a final state, and a path between them along which some quantities change and others are conserved. That is a phenomenon in the guide's sense, and typing it so keeps the note honest about being a model rather than a thing.
+
+  ### What is this natural instance?
+
+  > Any transformation is read through a small set of slots: the **system** that transforms, its **initial and final states**, the **path** it takes between them, the **mechanism** that carries it along that path, the **conserved quantities** that survive it, and the **driving force** that decides not only whether it can go but which way.
+  >
+  > Those slots are what make the abstraction unifying. Melting ice, burning methane, and the fission of uranium are not the same kind of event — a change of arrangement, a change of bonding, a change of nucleus — but each can be written as a state transition with a mechanism and a conservation law, and each is governed by an energy criterion. The abstraction earns its keep precisely because it survives the differences: what differs between the cases is *what changes* and *how deep the change goes*, not the form of the description.
+  >
+  > Two constraints are easy to miss and both matter. First, **a transformation conserves something**, and identifying what is often the whole of the analysis — atoms in a chemical reaction, mass-energy across a nuclear one, charge always. A change that appeared to create or destroy a conserved quantity is a sign that the system boundary was drawn in the wrong place. Second, **the rate is not the direction**. Kinetics tells you how fast a transformation proceeds; thermodynamics tells you whether it can proceed at all and in which direction. Diamond converting to graphite is thermodynamically favourable and, at ordinary temperature, effectively does not happen — which is why a description that reports only rates describes a system that will contradict it on a longer timescale.
+  >
+  > The deepest distinction among transformations is **what has to change for it to count**. Rearranging particles changes positions and states of aggregation; a chemical reaction changes which substances exist; a nuclear transformation changes the elements themselves. Ordered by that depth, the kinds of transformation form a ladder rather than a list, and the table below is ordered that way.
+
+  ### What is the recursive instance decomposition of this natural instance?
+
+  > Boundary: the abstraction itself — the slots any transformation is read through, the kinds of transformation distinguished by what they change, and the conditions that govern them. The particular systems that transform, their histories, and the apparatus used to observe them are associated, not parts.
+  >
+  > Stopping rule: a row is terminal when it names a modelling slot, a kind of transformation, or a governing condition whose own decomposition lives elsewhere.
+  >
+  > Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the state variable and the rate are **micro**; a transformation of one system is **meso**. Limitation checklist for the segment: **Irreducibility** (the abstraction is a pattern, not a thing), **Chaos** (near-critical and non-equilibrium paths are sensitive to initial conditions), **Non-Repeatability** (a path in time is traversed once), **Partial Observability** (intermediate states are transient), **Measurement Disturbance** (observing a transformation perturbs the system transforming).
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter | Bound root instance: the regularity that every change in matter can be read as a state transition. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` | Grouping: the states the regularity is predicated over. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` `(→ Instance)` Initial State Set | The configuration a system starts in, as a set of state variables. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` `(→ Instance)` Final State Set | The configuration it ends in, with the same variables differently valued. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` | Grouping: the ordered sequence the transformation generates. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path | The route taken through state space — reversible, irreversible, equilibrium or driven. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path `(→ Part)` `State` | Grouping: the states constituting the path. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path `(→ Part)` `State` `(→ Instance)` Intermediate State Set | Transient configurations the system passes through — the hardest to observe, and often the ones that decide the outcome. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` | Grouping: the quantities that characterise a transformation. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Rate | How fast the system passes from initial to final state. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Driving Force | The difference in potential whose sign decides the direction of the transformation. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Conserved Quantity | What survives the transformation unchanged — mass-energy, charge, atom count. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` | Grouping: what limits which transformations are possible. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Conservation Law | A transformation that violates a conservation law does not occur, whatever its apparent rate. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Entropy Production | The irreversibility that fixes the arrow of time for the transformation. |
+  | `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Activation Barrier | The energy the path must clear before it can proceed, which rate alone measures; a [catalyst](/view.html?p=notes/nature/catalyst.md) lowers it by opening an alternative path. |
+END
 ---
 
 # Matter Change
@@ -16,50 +62,7 @@ qa:
 
 ## Formulation
 
-### What natural element type does this transformation of matter instance belong to?
-
-**The transformation of matter, read as a natural instance, belongs to `Ontic Element (→ Kind) Phenomenon` — a regularity predicated over the trajectories a material system takes from one state to another.**
-
-Readable secondarily as an `Aspect`: a dimension under which any material element can be considered — the same substance viewed as *changing* rather than as *being*. Readable again as a `Process` when one particular transformation is bound to one system and one interval; the general concept in this note is not that instance. Those readings are prose here, not second roots.
-
-The choice matters, and it is worth stating why the other readings fail. The transformation of matter is not a `Substance`: nothing in the world is made of it. It is not one `Process`: a process is a bounded causal sequence in one system, whereas this concept covers every such sequence. What it is, is the **pattern those processes share** — an initial state, a final state, and a path between them along which some quantities change and others are conserved. That is a phenomenon in the guide's sense, and typing it so keeps the note honest about being a model rather than a thing.
-
-### What is this natural instance?
-
-> Any transformation is read through a small set of slots: the **system** that transforms, its **initial and final states**, the **path** it takes between them, the **mechanism** that carries it along that path, the **conserved quantities** that survive it, and the **driving force** that decides not only whether it can go but which way.
->
-> Those slots are what make the abstraction unifying. Melting ice, burning methane, and the fission of uranium are not the same kind of event — a change of arrangement, a change of bonding, a change of nucleus — but each can be written as a state transition with a mechanism and a conservation law, and each is governed by an energy criterion. The abstraction earns its keep precisely because it survives the differences: what differs between the cases is *what changes* and *how deep the change goes*, not the form of the description.
->
-> Two constraints are easy to miss and both matter. First, **a transformation conserves something**, and identifying what is often the whole of the analysis — atoms in a chemical reaction, mass-energy across a nuclear one, charge always. A change that appeared to create or destroy a conserved quantity is a sign that the system boundary was drawn in the wrong place. Second, **the rate is not the direction**. Kinetics tells you how fast a transformation proceeds; thermodynamics tells you whether it can proceed at all and in which direction. Diamond converting to graphite is thermodynamically favourable and, at ordinary temperature, effectively does not happen — which is why a description that reports only rates describes a system that will contradict it on a longer timescale.
->
-> The deepest distinction among transformations is **what has to change for it to count**. Rearranging particles changes positions and states of aggregation; a chemical reaction changes which substances exist; a nuclear transformation changes the elements themselves. Ordered by that depth, the kinds of transformation form a ladder rather than a list, and the table below is ordered that way.
-
-### What is the recursive instance decomposition of this natural instance?
-
-> Boundary: the abstraction itself — the slots any transformation is read through, the kinds of transformation distinguished by what they change, and the conditions that govern them. The particular systems that transform, their histories, and the apparatus used to observe them are associated, not parts.
->
-> Stopping rule: a row is terminal when it names a modelling slot, a kind of transformation, or a governing condition whose own decomposition lives elsewhere.
->
-> Identity: Instance Tree Path is the stable identifier of each row; every path is unique. Level of organization: the state variable and the rate are **micro**; a transformation of one system is **meso**. Limitation checklist for the segment: **Irreducibility** (the abstraction is a pattern, not a thing), **Chaos** (near-critical and non-equilibrium paths are sensitive to initial conditions), **Non-Repeatability** (a path in time is traversed once), **Partial Observability** (intermediate states are transient), **Measurement Disturbance** (observing a transformation perturbs the system transforming).
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter | Bound root instance: the regularity that every change in matter can be read as a state transition. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` | Grouping: the states the regularity is predicated over. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` `(→ Instance)` Initial State Set | The configuration a system starts in, as a set of state variables. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `State` `(→ Instance)` Final State Set | The configuration it ends in, with the same variables differently valued. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` | Grouping: the ordered sequence the transformation generates. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path | The route taken through state space — reversible, irreversible, equilibrium or driven. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path `(→ Part)` `State` | Grouping: the states constituting the path. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Predication)` `Trajectory` `(→ Instance)` Transformation Path `(→ Part)` `State` `(→ Instance)` Intermediate State Set | Transient configurations the system passes through — the hardest to observe, and often the ones that decide the outcome. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` | Grouping: the quantities that characterise a transformation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Rate | How fast the system passes from initial to final state. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Driving Force | The difference in potential whose sign decides the direction of the transformation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Attribute)` `Property` `(→ Instance)` Conserved Quantity | What survives the transformation unchanged — mass-energy, charge, atom count. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` | Grouping: what limits which transformations are possible. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Conservation Law | A transformation that violates a conservation law does not occur, whatever its apparent rate. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Entropy Production | The irreversibility that fixes the arrow of time for the transformation. |
-| `Ontic Element` `(→ Kind)` `Phenomenon` `(→ Instance)` Transformation of Matter `(→ Bound)` `Constraint` `(→ Instance)` Activation Barrier | The energy the path must clear before it can proceed, which rate alone measures; a [catalyst](/view.html?p=notes/nature/catalyst.md) lowers it by opening an alternative path. |
+(TBD)
 
 ## Which are the types of transformation?
 

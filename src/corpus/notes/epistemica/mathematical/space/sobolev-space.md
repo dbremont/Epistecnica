@@ -1,5 +1,82 @@
 ---
 tags: [note, mathematics, analytical, space]
+decomposition: BEGIN
+  ### What is this epistemic instance?
+
+  > A Sobolev space is a **mathematical function space** that extends classical differentiation to a weak (distributional) framework, combining integrability and weak differentiability to provide a rigorous setting for the analysis of partial differential equations (PDEs), variational problems, and related mathematical constructions.
+
+  ### What epistemic element type does this epistemic instance belong to?
+
+  > Primary type: `Epistemic Representation` — the root instance is `Mathematical Space`, narrowed to the specific kind `Sobolev Space`, whose `Representational System` encodes functions, multi-indices, weak derivatives, and norms.
+
+  > The system's `Epistemic Element` part carries the representation/theory duality: the system itself is an `Epistemic Target`, and the `Sobolev Collection Theory` is an `Epistemic Construction` about the `Sobolev Family Set`. This is licensed by `Representational System (→ Part) Epistemic Element`. `readable as` an `Ontic` `Structure` when a modeled target is taken to realize it. Representation is primary because the subject of this note is the formal structure that makes weak differentiability expressible, not any one target that realizes it.
+
+  ### Is the type of this `epistemic element instance` ambiguous?
+
+  > No. The root is unambiguous: `Epistemic Representation`, with `Mathematical Space` as the root instance and `Sobolev Space` as its specific kind. The construction reading is structural, realized by the `Sobolev Collection Theory` branch, and the target reading is structural, realized by `Sobolev Space as Target`; the ontic reading remains prose. Declaring representation primary keeps the note about the formal system that makes weak differentiability expressible, while the theory and target branches record the mathematical duality of representation and theory.
+
+  ### What is the recursive instance decomposition of this epistemic instance?
+
+
+  - **Sobolev Embedding Theorem**: Under suitable conditions on $\Omega$, there exists a continuous embedding: $W^{k,p}(\Omega) \hookrightarrow L^q(\Omega) \quad \text{for certain } q > p$ and even into spaces of continuous functions for high regularity.
+  - **Rellich–Kondrachov Compactness Theorem**: Under compactness assumptions on $\Omega$, the embedding $W^{k,p}(\Omega) \hookrightarrow L^q(\Omega)$ is compact for appropriate $q$, enabling variational techniques.
+
+  Type:
+
+  - More Abstract -> Less Abstract (Concrete) ($L^2(0,1)$)
+  - **Hilbert-Sobolev spaces**
+  - **Fractional Sobolev spaces**
+
+  | Instance Tree Path | Description |
+  | --- | --- |
+  | `Epistemic Representation` → Mathematical Space | The mathematical-space concept as a representational structure for locating, comparing, and relating elements. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space | The Sobolev space as a specific kind of mathematical space: a function space with weak derivatives. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` | Grouping: the system of signs, structures, and rules within which Sobolev spaces are expressed. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System | The specific representational system: functions in $L^p(\Omega)$, multi-indices, weak derivatives, and norms. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` | Grouping: combinable constituents of the Sobolev system. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Integrable Function | The element $u \in L^p(\Omega)$ whose weak derivatives are tested. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Multi-Index | An index $\alpha \in \mathbb{N}_0^n$ labelling the order and directions of differentiation. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Test Function | A smooth compactly supported probe $\varphi \in C_c^\infty(\Omega)$ against which derivatives are integrated. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Distributional Derivative | The derivative $D^\alpha u$ defined by integration by parts against test functions. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Sobolev Norm | The norm $\lVert u \rVert_{W^{k,p}}$ aggregating the $L^p$ norms of all derivatives up to order $k$. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` | Grouping: the rules and structures constituting the Sobolev system. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → Lebesgue Space | The ambient space $L^p(\Omega)$ of $p$-integrable functions on which the definition is built. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → Weak Derivative | The distributional notion of differentiability that replaces the classical pointwise derivative. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` | Grouping: properties carried by the Sobolev space and expressed through its representation. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Completeness | Every Cauchy sequence in the Sobolev norm converges to an element of the space. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Banach Structure | For $1 \leq p \leq \infty$, $W^{k,p}(\Omega)$ is a Banach space under the Sobolev norm. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Hilbert Structure | For $p = 2$, $W^{k,2}(\Omega) = H^k(\Omega)$ is a Hilbert space. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Reflexivity and Separability | Reflexive for $1 < p < \infty$; separable for $1 \leq p < \infty$. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Density of Smooth Functions | Under suitable conditions on $\Omega$, smooth functions are dense in $W^{k,p}(\Omega)$. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` | Grouping: the system's general epistemic-element part — its target, its family, and the theory governing them; licensed by `Representational System (→ Part) Epistemic Element`. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Epistemic Target` | Grouping: the representational system taken as an object of inquiry. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Epistemic Target` → Sobolev Space as Target | The Sobolev function-space system itself, taken as the target about which the Collection Theory is constructed. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` | Grouping: the structured collection of Sobolev spaces organized as a coherent epistemic whole. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set | The indexed family $\{W^{k,p}(\Omega)\}$ over all orders $k$ and exponents $p$; the collection the note's instances belong to. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` | Grouping: the Collection Theory constructed about the family. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory | The theory of the Sobolev family: the body of theorems that define, relate, and govern its spaces — the Collection Theory. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` | Grouping: the constituent theories of the Collection Theory. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Sobolev Embedding Theory | The embedding theorems: continuous embeddings of $W^{k,p}(\Omega)$ into $L^q(\Omega)$ and into spaces of continuous functions. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Rellich–Kondrachov Compactness Theory | The compactness theorems: compact embeddings under compactness assumptions on $\Omega$, enabling variational existence proofs. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Trace Theory | The theory of boundary traces: boundary values as a bounded operator rather than pointwise restriction. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Extension Theory | The theory of extending Sobolev functions from a domain to its ambient space. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Sobolev Inequality Theory | The Sobolev and Gagliardo–Nirenberg inequalities controlling norms across exponents and orders. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Poincaré Inequality Theory | The Poincaré inequalities bounding a function by its gradient under boundary or normalization conditions. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Regularity Theory | The theory of how the regularity of data and boundary propagates to solutions. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Variational Theory | The theory of weak formulations, energy functionals, and existence via compactness. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Interpolation Theory | The theory of intermediate spaces between Sobolev spaces and their interpolation. |
+  | `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Approximation Theory | The theory of approximating Sobolev functions by smooth or finite-dimensional subspaces. |
+
+  ### What Is a critical conceptual evaluation of this `epistemic element instance`?
+
+  > **Reification risk.** A Sobolev element is a class of functions equal almost everywhere, not a particular representative; writing $u(x)$ at a point is meaningful only after a representative is chosen. The invariant content is the equivalence class with its weak derivatives, not the notation.
+
+  > **The cost of weakness.** Admitting non-classical derivatives buys closure and existence, but it forfeits pointwise differentiability, and boundary values require a trace operator rather than plain restriction. Regularity is target-dependent: it hinges on the boundary of $\Omega$, on $p$, and on $k$, so an embedding or compactness claim is only as strong as the hypotheses attached to it.
+
+  > **Payoff.** The compactness and embedding properties are what make variational existence proofs work: they turn bounded energy sequences into convergent subsequences, which is the analytic engine behind Lax–Milgram, Galerkin methods, and energy estimates.
+
+  > **Limits.** Weak differentiability is a representational choice, not a claim about the target's microscopic regularity; it can hide singularities that matter physically. The space is only as well-grounded as the domain and the integrability exponent chosen, and different choices yield different spaces with different theorems.
+END
 ---
 
 # Sobolev Space
@@ -8,81 +85,7 @@ tags: [note, mathematics, analytical, space]
 
 ## Formulation
 
-### What is this epistemic instance?
-
-> A Sobolev space is a **mathematical function space** that extends classical differentiation to a weak (distributional) framework, combining integrability and weak differentiability to provide a rigorous setting for the analysis of partial differential equations (PDEs), variational problems, and related mathematical constructions.
-
-### What epistemic element type does this epistemic instance belong to?
-
-> Primary type: `Epistemic Representation` — the root instance is `Mathematical Space`, narrowed to the specific kind `Sobolev Space`, whose `Representational System` encodes functions, multi-indices, weak derivatives, and norms.
-
-> The system's `Epistemic Element` part carries the representation/theory duality: the system itself is an `Epistemic Target`, and the `Sobolev Collection Theory` is an `Epistemic Construction` about the `Sobolev Family Set`. This is licensed by `Representational System (→ Part) Epistemic Element`. `readable as` an `Ontic` `Structure` when a modeled target is taken to realize it. Representation is primary because the subject of this note is the formal structure that makes weak differentiability expressible, not any one target that realizes it.
-
-### Is the type of this `epistemic element instance` ambiguous?
-
-> No. The root is unambiguous: `Epistemic Representation`, with `Mathematical Space` as the root instance and `Sobolev Space` as its specific kind. The construction reading is structural, realized by the `Sobolev Collection Theory` branch, and the target reading is structural, realized by `Sobolev Space as Target`; the ontic reading remains prose. Declaring representation primary keeps the note about the formal system that makes weak differentiability expressible, while the theory and target branches record the mathematical duality of representation and theory.
-
-### What is the recursive instance decomposition of this epistemic instance?
-
-
-- **Sobolev Embedding Theorem**: Under suitable conditions on $\Omega$, there exists a continuous embedding: $W^{k,p}(\Omega) \hookrightarrow L^q(\Omega) \quad \text{for certain } q > p$ and even into spaces of continuous functions for high regularity.
-- **Rellich–Kondrachov Compactness Theorem**: Under compactness assumptions on $\Omega$, the embedding $W^{k,p}(\Omega) \hookrightarrow L^q(\Omega)$ is compact for appropriate $q$, enabling variational techniques.
-
-Type:
-
-- More Abstract -> Less Abstract (Concrete) ($L^2(0,1)$)
-- **Hilbert-Sobolev spaces**
-- **Fractional Sobolev spaces**
-
-| Instance Tree Path | Description |
-| --- | --- |
-| `Epistemic Representation` → Mathematical Space | The mathematical-space concept as a representational structure for locating, comparing, and relating elements. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space | The Sobolev space as a specific kind of mathematical space: a function space with weak derivatives. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` | Grouping: the system of signs, structures, and rules within which Sobolev spaces are expressed. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System | The specific representational system: functions in $L^p(\Omega)$, multi-indices, weak derivatives, and norms. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` | Grouping: combinable constituents of the Sobolev system. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Integrable Function | The element $u \in L^p(\Omega)$ whose weak derivatives are tested. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Multi-Index | An index $\alpha \in \mathbb{N}_0^n$ labelling the order and directions of differentiation. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Test Function | A smooth compactly supported probe $\varphi \in C_c^\infty(\Omega)$ against which derivatives are integrated. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Distributional Derivative | The derivative $D^\alpha u$ defined by integration by parts against test functions. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Representation Element` → Sobolev Norm | The norm $\lVert u \rVert_{W^{k,p}}$ aggregating the $L^p$ norms of all derivatives up to order $k$. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` | Grouping: the rules and structures constituting the Sobolev system. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → Lebesgue Space | The ambient space $L^p(\Omega)$ of $p$-integrable functions on which the definition is built. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → Weak Derivative | The distributional notion of differentiability that replaces the classical pointwise derivative. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` | Grouping: properties carried by the Sobolev space and expressed through its representation. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Completeness | Every Cauchy sequence in the Sobolev norm converges to an element of the space. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Banach Structure | For $1 \leq p \leq \infty$, $W^{k,p}(\Omega)$ is a Banach space under the Sobolev norm. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Hilbert Structure | For $p = 2$, $W^{k,2}(\Omega) = H^k(\Omega)$ is a Hilbert space. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Reflexivity and Separability | Reflexive for $1 < p < \infty$; separable for $1 \leq p < \infty$. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Constitutive Substrate` → `Property` → Density of Smooth Functions | Under suitable conditions on $\Omega$, smooth functions are dense in $W^{k,p}(\Omega)$. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` | Grouping: the system's general epistemic-element part — its target, its family, and the theory governing them; licensed by `Representational System (→ Part) Epistemic Element`. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Epistemic Target` | Grouping: the representational system taken as an object of inquiry. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Epistemic Target` → Sobolev Space as Target | The Sobolev function-space system itself, taken as the target about which the Collection Theory is constructed. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` | Grouping: the structured collection of Sobolev spaces organized as a coherent epistemic whole. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set | The indexed family $\{W^{k,p}(\Omega)\}$ over all orders $k$ and exponents $p$; the collection the note's instances belong to. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` | Grouping: the Collection Theory constructed about the family. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory | The theory of the Sobolev family: the body of theorems that define, relate, and govern its spaces — the Collection Theory. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` | Grouping: the constituent theories of the Collection Theory. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Sobolev Embedding Theory | The embedding theorems: continuous embeddings of $W^{k,p}(\Omega)$ into $L^q(\Omega)$ and into spaces of continuous functions. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Rellich–Kondrachov Compactness Theory | The compactness theorems: compact embeddings under compactness assumptions on $\Omega$, enabling variational existence proofs. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Trace Theory | The theory of boundary traces: boundary values as a bounded operator rather than pointwise restriction. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Extension Theory | The theory of extending Sobolev functions from a domain to its ambient space. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Sobolev Inequality Theory | The Sobolev and Gagliardo–Nirenberg inequalities controlling norms across exponents and orders. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Poincaré Inequality Theory | The Poincaré inequalities bounding a function by its gradient under boundary or normalization conditions. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Regularity Theory | The theory of how the regularity of data and boundary propagates to solutions. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Variational Theory | The theory of weak formulations, energy functionals, and existence via compactness. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Interpolation Theory | The theory of intermediate spaces between Sobolev spaces and their interpolation. |
-| `Epistemic Representation` → Mathematical Space → Sobolev Space → `Representational System` → Sobolev Function Space System → `Epistemic Element` → `Aggregate` → Sobolev Family Set → `Epistemic Construction` → Sobolev Collection Theory → `Epistemic Construction` → Approximation Theory | The theory of approximating Sobolev functions by smooth or finite-dimensional subspaces. |
-
-### What Is a critical conceptual evaluation of this `epistemic element instance`?
-
-> **Reification risk.** A Sobolev element is a class of functions equal almost everywhere, not a particular representative; writing $u(x)$ at a point is meaningful only after a representative is chosen. The invariant content is the equivalence class with its weak derivatives, not the notation.
-
-> **The cost of weakness.** Admitting non-classical derivatives buys closure and existence, but it forfeits pointwise differentiability, and boundary values require a trace operator rather than plain restriction. Regularity is target-dependent: it hinges on the boundary of $\Omega$, on $p$, and on $k$, so an embedding or compactness claim is only as strong as the hypotheses attached to it.
-
-> **Payoff.** The compactness and embedding properties are what make variational existence proofs work: they turn bounded energy sequences into convergent subsequences, which is the analytic engine behind Lax–Milgram, Galerkin methods, and energy estimates.
-
-> **Limits.** Weak differentiability is a representational choice, not a claim about the target's microscopic regularity; it can hide singularities that matter physically. The space is only as well-grounded as the domain and the integrability exponent chosen, and different choices yield different spaces with different theorems.
+(TBD)
 
 ## What is $L^2(0,1)$?
 
